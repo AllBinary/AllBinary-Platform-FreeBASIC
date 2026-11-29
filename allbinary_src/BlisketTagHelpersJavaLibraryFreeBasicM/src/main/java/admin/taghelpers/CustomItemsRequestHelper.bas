@@ -1,0 +1,256 @@
+'
+' *
+' * AllBinary Open License Version 1
+' * Copyright (c) 2011 AllBinary
+' * 
+' * By agreeing to this license you and any business entity you represent are
+' * legally bound to the AllBinary Open License Version 1 legal agreement.
+' * 
+' * You may obtain the AllBinary Open License Version 1 legal agreement from
+' * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+' * 
+' * Created By: Travis Berthelot
+' *  
+' 
+' Generated Code Do Not Modify
+' jpackage admin.taghelpers
+' jclass CustomItemsRequestHelper extends ModifyTable
+' jfield CustomItemsRequestHelper logUtil basicItemData request id className packageName timeEntered lastModified
+Dim Shared CustomItemsRequestHelper__sinit As LongInt = 0
+Function CustomItemsRequestHelper__clinit() As LongInt
+    If (CustomItemsRequestHelper__sinit <> 0) Then
+        Return 0
+    End If
+    CustomItemsRequestHelper__sinit = 1
+    ModifyTable__clinit()
+    Return 0
+End Function
+Function CustomItemsRequestHelper__initFields(ByVal this_ As LongInt) As LongInt
+    CustomItemsRequestHelper__uset_logUtil(this_, LogUtil__s_getInstance_0())
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    CustomItemsRequestHelper__uset_basicItemData(this_, BasicItemData__s_getInstance_0())
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    Return 0
+End Function
+Function CustomItemsRequestHelper__init_2(ByVal this_ As LongInt, ByVal p_hashMap As LongInt, ByVal p_pageContext As LongInt) As LongInt
+    Dim l_hashMap As LongInt = p_hashMap
+    Dim l_pageContext As LongInt = p_pageContext
+    ModifyTable__init_0(this_)
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    CustomItemsRequestHelper__initFields(this_)
+    CustomItemsRequestHelper__uset_request(this_, jm_getRequest_0(l_pageContext))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    jm_getFormData_0(this_)
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    Return 0
+End Function
+Function CustomItemsRequestHelper__new_2(ByVal p_hashMap As LongInt, ByVal p_pageContext As LongInt) As LongInt
+    CustomItemsRequestHelper__clinit()
+    Dim this_ As LongInt = jnew(jcid_CustomItemsRequestHelper, jsize_CustomItemsRequestHelper)
+    CustomItemsRequestHelper__init_2(this_, p_hashMap, p_pageContext)
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    Return this_
+End Function
+Function CustomItemsRequestHelper__m_getFormData_0(ByVal this_ As LongInt) As LongInt
+    CustomItemsRequestHelper__uset_id(this_, jm_getParameter_1__hS(CustomItemsRequestHelper__uget_request(this_), jgetf_ID(CustomItemsRequestHelper__uget_basicItemData(this_))))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    CustomItemsRequestHelper__uset_className(this_, jm_getParameter_1__hS(CustomItemsRequestHelper__uget_request(this_), DynamicObjectData__sget_NAME()))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    CustomItemsRequestHelper__uset_packageName(this_, jm_getParameter_1__hS(CustomItemsRequestHelper__uget_request(this_), CustomItemData__sget_PACKAGE()))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    CustomItemsRequestHelper__uset_timeEntered(this_, jm_getParameter_1__hS(CustomItemsRequestHelper__uget_request(this_), jgetf_TIMECREATED(EntryData__s_getInstance_0())))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    CustomItemsRequestHelper__uset_lastModified(this_, jm_getParameter_1__hS(CustomItemsRequestHelper__uget_request(this_), jgetf_LASTMODIFIED(EntryData__s_getInstance_0())))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    Return 0
+End Function
+Function CustomItemsRequestHelper__m_getHashMap_0(ByVal this_ As LongInt) As LongInt
+    Dim l_values As LongInt = jm_createHashMap_0(StdUtil__s_getInstance_0())
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    jm_put_2__hSS(l_values, jgetf_ID(CustomItemsRequestHelper__uget_basicItemData(this_)), CustomItemsRequestHelper__uget_id(this_))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    jm_put_2__hSS(l_values, DynamicObjectData__sget_NAME(), CustomItemsRequestHelper__uget_className(this_))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    jm_put_2__hSS(l_values, CustomItemData__sget_PACKAGE(), CustomItemsRequestHelper__uget_packageName(this_))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    Dim l_calendar As LongInt = Calendar__s_getInstance_0()
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    Dim l_time As LongInt = jr_newString1(jm_toString_0(Long__new_1(jm_getTimeInMillis_0(l_calendar))))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    jm_put_2__hSS(l_values, jgetf_LASTMODIFIED(EntryData__s_getInstance_0()), l_time)
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    Return l_values
+    Return 0
+End Function
+Function CustomItemsRequestHelper__m_insert_0(ByVal this_ As LongInt) As LongInt
+    Do
+        Dim l_calendar As LongInt = Calendar__s_getInstance_0()
+        If (jexc <> 0) Then
+            Exit Do
+        End If
+        Dim l_time As LongInt = jr_newString1(jm_toString_0(Long__new_1(jm_getTimeInMillis_0(l_calendar))))
+        If (jexc <> 0) Then
+            Exit Do
+        End If
+        Dim l_values As LongInt = BasicArrayListD__new_0()
+        If (jexc <> 0) Then
+            Exit Do
+        End If
+        jm_add_1__hS(l_values, CustomItemsRequestHelper__uget_id(this_))
+        If (jexc <> 0) Then
+            Exit Do
+        End If
+        jm_add_1__hS(l_values, CustomItemsRequestHelper__uget_className(this_))
+        If (jexc <> 0) Then
+            Exit Do
+        End If
+        jm_add_1__hS(l_values, CustomItemsRequestHelper__uget_packageName(this_))
+        If (jexc <> 0) Then
+            Exit Do
+        End If
+        jm_add_1__hS(l_values, l_time)
+        If (jexc <> 0) Then
+            Exit Do
+        End If
+        jm_add_1__hS(l_values, l_time)
+        If (jexc <> 0) Then
+            Exit Do
+        End If
+        jm_insert_1__hO(jm_getCustomItemsEntityInstance_0(CustomItemsEntityFactory__s_getInstance_0()), l_values)
+        If (jexc <> 0) Then
+            Exit Do
+        End If
+        Dim l_success As LongInt = jr_concat(jr_concat(jr_str(!"Successfully inserted "), CustomItemsRequestHelper__uget_id(this_)), jr_str(!" into items table"))
+        If jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) Then
+            jm_putF_3__hSOS(CustomItemsRequestHelper__uget_logUtil(this_), l_success, this_, jr_str(!"insert()"))
+            If (jexc <> 0) Then
+                Exit Do
+            End If
+        End If
+        Return l_success
+        Exit Do
+    Loop
+    If ((jexc <> 0) AndAlso (jr_catch(jcid_Exception))) Then
+        Dim l_e As LongInt = jexc
+        jexc = 0
+        Dim l_error As LongInt = jr_concat(jr_concat(jr_str(!"Failed to insert "), CustomItemsRequestHelper__uget_id(this_)), jr_str(!" into items table"))
+        If jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) Then
+            jm_put_4__hSOSU(CustomItemsRequestHelper__uget_logUtil(this_), jgetf_EXCEPTION(CustomItemsRequestHelper__uget_commonStrings(this_)), this_, jr_str(!"inserts()"), l_e)
+            If (jexc <> 0) Then
+                Return 0
+            End If
+        End If
+        Return l_error
+    End If
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    Return 0
+End Function
+Function CustomItemsRequestHelper__m_delete_0(ByVal this_ As LongInt) As LongInt
+    Do
+        jm_delete_1__hS(jm_getCustomItemsEntityInstance_0(CustomItemsEntityFactory__s_getInstance_0()), CustomItemsRequestHelper__uget_id(this_))
+        If (jexc <> 0) Then
+            Exit Do
+        End If
+        Dim l_success As LongInt = jr_str(!"Successfully deleted")
+        If jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) Then
+            jm_putF_3__hSOS(CustomItemsRequestHelper__uget_logUtil(this_), l_success, this_, jr_str(!"delete()"))
+            If (jexc <> 0) Then
+                Exit Do
+            End If
+        End If
+        Return l_success
+        Exit Do
+    Loop
+    If ((jexc <> 0) AndAlso (jr_catch(jcid_Exception))) Then
+        Dim l_e As LongInt = jexc
+        jexc = 0
+        Dim l_error As LongInt = jr_str(!"Failed to delete")
+        If jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) Then
+            jm_put_4__hSOSU(CustomItemsRequestHelper__uget_logUtil(this_), jgetf_EXCEPTION(CustomItemsRequestHelper__uget_commonStrings(this_)), this_, jr_str(!"delete()"), l_e)
+            If (jexc <> 0) Then
+                Return 0
+            End If
+        End If
+        Return l_error
+    End If
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    Return 0
+End Function
+Function CustomItemsRequestHelper__m_update_0(ByVal this_ As LongInt) As LongInt
+    Do
+        Dim l_success As LongInt = jr_str(!"Update Pricing Successful")
+        Dim l_values As LongInt = jm_getHashMap_0(this_)
+        If (jexc <> 0) Then
+            Exit Do
+        End If
+        jm_update_1__hO(jm_getCustomItemsEntityInstance_0(CustomItemsEntityFactory__s_getInstance_0()), l_values)
+        If (jexc <> 0) Then
+            Exit Do
+        End If
+        If jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) Then
+            jm_putF_3__hSOS(CustomItemsRequestHelper__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), CustomItemsRequestHelper__uget_id(this_)), jgetf_SPACE(CommonSeps__s_getInstance_0())), l_success)), this_, jr_str(!"update()"))
+            If (jexc <> 0) Then
+                Exit Do
+            End If
+        End If
+        Return l_success
+        Exit Do
+    Loop
+    If ((jexc <> 0) AndAlso (jr_catch(jcid_Exception))) Then
+        Dim l_e As LongInt = jexc
+        jexc = 0
+        Dim l_error As LongInt = jr_concat(jr_str(!"Failed to update: "), CustomItemsRequestHelper__uget_id(this_))
+        If jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) Then
+            jm_put_4__hSOSU(CustomItemsRequestHelper__uget_logUtil(this_), jgetf_EXCEPTION(CustomItemsRequestHelper__uget_commonStrings(this_)), this_, jr_str(!"update()"), l_e)
+            If (jexc <> 0) Then
+                Return 0
+            End If
+        End If
+        Return l_error
+    End If
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    Return 0
+End Function
+

@@ -1,0 +1,142 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.allbinary</groupId>
+  <artifactId>CombatGameJavaLibraryPOMFreeBasic</artifactId>
+  <packaging>pom</packaging>
+  <!-- AllBinary Platform Version Start -->
+  <version>1.0.0-SNAPSHOT</version>
+  <!-- AllBinary Platform Version End -->
+
+  <name>CombatGameJavaLibraryPOMFreeBasic</name>
+  <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+
+        <!--
+
+        -->
+
+        <module>../../games/TickableJavaLibraryFreeBasicM</module>
+
+        <module>../../games/CommonHeadsUpDisplayLibraryFreeBasicM</module>
+
+        <module>../../../physics/MovementJavaLibraryFreeBasicM</module>
+        <!--        -->
+        <module>../../games/PartsJavaLibraryFreeBasicM</module>
+        <module>../../games/PickupGameJavaLibraryFreeBasicM</module>
+
+        <module>../../../allbinary_src/licensing/HardCodedLicenseInitInfoJavaLibraryFreeBasicM</module>
+        <module>../../../allbinary_src/licensing/FileLicenseInitInfoJavaLibraryFreeBasicM</module>
+        <module>../../../allbinary_src/licensing/ClientInfoLicensingJavaLibraryFreeBasicM</module>
+
+        <module>../../games/licensing/PartnerJ2MEJavaLibraryFreeBasicM</module>
+        <!--<module>../../games/licensing/PartnerHTMLJavaLibraryFreeBasicM</module>-->
+        <!--<module>../../games/licensing/PartnerAndroidJavaLibraryFreeBasicM</module>-->
+        <module>../../games/licensing/NoGameLicensingJavaLibraryFreeBasicM</module>
+        <module>../../games/licensing/GameLicensingOnlyDemoJavaLibraryFreeBasicM</module>
+        <!--<module>../../games/licensing/GameLicensingOnlyNormalJavaLibraryFreeBasicM</module>-->
+        <module>../../games/licensing/GameLicensingBaseJavaLibraryFreeBasicM</module>
+
+        <!--
+        <module>../../games/GameScoresBaseLibraryFreeBasicM</module>
+        <module>../../games/GameScoresBaseHTMLLibraryFreeBasicM</module>
+        <module>../../games/GameScoresBaseJ2MELibraryFreeBasicM</module>
+        -->
+        <module>../../games/GameScoresLocalJavaLibraryFreeBasicM</module>
+        <!--<module>../../games/GameScoresRemoteAndLocalJavaLibraryFreeBasicM</module>-->
+
+        <module>../../../store/ThirdPartyStoreJavaLibraryFreeBasicM</module>
+        <module>../../../store/NoThirdPartyStoreJavaLibraryFreeBasicM</module>
+
+        <module>../../media/graphics/layer/CollisionLayerJavaLibraryFreeBasicM</module>
+        <module>../../games/CollisionLibraryFreeBasicM</module>
+
+        <module>../../games/multiplayer/AllBinaryGameClientBaseNullJavaLibraryFreeBasicM</module>
+
+        <module>../../games/PickupLayerJavaLibraryFreeBasicM</module>
+
+        <module>../../games/DamageGameJavaLibraryFreeBasicM</module>
+        <module>../../games/DropJavaLibraryFreeBasicM</module>
+        <module>../../games/WeaponLayerJavaLibraryFreeBasicM</module>
+
+        <module>../../games/CombatGameJavaLibraryFreeBasicM</module>
+        <module>../../games/LifeJavaLibraryFreeBasicM</module>
+
+        <module>../../games/CommonHeadsUpDisplayCombatGameLibraryFreeBasicM</module>
+        <module>../../games/LifeOrDeathDataJavaLibraryFreeBasicM</module>
+
+        <module>../../games/BasicWeaponPartsJavaLibraryFreeBasicM</module>
+        <module>../../games/weapon/WeaponPropertiesJavaLibraryFreeBasicM</module>
+
+        <module>../../games/weapon/WeaponMineJavaLibraryFreeBasicM</module>
+
+        <!--
+        <module>../../media/graphics/effects/fireworks/FireworksJavaLibraryFreeBasicM</module>
+        -->
+
+        <module>../../media/graphics/geography/map/TerrainEventJavaLibraryFreeBasicM</module>
+
+<!--
+        <module>../../media/graphics/geography/map/BasicPlatformGeographicMapJavaLibraryFreeBasicM</module>
+        -->
+
+        <!--
+        <module>../../media/graphics/geography/map/RaceTrackFreeBasicP</module>
+        -->
+
+        <!--
+        XmlRpcJavaLibrary
+        RemoteXmlRpcJavaLibrary
+
+        Since POMs are built before the other libs is it best to handle this differently
+        ../../
+        <module>../../../../workfreebasic/j2me/games/strategy/rts/RTSGameJavaLibraryFreeBasicP</module>
+        -->
+
+        <module>../../media/graphics/OtherGraphicsMediaLibraryFreeBasicP</module>
+
+        <module>../../input/NoTouchButtonResourceAnimationJavaLibraryFreeBasicM</module>
+        <module>../../input/TouchButtonResourceAnimationJavaLibraryFreeBasicM</module>
+        <module>../../input/TouchButtonResourceOpenGLESAnimationJavaLibraryFreeBasicM</module>
+
+        <module>../../input/TrackingEventJavaLibraryFreeBasicM</module>
+        <module>../../../game/behavior/BehaviorLibraryFreeBasicP</module>
+
+        <module>../../media/sound/OtherSoundMediaLibraryFreeBasicP</module>
+
+        <module>../../../allbinary_src/licensing/ApplicationConfigurationJavaLibraryFreeBasicM</module>
+        <module>../../../allbinary_src/licensing/ApplicationConfigurationNoFSJavaLibraryFreeBasicM</module>
+        <!--<module>../../input/AllBinaryMagneticFieldSensorJavaLibraryFreeBasicM</module>-->
+        <!--<module>../../android/VirtualKeyboardJavaLibraryFreeBasicM</module>-->
+
+    </modules>
+
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+
+</project>
+

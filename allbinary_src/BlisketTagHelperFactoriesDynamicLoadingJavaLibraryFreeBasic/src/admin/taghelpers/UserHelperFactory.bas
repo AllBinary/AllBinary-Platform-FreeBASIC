@@ -1,0 +1,75 @@
+'
+' *
+' * AllBinary Open License Version 1
+' * Copyright (c) 2011 AllBinary
+' * 
+' * By agreeing to this license you and any business entity you represent are
+' * legally bound to the AllBinary Open License Version 1 legal agreement.
+' * 
+' * You may obtain the AllBinary Open License Version 1 legal agreement from
+' * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+' * 
+' * Created By: Travis Berthelot
+' *  
+' 
+' Generated Code Do Not Modify
+' jpackage admin.taghelpers
+' jclass UserHelperFactory extends Object implements TagHelperFactoryInterface
+Dim Shared UserHelperFactory__sinit As LongInt = 0
+Dim Shared UserHelperFactory__sv_CLASSNAME As LongInt = 0
+Function UserHelperFactory__sget_CLASSNAME() As LongInt
+    UserHelperFactory__clinit()
+    Return UserHelperFactory__sv_CLASSNAME
+End Function
+Function UserHelperFactory__sset_CLASSNAME(ByVal v As LongInt) As LongInt
+    UserHelperFactory__clinit()
+    UserHelperFactory__sv_CLASSNAME = v
+    Return v
+End Function
+Dim Shared UserHelperFactory__sv_FACTORYNAME As LongInt = 0
+Function UserHelperFactory__sget_FACTORYNAME() As LongInt
+    UserHelperFactory__clinit()
+    Return UserHelperFactory__sv_FACTORYNAME
+End Function
+Function UserHelperFactory__sset_FACTORYNAME(ByVal v As LongInt) As LongInt
+    UserHelperFactory__clinit()
+    UserHelperFactory__sv_FACTORYNAME = v
+    Return v
+End Function
+Function UserHelperFactory__clinit() As LongInt
+    If (UserHelperFactory__sinit <> 0) Then
+        Return 0
+    End If
+    UserHelperFactory__sinit = 1
+    Object__clinit()
+    UserHelperFactory__sv_CLASSNAME = jr_str(!"admin.taghelpers.UserHelper")
+    UserHelperFactory__sv_FACTORYNAME = jr_str(!"UserHelperFactory")
+    Return 0
+End Function
+Function UserHelperFactory__initFields(ByVal this_ As LongInt) As LongInt
+    Return 0
+End Function
+Function UserHelperFactory__init_0(ByVal this_ As LongInt) As LongInt
+    Object__init_0(this_)
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    UserHelperFactory__initFields(this_)
+    Return 0
+End Function
+Function UserHelperFactory__new_0() As LongInt
+    UserHelperFactory__clinit()
+    Dim this_ As LongInt = jnew(jcid_UserHelperFactory, jsize_UserHelperFactory)
+    UserHelperFactory__init_0(this_)
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    Return this_
+End Function
+Function UserHelperFactory__m_getInstance_2__pOO(ByVal this_ As LongInt, ByVal p_hashMap As LongInt, ByVal p_pageContext As LongInt) As LongInt
+    Dim l_hashMap As LongInt = p_hashMap
+    Dim l_pageContext As LongInt = p_pageContext
+    Return HelperFactory__s_getInstance_4__hSSOO(UserHelperFactory__uget_FACTORYNAME(this_), UserHelperFactory__uget_CLASSNAME(this_), l_hashMap, l_pageContext)
+    Return 0
+End Function
+

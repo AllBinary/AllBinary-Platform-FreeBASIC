@@ -1,0 +1,307 @@
+'
+' *
+' * AllBinary Open License Version 1
+' * Copyright (c) 2011 AllBinary
+' * 
+' * By agreeing to this license you and any business entity you represent are
+' * legally bound to the AllBinary Open License Version 1 legal agreement.
+' * 
+' * You may obtain the AllBinary Open License Version 1 legal agreement from
+' * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+' * 
+' * Created By: Travis Berthelot
+' *  
+' 
+' Generated Code Do Not Modify
+' jpackage org.allbinary.game.input
+' jclass DesktopDefaultGameInputMapping extends PersistentInputMapping
+Dim Shared DesktopDefaultGameInputMapping__sinit As LongInt = 0
+Function DesktopDefaultGameInputMapping__clinit() As LongInt
+    If (DesktopDefaultGameInputMapping__sinit <> 0) Then
+        Return 0
+    End If
+    DesktopDefaultGameInputMapping__sinit = 1
+    PersistentInputMapping__clinit()
+    Return 0
+End Function
+Function DesktopDefaultGameInputMapping__initFields(ByVal this_ As LongInt) As LongInt
+    Return 0
+End Function
+Function DesktopDefaultGameInputMapping__init_0(ByVal this_ As LongInt) As LongInt
+    PersistentInputMapping__init_1(this_, jgetf_DEFAULT_INPUT_MAPPING_RECORD_ID(GamePersistanceStrings__s_getInstance_0()))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    DesktopDefaultGameInputMapping__initFields(this_)
+    Dim l_pcKeyFactory As LongInt = PCKeyFactory__s_getInstance_0()
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    Dim l_inputToGameKeyMapping As LongInt = jm_getInputMapping_0(this_)
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    Dim l_gameKeyFactory As LongInt = GameKeyFactory__s_getInstance_0()
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    Dim l_touchMotionGestureFactory As LongInt = TouchMotionGestureFactory__s_getInstance_0()
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    Dim l_basicTouchInputFactory As LongInt = BasicTouchInputFactory__s_getInstance_0()
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_FIRE(l_gameKeyFactory), jgetf_ENTER(l_pcKeyFactory))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_NUM1(l_gameKeyFactory), jgetf_FOUR(l_pcKeyFactory))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_NUM1(l_gameKeyFactory), jgetf__P(l_pcKeyFactory))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_NUM1(l_gameKeyFactory), jgetf_p(l_pcKeyFactory))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_UP(l_gameKeyFactory), jgetf_DPAD_UP(l_pcKeyFactory))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_DOWN(l_gameKeyFactory), jgetf_DPAD_DOWN(l_pcKeyFactory))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_LEFT(l_gameKeyFactory), jgetf_DPAD_LEFT(l_pcKeyFactory))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_RIGHT(l_gameKeyFactory), jgetf_DPAD_RIGHT(l_pcKeyFactory))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_NUM7(l_gameKeyFactory), jgetf__Y(l_pcKeyFactory))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_NUM9(l_gameKeyFactory), jgetf__I(l_pcKeyFactory))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_UP(l_gameKeyFactory), jgetf__U(l_pcKeyFactory))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_LEFT(l_gameKeyFactory), jgetf__H(l_pcKeyFactory))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_RIGHT(l_gameKeyFactory), jgetf__J(l_pcKeyFactory))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_DOWN(l_gameKeyFactory), jgetf__N(l_pcKeyFactory))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_NUM5(l_gameKeyFactory), jgetf__M(l_pcKeyFactory))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_NUM7(l_gameKeyFactory), jgetf_y(l_pcKeyFactory))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_NUM9(l_gameKeyFactory), jgetf_i(l_pcKeyFactory))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_UP(l_gameKeyFactory), jgetf_u(l_pcKeyFactory))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_LEFT(l_gameKeyFactory), jgetf_h(l_pcKeyFactory))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_RIGHT(l_gameKeyFactory), jgetf_j(l_pcKeyFactory))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_DOWN(l_gameKeyFactory), jgetf_n(l_pcKeyFactory))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_NUM5(l_gameKeyFactory), jgetf_m(l_pcKeyFactory))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_NUM7(l_gameKeyFactory), jgetf__Q(l_pcKeyFactory))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_NUM9(l_gameKeyFactory), jgetf__E(l_pcKeyFactory))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_UP(l_gameKeyFactory), jgetf__W(l_pcKeyFactory))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_LEFT(l_gameKeyFactory), jgetf__A(l_pcKeyFactory))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_RIGHT(l_gameKeyFactory), jgetf__D(l_pcKeyFactory))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_DOWN(l_gameKeyFactory), jgetf__S(l_pcKeyFactory))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_NUM5(l_gameKeyFactory), jgetf__X(l_pcKeyFactory))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_NUM7(l_gameKeyFactory), jgetf_q(l_pcKeyFactory))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_NUM9(l_gameKeyFactory), jgetf_e(l_pcKeyFactory))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_UP(l_gameKeyFactory), jgetf_w(l_pcKeyFactory))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_LEFT(l_gameKeyFactory), jgetf_a(l_pcKeyFactory))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_RIGHT(l_gameKeyFactory), jgetf_d(l_pcKeyFactory))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_DOWN(l_gameKeyFactory), jgetf_s(l_pcKeyFactory))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_NUM5(l_gameKeyFactory), jgetf_x(l_pcKeyFactory))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_UP(l_gameKeyFactory), jgetf_UP(l_touchMotionGestureFactory))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_DOWN(l_gameKeyFactory), jgetf_DOWN(l_touchMotionGestureFactory))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_LEFT(l_gameKeyFactory), jgetf_LEFT(l_touchMotionGestureFactory))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_RIGHT(l_gameKeyFactory), jgetf_RIGHT(l_touchMotionGestureFactory))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_UP(l_gameKeyFactory), jgetf_UP(l_basicTouchInputFactory))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_LEFT(l_gameKeyFactory), jgetf_LEFT(l_basicTouchInputFactory))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_RIGHT(l_gameKeyFactory), jgetf_RIGHT(l_basicTouchInputFactory))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_DOWN(l_gameKeyFactory), jgetf_DOWN(l_basicTouchInputFactory))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_NUM0(l_gameKeyFactory), jgetf_SPECIAL_BUTTON_FIVE(l_basicTouchInputFactory))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_NUM7(l_gameKeyFactory), jgetf_SPECIAL_BUTTON_FOUR(l_basicTouchInputFactory))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_NUM9(l_gameKeyFactory), jgetf_SPECIAL_BUTTON_THREE(l_basicTouchInputFactory))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_NUM1(l_gameKeyFactory), jgetf_SPECIAL_BUTTON_TWO(l_basicTouchInputFactory))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_NUM3(l_gameKeyFactory), jgetf_SPECIAL_BUTTON_ONE(l_basicTouchInputFactory))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_NUM2(l_gameKeyFactory), jgetf_SPECIAL_BUTTON_SIX(l_basicTouchInputFactory))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_NUM3(l_gameKeyFactory), jgetf_THREE(l_pcKeyFactory))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_NUM0(l_gameKeyFactory), jgetf_ZERO(l_pcKeyFactory))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_NUM0(l_gameKeyFactory), jgetf_ONE(l_pcKeyFactory))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_NUM0(l_gameKeyFactory), jgetf_SPACE(l_pcKeyFactory))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_POUND(l_gameKeyFactory), jgetf_DEL(l_pcKeyFactory))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_POUND(l_gameKeyFactory), jgetf_TWO(l_pcKeyFactory))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_STAR(l_gameKeyFactory), jgetf_ESCAPE(l_pcKeyFactory))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_STAR(l_gameKeyFactory), jgetf_STAR(l_pcKeyFactory))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_LEVEL_DOWN(l_gameKeyFactory), jgetf_COMMA(l_pcKeyFactory))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_LEVEL_UP(l_gameKeyFactory), jgetf_PERIOD(l_pcKeyFactory))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    Return 0
+End Function
+Function DesktopDefaultGameInputMapping__new_0() As LongInt
+    DesktopDefaultGameInputMapping__clinit()
+    Dim this_ As LongInt = jnew(jcid_DesktopDefaultGameInputMapping, jsize_DesktopDefaultGameInputMapping)
+    DesktopDefaultGameInputMapping__init_0(this_)
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    Return this_
+End Function
+

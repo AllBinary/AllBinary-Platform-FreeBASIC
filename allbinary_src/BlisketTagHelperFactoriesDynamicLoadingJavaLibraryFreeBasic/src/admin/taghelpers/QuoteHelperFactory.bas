@@ -1,0 +1,75 @@
+'
+' *
+' * AllBinary Open License Version 1
+' * Copyright (c) 2011 AllBinary
+' * 
+' * By agreeing to this license you and any business entity you represent are
+' * legally bound to the AllBinary Open License Version 1 legal agreement.
+' * 
+' * You may obtain the AllBinary Open License Version 1 legal agreement from
+' * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+' * 
+' * Created By: Travis Berthelot
+' *  
+' 
+' Generated Code Do Not Modify
+' jpackage admin.taghelpers
+' jclass QuoteHelperFactory extends Object implements TagHelperFactoryInterface
+Dim Shared QuoteHelperFactory__sinit As LongInt = 0
+Dim Shared QuoteHelperFactory__sv_CLASSNAME As LongInt = 0
+Function QuoteHelperFactory__sget_CLASSNAME() As LongInt
+    QuoteHelperFactory__clinit()
+    Return QuoteHelperFactory__sv_CLASSNAME
+End Function
+Function QuoteHelperFactory__sset_CLASSNAME(ByVal v As LongInt) As LongInt
+    QuoteHelperFactory__clinit()
+    QuoteHelperFactory__sv_CLASSNAME = v
+    Return v
+End Function
+Dim Shared QuoteHelperFactory__sv_FACTORYNAME As LongInt = 0
+Function QuoteHelperFactory__sget_FACTORYNAME() As LongInt
+    QuoteHelperFactory__clinit()
+    Return QuoteHelperFactory__sv_FACTORYNAME
+End Function
+Function QuoteHelperFactory__sset_FACTORYNAME(ByVal v As LongInt) As LongInt
+    QuoteHelperFactory__clinit()
+    QuoteHelperFactory__sv_FACTORYNAME = v
+    Return v
+End Function
+Function QuoteHelperFactory__clinit() As LongInt
+    If (QuoteHelperFactory__sinit <> 0) Then
+        Return 0
+    End If
+    QuoteHelperFactory__sinit = 1
+    Object__clinit()
+    QuoteHelperFactory__sv_CLASSNAME = jr_str(!"admin.taghelpers.QuoteHelper")
+    QuoteHelperFactory__sv_FACTORYNAME = jr_str(!"QuoteHelperFactory")
+    Return 0
+End Function
+Function QuoteHelperFactory__initFields(ByVal this_ As LongInt) As LongInt
+    Return 0
+End Function
+Function QuoteHelperFactory__init_0(ByVal this_ As LongInt) As LongInt
+    Object__init_0(this_)
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    QuoteHelperFactory__initFields(this_)
+    Return 0
+End Function
+Function QuoteHelperFactory__new_0() As LongInt
+    QuoteHelperFactory__clinit()
+    Dim this_ As LongInt = jnew(jcid_QuoteHelperFactory, jsize_QuoteHelperFactory)
+    QuoteHelperFactory__init_0(this_)
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    Return this_
+End Function
+Function QuoteHelperFactory__m_getInstance_2__pOO(ByVal this_ As LongInt, ByVal p_hashMap As LongInt, ByVal p_pageContext As LongInt) As LongInt
+    Dim l_hashMap As LongInt = p_hashMap
+    Dim l_pageContext As LongInt = p_pageContext
+    Return HelperFactory__s_getInstance_4__hSSOO(QuoteHelperFactory__uget_FACTORYNAME(this_), QuoteHelperFactory__uget_CLASSNAME(this_), l_hashMap, l_pageContext)
+    Return 0
+End Function
+

@@ -1,0 +1,79 @@
+'
+' *
+' * AllBinary Open License Version 1
+' * Copyright (c) 2011 AllBinary
+' * 
+' * By agreeing to this license you and any business entity you represent are
+' * legally bound to the AllBinary Open License Version 1 legal agreement.
+' * 
+' * You may obtain the AllBinary Open License Version 1 legal agreement from
+' * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+' * 
+' * Created By: Travis Berthelot
+' *  
+' 
+' Generated Code Do Not Modify
+' jpackage org.allbinary.logic.io.file.visitor
+' jclass IncludeFileExtensionsBooleanFileVisitor extends BooleanFileVisitor
+Dim Shared IncludeFileExtensionsBooleanFileVisitor__sinit As LongInt = 0
+Function IncludeFileExtensionsBooleanFileVisitor__clinit() As LongInt
+    If (IncludeFileExtensionsBooleanFileVisitor__sinit <> 0) Then
+        Return 0
+    End If
+    IncludeFileExtensionsBooleanFileVisitor__sinit = 1
+    BooleanFileVisitor__clinit()
+    Return 0
+End Function
+Function IncludeFileExtensionsBooleanFileVisitor__initFields(ByVal this_ As LongInt) As LongInt
+    Return 0
+End Function
+Function IncludeFileExtensionsBooleanFileVisitor__init_1(ByVal this_ As LongInt, ByVal p_filterStringBasicArrayList As LongInt) As LongInt
+    Dim l_filterStringBasicArrayList As LongInt = p_filterStringBasicArrayList
+    BooleanFileVisitor__init_1(this_, l_filterStringBasicArrayList)
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    IncludeFileExtensionsBooleanFileVisitor__initFields(this_)
+    Return 0
+End Function
+Function IncludeFileExtensionsBooleanFileVisitor__new_1(ByVal p_filterStringBasicArrayList As LongInt) As LongInt
+    IncludeFileExtensionsBooleanFileVisitor__clinit()
+    Dim this_ As LongInt = jnew(jcid_IncludeFileExtensionsBooleanFileVisitor, jsize_IncludeFileExtensionsBooleanFileVisitor)
+    IncludeFileExtensionsBooleanFileVisitor__init_1(this_, p_filterStringBasicArrayList)
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    Return this_
+End Function
+Function IncludeFileExtensionsBooleanFileVisitor__m_visit_1__pO(ByVal this_ As LongInt, ByVal p_file As LongInt) As LongInt
+    Dim l_file As LongInt = p_file
+    If jt(jb((jm_size_0(jm_getFilterStringBasicArrayList_0(this_)) = 0))) Then
+        Return 0
+    End If
+    Return BooleanFileVisitor__m_visit_1__hO(this_, l_file)
+    Return 0
+End Function
+Function IncludeFileExtensionsBooleanFileVisitor__m_visit_2__pOS(ByVal this_ As LongInt, ByVal p_file As LongInt, ByVal p_fileNameString As LongInt) As LongInt
+    Dim l_file As LongInt = p_file
+    Dim l_fileNameString As LongInt = p_fileNameString
+    Dim l_fileNameAndExtension As LongInt = jm_getPath_0(l_file)
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    If jt(jb((jm_length_0(l_fileNameAndExtension) > jm_length_0(l_fileNameString)))) Then
+        Dim l_startIndex As LongInt = ji((jm_length_0(l_fileNameAndExtension) - jm_length_0(l_fileNameString)))
+        If (jexc <> 0) Then
+            Return 0
+        End If
+        Dim l_fileName As LongInt = jm_substring_1__hI(l_fileNameAndExtension, l_startIndex)
+        If (jexc <> 0) Then
+            Return 0
+        End If
+        If jt(jb((jm_compareTo_1__hS(l_fileName, l_fileNameString) = 0))) Then
+            Return 1
+        End If
+    End If
+    Return 0
+    Return 0
+End Function
+

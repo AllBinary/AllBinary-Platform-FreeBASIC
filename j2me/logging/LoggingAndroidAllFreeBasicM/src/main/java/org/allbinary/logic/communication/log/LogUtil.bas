@@ -1,0 +1,160 @@
+'
+' *
+' * AllBinary Open License Version 1
+' * Copyright (c) 2011 AllBinary
+' * 
+' * By agreeing to this license you and any business entity you represent are
+' * legally bound to the AllBinary Open License Version 1 legal agreement.
+' * 
+' * You may obtain the AllBinary Open License Version 1 legal agreement from
+' * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+' * 
+' * Created By: Travis Berthelot
+' *   
+' 
+' Generated Code Do Not Modify
+' jpackage org.allbinary.logic.communication.log
+' jclass LogUtil extends Object
+' jfield LogUtil commonSeps logFormatUtil LABEL
+Dim Shared LogUtil__sinit As LongInt = 0
+Dim Shared LogUtil__sv_instance As LongInt = 0
+Function LogUtil__sget_instance() As LongInt
+    LogUtil__clinit()
+    Return LogUtil__sv_instance
+End Function
+Function LogUtil__sset_instance(ByVal v As LongInt) As LongInt
+    LogUtil__clinit()
+    LogUtil__sv_instance = v
+    Return v
+End Function
+Function LogUtil__clinit() As LongInt
+    If (LogUtil__sinit <> 0) Then
+        Return 0
+    End If
+    LogUtil__sinit = 1
+    Object__clinit()
+    LogUtil__sv_instance = LogUtil__new_0()
+    Return 0
+End Function
+Function LogUtil__initFields(ByVal this_ As LongInt) As LongInt
+    LogUtil__uset_commonSeps(this_, CommonSeps__s_getInstance_0())
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    LogUtil__uset_logFormatUtil(this_, LogFormatUtil__s_getInstance_0())
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    LogUtil__uset_LABEL(this_, jr_str(!"org.allbinary"))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    Return 0
+End Function
+Function LogUtil__s_getInstance_0() As LongInt
+    LogUtil__clinit()
+    Return LogUtil__sget_instance()
+    Return 0
+End Function
+Function LogUtil__init_0(ByVal this_ As LongInt) As LongInt
+    Object__init_0(this_)
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    LogUtil__initFields(this_)
+    Return 0
+End Function
+Function LogUtil__new_0() As LongInt
+    LogUtil__clinit()
+    Dim this_ As LongInt = jnew(jcid_LogUtil, jsize_LogUtil)
+    LogUtil__init_0(this_)
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    Return this_
+End Function
+Function LogUtil__m_putL_1__pO(ByVal this_ As LongInt, ByVal p_log As LongInt) As LongInt
+    Dim l_log As LongInt = p_log
+    Dim l_specialMessage As LongInt = jm_getSpecialMessage_0(l_log)
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    Dim l_anyType As LongInt = jm_getObject_0(l_log)
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    Dim l_functionName As LongInt = jm_getFunctionName_0(l_log)
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    Dim l_exception As LongInt = jm_getThrowable_0(l_log)
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    jm_put_4__hSOSO(this_, l_specialMessage, l_anyType, l_functionName, l_exception)
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    Return 0
+End Function
+Function LogUtil__m_putF_3__pSOS(ByVal this_ As LongInt, ByVal p_specialMessage As LongInt, ByVal p_anyType As LongInt, ByVal p_functionName As LongInt) As LongInt
+    Dim l_specialMessage As LongInt = p_specialMessage
+    Dim l_anyType As LongInt = p_anyType
+    Dim l_functionName As LongInt = p_functionName
+    jm_put_4__hSOSU(this_, l_specialMessage, l_anyType, l_functionName, jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    Return 0
+End Function
+Function LogUtil__m_putFS_3__pSSS(ByVal this_ As LongInt, ByVal p_specialMessage As LongInt, ByVal p_string As LongInt, ByVal p_functionName As LongInt) As LongInt
+    Dim l_specialMessage As LongInt = p_specialMessage
+    Dim l_string As LongInt = p_string
+    Dim l_functionName As LongInt = p_functionName
+    jm_putS_4__hSSSU(this_, l_specialMessage, l_string, l_functionName, jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    Return 0
+End Function
+Function LogUtil__m_put_4__pSOSO(ByVal this_ As LongInt, ByVal p_specialMessage As LongInt, ByVal p_anyType As LongInt, ByVal p_functionName As LongInt, ByVal p_exception As LongInt) As LongInt
+    Dim l_specialMessage As LongInt = p_specialMessage
+    Dim l_anyType As LongInt = p_anyType
+    Dim l_functionName As LongInt = p_functionName
+    Dim l_exception As LongInt = p_exception
+    Dim l_className As LongInt = LogUtil__uget_LABEL(this_)
+    l_className = jr_newString1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_classNameOf(l_anyType)), jgetf_COLON(LogUtil__uget_commonSeps(this_))), Integer__s_toHexString_1__hI(jm_hashCode_1__hO(TsUtil__s_getInstance_0(), l_anyType)))))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    Dim l_message As LongInt = jm_get_4__hSSSO(LogUtil__uget_logFormatUtil(this_), l_className, l_functionName, l_specialMessage, l_exception)
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    jm_i_2__hSS(jgetf_Log(android__sget_util()), LogUtil__uget_LABEL(this_), l_message)
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    Return 0
+End Function
+Function LogUtil__m_putS_4__pSSSO(ByVal this_ As LongInt, ByVal p_specialMessage As LongInt, ByVal p_string As LongInt, ByVal p_functionName As LongInt, ByVal p_exception As LongInt) As LongInt
+    Dim l_specialMessage As LongInt = p_specialMessage
+    Dim l_string As LongInt = p_string
+    Dim l_functionName As LongInt = p_functionName
+    Dim l_exception As LongInt = p_exception
+    Dim l_className As LongInt = LogUtil__uget_LABEL(this_)
+    l_className = jr_newString1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_string), jgetf_COLON(LogUtil__uget_commonSeps(this_))), Integer__s_toHexString_1__hI(jm_hashCode_1__hS(TsUtil__s_getInstance_0(), l_string)))))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    Dim l_message As LongInt = jm_get_4__hSSSO(LogUtil__uget_logFormatUtil(this_), l_className, l_functionName, l_specialMessage, l_exception)
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    jm_i_2__hSS(jgetf_Log(android__sget_util()), LogUtil__uget_LABEL(this_), l_message)
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    Return 0
+End Function
+

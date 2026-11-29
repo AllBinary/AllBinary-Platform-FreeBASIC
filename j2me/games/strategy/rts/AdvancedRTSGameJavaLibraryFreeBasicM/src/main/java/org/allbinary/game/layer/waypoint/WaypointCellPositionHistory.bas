@@ -1,0 +1,204 @@
+'
+' * 
+' * AllBinary Open License Version 1 
+' * Copyright (c) 2006 AllBinary 
+' *  
+' * By agreeing to this license you and any business entity you represent are 
+' * legally bound to the AllBinary Open License Version 1 legal agreement. 
+' *  
+' * You may obtain the AllBinary Open License Version 1 legal agreement from 
+' * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+' *  
+' * Created By: Travis Berthelot 
+' *   
+' 
+' Generated Code Do Not Modify
+' jpackage org.allbinary.game.layer.waypoint
+' jclass WaypointCellPositionHistory extends Object
+' jfield WaypointCellPositionHistory positionList layerList
+Dim Shared WaypointCellPositionHistory__sinit As LongInt = 0
+Dim Shared WaypointCellPositionHistory__sv_SINGLETON As LongInt = 0
+Function WaypointCellPositionHistory__sget_SINGLETON() As LongInt
+    WaypointCellPositionHistory__clinit()
+    Return WaypointCellPositionHistory__sv_SINGLETON
+End Function
+Function WaypointCellPositionHistory__sset_SINGLETON(ByVal v As LongInt) As LongInt
+    WaypointCellPositionHistory__clinit()
+    WaypointCellPositionHistory__sv_SINGLETON = v
+    Return v
+End Function
+Function WaypointCellPositionHistory__clinit() As LongInt
+    If (WaypointCellPositionHistory__sinit <> 0) Then
+        Return 0
+    End If
+    WaypointCellPositionHistory__sinit = 1
+    Object__clinit()
+    WaypointCellPositionHistory__sv_SINGLETON = WaypointCellPositionHistory__new_0()
+    Return 0
+End Function
+Function WaypointCellPositionHistory__initFields(ByVal this_ As LongInt) As LongInt
+    WaypointCellPositionHistory__uset_positionList(this_, BasicArrayListD__new_0())
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    WaypointCellPositionHistory__uset_layerList(this_, BasicArrayListD__new_0())
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    Return 0
+End Function
+Function WaypointCellPositionHistory__init_0(ByVal this_ As LongInt) As LongInt
+    Object__init_0(this_)
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    Return WaypointCellPositionHistory__initFields(this_)
+End Function
+Function WaypointCellPositionHistory__new_0() As LongInt
+    WaypointCellPositionHistory__clinit()
+    Dim this_ As LongInt = jnew(jcid_WaypointCellPositionHistory, jsize_WaypointCellPositionHistory)
+    WaypointCellPositionHistory__init_0(this_)
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    Return this_
+End Function
+Function WaypointCellPositionHistory__s_getInstance_0() As LongInt
+    WaypointCellPositionHistory__clinit()
+    Return WaypointCellPositionHistory__sget_SINGLETON()
+    Return 0
+End Function
+Function WaypointCellPositionHistory__m_add_2__pOO(ByVal this_ As LongInt, ByVal p_cellPosition As LongInt, ByVal p_layerInterface As LongInt) As LongInt
+    Dim l_cellPosition As LongInt = p_cellPosition
+    Dim l_layerInterface As LongInt = p_layerInterface
+    jm_add_1__hO(WaypointCellPositionHistory__uget_positionList(this_), l_cellPosition)
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    jm_add_1__hO(WaypointCellPositionHistory__uget_layerList(this_), l_layerInterface)
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    Return 0
+End Function
+Function WaypointCellPositionHistory__m_addList_2__pOO(ByVal this_ As LongInt, ByVal p_list As LongInt, ByVal p_layerInterface As LongInt) As LongInt
+    Dim l_list As LongInt = p_list
+    Dim l_layerInterface As LongInt = p_layerInterface
+    Scope
+        Dim l_index As LongInt = ji((jm_size_0(l_list) - 1))
+        Dim jfirst_N68961 As Boolean = True
+        Do
+            If (Not jfirst_N68961) Then
+                l_index = ji((l_index - 1))
+            End If
+            jfirst_N68961 = False
+            If (Not jt(jb((l_index >= 0)))) Then
+                Exit Do
+            End If
+            jm_add_2__hOO(this_, jm_get_1__hI(l_list, l_index), l_layerInterface)
+            If (jexc <> 0) Then
+                Exit Do
+            End If
+        Loop
+    End Scope
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    Return 0
+End Function
+Function WaypointCellPositionHistory__m_remove_1__pO(ByVal this_ As LongInt, ByVal p_cellPosition As LongInt) As LongInt
+    Dim l_cellPosition As LongInt = p_cellPosition
+    Dim l_index As LongInt = jm_indexOf_1__hO(WaypointCellPositionHistory__uget_positionList(this_), l_cellPosition)
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    If jt(jb((l_index >= 0))) Then
+        jm_removeAt_1__hI(WaypointCellPositionHistory__uget_positionList(this_), l_index)
+        If (jexc <> 0) Then
+            Return 0
+        End If
+        jm_removeAt_1__hI(WaypointCellPositionHistory__uget_layerList(this_), l_index)
+        If (jexc <> 0) Then
+            Return 0
+        End If
+    End If
+    Return 0
+End Function
+Function WaypointCellPositionHistory__m_removeLayer_1__pO(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt) As LongInt
+    Dim l_layerInterface As LongInt = p_layerInterface
+    Dim l_index As LongInt = 0
+    Do While jt(jb((l_index <> ((-1)))))
+        l_index = jm_indexOf_1__hO(WaypointCellPositionHistory__uget_layerList(this_), l_layerInterface)
+        If (jexc <> 0) Then
+            Exit Do
+        End If
+        If jt(jb((l_index >= 0))) Then
+            jm_removeAt_1__hI(WaypointCellPositionHistory__uget_positionList(this_), l_index)
+            If (jexc <> 0) Then
+                Exit Do
+            End If
+            jm_removeAt_1__hI(WaypointCellPositionHistory__uget_layerList(this_), l_index)
+            If (jexc <> 0) Then
+                Exit Do
+            End If
+        End If
+    Loop
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    Return 0
+End Function
+Function WaypointCellPositionHistory__m_clear_0(ByVal this_ As LongInt) As LongInt
+    jm_clear_0(WaypointCellPositionHistory__uget_positionList(this_))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    jm_clear_0(WaypointCellPositionHistory__uget_layerList(this_))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    Return 0
+End Function
+Function WaypointCellPositionHistory__m_isCellPositionWithDrop_1__pO(ByVal this_ As LongInt, ByVal p_cellPosition As LongInt) As LongInt
+    Dim l_cellPosition As LongInt = p_cellPosition
+    Return jm_contains_1__hO(WaypointCellPositionHistory__uget_positionList(this_), l_cellPosition)
+    Return 0
+End Function
+Function WaypointCellPositionHistory__m_anyCellPositionWithDrop_1__pO(ByVal this_ As LongInt, ByVal p_list As LongInt) As LongInt
+    Dim l_list As LongInt = p_list
+    Scope
+        Dim l_index As LongInt = ji((jm_size_0(l_list) - 1))
+        Dim jfirst_N69772 As Boolean = True
+        Do
+            If (Not jfirst_N69772) Then
+                l_index = ji((l_index - 1))
+            End If
+            jfirst_N69772 = False
+            If (Not jt(jb((l_index >= 0)))) Then
+                Exit Do
+            End If
+            If jt(jm_isCellPositionWithDrop_1__hO(this_, jm_get_1__hI(l_list, l_index))) Then
+                Return 1
+            End If
+        Loop
+    End Scope
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    Return 0
+    Return 0
+End Function
+Function WaypointCellPositionHistory__m_getLayerInterface_1__pO(ByVal this_ As LongInt, ByVal p_cellPosition As LongInt) As LongInt
+    Dim l_cellPosition As LongInt = p_cellPosition
+    Dim l_index As LongInt = jm_indexOf_1__hO(WaypointCellPositionHistory__uget_positionList(this_), l_cellPosition)
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    If jt(jb((l_index >= 0))) Then
+        Return jm_get_1__hI(WaypointCellPositionHistory__uget_layerList(this_), l_index)
+    Else
+        Return AllBinaryLayer__sget_NULL_ALLBINARY_LAYER()
+    End If
+    Return 0
+End Function
+

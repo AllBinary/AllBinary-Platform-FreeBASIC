@@ -1,0 +1,87 @@
+'
+' *
+' * AllBinary Open License Version 1
+' * Copyright (c) 2011 AllBinary
+' * 
+' * By agreeing to this license you and any business entity you represent are
+' * legally bound to the AllBinary Open License Version 1 legal agreement.
+' * 
+' * You may obtain the AllBinary Open License Version 1 legal agreement from
+' * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+' * 
+' * Created By: Travis Berthelot
+' *  
+' 
+' Generated Code Do Not Modify
+' jpackage org.allbinary.game.input
+' jclass J2MEGameInputMapping extends PersistentInputMapping
+Dim Shared J2MEGameInputMapping__sinit As LongInt = 0
+Function J2MEGameInputMapping__clinit() As LongInt
+    If (J2MEGameInputMapping__sinit <> 0) Then
+        Return 0
+    End If
+    J2MEGameInputMapping__sinit = 1
+    PersistentInputMapping__clinit()
+    Return 0
+End Function
+Function J2MEGameInputMapping__initFields(ByVal this_ As LongInt) As LongInt
+    Return 0
+End Function
+Function J2MEGameInputMapping__init_0(ByVal this_ As LongInt) As LongInt
+    PersistentInputMapping__init_1(this_, jgetf_SAVED_INPUT_CONFIGURATION_RECORD_ID(GamePersistanceStrings__s_getInstance_0()))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    J2MEGameInputMapping__initFields(this_)
+    Return 0
+End Function
+Function J2MEGameInputMapping__new_0() As LongInt
+    J2MEGameInputMapping__clinit()
+    Dim this_ As LongInt = jnew(jcid_J2MEGameInputMapping, jsize_J2MEGameInputMapping)
+    J2MEGameInputMapping__init_0(this_)
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    Return this_
+End Function
+Function J2MEGameInputMapping__m_init_1__pO(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt) As LongInt
+    Dim l_abeClientInformation As LongInt = p_abeClientInformation
+    jm_putF_3__hSOS(J2MEGameInputMapping__uget_logUtil(this_), jgetf_START(J2MEGameInputMapping__uget_commonStrings(this_)), this_, jgetf_INIT(J2MEGameInputMapping__uget_commonStrings(this_)))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    jm_init_0(J2MEKeyFactory__s_getInstance_0())
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    PersistentInputMapping__m_init_1__hO(this_, l_abeClientInformation)
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    If jt(jb((jt(jb((jm_getTotalMapped_0(this_) = 0))) OrElse jt(jm_isDefaultNew_0(this_))))) Then
+        jm_addMapping_1__hU(jm_getInputMapping_0(this_), jm_getDefault_0(this_))
+        If (jexc <> 0) Then
+            Return 0
+        End If
+        jm_save_1__hO(this_, l_abeClientInformation)
+        If (jexc <> 0) Then
+            Return 0
+        End If
+    End If
+    Return 0
+End Function
+Function J2MEGameInputMapping__m_isDelete_1__pO(ByVal this_ As LongInt, ByVal p_input As LongInt) As LongInt
+    Dim l_input As LongInt = p_input
+    If jt(jb((l_input = jgetf_GAME_D(GameKeyFactory__s_getInstance_0())))) Then
+        Return 1
+    Else
+        Return 0
+    End If
+    Return 0
+End Function
+Function J2MEGameInputMapping__m_isSystemInput_1__pO(ByVal this_ As LongInt, ByVal p_input As LongInt) As LongInt
+    Dim l_input As LongInt = p_input
+    Return 0
+    Return 0
+End Function
+

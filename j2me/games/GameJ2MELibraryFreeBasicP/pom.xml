@@ -1,0 +1,192 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.allbinary</groupId>
+  <artifactId>GameJ2MELibraryPOMFreeBasic</artifactId>
+  <packaging>pom</packaging>
+  <!-- AllBinary Platform Version Start -->
+  <version>1.0.0-SNAPSHOT</version>
+  <!-- AllBinary Platform Version End -->
+
+  <name>GameJ2MELibraryPOMFreeBasic</name>
+  <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+
+
+    <modules>
+
+        <!--
+        NoGyroSensorLibrary
+
+        -->
+        <!--<module>../../android/AndroidUtilJavaLibraryFreeBasicM</module>-->
+
+        <module>../../../allbinary_src/security/SimpleCryptLibraryFreeBasicM</module>
+        <!--
+        <module>../../../../working_thirdpartyfreebasic/security/BouncyCastleDESJavaLibraryFreeBasicM</module>
+        <module>../../../../working_thirdpartyfreebasic/communication/XmlRpc/XmlRpcJavaLibraryFreeBasicM</module>
+        -->
+        <module>../../../allbinary_src/TokenizerJavaLibraryFreeBasicM</module>
+        <module>../../../allbinary_src/security/BasicSecurityJavaLibraryFreeBasicM</module>
+        <!--<module>../../../replace_these_stub_projects/security/YourCryptFileJavaLibraryFreeBasicM</module>-->
+        <module>../../../replace_these_stub_projects/security/YourSecurityJavaLibraryFreeBasicM</module>
+        <module>../../../replace_these_stub_projects/communication/YourXmlRpcJavaLibraryFreeBasicM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MEOnlyJavaLibraryFreeBasicM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MECompatibilityJavaLibraryFreeBasicM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MEJsInteropCompatibilityJavaLibraryFreeBasicM</module>
+
+        <module>../../DebugJavaLibraryFreeBasicM</module>             
+        <module>../../ResourceLibraryFreeBasicM</module>
+        <module>../../ResourceJ2MEJavaLibraryFreeBasicM</module>
+        <!--<module>../../AndroidResourceLibraryFreeBasicM</module>-->
+        <!--<module>../../../allbinary_src/hardware/AndroidSystemJavaLibraryFreeBasicM</module>-->
+
+        <module>../../../game/behavior/ArtificialIntelligenceLibraryFreeBasicM</module>
+
+        <module>../../media/graphics/PlatformNullImageJavaLibraryFreeBasicM</module>
+        <module>../../media/graphics/ImageCacheBaseJ2MEJavaLibraryFreeBasicM</module>
+        <module>../../media/graphics/ImageCacheJ2MEJavaLibraryFreeBasicM</module>
+        <module>../../../graphics/opengl/OpenGLJ2MENoneJavaLibraryFreeBasicM</module>
+        <module>../../../graphics/opengl/OpenGLNoneJavaLibraryFreeBasicM</module>
+        <module>../../../graphics/opengl/OpenGLNoneOtherJavaLibraryFreeBasicM</module>
+        <module>../../../graphics/opengl/OpenGLNoneOther2JavaLibraryFreeBasicM</module>
+        <module>../../../graphics/opengl/OpenGLESBaseJ2MEJavaLibraryFreeBasicM</module>
+
+        <module>../../media/graphics/animation/AnimationLibraryFreeBasicM</module>
+        <module>../../media/graphics/animation/RotationAnimationJavaLibraryFreeBasicM</module>
+
+        <module>../../games/GameInputLibraryFreeBasicM</module>
+
+        <module>../../games/GameScoresBaseJavaLibraryFreeBasicM</module>
+        <module>../../games/GameScoresBaseJ2MELibraryFreeBasicM</module>
+
+        <module>../../statistics/ApplicationStatisticsHTMLLibraryFreeBasicM</module>
+        <!--
+        <module>../../games/GameConfigurationHTMLJavaLibraryFreeBasicM</module>
+        -->
+        <module>../../games/GameConfigurationJ2MEJavaLibraryFreeBasicM</module>   
+        <module>../../games/GameConfigurationJavaLibraryFreeBasicM</module>
+
+        <module>../../games/GameIntermissionLibraryFreeBasicM</module>
+
+        <module>../../GroupLibraryFreeBasicM</module>
+
+        <module>../../input/NoSensorJavaLibraryFreeBasicM</module>
+
+        <module>../../input/AllBinarySensorJavaLibraryFreeBasicM</module>
+
+        <module>../../input/platform/me/GameInputMEJavaLibraryFreeBasicM</module>
+        <module>../../input/platform/me/GameInputMEKeyOnlyJavaLibraryFreeBasicM</module>
+        <module>../../input/platform/me/GameInputMEMotionJavaLibraryFreeBasicM</module>
+        <module>../../input/platform/pc/GameInputPCBaseJavaLibraryFreeBasicM</module>
+        <module>../../input/platform/pc/GameInputPCJavaLibraryFreeBasicM</module>
+        <module>../../input/platform/pc/GameInputPCKeyOnlyJavaLibraryFreeBasicM</module>
+        <module>../../input/platform/pc/GameInputPCMotionJavaLibraryFreeBasicM</module>
+        <module>../../input/platform/pc/GameInputSwtJavaLibraryFreeBasicM</module>
+
+        <module>../../input/AllBinaryGyroSensorJavaLibraryFreeBasicM</module>
+        <module>../../input/MotionGestureJavaLibraryFreeBasicM</module>
+        
+        <module>../../input/MotionGestureBaseJavaLibraryFreeBasicM</module>
+
+        <module>../../games/GameInputPersistanceLibraryFreeBasicM</module>
+        <module>../../games/GameInputNoPersistanceLibraryFreeBasicM</module>
+        
+        <module>../../lib/VectorThreeDimensionalLibraryFreeBasicM</module>
+        <module>../../input/AllBinaryAccelerometerSensorJavaLibraryFreeBasicM</module>
+        <module>../../input/NoGyroSensorJavaLibraryFreeBasicM</module>
+        <module>../../input/JSEGyroSensorJavaLibraryFreeBasicM</module>
+        <!--
+        <module>../../input/android/</module>
+        <module>../../input/platform/android/GameInputAndroidBaseJavaLibraryFreeBasicM</module>
+        -->
+
+        <module>../../media/sound/BasicPlayerJavaLibraryFreeBasicM</module>
+        <module>../../media/sound/BasicPlayerMIDP2JavaLibraryFreeBasicM</module>
+        <module>../../media/sound/NoPlayerJavaLibraryFreeBasicM</module>
+        <module>../../media/sound/SoundJ2MELibraryFreeBasicM</module>
+
+        <module>../../media/motion/AllBinaryVibrationJavaLibraryFreeBasicM</module>
+        <module>../../media/motion/NoVibrateJavaLibraryFreeBasicM</module>
+        <!--<module>../../media/motion/VibrateAndroidJavaLibraryFreeBasicM</module>-->
+
+        <module>../../media/graphics/NullCustomUIJavaLibraryFreeBasicM</module>
+        <module>../../media/graphics/NullCustomUIBaseJavaLibraryFreeBasicM</module>
+
+        <module>../../media/graphics/FormValidationJavaLibraryFreeBasicM</module>
+        
+        <module>../../media/graphics/FormJavaLibraryFreeBasicM</module>
+        <module>../../media/graphics/FormBaseJavaLibraryFreeBasicM</module>
+        <!--
+        <module>../../media/graphics/FormJMEJavaLibraryFreeBasicM</module>
+        -->
+        <module>../../../j2me/media/graphics/FormJMEJavaLibraryFreeBasicM</module>
+
+        <module>../../media/graphics/animation/AnimationResourceJavaLibraryFreeBasicM</module>
+        <module>../../media/graphics/animation/TransitionAnimationJavaLibraryFreeBasicM</module>
+        <module>../../media/graphics/animation/NoTransitionAnimationJavaLibraryFreeBasicM</module>
+        <!--
+        AndroidTransitionAnimationJavaLibraryM
+        -->
+        <module>../../media/graphics/animation/GameAnimationJavaLibraryFreeBasicM</module>
+        <module>../../games/GameResourceJavaLibraryFreeBasicM</module>
+        <module>../../games/GameSoundsJavaLibraryFreeBasicM</module>
+
+        <module>../../input/TouchInputLibraryFreeBasicP</module>
+
+        <module>../../media/MediaDataFreeBasicM</module>
+        <module>../../media/sound/NotDeviceSpecificNoMediaMIDP1LibraryFreeBasicM</module>
+
+        <module>../../../allbinary_src/content/ContentNoneJavaLibraryFreeBasicM</module>
+        <!--<module>../../../allbinary_src/content/ContentAndroidJavaLibraryFreeBasicM</module>-->
+
+        <module>../../games/GameConfigurationFormJavaLibraryFreeBasicM</module>
+
+        <module>../../FullScreenNoneJavaLibraryFreeBasicM</module>
+        <!--
+        <module>../../FullScreenJavaLibraryFreeBasicM</module>
+        -->
+
+        <module>../../../physics/VelocityLibraryFreeBasicM</module>
+
+        <module>../../games/weapon/SoundsBasicWeaponsJavaLibraryFreeBasicM</module>
+
+        <module>../../lib/TrigJ2MELibraryFreeBasicM</module>
+
+        <module>../../media/graphics/geography/map/LayerPlacementLibraryFreeBasicM</module>
+        <module>../../media/graphics/layer/AllBinaryLayerJavaLibraryFreeBasicM</module>
+
+        <module>../../ScreenCaptureNoneJavaLibraryFreeBasicM</module>
+        
+        <module>../licensing/GameLicensingNullJavaLibraryFreeBasicM</module>
+        
+        <module>../../business/advertisement/AllBinaryAdvertisementClientJavaLibraryFreeBasicM</module>
+        <module>../../business/advertisement/AdvertisementClientNoneJavaLibraryFreeBasicM</module>
+
+        <module>../GameNotificationJavaLibraryFreeBasicM</module>
+
+        <module>../../../graphics/opengl/NoSWTJavaLibraryFreeBasicM</module>
+        <module>../../../graphics/opengl/SWTWithoutJOGLJavaLibraryFreeBasicM</module>
+        <module>../SWTJavaLibraryFreeBasicM</module>
+        <module>../GameJ2MELibraryFreeBasicM</module>
+        
+        <!--
+        <module>../GameJ2MEOptionalLibraryPOFreeBasicM</module>
+        -->
+    
+    </modules>
+
+</project>
+

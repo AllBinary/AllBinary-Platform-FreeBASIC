@@ -1,0 +1,340 @@
+'
+' *
+' * AllBinary Open License Version 1
+' * Copyright (c) 2011 AllBinary
+' * 
+' * By agreeing to this license you and any business entity you represent are
+' * legally bound to the AllBinary Open License Version 1 legal agreement.
+' * 
+' * You may obtain the AllBinary Open License Version 1 legal agreement from
+' * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+' * 
+' * Created By: Travis Berthelot
+' *  
+' 
+' Generated Code Do Not Modify
+' jpackage org.allbinary.logic.communication.sql
+' jclass AbSqlBasic extends Object
+' jfield AbSqlBasic logUtil sqlConnectionPool databaseConnectionInfoInterface connectAttemptCounter conn stringUtil commonStrings commonSeps stdUtil sqlTypeStrings sqlStrings INSERT UPDATE FAILED_SQL_STATEMENT SUCCESS_SQL_STATEMENT METHOD_EXECUTED_SQL_STATEMENT METHOD_CREATE DATABASE_CREATED_LABEL DATABASE_CREATION_FAILED_LABEL SQL_CONNECTION_FAILED SQL_CONNECTION_RETRYING SQL_CONNECTION_RETRY METHOD_CREATE_CONNECTION METHOD_INITIALIZE LOAD_JDBC_DRIVER_FAILED_LABEL
+Dim Shared AbSqlBasic__sinit As LongInt = 0
+Function AbSqlBasic__clinit() As LongInt
+    If (AbSqlBasic__sinit <> 0) Then
+        Return 0
+    End If
+    AbSqlBasic__sinit = 1
+    Object__clinit()
+    Return 0
+End Function
+Function AbSqlBasic__initFields(ByVal this_ As LongInt) As LongInt
+    AbSqlBasic__uset_logUtil(this_, LogUtil__s_getInstance_0())
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    AbSqlBasic__uset_sqlConnectionPool(this_, SqlConnectionPool__s_getInstance_0())
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    AbSqlBasic__uset_stringUtil(this_, StringUtil__s_getInstance_0())
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    AbSqlBasic__uset_commonStrings(this_, CommonStrings__s_getInstance_0())
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    AbSqlBasic__uset_commonSeps(this_, CommonSeps__s_getInstance_0())
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    AbSqlBasic__uset_stdUtil(this_, StdUtil__s_getInstance_0())
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    AbSqlBasic__uset_sqlTypeStrings(this_, SqlTypeStrings__s_getInstance_0())
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    AbSqlBasic__uset_sqlStrings(this_, SqlStrings__s_getInstance_0())
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    AbSqlBasic__uset_INSERT(this_, jr_str(!"insert"))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    AbSqlBasic__uset_UPDATE(this_, jr_str(!"update"))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    AbSqlBasic__uset_FAILED_SQL_STATEMENT(this_, jr_str(!"Failed\nSQL Statement: "))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    AbSqlBasic__uset_SUCCESS_SQL_STATEMENT(this_, jr_str(!"Success\nSQL Statement: "))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    AbSqlBasic__uset_METHOD_EXECUTED_SQL_STATEMENT(this_, jr_str(!"executedSQLStatement"))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    AbSqlBasic__uset_METHOD_CREATE(this_, jr_str(!"create"))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    AbSqlBasic__uset_DATABASE_CREATED_LABEL(this_, jr_str(!"Database Created: "))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    AbSqlBasic__uset_DATABASE_CREATION_FAILED_LABEL(this_, jr_str(!"Database Creation Failed: "))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    AbSqlBasic__uset_SQL_CONNECTION_FAILED(this_, jr_str(!"SQL Connection Failed"))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    AbSqlBasic__uset_SQL_CONNECTION_RETRYING(this_, jr_str(!"SQL Connection Retrying"))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    AbSqlBasic__uset_SQL_CONNECTION_RETRY(this_, jr_str(!"SQL Connection Retry"))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    AbSqlBasic__uset_METHOD_CREATE_CONNECTION(this_, jr_str(!"createConnection()"))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    AbSqlBasic__uset_METHOD_INITIALIZE(this_, jr_str(!"initialize"))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    AbSqlBasic__uset_LOAD_JDBC_DRIVER_FAILED_LABEL(this_, jr_str(!"Load JDBC Driver Failed: "))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    Return 0
+End Function
+Function AbSqlBasic__init_1(ByVal this_ As LongInt, ByVal p_databaseConnectionInfoInterface As LongInt) As LongInt
+    Dim l_databaseConnectionInfoInterface As LongInt = p_databaseConnectionInfoInterface
+    Object__init_0(this_)
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    AbSqlBasic__initFields(this_)
+    AbSqlBasic__uset_databaseConnectionInfoInterface(this_, l_databaseConnectionInfoInterface)
+    AbSqlBasic__uset_connectAttemptCounter(this_, 0)
+    AbSqlBasic__uset_conn(this_, 0)
+    Return 0
+End Function
+Function AbSqlBasic__new_1(ByVal p_databaseConnectionInfoInterface As LongInt) As LongInt
+    AbSqlBasic__clinit()
+    Dim this_ As LongInt = jnew(jcid_AbSqlBasic, jsize_AbSqlBasic)
+    AbSqlBasic__init_1(this_, p_databaseConnectionInfoInterface)
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    Return this_
+End Function
+Function AbSqlBasic__m_executeSQLStatement_1__pS(ByVal this_ As LongInt, ByVal p_statement As LongInt) As LongInt
+    Dim l_statement As LongInt = p_statement
+    Do
+        jm_initialize_0(this_)
+        If (jexc <> 0) Then
+            Exit Do
+        End If
+        Dim l_stmt As LongInt = jm_createStatement_0(AbSqlBasic__uget_conn(this_))
+        If (jexc <> 0) Then
+            Exit Do
+        End If
+        jm_execute_1__hS(l_stmt, l_statement)
+        If (jexc <> 0) Then
+            Exit Do
+        End If
+        Dim l_rset As LongInt = jm_getResultSet_0(l_stmt)
+        If (jexc <> 0) Then
+            Exit Do
+        End If
+        jm_close_0(l_stmt)
+        If (jexc <> 0) Then
+            Exit Do
+        End If
+        Dim l_tempConnection As LongInt = AbSqlBasic__uget_conn(this_)
+        AbSqlBasic__uset_conn(this_, 0)
+        jm_add_2__hSO(AbSqlBasic__uget_sqlConnectionPool(this_), jm_getUrl_0(jm_getDatabaseConnectionInfoInterface_0(this_)), l_tempConnection)
+        If (jexc <> 0) Then
+            Exit Do
+        End If
+        Return l_rset
+        Exit Do
+    Loop
+    If ((jexc <> 0) AndAlso (jr_catch(jcid_SQLException))) Then
+        Dim l_e As LongInt = jexc
+        jexc = 0
+        If jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) Then
+            jm_put_4__hSOSU(AbSqlBasic__uget_logUtil(this_), jr_concat(AbSqlBasic__uget_FAILED_SQL_STATEMENT(this_), l_statement), this_, AbSqlBasic__uget_METHOD_EXECUTED_SQL_STATEMENT(this_), l_e)
+            If (jexc <> 0) Then
+                Return 0
+            End If
+        End If
+        jm_close_0(AbSqlBasic__uget_conn(this_))
+        If (jexc <> 0) Then
+            Return 0
+        End If
+        AbSqlBasic__uset_conn(this_, 0)
+        jthrow(l_e)
+        If (jexc <> 0) Then
+            Return 0
+        End If
+    End If
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    Return 0
+End Function
+Function AbSqlBasic__m_create_1__pS(ByVal this_ As LongInt, ByVal p_databaseName As LongInt) As LongInt
+    Dim l_databaseName As LongInt = p_databaseName
+    Do
+        jm_executeSQLStatement_1__hS(this_, jr_concat(jgetf_CREATE_DATABASE(AbSqlBasic__uget_sqlStrings(this_)), l_databaseName))
+        If (jexc <> 0) Then
+            Exit Do
+        End If
+        If jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) Then
+            jm_putF_3__hSOS(AbSqlBasic__uget_logUtil(this_), jr_concat(AbSqlBasic__uget_DATABASE_CREATED_LABEL(this_), l_databaseName), this_, AbSqlBasic__uget_METHOD_CREATE(this_))
+            If (jexc <> 0) Then
+                Exit Do
+            End If
+        End If
+        Return jr_concat(l_databaseName, jgetf_CREATE_RETURN(AbSqlBasic__uget_sqlStrings(this_)))
+        Exit Do
+    Loop
+    If ((jexc <> 0) AndAlso (jr_catch(jcid_Exception))) Then
+        Dim l_e As LongInt = jexc
+        jexc = 0
+        If jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) Then
+            jm_put_4__hSOSU(AbSqlBasic__uget_logUtil(this_), jr_concat(AbSqlBasic__uget_DATABASE_CREATION_FAILED_LABEL(this_), l_databaseName), this_, AbSqlBasic__uget_METHOD_CREATE(this_), l_e)
+            If (jexc <> 0) Then
+                Return 0
+            End If
+        End If
+        Return jr_concat(AbSqlBasic__uget_DATABASE_CREATION_FAILED_LABEL(this_), l_databaseName)
+    End If
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    Return 0
+End Function
+Function AbSqlBasic__m_createConnection_0(ByVal this_ As LongInt) As LongInt
+    Do
+        AbSqlBasic__uset_conn(this_, jm_get_1__hS(AbSqlBasic__uget_sqlConnectionPool(this_), jm_getUrl_0(jm_getDatabaseConnectionInfoInterface_0(this_))))
+        If (jexc <> 0) Then
+            Exit Do
+        End If
+        Exit Do
+    Loop
+    If ((jexc <> 0) AndAlso (jr_catch(jcid_SQLException))) Then
+        Dim l_se As LongInt = jexc
+        jexc = 0
+        If jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) Then
+            jm_put_4__hSOSU(AbSqlBasic__uget_logUtil(this_), AbSqlBasic__uget_SQL_CONNECTION_RETRYING(this_), this_, AbSqlBasic__uget_METHOD_CREATE_CONNECTION(this_), l_se)
+            If (jexc <> 0) Then
+                Return 0
+            End If
+        End If
+        Do
+            jm_sleep_1__hI(Thread__s_currentThread_0(), 2000)
+            If (jexc <> 0) Then
+                Exit Do
+            End If
+            If jt(jb((AbSqlBasic__uget_connectAttemptCounter(this_) < 10))) Then
+                AbSqlBasic__uset_connectAttemptCounter(this_, ji((AbSqlBasic__uget_connectAttemptCounter(this_) + 1)))
+                jm_initialize_0(this_)
+                If (jexc <> 0) Then
+                    Exit Do
+                End If
+            End If
+            Exit Do
+        Loop
+        If ((jexc <> 0) AndAlso (jr_catch(jcid_Exception))) Then
+            Dim l_e As LongInt = jexc
+            jexc = 0
+            If jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) Then
+                jm_put_4__hSOSU(AbSqlBasic__uget_logUtil(this_), jr_concat(AbSqlBasic__uget_SQL_CONNECTION_RETRY(this_), jm_getMessage_0(l_se)), this_, AbSqlBasic__uget_METHOD_CREATE_CONNECTION(this_), l_e)
+                If (jexc <> 0) Then
+                    Return 0
+                End If
+            End If
+        End If
+        If (jexc <> 0) Then
+            Return 0
+        End If
+    End If
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    Return 0
+End Function
+Function AbSqlBasic__m_initialize_0(ByVal this_ As LongInt) As LongInt
+    Do
+        Scope
+            Do
+                Dim l_loader As LongInt = jm_getContextClassLoader_0(Thread__s_currentThread_0())
+                If (jexc <> 0) Then
+                    Exit Do
+                End If
+                Dim l_jdbcDriverClass As LongInt = jm_loadClass_1__hS(l_loader, jm_getJdbcDriver_0(jm_getDatabaseConnectionInfoInterface_0(this_)))
+                If (jexc <> 0) Then
+                    Exit Do
+                End If
+                jm_newInstance_0(l_jdbcDriverClass)
+                If (jexc <> 0) Then
+                    Exit Do
+                End If
+                Exit Do
+            Loop
+            If ((jexc <> 0) AndAlso (jr_catch(jcid_Exception))) Then
+                Dim l_e As LongInt = jexc
+                jexc = 0
+                If jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) Then
+                    jm_put_4__hSOSU(AbSqlBasic__uget_logUtil(this_), jr_concat(AbSqlBasic__uget_LOAD_JDBC_DRIVER_FAILED_LABEL(this_), jm_getJdbcDriver_0(jm_getDatabaseConnectionInfoInterface_0(this_))), this_, AbSqlBasic__uget_METHOD_INITIALIZE(this_), l_e)
+                    If (jexc <> 0) Then
+                        Exit Do
+                    End If
+                End If
+            End If
+            If (jexc <> 0) Then
+                Exit Do
+            End If
+        End Scope
+        jm_createConnection_0(this_)
+        If (jexc <> 0) Then
+            Exit Do
+        End If
+        Exit Do
+    Loop
+    If ((jexc <> 0) AndAlso (jr_catch(jcid_Exception))) Then
+        Dim l_se As LongInt = jexc
+        jexc = 0
+        If jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) Then
+            jm_put_4__hSOSU(AbSqlBasic__uget_logUtil(this_), AbSqlBasic__uget_SQL_CONNECTION_FAILED(this_), this_, AbSqlBasic__uget_METHOD_INITIALIZE(this_), l_se)
+            If (jexc <> 0) Then
+                Return 0
+            End If
+        End If
+    End If
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    Return 0
+End Function
+Function AbSqlBasic__m_getDatabaseConnectionInfoInterface_0(ByVal this_ As LongInt) As LongInt
+    Return AbSqlBasic__uget_databaseConnectionInfoInterface(this_)
+    Return 0
+End Function
+Function AbSqlBasic__m_setDatabaseConnectionInfoInterface_1__pO(ByVal this_ As LongInt, ByVal p_databaseConnectionInfoInterface As LongInt) As LongInt
+    Dim l_databaseConnectionInfoInterface As LongInt = p_databaseConnectionInfoInterface
+    AbSqlBasic__uset_databaseConnectionInfoInterface(this_, l_databaseConnectionInfoInterface)
+    Return 0
+End Function
+
