@@ -4,8 +4,8 @@
 # output translated to FreeBASIC, so a project is one program like Goose: the hand written runtime, the FreeBASIC sources of
 # the dependencies (META-INF/freebasic/src of their jars) and this project are copied to one tree and
 # FreeBasicProgramGenerator writes jprogram.bas (class ids, a Declare of every function, every file, method dispatchers,
-# field accessors, and stubs for classes of dependencies Maven does not add, which are reported). fbc -c compiles it to an
-# object file (no executable is linked).
+# field accessors, and stubs for classes of dependencies Maven does not add, which are reported). Until Tier 3 fbc -c compiled it to
+# an object file; since Tier 3 it is linked and run with -clinits (see below).
 # This project's sources are written to <output>/src.
 # Arguments: source_dir output_dir object_dir dependency_dir runtime_dir compiler "flags" artifactId fail_on_error
 
@@ -100,13 +100,21 @@ short_tree="$(mktemp -d /tmp/fbXXXXXX)"
 trap 'rm -rf "$short_tree"' EXIT
 cp -R "$tree/." "$short_tree/"
 cd "$short_tree" || exit 1
-generated="$(java "$generator" . jprogram.bas)" || { echo "$generated"; exit 1; }
+generated="$(java "$generator" . jprogram.bas -clinits)" || { echo "$generated"; exit 1; }
 echo "$generated"
 # The classes the program has, so an optional dependency adder adds only classes no file defines
 grep -h -o -E "^' j(class|interface) [A-Za-z0-9_\$]+" -r --include='*.bas' . | sed 's/^.* //' | sort -u > "$object_dir/defined.txt"
 cp jprogram.bas "$object_dir/"
 
-output="$("$compiler" "${compiler_flags[@]}" -maxerr 1000 jprogram.bas 2>&1)"
+# Tier 3: the program is linked (the pom flags without -c) and run: its main code runs the static initializer of every
+# class (FreeBasicProgramGenerator -clinits). A Java exception an initializer leaves is reported and reset by the program
+# ("FreeBASIC static initializer X__clinit left exception E (reset)"); a crash, a nonzero exit, a run over 120 s or a
+# missing "FreeBASIC static initializers run: N (K left an exception)" line fails the module. The exe is deleted after the run.
+link_flags=()
+for flag in "${compiler_flags[@]}"; do
+    [ "$flag" = "-c" ] || link_flags+=("$flag")
+done
+output="$("$compiler" "${link_flags[@]}" -maxerr 1000 jprogram.bas -x jprogram.exe 2>&1)"
 status=$?
 echo "$output" | grep -E ') error|warning 7\(' | head -200
 # A truncated name (warning 7, over 128 characters) can make two names one, so it fails like an error
@@ -115,6 +123,26 @@ errors="$(echo "$output" | grep -c -E ') error|warning 7\(')"
 # does not have) or a member the program does not have was stubbed: the module fails so the dependency is added
 stubbed="$(echo "$generated" | grep -c -E '^FreeBASIC (missing class|unresolved):')"
 errors=$((errors + stubbed))
+if [ "$status" = "0" ] && [ "$errors" = "0" ]; then
+    if [ ! -f jprogram.exe ]; then
+        echo "FreeBASIC run failed: no jprogram.exe"
+        errors=$((errors + 1))
+    else
+        run_output="$(timeout 120 ./jprogram.exe < /dev/null 2>&1)"
+        run_status=$?
+        rm -f jprogram.exe
+        run_output="$(echo "$run_output" | tr -d '\r')"
+        echo "$run_output" | grep -E '^FreeBASIC static initializer .* left exception '
+        count_line="$(echo "$run_output" | grep -E '^FreeBASIC static initializers run: [0-9]+ \([0-9]+ left an exception\)$')"
+        if [ "$run_status" != "0" ] || [ -z "$count_line" ]; then
+            echo "$run_output" | tail -20
+            echo "FreeBASIC run failed: exit $run_status$([ "$run_status" = "124" ] && echo ' (over 120 s)')$([ -z "$count_line" ] && echo ', no static initializer count line')"
+            errors=$((errors + 1))
+        else
+            echo "$count_line"
+        fi
+    fi
+fi
 if [ "$status" = "0" ] && [ "$errors" = "0" ]; then
     echo "FreeBASIC compiled: $artifact"
     exit 0
