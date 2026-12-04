@@ -1,4 +1,4 @@
-                             AllBinary Platform FreeBASIC
+                             AllBinary Platform FreeBASIC (Beginner's All-Purpose Symbolic Instruction Code)
 
 What is it?
 
