@@ -1,11 +1,19 @@
 #!/usr/bin/env bash
 
-# Compiles the FreeBASIC files the FreeBASIC converter generated with fbc. The FreeBASIC files are the Goose converter's
+# Own converter and runtime (2026-12): the FreeBASIC files now come from the FreeBASIC converter's own XSL (converter/freebasic),
+# not from the Goose output translated as said below, and the runtime class files in workfreebasic J2SEForFreeBasicLibraryFreeBasicM are
+# FreeBASIC source (the Goose route that first made them is retired: planned_language_build/freebasic/retired_goose_route).
+# Compiles the FreeBASIC files the FreeBASIC converter generated with fbc. The FreeBASIC files were once the Goose converter's
 # output translated to FreeBASIC, so a project is one program like Goose: the hand written runtime, the FreeBASIC sources of
 # the dependencies (META-INF/freebasic/src of their jars) and this project are copied to one tree and
 # FreeBasicProgramGenerator writes jprogram.bas (class ids, a Declare of every function, every file, method dispatchers,
 # field accessors, and stubs for classes of dependencies Maven does not add, which are reported). Until Tier 3 fbc -c compiled it to
 # an object file; since Tier 3 it is linked and run with -clinits (see below).
+# FreeBASIC integration s1 (2026-12-20, GNU Awk/BQN integration precedent): the generator's exit status and its findings
+# line must be 0, it must print exactly one to-run and one key line, the program must define as many static initializers
+# as the to-run count, and the run (stdout and stderr apart, CR stripped, FREEBASIC_RUN_TIMEOUT seconds, default 300) must
+# exit 0 with its last two non-empty stdout lines exactly "FreeBASIC check key: <the key of this generation>" and
+# "FreeBASIC static initializers run: N (K left an exception)" with N = the to-run count and K = the number of reset lines.
 # This project's sources are written to <output>/src.
 # Arguments: source_dir output_dir object_dir dependency_dir runtime_dir compiler "flags" artifactId fail_on_error
 
@@ -24,6 +32,7 @@ read -r -a compiler_flags <<< "$7"
 artifact="$8"
 fail_on_error="${9:-true}"
 generator="G:/mnt/bc/mydev/work/allbinary_src/JavaAsXmlToLanguageLibraryM/src/main/java/org/allbinary/converter/freebasic/FreeBasicProgramGenerator.java"
+run_timeout="${FREEBASIC_RUN_TIMEOUT:-300}"
 
 if [ ! -d "$source_dir" ]; then
     echo "No FreeBASIC sources: $source_dir"
@@ -94,22 +103,48 @@ fi
 cp -R "$source_dir/." "$tree/"
 echo "FreeBASIC files: $(find "$source_dir" -type f -name '*.bas' | wc -l)"
 
+fail() {
+    echo "FreeBASIC errors: $1"
+    echo "FreeBASIC build failed: $artifact" >&2
+    if [ "$fail_on_error" = "true" ]; then
+        exit 1
+    fi
+    exit 0
+}
+
 # A deep project folder plus a deep package can pass the Windows 260 character path limit, so the program is made in a
 # short temporary copy of the tree
 short_tree="$(mktemp -d /tmp/fbXXXXXX)"
 trap 'rm -rf "$short_tree"' EXIT
 cp -R "$tree/." "$short_tree/"
 cd "$short_tree" || exit 1
-generated="$(java "$generator" . jprogram.bas -clinits)" || { echo "$generated"; exit 1; }
-echo "$generated"
+java "$generator" . jprogram.bas -clinits > generator.out 2>&1
+generator_status=$?
+tr -d '\r' < generator.out > generator.lf
+cat generator.lf
+[ "$generator_status" = "0" ] || fail "generator exit $generator_status"
+to_run_lines="$(grep -c -E '^FreeBASIC static initializers to run: [0-9]+$' generator.lf)"
+key_lines="$(grep -c -E '^FreeBASIC check key: [0-9a-f]{32}$' generator.lf)"
+findings_zero="$(grep -c -x 'FreeBASIC generator findings: 0' generator.lf)"
+[ "$to_run_lines" = "1" ] && [ "$key_lines" = "1" ] || fail "generator to-run lines $to_run_lines, key lines $key_lines (1 each expected)"
+to_run="$(grep -E '^FreeBASIC static initializers to run: [0-9]+$' generator.lf)"
+to_run="${to_run##* }"
+key_line="$(grep -E '^FreeBASIC check key: [0-9a-f]{32}$' generator.lf)"
+# A class no file of the program defines (an optional dependency of a dependency or a Java library class the runtime
+# does not have) or a member the program does not have was stubbed: the module fails so the dependency is added
+stubbed="$(grep -c -E '^FreeBASIC (missing class|unresolved):' generator.lf)"
+[ "$stubbed" = "0" ] && [ "$findings_zero" = "1" ] || fail "generator findings: $stubbed stubbed class/member lines, findings-0 line $findings_zero"
 # The classes the program has, so an optional dependency adder adds only classes no file defines
-grep -h -o -E "^' j(class|interface) [A-Za-z0-9_\$]+" -r --include='*.bas' . | sed 's/^.* //' | sort -u > "$object_dir/defined.txt"
+grep -h -o -E "^' j(class|interface) [A-Za-z0-9_\$]+" -r --include='*.bas' . | while IFS= read -r class_line; do echo "${class_line##* }"; done | sort -u > "$object_dir/defined.txt"
 cp jprogram.bas "$object_dir/"
+# Every static initializer the program defines is run: the generator's to-run count must equal the definitions
+defined_clinits="$(tr -d '\r' < jprogram.bas | grep -c -E '^Function [A-Za-z0-9_]+__clinit(_c[0-9]+)?\(')"
+[ "$defined_clinits" = "$to_run" ] || fail "program defines $defined_clinits static initializers, to-run $to_run"
 
 # Tier 3: the program is linked (the pom flags without -c) and run: its main code runs the static initializer of every
 # class (FreeBasicProgramGenerator -clinits). A Java exception an initializer leaves is reported and reset by the program
-# ("FreeBASIC static initializer X__clinit left exception E (reset)"); a crash, a nonzero exit, a run over 120 s or a
-# missing "FreeBASIC static initializers run: N (K left an exception)" line fails the module. The exe is deleted after the run.
+# ("FreeBASIC static initializer X__clinit left exception E (reset)"); anything else (a crash, an exit, a nonzero exit, a
+# timeout, a missing or wrong key/count line) fails the module. The exe is deleted after the run.
 link_flags=()
 for flag in "${compiler_flags[@]}"; do
     [ "$flag" = "-c" ] || link_flags+=("$flag")
@@ -119,37 +154,29 @@ status=$?
 echo "$output" | grep -E ') error|warning 7\(' | head -200
 # A truncated name (warning 7, over 128 characters) can make two names one, so it fails like an error
 errors="$(echo "$output" | grep -c -E ') error|warning 7\(')"
-# A class no file of the program defines (an optional dependency of a dependency or a Java library class the runtime
-# does not have) or a member the program does not have was stubbed: the module fails so the dependency is added
-stubbed="$(echo "$generated" | grep -c -E '^FreeBASIC (missing class|unresolved):')"
-errors=$((errors + stubbed))
-if [ "$status" = "0" ] && [ "$errors" = "0" ]; then
-    if [ ! -f jprogram.exe ]; then
-        echo "FreeBASIC run failed: no jprogram.exe"
-        errors=$((errors + 1))
-    else
-        run_output="$(timeout 120 ./jprogram.exe < /dev/null 2>&1)"
-        run_status=$?
-        rm -f jprogram.exe
-        run_output="$(echo "$run_output" | tr -d '\r')"
-        echo "$run_output" | grep -E '^FreeBASIC static initializer .* left exception '
-        count_line="$(echo "$run_output" | grep -E '^FreeBASIC static initializers run: [0-9]+ \([0-9]+ left an exception\)$')"
-        if [ "$run_status" != "0" ] || [ -z "$count_line" ]; then
-            echo "$run_output" | tail -20
-            echo "FreeBASIC run failed: exit $run_status$([ "$run_status" = "124" ] && echo ' (over 120 s)')$([ -z "$count_line" ] && echo ', no static initializer count line')"
-            errors=$((errors + 1))
-        else
-            echo "$count_line"
-        fi
-    fi
+[ "$status" = "0" ] && [ "$errors" = "0" ] || fail "fbc exit $status, $errors error lines"
+[ -f jprogram.exe ] || fail "no jprogram.exe"
+timeout -k 10 "$run_timeout" ./jprogram.exe < /dev/null > run.out 2> run.err
+run_status=$?
+rm -f jprogram.exe
+tr -d '\r' < run.out > run.lf
+tr -d '\r' < run.err > run.errlf
+resets="$(grep -c -E '^FreeBASIC static initializer [A-Za-z0-9_]+ left exception .* \(reset\)$' run.lf)"
+grep -E '^FreeBASIC static initializer [A-Za-z0-9_]+ left exception ' run.lf | head -300
+if [ -s run.errlf ]; then
+    echo "FreeBASIC run stderr (first 20 lines):"
+    head -20 run.errlf
 fi
-if [ "$status" = "0" ] && [ "$errors" = "0" ]; then
-    echo "FreeBASIC compiled: $artifact"
-    exit 0
+last_two="$(grep -v -E '^[[:space:]]*$' run.lf | tail -2)"
+expected="$key_line
+FreeBASIC static initializers run: $to_run ($resets left an exception)"
+if [ "$run_status" != "0" ] || [ "$last_two" != "$expected" ]; then
+    echo "FreeBASIC run last lines:"
+    tail -20 run.lf
+    fail "run exit $run_status$([ "$run_status" = "124" ] && echo " (over $run_timeout s)"), last two lines $([ "$last_two" = "$expected" ] && echo ok || echo "not the key line + 'FreeBASIC static initializers run: $to_run ($resets left an exception)'")"
 fi
-echo "FreeBASIC errors: $errors (fbc exit $status)"
-echo "FreeBASIC build failed: $artifact" >&2
-if [ "$fail_on_error" = "true" ]; then
-    exit 1
-fi
+echo "FreeBASIC static initializers run: $to_run ($resets left an exception)"
+echo "FreeBASIC run checked: $artifact ($to_run static initializers, $resets left an exception)"
+echo "FreeBASIC checked: $artifact"
+echo "FreeBASIC compiled: $artifact"
 exit 0

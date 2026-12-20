@@ -63,7 +63,7 @@
         <module>../../../../workfreebasic/j2me/media/graphics/FormJSEJavaLibraryFreeBasicM</module>
         -->
 
-        <!--<module>../../media/sound/J2SEMediaMIDPMinimalJavaLibraryFreeBasicM</module>-->
+        <module>../../media/sound/J2SEMediaMIDPMinimalJavaLibraryFreeBasicM</module>
 <!--        <module>../../media/sound/NotDeviceSpecificMIDP2JavaLibraryFreeBasicM</module>-->
         <!--<module>../../media/sound/MediaMIDP2ForHTMLJavaLibraryFreeBasicM</module>-->
 
