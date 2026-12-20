@@ -58,19 +58,19 @@ Function HtmlLengthInput__new_5(ByVal p_before As LongInt, ByVal p_type As LongI
     End If
     Return this_
 End Function
-Function HtmlLengthInput__m_setMaxLength_1__pO(ByVal this_ As LongInt, ByVal p_length As LongInt) As LongInt
+Function HtmlLengthInput__m_setMaxLength_1__pO__xInteger(ByVal this_ As LongInt, ByVal p_length As LongInt) As LongInt
     Dim l_length As LongInt = p_length
     HtmlLengthInput__uset_length(this_, jr_newString1(jm_toString_0(l_length)))
     If (jexc <> 0) Then
         Return 0
     End If
-    HtmlLengthInput__u_addAttribute_2__hSI(this_, HtmlLengthInput__uget_MAXLENGTH(this_), jr_alen(this_))
+    HtmlLengthInput__u_addAttribute_2__hSI(this_, HtmlLengthInput__uget_MAXLENGTH(this_), HtmlLengthInput__uget_length(this_))
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function HtmlLengthInput__m_setSize_1__pO(ByVal this_ As LongInt, ByVal p_size As LongInt) As LongInt
+Function HtmlLengthInput__m_setSize_1__pO__xInteger(ByVal this_ As LongInt, ByVal p_size As LongInt) As LongInt
     Dim l_size As LongInt = p_size
     HtmlLengthInput__uset_size(this_, jr_newString1(jm_toString_0(l_size)))
     If (jexc <> 0) Then

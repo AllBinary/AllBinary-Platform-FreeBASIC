@@ -69,9 +69,9 @@ Function RTSLayerHudPaintable__new_0() As LongInt
     End If
     Return this_
 End Function
-Function RTSLayerHudPaintable__m_updateMeasurement_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function RTSLayerHudPaintable__m_updateMeasurement_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
-    SelectionHudPaintable__m_updateMeasurement_1__hO(this_, l_graphics)
+    SelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics(this_, l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -107,21 +107,21 @@ Function RTSLayerHudPaintable__m_updateSelectionInfo_0(ByVal this_ As LongInt) A
     RTSLayerHudPaintable__uset_myFontProcessor(this_, RTSLayerHudPaintable__uget_updateMyFontProcessor(this_))
     Return 0
 End Function
-Function RTSLayerHudPaintable__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function RTSLayerHudPaintable__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
-    SelectionHudPaintable__m_paint_1__hO(this_, l_graphics)
+    SelectionHudPaintable__m_paint_1__hO__xGraphics(this_, l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If
     Dim l_size As LongInt = jr_alen(RTSLayerHudPaintable__uget_weaponProperties(this_))
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N77858 As Boolean = True
+        Dim jfirst_N77873 As Boolean = True
         Do
-            If (Not jfirst_N77858) Then
+            If (Not jfirst_N77873) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N77858 = False
+            jfirst_N77873 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -136,7 +136,7 @@ Function RTSLayerHudPaintable__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_gra
     End If
     Return 0
 End Function
-Function RTSLayerHudPaintable__m_setRtsLayer_1__pO(ByVal this_ As LongInt, ByVal p_rtsLayer As LongInt) As LongInt
+Function RTSLayerHudPaintable__m_setRtsLayer_1__pO__xRTSLayer(ByVal this_ As LongInt, ByVal p_rtsLayer As LongInt) As LongInt
     Dim l_rtsLayer As LongInt = p_rtsLayer
     RTSLayerHudPaintable__uset_rtsLayer(this_, l_rtsLayer)
     Return 0

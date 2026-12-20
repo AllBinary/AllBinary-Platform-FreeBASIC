@@ -46,7 +46,7 @@ Function UniformTextureOpenGLProcessor__new_2(ByVal p_shaderComposite As LongInt
     End If
     Return this_
 End Function
-Function UniformTextureOpenGLProcessor__m_process_3__pOOI(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_unused As LongInt, ByVal p_index As LongInt) As LongInt
+Function UniformTextureOpenGLProcessor__m_process_3__pOOI__xGL10_Any_int(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_unused As LongInt, ByVal p_index As LongInt) As LongInt
     Dim l_gl As LongInt = p_gl
     Dim l_unused As LongInt = p_unused
     Dim l_index As LongInt = p_index

@@ -50,9 +50,9 @@ Function GatewayView__new_1(ByVal p_transformInfoInterface As LongInt) As LongIn
     End If
     Return this_
 End Function
-Function GatewayView__m_getFormData_1__pO(ByVal this_ As LongInt, ByVal p_request As LongInt) As LongInt
+Function GatewayView__m_getFormData_1__pO__xHttpServletRequest(ByVal this_ As LongInt, ByVal p_request As LongInt) As LongInt
     Dim l_request As LongInt = p_request
-    PaymentGatewayViewAbstract__m_getFormData_1__hO(this_, l_request)
+    PaymentGatewayViewAbstract__m_getFormData_1__hO__xHttpServletRequest(this_, l_request)
     If (jexc <> 0) Then
         Return 0
     End If

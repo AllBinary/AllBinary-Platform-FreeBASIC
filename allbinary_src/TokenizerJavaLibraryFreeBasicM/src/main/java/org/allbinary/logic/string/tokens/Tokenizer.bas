@@ -109,7 +109,7 @@ Function Tokenizer__m_getInsideSep_1__pS(ByVal this_ As LongInt, ByVal p_string 
     Return l_tokenList
     Return 0
 End Function
-Function Tokenizer__m_getTokensFromString_2__pSO(ByVal this_ As LongInt, ByVal p_string As LongInt, ByVal p_tokenVector As LongInt) As LongInt
+Function Tokenizer__m_getTokensFromString_2__pSO__xString_BasicArrayList(ByVal this_ As LongInt, ByVal p_string As LongInt, ByVal p_tokenVector As LongInt) As LongInt
     Dim l_string As LongInt = p_string
     Dim l_tokenVector As LongInt = p_tokenVector
     Dim l_index As LongInt = 0
@@ -142,7 +142,7 @@ Function Tokenizer__m_getTokensFromString_2__pSO(ByVal this_ As LongInt, ByVal p
     Return l_tokenVector
     Return 0
 End Function
-Function Tokenizer__m_getTokens_1__pO(ByVal this_ As LongInt, ByVal p_stringVector As LongInt) As LongInt
+Function Tokenizer__m_getTokens_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_stringVector As LongInt) As LongInt
     Dim l_stringVector As LongInt = p_stringVector
     Dim l_tokenHashtable As LongInt = jm_createHashtable_0(StdUtil__s_getInstance_0())
     If (jexc <> 0) Then
@@ -159,12 +159,12 @@ Function Tokenizer__m_getTokens_1__pO(ByVal this_ As LongInt, ByVal p_stringVect
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N69647 As Boolean = True
+        Dim jfirst_N70873 As Boolean = True
         Do
-            If (Not jfirst_N69647) Then
+            If (Not jfirst_N70873) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N69647 = False
+            jfirst_N70873 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If

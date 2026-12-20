@@ -40,7 +40,7 @@ Function InputAutomationModuleConfigurations__init_2(ByVal this_ As LongInt, ByV
         Return 0
     End If
     InputAutomationModuleConfigurations__initFields(this_)
-    jm_setHashMap_1__hO(this_, HashMap__new_0())
+    jm_setHashMap_1__hO__xHashMap(this_, HashMap__new_0())
     If (jexc <> 0) Then
         Return 0
     End If
@@ -52,7 +52,7 @@ Function InputAutomationModuleConfigurations__init_2(ByVal this_ As LongInt, ByV
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_length As LongInt = jm_read_1__hA(l_idFile, l_bytes)
+    Dim l_length As LongInt = jm_read_1__hA__xbyteA(l_idFile, l_bytes)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -83,12 +83,12 @@ Function InputAutomationModuleConfigurations__init_2(ByVal this_ As LongInt, ByV
         End If
         Scope
             Dim l_index As LongInt = 0
-            Dim jfirst_N78286 As Boolean = True
+            Dim jfirst_N78409 As Boolean = True
             Do
-                If (Not jfirst_N78286) Then
+                If (Not jfirst_N78409) Then
                     l_index = ji((l_index + 1))
                 End If
-                jfirst_N78286 = False
+                jfirst_N78409 = False
                 If (Not jt(jb((l_index < jm_getLength_0(l_nameNodeList))))) Then
                     Exit Do
                 End If
@@ -96,7 +96,7 @@ Function InputAutomationModuleConfigurations__init_2(ByVal this_ As LongInt, ByV
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                jm_add_1__hO(this_, InputAutomationModuleConfiguration__new_2(l_abeClientInformation, l_node))
+                jm_add_1__hO__xInputAutomationModuleConfiguration(this_, InputAutomationModuleConfiguration__new_2(l_abeClientInformation, l_node))
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -125,7 +125,7 @@ Function InputAutomationModuleConfigurations__init_b_2(ByVal this_ As LongInt, B
         Return 0
     End If
     InputAutomationModuleConfigurations__initFields(this_)
-    jm_setHashMap_1__hO(this_, HashMap__new_0())
+    jm_setHashMap_1__hO__xHashMap(this_, HashMap__new_0())
     If (jexc <> 0) Then
         Return 0
     End If
@@ -139,12 +139,12 @@ Function InputAutomationModuleConfigurations__init_b_2(ByVal this_ As LongInt, B
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N78722 As Boolean = True
+        Dim jfirst_N78845 As Boolean = True
         Do
-            If (Not jfirst_N78722) Then
+            If (Not jfirst_N78845) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N78722 = False
+            jfirst_N78845 = False
             If (Not jt(jb((l_index < jm_getLength_0(l_nameNodeList))))) Then
                 Exit Do
             End If
@@ -152,7 +152,7 @@ Function InputAutomationModuleConfigurations__init_b_2(ByVal this_ As LongInt, B
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_add_1__hO(this_, InputAutomationModuleConfiguration__new_2(l_abeClientInformation, l_node))
+            jm_add_1__hO__xInputAutomationModuleConfiguration(this_, InputAutomationModuleConfiguration__new_2(l_abeClientInformation, l_node))
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -179,7 +179,7 @@ Function InputAutomationModuleConfigurations__init_1(ByVal this_ As LongInt, ByV
         Return 0
     End If
     InputAutomationModuleConfigurations__initFields(this_)
-    jm_setHashMap_1__hO(this_, HashMap__new_0())
+    jm_setHashMap_1__hO__xHashMap(this_, HashMap__new_0())
     If (jexc <> 0) Then
         Return 0
     End If
@@ -190,12 +190,12 @@ Function InputAutomationModuleConfigurations__init_1(ByVal this_ As LongInt, ByV
     Dim l_inputAutomationModuleConfiguration As LongInt = 0
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N79094 As Boolean = True
+        Dim jfirst_N79217 As Boolean = True
         Do
-            If (Not jfirst_N79094) Then
+            If (Not jfirst_N79217) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N79094 = False
+            jfirst_N79217 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -203,7 +203,7 @@ Function InputAutomationModuleConfigurations__init_1(ByVal this_ As LongInt, ByV
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_add_1__hO(this_, l_inputAutomationModuleConfiguration)
+            jm_add_1__hO__xInputAutomationModuleConfiguration(this_, l_inputAutomationModuleConfiguration)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -229,7 +229,7 @@ Function InputAutomationModuleConfigurations__init_0(ByVal this_ As LongInt) As 
         Return 0
     End If
     InputAutomationModuleConfigurations__initFields(this_)
-    jm_setHashMap_1__hO(this_, HashMap__new_0())
+    jm_setHashMap_1__hO__xHashMap(this_, HashMap__new_0())
     If (jexc <> 0) Then
         Return 0
     End If
@@ -244,15 +244,15 @@ Function InputAutomationModuleConfigurations__new_0() As LongInt
     End If
     Return this_
 End Function
-Function InputAutomationModuleConfigurations__m_add_1__pO(ByVal this_ As LongInt, ByVal p_inputAutomationModuleConfiguration As LongInt) As LongInt
+Function InputAutomationModuleConfigurations__m_add_1__pO__xInputAutomationModuleConfiguration(ByVal this_ As LongInt, ByVal p_inputAutomationModuleConfiguration As LongInt) As LongInt
     Dim l_inputAutomationModuleConfiguration As LongInt = p_inputAutomationModuleConfiguration
-    jm_put_2__hSO(jm_getHashMap_0(this_), jm_getClassName_0(l_inputAutomationModuleConfiguration), l_inputAutomationModuleConfiguration)
+    jm_put_2__hSO__xString_InputAutomationModuleConfiguration(jm_getHashMap_0(this_), jm_getClassName_0(l_inputAutomationModuleConfiguration), l_inputAutomationModuleConfiguration)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function InputAutomationModuleConfigurations__m_remove_1__pO(ByVal this_ As LongInt, ByVal p_inputAutomationModuleConfiguration As LongInt) As LongInt
+Function InputAutomationModuleConfigurations__m_remove_1__pO__xInputAutomationModuleConfiguration(ByVal this_ As LongInt, ByVal p_inputAutomationModuleConfiguration As LongInt) As LongInt
     Dim l_inputAutomationModuleConfiguration As LongInt = p_inputAutomationModuleConfiguration
     jm_remove_1__hS(jm_getHashMap_0(this_), jm_getClassName_0(l_inputAutomationModuleConfiguration))
     If (jexc <> 0) Then
@@ -264,7 +264,7 @@ Function InputAutomationModuleConfigurations__m_getHashMap_0(ByVal this_ As Long
     Return InputAutomationModuleConfigurations__uget_hashMap(this_)
     Return 0
 End Function
-Function InputAutomationModuleConfigurations__m_setHashMap_1__pO(ByVal this_ As LongInt, ByVal p_hashMap As LongInt) As LongInt
+Function InputAutomationModuleConfigurations__m_setHashMap_1__pO__xHashMap(ByVal this_ As LongInt, ByVal p_hashMap As LongInt) As LongInt
     Dim l_hashMap As LongInt = p_hashMap
     InputAutomationModuleConfigurations__uset_hashMap(this_, l_hashMap)
     Return 0

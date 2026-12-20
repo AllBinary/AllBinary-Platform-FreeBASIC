@@ -73,7 +73,7 @@ Function SavedCaptureImagesWorker__new_1(ByVal p_savedCaptureGenericProfileDataW
     End If
     Return this_
 End Function
-Function SavedCaptureImagesWorker__m_setThread_1__pO(ByVal this_ As LongInt, ByVal p_thread As LongInt) As LongInt
+Function SavedCaptureImagesWorker__m_setThread_1__pO__xThread(ByVal this_ As LongInt, ByVal p_thread As LongInt) As LongInt
     Dim l_thread As LongInt = p_thread
     Return 0
 End Function
@@ -138,12 +138,12 @@ Function SavedCaptureImagesWorker__m_run_0(ByVal this_ As LongInt) As LongInt
                 Exit Do
             End If
             If jt(jm_isFile_0(l_file)) Then
-                Dim l_bufferedImage As LongInt = ImageIO__s_read_1__hO(l_file)
+                Dim l_bufferedImage As LongInt = ImageIO__s_read_1__hO__xFile(l_file)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
                 SavedCaptureImagesWorker__sset_index(jladd(SavedCaptureImagesWorker__sget_index(), 1))
-                jm_add_1__hO(CapturedBufferedImagesCacheSingleton__s_getInstance_0(), BufferedImageFrameCacheable__new_2(l_bufferedImage, l_frame))
+                jm_add_1__hO__xBufferedImageFrameCacheable(CapturedBufferedImagesCacheSingleton__s_getInstance_0(), BufferedImageFrameCacheable__new_2(l_bufferedImage, l_frame))
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -151,7 +151,7 @@ Function SavedCaptureImagesWorker__m_run_0(ByVal this_ As LongInt) As LongInt
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                jm_fireEvent_1__hO(this_, l_capturedImageEvent)
+                jm_fireEvent_1__hO__xCapturedImageWorkerResultsEvent(this_, l_capturedImageEvent)
                 If (jexc <> 0) Then
                     Exit Do
                 End If

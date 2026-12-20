@@ -99,7 +99,7 @@ Function LicenseInitInfo__m_getServerList_0(ByVal this_ As LongInt) As LongInt
     Return LicenseInitInfo__uget_serverVector(this_)
     Return 0
 End Function
-Function LicenseInitInfo__m_setServerList_1__pO(ByVal this_ As LongInt, ByVal p_servers As LongInt) As LongInt
+Function LicenseInitInfo__m_setServerList_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_servers As LongInt) As LongInt
     Dim l_servers As LongInt = p_servers
     If jt(jb((DebugFactory__s_getInstance_0() = NoDebug__s_getInstance_0()))) Then
         LicenseInitInfo__uset_serverVector(this_, l_servers)

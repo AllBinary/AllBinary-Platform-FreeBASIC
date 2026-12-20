@@ -247,7 +247,7 @@ Function StoreFront__init_b_1(ByVal this_ As LongInt, ByVal p_hashMap As LongInt
         Return 0
     End If
     StoreFront__initFields(this_)
-    jm_getFormData_1__hO(this_, l_hashMap)
+    jm_getFormData_1__hO__xHashMap(this_, l_hashMap)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -260,7 +260,7 @@ Function StoreFront__init_b_1(ByVal this_ As LongInt, ByVal p_hashMap As LongInt
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_setContextConfigurationInterface_1__hU(this_, jm_getInstance_1__hO(ContextConfigurationInterfaceFactory__s_getInstance_0(), l_document))
+        jm_setContextConfigurationInterface_1__hU(this_, jm_getInstance_1__hO__xDocument(ContextConfigurationInterfaceFactory__s_getInstance_0(), l_document))
         If (jexc <> 0) Then
             Return 0
         End If
@@ -285,26 +285,26 @@ Function StoreFront__m_isColumn_1__pS(ByVal this_ As LongInt, ByVal p_columnName
     End If
     Return 0
 End Function
-Function StoreFront__m_createPath_2__pSO(ByVal this_ As LongInt, ByVal p_key As LongInt, ByVal p_hashMap As LongInt) As LongInt
+Function StoreFront__m_createPath_2__pSO__xString_HashMap(ByVal this_ As LongInt, ByVal p_key As LongInt, ByVal p_hashMap As LongInt) As LongInt
     Dim l_key As LongInt = p_key
     Dim l_hashMap As LongInt = p_hashMap
-    Return AbPath__new_2(jm_create_3__hSSO(this_, StoreFront__uget_EMPTY_STRING(this_), l_key, l_hashMap), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
+    Return AbPath__new_2(jm_create_3__hSSO__xString_String_HashMap(this_, StoreFront__uget_EMPTY_STRING(this_), l_key, l_hashMap), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
     Return 0
 End Function
-Function StoreFront__m_createPath_3__pSSO(ByVal this_ As LongInt, ByVal p_append As LongInt, ByVal p_key As LongInt, ByVal p_hashMap As LongInt) As LongInt
+Function StoreFront__m_createPath_3__pSSO__xString_String_HashMap(ByVal this_ As LongInt, ByVal p_append As LongInt, ByVal p_key As LongInt, ByVal p_hashMap As LongInt) As LongInt
     Dim l_append As LongInt = p_append
     Dim l_key As LongInt = p_key
     Dim l_hashMap As LongInt = p_hashMap
-    Return AbPath__new_2(jm_create_3__hSSO(this_, l_append, l_key, l_hashMap), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
+    Return AbPath__new_2(jm_create_3__hSSO__xString_String_HashMap(this_, l_append, l_key, l_hashMap), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
     Return 0
 End Function
-Function StoreFront__m_get_2__pSO(ByVal this_ As LongInt, ByVal p_key As LongInt, ByVal p_hashMap As LongInt) As LongInt
+Function StoreFront__m_get_2__pSO__xString_HashMap(ByVal this_ As LongInt, ByVal p_key As LongInt, ByVal p_hashMap As LongInt) As LongInt
     Dim l_key As LongInt = p_key
     Dim l_hashMap As LongInt = p_hashMap
-    Return jm_create_3__hSSO(this_, StoreFront__uget_EMPTY_STRING(this_), l_key, l_hashMap)
+    Return jm_create_3__hSSO__xString_String_HashMap(this_, StoreFront__uget_EMPTY_STRING(this_), l_key, l_hashMap)
     Return 0
 End Function
-Function StoreFront__m_create_3__pSSO(ByVal this_ As LongInt, ByVal p_append As LongInt, ByVal p_key As LongInt, ByVal p_hashMap As LongInt) As LongInt
+Function StoreFront__m_create_3__pSSO__xString_String_HashMap(ByVal this_ As LongInt, ByVal p_append As LongInt, ByVal p_key As LongInt, ByVal p_hashMap As LongInt) As LongInt
     Dim l_append As LongInt = p_append
     Dim l_key As LongInt = p_key
     Dim l_hashMap As LongInt = p_hashMap
@@ -323,7 +323,7 @@ Function StoreFront__m_create_3__pSSO(ByVal this_ As LongInt, ByVal p_append As 
     End If
     Return 0
 End Function
-Function StoreFront__m_getFormData_1__pO(ByVal this_ As LongInt, ByVal p_storeHashMap As LongInt) As LongInt
+Function StoreFront__m_getFormData_1__pO__xHashMap(ByVal this_ As LongInt, ByVal p_storeHashMap As LongInt) As LongInt
     Dim l_storeHashMap As LongInt = p_storeHashMap
     Dim l_storeFrontData As LongInt = StoreFrontData__s_getInstance_0()
     If (jexc <> 0) Then
@@ -341,7 +341,7 @@ Function StoreFront__m_getFormData_1__pO(ByVal this_ As LongInt, ByVal p_storeHa
     If (jexc <> 0) Then
         Return 0
     End If
-    StoreFront__uset_homeHostNamePath(this_, jm_createPath_2__hSO(this_, jgetf_HOMEHOSTNAMEPATH(l_storeFrontData), l_storeHashMap))
+    StoreFront__uset_homeHostNamePath(this_, jm_createPath_2__hSO__xString_HashMap(this_, jgetf_HOMEHOSTNAMEPATH(l_storeFrontData), l_storeHashMap))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -349,7 +349,7 @@ Function StoreFront__m_getFormData_1__pO(ByVal this_ As LongInt, ByVal p_storeHa
     If (jexc <> 0) Then
         Return 0
     End If
-    StoreFront__uset_hostNamePath(this_, jm_createPath_2__hSO(this_, jgetf_HOSTNAMEPATH(l_storeFrontData), l_storeHashMap))
+    StoreFront__uset_hostNamePath(this_, jm_createPath_2__hSO__xString_HashMap(this_, jgetf_HOSTNAMEPATH(l_storeFrontData), l_storeHashMap))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -357,7 +357,7 @@ Function StoreFront__m_getFormData_1__pO(ByVal this_ As LongInt, ByVal p_storeHa
     If (jexc <> 0) Then
         Return 0
     End If
-    StoreFront__uset_testHomeHostNamePath(this_, jm_createPath_2__hSO(this_, jgetf_TESTHOMEHOSTNAMEPATH(l_storeFrontData), l_storeHashMap))
+    StoreFront__uset_testHomeHostNamePath(this_, jm_createPath_2__hSO__xString_HashMap(this_, jgetf_TESTHOMEHOSTNAMEPATH(l_storeFrontData), l_storeHashMap))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -365,19 +365,19 @@ Function StoreFront__m_getFormData_1__pO(ByVal this_ As LongInt, ByVal p_storeHa
     If (jexc <> 0) Then
         Return 0
     End If
-    StoreFront__uset_testHostNamePath(this_, jm_createPath_2__hSO(this_, jgetf_TESTHOSTNAMEPATH(l_storeFrontData), l_storeHashMap))
+    StoreFront__uset_testHostNamePath(this_, jm_createPath_2__hSO__xString_HashMap(this_, jgetf_TESTHOSTNAMEPATH(l_storeFrontData), l_storeHashMap))
     If (jexc <> 0) Then
         Return 0
     End If
-    StoreFront__uset_imagePath(this_, jm_createPath_3__hSSO(this_, StoreFront__sget_RESOURCES(), jgetf_IMAGEPATH(l_storeFrontData), l_storeHashMap))
+    StoreFront__uset_imagePath(this_, jm_createPath_3__hSSO__xString_String_HashMap(this_, StoreFront__sget_RESOURCES(), jgetf_IMAGEPATH(l_storeFrontData), l_storeHashMap))
     If (jexc <> 0) Then
         Return 0
     End If
-    StoreFront__uset_staticPath(this_, jm_createPath_3__hSSO(this_, jr_concat(jr_str(!" Products"), jgetf_SEPARATOR(AbPathData__s_getInstance_0())), jgetf_STATICPATH(l_storeFrontData), l_storeHashMap))
+    StoreFront__uset_staticPath(this_, jm_createPath_3__hSSO__xString_String_HashMap(this_, jr_concat(jr_str(!" Products"), jgetf_SEPARATOR(AbPathData__s_getInstance_0())), jgetf_STATICPATH(l_storeFrontData), l_storeHashMap))
     If (jexc <> 0) Then
         Return 0
     End If
-    StoreFront__uset_categoryPath(this_, jm_createPath_3__hSSO(this_, StoreFront__sget_RESOURCES(), jgetf_CATEGORYPATH(l_storeFrontData), l_storeHashMap))
+    StoreFront__uset_categoryPath(this_, jm_createPath_3__hSSO__xString_String_HashMap(this_, StoreFront__sget_RESOURCES(), jgetf_CATEGORYPATH(l_storeFrontData), l_storeHashMap))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -401,7 +401,7 @@ Function StoreFront__m_getFormData_1__pO(ByVal this_ As LongInt, ByVal p_storeHa
     If (jexc <> 0) Then
         Return 0
     End If
-    StoreFront__uset_ftpPath(this_, jm_createPath_2__hSO(this_, jgetf_FTPPATH(l_storeFrontData), l_storeHashMap))
+    StoreFront__uset_ftpPath(this_, jm_createPath_2__hSO__xString_HashMap(this_, jgetf_FTPPATH(l_storeFrontData), l_storeHashMap))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -417,7 +417,7 @@ Function StoreFront__m_getFormData_1__pO(ByVal this_ As LongInt, ByVal p_storeHa
     If (jexc <> 0) Then
         Return 0
     End If
-    StoreFront__uset_testFtpPath(this_, jm_createPath_2__hSO(this_, jgetf_TESTFTPPATH(l_storeFrontData), l_storeHashMap))
+    StoreFront__uset_testFtpPath(this_, jm_createPath_2__hSO__xString_HashMap(this_, jgetf_TESTFTPPATH(l_storeFrontData), l_storeHashMap))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -936,7 +936,7 @@ Function StoreFront__m_getSubStores_0(ByVal this_ As LongInt) As LongInt
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_subStoreVector As LongInt = jm_getTokensFromString_2__hSO(l_tokenizer, StoreFront__uget_subStores(this_), BasicArrayListD__new_0())
+        Dim l_subStoreVector As LongInt = jm_getTokensFromString_2__hSO__xString_BasicArrayListD(l_tokenizer, StoreFront__uget_subStores(this_), BasicArrayListD__new_0())
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -1176,13 +1176,13 @@ Function StoreFront__m_createDirectories_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    If jt(jnot(jm_create_1__hO(StoreFront__uget_directory(this_), l_storeAbPath))) Then
+    If jt(jnot(jm_create_1__hO__xAbPath(StoreFront__uget_directory(this_), l_storeAbPath))) Then
         Return 0
     End If
-    If jt(jnot(jm_create_1__hO(StoreFront__uget_directory(this_), AbPath__new_2(jladd(l_storeAbPath, jm_getCategoryPath_0(this_)), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))))) Then
+    If jt(jnot(jm_create_1__hO__xAbPath(StoreFront__uget_directory(this_), AbPath__new_2(jladd(l_storeAbPath, jm_getCategoryPath_0(this_)), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))))) Then
         Return 0
     End If
-    If jt(jnot(jm_create_1__hO(StoreFront__uget_directory(this_), AbPath__new_2(jladd(l_storeAbPath, jm_getStaticPath_0(this_)), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))))) Then
+    If jt(jnot(jm_create_1__hO__xAbPath(StoreFront__uget_directory(this_), AbPath__new_2(jladd(l_storeAbPath, jm_getStaticPath_0(this_)), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))))) Then
         Return 0
     End If
     Return 1
@@ -1275,7 +1275,7 @@ Function StoreFront__m_install_2__pII(ByVal this_ As LongInt, ByVal p_current As
             Exit Do
         End If
         If jt(jb((l_current = 0))) Then
-            If jt(jnot(jm_create_1__hO(StoreFront__uget_directory(this_), l_toDirectoryAbPath))) Then
+            If jt(jnot(jm_create_1__hO__xAbPath(StoreFront__uget_directory(this_), l_toDirectoryAbPath))) Then
                 jthrow(Exception__new_1(jr_concat(jr_str(!"Unable to create store view directory: "), jm_toString_0(l_toDirectoryAbPath))))
                 If (jexc <> 0) Then
                     Exit Do
@@ -1285,36 +1285,36 @@ Function StoreFront__m_install_2__pII(ByVal this_ As LongInt, ByVal p_current As
         Dim l_viewTotal As LongInt = jidiv((ji((l_total * 85))), 100)
         Dim l_installTotal As LongInt = jidiv((ji((l_total * 93))), 100)
         If jt(jb((l_current < l_viewTotal))) Then
-            Dim l_file As LongInt = AbFile__s_createAbFileFromAbPath_1__hO(l_fromSpecialDirectoryAbPath)
+            Dim l_file As LongInt = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_fromSpecialDirectoryAbPath)
             If (jexc <> 0) Then
                 Exit Do
             End If
             If jt(jm_isDirectory_0(l_file)) Then
                 Dim l_halfViewTotal As LongInt = jidiv(l_viewTotal, 2)
                 If jt(jb((l_current < l_halfViewTotal))) Then
-                    jm_installViews_4__hOOII(this_, l_fromSpecialDirectoryAbPath, l_toDirectoryAbPath, l_current, l_halfViewTotal)
+                    jm_installViews_4__hOOII__xAbPath_AbPath_int_int(this_, l_fromSpecialDirectoryAbPath, l_toDirectoryAbPath, l_current, l_halfViewTotal)
                     If (jexc <> 0) Then
                         Exit Do
                     End If
                 ElseIf jt(jb((l_current < l_viewTotal))) Then
-                    jm_installViews_4__hOOII(this_, l_fromDirectoryAbPath, l_toDirectoryAbPath, ji((l_current - l_halfViewTotal)), ji((l_viewTotal - l_halfViewTotal)))
+                    jm_installViews_4__hOOII__xAbPath_AbPath_int_int(this_, l_fromDirectoryAbPath, l_toDirectoryAbPath, ji((l_current - l_halfViewTotal)), ji((l_viewTotal - l_halfViewTotal)))
                     If (jexc <> 0) Then
                         Exit Do
                     End If
                 End If
             Else
-                jm_installViews_4__hOOII(this_, l_fromDirectoryAbPath, l_toDirectoryAbPath, l_current, l_viewTotal)
+                jm_installViews_4__hOOII__xAbPath_AbPath_int_int(this_, l_fromDirectoryAbPath, l_toDirectoryAbPath, l_current, l_viewTotal)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
             End If
         ElseIf jt(jb((l_current < l_installTotal))) Then
-            jm_installResources_3__hOII(this_, l_fromDirectoryAbPath, ji((l_current - l_viewTotal)), ji((l_installTotal - l_viewTotal)))
+            jm_installResources_3__hOII__xAbPath_int_int(this_, l_fromDirectoryAbPath, ji((l_current - l_viewTotal)), ji((l_installTotal - l_viewTotal)))
             If (jexc <> 0) Then
                 Exit Do
             End If
         Else
-            jm_installMedia_3__hOII(this_, l_fromDirectoryAbPath, ji((l_current - l_installTotal)), ji((l_total - l_installTotal)))
+            jm_installMedia_3__hOII__xAbPath_int_int(this_, l_fromDirectoryAbPath, ji((l_current - l_installTotal)), ji((l_total - l_installTotal)))
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -1340,18 +1340,18 @@ Function StoreFront__m_install_2__pII(ByVal this_ As LongInt, ByVal p_current As
     End If
     Return 0
 End Function
-Function StoreFront__m_installViews_4__pOOII(ByVal this_ As LongInt, ByVal p_fromDirectoryAbPath As LongInt, ByVal p_toDirectoryAbPath As LongInt, ByVal p_current As LongInt, ByVal p_total As LongInt) As LongInt
+Function StoreFront__m_installViews_4__pOOII__xAbPath_AbPath_int_int(ByVal this_ As LongInt, ByVal p_fromDirectoryAbPath As LongInt, ByVal p_toDirectoryAbPath As LongInt, ByVal p_current As LongInt, ByVal p_total As LongInt) As LongInt
     Dim l_fromDirectoryAbPath As LongInt = p_fromDirectoryAbPath
     Dim l_toDirectoryAbPath As LongInt = p_toDirectoryAbPath
     Dim l_current As LongInt = p_current
     Dim l_total As LongInt = p_total
-    jm_copyDirectoryPortion_6__hOOZZII(FileUtil__s_getInstance_0(), l_fromDirectoryAbPath, l_toDirectoryAbPath, 1, 0, l_current, l_total)
+    jm_copyDirectoryPortion_6__hOOZZII__xAbPath_AbPath_boolean_boolean_int_int(FileUtil__s_getInstance_0(), l_fromDirectoryAbPath, l_toDirectoryAbPath, 1, 0, l_current, l_total)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function StoreFront__m_installResources_3__pOII(ByVal this_ As LongInt, ByVal p_fromDirectoryAbPath As LongInt, ByVal p_current As LongInt, ByVal p_total As LongInt) As LongInt
+Function StoreFront__m_installResources_3__pOII__xAbPath_int_int(ByVal this_ As LongInt, ByVal p_fromDirectoryAbPath As LongInt, ByVal p_current As LongInt, ByVal p_total As LongInt) As LongInt
     Dim l_fromDirectoryAbPath As LongInt = p_fromDirectoryAbPath
     Dim l_current As LongInt = p_current
     Dim l_total As LongInt = p_total
@@ -1403,13 +1403,13 @@ Function StoreFront__m_installResources_3__pOII(ByVal this_ As LongInt, ByVal p_
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_copyDirectoryPortion_6__hOOZZII(FileUtil__s_getInstance_0(), l_installCategoryAbPath, l_categoryAbPath, 1, 0, l_current, l_total)
+    jm_copyDirectoryPortion_6__hOOZZII__xAbPath_AbPath_boolean_boolean_int_int(FileUtil__s_getInstance_0(), l_installCategoryAbPath, l_categoryAbPath, 1, 0, l_current, l_total)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function StoreFront__m_installMedia_3__pOII(ByVal this_ As LongInt, ByVal p_fromDirectoryAbPath As LongInt, ByVal p_current As LongInt, ByVal p_total As LongInt) As LongInt
+Function StoreFront__m_installMedia_3__pOII__xAbPath_int_int(ByVal this_ As LongInt, ByVal p_fromDirectoryAbPath As LongInt, ByVal p_current As LongInt, ByVal p_total As LongInt) As LongInt
     Dim l_fromDirectoryAbPath As LongInt = p_fromDirectoryAbPath
     Dim l_current As LongInt = p_current
     Dim l_total As LongInt = p_total
@@ -1445,7 +1445,7 @@ Function StoreFront__m_installMedia_3__pOII(ByVal this_ As LongInt, ByVal p_from
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_copyDirectoryPortion_6__hOOZZII(FileUtil__s_getInstance_0(), l_viewStoreImagesDirectoryAbPath, l_storeAbPath, 1, 0, l_current, l_total)
+    jm_copyDirectoryPortion_6__hOOZZII__xAbPath_AbPath_boolean_boolean_int_int(FileUtil__s_getInstance_0(), l_viewStoreImagesDirectoryAbPath, l_storeAbPath, 1, 0, l_current, l_total)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -1715,7 +1715,7 @@ Function StoreFront__m_getContextConfigurationInterface_0(ByVal this_ As LongInt
     Return StoreFront__uget_contextConfigurationInterface(this_)
     Return 0
 End Function
-Function StoreFront__m_setContextConfigurationInterface_1__pO(ByVal this_ As LongInt, ByVal p_contextConfigurationInterface As LongInt) As LongInt
+Function StoreFront__m_setContextConfigurationInterface_1__pO__xContextConfigurationInterface(ByVal this_ As LongInt, ByVal p_contextConfigurationInterface As LongInt) As LongInt
     Dim l_contextConfigurationInterface As LongInt = p_contextConfigurationInterface
     StoreFront__uset_contextConfigurationInterface(this_, l_contextConfigurationInterface)
     Return 0

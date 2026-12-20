@@ -75,9 +75,9 @@ Function HtmlRow__new_2(ByVal p_before As LongInt, ByVal p_after As LongInt) As 
     End If
     Return this_
 End Function
-Function HtmlRow__m_addCell_1__pO(ByVal this_ As LongInt, ByVal p_htmlCell As LongInt) As LongInt
+Function HtmlRow__m_addCell_1__pO__xHtmlCell(ByVal this_ As LongInt, ByVal p_htmlCell As LongInt) As LongInt
     Dim l_htmlCell As LongInt = p_htmlCell
-    jm_add_1__hO(HtmlRow__uget_htmlCellsVector(this_), l_htmlCell)
+    jm_add_1__hO__xHtmlCell(HtmlRow__uget_htmlCellsVector(this_), l_htmlCell)
     If (jexc <> 0) Then
         Return 0
     End If

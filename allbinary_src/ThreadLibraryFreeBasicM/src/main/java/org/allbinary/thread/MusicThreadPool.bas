@@ -63,29 +63,29 @@ Function MusicThreadPool__new_3(ByVal p_poolName As LongInt, ByVal p_numThreads 
     End If
     Return this_
 End Function
-Function MusicThreadPool__m_runTask_1__pO(ByVal this_ As LongInt, ByVal p_task As LongInt) As LongInt
+Function MusicThreadPool__m_runTask_1__pO__xRunnable(ByVal this_ As LongInt, ByVal p_task As LongInt) As LongInt
     Dim l_task As LongInt = p_task
-    jm_putF_3__hSOS(MusicThreadPool__uget_logUtil(this_), jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(StringMaker__new_0(), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_task)), System__s_currentTimeMillis_0())), this_, jgetf_ADD_TASK(MusicThreadPool__uget_threadPoolStrings(this_)))
+    jm_putF_3__hSOS(MusicThreadPool__uget_logUtil(this_), jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(StringMaker__new_0(), jm_toString_1__hO__xRunnable(StringUtil__s_getInstance_0(), l_task)), System__s_currentTimeMillis_0())), this_, jgetf_ADD_TASK(MusicThreadPool__uget_threadPoolStrings(this_)))
     If (jexc <> 0) Then
         Return 0
     End If
-    ThreadPool__m_runTask_1__hO(this_, l_task)
-    If (jexc <> 0) Then
-        Return 0
-    End If
-    Return 0
-End Function
-Function MusicThreadPool__m_startTask_1__pO(ByVal this_ As LongInt, ByVal p_task As LongInt) As LongInt
-    Dim l_task As LongInt = p_task
-    jm_putF_3__hSOS(MusicThreadPool__uget_logUtil(this_), jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_TASK(MusicThreadPool__uget_threadPoolStrings(this_))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_task)), System__s_currentTimeMillis_0())), this_, jgetf_RUN(MusicThreadPool__uget_commonStrings(this_)))
+    ThreadPool__m_runTask_1__hO__xRunnable(this_, l_task)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function MusicThreadPool__m_completedTask_1__pO(ByVal this_ As LongInt, ByVal p_task As LongInt) As LongInt
+Function MusicThreadPool__m_startTask_1__pO__xRunnable(ByVal this_ As LongInt, ByVal p_task As LongInt) As LongInt
     Dim l_task As LongInt = p_task
-    jm_putF_3__hSOS(MusicThreadPool__uget_logUtil(this_), jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_COMPLETE_TASK(MusicThreadPool__uget_threadPoolStrings(this_))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_task)), System__s_currentTimeMillis_0())), this_, jgetf_RUN(MusicThreadPool__uget_commonStrings(this_)))
+    jm_putF_3__hSOS(MusicThreadPool__uget_logUtil(this_), jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_TASK(MusicThreadPool__uget_threadPoolStrings(this_))), jm_toString_1__hO__xRunnable(StringUtil__s_getInstance_0(), l_task)), System__s_currentTimeMillis_0())), this_, jgetf_RUN(MusicThreadPool__uget_commonStrings(this_)))
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    Return 0
+End Function
+Function MusicThreadPool__m_completedTask_1__pO__xRunnable(ByVal this_ As LongInt, ByVal p_task As LongInt) As LongInt
+    Dim l_task As LongInt = p_task
+    jm_putF_3__hSOS(MusicThreadPool__uget_logUtil(this_), jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_COMPLETE_TASK(MusicThreadPool__uget_threadPoolStrings(this_))), jm_toString_1__hO__xRunnable(StringUtil__s_getInstance_0(), l_task)), System__s_currentTimeMillis_0())), this_, jgetf_RUN(MusicThreadPool__uget_commonStrings(this_)))
     If (jexc <> 0) Then
         Return 0
     End If

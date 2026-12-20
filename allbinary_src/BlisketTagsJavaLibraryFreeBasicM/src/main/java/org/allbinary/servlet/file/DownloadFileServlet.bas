@@ -60,12 +60,12 @@ Function DownloadFileServlet__new_0() As LongInt
     End If
     Return this_
 End Function
-Function DownloadFileServlet__m_processRequest_2__pOO(ByVal this_ As LongInt, ByVal p_request As LongInt, ByVal p_response As LongInt) As LongInt
+Function DownloadFileServlet__m_processRequest_2__pOO__xHttpServletRequest_HttpServletResponse(ByVal this_ As LongInt, ByVal p_request As LongInt, ByVal p_response As LongInt) As LongInt
     Dim l_request As LongInt = p_request
     Dim l_response As LongInt = p_response
     Dim l_inputStream As LongInt = 0
     Do
-        jm_init_1__hO(BlisketServletUtil__s_getInstance_0(), l_request)
+        jm_init_1__hO__xHttpServletRequest(BlisketServletUtil__s_getInstance_0(), l_request)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -114,13 +114,13 @@ Function DownloadFileServlet__m_processRequest_2__pOO(ByVal this_ As LongInt, By
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_authenticationHelper As LongInt = jm_getInstance_2__hOO(AuthenticationHelperFactory__new_0(), l_hashMap, l_request)
+        Dim l_authenticationHelper As LongInt = jm_getInstance_2__hOO__xHashMap_HttpServletRequest(AuthenticationHelperFactory__new_0(), l_hashMap, l_request)
         If (jexc <> 0) Then
             Exit Do
         End If
         If jt(jm_isAuthenticated_0(l_authenticationHelper)) Then
-            If jt(jm_isAuthorized_2__hOS(AuthenticationHelperUtil__s_getInstance_0(), l_authenticationHelper, l_filePath)) Then
-                l_inputStream = jm_getFile_1__hO(CloudStreamUtil__s_getInstance_0(), l_file)
+            If jt(jm_isAuthorized_2__hOS__xAuthenticationHelper_String(AuthenticationHelperUtil__s_getInstance_0(), l_authenticationHelper, l_filePath)) Then
+                l_inputStream = jm_getFile_1__hO__xAbFile(CloudStreamUtil__s_getInstance_0(), l_file)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -206,7 +206,7 @@ Function DownloadFileServlet__m_processRequest_2__pOO(ByVal this_ As LongInt, By
         If (jexc <> 0) Then
             Return 0
         End If
-        If jt(jnot(jm_close_1__hO(StreamUtil__s_getInstance_0(), l_inputStream))) Then
+        If jt(jnot(jm_close_1__hO__xInputStream(StreamUtil__s_getInstance_0(), l_inputStream))) Then
         End If
         If (jexc = 0) Then
             jexc = jsave_N72801
@@ -217,19 +217,19 @@ Function DownloadFileServlet__m_processRequest_2__pOO(ByVal this_ As LongInt, By
     End If
     Return 0
 End Function
-Function DownloadFileServlet__m_doGet_2__pOO(ByVal this_ As LongInt, ByVal p_request As LongInt, ByVal p_response As LongInt) As LongInt
+Function DownloadFileServlet__m_doGet_2__pOO__xHttpServletRequest_HttpServletResponse(ByVal this_ As LongInt, ByVal p_request As LongInt, ByVal p_response As LongInt) As LongInt
     Dim l_request As LongInt = p_request
     Dim l_response As LongInt = p_response
-    jm_processRequest_2__hOO(this_, l_request, l_response)
+    jm_processRequest_2__hOO__xHttpServletRequest_HttpServletResponse(this_, l_request, l_response)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function DownloadFileServlet__m_doPost_2__pOO(ByVal this_ As LongInt, ByVal p_request As LongInt, ByVal p_response As LongInt) As LongInt
+Function DownloadFileServlet__m_doPost_2__pOO__xHttpServletRequest_HttpServletResponse(ByVal this_ As LongInt, ByVal p_request As LongInt, ByVal p_response As LongInt) As LongInt
     Dim l_request As LongInt = p_request
     Dim l_response As LongInt = p_response
-    jm_processRequest_2__hOO(this_, l_request, l_response)
+    jm_processRequest_2__hOO__xHttpServletRequest_HttpServletResponse(this_, l_request, l_response)
     If (jexc <> 0) Then
         Return 0
     End If

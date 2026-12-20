@@ -53,24 +53,24 @@ Function BasePathFinderGraphVisitor__new_4(ByVal p_geographicMapInterface As Lon
     End If
     Return this_
 End Function
-Function BasePathFinderGraphVisitor__m_visit_3__pOOO(ByVal this_ As LongInt, ByVal p_graph As LongInt, ByVal p_startPathFindingNodeList As LongInt, ByVal p_endPathFindingNodeList As LongInt) As LongInt
+Function BasePathFinderGraphVisitor__m_visit_3__pOOO__xSimpleWeightedGraph_BasicArrayList_BasicArrayList(ByVal this_ As LongInt, ByVal p_graph As LongInt, ByVal p_startPathFindingNodeList As LongInt, ByVal p_endPathFindingNodeList As LongInt) As LongInt
     Dim l_graph As LongInt = p_graph
     Dim l_startPathFindingNodeList As LongInt = p_startPathFindingNodeList
     Dim l_endPathFindingNodeList As LongInt = p_endPathFindingNodeList
     Return 0
 End Function
-Function BasePathFinderGraphVisitor__m_fixPath_3__pOOO(ByVal this_ As LongInt, ByVal p_startPathFindingNodeList As LongInt, ByVal p_endPathFindingNodeList As LongInt, ByVal p_pathList As LongInt) As LongInt
+Function BasePathFinderGraphVisitor__m_fixPath_3__pOOO__xBasicArrayList_BasicArrayList_BasicArrayList(ByVal this_ As LongInt, ByVal p_startPathFindingNodeList As LongInt, ByVal p_endPathFindingNodeList As LongInt, ByVal p_pathList As LongInt) As LongInt
     Dim l_startPathFindingNodeList As LongInt = p_startPathFindingNodeList
     Dim l_endPathFindingNodeList As LongInt = p_endPathFindingNodeList
     Dim l_pathList As LongInt = p_pathList
     Scope
         Dim l_index As LongInt = ji((jm_size_0(l_startPathFindingNodeList) - 1))
-        Dim jfirst_N69098 As Boolean = True
+        Dim jfirst_N70307 As Boolean = True
         Do
-            If (Not jfirst_N69098) Then
+            If (Not jfirst_N70307) Then
                 l_index = ji((l_index - 1))
             End If
-            jfirst_N69098 = False
+            jfirst_N70307 = False
             If (Not jt(jb((l_index >= 0)))) Then
                 Exit Do
             End If
@@ -93,7 +93,7 @@ Function BasePathFinderGraphVisitor__m_fixPath_3__pOOO(ByVal this_ As LongInt, B
     End If
     Return 0
 End Function
-Function BasePathFinderGraphVisitor__m_isValid_1__pO(ByVal this_ As LongInt, ByVal p_graphPath As LongInt) As LongInt
+Function BasePathFinderGraphVisitor__m_isValid_1__pO__xGraphPath(ByVal this_ As LongInt, ByVal p_graphPath As LongInt) As LongInt
     Dim l_graphPath As LongInt = p_graphPath
     If jt(jb((jt(jb((jt(jb((jm_size_0(jm_getEdgeList_0(l_graphPath)) > BasePathFinderGraphVisitor__uget_edgeMinimum(this_)))) AndAlso jt(jb((jm_getWeight_0(l_graphPath) < BasePathFinderGraphVisitor__uget_maxPathWeight(this_))))))) AndAlso jt(jb((jm_getWeight_0(l_graphPath) > BasePathFinderGraphVisitor__uget_minPathWeight(this_))))))) Then
         Return 1
@@ -102,7 +102,7 @@ Function BasePathFinderGraphVisitor__m_isValid_1__pO(ByVal this_ As LongInt, ByV
     End If
     Return 0
 End Function
-Function BasePathFinderGraphVisitor__m_getInvalidReason_1__pO(ByVal this_ As LongInt, ByVal p_graphPath As LongInt) As LongInt
+Function BasePathFinderGraphVisitor__m_getInvalidReason_1__pO__xGraphPath(ByVal this_ As LongInt, ByVal p_graphPath As LongInt) As LongInt
     Dim l_graphPath As LongInt = p_graphPath
     Dim l_stringBuffer As LongInt = StringMaker__new_0()
     If (jexc <> 0) Then

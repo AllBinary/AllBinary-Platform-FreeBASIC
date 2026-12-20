@@ -81,12 +81,12 @@ Function NullIndexedAnimationFactory__m_getInstance_1__pI(ByVal this_ As LongInt
     Return NullIndexedAnimationFactory__uget_NULL_ANIMATION(this_)
     Return 0
 End Function
-Function NullIndexedAnimationFactory__m_getInstanceAnimation_1__pO(ByVal this_ As LongInt, ByVal p_animationInterface As LongInt) As LongInt
+Function NullIndexedAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation(ByVal this_ As LongInt, ByVal p_animationInterface As LongInt) As LongInt
     Dim l_animationInterface As LongInt = p_animationInterface
     Return NullIndexedAnimationFactory__uget_NULL_ANIMATION(this_)
     Return 0
 End Function
-Function NullIndexedAnimationFactory__m_setInitialScale_1__pO(ByVal this_ As LongInt, ByVal p_scaleProperties As LongInt) As LongInt
+Function NullIndexedAnimationFactory__m_setInitialScale_1__pO__xScaleProperties(ByVal this_ As LongInt, ByVal p_scaleProperties As LongInt) As LongInt
     Dim l_scaleProperties As LongInt = p_scaleProperties
     Return 0
 End Function

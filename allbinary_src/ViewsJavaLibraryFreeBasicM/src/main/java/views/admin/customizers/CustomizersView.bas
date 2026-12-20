@@ -58,7 +58,7 @@ Function CustomizersView__new_1(ByVal p_transformInfoInterface As LongInt) As Lo
     End If
     Return this_
 End Function
-Function CustomizersView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function CustomizersView__m_toXmlNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Do
         Dim l_node As LongInt = jm_createElement_1__hS(l_document, TransformTemplateCustomizersData__sget_NAME())
@@ -75,12 +75,12 @@ Function CustomizersView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_docu
         End If
         Scope
             Dim l_index As LongInt = 0
-            Dim jfirst_N73153 As Boolean = True
+            Dim jfirst_N74451 As Boolean = True
             Do
-                If (Not jfirst_N73153) Then
+                If (Not jfirst_N74451) Then
                     l_index = ji((l_index + 1))
                 End If
-                jfirst_N73153 = False
+                jfirst_N74451 = False
                 If (Not jt(jb((l_index < l_size)))) Then
                     Exit Do
                 End If
@@ -103,18 +103,18 @@ Function CustomizersView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_docu
         If (jexc <> 0) Then
             Exit Do
         End If
-        Arrays__s_sort_2__hAO(l_objectArray, StringComparator__new_0())
+        Arrays__s_sort_2__hAO__xAnyA_StringComparator(l_objectArray, StringComparator__new_0())
         If (jexc <> 0) Then
             Exit Do
         End If
         Scope
             Dim l_index As LongInt = 0
-            Dim jfirst_N73675 As Boolean = True
+            Dim jfirst_N74973 As Boolean = True
             Do
-                If (Not jfirst_N73675) Then
+                If (Not jfirst_N74973) Then
                     l_index = ji((l_index + 1))
                 End If
-                jfirst_N73675 = False
+                jfirst_N74973 = False
                 If (Not jt(jb((l_index < jr_alen(l_objectArray))))) Then
                     Exit Do
                 End If
@@ -122,11 +122,11 @@ Function CustomizersView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_docu
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                Dim l_viewNameNode As LongInt = ModDomHelper__s_createNameValueNodes_4__hOSSS(l_document, TransformTemplateCustomizerData__sget_NAME(), l_viewName, jm_getPageNameHack_2__hSS(TransformTemplateCustomizerUtil__s_getInstance_0(), l_viewName, jm_getStoreName_0(jm_getWeblisketSession_0(this_))))
+                Dim l_viewNameNode As LongInt = ModDomHelper__s_createNameValueNodes_4__hOSSS__xDocument_String_String_String(l_document, TransformTemplateCustomizerData__sget_NAME(), l_viewName, jm_getPageNameHack_2__hSS(TransformTemplateCustomizerUtil__s_getInstance_0(), l_viewName, jm_getStoreName_0(jm_getWeblisketSession_0(this_))))
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                jm_appendChild_1__hO(l_node, l_viewNameNode)
+                jm_appendChild_1__hO__xNode(l_node, l_viewNameNode)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -155,7 +155,7 @@ Function CustomizersView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_docu
     Return 0
 End Function
 Function CustomizersView__m_addDomNodeInterfaces_0(ByVal this_ As LongInt) As LongInt
-    jm_addDomNodeInterface_1__hO(this_, this_)
+    jm_addDomNodeInterface_1__hO__xDomNodeInterface(this_, this_)
     If (jexc <> 0) Then
         Return 0
     End If

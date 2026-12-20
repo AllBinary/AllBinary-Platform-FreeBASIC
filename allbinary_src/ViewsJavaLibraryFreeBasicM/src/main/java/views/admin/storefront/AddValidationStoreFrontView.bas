@@ -69,7 +69,7 @@ Function AddValidationStoreFrontView__m_isValid_0(ByVal this_ As LongInt) As Lon
         If jt(jb((StoreFrontFactory__s_getInstance_1__hS(jm_getName_0(AddValidationStoreFrontView__uget_newStoreFrontInterface(this_))) <> 0))) Then
             l_valid = 0
         End If
-        If jt(jm_isFile_0(AbFile__s_createAbFileFromAbPath_1__hO(AbPath__new_2(jm_getStoreViewsPath_0(this_), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))))) Then
+        If jt(jm_isFile_0(AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(AbPath__new_2(jm_getStoreViewsPath_0(this_), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))))) Then
             l_valid = 0
         End If
         Return l_valid
@@ -129,7 +129,7 @@ Function AddValidationStoreFrontView__m_validationInfo_0(ByVal this_ As LongInt)
                 Exit Do
             End If
         End If
-        If jt(jm_isFile_0(AbFile__s_createAbFileFromAbPath_1__hO(AbPath__new_2(jm_getStoreViewsPath_0(this_), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))))) Then
+        If jt(jm_isFile_0(AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(AbPath__new_2(jm_getStoreViewsPath_0(this_), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))))) Then
             jm_append_1__hS(l_stringBuffer, jr_str(!"Store name clashes with template name<br/>"))
             If (jexc <> 0) Then
                 Exit Do
@@ -158,7 +158,7 @@ Function AddValidationStoreFrontView__m_toValidationInfoDoc_0(ByVal this_ As Lon
     Return 0
     Return 0
 End Function
-Function AddValidationStoreFrontView__m_toValidationInfoNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function AddValidationStoreFrontView__m_toValidationInfoNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Return 0
     Return 0

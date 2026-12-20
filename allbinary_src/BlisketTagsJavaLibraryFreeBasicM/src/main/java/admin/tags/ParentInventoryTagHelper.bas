@@ -59,7 +59,7 @@ Function ParentInventoryTagHelper__s_getInstance_0() As LongInt
     Return ParentInventoryTagHelper__sget_instance()
     Return 0
 End Function
-Function ParentInventoryTagHelper__m_isValid_2__pOO(ByVal this_ As LongInt, ByVal p_tagClass As LongInt, ByVal p_parentTag As LongInt) As LongInt
+Function ParentInventoryTagHelper__m_isValid_2__pOO__xAny_Tag(ByVal this_ As LongInt, ByVal p_tagClass As LongInt, ByVal p_parentTag As LongInt) As LongInt
     Dim l_tagClass As LongInt = p_tagClass
     Dim l_parentTag As LongInt = p_parentTag
     If jt(jb((l_parentTag = 0))) Then

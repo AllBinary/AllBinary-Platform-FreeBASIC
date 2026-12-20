@@ -59,9 +59,9 @@ Function HttpFilePermissionsUtil__s_getInstance_0() As LongInt
     Return HttpFilePermissionsUtil__sget_instance()
     Return 0
 End Function
-Function HttpFilePermissionsUtil__m_create_1__pO(ByVal this_ As LongInt, ByVal p_path As LongInt) As LongInt
+Function HttpFilePermissionsUtil__m_create_1__pO__xAbPath(ByVal this_ As LongInt, ByVal p_path As LongInt) As LongInt
     Dim l_path As LongInt = p_path
-    Dim l_file As LongInt = AbFile__s_createAbFileFromAbPath_1__hO(l_path)
+    Dim l_file As LongInt = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_path)
     If (jexc <> 0) Then
         Return 0
     End If

@@ -65,7 +65,7 @@ Function StoreTagWorkFlowFactory__new_0() As LongInt
     End If
     Return this_
 End Function
-Function StoreTagWorkFlowFactory__m_getInstance_3__pOOO(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_propertiesHashMap As LongInt, ByVal p_pageContext As LongInt) As LongInt
+Function StoreTagWorkFlowFactory__m_getInstance_3__pOOO__xAbeClientInformationInterface_HashMap_PageContext(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_propertiesHashMap As LongInt, ByVal p_pageContext As LongInt) As LongInt
     Dim l_abeClientInformation As LongInt = p_abeClientInformation
     Dim l_propertiesHashMap As LongInt = p_propertiesHashMap
     Dim l_pageContext As LongInt = p_pageContext
@@ -116,7 +116,7 @@ Function StoreTagWorkFlowFactory__m_getInstance_3__pOOO(ByVal this_ As LongInt, 
         If (jexc <> 0) Then
             Exit Do
         End If
-        jr_aset(l_classes, 1, jm_getClass_2__hOS(AbeFactory__s_getInstance_0(), l_abeClientInformation, jr_str(!"javax.servlet.jsp.PageContext")))
+        jr_aset(l_classes, 1, jm_getClass_2__hOS__xAbeClientInformationInterface_String(AbeFactory__s_getInstance_0(), l_abeClientInformation, jr_str(!"javax.servlet.jsp.PageContext")))
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -128,7 +128,7 @@ Function StoreTagWorkFlowFactory__m_getInstance_3__pOOO(ByVal this_ As LongInt, 
         If (jexc <> 0) Then
             Exit Do
         End If
-        Return jm_getInstance_4__hOSAA(AbeFactory__s_getInstance_0(), l_abeClientInformation, l_workFlowClassName, l_classes, l_params)
+        Return jm_getInstance_4__hOSAA__xAbeClientInformationInterface_String_ClassA_AnyA(AbeFactory__s_getInstance_0(), l_abeClientInformation, l_workFlowClassName, l_classes, l_params)
         Exit Do
     Loop
     If ((jexc <> 0) AndAlso (jr_catch(jcid_LicensingException))) Then

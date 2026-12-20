@@ -69,7 +69,7 @@ Function NoHighScoresFactory__new_0() As LongInt
     End If
     Return this_
 End Function
-Function NoHighScoresFactory__m_fetchHighScores_2__pOO(ByVal this_ As LongInt, ByVal p_gameInfo As LongInt, ByVal p_highScoresResultsListener As LongInt) As LongInt
+Function NoHighScoresFactory__m_fetchHighScores_2__pOO__xGameInfo_HighScoresResultsListener(ByVal this_ As LongInt, ByVal p_gameInfo As LongInt, ByVal p_highScoresResultsListener As LongInt) As LongInt
     Dim l_gameInfo As LongInt = p_gameInfo
     Dim l_highScoresResultsListener As LongInt = p_highScoresResultsListener
     jm_putF_3__hSOS(NoHighScoresFactory__uget_logUtil(this_), jr_str(!"Getting No HighScores"), this_, jr_str(!"fetchHighScores"))

@@ -52,7 +52,7 @@ Function SWTBlackPaintable__new_0() As LongInt
     End If
     Return this_
 End Function
-Function SWTBlackPaintable__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function SWTBlackPaintable__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     jm_setBasicColorP_2__hOO(SWTBlackPaintable__uget_basicSetColorUtil(this_), l_graphics, SWTBlackPaintable__uget_BLACK(this_))
     If (jexc <> 0) Then

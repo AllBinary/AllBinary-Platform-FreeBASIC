@@ -75,29 +75,29 @@ Function DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__new_2(ByVa
     End If
     Return this_
 End Function
-Function DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__m_visit_1__pO(ByVal this_ As LongInt, ByVal p_file As LongInt) As LongInt
+Function DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__m_visit_1__pO__xAbFile(ByVal this_ As LongInt, ByVal p_file As LongInt) As LongInt
     Dim l_file As LongInt = p_file
     If jt(jm_isDirectory_0(l_file)) Then
         Return 1
     End If
     If jt(jb((jt(jb((DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_includesString(this_) = 0))) OrElse jt(jb((jm_indexOf_1__hS(jm_getAbsolutePath_0(l_file), DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_includesString(this_)) >= 0)))))) Then
-        Return IncludeFileExtensionsBooleanFileVisitor__m_visit_1__hO(this_, l_file)
+        Return IncludeFileExtensionsBooleanFileVisitor__m_visit_1__hO__xAbFile(this_, l_file)
     Else
         Return 0
     End If
     Return 0
 End Function
-Function DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__m_visit_2__pOS(ByVal this_ As LongInt, ByVal p_file As LongInt, ByVal p_fileNameString As LongInt) As LongInt
+Function DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__m_visit_2__pOS__xAbFile_String(ByVal this_ As LongInt, ByVal p_file As LongInt, ByVal p_fileNameString As LongInt) As LongInt
     Dim l_file As LongInt = p_file
     Dim l_fileNameString As LongInt = p_fileNameString
     Dim l_filePath As LongInt = jm_getPath_0(l_file)
     If (jexc <> 0) Then
         Return 0
     End If
-    If jt(IncludeFileExtensionsBooleanFileVisitor__m_visit_2__hOS(this_, l_file, l_fileNameString)) Then
+    If jt(IncludeFileExtensionsBooleanFileVisitor__m_visit_2__hOS__xAbFile_String(this_, l_file, l_fileNameString)) Then
         If jt(jnot((jb((jt(jb((jt(jm_contains_1__hS(l_filePath, jgetf_APPLICATION(DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_trackedStrings(this_)))) OrElse jt(jm_contains_1__hS(l_filePath, jgetf_APP(DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_trackedStrings(this_))))))) OrElse jt(jm_contains_1__hS(l_filePath, jgetf_HTML_TEMP(DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_trackedStrings(this_))))))))) Then
             If jt(jnot((jb((jt(jm_contains_1__hS(l_filePath, jgetf_TARGET_PATH_WINDOWS(DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_trackedStrings(this_)))) OrElse jt(jm_contains_1__hS(l_filePath, jgetf_TARGET_PATH_UNIX(DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_trackedStrings(this_))))))))) Then
-                If jt(jm_isTracked_1__hO(DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_gitProcessHelper(this_), l_file)) Then
+                If jt(jm_isTracked_1__hO__xAbFile(DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_gitProcessHelper(this_), l_file)) Then
                     Return 1
                 Else
                 End If

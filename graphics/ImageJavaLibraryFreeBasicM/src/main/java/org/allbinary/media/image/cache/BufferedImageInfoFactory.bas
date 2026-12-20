@@ -89,7 +89,7 @@ Function BufferedImageInfoFactory__s_getInstance_3__pIII(ByVal p_width As LongIn
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_put_2__hSO(BufferedImageInfoFactory__sget_hashMap(), l_key, l_bufferedImageInfo)
+        jm_put_2__hSO__xString_BufferedImageInfo(BufferedImageInfoFactory__sget_hashMap(), l_key, l_bufferedImageInfo)
         If (jexc <> 0) Then
             Return 0
         End If

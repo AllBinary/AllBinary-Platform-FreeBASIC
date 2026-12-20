@@ -73,13 +73,13 @@ Function ImageJ2SERotationUtil__new_0() As LongInt
     End If
     Return this_
 End Function
-Function ImageJ2SERotationUtil__m_getRotatedImage_2__pOI(ByVal this_ As LongInt, ByVal p_bufferedImage As LongInt, ByVal p_totalAngle As LongInt) As LongInt
+Function ImageJ2SERotationUtil__m_getRotatedImage_2__pOI__xImage_int(ByVal this_ As LongInt, ByVal p_bufferedImage As LongInt, ByVal p_totalAngle As LongInt) As LongInt
     Dim l_bufferedImage As LongInt = p_bufferedImage
     Dim l_totalAngle As LongInt = p_totalAngle
-    Return jm_getRotatedImageRadians_2__hOD(this_, l_bufferedImage, jd((jf(jd((jf(ImageJ2SERotationUtil__uget_TWO_PIE(this_)) * jf(jl2d(l_totalAngle))))) / jf(jd(360.0)))))
+    Return jm_getRotatedImageRadians_2__hOD__xImage_double(this_, l_bufferedImage, jd((jf(jd((jf(ImageJ2SERotationUtil__uget_TWO_PIE(this_)) * jf(jl2d(l_totalAngle))))) / jf(jd(360.0)))))
     Return 0
 End Function
-Function ImageJ2SERotationUtil__m_getRotatedImageRadians_2__pOD(ByVal this_ As LongInt, ByVal p_bufferedImage As LongInt, ByVal p_radians As LongInt) As LongInt
+Function ImageJ2SERotationUtil__m_getRotatedImageRadians_2__pOD__xImage_double(ByVal this_ As LongInt, ByVal p_bufferedImage As LongInt, ByVal p_radians As LongInt) As LongInt
     Dim l_bufferedImage As LongInt = p_bufferedImage
     Dim l_radians As LongInt = p_radians
     Dim l_newBufferedImage As LongInt = jm_create_2__hUU(ImageJ2SERotationUtil__uget_imageUtil(this_), jm_getWidth_1__hN(l_bufferedImage, 0), jm_getHeight_1__hN(l_bufferedImage, 0))
@@ -89,7 +89,7 @@ Function ImageJ2SERotationUtil__m_getRotatedImageRadians_2__pOD(ByVal this_ As L
     Return jm_drawRotatedImageRadians_4__hOOUD(this_, l_bufferedImage, l_newBufferedImage, jm_createGraphics_0(l_newBufferedImage), l_radians)
     Return 0
 End Function
-Function ImageJ2SERotationUtil__m_drawRotatedImageRadians_4__pOOOD(ByVal this_ As LongInt, ByVal p_bufferedImage As LongInt, ByVal p_newBufferedImage As LongInt, ByVal p_g As LongInt, ByVal p_radians As LongInt) As LongInt
+Function ImageJ2SERotationUtil__m_drawRotatedImageRadians_4__pOOOD__xImage_BufferedImage_Graphics2D_double(ByVal this_ As LongInt, ByVal p_bufferedImage As LongInt, ByVal p_newBufferedImage As LongInt, ByVal p_g As LongInt, ByVal p_radians As LongInt) As LongInt
     Dim l_bufferedImage As LongInt = p_bufferedImage
     Dim l_newBufferedImage As LongInt = p_newBufferedImage
     Dim l_g As LongInt = p_g
@@ -109,7 +109,7 @@ Function ImageJ2SERotationUtil__m_drawRotatedImageRadians_4__pOOOD(ByVal this_ A
     Return l_newBufferedImage
     Return 0
 End Function
-Function ImageJ2SERotationUtil__m_rotateImage_3__pOOI(ByVal this_ As LongInt, ByVal p_bufferedImage As LongInt, ByVal p_newBufferedImage As LongInt, ByVal p_totalAngle As LongInt) As LongInt
+Function ImageJ2SERotationUtil__m_rotateImage_3__pOOI__xImage_BufferedImage_int(ByVal this_ As LongInt, ByVal p_bufferedImage As LongInt, ByVal p_newBufferedImage As LongInt, ByVal p_totalAngle As LongInt) As LongInt
     Dim l_bufferedImage As LongInt = p_bufferedImage
     Dim l_newBufferedImage As LongInt = p_newBufferedImage
     Dim l_totalAngle As LongInt = p_totalAngle
@@ -125,10 +125,10 @@ Function ImageJ2SERotationUtil__m_rotateImage_3__pOOI(ByVal this_ As LongInt, By
     If (jexc <> 0) Then
         Return 0
     End If
-    Return jm_drawRotatedImageRadians_4__hOOOD(this_, l_bufferedImage, l_newBufferedImage, l_g, jd((jf(jd((jf(ImageJ2SERotationUtil__uget_TWO_PIE(this_)) * jf(jl2d(l_totalAngle))))) / jf(jd(360.0)))))
+    Return jm_drawRotatedImageRadians_4__hOOOD__xImage_BufferedImage_Graphics2D_double(this_, l_bufferedImage, l_newBufferedImage, l_g, jd((jf(jd((jf(ImageJ2SERotationUtil__uget_TWO_PIE(this_)) * jf(jl2d(l_totalAngle))))) / jf(jd(360.0)))))
     Return 0
 End Function
-Function ImageJ2SERotationUtil__m_createRotatedImage_3__pOOI(ByVal this_ As LongInt, ByVal p_bufferedImage As LongInt, ByVal p_newBufferedImage As LongInt, ByVal p_totalAngle As LongInt) As LongInt
+Function ImageJ2SERotationUtil__m_createRotatedImage_3__pOOI__xImage_BufferedImage_int(ByVal this_ As LongInt, ByVal p_bufferedImage As LongInt, ByVal p_newBufferedImage As LongInt, ByVal p_totalAngle As LongInt) As LongInt
     Dim l_bufferedImage As LongInt = p_bufferedImage
     Dim l_newBufferedImage As LongInt = p_newBufferedImage
     Dim l_totalAngle As LongInt = p_totalAngle
@@ -136,10 +136,10 @@ Function ImageJ2SERotationUtil__m_createRotatedImage_3__pOOI(ByVal this_ As Long
     If (jexc <> 0) Then
         Return 0
     End If
-    Return jm_drawRotatedImageRadians_4__hOOOD(this_, l_bufferedImage, l_newBufferedImage, l_g, jd((jf(jd((jf(ImageJ2SERotationUtil__uget_TWO_PIE(this_)) * jf(jl2d(l_totalAngle))))) / jf(jd(360.0)))))
+    Return jm_drawRotatedImageRadians_4__hOOOD__xImage_BufferedImage_Graphics2D_double(this_, l_bufferedImage, l_newBufferedImage, l_g, jd((jf(jd((jf(ImageJ2SERotationUtil__uget_TWO_PIE(this_)) * jf(jl2d(l_totalAngle))))) / jf(jd(360.0)))))
     Return 0
 End Function
-Function ImageJ2SERotationUtil__m_getRotatedImages_3__pOII(ByVal this_ As LongInt, ByVal p_bufferedImage As LongInt, ByVal p_numberOfFrames As LongInt, ByVal p_totalAngle As LongInt) As LongInt
+Function ImageJ2SERotationUtil__m_getRotatedImages_3__pOII__xImage_int_int(ByVal this_ As LongInt, ByVal p_bufferedImage As LongInt, ByVal p_numberOfFrames As LongInt, ByVal p_totalAngle As LongInt) As LongInt
     Dim l_bufferedImage As LongInt = p_bufferedImage
     Dim l_numberOfFrames As LongInt = p_numberOfFrames
     Dim l_totalAngle As LongInt = p_totalAngle
@@ -151,17 +151,17 @@ Function ImageJ2SERotationUtil__m_getRotatedImages_3__pOII(ByVal this_ As LongIn
     Dim l_size As LongInt = jr_alen(l_bufferedImageArray)
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N72905 As Boolean = True
+        Dim jfirst_N72932 As Boolean = True
         Do
-            If (Not jfirst_N72905) Then
+            If (Not jfirst_N72932) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N72905 = False
+            jfirst_N72932 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
             Dim l_radians As LongInt = jd((jf((jd((jf(l_arc) / jf(jl2d(l_size)))))) * jf(jl2d(l_index))))
-            jr_aset(l_bufferedImageArray, l_index, jm_getRotatedImageRadians_2__hOD(this_, l_bufferedImage, l_radians))
+            jr_aset(l_bufferedImageArray, l_index, jm_getRotatedImageRadians_2__hOD__xImage_double(this_, l_bufferedImage, l_radians))
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -173,7 +173,7 @@ Function ImageJ2SERotationUtil__m_getRotatedImages_3__pOII(ByVal this_ As LongIn
     Return l_bufferedImageArray
     Return 0
 End Function
-Function ImageJ2SERotationUtil__m_createSpriteImage_1__pA(ByVal this_ As LongInt, ByVal p_bufferedImageArray As LongInt) As LongInt
+Function ImageJ2SERotationUtil__m_createSpriteImage_1__pA__xBufferedImageA(ByVal this_ As LongInt, ByVal p_bufferedImageArray As LongInt) As LongInt
     Dim l_bufferedImageArray As LongInt = p_bufferedImageArray
     Dim l_columns As LongInt = 9
     Dim l_rows As LongInt = 0
@@ -202,12 +202,12 @@ Function ImageJ2SERotationUtil__m_createSpriteImage_1__pA(ByVal this_ As LongInt
     Dim l_nextBufferedImage As LongInt = 0
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N73792 As Boolean = True
+        Dim jfirst_N73819 As Boolean = True
         Do
-            If (Not jfirst_N73792) Then
+            If (Not jfirst_N73819) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N73792 = False
+            jfirst_N73819 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If

@@ -47,7 +47,7 @@ Function CategoryPropertiesView__new_1(ByVal p_categoryPropertiesInterface As Lo
     End If
     Return this_
 End Function
-Function CategoryPropertiesView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function CategoryPropertiesView__m_toXmlNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Dim l_categoryNode As LongInt = jm_createElement_1__hS(l_document, jgetf_NAME(CategoryData__s_getInstance_0()))
     If (jexc <> 0) Then

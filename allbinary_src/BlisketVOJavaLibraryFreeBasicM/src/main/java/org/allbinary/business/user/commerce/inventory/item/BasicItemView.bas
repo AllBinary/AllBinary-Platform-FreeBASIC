@@ -61,7 +61,7 @@ Function BasicItemView__new_2(ByVal p_itemInterface As LongInt, ByVal p_vector A
     End If
     Return this_
 End Function
-Function BasicItemView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function BasicItemView__m_toXmlNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     If jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRODUCTSEARCHLOGGING(LogConfigTypeFactory__s_getInstance_0()))) Then
         jm_putF_3__hSOS(BasicItemView__uget_logUtil(this_), jgetf_START(BasicItemView__uget_commonStrings(this_)), this_, jr_str(!"toXmlNode"))
@@ -100,12 +100,12 @@ Function BasicItemView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_docume
     Dim l_size2 As LongInt = jr_alen(l_nameArray)
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N70931 As Boolean = True
+        Dim jfirst_N72059 As Boolean = True
         Do
-            If (Not jfirst_N70931) Then
+            If (Not jfirst_N72059) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N70931 = False
+            jfirst_N72059 = False
             If (Not jt(jb((l_index < l_size2)))) Then
                 Exit Do
             End If
@@ -121,7 +121,7 @@ Function BasicItemView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_docume
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, l_name, l_value))
+            jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, l_name, l_value))
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -130,11 +130,11 @@ Function BasicItemView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_docume
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_totalNode As LongInt = ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, jgetf_TOTAL(BasicItemView__uget_basicItemData(this_)), jm_toString_0(jm_getTotal_0(BasicItemView__uget_itemInterface(this_))))
+    Dim l_totalNode As LongInt = ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, jgetf_TOTAL(BasicItemView__uget_basicItemData(this_)), jm_toString_0(jm_getTotal_0(BasicItemView__uget_itemInterface(this_))))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_appendChild_1__hO(l_node, l_totalNode)
+    jm_appendChild_1__hO__xNode(l_node, l_totalNode)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -144,12 +144,12 @@ Function BasicItemView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_docume
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N71420 As Boolean = True
+        Dim jfirst_N72548 As Boolean = True
         Do
-            If (Not jfirst_N71420) Then
+            If (Not jfirst_N72548) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N71420 = False
+            jfirst_N72548 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -157,11 +157,11 @@ Function BasicItemView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_docume
             If (jexc <> 0) Then
                 Exit Do
             End If
-            Dim l_customNode As LongInt = jm_toXmlNode_1__hO(l_domNodeInterface, l_document)
+            Dim l_customNode As LongInt = jm_toXmlNode_1__hO__xDocument(l_domNodeInterface, l_document)
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_appendChild_1__hO(l_node, l_customNode)
+            jm_appendChild_1__hO__xNode(l_node, l_customNode)
             If (jexc <> 0) Then
                 Exit Do
             End If

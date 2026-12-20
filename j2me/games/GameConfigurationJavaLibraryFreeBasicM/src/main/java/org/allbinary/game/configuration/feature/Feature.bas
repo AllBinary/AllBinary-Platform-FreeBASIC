@@ -76,7 +76,7 @@ Function Feature__s_add_2__pSO(ByVal p_name As LongInt, ByVal p_gameFeature As L
     Feature__clinit()
     Dim l_name As LongInt = p_name
     Dim l_gameFeature As LongInt = p_gameFeature
-    jm_put_2__hSO(Feature__sget_hashtable(), l_name, l_gameFeature)
+    jm_put_2__hSO__xString_Feature(Feature__sget_hashtable(), l_name, l_gameFeature)
     If (jexc <> 0) Then
         Return 0
     End If

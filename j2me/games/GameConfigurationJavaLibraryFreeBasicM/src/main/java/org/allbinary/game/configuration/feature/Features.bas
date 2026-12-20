@@ -87,66 +87,66 @@ Function Features__new_0() As LongInt
     End If
     Return this_
 End Function
-Function Features__m_addDefault_1__pO(ByVal this_ As LongInt, ByVal p_gameFeature As LongInt) As LongInt
+Function Features__m_addDefault_1__pO__xFeature(ByVal this_ As LongInt, ByVal p_gameFeature As LongInt) As LongInt
     Dim l_gameFeature As LongInt = p_gameFeature
-    jm_add_1__hO(this_, l_gameFeature)
+    jm_add_1__hO__xFeature(this_, l_gameFeature)
     If (jexc <> 0) Then
         Return 0
     End If
-    If jt(jnot(jm_contains_1__hO(Features__uget_defaultList(this_), l_gameFeature))) Then
-        jm_add_1__hO(Features__uget_defaultList(this_), l_gameFeature)
+    If jt(jnot(jm_contains_1__hO__xFeature(Features__uget_defaultList(this_), l_gameFeature))) Then
+        jm_add_1__hO__xFeature(Features__uget_defaultList(this_), l_gameFeature)
         If (jexc <> 0) Then
             Return 0
         End If
     End If
     Return 0
 End Function
-Function Features__m_add_1__pO(ByVal this_ As LongInt, ByVal p_gameFeature As LongInt) As LongInt
+Function Features__m_add_1__pO__xFeature(ByVal this_ As LongInt, ByVal p_gameFeature As LongInt) As LongInt
     Dim l_gameFeature As LongInt = p_gameFeature
-    If jt(jnot(jm_contains_1__hO(Features__uget_list(this_), l_gameFeature))) Then
+    If jt(jnot(jm_contains_1__hO__xFeature(Features__uget_list(this_), l_gameFeature))) Then
         jm_putF_3__hSOS(Features__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_0(l_gameFeature))), this_, jgetf_ADD(Features__uget_commonStrings(this_)))
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_add_1__hO(Features__uget_list(this_), l_gameFeature)
+        jm_add_1__hO__xFeature(Features__uget_list(this_), l_gameFeature)
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_fireEvent_1__hO(GameFeatureEventHandler__s_getInstance_0(), GameFeatureEvent__new_2(l_gameFeature, jm_toString_0(l_gameFeature)))
+        jm_fireEvent_1__hO__xGameFeatureEvent(GameFeatureEventHandler__s_getInstance_0(), GameFeatureEvent__new_2(l_gameFeature, jm_toString_0(l_gameFeature)))
         If (jexc <> 0) Then
             Return 0
         End If
     End If
     Return 0
 End Function
-Function Features__m_removeDefault_1__pO(ByVal this_ As LongInt, ByVal p_gameFeature As LongInt) As LongInt
+Function Features__m_removeDefault_1__pO__xFeature(ByVal this_ As LongInt, ByVal p_gameFeature As LongInt) As LongInt
     Dim l_gameFeature As LongInt = p_gameFeature
     jm_putF_3__hSOS(Features__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_0(l_gameFeature))), this_, jr_str(!"removeDefault"))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_remove_1__hO(this_, l_gameFeature)
+    jm_remove_1__hO__xFeature(this_, l_gameFeature)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_remove_1__hO(Features__uget_defaultList(this_), l_gameFeature)
+    jm_remove_1__hO__xFeature(Features__uget_defaultList(this_), l_gameFeature)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function Features__m_remove_1__pO(ByVal this_ As LongInt, ByVal p_gameFeature As LongInt) As LongInt
+Function Features__m_remove_1__pO__xFeature(ByVal this_ As LongInt, ByVal p_gameFeature As LongInt) As LongInt
     Dim l_gameFeature As LongInt = p_gameFeature
-    If jt(jm_contains_1__hO(Features__uget_list(this_), l_gameFeature)) Then
+    If jt(jm_contains_1__hO__xFeature(Features__uget_list(this_), l_gameFeature)) Then
         jm_putF_3__hSOS(Features__uget_logUtil(this_), jgetf_START(Features__uget_commonStrings(this_)), this_, jgetf_REMOVE(Features__uget_commonStrings(this_)))
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_remove_1__hO(Features__uget_list(this_), l_gameFeature)
+        jm_remove_1__hO__xFeature(Features__uget_list(this_), l_gameFeature)
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_fireEvent_1__hO(GameFeatureEventHandler__s_getInstance_0(), GameFeatureEvent__new_2(l_gameFeature, jm_toString_0(l_gameFeature)))
+        jm_fireEvent_1__hO__xGameFeatureEvent(GameFeatureEventHandler__s_getInstance_0(), GameFeatureEvent__new_2(l_gameFeature, jm_toString_0(l_gameFeature)))
         If (jexc <> 0) Then
             Return 0
         End If
@@ -253,25 +253,25 @@ Function Features__m_init_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function Features__m_isDefault_1__pO(ByVal this_ As LongInt, ByVal p_gameFeature As LongInt) As LongInt
+Function Features__m_isDefault_1__pO__xFeature(ByVal this_ As LongInt, ByVal p_gameFeature As LongInt) As LongInt
     Dim l_gameFeature As LongInt = p_gameFeature
-    Return jm_contains_1__hO(Features__uget_defaultList(this_), l_gameFeature)
+    Return jm_contains_1__hO__xFeature(Features__uget_defaultList(this_), l_gameFeature)
     Return 0
 End Function
-Function Features__m_isFeature_1__pO(ByVal this_ As LongInt, ByVal p_gameFeature As LongInt) As LongInt
+Function Features__m_isFeature_1__pO__xFeature(ByVal this_ As LongInt, ByVal p_gameFeature As LongInt) As LongInt
     Dim l_gameFeature As LongInt = p_gameFeature
-    Return jm_contains_1__hO(Features__uget_list(this_), l_gameFeature)
+    Return jm_contains_1__hO__xFeature(Features__uget_list(this_), l_gameFeature)
     Return 0
 End Function
-Function Features__m_toggle_1__pO(ByVal this_ As LongInt, ByVal p_gameFeature As LongInt) As LongInt
+Function Features__m_toggle_1__pO__xFeature(ByVal this_ As LongInt, ByVal p_gameFeature As LongInt) As LongInt
     Dim l_gameFeature As LongInt = p_gameFeature
-    If jt(jm_isFeature_1__hO(this_, l_gameFeature)) Then
-        jm_remove_1__hO(this_, l_gameFeature)
+    If jt(jm_isFeature_1__hO__xFeature(this_, l_gameFeature)) Then
+        jm_remove_1__hO__xFeature(this_, l_gameFeature)
         If (jexc <> 0) Then
             Return 0
         End If
     Else
-        jm_add_1__hO(this_, l_gameFeature)
+        jm_add_1__hO__xFeature(this_, l_gameFeature)
         If (jexc <> 0) Then
             Return 0
         End If

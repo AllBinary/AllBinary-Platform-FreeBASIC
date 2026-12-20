@@ -50,24 +50,24 @@ Function PathFindingNodeCostInfoFactory__new_1(ByVal p_max As LongInt) As LongIn
     End If
     Return this_
 End Function
-Function PathFindingNodeCostInfoFactory__m_create_5__pOOOLL(ByVal this_ As LongInt, ByVal p_geographicMapInterface As LongInt, ByVal p_goingToGeographicMapCellPosition As LongInt, ByVal p_geographicMapCellPosition As LongInt, ByVal p_costFromStart As LongInt, ByVal p_costToEnd As LongInt) As LongInt
+Function PathFindingNodeCostInfoFactory__m_create_5__pOOOLL__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition_long_long(ByVal this_ As LongInt, ByVal p_geographicMapInterface As LongInt, ByVal p_goingToGeographicMapCellPosition As LongInt, ByVal p_geographicMapCellPosition As LongInt, ByVal p_costFromStart As LongInt, ByVal p_costToEnd As LongInt) As LongInt
     Dim l_geographicMapInterface As LongInt = p_geographicMapInterface
     Dim l_goingToGeographicMapCellPosition As LongInt = p_goingToGeographicMapCellPosition
     Dim l_geographicMapCellPosition As LongInt = p_geographicMapCellPosition
     Dim l_costFromStart As LongInt = p_costFromStart
     Dim l_costToEnd As LongInt = p_costToEnd
-    jm_getInstance_4__hOOLL(this_, l_goingToGeographicMapCellPosition, l_geographicMapCellPosition, l_costFromStart, l_costToEnd)
+    jm_getInstance_4__hOOLL__xGeographicMapCellPosition_GeographicMapCellPosition_long_long(this_, l_goingToGeographicMapCellPosition, l_geographicMapCellPosition, l_costFromStart, l_costToEnd)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function PathFindingNodeCostInfoFactory__m_getInstance_4__pOOLL(ByVal this_ As LongInt, ByVal p_goingToGeographicMapCellPosition As LongInt, ByVal p_geographicMapCellPosition As LongInt, ByVal p_costFromStart As LongInt, ByVal p_costToEnd As LongInt) As LongInt
+Function PathFindingNodeCostInfoFactory__m_getInstance_4__pOOLL__xGeographicMapCellPosition_GeographicMapCellPosition_long_long(ByVal this_ As LongInt, ByVal p_goingToGeographicMapCellPosition As LongInt, ByVal p_geographicMapCellPosition As LongInt, ByVal p_costFromStart As LongInt, ByVal p_costToEnd As LongInt) As LongInt
     Dim l_goingToGeographicMapCellPosition As LongInt = p_goingToGeographicMapCellPosition
     Dim l_geographicMapCellPosition As LongInt = p_geographicMapCellPosition
     Dim l_costFromStart As LongInt = p_costFromStart
     Dim l_costToEnd As LongInt = p_costToEnd
-    Dim l_pathFindingNodeCostInfo As LongInt = jm_getInstance_2__hOO(this_, l_goingToGeographicMapCellPosition, l_geographicMapCellPosition)
+    Dim l_pathFindingNodeCostInfo As LongInt = jm_getInstance_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition(this_, l_goingToGeographicMapCellPosition, l_geographicMapCellPosition)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -101,17 +101,17 @@ Function PathFindingNodeCostInfoFactory__m_getInstance_4__pOOLL(ByVal this_ As L
     Return l_pathFindingNodeCostInfo
     Return 0
 End Function
-Function PathFindingNodeCostInfoFactory__m_getInstance_2__pOO(ByVal this_ As LongInt, ByVal p_goingToFromGeographicMapCellPosition As LongInt, ByVal p_geographicMapCellPosition As LongInt) As LongInt
+Function PathFindingNodeCostInfoFactory__m_getInstance_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition(ByVal this_ As LongInt, ByVal p_goingToFromGeographicMapCellPosition As LongInt, ByVal p_geographicMapCellPosition As LongInt) As LongInt
     Dim l_goingToFromGeographicMapCellPosition As LongInt = p_goingToFromGeographicMapCellPosition
     Dim l_geographicMapCellPosition As LongInt = p_geographicMapCellPosition
     Return jr_aget(jr_aget(PathFindingNodeCostInfoFactory__uget_pathFindingNodeCostInfoAdjacencyList(this_), jm_getId_0(l_geographicMapCellPosition)), jm_getId_0(l_goingToFromGeographicMapCellPosition))
     Return 0
 End Function
-Function PathFindingNodeCostInfoFactory__m_getTotalCost_3__pOOO(ByVal this_ As LongInt, ByVal p_geographicMapInterface As LongInt, ByVal p_comingFromGeographicMapCellPosition As LongInt, ByVal p_geographicMapCellPosition As LongInt) As LongInt
+Function PathFindingNodeCostInfoFactory__m_getTotalCost_3__pOOO__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition(ByVal this_ As LongInt, ByVal p_geographicMapInterface As LongInt, ByVal p_comingFromGeographicMapCellPosition As LongInt, ByVal p_geographicMapCellPosition As LongInt) As LongInt
     Dim l_geographicMapInterface As LongInt = p_geographicMapInterface
     Dim l_comingFromGeographicMapCellPosition As LongInt = p_comingFromGeographicMapCellPosition
     Dim l_geographicMapCellPosition As LongInt = p_geographicMapCellPosition
-    Return jgetf_totalCostP(jm_getInstance_2__hOO(this_, l_comingFromGeographicMapCellPosition, l_geographicMapCellPosition))
+    Return jgetf_totalCostP(jm_getInstance_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition(this_, l_comingFromGeographicMapCellPosition, l_geographicMapCellPosition))
     Return 0
 End Function
 

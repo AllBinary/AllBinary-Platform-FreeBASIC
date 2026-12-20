@@ -66,17 +66,17 @@ Function ABCustomForm__m_delete_1__pI(ByVal this_ As LongInt, ByVal p_itemNum As
     Dim l_itemNum As LongInt = p_itemNum
     Return 0
 End Function
-Function ABCustomForm__m_append_1__pO(ByVal this_ As LongInt, ByVal p_item As LongInt) As LongInt
+Function ABCustomForm__m_append_1__pO__xABCustomItem(ByVal this_ As LongInt, ByVal p_item As LongInt) As LongInt
     Dim l_item As LongInt = p_item
     Return ((-1))
     Return 0
 End Function
-Function ABCustomForm__m_insert_2__pIO(ByVal this_ As LongInt, ByVal p_itemNum As LongInt, ByVal p_item As LongInt) As LongInt
+Function ABCustomForm__m_insert_2__pIO__xint_ABCustomItem(ByVal this_ As LongInt, ByVal p_itemNum As LongInt, ByVal p_item As LongInt) As LongInt
     Dim l_itemNum As LongInt = p_itemNum
     Dim l_item As LongInt = p_item
     Return 0
 End Function
-Function ABCustomForm__m_set_2__pIO(ByVal this_ As LongInt, ByVal p_itemNum As LongInt, ByVal p_item As LongInt) As LongInt
+Function ABCustomForm__m_set_2__pIO__xint_ABCustomItem(ByVal this_ As LongInt, ByVal p_itemNum As LongInt, ByVal p_item As LongInt) As LongInt
     Dim l_itemNum As LongInt = p_itemNum
     Dim l_item As LongInt = p_item
     Return 0
@@ -93,7 +93,7 @@ Function ABCustomForm__m_getWidth_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function ABCustomForm__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function ABCustomForm__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Return 0
 End Function

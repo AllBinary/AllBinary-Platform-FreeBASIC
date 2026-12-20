@@ -83,12 +83,12 @@ Function TitleBodyValidation__init_1(ByVal this_ As LongInt, ByVal p_document As
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N70790 As Boolean = True
+        Dim jfirst_N71918 As Boolean = True
         Do
-            If (Not jfirst_N70790) Then
+            If (Not jfirst_N71918) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N70790 = False
+            jfirst_N71918 = False
             If (Not jt(jb((l_index < jm_getLength_0(l_nodeList))))) Then
                 Exit Do
             End If
@@ -100,7 +100,7 @@ Function TitleBodyValidation__init_1(ByVal this_ As LongInt, ByVal p_document As
             If (jexc <> 0) Then
                 Exit Do
             End If
-            TitleBodyValidation__uset_body(this_, DomNodeHelper__s_getTextNodeValue_1__hO(l_aBodyValueNode))
+            TitleBodyValidation__uset_body(this_, DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_aBodyValueNode))
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -149,7 +149,7 @@ Function TitleBodyValidation__init_b_1(ByVal this_ As LongInt, ByVal p_hashMap A
             Return 0
         End If
     End If
-    jm_getFormData_1__hO(this_, l_hashMap)
+    jm_getFormData_1__hO__xHashMap(this_, l_hashMap)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -164,7 +164,7 @@ Function TitleBodyValidation__new_b_1(ByVal p_hashMap As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function TitleBodyValidation__m_getFormData_1__pO(ByVal this_ As LongInt, ByVal p_hashMap As LongInt) As LongInt
+Function TitleBodyValidation__m_getFormData_1__pO__xHashMap(ByVal this_ As LongInt, ByVal p_hashMap As LongInt) As LongInt
     Dim l_hashMap As LongInt = p_hashMap
     TitleBodyValidation__uset_body(this_, jm_get_1__hS(l_hashMap, jgetf_NAME(BodyData__s_getInstance_0())))
     If (jexc <> 0) Then
@@ -263,12 +263,12 @@ Function TitleBodyValidation__m_toValidationInfoDoc_0(ByVal this_ As LongInt) As
     Return 0
     Return 0
 End Function
-Function TitleBodyValidation__m_toValidationInfoNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function TitleBodyValidation__m_toValidationInfoNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Return 0
     Return 0
 End Function
-Function TitleBodyValidation__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function TitleBodyValidation__m_toXmlNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     If jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) Then
         jm_putF_3__hSOS(TitleBodyValidation__uget_logUtil(this_), jr_concat(jr_str(!"Title Body: "), TitleBodyValidation__uget_body(this_)), this_, jr_str(!"toXmlNode(document)"))
@@ -276,11 +276,11 @@ Function TitleBodyValidation__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_
             Return 0
         End If
     End If
-    Dim l_node As LongInt = ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, jgetf_NAME(BodyData__s_getInstance_0()), TitleBodyValidation__uget_body(this_))
+    Dim l_node As LongInt = ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, jgetf_NAME(BodyData__s_getInstance_0()), TitleBodyValidation__uget_body(this_))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(TitleBodyValidation__uget_titleValidation(this_), l_document))
+    jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(TitleBodyValidation__uget_titleValidation(this_), l_document))
     If (jexc <> 0) Then
         Return 0
     End If

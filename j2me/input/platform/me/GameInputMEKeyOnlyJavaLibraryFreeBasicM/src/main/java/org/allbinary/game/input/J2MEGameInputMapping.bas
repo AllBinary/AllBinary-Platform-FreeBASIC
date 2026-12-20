@@ -44,7 +44,7 @@ Function J2MEGameInputMapping__new_0() As LongInt
     End If
     Return this_
 End Function
-Function J2MEGameInputMapping__m_init_1__pO(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt) As LongInt
+Function J2MEGameInputMapping__m_init_1__pO__xAbeClientInformationInterface(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt) As LongInt
     Dim l_abeClientInformation As LongInt = p_abeClientInformation
     jm_putF_3__hSOS(J2MEGameInputMapping__uget_logUtil(this_), jgetf_START(J2MEGameInputMapping__uget_commonStrings(this_)), this_, jgetf_INIT(J2MEGameInputMapping__uget_commonStrings(this_)))
     If (jexc <> 0) Then
@@ -54,7 +54,7 @@ Function J2MEGameInputMapping__m_init_1__pO(ByVal this_ As LongInt, ByVal p_abeC
     If (jexc <> 0) Then
         Return 0
     End If
-    PersistentInputMapping__m_init_1__hO(this_, l_abeClientInformation)
+    PersistentInputMapping__m_init_1__hO__xAbeClientInformationInterface(this_, l_abeClientInformation)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -63,14 +63,14 @@ Function J2MEGameInputMapping__m_init_1__pO(ByVal this_ As LongInt, ByVal p_abeC
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_save_1__hO(this_, l_abeClientInformation)
+        jm_save_1__hO__xAbeClientInformationInterface(this_, l_abeClientInformation)
         If (jexc <> 0) Then
             Return 0
         End If
     End If
     Return 0
 End Function
-Function J2MEGameInputMapping__m_isDelete_1__pO(ByVal this_ As LongInt, ByVal p_input As LongInt) As LongInt
+Function J2MEGameInputMapping__m_isDelete_1__pO__xInput(ByVal this_ As LongInt, ByVal p_input As LongInt) As LongInt
     Dim l_input As LongInt = p_input
     If jt(jb((l_input = jgetf_GAME_D(GameKeyFactory__s_getInstance_0())))) Then
         Return 1
@@ -79,7 +79,7 @@ Function J2MEGameInputMapping__m_isDelete_1__pO(ByVal this_ As LongInt, ByVal p_
     End If
     Return 0
 End Function
-Function J2MEGameInputMapping__m_isSystemInput_1__pO(ByVal this_ As LongInt, ByVal p_input As LongInt) As LongInt
+Function J2MEGameInputMapping__m_isSystemInput_1__pO__xInput(ByVal this_ As LongInt, ByVal p_input As LongInt) As LongInt
     Dim l_input As LongInt = p_input
     Return 0
     Return 0

@@ -94,12 +94,12 @@ End Function
 Function InputToGameKeyMapping__m_clear_0(ByVal this_ As LongInt) As LongInt
     Scope
         Dim l_index As LongInt = ji((jr_alen(InputToGameKeyMapping__uget_platformToGameKeyMapping(this_)) - 1))
-        Dim jfirst_N75509 As Boolean = True
+        Dim jfirst_N75587 As Boolean = True
         Do
-            If (Not jfirst_N75509) Then
+            If (Not jfirst_N75587) Then
                 l_index = ji((l_index - 1))
             End If
-            jfirst_N75509 = False
+            jfirst_N75587 = False
             If (Not jt(jb((l_index >= 0)))) Then
                 Exit Do
             End If
@@ -125,16 +125,16 @@ Function InputToGameKeyMapping__m_removeAll_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function InputToGameKeyMapping__m_addMapping_1__pO(ByVal this_ As LongInt, ByVal p_inputToGameKeyMapping As LongInt) As LongInt
+Function InputToGameKeyMapping__m_addMapping_1__pO__xInputToGameKeyMapping(ByVal this_ As LongInt, ByVal p_inputToGameKeyMapping As LongInt) As LongInt
     Dim l_inputToGameKeyMapping As LongInt = p_inputToGameKeyMapping
     Scope
         Dim l_index As LongInt = ji((jm_getMaxMappable_0(l_inputToGameKeyMapping) - 1))
-        Dim jfirst_N75745 As Boolean = True
+        Dim jfirst_N75823 As Boolean = True
         Do
-            If (Not jfirst_N75745) Then
+            If (Not jfirst_N75823) Then
                 l_index = ji((l_index - 1))
             End If
-            jfirst_N75745 = False
+            jfirst_N75823 = False
             If (Not jt(jb((l_index >= 0)))) Then
                 Exit Do
             End If
@@ -143,7 +143,7 @@ Function InputToGameKeyMapping__m_addMapping_1__pO(ByVal this_ As LongInt, ByVal
                 Exit Do
             End If
             If jt(jb((l_input <> jgetf_NONE(InputToGameKeyMapping__uget_gameKeyFactory(this_))))) Then
-                jm_addAll_2__hOU(this_, l_input, jm_getMappedInput_1__hO(l_inputToGameKeyMapping, l_input))
+                jm_addAll_2__hOU(this_, l_input, jm_getMappedInput_1__hO__xInput(l_inputToGameKeyMapping, l_input))
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -155,17 +155,17 @@ Function InputToGameKeyMapping__m_addMapping_1__pO(ByVal this_ As LongInt, ByVal
     End If
     Return 0
 End Function
-Function InputToGameKeyMapping__m_addAll_2__pOO(ByVal this_ As LongInt, ByVal p_input As LongInt, ByVal p_list As LongInt) As LongInt
+Function InputToGameKeyMapping__m_addAll_2__pOO__xInput_BasicArrayList(ByVal this_ As LongInt, ByVal p_input As LongInt, ByVal p_list As LongInt) As LongInt
     Dim l_input As LongInt = p_input
     Dim l_list As LongInt = p_list
     Scope
         Dim l_index As LongInt = ji((jm_size_0(l_list) - 1))
-        Dim jfirst_N76064 As Boolean = True
+        Dim jfirst_N76142 As Boolean = True
         Do
-            If (Not jfirst_N76064) Then
+            If (Not jfirst_N76142) Then
                 l_index = ji((l_index - 1))
             End If
-            jfirst_N76064 = False
+            jfirst_N76142 = False
             If (Not jt(jb((l_index >= 0)))) Then
                 Exit Do
             End If
@@ -173,7 +173,7 @@ Function InputToGameKeyMapping__m_addAll_2__pOO(ByVal this_ As LongInt, ByVal p_
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_add_2__hOO(this_, l_input, l_mappedToInput)
+            jm_add_2__hOO__xInput_Input(this_, l_input, l_mappedToInput)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -184,27 +184,27 @@ Function InputToGameKeyMapping__m_addAll_2__pOO(ByVal this_ As LongInt, ByVal p_
     End If
     Return 0
 End Function
-Function InputToGameKeyMapping__m_add_2__pOO(ByVal this_ As LongInt, ByVal p_input As LongInt, ByVal p_mappedToInput As LongInt) As LongInt
+Function InputToGameKeyMapping__m_add_2__pOO__xInput_Input(ByVal this_ As LongInt, ByVal p_input As LongInt, ByVal p_mappedToInput As LongInt) As LongInt
     Dim l_input As LongInt = p_input
     Dim l_mappedToInput As LongInt = p_mappedToInput
-    InputMapping__m_add_2__hOO(this_, l_input, l_mappedToInput)
+    InputMapping__m_add_2__hOO__xInput_Input(this_, l_input, l_mappedToInput)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_set_2__hOO(this_, l_input, l_mappedToInput)
+    jm_set_2__hOO__xInput_Input(this_, l_input, l_mappedToInput)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function InputToGameKeyMapping__m_remove_2__pOO(ByVal this_ As LongInt, ByVal p_input As LongInt, ByVal p_mappedToInput As LongInt) As LongInt
+Function InputToGameKeyMapping__m_remove_2__pOO__xInput_Input(ByVal this_ As LongInt, ByVal p_input As LongInt, ByVal p_mappedToInput As LongInt) As LongInt
     Dim l_input As LongInt = p_input
     Dim l_mappedToInput As LongInt = p_mappedToInput
-    jm_putF_3__hSOS(InputToGameKeyMapping__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_input)), jr_str(!" == ")), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_mappedToInput))), this_, jr_str(!"InputToGameKeyMapping::remove"))
+    jm_putF_3__hSOS(InputToGameKeyMapping__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_1__hO__xInput(StringUtil__s_getInstance_0(), l_input)), jr_str(!" == ")), jm_toString_1__hO__xInput(StringUtil__s_getInstance_0(), l_mappedToInput))), this_, jr_str(!"InputToGameKeyMapping::remove"))
     If (jexc <> 0) Then
         Return 0
     End If
-    InputMapping__m_remove_2__hOO(this_, l_input, l_mappedToInput)
+    InputMapping__m_remove_2__hOO__xInput_Input(this_, l_input, l_mappedToInput)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -214,7 +214,7 @@ Function InputToGameKeyMapping__m_remove_2__pOO(ByVal this_ As LongInt, ByVal p_
     End If
     Return 0
 End Function
-Function InputToGameKeyMapping__m_set_2__pOO(ByVal this_ As LongInt, ByVal p_input As LongInt, ByVal p_mappedToInput As LongInt) As LongInt
+Function InputToGameKeyMapping__m_set_2__pOO__xInput_Input(ByVal this_ As LongInt, ByVal p_input As LongInt, ByVal p_mappedToInput As LongInt) As LongInt
     Dim l_input As LongInt = p_input
     Dim l_mappedToInput As LongInt = p_mappedToInput
     Dim l_id As LongInt = jm_getId_0(l_mappedToInput)
@@ -245,12 +245,12 @@ Function InputToGameKeyMapping__m_getReverseInstance_1__pI(ByVal this_ As LongIn
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N77178 As Boolean = True
+        Dim jfirst_N77256 As Boolean = True
         Do
-            If (Not jfirst_N77178) Then
+            If (Not jfirst_N77256) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N77178 = False
+            jfirst_N77256 = False
             If (Not jt(jb((l_index < jr_alen(InputToGameKeyMapping__uget_platformToGameKeyMapping(this_)))))) Then
                 Exit Do
             End If
@@ -260,7 +260,7 @@ Function InputToGameKeyMapping__m_getReverseInstance_1__pI(ByVal this_ As LongIn
                     Exit Do
                 End If
                 If jt(jb((l_input <> 0))) Then
-                    jm_add_1__hO(l_list, l_input)
+                    jm_add_1__hO__xInput(l_list, l_input)
                     If (jexc <> 0) Then
                         Exit Do
                     End If
@@ -274,7 +274,7 @@ Function InputToGameKeyMapping__m_getReverseInstance_1__pI(ByVal this_ As LongIn
     Return l_list
     Return 0
 End Function
-Function InputToGameKeyMapping__m_initGameKey_2__pOO(ByVal this_ As LongInt, ByVal p_canvas As LongInt, ByVal p_gameKey As LongInt) As LongInt
+Function InputToGameKeyMapping__m_initGameKey_2__pOO__xCanvas_GameKey(ByVal this_ As LongInt, ByVal p_canvas As LongInt, ByVal p_gameKey As LongInt) As LongInt
     Dim l_canvas As LongInt = p_canvas
     Dim l_gameKey As LongInt = p_gameKey
     Dim l_key As LongInt = jm_getKeyCode_1__hI(l_canvas, jm_getId_0(l_gameKey))
@@ -301,15 +301,15 @@ Function InputToGameKeyMapping__m_initGameKey_2__pOO(ByVal this_ As LongInt, ByV
     End If
     Return 0
 End Function
-Function InputToGameKeyMapping__m_getSmallestCanvasGameKeyCode_1__pO(ByVal this_ As LongInt, ByVal p_canvas As LongInt) As LongInt
+Function InputToGameKeyMapping__m_getSmallestCanvasGameKeyCode_1__pO__xCanvas(ByVal this_ As LongInt, ByVal p_canvas As LongInt) As LongInt
     Dim l_canvas As LongInt = p_canvas
     Dim l_nextKey As LongInt = 0
     Dim l_smallestKey As LongInt = 0
     Scope
         Dim l_index As LongInt = jr_alen(InputToGameKeyMapping__uget_mappedGameKeys(this_))
-        Dim jfirst_N78087 As Boolean = True
+        Dim jfirst_N78165 As Boolean = True
         Do
-            jfirst_N78087 = False
+            jfirst_N78165 = False
             If (Not jt(jb((jr_predec(l_index) >= 0)))) Then
                 Exit Do
             End If
@@ -328,14 +328,14 @@ Function InputToGameKeyMapping__m_getSmallestCanvasGameKeyCode_1__pO(ByVal this_
     Return l_smallestKey
     Return 0
 End Function
-Function InputToGameKeyMapping__m_init_1__pO(ByVal this_ As LongInt, ByVal p_canvas As LongInt) As LongInt
+Function InputToGameKeyMapping__m_init_1__pO__xCanvas(ByVal this_ As LongInt, ByVal p_canvas As LongInt) As LongInt
     Dim l_canvas As LongInt = p_canvas
     Do
         Dim l_negativePlatformToGameKeyMapping As LongInt = jr_newArray(0)
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_smallestKey As LongInt = jm_getSmallestCanvasGameKeyCode_1__hO(this_, l_canvas)
+        Dim l_smallestKey As LongInt = jm_getSmallestCanvasGameKeyCode_1__hO__xCanvas(this_, l_canvas)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -350,9 +350,9 @@ Function InputToGameKeyMapping__m_init_1__pO(ByVal this_ As LongInt, ByVal p_can
             End If
             Scope
                 Dim l_index As LongInt = jr_alen(l_negativePlatformToGameKeyMapping)
-                Dim jfirst_N78612 As Boolean = True
+                Dim jfirst_N78690 As Boolean = True
                 Do
-                    jfirst_N78612 = False
+                    jfirst_N78690 = False
                     If (Not jt(jb((jr_predec(l_index) >= 0)))) Then
                         Exit Do
                     End If
@@ -369,9 +369,9 @@ Function InputToGameKeyMapping__m_init_1__pO(ByVal this_ As LongInt, ByVal p_can
         End If
         Scope
             Dim l_index As LongInt = jr_alen(InputToGameKeyMapping__uget_mappedGameKeys(this_))
-            Dim jfirst_N78762 As Boolean = True
+            Dim jfirst_N78840 As Boolean = True
             Do
-                jfirst_N78762 = False
+                jfirst_N78840 = False
                 If (Not jt(jb((jr_predec(l_index) >= 0)))) Then
                     Exit Do
                 End If
@@ -399,7 +399,7 @@ Function InputToGameKeyMapping__m_init_1__pO(ByVal this_ As LongInt, ByVal p_can
     End If
     Return 0
 End Function
-Function InputToGameKeyMapping__m_getInstanceForCanvas_2__pOI(ByVal this_ As LongInt, ByVal p_canvas As LongInt, ByVal p_id As LongInt) As LongInt
+Function InputToGameKeyMapping__m_getInstanceForCanvas_2__pOI__xCanvas_int(ByVal this_ As LongInt, ByVal p_canvas As LongInt, ByVal p_id As LongInt) As LongInt
     Dim l_canvas As LongInt = p_canvas
     Dim l_id As LongInt = p_id
     If jt(jb((jt(jb((l_id >= 0))) AndAlso jt(jb((l_id < jr_alen(InputToGameKeyMapping__uget_platformToGameKeyMapping(this_)))))))) Then

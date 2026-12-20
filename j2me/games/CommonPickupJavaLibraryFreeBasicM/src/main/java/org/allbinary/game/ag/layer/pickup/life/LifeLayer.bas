@@ -44,11 +44,11 @@ Function LifeLayer__new_0() As LongInt
     End If
     Return this_
 End Function
-Function LifeLayer__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function LifeLayer__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Return 0
 End Function
-Function LifeLayer__m_visit_1__pO(ByVal this_ As LongInt, ByVal p_lifeInterface As LongInt) As LongInt
+Function LifeLayer__m_visit_1__pO__xLife(ByVal this_ As LongInt, ByVal p_lifeInterface As LongInt) As LongInt
     Dim l_lifeInterface As LongInt = p_lifeInterface
     jm_add_1__hI(l_lifeInterface, jr_i16(1))
     If (jexc <> 0) Then

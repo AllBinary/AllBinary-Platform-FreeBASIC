@@ -69,7 +69,7 @@ Function VectorMirrorGenerator__new_0() As LongInt
     End If
     Return this_
 End Function
-Function VectorMirrorGenerator__m_getInstance_2__pAI(ByVal this_ As LongInt, ByVal p_points As LongInt, ByVal p_width As LongInt) As LongInt
+Function VectorMirrorGenerator__m_getInstance_2__pAI__xintAAA_int(ByVal this_ As LongInt, ByVal p_points As LongInt, ByVal p_width As LongInt) As LongInt
     Dim l_points As LongInt = p_points
     Dim l_width As LongInt = p_width
     Do
@@ -125,7 +125,7 @@ Function VectorMirrorGenerator__m_getInstance_2__pAI(ByVal this_ As LongInt, ByV
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                jm_add_1__hO(l_pointsBasicArrayList, l_pointBasicArrayList)
+                jm_add_1__hO__xBasicArrayList(l_pointsBasicArrayList, l_pointBasicArrayList)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -145,7 +145,7 @@ Function VectorMirrorGenerator__m_getInstance_2__pAI(ByVal this_ As LongInt, ByV
                 If (Not jt(jb((l_index < jr_alen(l_points))))) Then
                     Exit Do
                 End If
-                jm_add_1__hU(l_pointsBasicArrayList, jm_getInstance_2__hOI(this_, jr_aget(jgetf_objectArray(l_pointsBasicArrayList), l_index), l_width))
+                jm_add_1__hU(l_pointsBasicArrayList, jm_getInstance_2__hOI__xBasicArrayList_int(this_, jr_aget(jgetf_objectArray(l_pointsBasicArrayList), l_index), l_width))
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -154,7 +154,7 @@ Function VectorMirrorGenerator__m_getInstance_2__pAI(ByVal this_ As LongInt, ByV
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_newPoints As LongInt = jm_toAnimationArrayFromListOfPointList_1__hO(VectorMirrorGenerator__uget_vectorAnimationUtil(this_), l_pointsBasicArrayList)
+        Dim l_newPoints As LongInt = jm_toAnimationArrayFromListOfPointList_1__hO__xBasicArrayList(VectorMirrorGenerator__uget_vectorAnimationUtil(this_), l_pointsBasicArrayList)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -179,7 +179,7 @@ Function VectorMirrorGenerator__m_getInstance_2__pAI(ByVal this_ As LongInt, ByV
     End If
     Return 0
 End Function
-Function VectorMirrorGenerator__m_getInstance_2__pOI(ByVal this_ As LongInt, ByVal p_pointBasicArrayList As LongInt, ByVal p_width As LongInt) As LongInt
+Function VectorMirrorGenerator__m_getInstance_2__pOI__xBasicArrayList_int(ByVal this_ As LongInt, ByVal p_pointBasicArrayList As LongInt, ByVal p_width As LongInt) As LongInt
     Dim l_pointBasicArrayList As LongInt = p_pointBasicArrayList
     Dim l_width As LongInt = p_width
     Dim l_graphicsPipe As LongInt = BasicGraphicsPipeline__new_1(l_pointBasicArrayList)

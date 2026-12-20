@@ -90,7 +90,7 @@ Function BasicHud__init_4(ByVal this_ As LongInt, ByVal p_location As LongInt, B
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setBasicColorP_1__hO(this_, l_basicColor)
+    jm_setBasicColorP_1__hO__xBasicColor(this_, l_basicColor)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -109,7 +109,7 @@ Function BasicHud__new_4(ByVal p_location As LongInt, ByVal p_direction As LongI
     End If
     Return this_
 End Function
-Function BasicHud__m_updateMeasurement_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function BasicHud__m_updateMeasurement_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Do
         BasicHud__uset_hudGraphicsPosition(this_, jm_getHudGraphicsPositionWH_4__hIIII(this_, jm_getLastWidth_0(BasicHud__uget_displayInfo(this_)), jm_getLastHeight_0(BasicHud__uget_displayInfo(this_)), BasicHud__uget_updateMaxWidth(this_), BasicHud__uget_updateMaxHeight(this_)))
@@ -199,7 +199,7 @@ Function BasicHud__m_getHudGraphicsPositionWH_4__pIIII(ByVal this_ As LongInt, B
     Return HudGraphicsPosition__new_2(jm_getPoint_2__hII(this_, l_x, l_y), l_anchor)
     Return 0
 End Function
-Function BasicHud__m_onEvent_1__pO(ByVal this_ As LongInt, ByVal p_eventObject As LongInt) As LongInt
+Function BasicHud__m_onEvent_1__pO__xAllBinaryEventObject(ByVal this_ As LongInt, ByVal p_eventObject As LongInt) As LongInt
     Dim l_eventObject As LongInt = p_eventObject
     ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this_)
     If (jexc <> 0) Then
@@ -207,7 +207,7 @@ Function BasicHud__m_onEvent_1__pO(ByVal this_ As LongInt, ByVal p_eventObject A
     End If
     Return 0
 End Function
-Function BasicHud__m_onDisplayChangeEvent_1__pO(ByVal this_ As LongInt, ByVal p_displayChangeEvent As LongInt) As LongInt
+Function BasicHud__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent(ByVal this_ As LongInt, ByVal p_displayChangeEvent As LongInt) As LongInt
     Dim l_displayChangeEvent As LongInt = p_displayChangeEvent
     BasicHud__uset_myFontProcessor(this_, BasicHud__uget_updateMyFontProcessor(this_))
     Return 0
@@ -259,7 +259,7 @@ Function BasicHud__m_setX_1__pI(ByVal this_ As LongInt, ByVal p_x As LongInt) As
     BasicHud__uset_x(this_, l_x)
     Return 0
 End Function
-Function BasicHud__m_setBasicColorP_1__pO(ByVal this_ As LongInt, ByVal p_basicColor As LongInt) As LongInt
+Function BasicHud__m_setBasicColorP_1__pO__xBasicColor(ByVal this_ As LongInt, ByVal p_basicColor As LongInt) As LongInt
     Dim l_basicColor As LongInt = p_basicColor
     BasicHud__uset_basicColor(this_, l_basicColor)
     Return 0
@@ -277,12 +277,12 @@ Function BasicHud__m_getY_0(ByVal this_ As LongInt) As LongInt
     Return BasicHud__uget_y(this_)
     Return 0
 End Function
-Function BasicHud__m_paintSSO_4__pOSSI(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_string As LongInt, ByVal p_string2 As LongInt, ByVal p_offset As LongInt) As LongInt
+Function BasicHud__m_paintSSO_4__pOSSI__xGraphics_String_String_int(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_string As LongInt, ByVal p_string2 As LongInt, ByVal p_offset As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_string As LongInt = p_string
     Dim l_string2 As LongInt = p_string2
     Dim l_offset As LongInt = p_offset
-    jm_process_1__hO(BasicHud__uget_myFontProcessor(this_), l_graphics)
+    jm_process_1__hO__xGraphics(BasicHud__uget_myFontProcessor(this_), l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -300,13 +300,13 @@ Function BasicHud__m_paintSSO_4__pOSSI(ByVal this_ As LongInt, ByVal p_graphics 
     End If
     Return 0
 End Function
-Function BasicHud__m_paintSSOO_5__pOSSII(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_string As LongInt, ByVal p_string2 As LongInt, ByVal p_offset As LongInt, ByVal p_offset2 As LongInt) As LongInt
+Function BasicHud__m_paintSSOO_5__pOSSII__xGraphics_String_String_int_int(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_string As LongInt, ByVal p_string2 As LongInt, ByVal p_offset As LongInt, ByVal p_offset2 As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_string As LongInt = p_string
     Dim l_string2 As LongInt = p_string2
     Dim l_offset As LongInt = p_offset
     Dim l_offset2 As LongInt = p_offset2
-    jm_process_1__hO(BasicHud__uget_myFontProcessor(this_), l_graphics)
+    jm_process_1__hO__xGraphics(BasicHud__uget_myFontProcessor(this_), l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -324,7 +324,7 @@ Function BasicHud__m_paintSSOO_5__pOSSII(ByVal this_ As LongInt, ByVal p_graphic
     End If
     Return 0
 End Function
-Function BasicHud__m_paintDXY_9__pOAIIAIIII(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_charArray As LongInt, ByVal p_offset As LongInt, ByVal p_len As LongInt, ByVal p_charArray2 As LongInt, ByVal p_offset2 As LongInt, ByVal p_len2 As LongInt, ByVal p_xOffset As LongInt, ByVal p_xOffset2 As LongInt) As LongInt
+Function BasicHud__m_paintDXY_9__pOAIIAIIII__xGraphics_charA_int_int_charA_int_int_int_int(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_charArray As LongInt, ByVal p_offset As LongInt, ByVal p_len As LongInt, ByVal p_charArray2 As LongInt, ByVal p_offset2 As LongInt, ByVal p_len2 As LongInt, ByVal p_xOffset As LongInt, ByVal p_xOffset2 As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_charArray As LongInt = p_charArray
     Dim l_offset As LongInt = p_offset
@@ -334,7 +334,7 @@ Function BasicHud__m_paintDXY_9__pOAIIAIIII(ByVal this_ As LongInt, ByVal p_grap
     Dim l_len2 As LongInt = p_len2
     Dim l_xOffset As LongInt = p_xOffset
     Dim l_xOffset2 As LongInt = p_xOffset2
-    jm_process_1__hO(BasicHud__uget_myFontProcessor(this_), l_graphics)
+    jm_process_1__hO__xGraphics(BasicHud__uget_myFontProcessor(this_), l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -346,17 +346,17 @@ Function BasicHud__m_paintDXY_9__pOAIIAIIII(ByVal this_ As LongInt, ByVal p_grap
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_drawChars_6__hAIIIII(l_graphics, l_charArray, l_offset, l_len, ji((BasicHud__uget_x(this_) + l_xOffset)), l_y, jm_getAnchor_0(BasicHud__uget_hudGraphicsPosition(this_)))
+    jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int(l_graphics, l_charArray, l_offset, l_len, ji((BasicHud__uget_x(this_) + l_xOffset)), l_y, jm_getAnchor_0(BasicHud__uget_hudGraphicsPosition(this_)))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_drawChars_6__hAIIIII(l_graphics, l_charArray2, l_offset2, l_len2, ji((BasicHud__uget_x(this_) + l_xOffset2)), l_y, jm_getAnchor_0(BasicHud__uget_hudGraphicsPosition(this_)))
+    jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int(l_graphics, l_charArray2, l_offset2, l_len2, ji((BasicHud__uget_x(this_) + l_xOffset2)), l_y, jm_getAnchor_0(BasicHud__uget_hudGraphicsPosition(this_)))
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function BasicHud__m_paintDX_8__pOAIIAIII(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_charArray As LongInt, ByVal p_offset As LongInt, ByVal p_len As LongInt, ByVal p_charArray2 As LongInt, ByVal p_offset2 As LongInt, ByVal p_len2 As LongInt, ByVal p_xOffset As LongInt) As LongInt
+Function BasicHud__m_paintDX_8__pOAIIAIII__xGraphics_charA_int_int_charA_int_int_int(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_charArray As LongInt, ByVal p_offset As LongInt, ByVal p_len As LongInt, ByVal p_charArray2 As LongInt, ByVal p_offset2 As LongInt, ByVal p_len2 As LongInt, ByVal p_xOffset As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_charArray As LongInt = p_charArray
     Dim l_offset As LongInt = p_offset
@@ -365,7 +365,7 @@ Function BasicHud__m_paintDX_8__pOAIIAIII(ByVal this_ As LongInt, ByVal p_graphi
     Dim l_offset2 As LongInt = p_offset2
     Dim l_len2 As LongInt = p_len2
     Dim l_xOffset As LongInt = p_xOffset
-    jm_process_1__hO(BasicHud__uget_myFontProcessor(this_), l_graphics)
+    jm_process_1__hO__xGraphics(BasicHud__uget_myFontProcessor(this_), l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -377,22 +377,22 @@ Function BasicHud__m_paintDX_8__pOAIIAIII(ByVal this_ As LongInt, ByVal p_graphi
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_drawChars_6__hAIIIII(l_graphics, l_charArray, l_offset, l_len, BasicHud__uget_x(this_), l_y, jm_getAnchor_0(BasicHud__uget_hudGraphicsPosition(this_)))
+    jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int(l_graphics, l_charArray, l_offset, l_len, BasicHud__uget_x(this_), l_y, jm_getAnchor_0(BasicHud__uget_hudGraphicsPosition(this_)))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_drawChars_6__hAIIIII(l_graphics, l_charArray2, l_offset2, l_len2, ji((BasicHud__uget_x(this_) + l_xOffset)), l_y, jm_getAnchor_0(BasicHud__uget_hudGraphicsPosition(this_)))
+    jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int(l_graphics, l_charArray2, l_offset2, l_len2, ji((BasicHud__uget_x(this_) + l_xOffset)), l_y, jm_getAnchor_0(BasicHud__uget_hudGraphicsPosition(this_)))
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function BasicHud__m_paintOffsetAndLength_4__pOAII(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_charArray As LongInt, ByVal p_offset As LongInt, ByVal p_len As LongInt) As LongInt
+Function BasicHud__m_paintOffsetAndLength_4__pOAII__xGraphics_charA_int_int(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_charArray As LongInt, ByVal p_offset As LongInt, ByVal p_len As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_charArray As LongInt = p_charArray
     Dim l_offset As LongInt = p_offset
     Dim l_len As LongInt = p_len
-    jm_process_1__hO(BasicHud__uget_myFontProcessor(this_), l_graphics)
+    jm_process_1__hO__xGraphics(BasicHud__uget_myFontProcessor(this_), l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -404,16 +404,16 @@ Function BasicHud__m_paintOffsetAndLength_4__pOAII(ByVal this_ As LongInt, ByVal
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_drawChars_6__hAIIIII(l_graphics, l_charArray, l_offset, l_len, BasicHud__uget_x(this_), l_y, jm_getAnchor_0(BasicHud__uget_hudGraphicsPosition(this_)))
+    jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int(l_graphics, l_charArray, l_offset, l_len, BasicHud__uget_x(this_), l_y, jm_getAnchor_0(BasicHud__uget_hudGraphicsPosition(this_)))
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function BasicHud__m_paintString_2__pOS(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_string As LongInt) As LongInt
+Function BasicHud__m_paintString_2__pOS__xGraphics_String(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_string As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_string As LongInt = p_string
-    jm_process_1__hO(BasicHud__uget_myFontProcessor(this_), l_graphics)
+    jm_process_1__hO__xGraphics(BasicHud__uget_myFontProcessor(this_), l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If

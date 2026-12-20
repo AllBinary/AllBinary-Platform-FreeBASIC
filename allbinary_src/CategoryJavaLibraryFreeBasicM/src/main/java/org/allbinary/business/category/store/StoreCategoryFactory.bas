@@ -82,10 +82,10 @@ Function StoreCategoryFactory__m_getRootInstance_0(ByVal this_ As LongInt) As Lo
     End If
     Return 0
 End Function
-Function StoreCategoryFactory__m_getRootInstance_1__pO(ByVal this_ As LongInt, ByVal p_categoryPath As LongInt) As LongInt
+Function StoreCategoryFactory__m_getRootInstance_1__pO__xAbPath(ByVal this_ As LongInt, ByVal p_categoryPath As LongInt) As LongInt
     Dim l_categoryPath As LongInt = p_categoryPath
     Do
-        Dim l_level As LongInt = CategoryUtil__s_getPathLevel_1__hO(l_categoryPath)
+        Dim l_level As LongInt = CategoryUtil__s_getPathLevel_1__hO__xAbPath(l_categoryPath)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -112,18 +112,18 @@ Function StoreCategoryFactory__m_getRootInstance_1__pO(ByVal this_ As LongInt, B
     End If
     Return 0
 End Function
-Function StoreCategoryFactory__m_getRootInstanceFromNode_1__pO(ByVal this_ As LongInt, ByVal p_node As LongInt) As LongInt
+Function StoreCategoryFactory__m_getRootInstanceFromNode_1__pO__xNode(ByVal this_ As LongInt, ByVal p_node As LongInt) As LongInt
     Dim l_node As LongInt = p_node
     Do
         Dim l_categoryPropertiesFactoryInterface As LongInt = RootStoreCategoryPropertiesFactory__new_2(StoreCategoryFactory__uget_transformInfoInterface(this_), l_node)
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_categoryPath As LongInt = AbPath__new_2(CategoryUtil__s_getNameFromNode_1__hO(l_node), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
+        Dim l_categoryPath As LongInt = AbPath__new_2(CategoryUtil__s_getNameFromNode_1__hO__xNode(l_node), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_level As LongInt = CategoryUtil__s_getPathLevel_1__hO(l_categoryPath)
+        Dim l_level As LongInt = CategoryUtil__s_getPathLevel_1__hO__xAbPath(l_categoryPath)
         If (jexc <> 0) Then
             Exit Do
         End If

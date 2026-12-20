@@ -68,7 +68,7 @@ Function ColorFromEventUtil__s_getInstance_0() As LongInt
     Return ColorFromEventUtil__sget_instance()
     Return 0
 End Function
-Function ColorFromEventUtil__m_getForegroundColor_1__pO(ByVal this_ As LongInt, ByVal p_gameCanvasInterface As LongInt) As LongInt
+Function ColorFromEventUtil__m_getForegroundColor_1__pO__xAllBinaryGameCanvas(ByVal this_ As LongInt, ByVal p_gameCanvasInterface As LongInt) As LongInt
     Dim l_gameCanvasInterface As LongInt = p_gameCanvasInterface
     Dim l_color As LongInt = ColorFromEventUtil__uget_YELLOW(this_)
     Dim l_geographicMapCompositeInterface As LongInt = jm_getLayerManager_0(l_gameCanvasInterface)

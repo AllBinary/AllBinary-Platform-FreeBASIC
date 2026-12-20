@@ -41,11 +41,11 @@ Function Line__init_2(ByVal this_ As LongInt, ByVal p_p1 As LongInt, ByVal p_p2 
         Return 0
     End If
     Line__uset_p2(this_, Line__uget_p1(this_))
-    jm_setP1_1__hO(this_, l_p1)
+    jm_setP1_1__hO__xGPoint(this_, l_p1)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setP2_1__hO(this_, l_p2)
+    jm_setP2_1__hO__xGPoint(this_, l_p2)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -91,7 +91,7 @@ Function Line__m_getP2_0(ByVal this_ As LongInt) As LongInt
     Return Line__uget_p2(this_)
     Return 0
 End Function
-Function Line__m_setP1_1__pO(ByVal this_ As LongInt, ByVal p_p1 As LongInt) As LongInt
+Function Line__m_setP1_1__pO__xGPoint(ByVal this_ As LongInt, ByVal p_p1 As LongInt) As LongInt
     Dim l_p1 As LongInt = p_p1
     Line__uset_p1(this_, l_p1)
     jm_update_0(this_)
@@ -100,7 +100,7 @@ Function Line__m_setP1_1__pO(ByVal this_ As LongInt, ByVal p_p1 As LongInt) As L
     End If
     Return 0
 End Function
-Function Line__m_setP2_1__pO(ByVal this_ As LongInt, ByVal p_p2 As LongInt) As LongInt
+Function Line__m_setP2_1__pO__xGPoint(ByVal this_ As LongInt, ByVal p_p2 As LongInt) As LongInt
     Dim l_p2 As LongInt = p_p2
     Line__uset_p2(this_, l_p2)
     jm_update_0(this_)

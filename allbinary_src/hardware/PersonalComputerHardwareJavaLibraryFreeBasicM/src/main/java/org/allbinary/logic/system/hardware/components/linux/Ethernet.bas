@@ -47,7 +47,7 @@ Function Ethernet__new_1(ByVal p_data As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function Ethernet__m_compareTo_1__pO(ByVal this_ As LongInt, ByVal p_componentInterface As LongInt) As LongInt
+Function Ethernet__m_compareTo_1__pO__xHardwareComponentInterface(ByVal this_ As LongInt, ByVal p_componentInterface As LongInt) As LongInt
     Dim l_componentInterface As LongInt = p_componentInterface
     Return 1
     Return 0

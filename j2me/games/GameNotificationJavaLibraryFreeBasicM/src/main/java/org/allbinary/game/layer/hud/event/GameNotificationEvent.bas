@@ -52,7 +52,7 @@ Function GameNotificationEvent__init_5(ByVal this_ As LongInt, ByVal p_anyType A
         Return 0
     End If
     GameNotificationEvent__uset_seconds(this_, l_seconds)
-    jm_setBasicColorP_1__hO(this_, l_basicColor)
+    jm_setBasicColorP_1__hO__xBasicColor(this_, l_basicColor)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -89,7 +89,7 @@ Function GameNotificationEvent__m_setString_1__pS(ByVal this_ As LongInt, ByVal 
     GameNotificationEvent__uset_string(this_, l_string)
     Return 0
 End Function
-Function GameNotificationEvent__m_setBasicColorP_1__pO(ByVal this_ As LongInt, ByVal p_basicColor As LongInt) As LongInt
+Function GameNotificationEvent__m_setBasicColorP_1__pO__xBasicColor(ByVal this_ As LongInt, ByVal p_basicColor As LongInt) As LongInt
     Dim l_basicColor As LongInt = p_basicColor
     GameNotificationEvent__uset_basicColor(this_, l_basicColor)
     Return 0

@@ -78,12 +78,12 @@ Function TerrainEvent__m_getBasicTerrainInfo_0(ByVal this_ As LongInt) As LongIn
     Return TerrainEvent__uget_basicTerrainInfo(this_)
     Return 0
 End Function
-Function TerrainEvent__m_setBasicTerrainInfo_1__pO(ByVal this_ As LongInt, ByVal p_basicTerrainInfo As LongInt) As LongInt
+Function TerrainEvent__m_setBasicTerrainInfo_1__pO__xBasicTerrainInfo(ByVal this_ As LongInt, ByVal p_basicTerrainInfo As LongInt) As LongInt
     Dim l_basicTerrainInfo As LongInt = p_basicTerrainInfo
     TerrainEvent__uset_basicTerrainInfo(this_, l_basicTerrainInfo)
     Return 0
 End Function
-Function TerrainEvent__m_setBasicTerrainInfoForCircularStaticPool_1__pO(ByVal this_ As LongInt, ByVal p_basicTerrainInfo As LongInt) As LongInt
+Function TerrainEvent__m_setBasicTerrainInfoForCircularStaticPool_1__pO__xBasicTerrainInfo(ByVal this_ As LongInt, ByVal p_basicTerrainInfo As LongInt) As LongInt
     Dim l_basicTerrainInfo As LongInt = p_basicTerrainInfo
     TerrainEvent__uset_basicTerrainInfo(this_, l_basicTerrainInfo)
     Return 0

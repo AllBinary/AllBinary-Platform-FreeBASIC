@@ -58,7 +58,7 @@ Function ArcedMultiBeamWeaponPart__new_7(ByVal p_animationInterface As LongInt, 
     End If
     Return this_
 End Function
-Function ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO(ByVal this_ As LongInt, ByVal p_allbinaryLayerManager As LongInt, ByVal p_angle As LongInt, ByVal p_otherAngle As LongInt, ByVal p_weaponProperties As LongInt, ByVal p_scoreableInterface As LongInt) As LongInt
+Function ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface(ByVal this_ As LongInt, ByVal p_allbinaryLayerManager As LongInt, ByVal p_angle As LongInt, ByVal p_otherAngle As LongInt, ByVal p_weaponProperties As LongInt, ByVal p_scoreableInterface As LongInt) As LongInt
     Dim l_allbinaryLayerManager As LongInt = p_allbinaryLayerManager
     Dim l_angle As LongInt = p_angle
     Dim l_otherAngle As LongInt = p_otherAngle
@@ -70,12 +70,12 @@ Function ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO(ByVal this_ As LongI
     Dim l_weaponLayer As LongInt = 0
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N73847 As Boolean = True
+        Dim jfirst_N73862 As Boolean = True
         Do
-            If (Not jfirst_N73847) Then
+            If (Not jfirst_N73862) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N73847 = False
+            jfirst_N73862 = False
             If (Not jt(jb((l_index < ArcedMultiBeamWeaponPart__uget_total(this_))))) Then
                 Exit Do
             End If

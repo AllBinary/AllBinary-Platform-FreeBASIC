@@ -59,7 +59,7 @@ Function AlphaBaseProcessor__s_getInstance_0() As LongInt
     Return AlphaBaseProcessor__sget_instance()
     Return 0
 End Function
-Function AlphaBaseProcessor__m_setAlpha_4__pOOOI(ByVal this_ As LongInt, ByVal p_imageModifierUtil As LongInt, ByVal p_originalImage As LongInt, ByVal p_imageToShow As LongInt, ByVal p_alpha As LongInt) As LongInt
+Function AlphaBaseProcessor__m_setAlpha_4__pOOOI__xImageModifierUtil_Image_Image_int(ByVal this_ As LongInt, ByVal p_imageModifierUtil As LongInt, ByVal p_originalImage As LongInt, ByVal p_imageToShow As LongInt, ByVal p_alpha As LongInt) As LongInt
     Dim l_imageModifierUtil As LongInt = p_imageModifierUtil
     Dim l_originalImage As LongInt = p_originalImage
     Dim l_imageToShow As LongInt = p_imageToShow

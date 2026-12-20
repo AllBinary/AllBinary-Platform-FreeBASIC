@@ -57,10 +57,10 @@ Function QuoteRequestEntity__new_0() As LongInt
     End If
     Return this_
 End Function
-Function QuoteRequestEntity__m_insert_1__pO(ByVal this_ As LongInt, ByVal p_values As LongInt) As LongInt
+Function QuoteRequestEntity__m_insert_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_values As LongInt) As LongInt
     Dim l_values As LongInt = p_values
     Do
-        AbSqlBean__m_insert_1__hO(this_, l_values)
+        AbSqlBean__m_insert_1__hO__xBasicArrayList(this_, l_values)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -102,7 +102,7 @@ Function QuoteRequestEntity__m_get_2__pSI(ByVal this_ As LongInt, ByVal p_userNa
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_quoteRequestHashMap As LongInt = AbSqlBean__m_getRow_1__hO(this_, l_row)
+    Dim l_quoteRequestHashMap As LongInt = AbSqlBean__m_getRow_1__hO__xHashMap(this_, l_row)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -257,10 +257,10 @@ Function QuoteRequestEntity__m_dropTable_0(ByVal this_ As LongInt) As LongInt
     Return l_result
     Return 0
 End Function
-Function QuoteRequestEntity__m_update_2__pSO(ByVal this_ As LongInt, ByVal p_userName As LongInt, ByVal p_updatedValues As LongInt) As LongInt
+Function QuoteRequestEntity__m_update_2__pSO__xString_HashMap(ByVal this_ As LongInt, ByVal p_userName As LongInt, ByVal p_updatedValues As LongInt) As LongInt
     Dim l_userName As LongInt = p_userName
     Dim l_updatedValues As LongInt = p_updatedValues
-    AbSqlBean__m_updateWhere_3__hSSO(this_, UserData__sget_USERNAME(), l_userName, l_updatedValues)
+    AbSqlBean__m_updateWhere_3__hSSO__xString_String_HashMap(this_, UserData__sget_USERNAME(), l_userName, l_updatedValues)
     If (jexc <> 0) Then
         Return 0
     End If

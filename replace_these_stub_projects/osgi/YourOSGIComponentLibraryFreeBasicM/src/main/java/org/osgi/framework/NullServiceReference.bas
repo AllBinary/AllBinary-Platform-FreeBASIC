@@ -52,7 +52,7 @@ Function NullServiceReference__m_getPropertyKeys_0(ByVal this_ As LongInt) As Lo
     Return jm_getArrayInstance_0(StringUtil__s_getInstance_0())
     Return 0
 End Function
-Function NullServiceReference__m_compareTo_1__pO(ByVal this_ As LongInt, ByVal p_o As LongInt) As LongInt
+Function NullServiceReference__m_compareTo_1__pO__xAny(ByVal this_ As LongInt, ByVal p_o As LongInt) As LongInt
     Dim l_o As LongInt = p_o
     jthrow(RuntimeException__new_0())
     If (jexc <> 0) Then

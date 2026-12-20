@@ -162,7 +162,7 @@ Function AbSqlBasic__m_executeSQLStatement_1__pS(ByVal this_ As LongInt, ByVal p
         End If
         Dim l_tempConnection As LongInt = AbSqlBasic__uget_conn(this_)
         AbSqlBasic__uset_conn(this_, 0)
-        jm_add_2__hSO(AbSqlBasic__uget_sqlConnectionPool(this_), jm_getUrl_0(jm_getDatabaseConnectionInfoInterface_0(this_)), l_tempConnection)
+        jm_add_2__hSO__xString_Connection(AbSqlBasic__uget_sqlConnectionPool(this_), jm_getUrl_0(jm_getDatabaseConnectionInfoInterface_0(this_)), l_tempConnection)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -332,7 +332,7 @@ Function AbSqlBasic__m_getDatabaseConnectionInfoInterface_0(ByVal this_ As LongI
     Return AbSqlBasic__uget_databaseConnectionInfoInterface(this_)
     Return 0
 End Function
-Function AbSqlBasic__m_setDatabaseConnectionInfoInterface_1__pO(ByVal this_ As LongInt, ByVal p_databaseConnectionInfoInterface As LongInt) As LongInt
+Function AbSqlBasic__m_setDatabaseConnectionInfoInterface_1__pO__xDbConnectionInfo(ByVal this_ As LongInt, ByVal p_databaseConnectionInfoInterface As LongInt) As LongInt
     Dim l_databaseConnectionInfoInterface As LongInt = p_databaseConnectionInfoInterface
     AbSqlBasic__uset_databaseConnectionInfoInterface(this_, l_databaseConnectionInfoInterface)
     Return 0

@@ -34,12 +34,12 @@ Function OpenGLObject3dProcessor__new_0() As LongInt
     End If
     Return this_
 End Function
-Function OpenGLObject3dProcessor__m_process_2__pOO(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_object3d As LongInt) As LongInt
+Function OpenGLObject3dProcessor__m_process_2__pOO__xGL10_Any(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_object3d As LongInt) As LongInt
     Dim l_gl As LongInt = p_gl
     Dim l_object3d As LongInt = p_object3d
     Return 0
 End Function
-Function OpenGLObject3dProcessor__m_process_3__pOOI(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_object3d As LongInt, ByVal p_index As LongInt) As LongInt
+Function OpenGLObject3dProcessor__m_process_3__pOOI__xGL10_Any_int(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_object3d As LongInt, ByVal p_index As LongInt) As LongInt
     Dim l_gl As LongInt = p_gl
     Dim l_object3d As LongInt = p_object3d
     Dim l_index As LongInt = p_index

@@ -61,10 +61,10 @@ Function DownloadItemsEntity__new_0() As LongInt
     End If
     Return this_
 End Function
-Function DownloadItemsEntity__m_insert_1__pO(ByVal this_ As LongInt, ByVal p_values As LongInt) As LongInt
+Function DownloadItemsEntity__m_insert_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_values As LongInt) As LongInt
     Dim l_values As LongInt = p_values
     Do
-        AbSqlBean__m_insert_1__hO(this_, l_values)
+        AbSqlBean__m_insert_1__hO__xBasicArrayList(this_, l_values)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -121,9 +121,9 @@ Function DownloadItemsEntity__m_delete_1__pS(ByVal this_ As LongInt, ByVal p_val
     End If
     Return 0
 End Function
-Function DownloadItemsEntity__m_update_1__pO(ByVal this_ As LongInt, ByVal p_updatedValues As LongInt) As LongInt
+Function DownloadItemsEntity__m_update_1__pO__xHashMap(ByVal this_ As LongInt, ByVal p_updatedValues As LongInt) As LongInt
     Dim l_updatedValues As LongInt = p_updatedValues
-    AbSqlBean__m_updateWhere_3__hSOO(this_, DownloadItemData__sget_ID(), jm_get_1__hS(l_updatedValues, DownloadItemData__sget_ID()), l_updatedValues)
+    AbSqlBean__m_updateWhere_3__hSOO__xString_String_HashMap(this_, DownloadItemData__sget_ID(), jm_get_1__hS(l_updatedValues, DownloadItemData__sget_ID()), l_updatedValues)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -143,7 +143,7 @@ Function DownloadItemsEntity__m_getForItem_1__pS(ByVal this_ As LongInt, ByVal p
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_vector As LongInt = AbSqlBean__m_getRows_1__hO(this_, l_keysAndValues)
+    Dim l_vector As LongInt = AbSqlBean__m_getRows_1__hO__xHashMap(this_, l_keysAndValues)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -166,7 +166,7 @@ Function DownloadItemsEntity__m_getForItem_1__pS(ByVal this_ As LongInt, ByVal p
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_add_1__hO(l_returnVector, DownloadableItem__new_1(l_hashMap))
+            jm_add_1__hO__xDownloadableItem(l_returnVector, DownloadableItem__new_1(l_hashMap))
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -203,7 +203,7 @@ Function DownloadItemsEntity__m_getForItem_2__pSS(ByVal this_ As LongInt, ByVal 
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_vector As LongInt = AbSqlBean__m_getRows_1__hO(this_, l_keysAndValues)
+    Dim l_vector As LongInt = AbSqlBean__m_getRows_1__hO__xHashMap(this_, l_keysAndValues)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -226,7 +226,7 @@ Function DownloadItemsEntity__m_getForItem_2__pSS(ByVal this_ As LongInt, ByVal 
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_add_1__hO(l_returnVector, DownloadableItem__new_1(l_hashMap))
+            jm_add_1__hO__xDownloadableItem(l_returnVector, DownloadableItem__new_1(l_hashMap))
             If (jexc <> 0) Then
                 Exit Do
             End If

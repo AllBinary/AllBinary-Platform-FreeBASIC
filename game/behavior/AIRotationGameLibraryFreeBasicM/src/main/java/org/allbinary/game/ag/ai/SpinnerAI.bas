@@ -49,7 +49,7 @@ Function SpinnerAI__new_3(ByVal p_direction As LongInt, ByVal p_ownerLayerInterf
     End If
     Return this_
 End Function
-Function SpinnerAI__m_processAI_1__pO(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt) As LongInt
+Function SpinnerAI__m_processAI_1__pO__xAllBinaryLayerManager(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt) As LongInt
     Dim l_allBinaryLayerManager As LongInt = p_allBinaryLayerManager
     If jt(SpinnerAI__uget_isEven(this_)) Then
         BasicAI__m_processKeyAI_1__hI(this_, jr_aget(SpinnerAI__uget_direction(this_), 0))

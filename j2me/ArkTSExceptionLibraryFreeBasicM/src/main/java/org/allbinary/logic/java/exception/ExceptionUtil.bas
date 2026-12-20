@@ -69,7 +69,7 @@ Function ExceptionUtil__new_0() As LongInt
     End If
     Return this_
 End Function
-Function ExceptionUtil__m_getStackTrace_1__pO(ByVal this_ As LongInt, ByVal p_e As LongInt) As LongInt
+Function ExceptionUtil__m_getStackTrace_1__pO__xThrowable(ByVal this_ As LongInt, ByVal p_e As LongInt) As LongInt
     Dim l_e As LongInt = p_e
     If jt(1) Then
     End If

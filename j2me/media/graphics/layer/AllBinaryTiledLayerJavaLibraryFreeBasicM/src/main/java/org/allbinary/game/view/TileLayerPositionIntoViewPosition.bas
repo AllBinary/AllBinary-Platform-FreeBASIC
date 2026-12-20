@@ -61,7 +61,7 @@ Function TileLayerPositionIntoViewPosition__m_getZ_0(ByVal this_ As LongInt) As 
     Return ji((ViewPosition__m_getZ_0(this_) - jm_getZP_0(TileLayerPositionIntoViewPosition__uget_tiledLayer(this_))))
     Return 0
 End Function
-Function TileLayerPositionIntoViewPosition__m_setTiledLayer_1__pO(ByVal this_ As LongInt, ByVal p_tiledLayer As LongInt) As LongInt
+Function TileLayerPositionIntoViewPosition__m_setTiledLayer_1__pO__xAllBinaryTiledLayer(ByVal this_ As LongInt, ByVal p_tiledLayer As LongInt) As LongInt
     Dim l_tiledLayer As LongInt = p_tiledLayer
     TileLayerPositionIntoViewPosition__uset_tiledLayer(this_, l_tiledLayer)
     Return 0

@@ -57,7 +57,7 @@ Function EmailsNotUsed__new_0() As LongInt
     End If
     Return this_
 End Function
-Function EmailsNotUsed__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function EmailsNotUsed__m_toXmlNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Do
         If jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PAYMENT(LogConfigTypeFactory__s_getInstance_0()))) Then
@@ -76,12 +76,12 @@ Function EmailsNotUsed__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_docume
         End If
         Scope
             Dim l_index As LongInt = 0
-            Dim jfirst_N70765 As Boolean = True
+            Dim jfirst_N72063 As Boolean = True
             Do
-                If (Not jfirst_N70765) Then
+                If (Not jfirst_N72063) Then
                     l_index = ji((l_index + 1))
                 End If
-                jfirst_N70765 = False
+                jfirst_N72063 = False
                 If (Not jt(jb((l_index < l_size)))) Then
                     Exit Do
                 End If
@@ -89,12 +89,12 @@ Function EmailsNotUsed__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_docume
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                Dim l_emailNode As LongInt = jm_toXmlNode_1__hO(l_email, l_document)
+                Dim l_emailNode As LongInt = jm_toXmlNode_1__hO__xDocument(l_email, l_document)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
                 If jt(jb((l_emailNode <> 0))) Then
-                    jm_appendChild_1__hO(l_node, l_emailNode)
+                    jm_appendChild_1__hO__xNode(l_node, l_emailNode)
                     If (jexc <> 0) Then
                         Exit Do
                     End If
@@ -123,7 +123,7 @@ Function EmailsNotUsed__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_docume
             End If
         End If
         Dim l_error As LongInt = jr_str(!"Error Processing Order.  Please contact us if error persists.<p/>")
-        Return BasicErrorNodeUtil__s_get_2__hOS(l_document, l_error)
+        Return BasicErrorNodeUtil__s_get_2__hOS__xDocument_String(l_document, l_error)
     End If
     If (jexc <> 0) Then
         Return 0

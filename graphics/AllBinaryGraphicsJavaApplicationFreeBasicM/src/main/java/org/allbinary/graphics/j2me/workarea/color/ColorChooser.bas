@@ -54,7 +54,7 @@ Function ColorChooser__m_initComponents_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    ColorChooser__u_setLayout_1__hO(this_, BorderLayout__new_0())
+    ColorChooser__u_setLayout_1__hO__xBorderLayout(this_, BorderLayout__new_0())
     If (jexc <> 0) Then
         Return 0
     End If

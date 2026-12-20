@@ -64,12 +64,12 @@ Function BuildingPropertiesFactory__s_getInstance_0() As LongInt
     Return BuildingPropertiesFactory__sget_instance()
     Return 0
 End Function
-Function BuildingPropertiesFactory__m_getEfficiencyPerLevel_1__pO(ByVal this_ As LongInt, ByVal p_buildingLayer As LongInt) As LongInt
+Function BuildingPropertiesFactory__m_getEfficiencyPerLevel_1__pO__xBuildingLayer(ByVal this_ As LongInt, ByVal p_buildingLayer As LongInt) As LongInt
     Dim l_buildingLayer As LongInt = p_buildingLayer
     Return ji((jidiv(10000, jm_getMaxLevel_0(l_buildingLayer)) + jirem(10000, jm_getMaxLevel_0(l_buildingLayer))))
     Return 0
 End Function
-Function BuildingPropertiesFactory__m_getDamageFloaters_1__pO(ByVal this_ As LongInt, ByVal p_buildingLayer As LongInt) As LongInt
+Function BuildingPropertiesFactory__m_getDamageFloaters_1__pO__xBuildingLayer(ByVal this_ As LongInt, ByVal p_buildingLayer As LongInt) As LongInt
     Dim l_buildingLayer As LongInt = p_buildingLayer
     Dim l_damageFloaters As LongInt = DamageFloaters__s_getInstance_0()
     If (jexc <> 0) Then
@@ -90,7 +90,7 @@ Function BuildingPropertiesFactory__m_getDamageFloaters_1__pO(ByVal this_ As Lon
     Return l_damageFloaters
     Return 0
 End Function
-Function BuildingPropertiesFactory__m_getHealthBar_1__pO(ByVal this_ As LongInt, ByVal p_buildingLayer As LongInt) As LongInt
+Function BuildingPropertiesFactory__m_getHealthBar_1__pO__xBuildingLayer(ByVal this_ As LongInt, ByVal p_buildingLayer As LongInt) As LongInt
     Dim l_buildingLayer As LongInt = p_buildingLayer
     Dim l_healthBar As LongInt = NullPaintable__s_getInstance_0()
     If (jexc <> 0) Then
@@ -109,7 +109,7 @@ Function BuildingPropertiesFactory__m_getHashtable_0(ByVal this_ As LongInt) As 
     Return jm_createHashtable_0(StdUtil__s_getInstance_0())
     Return 0
 End Function
-Function BuildingPropertiesFactory__m_getTrackingEvent_1__pO(ByVal this_ As LongInt, ByVal p_buildingLayer As LongInt) As LongInt
+Function BuildingPropertiesFactory__m_getTrackingEvent_1__pO__xBuildingLayer(ByVal this_ As LongInt, ByVal p_buildingLayer As LongInt) As LongInt
     Dim l_buildingLayer As LongInt = p_buildingLayer
     Return TrackingEvent__new_1(l_buildingLayer)
     Return 0

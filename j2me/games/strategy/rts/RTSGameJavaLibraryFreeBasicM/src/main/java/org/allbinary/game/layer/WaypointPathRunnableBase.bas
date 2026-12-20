@@ -69,11 +69,11 @@ Function WaypointPathRunnableBase__m_setRunning_1__pZ(ByVal this_ As LongInt, By
     WaypointPathRunnableBase__uset_runningP(this_, l_isRunning)
     Return 0
 End Function
-Function WaypointPathRunnableBase__m_setThread_1__pO(ByVal this_ As LongInt, ByVal p_thread As LongInt) As LongInt
+Function WaypointPathRunnableBase__m_setThread_1__pO__xThread(ByVal this_ As LongInt, ByVal p_thread As LongInt) As LongInt
     Dim l_thread As LongInt = p_thread
     Return 0
 End Function
-Function WaypointPathRunnableBase__m_setTargetLayer_1__pO(ByVal this_ As LongInt, ByVal p_waypointLayer As LongInt) As LongInt
+Function WaypointPathRunnableBase__m_setTargetLayer_1__pO__xPathFindingLayerInterface(ByVal this_ As LongInt, ByVal p_waypointLayer As LongInt) As LongInt
     Dim l_waypointLayer As LongInt = p_waypointLayer
     WaypointPathRunnableBase__uset_targetPathFindingLayer(this_, l_waypointLayer)
     jm_setPriority_0(this_)
@@ -86,7 +86,7 @@ Function WaypointPathRunnableBase__m_setPriority_0(ByVal this_ As LongInt) As Lo
     Dim l_pathFindingLayer As LongInt = WaypointPathRunnableBase__uget_pathFindingLayer(this_)
     Dim l_targetLayer As LongInt = WaypointPathRunnableBase__uget_targetPathFindingLayer(this_)
     If jt(jb((l_targetLayer <> 0))) Then
-        Dim l_distance As LongInt = jm_getDistance_2__hOO(WaypointPathRunnableBase__uget_layerDistanceUtil(this_), l_targetLayer, l_pathFindingLayer)
+        Dim l_distance As LongInt = jm_getDistance_2__hOO__xAllBinaryLayer_AllBinaryLayer(WaypointPathRunnableBase__uget_layerDistanceUtil(this_), l_targetLayer, l_pathFindingLayer)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -99,7 +99,7 @@ Function WaypointPathRunnableBase__m_getTargetLayer_0(ByVal this_ As LongInt) As
     Return WaypointPathRunnableBase__uget_targetPathFindingLayer(this_)
     Return 0
 End Function
-Function WaypointPathRunnableBase__m_setUnitLayer_1__pO(ByVal this_ As LongInt, ByVal p_unitLayer As LongInt) As LongInt
+Function WaypointPathRunnableBase__m_setUnitLayer_1__pO__xPathFindingLayerInterface(ByVal this_ As LongInt, ByVal p_unitLayer As LongInt) As LongInt
     Dim l_unitLayer As LongInt = p_unitLayer
     WaypointPathRunnableBase__uset_pathFindingLayer(this_, l_unitLayer)
     Return 0

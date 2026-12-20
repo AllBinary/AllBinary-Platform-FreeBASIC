@@ -72,7 +72,7 @@ Function InputAutomationJFrame__init_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    InputAutomationJFrame__uset_helpSet(this_, jm_getHelpSet_1__hO(JavaHelpUtil__s_getInstance_0(), l_url))
+    InputAutomationJFrame__uset_helpSet(this_, jm_getHelpSet_1__hO__xURL(JavaHelpUtil__s_getInstance_0(), l_url))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -103,7 +103,7 @@ Function InputAutomationJFrame__new_0() As LongInt
     End If
     Return this_
 End Function
-Function InputAutomationJFrame__m_helpSetAdded_1__pO(ByVal this_ As LongInt, ByVal p_helpSetEvent As LongInt) As LongInt
+Function InputAutomationJFrame__m_helpSetAdded_1__pO__xHelpSetEvent(ByVal this_ As LongInt, ByVal p_helpSetEvent As LongInt) As LongInt
     Dim l_helpSetEvent As LongInt = p_helpSetEvent
     jm_add_1__hU(InputAutomationJFrame__uget_helpSet(this_), jm_getHelpSet_0(l_helpSetEvent))
     If (jexc <> 0) Then
@@ -111,7 +111,7 @@ Function InputAutomationJFrame__m_helpSetAdded_1__pO(ByVal this_ As LongInt, ByV
     End If
     Return 0
 End Function
-Function InputAutomationJFrame__m_helpSetRemoved_1__pO(ByVal this_ As LongInt, ByVal p_helpSetEvent As LongInt) As LongInt
+Function InputAutomationJFrame__m_helpSetRemoved_1__pO__xHelpSetEvent(ByVal this_ As LongInt, ByVal p_helpSetEvent As LongInt) As LongInt
     Dim l_helpSetEvent As LongInt = p_helpSetEvent
     jm_remove_1__hU(InputAutomationJFrame__uget_helpSet(this_), jm_getHelpSet_0(l_helpSetEvent))
     If (jexc <> 0) Then
@@ -234,7 +234,7 @@ Function InputAutomationJFrame__m_initComponents_0(ByVal this_ As LongInt) As Lo
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setMinimumSize_1__hO(InputAutomationJFrame__uget_noModuleSelectedJDialog(this_), Dimension__new_2(200, 100))
+    jm_setMinimumSize_1__hO__xDimension(InputAutomationJFrame__uget_noModuleSelectedJDialog(this_), Dimension__new_2(200, 100))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -246,11 +246,11 @@ Function InputAutomationJFrame__m_initComponents_0(ByVal this_ As LongInt) As Lo
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setLayout_1__hO(jm_getContentPane_0(InputAutomationJFrame__uget_noModuleSelectedJDialog(this_)), l_noModuleSelectedJDialogLayout)
+    jm_setLayout_1__hO__xGroupLayout(jm_getContentPane_0(InputAutomationJFrame__uget_noModuleSelectedJDialog(this_)), l_noModuleSelectedJDialogLayout)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setHorizontalGroup_1__hU(l_noModuleSelectedJDialogLayout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_noModuleSelectedJDialogLayout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addContainerGap_2__hUI(jm_addComponent_1__hO(jm_addContainerGap_0(jm_createSequentialGroup_0(l_noModuleSelectedJDialogLayout)), InputAutomationJFrame__uget_noModuleSelectedJLabel(this_)), GroupLayout__sget_DEFAULT_SIZE(), Short__sget_MAX_VALUE())))
+    jm_setHorizontalGroup_1__hU(l_noModuleSelectedJDialogLayout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_noModuleSelectedJDialogLayout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addContainerGap_2__hUI(jm_addComponent_1__hO__xJLabel(jm_addContainerGap_0(jm_createSequentialGroup_0(l_noModuleSelectedJDialogLayout)), InputAutomationJFrame__uget_noModuleSelectedJLabel(this_)), GroupLayout__sget_DEFAULT_SIZE(), Short__sget_MAX_VALUE())))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -262,7 +262,7 @@ Function InputAutomationJFrame__m_initComponents_0(ByVal this_ As LongInt) As Lo
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setMinimumSize_1__hO(this_, Dimension__new_2(325, 215))
+    jm_setMinimumSize_1__hO__xDimension(this_, Dimension__new_2(325, 215))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -270,23 +270,23 @@ Function InputAutomationJFrame__m_initComponents_0(ByVal this_ As LongInt) As Lo
     If (jexc <> 0) Then
         Return 0
     End If
-    InputAutomationJFrame__u_addWindowFocusListener_1__hO(this_, InputAutomationJFrame_1__new_1(this_))
+    InputAutomationJFrame__u_addWindowFocusListener_1__hO__xWindowFocusListener(this_, InputAutomationJFrame_1__new_1(this_))
     If (jexc <> 0) Then
         Return 0
     End If
-    InputAutomationJFrame__u_addFocusListener_1__hO(this_, InputAutomationJFrame_2__new_1(this_))
+    InputAutomationJFrame__u_addFocusListener_1__hO__xFocusAdapter(this_, InputAutomationJFrame_2__new_1(this_))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setMinimumSize_1__hO(InputAutomationJFrame__uget_gameRobotJTabbedPane(this_), Dimension__new_2(320, 200))
+    jm_setMinimumSize_1__hO__xDimension(InputAutomationJFrame__uget_gameRobotJTabbedPane(this_), Dimension__new_2(320, 200))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setMinimumSize_1__hO(InputAutomationJFrame__uget_inputAutomationModuleJList(this_), Dimension__new_2(200, 0))
+    jm_setMinimumSize_1__hO__xDimension(InputAutomationJFrame__uget_inputAutomationModuleJList(this_), Dimension__new_2(200, 0))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addListSelectionListener_1__hO(InputAutomationJFrame__uget_inputAutomationModuleJList(this_), InputAutomationJFrame_3__new_1(this_))
+    jm_addListSelectionListener_1__hO__xListSelectionListener(InputAutomationJFrame__uget_inputAutomationModuleJList(this_), InputAutomationJFrame_3__new_1(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -298,7 +298,7 @@ Function InputAutomationJFrame__m_initComponents_0(ByVal this_ As LongInt) As Lo
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setLayout_1__hO(InputAutomationJFrame__uget_inputAutomationModuleJPanel(this_), l_inputAutomationModuleJPanelLayout)
+    jm_setLayout_1__hO__xGroupLayout(InputAutomationJFrame__uget_inputAutomationModuleJPanel(this_), l_inputAutomationModuleJPanelLayout)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -310,7 +310,7 @@ Function InputAutomationJFrame__m_initComponents_0(ByVal this_ As LongInt) As Lo
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addTab_2__hSO(InputAutomationJFrame__uget_gameRobotJTabbedPane(this_), jr_str(!"Modules"), InputAutomationJFrame__uget_inputAutomationModuleJPanel(this_))
+    jm_addTab_2__hSO__xString_JPanel(InputAutomationJFrame__uget_gameRobotJTabbedPane(this_), jr_str(!"Modules"), InputAutomationJFrame__uget_inputAutomationModuleJPanel(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -318,7 +318,7 @@ Function InputAutomationJFrame__m_initComponents_0(ByVal this_ As LongInt) As Lo
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setLayout_1__hO(InputAutomationJFrame__uget_automationModuleConfigurationJPanel(this_), l_automationModuleConfigurationJPanelLayout)
+    jm_setLayout_1__hO__xGroupLayout(InputAutomationJFrame__uget_automationModuleConfigurationJPanel(this_), l_automationModuleConfigurationJPanelLayout)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -330,7 +330,7 @@ Function InputAutomationJFrame__m_initComponents_0(ByVal this_ As LongInt) As Lo
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addTab_2__hSO(InputAutomationJFrame__uget_gameRobotJTabbedPane(this_), jr_str(!"Configuration"), InputAutomationJFrame__uget_automationModuleConfigurationJPanel(this_))
+    jm_addTab_2__hSO__xString_JPanel(InputAutomationJFrame__uget_gameRobotJTabbedPane(this_), jr_str(!"Configuration"), InputAutomationJFrame__uget_automationModuleConfigurationJPanel(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -346,7 +346,7 @@ Function InputAutomationJFrame__m_initComponents_0(ByVal this_ As LongInt) As Lo
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addActionListener_1__hO(InputAutomationJFrame__uget_startJMenuItem(this_), InputAutomationJFrame_4__new_1(this_))
+    jm_addActionListener_1__hO__xActionListener(InputAutomationJFrame__uget_startJMenuItem(this_), InputAutomationJFrame_4__new_1(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -358,7 +358,7 @@ Function InputAutomationJFrame__m_initComponents_0(ByVal this_ As LongInt) As Lo
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addActionListener_1__hO(InputAutomationJFrame__uget_stopJMenuItem(this_), InputAutomationJFrame_5__new_1(this_))
+    jm_addActionListener_1__hO__xActionListener(InputAutomationJFrame__uget_stopJMenuItem(this_), InputAutomationJFrame_5__new_1(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -374,7 +374,7 @@ Function InputAutomationJFrame__m_initComponents_0(ByVal this_ As LongInt) As Lo
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addActionListener_1__hO(InputAutomationJFrame__uget_optionsJMenu(this_), InputAutomationJFrame_6__new_1(this_))
+    jm_addActionListener_1__hO__xActionListener(InputAutomationJFrame__uget_optionsJMenu(this_), InputAutomationJFrame_6__new_1(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -390,7 +390,7 @@ Function InputAutomationJFrame__m_initComponents_0(ByVal this_ As LongInt) As Lo
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addActionListener_1__hO(InputAutomationJFrame__uget_stopOnFocusJCheckBoxMenuItem(this_), InputAutomationJFrame_7__new_1(this_))
+    jm_addActionListener_1__hO__xActionListener(InputAutomationJFrame__uget_stopOnFocusJCheckBoxMenuItem(this_), InputAutomationJFrame_7__new_1(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -410,7 +410,7 @@ Function InputAutomationJFrame__m_initComponents_0(ByVal this_ As LongInt) As Lo
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addActionListener_1__hO(InputAutomationJFrame__uget_helpJMenuItem(this_), InputAutomationJFrame_8__new_1(this_))
+    jm_addActionListener_1__hO__xActionListener(InputAutomationJFrame__uget_helpJMenuItem(this_), InputAutomationJFrame_8__new_1(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -422,7 +422,7 @@ Function InputAutomationJFrame__m_initComponents_0(ByVal this_ As LongInt) As Lo
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addActionListener_1__hO(InputAutomationJFrame__uget_updatesJMenuItem(this_), InputAutomationJFrame_9__new_1(this_))
+    jm_addActionListener_1__hO__xActionListener(InputAutomationJFrame__uget_updatesJMenuItem(this_), InputAutomationJFrame_9__new_1(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -434,7 +434,7 @@ Function InputAutomationJFrame__m_initComponents_0(ByVal this_ As LongInt) As Lo
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addActionListener_1__hO(InputAutomationJFrame__uget_subscriptionJMenuItem(this_), InputAutomationJFrame_10__new_1(this_))
+    jm_addActionListener_1__hO__xActionListener(InputAutomationJFrame__uget_subscriptionJMenuItem(this_), InputAutomationJFrame_10__new_1(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -446,7 +446,7 @@ Function InputAutomationJFrame__m_initComponents_0(ByVal this_ As LongInt) As Lo
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addActionListener_1__hO(InputAutomationJFrame__uget_modulesJMenuItem(this_), InputAutomationJFrame_11__new_1(this_))
+    jm_addActionListener_1__hO__xActionListener(InputAutomationJFrame__uget_modulesJMenuItem(this_), InputAutomationJFrame_11__new_1(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -458,7 +458,7 @@ Function InputAutomationJFrame__m_initComponents_0(ByVal this_ As LongInt) As Lo
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addActionListener_1__hO(InputAutomationJFrame__uget_aboutJMenuItem(this_), InputAutomationJFrame_12__new_1(this_))
+    jm_addActionListener_1__hO__xActionListener(InputAutomationJFrame__uget_aboutJMenuItem(this_), InputAutomationJFrame_12__new_1(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -478,7 +478,7 @@ Function InputAutomationJFrame__m_initComponents_0(ByVal this_ As LongInt) As Lo
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setLayout_1__hO(InputAutomationJFrame__u_getContentPane_0(this_), l_layout)
+    jm_setLayout_1__hO__xGroupLayout(InputAutomationJFrame__u_getContentPane_0(this_), l_layout)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -496,7 +496,7 @@ Function InputAutomationJFrame__m_initComponents_0(ByVal this_ As LongInt) As Lo
     End If
     Return 0
 End Function
-Function InputAutomationJFrame__m_subscriptionJMenuItemActionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function InputAutomationJFrame__m_subscriptionJMenuItemActionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     Do
         jm_browse_1__hO(Desktop__s_getDesktop_0(), InputAutomationJFrame__uget_uri(this_))
@@ -518,7 +518,7 @@ Function InputAutomationJFrame__m_subscriptionJMenuItemActionPerformed_1__pO(ByV
     End If
     Return 0
 End Function
-Function InputAutomationJFrame__m_updatesJMenuItemActionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function InputAutomationJFrame__m_updatesJMenuItemActionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     Do
         jm_browse_1__hO(Desktop__s_getDesktop_0(), InputAutomationJFrame__uget_uri(this_))
@@ -540,7 +540,7 @@ Function InputAutomationJFrame__m_updatesJMenuItemActionPerformed_1__pO(ByVal th
     End If
     Return 0
 End Function
-Function InputAutomationJFrame__m_aboutJMenuItemActionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function InputAutomationJFrame__m_aboutJMenuItemActionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     Dim l_textJDialog As LongInt = BasicTextJDialog__new_1(jr_str(!"Copyright (c) 2002-2007 AllBinary"))
     If (jexc <> 0) Then
@@ -556,7 +556,7 @@ Function InputAutomationJFrame__m_aboutJMenuItemActionPerformed_1__pO(ByVal this
     End If
     Return 0
 End Function
-Function InputAutomationJFrame__m_modulesJMenuItemActionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function InputAutomationJFrame__m_modulesJMenuItemActionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     Do
         jm_start_0(DesktopBundle__new_0())
@@ -578,7 +578,7 @@ Function InputAutomationJFrame__m_modulesJMenuItemActionPerformed_1__pO(ByVal th
     End If
     Return 0
 End Function
-Function InputAutomationJFrame__m_helpJMenuItemActionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function InputAutomationJFrame__m_helpJMenuItemActionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     jm_show_1__hO(JavaHelpUtil__s_getInstance_0(), InputAutomationJFrame__uget_helpSet(this_))
     If (jexc <> 0) Then
@@ -586,15 +586,15 @@ Function InputAutomationJFrame__m_helpJMenuItemActionPerformed_1__pO(ByVal this_
     End If
     Return 0
 End Function
-Function InputAutomationJFrame__m_stopOnFocusJCheckBoxMenuItemActionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function InputAutomationJFrame__m_stopOnFocusJCheckBoxMenuItemActionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     Return 0
 End Function
-Function InputAutomationJFrame__m_optionsJMenuActionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function InputAutomationJFrame__m_optionsJMenuActionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     Return 0
 End Function
-Function InputAutomationJFrame__m_formWindowLostFocus_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function InputAutomationJFrame__m_formWindowLostFocus_1__pO__xAwtWindowEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     jm_putF_3__hSOS(InputAutomationJFrame__uget_logUtil(this_), jr_str(!"Nothing"), this_, jr_str(!"focusLost"))
     If (jexc <> 0) Then
@@ -602,7 +602,7 @@ Function InputAutomationJFrame__m_formWindowLostFocus_1__pO(ByVal this_ As LongI
     End If
     Return 0
 End Function
-Function InputAutomationJFrame__m_formWindowGainedFocus_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function InputAutomationJFrame__m_formWindowGainedFocus_1__pO__xAwtWindowEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     If jt(jm_isSelected_0(InputAutomationJFrame__uget_stopOnFocusJCheckBoxMenuItem(this_))) Then
         jm_putF_3__hSOS(InputAutomationJFrame__uget_logUtil(this_), jr_str(!"Stopping"), this_, jr_str(!"focusGained"))
@@ -618,15 +618,15 @@ Function InputAutomationJFrame__m_formWindowGainedFocus_1__pO(ByVal this_ As Lon
     End If
     Return 0
 End Function
-Function InputAutomationJFrame__m_formFocusLost_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function InputAutomationJFrame__m_formFocusLost_1__pO__xAwtFocusEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     Return 0
 End Function
-Function InputAutomationJFrame__m_formFocusGained_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function InputAutomationJFrame__m_formFocusGained_1__pO__xAwtFocusEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     Return 0
 End Function
-Function InputAutomationJFrame__m_inputAutomationModuleJListValueChanged_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function InputAutomationJFrame__m_inputAutomationModuleJListValueChanged_1__pO__xListSelectionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     Do
         Dim l_gameAutomationRobotModuleNameString As LongInt = jm_getSelectedValue_0(InputAutomationJFrame__uget_inputAutomationModuleJList(this_))
@@ -687,7 +687,7 @@ Function InputAutomationJFrame__m_inputAutomationModuleJListValueChanged_1__pO(B
     End If
     Return 0
 End Function
-Function InputAutomationJFrame__m_stopJMenuItemActionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function InputAutomationJFrame__m_stopJMenuItemActionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     If jt(jb((InputAutomationJFrame__uget_runnableInterface(this_) <> 0))) Then
         jm_setRunning_1__hZ(InputAutomationJFrame__uget_runnableInterface(this_), 0)
@@ -706,7 +706,7 @@ Function InputAutomationJFrame__m_stopJMenuItemActionPerformed_1__pO(ByVal this_
     End If
     Return 0
 End Function
-Function InputAutomationJFrame__m_startJMenuItemActionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function InputAutomationJFrame__m_startJMenuItemActionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     Do
         jm_putF_3__hSOS(InputAutomationJFrame__uget_logUtil(this_), jr_str(!"Starting"), this_, jr_str(!"startJMenuItemActionPerformed"))
@@ -802,7 +802,7 @@ Function InputAutomationJFrame__s_create_1__pO(ByVal p_inputAutomationBundleActi
     If (jexc <> 0) Then
         Return 0
     End If
-    URLGLOBALS__s_init_1__hO(l_appUrlGlobals)
+    URLGLOBALS__s_init_1__hO__xAppUrlGlobals(l_appUrlGlobals)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -810,7 +810,7 @@ Function InputAutomationJFrame__s_create_1__pO(ByVal p_inputAutomationBundleActi
     If (jexc <> 0) Then
         Return 0
     End If
-    EventQueue__s_invokeLater_1__hO(InputAutomationJFrame_13__new_2(0, l_inputAutomationBundleActivatorListenerInterface))
+    EventQueue__s_invokeLater_1__hO__xARunnable(InputAutomationJFrame_13__new_2(0, l_inputAutomationBundleActivatorListenerInterface))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -829,12 +829,12 @@ Function InputAutomationJFrame__m_getAutomationModuleConfigurationJPanel_0(ByVal
     Return InputAutomationJFrame__uget_automationModuleConfigurationJPanel(this_)
     Return 0
 End Function
-Function InputAutomationJFrame__m_setAutomationModuleConfigurationJPanel_1__pO(ByVal this_ As LongInt, ByVal p_automationModuleConfigurationJPanel As LongInt) As LongInt
+Function InputAutomationJFrame__m_setAutomationModuleConfigurationJPanel_1__pO__xJPanel(ByVal this_ As LongInt, ByVal p_automationModuleConfigurationJPanel As LongInt) As LongInt
     Dim l_automationModuleConfigurationJPanel As LongInt = p_automationModuleConfigurationJPanel
     InputAutomationJFrame__uset_automationModuleConfigurationJPanel(this_, l_automationModuleConfigurationJPanel)
     Return 0
 End Function
-Function InputAutomationJFrame__m_onAdd_1__pO(ByVal this_ As LongInt, ByVal p_inputAutomationRobotChangeEvent As LongInt) As LongInt
+Function InputAutomationJFrame__m_onAdd_1__pO__xInputAutomationRobotChangeEvent(ByVal this_ As LongInt, ByVal p_inputAutomationRobotChangeEvent As LongInt) As LongInt
     Dim l_inputAutomationRobotChangeEvent As LongInt = p_inputAutomationRobotChangeEvent
     Do
         jm_putF_3__hSOS(InputAutomationJFrame__uget_logUtil(this_), jgetf_START(InputAutomationJFrame__uget_commonStrings(this_)), this_, jr_str(!"onAdd"))
@@ -860,7 +860,7 @@ Function InputAutomationJFrame__m_onAdd_1__pO(ByVal this_ As LongInt, ByVal p_in
     End If
     Return 0
 End Function
-Function InputAutomationJFrame__m_onRemove_1__pO(ByVal this_ As LongInt, ByVal p_inputAutomationRobotChangeEvent As LongInt) As LongInt
+Function InputAutomationJFrame__m_onRemove_1__pO__xInputAutomationRobotChangeEvent(ByVal this_ As LongInt, ByVal p_inputAutomationRobotChangeEvent As LongInt) As LongInt
     Dim l_inputAutomationRobotChangeEvent As LongInt = p_inputAutomationRobotChangeEvent
     Do
         jm_putF_3__hSOS(InputAutomationJFrame__uget_logUtil(this_), jgetf_START(InputAutomationJFrame__uget_commonStrings(this_)), this_, jr_str(!"onRemove"))
@@ -886,7 +886,7 @@ Function InputAutomationJFrame__m_onRemove_1__pO(ByVal this_ As LongInt, ByVal p
     End If
     Return 0
 End Function
-Function InputAutomationJFrame__m_onAdd_1__pO(ByVal this_ As LongInt, ByVal p_inputAutomationConfigurationChangeEvent As LongInt) As LongInt
+Function InputAutomationJFrame__m_onAdd_1__pO__xInputAutomationConfigurationModuleChangeEvent(ByVal this_ As LongInt, ByVal p_inputAutomationConfigurationChangeEvent As LongInt) As LongInt
     Dim l_inputAutomationConfigurationChangeEvent As LongInt = p_inputAutomationConfigurationChangeEvent
     Do
         jm_putF_3__hSOS(InputAutomationJFrame__uget_logUtil(this_), jgetf_START(InputAutomationJFrame__uget_commonStrings(this_)), this_, jr_str(!"onAdd"))
@@ -916,7 +916,7 @@ Function InputAutomationJFrame__m_onAdd_1__pO(ByVal this_ As LongInt, ByVal p_in
     End If
     Return 0
 End Function
-Function InputAutomationJFrame__m_onRemove_1__pO(ByVal this_ As LongInt, ByVal p_inputAutomationConfigurationChangeEvent As LongInt) As LongInt
+Function InputAutomationJFrame__m_onRemove_1__pO__xInputAutomationConfigurationModuleChangeEvent(ByVal this_ As LongInt, ByVal p_inputAutomationConfigurationChangeEvent As LongInt) As LongInt
     Dim l_inputAutomationConfigurationChangeEvent As LongInt = p_inputAutomationConfigurationChangeEvent
     Do
         jm_putF_3__hSOS(InputAutomationJFrame__uget_logUtil(this_), jgetf_START(InputAutomationJFrame__uget_commonStrings(this_)), this_, jr_str(!"onRemove"))
@@ -998,17 +998,17 @@ Function InputAutomationJFrame_1__new_1(ByVal p_jouter As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function InputAutomationJFrame_1__m_windowGainedFocus_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function InputAutomationJFrame_1__m_windowGainedFocus_1__pO__xAwtWindowEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
-    InputAutomationJFrame_1__u_formWindowGainedFocus_1__hU(this_, l_evt)
+    InputAutomationJFrame_1__u_formWindowGainedFocus_1__hU__xAwtWindowEvent(this_, l_evt)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function InputAutomationJFrame_1__m_windowLostFocus_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function InputAutomationJFrame_1__m_windowLostFocus_1__pO__xAwtWindowEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
-    InputAutomationJFrame_1__u_formWindowLostFocus_1__hU(this_, l_evt)
+    InputAutomationJFrame_1__u_formWindowLostFocus_1__hU__xAwtWindowEvent(this_, l_evt)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -1036,17 +1036,17 @@ Function InputAutomationJFrame_2__new_1(ByVal p_jouter As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function InputAutomationJFrame_2__m_focusGained_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function InputAutomationJFrame_2__m_focusGained_1__pO__xAwtFocusEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
-    InputAutomationJFrame_2__u_formFocusGained_1__hU(this_, l_evt)
+    InputAutomationJFrame_2__u_formFocusGained_1__hU__xAwtWindowEvent(this_, l_evt)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function InputAutomationJFrame_2__m_focusLost_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function InputAutomationJFrame_2__m_focusLost_1__pO__xAwtFocusEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
-    InputAutomationJFrame_2__u_formFocusLost_1__hU(this_, l_evt)
+    InputAutomationJFrame_2__u_formFocusLost_1__hU__xAwtWindowEvent(this_, l_evt)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -1074,9 +1074,9 @@ Function InputAutomationJFrame_3__new_1(ByVal p_jouter As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function InputAutomationJFrame_3__m_valueChanged_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function InputAutomationJFrame_3__m_valueChanged_1__pO__xListSelectionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
-    InputAutomationJFrame_3__u_inputAutomationModuleJListValueChanged_1__hU(this_, l_evt)
+    InputAutomationJFrame_3__u_inputAutomationModuleJListValueChanged_1__hU__xAwtWindowEvent(this_, l_evt)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -1104,9 +1104,9 @@ Function InputAutomationJFrame_4__new_1(ByVal p_jouter As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function InputAutomationJFrame_4__m_actionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function InputAutomationJFrame_4__m_actionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
-    InputAutomationJFrame_4__u_startJMenuItemActionPerformed_1__hU(this_, l_evt)
+    InputAutomationJFrame_4__u_startJMenuItemActionPerformed_1__hU__xAwtWindowEvent(this_, l_evt)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -1134,9 +1134,9 @@ Function InputAutomationJFrame_5__new_1(ByVal p_jouter As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function InputAutomationJFrame_5__m_actionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function InputAutomationJFrame_5__m_actionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
-    InputAutomationJFrame_5__u_stopJMenuItemActionPerformed_1__hU(this_, l_evt)
+    InputAutomationJFrame_5__u_stopJMenuItemActionPerformed_1__hU__xAwtWindowEvent(this_, l_evt)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -1164,9 +1164,9 @@ Function InputAutomationJFrame_6__new_1(ByVal p_jouter As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function InputAutomationJFrame_6__m_actionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function InputAutomationJFrame_6__m_actionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
-    InputAutomationJFrame_6__u_optionsJMenuActionPerformed_1__hU(this_, l_evt)
+    InputAutomationJFrame_6__u_optionsJMenuActionPerformed_1__hU__xAwtWindowEvent(this_, l_evt)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -1194,9 +1194,9 @@ Function InputAutomationJFrame_7__new_1(ByVal p_jouter As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function InputAutomationJFrame_7__m_actionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function InputAutomationJFrame_7__m_actionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
-    InputAutomationJFrame_7__u_stopOnFocusJCheckBoxMenuItemActionPerformed_1__hU(this_, l_evt)
+    InputAutomationJFrame_7__u_stopOnFocusJCheckBoxMenuItemActionPerformed_1__hU__xAwtWindowEvent(this_, l_evt)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -1224,9 +1224,9 @@ Function InputAutomationJFrame_8__new_1(ByVal p_jouter As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function InputAutomationJFrame_8__m_actionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function InputAutomationJFrame_8__m_actionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
-    InputAutomationJFrame_8__u_helpJMenuItemActionPerformed_1__hU(this_, l_evt)
+    InputAutomationJFrame_8__u_helpJMenuItemActionPerformed_1__hU__xAwtWindowEvent(this_, l_evt)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -1254,9 +1254,9 @@ Function InputAutomationJFrame_9__new_1(ByVal p_jouter As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function InputAutomationJFrame_9__m_actionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function InputAutomationJFrame_9__m_actionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
-    InputAutomationJFrame_9__u_updatesJMenuItemActionPerformed_1__hU(this_, l_evt)
+    InputAutomationJFrame_9__u_updatesJMenuItemActionPerformed_1__hU__xAwtWindowEvent(this_, l_evt)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -1284,9 +1284,9 @@ Function InputAutomationJFrame_10__new_1(ByVal p_jouter As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function InputAutomationJFrame_10__m_actionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function InputAutomationJFrame_10__m_actionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
-    InputAutomationJFrame_10__u_subscriptionJMenuItemActionPerformed_1__hU(this_, l_evt)
+    InputAutomationJFrame_10__u_subscriptionJMenuItemActionPerformed_1__hU__xAwtWindowEvent(this_, l_evt)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -1314,9 +1314,9 @@ Function InputAutomationJFrame_11__new_1(ByVal p_jouter As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function InputAutomationJFrame_11__m_actionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function InputAutomationJFrame_11__m_actionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
-    InputAutomationJFrame_11__u_modulesJMenuItemActionPerformed_1__hU(this_, l_evt)
+    InputAutomationJFrame_11__u_modulesJMenuItemActionPerformed_1__hU__xAwtWindowEvent(this_, l_evt)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -1344,9 +1344,9 @@ Function InputAutomationJFrame_12__new_1(ByVal p_jouter As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function InputAutomationJFrame_12__m_actionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function InputAutomationJFrame_12__m_actionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
-    InputAutomationJFrame_12__u_aboutJMenuItemActionPerformed_1__hU(this_, l_evt)
+    InputAutomationJFrame_12__u_aboutJMenuItemActionPerformed_1__hU__xAwtWindowEvent(this_, l_evt)
     If (jexc <> 0) Then
         Return 0
     End If

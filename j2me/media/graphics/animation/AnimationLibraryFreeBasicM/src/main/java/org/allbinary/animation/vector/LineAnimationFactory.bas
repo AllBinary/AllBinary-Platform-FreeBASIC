@@ -52,7 +52,7 @@ Function LineAnimationFactory__m_getInstance_1__pI(ByVal this_ As LongInt, ByVal
     Return LineAnimation__new_1(LineAnimationFactory__uget_basicColor(this_))
     Return 0
 End Function
-Function LineAnimationFactory__m_setInitialScale_1__pO(ByVal this_ As LongInt, ByVal p_scaleProperties As LongInt) As LongInt
+Function LineAnimationFactory__m_setInitialScale_1__pO__xScaleProperties(ByVal this_ As LongInt, ByVal p_scaleProperties As LongInt) As LongInt
     Dim l_scaleProperties As LongInt = p_scaleProperties
     Return 0
 End Function

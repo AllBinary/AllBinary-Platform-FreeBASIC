@@ -71,15 +71,15 @@ Function BasicPersitance__new_1(ByVal p_recordId As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function BasicPersitance__m_deleteRecoreStore_1__pO(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt) As LongInt
+Function BasicPersitance__m_deleteRecoreStore_1__pO__xAbeClientInformationInterface(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt) As LongInt
     Dim l_abeClientInformation As LongInt = p_abeClientInformation
-    RecordStore__s_deleteRecordStore_1__hO(jm_getRecordId_1__hO(this_, l_abeClientInformation))
+    RecordStore__s_deleteRecordStore_1__hO(jm_getRecordId_1__hO__xAbeClientInformationInterface(this_, l_abeClientInformation))
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function BasicPersitance__m_deleteAll_1__pO(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt) As LongInt
+Function BasicPersitance__m_deleteAll_1__pO__xAbeClientInformationInterface(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt) As LongInt
     Dim l_abeClientInformation As LongInt = p_abeClientInformation
     Dim l_size As LongInt = jm_size_0(BasicPersitance__uget_idList(this_))
     If (jexc <> 0) Then
@@ -100,7 +100,7 @@ Function BasicPersitance__m_deleteAll_1__pO(ByVal this_ As LongInt, ByVal p_abeC
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_delete_2__hOI(this_, l_abeClientInformation, jm_intValue_0(l_integer))
+            jm_delete_2__hOI__xAbeClientInformationInterface_int(this_, l_abeClientInformation, jm_intValue_0(l_integer))
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -115,7 +115,7 @@ Function BasicPersitance__m_deleteAll_1__pO(ByVal this_ As LongInt, ByVal p_abeC
     End If
     Return 0
 End Function
-Function BasicPersitance__m_delete_2__pOI(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_deleteId As LongInt) As LongInt
+Function BasicPersitance__m_delete_2__pOI__xAbeClientInformationInterface_int(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_deleteId As LongInt) As LongInt
     Dim l_abeClientInformation As LongInt = p_abeClientInformation
     Dim l_deleteId As LongInt = p_deleteId
     Dim l_recordStore As LongInt = NullRecordStore__sget_NULL_RECORD_STORE()
@@ -124,7 +124,7 @@ Function BasicPersitance__m_delete_2__pOI(ByVal this_ As LongInt, ByVal p_abeCli
         If (jexc <> 0) Then
             Exit Do
         End If
-        l_recordStore = RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO(this_, l_abeClientInformation), 1)
+        l_recordStore = RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this_, l_abeClientInformation), 1)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -164,9 +164,9 @@ Function BasicPersitance__m_delete_2__pOI(ByVal this_ As LongInt, ByVal p_abeCli
     End If
     Return 0
 End Function
-Function BasicPersitance__m_getRecordId_1__pO(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt) As LongInt
+Function BasicPersitance__m_getRecordId_1__pO__xAbeClientInformationInterface(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt) As LongInt
     Dim l_abeClientInformation As LongInt = p_abeClientInformation
-    Return jm_getRecordId_2__hOS(BasicPersitance__uget_platformRecordIdUtil(this_), l_abeClientInformation, BasicPersitance__uget_recordId(this_))
+    Return jm_getRecordId_2__hOS__xAbeClientInformationInterface_String(BasicPersitance__uget_platformRecordIdUtil(this_), l_abeClientInformation, BasicPersitance__uget_recordId(this_))
     Return 0
 End Function
 Function BasicPersitance__m_getList_0(ByVal this_ As LongInt) As LongInt

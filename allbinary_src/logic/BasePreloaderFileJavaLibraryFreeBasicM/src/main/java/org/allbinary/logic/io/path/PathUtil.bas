@@ -69,22 +69,22 @@ Function PathUtil__new_0() As LongInt
     End If
     Return this_
 End Function
-Function PathUtil__m_getExtensionWithAbFilePath_1__pO(ByVal this_ As LongInt, ByVal p_abFilePath As LongInt) As LongInt
+Function PathUtil__m_getExtensionWithAbFilePath_1__pO__xAbFilePath(ByVal this_ As LongInt, ByVal p_abFilePath As LongInt) As LongInt
     Dim l_abFilePath As LongInt = p_abFilePath
     Return jm_getExtension_1__hS(PathUtil__uget_abPathData(this_), jm_toString_0(l_abFilePath))
     Return 0
 End Function
-Function PathUtil__m_getExtensionWithAbPath_1__pO(ByVal this_ As LongInt, ByVal p_abPath As LongInt) As LongInt
+Function PathUtil__m_getExtensionWithAbPath_1__pO__xAbPath(ByVal this_ As LongInt, ByVal p_abPath As LongInt) As LongInt
     Dim l_abPath As LongInt = p_abPath
     Return jm_getExtension_1__hS(PathUtil__uget_abPathData(this_), jm_toString_0(l_abPath))
     Return 0
 End Function
-Function PathUtil__m_getWithoutExtensionWithAbFilePath_1__pO(ByVal this_ As LongInt, ByVal p_abFilePath As LongInt) As LongInt
+Function PathUtil__m_getWithoutExtensionWithAbFilePath_1__pO__xAbFilePath(ByVal this_ As LongInt, ByVal p_abFilePath As LongInt) As LongInt
     Dim l_abFilePath As LongInt = p_abFilePath
     Return jm_getWithoutExtension_1__hS(this_, jm_toString_0(l_abFilePath))
     Return 0
 End Function
-Function PathUtil__m_getWithoutExtensionWithAbPath_1__pO(ByVal this_ As LongInt, ByVal p_abPath As LongInt) As LongInt
+Function PathUtil__m_getWithoutExtensionWithAbPath_1__pO__xAbPath(ByVal this_ As LongInt, ByVal p_abPath As LongInt) As LongInt
     Dim l_abPath As LongInt = p_abPath
     Return jm_getWithoutExtension_1__hS(this_, jm_toString_0(l_abPath))
     Return 0

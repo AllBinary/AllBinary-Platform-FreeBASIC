@@ -75,7 +75,7 @@ Function BasicTopViewGeographicMapCellTypeFactory__init_2(ByVal this_ As LongInt
     Dim l_STAIRS_UP_CELL_TYPE As LongInt = l_BLOCK_CELL_TYPE
     Dim l_STAIRS_DOWN_CELL_TYPE As LongInt = l_BLOCK_CELL_TYPE
     Dim l_OTHER_CELL_TYPE As LongInt = l_BLOCK_CELL_TYPE
-    Dim l_keyArray As LongInt = jm_getKeysAsArray_1__hO(HashtableUtil__s_getInstance_0(), l_tileTypeToTileIdsMap)
+    Dim l_keyArray As LongInt = jm_getKeysAsArray_1__hO__xABHashtable(HashtableUtil__s_getInstance_0(), l_tileTypeToTileIdsMap)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -85,12 +85,12 @@ Function BasicTopViewGeographicMapCellTypeFactory__init_2(ByVal this_ As LongInt
     Dim l_basicPlatormGeographicMapCellType As LongInt = 0
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N69310 As Boolean = True
+        Dim jfirst_N69353 As Boolean = True
         Do
-            If (Not jfirst_N69310) Then
+            If (Not jfirst_N69353) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N69310 = False
+            jfirst_N69353 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -196,9 +196,9 @@ Function BasicTopViewGeographicMapCellTypeFactory__m_getEmptyType_0(ByVal this_ 
     Return jr_aget(jm_getTypes_0(BasicTopViewGeographicMapCellTypeFactory__uget_FLOOR_CELL_TYPE(this_)), 0)
     Return 0
 End Function
-Function BasicTopViewGeographicMapCellTypeFactory__m_isPath_1__pO(ByVal this_ As LongInt, ByVal p_cellType As LongInt) As LongInt
+Function BasicTopViewGeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType(ByVal this_ As LongInt, ByVal p_cellType As LongInt) As LongInt
     Dim l_cellType As LongInt = p_cellType
-    If jt(jm_isType_1__hO(BasicTopViewGeographicMapCellTypeFactory__uget_FLOOR_CELL_TYPE(this_), l_cellType)) Then
+    If jt(jm_isType_1__hO__xGeographicMapCellType(BasicTopViewGeographicMapCellTypeFactory__uget_FLOOR_CELL_TYPE(this_), l_cellType)) Then
         Return 1
     End If
     Return 0

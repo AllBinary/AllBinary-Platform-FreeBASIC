@@ -77,14 +77,14 @@ Function AdvancedRTSGameLayer__init_18(ByVal this_ As LongInt, ByVal p_remoteInf
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setWaypointBehavior_1__hO(this_, WaypointBehaviorBase__new_0())
+    jm_setWaypointBehavior_1__hO__xWaypointBehaviorBase(this_, WaypointBehaviorBase__new_0())
     If (jexc <> 0) Then
         Return 0
     End If
     AdvancedRTSGameLayer__uset_shakeListener(this_, jgetf_shakeListener(l_advancedRTSProperties))
     AdvancedRTSGameLayer__uset_vibration(this_, jgetf_vibration(l_advancedRTSProperties))
     AdvancedRTSGameLayer__uset_duration(this_, jgetf_duration(l_advancedRTSProperties))
-    jm_setParentLayer_1__hO(this_, l_parentLayer)
+    jm_setParentLayer_1__hO__xPathFindingLayerInterface(this_, l_parentLayer)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -99,9 +99,9 @@ Function AdvancedRTSGameLayer__new_18(ByVal p_remoteInfo As LongInt, ByVal p_par
     End If
     Return this_
 End Function
-Function AdvancedRTSGameLayer__m_updateWaypointBehavior_1__pO(ByVal this_ As LongInt, ByVal p_geographicMapInterface As LongInt) As LongInt
+Function AdvancedRTSGameLayer__m_updateWaypointBehavior_1__pO__xBasicGeographicMap(ByVal this_ As LongInt, ByVal p_geographicMapInterface As LongInt) As LongInt
     Dim l_geographicMapInterface As LongInt = p_geographicMapInterface
-    RTSLayer__m_updateWaypointBehavior_1__hO(this_, l_geographicMapInterface)
+    RTSLayer__m_updateWaypointBehavior_1__hO__xBasicGeographicMap(this_, l_geographicMapInterface)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -111,7 +111,7 @@ Function AdvancedRTSGameLayer__m_updateWaypointBehavior_1__pO(ByVal this_ As Lon
     End If
     Return 0
 End Function
-Function AdvancedRTSGameLayer__m_initVisibility_1__pO(ByVal this_ As LongInt, ByVal p_rtsPlayerLayerInterface As LongInt) As LongInt
+Function AdvancedRTSGameLayer__m_initVisibility_1__pO__xRTSPlayerLayerInterface(ByVal this_ As LongInt, ByVal p_rtsPlayerLayerInterface As LongInt) As LongInt
     Dim l_rtsPlayerLayerInterface As LongInt = p_rtsPlayerLayerInterface
     Dim l_advancedRTSPlayerLayerInterface As LongInt = l_rtsPlayerLayerInterface
     If jt(jb((jt(jm_isLocalPlayer_0(l_advancedRTSPlayerLayerInterface)) OrElse jt(jb((jm_getGameType_0(l_advancedRTSPlayerLayerInterface) = jgetf_BOT(GameTypeFactory__s_getInstance_0()))))))) Then
@@ -127,13 +127,13 @@ Function AdvancedRTSGameLayer__m_initVisibility_1__pO(ByVal this_ As LongInt, By
     End If
     Return 0
 End Function
-Function AdvancedRTSGameLayer__m_construct_1__pO(ByVal this_ As LongInt, ByVal p_rtsPlayerLayerInterface As LongInt) As LongInt
+Function AdvancedRTSGameLayer__m_construct_1__pO__xRTSPlayerLayerInterface(ByVal this_ As LongInt, ByVal p_rtsPlayerLayerInterface As LongInt) As LongInt
     Dim l_rtsPlayerLayerInterface As LongInt = p_rtsPlayerLayerInterface
-    RTSLayer__m_construct_1__hO(this_, l_rtsPlayerLayerInterface)
+    RTSLayer__m_construct_1__hO__xRTSPlayerLayerInterface(this_, l_rtsPlayerLayerInterface)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_initVisibility_1__hO(this_, l_rtsPlayerLayerInterface)
+    jm_initVisibility_1__hO__xRTSPlayerLayerInterface(this_, l_rtsPlayerLayerInterface)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -173,7 +173,7 @@ Function AdvancedRTSGameLayer__m_getParentLayer_0(ByVal this_ As LongInt) As Lon
     Return AdvancedRTSGameLayer__uget_parentLayer(this_)
     Return 0
 End Function
-Function AdvancedRTSGameLayer__m_setParentLayer_1__pO(ByVal this_ As LongInt, ByVal p_parentLayer As LongInt) As LongInt
+Function AdvancedRTSGameLayer__m_setParentLayer_1__pO__xPathFindingLayerInterface(ByVal this_ As LongInt, ByVal p_parentLayer As LongInt) As LongInt
     Dim l_parentLayer As LongInt = p_parentLayer
     AdvancedRTSGameLayer__uset_parentLayer(this_, l_parentLayer)
     Return 0
@@ -182,7 +182,7 @@ Function AdvancedRTSGameLayer__m_getWaypointBehavior_0(ByVal this_ As LongInt) A
     Return AdvancedRTSGameLayer__uget_waypointBehaviorBase(this_)
     Return 0
 End Function
-Function AdvancedRTSGameLayer__m_setWaypointBehavior_1__pO(ByVal this_ As LongInt, ByVal p_unitWaypointHelper As LongInt) As LongInt
+Function AdvancedRTSGameLayer__m_setWaypointBehavior_1__pO__xWaypointBehaviorBase(ByVal this_ As LongInt, ByVal p_unitWaypointHelper As LongInt) As LongInt
     Dim l_unitWaypointHelper As LongInt = p_unitWaypointHelper
     AdvancedRTSGameLayer__uset_waypointBehaviorBase(this_, l_unitWaypointHelper)
     Return 0
@@ -216,14 +216,14 @@ Function AdvancedRTSGameLayer__m_isWaypointListEmptyOrOnlyTargets_0(ByVal this_ 
     Return 0
     Return 0
 End Function
-Function AdvancedRTSGameLayer__m_buildingChase_2__pOO(ByVal this_ As LongInt, ByVal p_allbinaryLayer As LongInt, ByVal p_cellPosition As LongInt) As LongInt
+Function AdvancedRTSGameLayer__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellPosition(ByVal this_ As LongInt, ByVal p_allbinaryLayer As LongInt, ByVal p_cellPosition As LongInt) As LongInt
     Dim l_allbinaryLayer As LongInt = p_allbinaryLayer
     Dim l_cellPosition As LongInt = p_cellPosition
     Dim l_geographicMapCellPosition As LongInt = jm_getCurrentGeographicMapCellPosition_0(this_)
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_buildingDirection As LongInt = jm_getDirectionFromCellPositionToAdjacentCellPosition_2__hOO(GeographicMapDirectionUtil__s_getInstance_0(), l_geographicMapCellPosition, l_cellPosition)
+    Dim l_buildingDirection As LongInt = jm_getDirectionFromCellPositionToAdjacentCellPosition_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition(GeographicMapDirectionUtil__s_getInstance_0(), l_geographicMapCellPosition, l_cellPosition)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -371,7 +371,7 @@ Function AdvancedRTSGameLayer__m_getSurroundingGeographicMapCellPositionList_0(B
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_update_1__hO(AdvancedRTSGameLayer__uget_geographicMapCellPositionAreaBase(this_), l_geographicMapInterface)
+    jm_update_1__hO__xBasicGeographicMap(AdvancedRTSGameLayer__uget_geographicMapCellPositionAreaBase(this_), l_geographicMapInterface)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -415,7 +415,7 @@ Function AdvancedRTSGameLayer__m_setSelected_1__pZ(ByVal this_ As LongInt, ByVal
     End If
     Return 0
 End Function
-Function AdvancedRTSGameLayer__m_onDestroyed_1__pO(ByVal this_ As LongInt, ByVal p_destroyedEvent As LongInt) As LongInt
+Function AdvancedRTSGameLayer__m_onDestroyed_1__pO__xDestroyedEvent(ByVal this_ As LongInt, ByVal p_destroyedEvent As LongInt) As LongInt
     Dim l_destroyedEvent As LongInt = p_destroyedEvent
     Do
         Dim l_layerInterface As LongInt = jm_getLayerInterface_0(l_destroyedEvent)

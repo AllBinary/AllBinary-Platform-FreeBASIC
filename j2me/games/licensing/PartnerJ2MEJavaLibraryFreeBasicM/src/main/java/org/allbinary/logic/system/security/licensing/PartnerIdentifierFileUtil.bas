@@ -86,7 +86,7 @@ Function PartnerIdentifierFileUtil__m_get_0(ByVal this_ As LongInt) As LongInt
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_size As LongInt = jm_read_1__hA(l_inputStreamReader, l_chars)
+        Dim l_size As LongInt = jm_read_1__hA__xcharA(l_inputStreamReader, l_chars)
         If (jexc <> 0) Then
             Exit Do
         End If

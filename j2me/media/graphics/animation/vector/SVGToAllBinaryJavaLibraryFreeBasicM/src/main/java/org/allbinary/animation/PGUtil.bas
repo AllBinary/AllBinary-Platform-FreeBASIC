@@ -45,7 +45,7 @@ Function PGUtil__s_getInstance_0() As LongInt
     Return PGUtil__sget_instance()
     Return 0
 End Function
-Function PGUtil__m_flattenCubicBezier_12__pIIIIIIIIAAAI(ByVal this_ As LongInt, ByVal p_x0 As LongInt, ByVal p_y0 As LongInt, ByVal p_x1 As LongInt, ByVal p_y1 As LongInt, ByVal p_x2 As LongInt, ByVal p_y2 As LongInt, ByVal p_x3 As LongInt, ByVal p_y3 As LongInt, ByVal p_outX As LongInt, ByVal p_outY As LongInt, ByVal p_count As LongInt, ByVal p_maxPoints As LongInt) As LongInt
+Function PGUtil__m_flattenCubicBezier_12__pIIIIIIIIAAAI__xint_int_int_int_int_int_int_int_intA_intA_intA_int(ByVal this_ As LongInt, ByVal p_x0 As LongInt, ByVal p_y0 As LongInt, ByVal p_x1 As LongInt, ByVal p_y1 As LongInt, ByVal p_x2 As LongInt, ByVal p_y2 As LongInt, ByVal p_x3 As LongInt, ByVal p_y3 As LongInt, ByVal p_outX As LongInt, ByVal p_outY As LongInt, ByVal p_count As LongInt, ByVal p_maxPoints As LongInt) As LongInt
     Dim l_x0 As LongInt = p_x0
     Dim l_y0 As LongInt = p_y0
     Dim l_x1 As LongInt = p_x1

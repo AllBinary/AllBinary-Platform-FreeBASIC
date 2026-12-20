@@ -59,7 +59,7 @@ Function GenericProfileActions__init_2(ByVal this_ As LongInt, ByVal p_genericPr
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_init_1__hO(this_, l_genericProfileActionsJPanel)
+    jm_init_1__hO__xGenericProfileActionsJPanel(this_, l_genericProfileActionsJPanel)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -91,7 +91,7 @@ Function GenericProfileActions__init_3(ByVal this_ As LongInt, ByVal p_genericPr
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_init_1__hO(this_, l_genericProfileActionsJPanel)
+    jm_init_1__hO__xGenericProfileActionsJPanel(this_, l_genericProfileActionsJPanel)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -123,11 +123,11 @@ Function GenericProfileActions__init_b_3(ByVal this_ As LongInt, ByVal p_generic
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_init_1__hO(this_, l_genericProfileActionsJPanel)
+    jm_init_1__hO__xGenericProfileActionsJPanel(this_, l_genericProfileActionsJPanel)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_fileInit_1__hO(this_, l_fileInputStream)
+    jm_fileInit_1__hO__xFileInputStream(this_, l_fileInputStream)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -142,9 +142,9 @@ Function GenericProfileActions__new_b_3(ByVal p_genericProfileActionsJPanel As L
     End If
     Return this_
 End Function
-Function GenericProfileActions__m_init_1__pO(ByVal this_ As LongInt, ByVal p_genericProfileActionsJPanel As LongInt) As LongInt
+Function GenericProfileActions__m_init_1__pO__xGenericProfileActionsJPanel(ByVal this_ As LongInt, ByVal p_genericProfileActionsJPanel As LongInt) As LongInt
     Dim l_genericProfileActionsJPanel As LongInt = p_genericProfileActionsJPanel
-    jm_setGenericProfileActionsJPanel_1__hO(this_, l_genericProfileActionsJPanel)
+    jm_setGenericProfileActionsJPanel_1__hO__xGenericProfileActionsJPanel(this_, l_genericProfileActionsJPanel)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -152,7 +152,7 @@ Function GenericProfileActions__m_init_1__pO(ByVal this_ As LongInt, ByVal p_gen
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setHashMap_1__hO(this_, HashMap__new_0())
+    jm_setHashMap_1__hO__xHashMap(this_, HashMap__new_0())
     If (jexc <> 0) Then
         Return 0
     End If
@@ -189,7 +189,7 @@ Function GenericProfileActions__m_load_0(ByVal this_ As LongInt) As LongInt
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_fileInit_1__hO(this_, l_idFile)
+        jm_fileInit_1__hO__xFileInputStream(this_, l_idFile)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -201,13 +201,13 @@ Function GenericProfileActions__m_load_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function GenericProfileActions__m_fileInit_1__pO(ByVal this_ As LongInt, ByVal p_fileInputStream As LongInt) As LongInt
+Function GenericProfileActions__m_fileInit_1__pO__xFileInputStream(ByVal this_ As LongInt, ByVal p_fileInputStream As LongInt) As LongInt
     Dim l_fileInputStream As LongInt = p_fileInputStream
     Dim l_bytes As LongInt = jr_newArray(100000)
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_length As LongInt = jm_read_1__hA(l_fileInputStream, l_bytes)
+    Dim l_length As LongInt = jm_read_1__hA__xbyteA(l_fileInputStream, l_bytes)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -233,12 +233,12 @@ Function GenericProfileActions__m_fileInit_1__pO(ByVal this_ As LongInt, ByVal p
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N74138 As Boolean = True
+        Dim jfirst_N75436 As Boolean = True
         Do
-            If (Not jfirst_N74138) Then
+            If (Not jfirst_N75436) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N74138 = False
+            jfirst_N75436 = False
             If (Not jt(jb((l_index < jm_getLength_0(l_nameNodeList))))) Then
                 Exit Do
             End If
@@ -251,7 +251,7 @@ Function GenericProfileActions__m_fileInit_1__pO(ByVal this_ As LongInt, ByVal p
                 Exit Do
             End If
             If jt(jb((l_nodeList <> 0))) Then
-                jm_initActions_1__hO(this_, l_nodeList)
+                jm_initActions_1__hO__xNodeList(this_, l_nodeList)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -276,16 +276,16 @@ Function GenericProfileActions__m_fileInit_1__pO(ByVal this_ As LongInt, ByVal p
     End If
     Return 0
 End Function
-Function GenericProfileActions__m_initActions_1__pO(ByVal this_ As LongInt, ByVal p_nodeList As LongInt) As LongInt
+Function GenericProfileActions__m_initActions_1__pO__xNodeList(ByVal this_ As LongInt, ByVal p_nodeList As LongInt) As LongInt
     Dim l_nodeList As LongInt = p_nodeList
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N74570 As Boolean = True
+        Dim jfirst_N75868 As Boolean = True
         Do
-            If (Not jfirst_N74570) Then
+            If (Not jfirst_N75868) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N74570 = False
+            jfirst_N75868 = False
             If (Not jt(jb((l_index < jm_getLength_0(l_nodeList))))) Then
                 Exit Do
             End If
@@ -298,7 +298,7 @@ Function GenericProfileActions__m_initActions_1__pO(ByVal this_ As LongInt, ByVa
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                jm_put_2__hSO(jm_getHashMap_0(this_), jm_getName_0(l_genericConfigurationProfileAction), l_genericConfigurationProfileAction)
+                jm_put_2__hSO__xString_GenericProfileAction(jm_getHashMap_0(this_), jm_getName_0(l_genericConfigurationProfileAction), l_genericConfigurationProfileAction)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -334,7 +334,7 @@ Function GenericProfileActions__m_add_1__pS(ByVal this_ As LongInt, ByVal p_name
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_put_2__hSO(jm_getHashMap_0(this_), jm_getName_0(l_genericProfileAction), l_genericProfileAction)
+    jm_put_2__hSO__xString_GenericProfileAction(jm_getHashMap_0(this_), jm_getName_0(l_genericProfileAction), l_genericProfileAction)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -384,7 +384,7 @@ Function GenericProfileActions__m_toHashMap_0(ByVal this_ As LongInt) As LongInt
     Return l_hashMap
     Return 0
 End Function
-Function GenericProfileActions__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function GenericProfileActions__m_toXmlNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Dim l_node As LongInt = jm_createElement_1__hS(l_document, GenericProfileActionsData__sget_NAME())
     If (jexc <> 0) Then
@@ -401,12 +401,12 @@ Function GenericProfileActions__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal 
     Dim l_size As LongInt = jr_alen(l_actionNameArray)
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N75904 As Boolean = True
+        Dim jfirst_N77202 As Boolean = True
         Do
-            If (Not jfirst_N75904) Then
+            If (Not jfirst_N77202) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N75904 = False
+            jfirst_N77202 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -418,7 +418,7 @@ Function GenericProfileActions__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal 
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_nextGenericProfileAction, l_document))
+            jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_nextGenericProfileAction, l_document))
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -435,11 +435,11 @@ Function GenericProfileActions__m_toXmlDoc_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_node As LongInt = jm_toXmlNode_1__hO(this_, l_document)
+    Dim l_node As LongInt = jm_toXmlNode_1__hO__xDocument(this_, l_document)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_appendChild_1__hO(l_document, l_node)
+    jm_appendChild_1__hO__xNode(l_document, l_node)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -450,7 +450,7 @@ Function GenericProfileActions__m_getGenericProfileActionsJPanel_0(ByVal this_ A
     Return GenericProfileActions__uget_genericProfileActionsJPanel(this_)
     Return 0
 End Function
-Function GenericProfileActions__m_setGenericProfileActionsJPanel_1__pO(ByVal this_ As LongInt, ByVal p_genericProfileActionsJPanel As LongInt) As LongInt
+Function GenericProfileActions__m_setGenericProfileActionsJPanel_1__pO__xGenericProfileActionsJPanel(ByVal this_ As LongInt, ByVal p_genericProfileActionsJPanel As LongInt) As LongInt
     Dim l_genericProfileActionsJPanel As LongInt = p_genericProfileActionsJPanel
     GenericProfileActions__uset_genericProfileActionsJPanel(this_, l_genericProfileActionsJPanel)
     Return 0
@@ -459,7 +459,7 @@ Function GenericProfileActions__m_getHashMap_0(ByVal this_ As LongInt) As LongIn
     Return GenericProfileActions__uget_hashMap(this_)
     Return 0
 End Function
-Function GenericProfileActions__m_setHashMap_1__pO(ByVal this_ As LongInt, ByVal p_hashMap As LongInt) As LongInt
+Function GenericProfileActions__m_setHashMap_1__pO__xHashMap(ByVal this_ As LongInt, ByVal p_hashMap As LongInt) As LongInt
     Dim l_hashMap As LongInt = p_hashMap
     GenericProfileActions__uset_hashMap(this_, l_hashMap)
     Return 0

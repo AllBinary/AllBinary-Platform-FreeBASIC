@@ -92,12 +92,12 @@ Function Sounds__m_init_0(ByVal this_ As LongInt) As LongInt
     End If
     Scope
         Dim l_i As LongInt = 0
-        Dim jfirst_N82500 As Boolean = True
+        Dim jfirst_N82586 As Boolean = True
         Do
-            If (Not jfirst_N82500) Then
+            If (Not jfirst_N82586) Then
                 l_i = ji((l_i + 1))
             End If
-            jfirst_N82500 = False
+            jfirst_N82586 = False
             If (Not jt(jb((l_i < jr_alen(l_soundInterfaceArray))))) Then
                 Exit Do
             End If
@@ -178,12 +178,12 @@ Function Sounds__m_stopAll_0(ByVal this_ As LongInt) As LongInt
     Dim l_player As LongInt = 0
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N83457 As Boolean = True
+        Dim jfirst_N83543 As Boolean = True
         Do
-            If (Not jfirst_N83457) Then
+            If (Not jfirst_N83543) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N83457 = False
+            jfirst_N83543 = False
             If (Not jt(jb((l_index < jr_alen(l_soundInterfaceArray))))) Then
                 Exit Do
             End If
@@ -226,12 +226,12 @@ Function Sounds__m_closeAll_0(ByVal this_ As LongInt) As LongInt
     Dim l_player As LongInt = 0
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N83962 As Boolean = True
+        Dim jfirst_N84048 As Boolean = True
         Do
-            If (Not jfirst_N83962) Then
+            If (Not jfirst_N84048) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N83962 = False
+            jfirst_N84048 = False
             If (Not jt(jb((l_index < jr_alen(l_soundInterfaceArray))))) Then
                 Exit Do
             End If

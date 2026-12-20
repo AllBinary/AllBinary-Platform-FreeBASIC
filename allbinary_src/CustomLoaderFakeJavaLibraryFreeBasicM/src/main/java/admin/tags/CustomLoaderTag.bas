@@ -69,7 +69,7 @@ Function CustomLoaderTag__m_setCustomLoaderWebappPath_0(ByVal this_ As LongInt) 
         If (jexc <> 0) Then
             Exit Do
         End If
-        URLGLOBALS__s_init_1__hO(l_urlGlobals)
+        URLGLOBALS__s_init_1__hO__xAppUrlGlobals(l_urlGlobals)
         If (jexc <> 0) Then
             Exit Do
         End If

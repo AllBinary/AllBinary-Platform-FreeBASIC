@@ -113,7 +113,7 @@ Function LogFormatUtil__new_0() As LongInt
     End If
     Return this_
 End Function
-Function LogFormatUtil__m_get_4__pSSSO(ByVal this_ As LongInt, ByVal p_className As LongInt, ByVal p_functionName As LongInt, ByVal p_specialMessage As LongInt, ByVal p_exception As LongInt) As LongInt
+Function LogFormatUtil__m_get_4__pSSSO__xString_String_String_Any(ByVal this_ As LongInt, ByVal p_className As LongInt, ByVal p_functionName As LongInt, ByVal p_specialMessage As LongInt, ByVal p_exception As LongInt) As LongInt
     Dim l_className As LongInt = p_className
     Dim l_functionName As LongInt = p_functionName
     Dim l_specialMessage As LongInt = p_specialMessage
@@ -122,7 +122,7 @@ Function LogFormatUtil__m_get_4__pSSSO(ByVal this_ As LongInt, ByVal p_className
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_append_1(l_stringBuffer, jr_strOf(jm_getO_1__hO(this_, l_exception)))
+    jm_append_1(l_stringBuffer, jr_strOf(jm_getO_1__hO__xAny(this_, l_exception)))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -198,7 +198,7 @@ Function LogFormatUtil__m_getF_2__pSS(ByVal this_ As LongInt, ByVal p_className 
     Return l_stringBuffer
     Return 0
 End Function
-Function LogFormatUtil__m_getO_1__pO(ByVal this_ As LongInt, ByVal p_exception As LongInt) As LongInt
+Function LogFormatUtil__m_getO_1__pO__xAny(ByVal this_ As LongInt, ByVal p_exception As LongInt) As LongInt
     Dim l_exception As LongInt = p_exception
     If jt(jb((l_exception <> jgetf_NULL_OBJECT(LogFormatUtil__uget_nullUtil(this_))))) Then
         Dim l_stringBuffer As LongInt = StringMaker__new_0()
@@ -222,7 +222,7 @@ Function LogFormatUtil__m_getO_1__pO(ByVal this_ As LongInt, ByVal p_exception A
             Return 0
         End If
         If jt(jb((l_exception <> jgetf_NULL_OBJECT(LogFormatUtil__uget_nullUtil(this_))))) Then
-            jm_append_1__hS(l_stringBuffer, jm_getStackTrace_1__hO(LogFormatUtil__uget_exceptionUtil(this_), l_exception))
+            jm_append_1__hS(l_stringBuffer, jm_getStackTrace_1__hO__xThrowable(LogFormatUtil__uget_exceptionUtil(this_), l_exception))
             If (jexc <> 0) Then
                 Return 0
             End If

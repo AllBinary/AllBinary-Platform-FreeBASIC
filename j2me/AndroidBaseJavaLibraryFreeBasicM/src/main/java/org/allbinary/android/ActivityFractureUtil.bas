@@ -43,11 +43,11 @@ Function ActivityFractureUtil__new_0() As LongInt
     End If
     Return this_
 End Function
-Function ActivityFractureUtil__m_process_1__pO(ByVal this_ As LongInt, ByVal p_activity As LongInt) As LongInt
+Function ActivityFractureUtil__m_process_1__pO__xActivity(ByVal this_ As LongInt, ByVal p_activity As LongInt) As LongInt
     Dim l_activity As LongInt = p_activity
     Return 0
 End Function
-Function ActivityFractureUtil__m_setFullScreen_1__pO(ByVal this_ As LongInt, ByVal p_activity As LongInt) As LongInt
+Function ActivityFractureUtil__m_setFullScreen_1__pO__xActivity(ByVal this_ As LongInt, ByVal p_activity As LongInt) As LongInt
     Dim l_activity As LongInt = p_activity
     Return 0
 End Function

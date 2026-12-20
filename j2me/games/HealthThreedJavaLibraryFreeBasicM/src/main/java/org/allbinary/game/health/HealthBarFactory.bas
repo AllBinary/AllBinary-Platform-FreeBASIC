@@ -43,7 +43,7 @@ Function HealthBarFactory__new_0() As LongInt
     End If
     Return this_
 End Function
-Function HealthBarFactory__m_getInstance_4__pOOII(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt, ByVal p_healthInterface As LongInt, ByVal p_location As LongInt, ByVal p_direction As LongInt) As LongInt
+Function HealthBarFactory__m_getInstance_4__pOOII__xAllBinaryLayer_Health_int_int(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt, ByVal p_healthInterface As LongInt, ByVal p_location As LongInt, ByVal p_direction As LongInt) As LongInt
     Dim l_layerInterface As LongInt = p_layerInterface
     Dim l_healthInterface As LongInt = p_healthInterface
     Dim l_location As LongInt = p_location
@@ -57,7 +57,7 @@ Function HealthBarFactory__m_getInstance_4__pOOII(ByVal this_ As LongInt, ByVal 
         If (jexc <> 0) Then
             Return 0
         End If
-        Return HealthBar__new_4(l_layerInterface, l_healthInterface, jm_getInstanceByLocation_2__hOI(l_healthBarAnimationInterfaceFactory, l_layerInterface, l_location), l_direction)
+        Return HealthBar__new_4(l_layerInterface, l_healthInterface, jm_getInstanceByLocation_2__hOI__xAllBinaryLayer_int(l_healthBarAnimationInterfaceFactory, l_layerInterface, l_location), l_direction)
     Else
         Return HealthBar__new_4(l_layerInterface, l_healthInterface, HealthBarTwodAnimation__new_2(l_layerInterface, l_location), l_direction)
     End If

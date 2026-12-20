@@ -54,11 +54,11 @@ Function InputPersistance__new_1(ByVal p_name As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function InputPersistance__m_loadAll_1__pO(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt) As LongInt
+Function InputPersistance__m_loadAll_1__pO__xAbeClientInformationInterface(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt) As LongInt
     Dim l_abeClientInformation As LongInt = p_abeClientInformation
     Dim l_recordStore As LongInt = NullRecordStore__sget_NULL_RECORD_STORE()
     Do
-        l_recordStore = RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO(this_, l_abeClientInformation), 1)
+        l_recordStore = RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this_, l_abeClientInformation), 1)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -107,7 +107,7 @@ Function InputPersistance__m_loadAll_1__pO(ByVal this_ As LongInt, ByVal p_abeCl
             If (jexc <> 0) Then
                 Exit Do
             End If
-            l_recordAsBytes = jm_getRecord_2__hOI(InputPersistance__uget_tsUtil(this_), l_recordStore, l_id)
+            l_recordAsBytes = jm_getRecord_2__hOI__xRecordStore_int(InputPersistance__uget_tsUtil(this_), l_recordStore, l_id)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -207,7 +207,7 @@ Function InputPersistance__m_loadAll_1__pO(ByVal this_ As LongInt, ByVal p_abeCl
                         End If
                     Else
                     End If
-                    jm_put_2__hOO(l_hashtable, l_input, l_gameActionInput)
+                    jm_put_2__hOO__xInput_Input(l_hashtable, l_input, l_gameActionInput)
                     If (jexc <> 0) Then
                         Exit Do
                     End If
@@ -215,7 +215,7 @@ Function InputPersistance__m_loadAll_1__pO(ByVal this_ As LongInt, ByVal p_abeCl
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                jm_add_1__hO(InputPersistance__uget_valueList(this_), l_hashtable)
+                jm_add_1__hO__xABHashtable(InputPersistance__uget_valueList(this_), l_hashtable)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -240,7 +240,7 @@ Function InputPersistance__m_loadAll_1__pO(ByVal this_ As LongInt, ByVal p_abeCl
         End If
     End If
     Scope
-        Dim jsave_N72849 As LongInt = jexc
+        Dim jsave_N72892 As LongInt = jexc
         jexc = 0
         If jt(jb((l_recordStore <> 0))) Then
             PreLogUtil__s_put_3__hSOS(jgetf_CLOSING_RECORDSTORE(InputPersistance__uget_persistanceStrings(this_)), this_, jgetf_LOAD_ALL(InputPersistance__uget_persistanceStrings(this_)))
@@ -253,7 +253,7 @@ Function InputPersistance__m_loadAll_1__pO(ByVal this_ As LongInt, ByVal p_abeCl
             End If
         End If
         If (jexc = 0) Then
-            jexc = jsave_N72849
+            jexc = jsave_N72892
         End If
     End Scope
     If (jexc <> 0) Then
@@ -261,7 +261,7 @@ Function InputPersistance__m_loadAll_1__pO(ByVal this_ As LongInt, ByVal p_abeCl
     End If
     Return 0
 End Function
-Function InputPersistance__m_save_2__pOO(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_hashtable As LongInt) As LongInt
+Function InputPersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHashtable(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_hashtable As LongInt) As LongInt
     Dim l_abeClientInformation As LongInt = p_abeClientInformation
     Dim l_hashtable As LongInt = p_hashtable
     Dim l_recordStore As LongInt = NullRecordStore__sget_NULL_RECORD_STORE()
@@ -270,11 +270,11 @@ Function InputPersistance__m_save_2__pOO(ByVal this_ As LongInt, ByVal p_abeClie
         If (jexc <> 0) Then
             Exit Do
         End If
-        PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringBuffer, jgetf_SAVING(InputPersistance__uget_persistanceStrings(this_))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_hashtable))), this_, jgetf_SAVE(InputPersistance__uget_commonStrings(this_)))
+        PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringBuffer, jgetf_SAVING(InputPersistance__uget_persistanceStrings(this_))), jm_toString_1__hO__xABHashtable(StringUtil__s_getInstance_0(), l_hashtable))), this_, jgetf_SAVE(InputPersistance__uget_commonStrings(this_)))
         If (jexc <> 0) Then
             Exit Do
         End If
-        l_recordStore = RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO(this_, l_abeClientInformation), 1)
+        l_recordStore = RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this_, l_abeClientInformation), 1)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -298,19 +298,19 @@ Function InputPersistance__m_save_2__pOO(ByVal this_ As LongInt, ByVal p_abeClie
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_inputObjectArray As LongInt = jm_getKeysAsArray_1__hO(InputPersistance__uget_hashtableUtil(this_), l_hashtable)
+        Dim l_inputObjectArray As LongInt = jm_getKeysAsArray_1__hO__xABHashtable(InputPersistance__uget_hashtableUtil(this_), l_hashtable)
         If (jexc <> 0) Then
             Exit Do
         End If
         Dim l_size As LongInt = jr_alen(l_inputObjectArray)
         Scope
             Dim l_index As LongInt = 0
-            Dim jfirst_N76155 As Boolean = True
+            Dim jfirst_N76198 As Boolean = True
             Do
-                If (Not jfirst_N76155) Then
+                If (Not jfirst_N76198) Then
                     l_index = ji((l_index + 1))
                 End If
-                jfirst_N76155 = False
+                jfirst_N76198 = False
                 If (Not jt(jb((l_index < l_size)))) Then
                     Exit Do
                 End If
@@ -318,18 +318,18 @@ Function InputPersistance__m_save_2__pOO(ByVal this_ As LongInt, ByVal p_abeClie
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                l_list = jm_get_1__hO(l_hashtable, jr_aget(l_inputObjectArray, l_index))
+                l_list = jm_get_1__hO__xAny(l_hashtable, jr_aget(l_inputObjectArray, l_index))
                 If (jexc <> 0) Then
                     Exit Do
                 End If
                 Scope
                     Dim l_index2 As LongInt = 0
-                    Dim jfirst_N76292 As Boolean = True
+                    Dim jfirst_N76335 As Boolean = True
                     Do
-                        If (Not jfirst_N76292) Then
+                        If (Not jfirst_N76335) Then
                             l_index2 = ji((l_index2 + 1))
                         End If
-                        jfirst_N76292 = False
+                        jfirst_N76335 = False
                         If (Not jt(jb((l_index2 < jm_size_0(l_list))))) Then
                             Exit Do
                         End If
@@ -371,7 +371,7 @@ Function InputPersistance__m_save_2__pOO(ByVal this_ As LongInt, ByVal p_abeClie
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_addRecord_3__hAII(l_recordStore, l_savedGameBytes, 0, jr_alen(l_savedGameBytes))
+        jm_addRecord_3__hAII__xbyteA_int_int(l_recordStore, l_savedGameBytes, 0, jr_alen(l_savedGameBytes))
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -386,7 +386,7 @@ Function InputPersistance__m_save_2__pOO(ByVal this_ As LongInt, ByVal p_abeClie
         End If
     End If
     Scope
-        Dim jsave_N75367 As LongInt = jexc
+        Dim jsave_N75410 As LongInt = jexc
         jexc = 0
         If jt(jb((l_recordStore <> 0))) Then
             PreLogUtil__s_put_3__hSOS(jgetf_CLOSING_RECORDSTORE(InputPersistance__uget_persistanceStrings(this_)), this_, jgetf_SAVE(InputPersistance__uget_commonStrings(this_)))
@@ -399,7 +399,7 @@ Function InputPersistance__m_save_2__pOO(ByVal this_ As LongInt, ByVal p_abeClie
             End If
         End If
         If (jexc = 0) Then
-            jexc = jsave_N75367
+            jexc = jsave_N75410
         End If
     End Scope
     If (jexc <> 0) Then

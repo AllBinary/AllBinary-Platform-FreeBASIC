@@ -76,7 +76,7 @@ Function AllBinaryGameLayer__new_3(ByVal p_name As LongInt, ByVal p_layerInfo As
     End If
     Return this_
 End Function
-Function AllBinaryGameLayer__m_set_1__pO(ByVal this_ As LongInt, ByVal p_gl As LongInt) As LongInt
+Function AllBinaryGameLayer__m_set_1__pO__xGL(ByVal this_ As LongInt, ByVal p_gl As LongInt) As LongInt
     Dim l_gl As LongInt = p_gl
     jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(AllBinaryGameLayer__uget_commonStrings(this_))))
     If (jexc <> 0) Then
@@ -91,7 +91,7 @@ Function AllBinaryGameLayer__m_getGameKeyEventList_0(ByVal this_ As LongInt) As 
     Return AllBinaryGameLayer__uget_gameKeyEventList(this_)
     Return 0
 End Function
-Function AllBinaryGameLayer__m_processInput_1__pO(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt) As LongInt
+Function AllBinaryGameLayer__m_processInput_1__pO__xAllBinaryLayerManager(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt) As LongInt
     Dim l_allBinaryLayerManager As LongInt = p_allBinaryLayerManager
     jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(AllBinaryGameLayer__uget_commonStrings(this_))))
     If (jexc <> 0) Then
@@ -99,7 +99,7 @@ Function AllBinaryGameLayer__m_processInput_1__pO(ByVal this_ As LongInt, ByVal 
     End If
     Return 0
 End Function
-Function AllBinaryGameLayer__m_processTick_1__pO(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt) As LongInt
+Function AllBinaryGameLayer__m_processTick_1__pO__xAllBinaryLayerManager(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt) As LongInt
     Dim l_allBinaryLayerManager As LongInt = p_allBinaryLayerManager
     jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(AllBinaryGameLayer__uget_commonStrings(this_))))
     If (jexc <> 0) Then
@@ -107,7 +107,7 @@ Function AllBinaryGameLayer__m_processTick_1__pO(ByVal this_ As LongInt, ByVal p
     End If
     Return 0
 End Function
-Function AllBinaryGameLayer__m_onEvent_1__pO(ByVal this_ As LongInt, ByVal p_eventObject As LongInt) As LongInt
+Function AllBinaryGameLayer__m_onEvent_1__pO__xAllBinaryEventObject(ByVal this_ As LongInt, ByVal p_eventObject As LongInt) As LongInt
     Dim l_eventObject As LongInt = p_eventObject
     ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this_)
     If (jexc <> 0) Then
@@ -122,7 +122,7 @@ Function AllBinaryGameLayer__m_onViewPositionChangeEvent_0(ByVal this_ As LongIn
     End If
     Return 0
 End Function
-Function AllBinaryGameLayer__m_onChangeEvent_1__pO(ByVal this_ As LongInt, ByVal p_layerManagerEvent As LongInt) As LongInt
+Function AllBinaryGameLayer__m_onChangeEvent_1__pO__xViewPositionEvent(ByVal this_ As LongInt, ByVal p_layerManagerEvent As LongInt) As LongInt
     Dim l_layerManagerEvent As LongInt = p_layerManagerEvent
     If jt(GameLayerUtil__s_isOnScreen_1__hO(this_)) Then
         jm_setVisible_1__hZ(this_, 1)
@@ -137,15 +137,15 @@ Function AllBinaryGameLayer__m_onChangeEvent_1__pO(ByVal this_ As LongInt, ByVal
     End If
     Return 0
 End Function
-Function AllBinaryGameLayer__m_paintFirst_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function AllBinaryGameLayer__m_paintFirst_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
-    jm_paint_1__hO(AllBinaryGameLayer__uget_paintable(this_), l_graphics)
+    jm_paint_1__hO__xGraphics(AllBinaryGameLayer__uget_paintable(this_), l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function AllBinaryGameLayer__m_paintDebug_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function AllBinaryGameLayer__m_paintDebug_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_viewPosition As LongInt = jm_getViewPosition_0(this_)
     If (jexc <> 0) Then

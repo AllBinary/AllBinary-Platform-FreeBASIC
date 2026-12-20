@@ -79,17 +79,17 @@ Function HealthIncludingLifeBar__m_onHealthChange_0(ByVal this_ As LongInt) As L
     End If
     Return 0
 End Function
-Function HealthIncludingLifeBar__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function HealthIncludingLifeBar__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
-    jm_paintXY_3__hOII(HealthIncludingLifeBar__uget_animationInterface(this_), l_graphics, 0, 0)
+    jm_paintXY_3__hOII__xGraphics_int_int(HealthIncludingLifeBar__uget_animationInterface(this_), l_graphics, 0, 0)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function HealthIncludingLifeBar__m_paintThreed_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function HealthIncludingLifeBar__m_paintThreed_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
-    jm_paintThreedXYZ_4__hOIII(HealthIncludingLifeBar__uget_animationInterface(this_), l_graphics, 0, 0, 0)
+    jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(HealthIncludingLifeBar__uget_animationInterface(this_), l_graphics, 0, 0, 0)
     If (jexc <> 0) Then
         Return 0
     End If

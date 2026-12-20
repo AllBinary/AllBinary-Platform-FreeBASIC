@@ -45,7 +45,7 @@ Function OpenGLGLU__s_getInstance_0() As LongInt
     Return OpenGLGLU__sget_instance()
     Return 0
 End Function
-Function OpenGLGLU__m_gluLookAt_10__pODDDDDDDDD(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_eyeX As LongInt, ByVal p_eyeY As LongInt, ByVal p_eyeZ As LongInt, ByVal p_centerX As LongInt, ByVal p_centerY As LongInt, ByVal p_centerZ As LongInt, ByVal p_upX As LongInt, ByVal p_upY As LongInt, ByVal p_upZ As LongInt) As LongInt
+Function OpenGLGLU__m_gluLookAt_10__pODDDDDDDDD__xGL10_float_float_float_float_float_float_float_float_float(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_eyeX As LongInt, ByVal p_eyeY As LongInt, ByVal p_eyeZ As LongInt, ByVal p_centerX As LongInt, ByVal p_centerY As LongInt, ByVal p_centerZ As LongInt, ByVal p_upX As LongInt, ByVal p_upY As LongInt, ByVal p_upZ As LongInt) As LongInt
     Dim l_gl As LongInt = p_gl
     Dim l_eyeX As LongInt = p_eyeX
     Dim l_eyeY As LongInt = p_eyeY
@@ -62,7 +62,7 @@ Function OpenGLGLU__m_gluLookAt_10__pODDDDDDDDD(ByVal this_ As LongInt, ByVal p_
     End If
     Return 0
 End Function
-Function OpenGLGLU__m_gluProject_12__pODDDAIAIAIAI(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_objX As LongInt, ByVal p_objY As LongInt, ByVal p_objZ As LongInt, ByVal p_model As LongInt, ByVal p_modelOffset As LongInt, ByVal p_project As LongInt, ByVal p_projectOffset As LongInt, ByVal p_view As LongInt, ByVal p_viewOffset As LongInt, ByVal p_win As LongInt, ByVal p_winOffset As LongInt) As LongInt
+Function OpenGLGLU__m_gluProject_12__pODDDAIAIAIAI__xGL10_float_float_float_floatA_int_floatA_int_intA_int_floatA_int(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_objX As LongInt, ByVal p_objY As LongInt, ByVal p_objZ As LongInt, ByVal p_model As LongInt, ByVal p_modelOffset As LongInt, ByVal p_project As LongInt, ByVal p_projectOffset As LongInt, ByVal p_view As LongInt, ByVal p_viewOffset As LongInt, ByVal p_win As LongInt, ByVal p_winOffset As LongInt) As LongInt
     Dim l_gl As LongInt = p_gl
     Dim l_objX As LongInt = p_objX
     Dim l_objY As LongInt = p_objY
@@ -81,7 +81,7 @@ Function OpenGLGLU__m_gluProject_12__pODDDAIAIAIAI(ByVal this_ As LongInt, ByVal
     End If
     Return 0
 End Function
-Function OpenGLGLU__m_gluUnProject_12__pODDDAIAIAIAI(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_winX As LongInt, ByVal p_winY As LongInt, ByVal p_winZ As LongInt, ByVal p_model As LongInt, ByVal p_modelOffset As LongInt, ByVal p_project As LongInt, ByVal p_projectOffset As LongInt, ByVal p_view As LongInt, ByVal p_viewOffset As LongInt, ByVal p_obj As LongInt, ByVal p_objOffset As LongInt) As LongInt
+Function OpenGLGLU__m_gluUnProject_12__pODDDAIAIAIAI__xGL10_float_float_float_floatA_int_floatA_int_intA_int_floatA_int(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_winX As LongInt, ByVal p_winY As LongInt, ByVal p_winZ As LongInt, ByVal p_model As LongInt, ByVal p_modelOffset As LongInt, ByVal p_project As LongInt, ByVal p_projectOffset As LongInt, ByVal p_view As LongInt, ByVal p_viewOffset As LongInt, ByVal p_obj As LongInt, ByVal p_objOffset As LongInt) As LongInt
     Dim l_gl As LongInt = p_gl
     Dim l_winX As LongInt = p_winX
     Dim l_winY As LongInt = p_winY
@@ -100,7 +100,7 @@ Function OpenGLGLU__m_gluUnProject_12__pODDDAIAIAIAI(ByVal this_ As LongInt, ByV
     End If
     Return 0
 End Function
-Function OpenGLGLU__m_glFrustumf_7__pODDDDDD(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_lt As LongInt, ByVal p_rt As LongInt, ByVal p_btm As LongInt, ByVal p_top As LongInt, ByVal p_zNear As LongInt, ByVal p_zFar As LongInt) As LongInt
+Function OpenGLGLU__m_glFrustumf_7__pODDDDDD__xGL10_float_float_float_float_float_float(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_lt As LongInt, ByVal p_rt As LongInt, ByVal p_btm As LongInt, ByVal p_top As LongInt, ByVal p_zNear As LongInt, ByVal p_zFar As LongInt) As LongInt
     Dim l_gl As LongInt = p_gl
     Dim l_lt As LongInt = p_lt
     Dim l_rt As LongInt = p_rt

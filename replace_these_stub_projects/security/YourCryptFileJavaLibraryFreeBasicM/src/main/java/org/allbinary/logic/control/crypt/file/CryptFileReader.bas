@@ -32,12 +32,12 @@ Function CryptFileReader__new_2(ByVal p_decryptedExtension As LongInt, ByVal p_e
     End If
     Return this_
 End Function
-Function CryptFileReader__m_get_1__pO(ByVal this_ As LongInt, ByVal p_fileAbPath As LongInt) As LongInt
+Function CryptFileReader__m_get_1__pO__xAbPath(ByVal this_ As LongInt, ByVal p_fileAbPath As LongInt) As LongInt
     Dim l_fileAbPath As LongInt = p_fileAbPath
     Return 0
     Return 0
 End Function
-Function CryptFileReader__m_getInputStream_1__pO(ByVal this_ As LongInt, ByVal p_fileAbPath As LongInt) As LongInt
+Function CryptFileReader__m_getInputStream_1__pO__xAbPath(ByVal this_ As LongInt, ByVal p_fileAbPath As LongInt) As LongInt
     Dim l_fileAbPath As LongInt = p_fileAbPath
     Return 0
     Return 0

@@ -53,7 +53,7 @@ Function InputAutomationGenericModuleBundleActivator__m_init_0(ByVal this_ As Lo
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setServiceFactory_1__hO(this_, l_inputAutomationGenericModuleServiceFactory)
+    jm_setServiceFactory_1__hO__xInputAutomationGenericModuleServiceFactory(this_, l_inputAutomationGenericModuleServiceFactory)
     If (jexc <> 0) Then
         Return 0
     End If

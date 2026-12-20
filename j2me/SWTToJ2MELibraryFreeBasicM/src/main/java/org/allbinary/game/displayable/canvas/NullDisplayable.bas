@@ -51,7 +51,7 @@ Function NullDisplayable__new_0() As LongInt
     End If
     Return this_
 End Function
-Function NullDisplayable__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function NullDisplayable__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     jm_nextRefresh_0(NullDisplayable__uget_baseGameStatistics(this_))
     If (jexc <> 0) Then

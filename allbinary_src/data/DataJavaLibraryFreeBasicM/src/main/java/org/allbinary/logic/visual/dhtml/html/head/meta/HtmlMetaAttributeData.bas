@@ -49,7 +49,7 @@ Function HtmlMetaAttributeData__new_2(ByVal p_id As LongInt, ByVal p_value As Lo
     End If
     Return this_
 End Function
-Function HtmlMetaAttributeData__m_equals_1__pO(ByVal this_ As LongInt, ByVal p_htmlMetaAttributeData As LongInt) As LongInt
+Function HtmlMetaAttributeData__m_equals_1__pO__xHtmlMetaAttributeData(ByVal this_ As LongInt, ByVal p_htmlMetaAttributeData As LongInt) As LongInt
     Dim l_htmlMetaAttributeData As LongInt = p_htmlMetaAttributeData
     If jt(jb((jgetf_id(l_htmlMetaAttributeData) = HtmlMetaAttributeData__uget_id(this_)))) Then
         Return 1

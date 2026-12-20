@@ -100,7 +100,7 @@ Function IndexedAnimation__m_isLastFrame_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function IndexedAnimation__m_setSequence_1__pA(ByVal this_ As LongInt, ByVal p_sequence As LongInt) As LongInt
+Function IndexedAnimation__m_setSequence_1__pA__xintA(ByVal this_ As LongInt, ByVal p_sequence As LongInt) As LongInt
     Dim l_sequence As LongInt = p_sequence
     Return 0
 End Function
@@ -108,7 +108,7 @@ Function IndexedAnimation__m_getSequence_0(ByVal this_ As LongInt) As LongInt
     Return PrimitiveIntUtil__s_getArrayInstance_0()
     Return 0
 End Function
-Function IndexedAnimation__m_setState_1__pO(ByVal this_ As LongInt, ByVal p_indexedAnimation As LongInt) As LongInt
+Function IndexedAnimation__m_setState_1__pO__xIndexedAnimation(ByVal this_ As LongInt, ByVal p_indexedAnimation As LongInt) As LongInt
     Dim l_indexedAnimation As LongInt = p_indexedAnimation
     jm_setFrame_1__hI(this_, jm_getFrame_0(l_indexedAnimation))
     If (jexc <> 0) Then

@@ -61,41 +61,41 @@ End Function
 Function SpecialGameInput__m_strafeRight_0(ByVal this_ As LongInt) As LongInt
     Return 0
 End Function
-Function SpecialGameInput__m_fire_2__pOO(ByVal this_ As LongInt, ByVal p_layerManager As LongInt, ByVal p_gameKeyEvent As LongInt) As LongInt
+Function SpecialGameInput__m_fire_2__pOO__xAllBinaryLayerManager_GameKeyEvent(ByVal this_ As LongInt, ByVal p_layerManager As LongInt, ByVal p_gameKeyEvent As LongInt) As LongInt
     Dim l_layerManager As LongInt = p_layerManager
     Dim l_gameKeyEvent As LongInt = p_gameKeyEvent
     Return 0
 End Function
-Function SpecialGameInput__m_special1_2__pOO(ByVal this_ As LongInt, ByVal p_layerManager As LongInt, ByVal p_gameKeyEvent As LongInt) As LongInt
+Function SpecialGameInput__m_special1_2__pOO__xAllBinaryLayerManager_GameKeyEvent(ByVal this_ As LongInt, ByVal p_layerManager As LongInt, ByVal p_gameKeyEvent As LongInt) As LongInt
     Dim l_layerManager As LongInt = p_layerManager
     Dim l_gameKeyEvent As LongInt = p_gameKeyEvent
     Return 0
 End Function
-Function SpecialGameInput__m_special2_2__pOO(ByVal this_ As LongInt, ByVal p_layerManager As LongInt, ByVal p_gameKeyEvent As LongInt) As LongInt
+Function SpecialGameInput__m_special2_2__pOO__xAllBinaryLayerManager_GameKeyEvent(ByVal this_ As LongInt, ByVal p_layerManager As LongInt, ByVal p_gameKeyEvent As LongInt) As LongInt
     Dim l_layerManager As LongInt = p_layerManager
     Dim l_gameKeyEvent As LongInt = p_gameKeyEvent
     Return 0
 End Function
-Function SpecialGameInput__m_special3_2__pOO(ByVal this_ As LongInt, ByVal p_layerManager As LongInt, ByVal p_gameKeyEvent As LongInt) As LongInt
+Function SpecialGameInput__m_special3_2__pOO__xAllBinaryLayerManager_GameKeyEvent(ByVal this_ As LongInt, ByVal p_layerManager As LongInt, ByVal p_gameKeyEvent As LongInt) As LongInt
     Dim l_layerManager As LongInt = p_layerManager
     Dim l_gameKeyEvent As LongInt = p_gameKeyEvent
     Return 0
 End Function
-Function SpecialGameInput__m_special4_2__pOO(ByVal this_ As LongInt, ByVal p_layerManager As LongInt, ByVal p_gameKeyEvent As LongInt) As LongInt
+Function SpecialGameInput__m_special4_2__pOO__xAllBinaryLayerManager_GameKeyEvent(ByVal this_ As LongInt, ByVal p_layerManager As LongInt, ByVal p_gameKeyEvent As LongInt) As LongInt
     Dim l_layerManager As LongInt = p_layerManager
     Dim l_gameKeyEvent As LongInt = p_gameKeyEvent
     Return 0
 End Function
-Function SpecialGameInput__m_special5_2__pOO(ByVal this_ As LongInt, ByVal p_layerManager As LongInt, ByVal p_gameKeyEvent As LongInt) As LongInt
+Function SpecialGameInput__m_special5_2__pOO__xAllBinaryLayerManager_GameKeyEvent(ByVal this_ As LongInt, ByVal p_layerManager As LongInt, ByVal p_gameKeyEvent As LongInt) As LongInt
     Dim l_layerManager As LongInt = p_layerManager
     Dim l_gameKeyEvent As LongInt = p_gameKeyEvent
     Return 0
 End Function
-Function SpecialGameInput__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function SpecialGameInput__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Return 0
 End Function
-Function SpecialGameInput__m_paintThreed_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function SpecialGameInput__m_paintThreed_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Return 0
 End Function

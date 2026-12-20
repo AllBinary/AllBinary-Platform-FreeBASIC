@@ -77,10 +77,10 @@ Function MotionGestureConfiguration__new_0() As LongInt
     End If
     Return this_
 End Function
-Function MotionGestureConfiguration__m_addMotionGestureAction_2__pOO(ByVal this_ As LongInt, ByVal p_list As LongInt, ByVal p_commandAction As LongInt) As LongInt
+Function MotionGestureConfiguration__m_addMotionGestureAction_2__pOO__xBasicArrayList_CompleteMotionGestureInputEvent(ByVal this_ As LongInt, ByVal p_list As LongInt, ByVal p_commandAction As LongInt) As LongInt
     Dim l_list As LongInt = p_list
     Dim l_commandAction As LongInt = p_commandAction
-    jm_add_1__hO(MotionGestureConfiguration__uget_activeCommands(this_), MotionGestureToMotionGestureActionAssociation__new_2(l_list, l_commandAction))
+    jm_add_1__hO__xMotionGestureToMotionGestureActionAssociation(MotionGestureConfiguration__uget_activeCommands(this_), MotionGestureToMotionGestureActionAssociation__new_2(l_list, l_commandAction))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -146,7 +146,7 @@ Function MotionGestureConfiguration__m_getColor_0(ByVal this_ As LongInt) As Lon
     Return MotionGestureConfiguration__uget_color(this_)
     Return 0
 End Function
-Function MotionGestureConfiguration__m_setColor_1__pO(ByVal this_ As LongInt, ByVal p_color As LongInt) As LongInt
+Function MotionGestureConfiguration__m_setColor_1__pO__xBasicColor(ByVal this_ As LongInt, ByVal p_color As LongInt) As LongInt
     Dim l_color As LongInt = p_color
     MotionGestureConfiguration__uset_color(this_, l_color)
     Return 0

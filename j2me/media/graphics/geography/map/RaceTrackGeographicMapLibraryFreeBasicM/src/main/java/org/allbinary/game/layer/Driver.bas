@@ -56,11 +56,11 @@ Function Driver__init_3(ByVal this_ As LongInt, ByVal p_turnSpeed As LongInt, By
         Return 0
     End If
     Driver__initFields(this_)
-    jm_setTurnSpeed_1__hO(this_, l_turnSpeed)
+    jm_setTurnSpeed_1__hO__xInteger(this_, l_turnSpeed)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setTrackPathSelectionSkill_1__hO(this_, l_trackPathSelectionSkill)
+    jm_setTrackPathSelectionSkill_1__hO__xInteger(this_, l_trackPathSelectionSkill)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -80,7 +80,7 @@ Function Driver__m_getTurnSpeed_0(ByVal this_ As LongInt) As LongInt
     Return Driver__uget_turnSpeed(this_)
     Return 0
 End Function
-Function Driver__m_setTurnSpeed_1__pO(ByVal this_ As LongInt, ByVal p_turnSpeed As LongInt) As LongInt
+Function Driver__m_setTurnSpeed_1__pO__xInteger(ByVal this_ As LongInt, ByVal p_turnSpeed As LongInt) As LongInt
     Dim l_turnSpeed As LongInt = p_turnSpeed
     Driver__uset_turnSpeed(this_, l_turnSpeed)
     Return 0
@@ -89,7 +89,7 @@ Function Driver__m_getTrackPathSelectionSkill_0(ByVal this_ As LongInt) As LongI
     Return Driver__uget_trackPathSelectionSkill(this_)
     Return 0
 End Function
-Function Driver__m_setTrackPathSelectionSkill_1__pO(ByVal this_ As LongInt, ByVal p_trackPathSelectionSkill As LongInt) As LongInt
+Function Driver__m_setTrackPathSelectionSkill_1__pO__xInteger(ByVal this_ As LongInt, ByVal p_trackPathSelectionSkill As LongInt) As LongInt
     Dim l_trackPathSelectionSkill As LongInt = p_trackPathSelectionSkill
     Driver__uset_trackPathSelectionSkill(this_, l_trackPathSelectionSkill)
     Return 0
@@ -98,7 +98,7 @@ Function Driver__m_getAggression_0(ByVal this_ As LongInt) As LongInt
     Return Driver__uget_aggression(this_)
     Return 0
 End Function
-Function Driver__m_setAggression_1__pO(ByVal this_ As LongInt, ByVal p_aggression As LongInt) As LongInt
+Function Driver__m_setAggression_1__pO__xAggression(ByVal this_ As LongInt, ByVal p_aggression As LongInt) As LongInt
     Dim l_aggression As LongInt = p_aggression
     Driver__uset_aggression(this_, l_aggression)
     Return 0

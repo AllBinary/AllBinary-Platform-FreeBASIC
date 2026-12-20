@@ -152,7 +152,7 @@ Function ViewHelper__m_getTransformDocumentInterface_0(ByVal this_ As LongInt) A
     Return 0
     Return 0
 End Function
-Function ViewHelper__m_setTransformDocumentInterface_1__pO(ByVal this_ As LongInt, ByVal p_viewDocumentInterface As LongInt) As LongInt
+Function ViewHelper__m_setTransformDocumentInterface_1__pO__xTransformDocumentInterface(ByVal this_ As LongInt, ByVal p_viewDocumentInterface As LongInt) As LongInt
     Dim l_viewDocumentInterface As LongInt = p_viewDocumentInterface
     Return 0
     Return 0

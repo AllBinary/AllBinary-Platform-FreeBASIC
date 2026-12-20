@@ -46,7 +46,7 @@ Function ImageArrayRotationAnimation__init_4(ByVal this_ As LongInt, ByVal p_ima
         Return 0
     End If
     ImageArrayRotationAnimation__initFields(this_)
-    jm_initImageArray_3__hAOI(this_, l_imageArray, l_angleInfo, l_totalAngle)
+    jm_initImageArray_3__hAOI__xImageA_AngleInfo_int(this_, l_imageArray, l_angleInfo, l_totalAngle)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -61,7 +61,7 @@ Function ImageArrayRotationAnimation__new_4(ByVal p_imageArray As LongInt, ByVal
     End If
     Return this_
 End Function
-Function ImageArrayRotationAnimation__m_initImageArray_3__pAOI(ByVal this_ As LongInt, ByVal p_imageArray As LongInt, ByVal p_angleInfo As LongInt, ByVal p_totalAngle As LongInt) As LongInt
+Function ImageArrayRotationAnimation__m_initImageArray_3__pAOI__xImageA_AngleInfo_int(ByVal this_ As LongInt, ByVal p_imageArray As LongInt, ByVal p_angleInfo As LongInt, ByVal p_totalAngle As LongInt) As LongInt
     Dim l_imageArray As LongInt = p_imageArray
     Dim l_angleInfo As LongInt = p_angleInfo
     Dim l_totalAngle As LongInt = p_totalAngle
@@ -81,9 +81,9 @@ Function ImageArrayRotationAnimation__m_initImageArray_3__pAOI(ByVal this_ As Lo
     End If
     Return 0
 End Function
-Function ImageArrayRotationAnimation__m_setImageArray_1__pA(ByVal this_ As LongInt, ByVal p_imageArray As LongInt) As LongInt
+Function ImageArrayRotationAnimation__m_setImageArray_1__pA__xImageA(ByVal this_ As LongInt, ByVal p_imageArray As LongInt) As LongInt
     Dim l_imageArray As LongInt = p_imageArray
-    ImageArrayBaseRotationAnimation__m_setImageArray_1__hA(this_, l_imageArray)
+    ImageArrayBaseRotationAnimation__m_setImageArray_1__hA__xImageA(this_, l_imageArray)
     If (jexc <> 0) Then
         Return 0
     End If

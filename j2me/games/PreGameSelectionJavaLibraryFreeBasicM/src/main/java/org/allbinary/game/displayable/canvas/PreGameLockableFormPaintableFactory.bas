@@ -47,7 +47,7 @@ Function PreGameLockableFormPaintableFactory__new_1(ByVal p_lockedIndex As LongI
     End If
     Return this_
 End Function
-Function PreGameLockableFormPaintableFactory__m_getInstanceItemPaintable_1__pO(ByVal this_ As LongInt, ByVal p_paintableForm As LongInt) As LongInt
+Function PreGameLockableFormPaintableFactory__m_getInstanceItemPaintable_1__pO__xPaintableForm(ByVal this_ As LongInt, ByVal p_paintableForm As LongInt) As LongInt
     Dim l_paintableForm As LongInt = p_paintableForm
     Return PreGameLockablePaintable__new_2(l_paintableForm, PreGameLockableFormPaintableFactory__uget_lockedIndex(this_))
     Return 0

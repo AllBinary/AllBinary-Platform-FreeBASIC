@@ -34,7 +34,7 @@ Function ImageColorRangeResults__init_0(ByVal this_ As LongInt) As LongInt
         Return 0
     End If
     ImageColorRangeResults__initFields(this_)
-    jm_setColorRangeInterface_1__hO(this_, ColorRange__new_0())
+    jm_setColorRangeInterface_1__hO__xColorRangeInterface(this_, ColorRange__new_0())
     If (jexc <> 0) Then
         Return 0
     End If
@@ -53,7 +53,7 @@ Function ImageColorRangeResults__m_getColorRangeInterface_0(ByVal this_ As LongI
     Return ImageColorRangeResults__uget_colorRangeInterface(this_)
     Return 0
 End Function
-Function ImageColorRangeResults__m_setColorRangeInterface_1__pO(ByVal this_ As LongInt, ByVal p_colorRangeInterface As LongInt) As LongInt
+Function ImageColorRangeResults__m_setColorRangeInterface_1__pO__xColorRangeInterface(ByVal this_ As LongInt, ByVal p_colorRangeInterface As LongInt) As LongInt
     Dim l_colorRangeInterface As LongInt = p_colorRangeInterface
     ImageColorRangeResults__uset_colorRangeInterface(this_, l_colorRangeInterface)
     Return 0

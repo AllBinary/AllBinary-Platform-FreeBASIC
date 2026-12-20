@@ -73,7 +73,7 @@ Function GeographicMapDirectionUtil__new_0() As LongInt
     End If
     Return this_
 End Function
-Function GeographicMapDirectionUtil__m_getDirectionFromCellPositionToAdjacentCellPosition_2__pOO(ByVal this_ As LongInt, ByVal p_fromGeographicMapCellPosition As LongInt, ByVal p_toGeographicMapCellPosition As LongInt) As LongInt
+Function GeographicMapDirectionUtil__m_getDirectionFromCellPositionToAdjacentCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition(ByVal this_ As LongInt, ByVal p_fromGeographicMapCellPosition As LongInt, ByVal p_toGeographicMapCellPosition As LongInt) As LongInt
     Dim l_fromGeographicMapCellPosition As LongInt = p_fromGeographicMapCellPosition
     Dim l_toGeographicMapCellPosition As LongInt = p_toGeographicMapCellPosition
     Dim l_fromColumn As LongInt = jm_getColumn_0(l_fromGeographicMapCellPosition)
@@ -115,7 +115,7 @@ Function GeographicMapDirectionUtil__m_getDirectionFromCellPositionToAdjacentCel
     Return jgetf_NOT_BORDERED_WITH(l_directionFactory)
     Return 0
 End Function
-Function GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToAdjacentCellPosition_2__pOO(ByVal this_ As LongInt, ByVal p_fromGeographicMapCellPosition As LongInt, ByVal p_toGeographicMapCellPosition As LongInt) As LongInt
+Function GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToAdjacentCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition(ByVal this_ As LongInt, ByVal p_fromGeographicMapCellPosition As LongInt, ByVal p_toGeographicMapCellPosition As LongInt) As LongInt
     Dim l_fromGeographicMapCellPosition As LongInt = p_fromGeographicMapCellPosition
     Dim l_toGeographicMapCellPosition As LongInt = p_toGeographicMapCellPosition
     Dim l_fromColumn As LongInt = jm_getColumn_0(l_fromGeographicMapCellPosition)
@@ -173,7 +173,7 @@ Function GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToAdjace
     Return jgetf_NOT_BORDERED_WITH(l_directionFactory)
     Return 0
 End Function
-Function GeographicMapDirectionUtil__m_getDirectionFromCellPositionToCellPosition_2__pOO(ByVal this_ As LongInt, ByVal p_fromGeographicMapCellPosition As LongInt, ByVal p_toGeographicMapCellPosition As LongInt) As LongInt
+Function GeographicMapDirectionUtil__m_getDirectionFromCellPositionToCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition(ByVal this_ As LongInt, ByVal p_fromGeographicMapCellPosition As LongInt, ByVal p_toGeographicMapCellPosition As LongInt) As LongInt
     Dim l_fromGeographicMapCellPosition As LongInt = p_fromGeographicMapCellPosition
     Dim l_toGeographicMapCellPosition As LongInt = p_toGeographicMapCellPosition
     Dim l_fromColumn As LongInt = jm_getColumn_0(l_fromGeographicMapCellPosition)
@@ -209,7 +209,7 @@ Function GeographicMapDirectionUtil__m_getDirectionFromCellPositionToCellPositio
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_string As LongInt = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker, CellPosition__s_toStringCellPosition_1__hO(l_fromGeographicMapCellPosition)), jr_str(!" == ")), CellPosition__s_toStringCellPosition_1__hO(l_toGeographicMapCellPosition)))
+    Dim l_string As LongInt = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker, CellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition(l_fromGeographicMapCellPosition)), jr_str(!" == ")), CellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition(l_toGeographicMapCellPosition)))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -223,7 +223,7 @@ Function GeographicMapDirectionUtil__m_getDirectionFromCellPositionToCellPositio
     End If
     Return 0
 End Function
-Function GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToCellPosition_2__pOO(ByVal this_ As LongInt, ByVal p_fromGeographicMapCellPosition As LongInt, ByVal p_toGeographicMapCellPosition As LongInt) As LongInt
+Function GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition(ByVal this_ As LongInt, ByVal p_fromGeographicMapCellPosition As LongInt, ByVal p_toGeographicMapCellPosition As LongInt) As LongInt
     Dim l_fromGeographicMapCellPosition As LongInt = p_fromGeographicMapCellPosition
     Dim l_toGeographicMapCellPosition As LongInt = p_toGeographicMapCellPosition
     Dim l_fromColumn As LongInt = jm_getColumn_0(l_fromGeographicMapCellPosition)
@@ -279,7 +279,7 @@ Function GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToCellPo
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_append_1__hS(l_stringBuffer, CellPosition__s_toStringCellPosition_1__hO(l_fromGeographicMapCellPosition))
+    jm_append_1__hS(l_stringBuffer, CellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition(l_fromGeographicMapCellPosition))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -287,7 +287,7 @@ Function GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToCellPo
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_append_1__hS(l_stringBuffer, CellPosition__s_toStringCellPosition_1__hO(l_toGeographicMapCellPosition))
+    jm_append_1__hS(l_stringBuffer, CellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition(l_toGeographicMapCellPosition))
     If (jexc <> 0) Then
         Return 0
     End If

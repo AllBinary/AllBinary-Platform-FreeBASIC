@@ -202,18 +202,18 @@ Function JOGL10__m_glColorMask_4__pZZZZ(ByVal this_ As LongInt, ByVal p_red As L
     End If
     Return 0
 End Function
-Function JOGL10__m_glColorPointer_4__pIIIO(ByVal this_ As LongInt, ByVal p_size As LongInt, ByVal p_type As LongInt, ByVal p_stride As LongInt, ByVal p_pointer As LongInt) As LongInt
+Function JOGL10__m_glColorPointer_4__pIIIO__xint_int_int_Buffer(ByVal this_ As LongInt, ByVal p_size As LongInt, ByVal p_type As LongInt, ByVal p_stride As LongInt, ByVal p_pointer As LongInt) As LongInt
     Dim l_size As LongInt = p_size
     Dim l_type As LongInt = p_type
     Dim l_stride As LongInt = p_stride
     Dim l_pointer As LongInt = p_pointer
-    jm_glColorPointer_4__hIIIO(JOGL10__uget_gl10(this_), l_size, l_type, l_stride, l_pointer)
+    jm_glColorPointer_4__hIIIO__xint_int_int_Buffer(JOGL10__uget_gl10(this_), l_size, l_type, l_stride, l_pointer)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function JOGL10__m_glCompressedTexImage2D_8__pIIIIIIIO(ByVal this_ As LongInt, ByVal p_target As LongInt, ByVal p_level As LongInt, ByVal p_internalformat As LongInt, ByVal p_width As LongInt, ByVal p_height As LongInt, ByVal p_border As LongInt, ByVal p_imageSize As LongInt, ByVal p_data As LongInt) As LongInt
+Function JOGL10__m_glCompressedTexImage2D_8__pIIIIIIIO__xint_int_int_int_int_int_int_Buffer(ByVal this_ As LongInt, ByVal p_target As LongInt, ByVal p_level As LongInt, ByVal p_internalformat As LongInt, ByVal p_width As LongInt, ByVal p_height As LongInt, ByVal p_border As LongInt, ByVal p_imageSize As LongInt, ByVal p_data As LongInt) As LongInt
     Dim l_target As LongInt = p_target
     Dim l_level As LongInt = p_level
     Dim l_internalformat As LongInt = p_internalformat
@@ -222,13 +222,13 @@ Function JOGL10__m_glCompressedTexImage2D_8__pIIIIIIIO(ByVal this_ As LongInt, B
     Dim l_border As LongInt = p_border
     Dim l_imageSize As LongInt = p_imageSize
     Dim l_data As LongInt = p_data
-    jm_glCompressedTexImage2D_8__hIIIIIIIO(JOGL10__uget_gl10(this_), l_target, l_level, l_internalformat, l_width, l_height, l_border, l_imageSize, l_data)
+    jm_glCompressedTexImage2D_8__hIIIIIIIO__xint_int_int_int_int_int_int_Buffer(JOGL10__uget_gl10(this_), l_target, l_level, l_internalformat, l_width, l_height, l_border, l_imageSize, l_data)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function JOGL10__m_glCompressedTexSubImage2D_9__pIIIIIIIIO(ByVal this_ As LongInt, ByVal p_target As LongInt, ByVal p_level As LongInt, ByVal p_xoffset As LongInt, ByVal p_yoffset As LongInt, ByVal p_width As LongInt, ByVal p_height As LongInt, ByVal p_format As LongInt, ByVal p_imageSize As LongInt, ByVal p_data As LongInt) As LongInt
+Function JOGL10__m_glCompressedTexSubImage2D_9__pIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer(ByVal this_ As LongInt, ByVal p_target As LongInt, ByVal p_level As LongInt, ByVal p_xoffset As LongInt, ByVal p_yoffset As LongInt, ByVal p_width As LongInt, ByVal p_height As LongInt, ByVal p_format As LongInt, ByVal p_imageSize As LongInt, ByVal p_data As LongInt) As LongInt
     Dim l_target As LongInt = p_target
     Dim l_level As LongInt = p_level
     Dim l_xoffset As LongInt = p_xoffset
@@ -238,7 +238,7 @@ Function JOGL10__m_glCompressedTexSubImage2D_9__pIIIIIIIIO(ByVal this_ As LongIn
     Dim l_format As LongInt = p_format
     Dim l_imageSize As LongInt = p_imageSize
     Dim l_data As LongInt = p_data
-    jm_glCompressedTexSubImage2D_9__hIIIIIIIIO(JOGL10__uget_gl10(this_), l_target, l_level, l_xoffset, l_yoffset, l_width, l_height, l_format, l_imageSize, l_data)
+    jm_glCompressedTexSubImage2D_9__hIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer(JOGL10__uget_gl10(this_), l_target, l_level, l_xoffset, l_yoffset, l_width, l_height, l_format, l_imageSize, l_data)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -282,20 +282,20 @@ Function JOGL10__m_glCullFace_1__pI(ByVal this_ As LongInt, ByVal p_mode As Long
     End If
     Return 0
 End Function
-Function JOGL10__m_glDeleteTextures_3__pIAI(ByVal this_ As LongInt, ByVal p_n As LongInt, ByVal p_textures As LongInt, ByVal p_offset As LongInt) As LongInt
+Function JOGL10__m_glDeleteTextures_3__pIAI__xint_intA_int(ByVal this_ As LongInt, ByVal p_n As LongInt, ByVal p_textures As LongInt, ByVal p_offset As LongInt) As LongInt
     Dim l_n As LongInt = p_n
     Dim l_textures As LongInt = p_textures
     Dim l_offset As LongInt = p_offset
-    jm_glDeleteTextures_3__hIAI(JOGL10__uget_gl10(this_), l_n, l_textures, l_offset)
+    jm_glDeleteTextures_3__hIAI__xint_intA_int(JOGL10__uget_gl10(this_), l_n, l_textures, l_offset)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function JOGL10__m_glDeleteTextures_2__pIO(ByVal this_ As LongInt, ByVal p_n As LongInt, ByVal p_textures As LongInt) As LongInt
+Function JOGL10__m_glDeleteTextures_2__pIO__xint_IntBuffer(ByVal this_ As LongInt, ByVal p_n As LongInt, ByVal p_textures As LongInt) As LongInt
     Dim l_n As LongInt = p_n
     Dim l_textures As LongInt = p_textures
-    jm_glDeleteTextures_2__hIO(JOGL10__uget_gl10(this_), l_n, l_textures)
+    jm_glDeleteTextures_2__hIO__xint_IntBuffer(JOGL10__uget_gl10(this_), l_n, l_textures)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -352,12 +352,12 @@ Function JOGL10__m_glDrawArrays_3__pIII(ByVal this_ As LongInt, ByVal p_mode As 
     End If
     Return 0
 End Function
-Function JOGL10__m_glDrawElements_4__pIIIO(ByVal this_ As LongInt, ByVal p_mode As LongInt, ByVal p_count As LongInt, ByVal p_type As LongInt, ByVal p_indices As LongInt) As LongInt
+Function JOGL10__m_glDrawElements_4__pIIIO__xint_int_int_Buffer(ByVal this_ As LongInt, ByVal p_mode As LongInt, ByVal p_count As LongInt, ByVal p_type As LongInt, ByVal p_indices As LongInt) As LongInt
     Dim l_mode As LongInt = p_mode
     Dim l_count As LongInt = p_count
     Dim l_type As LongInt = p_type
     Dim l_indices As LongInt = p_indices
-    jm_glDrawElements_4__hIIIO(JOGL10__uget_gl10(this_), l_mode, l_count, l_type, l_indices)
+    jm_glDrawElements_4__hIIIO__xint_int_int_Buffer(JOGL10__uget_gl10(this_), l_mode, l_count, l_type, l_indices)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -402,20 +402,20 @@ Function JOGL10__m_glFogf_2__pID(ByVal this_ As LongInt, ByVal p_pname As LongIn
     End If
     Return 0
 End Function
-Function JOGL10__m_glFogfv_3__pIAI(ByVal this_ As LongInt, ByVal p_pname As LongInt, ByVal p_params As LongInt, ByVal p_offset As LongInt) As LongInt
+Function JOGL10__m_glFogfv_3__pIAI__xint_floatA_int(ByVal this_ As LongInt, ByVal p_pname As LongInt, ByVal p_params As LongInt, ByVal p_offset As LongInt) As LongInt
     Dim l_pname As LongInt = p_pname
     Dim l_params As LongInt = p_params
     Dim l_offset As LongInt = p_offset
-    jm_glFogfv_3__hIAI(JOGL10__uget_gl10(this_), l_pname, l_params, l_offset)
+    jm_glFogfv_3__hIAI__xint_floatA_int(JOGL10__uget_gl10(this_), l_pname, l_params, l_offset)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function JOGL10__m_glFogfv_2__pIO(ByVal this_ As LongInt, ByVal p_pname As LongInt, ByVal p_params As LongInt) As LongInt
+Function JOGL10__m_glFogfv_2__pIO__xint_FloatBuffer(ByVal this_ As LongInt, ByVal p_pname As LongInt, ByVal p_params As LongInt) As LongInt
     Dim l_pname As LongInt = p_pname
     Dim l_params As LongInt = p_params
-    jm_glFogfv_2__hIO(JOGL10__uget_gl10(this_), l_pname, l_params)
+    jm_glFogfv_2__hIO__xint_FloatBuffer(JOGL10__uget_gl10(this_), l_pname, l_params)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -442,20 +442,20 @@ Function JOGL10__m_glFrustumf_6__pDDDDDD(ByVal this_ As LongInt, ByVal p_left As
     End If
     Return 0
 End Function
-Function JOGL10__m_glGenTextures_3__pIAI(ByVal this_ As LongInt, ByVal p_n As LongInt, ByVal p_textures As LongInt, ByVal p_offset As LongInt) As LongInt
+Function JOGL10__m_glGenTextures_3__pIAI__xint_intA_int(ByVal this_ As LongInt, ByVal p_n As LongInt, ByVal p_textures As LongInt, ByVal p_offset As LongInt) As LongInt
     Dim l_n As LongInt = p_n
     Dim l_textures As LongInt = p_textures
     Dim l_offset As LongInt = p_offset
-    jm_glGenTextures_3__hIAI(JOGL10__uget_gl10(this_), l_n, l_textures, l_offset)
+    jm_glGenTextures_3__hIAI__xint_intA_int(JOGL10__uget_gl10(this_), l_n, l_textures, l_offset)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function JOGL10__m_glGenTextures_2__pIO(ByVal this_ As LongInt, ByVal p_n As LongInt, ByVal p_textures As LongInt) As LongInt
+Function JOGL10__m_glGenTextures_2__pIO__xint_IntBuffer(ByVal this_ As LongInt, ByVal p_n As LongInt, ByVal p_textures As LongInt) As LongInt
     Dim l_n As LongInt = p_n
     Dim l_textures As LongInt = p_textures
-    jm_glGenTextures_2__hIO(JOGL10__uget_gl10(this_), l_n, l_textures)
+    jm_glGenTextures_2__hIO__xint_IntBuffer(JOGL10__uget_gl10(this_), l_n, l_textures)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -465,20 +465,20 @@ Function JOGL10__m_glGetError_0(ByVal this_ As LongInt) As LongInt
     Return jm_glGetError_0(JOGL10__uget_gl10(this_))
     Return 0
 End Function
-Function JOGL10__m_glGetIntegerv_3__pIAI(ByVal this_ As LongInt, ByVal p_pname As LongInt, ByVal p_params As LongInt, ByVal p_offset As LongInt) As LongInt
+Function JOGL10__m_glGetIntegerv_3__pIAI__xint_intA_int(ByVal this_ As LongInt, ByVal p_pname As LongInt, ByVal p_params As LongInt, ByVal p_offset As LongInt) As LongInt
     Dim l_pname As LongInt = p_pname
     Dim l_params As LongInt = p_params
     Dim l_offset As LongInt = p_offset
-    jm_glGetIntegerv_3__hIAI(JOGL10__uget_gl10(this_), l_pname, l_params, l_offset)
+    jm_glGetIntegerv_3__hIAI__xint_intA_int(JOGL10__uget_gl10(this_), l_pname, l_params, l_offset)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function JOGL10__m_glGetIntegerv_2__pIO(ByVal this_ As LongInt, ByVal p_pname As LongInt, ByVal p_params As LongInt) As LongInt
+Function JOGL10__m_glGetIntegerv_2__pIO__xint_IntBuffer(ByVal this_ As LongInt, ByVal p_pname As LongInt, ByVal p_params As LongInt) As LongInt
     Dim l_pname As LongInt = p_pname
     Dim l_params As LongInt = p_params
-    jm_glGetIntegerv_2__hIO(JOGL10__uget_gl10(this_), l_pname, l_params)
+    jm_glGetIntegerv_2__hIO__xint_IntBuffer(JOGL10__uget_gl10(this_), l_pname, l_params)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -507,20 +507,20 @@ Function JOGL10__m_glLightModelf_2__pID(ByVal this_ As LongInt, ByVal p_pname As
     End If
     Return 0
 End Function
-Function JOGL10__m_glLightModelfv_3__pIAI(ByVal this_ As LongInt, ByVal p_pname As LongInt, ByVal p_params As LongInt, ByVal p_offset As LongInt) As LongInt
+Function JOGL10__m_glLightModelfv_3__pIAI__xint_floatA_int(ByVal this_ As LongInt, ByVal p_pname As LongInt, ByVal p_params As LongInt, ByVal p_offset As LongInt) As LongInt
     Dim l_pname As LongInt = p_pname
     Dim l_params As LongInt = p_params
     Dim l_offset As LongInt = p_offset
-    jm_glLightModelfv_3__hIAI(JOGL10__uget_gl10(this_), l_pname, l_params, l_offset)
+    jm_glLightModelfv_3__hIAI__xint_floatA_int(JOGL10__uget_gl10(this_), l_pname, l_params, l_offset)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function JOGL10__m_glLightModelfv_2__pIO(ByVal this_ As LongInt, ByVal p_pname As LongInt, ByVal p_params As LongInt) As LongInt
+Function JOGL10__m_glLightModelfv_2__pIO__xint_FloatBuffer(ByVal this_ As LongInt, ByVal p_pname As LongInt, ByVal p_params As LongInt) As LongInt
     Dim l_pname As LongInt = p_pname
     Dim l_params As LongInt = p_params
-    jm_glLightModelfv_2__hIO(JOGL10__uget_gl10(this_), l_pname, l_params)
+    jm_glLightModelfv_2__hIO__xint_FloatBuffer(JOGL10__uget_gl10(this_), l_pname, l_params)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -536,22 +536,22 @@ Function JOGL10__m_glLightf_3__pIID(ByVal this_ As LongInt, ByVal p_light As Lon
     End If
     Return 0
 End Function
-Function JOGL10__m_glLightfv_4__pIIAI(ByVal this_ As LongInt, ByVal p_light As LongInt, ByVal p_pname As LongInt, ByVal p_params As LongInt, ByVal p_offset As LongInt) As LongInt
+Function JOGL10__m_glLightfv_4__pIIAI__xint_int_floatA_int(ByVal this_ As LongInt, ByVal p_light As LongInt, ByVal p_pname As LongInt, ByVal p_params As LongInt, ByVal p_offset As LongInt) As LongInt
     Dim l_light As LongInt = p_light
     Dim l_pname As LongInt = p_pname
     Dim l_params As LongInt = p_params
     Dim l_offset As LongInt = p_offset
-    jm_glLightfv_4__hIIAI(JOGL10__uget_gl10(this_), l_light, l_pname, l_params, l_offset)
+    jm_glLightfv_4__hIIAI__xint_int_floatA_int(JOGL10__uget_gl10(this_), l_light, l_pname, l_params, l_offset)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function JOGL10__m_glLightfv_3__pIIO(ByVal this_ As LongInt, ByVal p_light As LongInt, ByVal p_pname As LongInt, ByVal p_params As LongInt) As LongInt
+Function JOGL10__m_glLightfv_3__pIIO__xint_int_FloatBuffer(ByVal this_ As LongInt, ByVal p_light As LongInt, ByVal p_pname As LongInt, ByVal p_params As LongInt) As LongInt
     Dim l_light As LongInt = p_light
     Dim l_pname As LongInt = p_pname
     Dim l_params As LongInt = p_params
-    jm_glLightfv_3__hIIO(JOGL10__uget_gl10(this_), l_light, l_pname, l_params)
+    jm_glLightfv_3__hIIO__xint_int_FloatBuffer(JOGL10__uget_gl10(this_), l_light, l_pname, l_params)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -572,18 +572,18 @@ Function JOGL10__m_glLoadIdentity_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function JOGL10__m_glLoadMatrixf_2__pAI(ByVal this_ As LongInt, ByVal p_m As LongInt, ByVal p_offset As LongInt) As LongInt
+Function JOGL10__m_glLoadMatrixf_2__pAI__xfloatA_int(ByVal this_ As LongInt, ByVal p_m As LongInt, ByVal p_offset As LongInt) As LongInt
     Dim l_m As LongInt = p_m
     Dim l_offset As LongInt = p_offset
-    jm_glLoadMatrixf_2__hAI(JOGL10__uget_gl10(this_), l_m, l_offset)
+    jm_glLoadMatrixf_2__hAI__xfloatA_int(JOGL10__uget_gl10(this_), l_m, l_offset)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function JOGL10__m_glLoadMatrixf_1__pO(ByVal this_ As LongInt, ByVal p_m As LongInt) As LongInt
+Function JOGL10__m_glLoadMatrixf_1__pO__xFloatBuffer(ByVal this_ As LongInt, ByVal p_m As LongInt) As LongInt
     Dim l_m As LongInt = p_m
-    jm_glLoadMatrixf_1__hO(JOGL10__uget_gl10(this_), l_m)
+    jm_glLoadMatrixf_1__hO__xFloatBuffer(JOGL10__uget_gl10(this_), l_m)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -607,22 +607,22 @@ Function JOGL10__m_glMaterialf_3__pIID(ByVal this_ As LongInt, ByVal p_face As L
     End If
     Return 0
 End Function
-Function JOGL10__m_glMaterialfv_4__pIIAI(ByVal this_ As LongInt, ByVal p_face As LongInt, ByVal p_pname As LongInt, ByVal p_params As LongInt, ByVal p_offset As LongInt) As LongInt
+Function JOGL10__m_glMaterialfv_4__pIIAI__xint_int_floatA_int(ByVal this_ As LongInt, ByVal p_face As LongInt, ByVal p_pname As LongInt, ByVal p_params As LongInt, ByVal p_offset As LongInt) As LongInt
     Dim l_face As LongInt = p_face
     Dim l_pname As LongInt = p_pname
     Dim l_params As LongInt = p_params
     Dim l_offset As LongInt = p_offset
-    jm_glMaterialfv_4__hIIAI(JOGL10__uget_gl10(this_), l_face, l_pname, l_params, l_offset)
+    jm_glMaterialfv_4__hIIAI__xint_int_floatA_int(JOGL10__uget_gl10(this_), l_face, l_pname, l_params, l_offset)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function JOGL10__m_glMaterialfv_3__pIIO(ByVal this_ As LongInt, ByVal p_face As LongInt, ByVal p_pname As LongInt, ByVal p_params As LongInt) As LongInt
+Function JOGL10__m_glMaterialfv_3__pIIO__xint_int_FloatBuffer(ByVal this_ As LongInt, ByVal p_face As LongInt, ByVal p_pname As LongInt, ByVal p_params As LongInt) As LongInt
     Dim l_face As LongInt = p_face
     Dim l_pname As LongInt = p_pname
     Dim l_params As LongInt = p_params
-    jm_glMaterialfv_3__hIIO(JOGL10__uget_gl10(this_), l_face, l_pname, l_params)
+    jm_glMaterialfv_3__hIIO__xint_int_FloatBuffer(JOGL10__uget_gl10(this_), l_face, l_pname, l_params)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -636,18 +636,18 @@ Function JOGL10__m_glMatrixMode_1__pI(ByVal this_ As LongInt, ByVal p_mode As Lo
     End If
     Return 0
 End Function
-Function JOGL10__m_glMultMatrixf_2__pAI(ByVal this_ As LongInt, ByVal p_m As LongInt, ByVal p_offset As LongInt) As LongInt
+Function JOGL10__m_glMultMatrixf_2__pAI__xfloatA_int(ByVal this_ As LongInt, ByVal p_m As LongInt, ByVal p_offset As LongInt) As LongInt
     Dim l_m As LongInt = p_m
     Dim l_offset As LongInt = p_offset
-    jm_glMultMatrixf_2__hAI(JOGL10__uget_gl10(this_), l_m, l_offset)
+    jm_glMultMatrixf_2__hAI__xfloatA_int(JOGL10__uget_gl10(this_), l_m, l_offset)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function JOGL10__m_glMultMatrixf_1__pO(ByVal this_ As LongInt, ByVal p_m As LongInt) As LongInt
+Function JOGL10__m_glMultMatrixf_1__pO__xFloatBuffer(ByVal this_ As LongInt, ByVal p_m As LongInt) As LongInt
     Dim l_m As LongInt = p_m
-    jm_glMultMatrixf_1__hO(JOGL10__uget_gl10(this_), l_m)
+    jm_glMultMatrixf_1__hO__xFloatBuffer(JOGL10__uget_gl10(this_), l_m)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -675,11 +675,11 @@ Function JOGL10__m_glNormal3f_3__pDDD(ByVal this_ As LongInt, ByVal p_nx As Long
     End If
     Return 0
 End Function
-Function JOGL10__m_glNormalPointer_3__pIIO(ByVal this_ As LongInt, ByVal p_type As LongInt, ByVal p_stride As LongInt, ByVal p_pointer As LongInt) As LongInt
+Function JOGL10__m_glNormalPointer_3__pIIO__xint_int_Buffer(ByVal this_ As LongInt, ByVal p_type As LongInt, ByVal p_stride As LongInt, ByVal p_pointer As LongInt) As LongInt
     Dim l_type As LongInt = p_type
     Dim l_stride As LongInt = p_stride
     Dim l_pointer As LongInt = p_pointer
-    jm_glNormalPointer_3__hIIO(JOGL10__uget_gl10(this_), l_type, l_stride, l_pointer)
+    jm_glNormalPointer_3__hIIO__xint_int_Buffer(JOGL10__uget_gl10(this_), l_type, l_stride, l_pointer)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -738,7 +738,7 @@ Function JOGL10__m_glPushMatrix_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function JOGL10__m_glReadPixels_7__pIIIIIIO(ByVal this_ As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt, ByVal p_width As LongInt, ByVal p_height As LongInt, ByVal p_format As LongInt, ByVal p_type As LongInt, ByVal p_pixels As LongInt) As LongInt
+Function JOGL10__m_glReadPixels_7__pIIIIIIO__xint_int_int_int_int_int_Buffer(ByVal this_ As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt, ByVal p_width As LongInt, ByVal p_height As LongInt, ByVal p_format As LongInt, ByVal p_type As LongInt, ByVal p_pixels As LongInt) As LongInt
     Dim l_x As LongInt = p_x
     Dim l_y As LongInt = p_y
     Dim l_width As LongInt = p_width
@@ -746,7 +746,7 @@ Function JOGL10__m_glReadPixels_7__pIIIIIIO(ByVal this_ As LongInt, ByVal p_x As
     Dim l_format As LongInt = p_format
     Dim l_type As LongInt = p_type
     Dim l_pixels As LongInt = p_pixels
-    jm_glReadPixels_7__hIIIIIIO(JOGL10__uget_gl10(this_), l_x, l_y, l_width, l_height, l_format, l_type, l_pixels)
+    jm_glReadPixels_7__hIIIIIIO__xint_int_int_int_int_int_Buffer(JOGL10__uget_gl10(this_), l_x, l_y, l_width, l_height, l_format, l_type, l_pixels)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -850,12 +850,12 @@ Function JOGL10__m_glStencilOp_3__pIII(ByVal this_ As LongInt, ByVal p_fail As L
     End If
     Return 0
 End Function
-Function JOGL10__m_glTexCoordPointer_4__pIIIO(ByVal this_ As LongInt, ByVal p_size As LongInt, ByVal p_type As LongInt, ByVal p_stride As LongInt, ByVal p_pointer As LongInt) As LongInt
+Function JOGL10__m_glTexCoordPointer_4__pIIIO__xint_int_int_Buffer(ByVal this_ As LongInt, ByVal p_size As LongInt, ByVal p_type As LongInt, ByVal p_stride As LongInt, ByVal p_pointer As LongInt) As LongInt
     Dim l_size As LongInt = p_size
     Dim l_type As LongInt = p_type
     Dim l_stride As LongInt = p_stride
     Dim l_pointer As LongInt = p_pointer
-    jm_glTexCoordPointer_4__hIIIO(JOGL10__uget_gl10(this_), l_size, l_type, l_stride, l_pointer)
+    jm_glTexCoordPointer_4__hIIIO__xint_int_int_Buffer(JOGL10__uget_gl10(this_), l_size, l_type, l_stride, l_pointer)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -871,28 +871,28 @@ Function JOGL10__m_glTexEnvf_3__pIID(ByVal this_ As LongInt, ByVal p_target As L
     End If
     Return 0
 End Function
-Function JOGL10__m_glTexEnvfv_4__pIIAI(ByVal this_ As LongInt, ByVal p_target As LongInt, ByVal p_pname As LongInt, ByVal p_params As LongInt, ByVal p_offset As LongInt) As LongInt
+Function JOGL10__m_glTexEnvfv_4__pIIAI__xint_int_floatA_int(ByVal this_ As LongInt, ByVal p_target As LongInt, ByVal p_pname As LongInt, ByVal p_params As LongInt, ByVal p_offset As LongInt) As LongInt
     Dim l_target As LongInt = p_target
     Dim l_pname As LongInt = p_pname
     Dim l_params As LongInt = p_params
     Dim l_offset As LongInt = p_offset
-    jm_glTexEnvfv_4__hIIAI(JOGL10__uget_gl10(this_), l_target, l_pname, l_params, l_offset)
+    jm_glTexEnvfv_4__hIIAI__xint_int_floatA_int(JOGL10__uget_gl10(this_), l_target, l_pname, l_params, l_offset)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function JOGL10__m_glTexEnvfv_3__pIIO(ByVal this_ As LongInt, ByVal p_target As LongInt, ByVal p_pname As LongInt, ByVal p_params As LongInt) As LongInt
+Function JOGL10__m_glTexEnvfv_3__pIIO__xint_int_FloatBuffer(ByVal this_ As LongInt, ByVal p_target As LongInt, ByVal p_pname As LongInt, ByVal p_params As LongInt) As LongInt
     Dim l_target As LongInt = p_target
     Dim l_pname As LongInt = p_pname
     Dim l_params As LongInt = p_params
-    jm_glTexEnvfv_3__hIIO(JOGL10__uget_gl10(this_), l_target, l_pname, l_params)
+    jm_glTexEnvfv_3__hIIO__xint_int_FloatBuffer(JOGL10__uget_gl10(this_), l_target, l_pname, l_params)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function JOGL10__m_glTexImage2D_9__pIIIIIIIIO(ByVal this_ As LongInt, ByVal p_target As LongInt, ByVal p_level As LongInt, ByVal p_internalformat As LongInt, ByVal p_width As LongInt, ByVal p_height As LongInt, ByVal p_border As LongInt, ByVal p_format As LongInt, ByVal p_type As LongInt, ByVal p_pixels As LongInt) As LongInt
+Function JOGL10__m_glTexImage2D_9__pIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer(ByVal this_ As LongInt, ByVal p_target As LongInt, ByVal p_level As LongInt, ByVal p_internalformat As LongInt, ByVal p_width As LongInt, ByVal p_height As LongInt, ByVal p_border As LongInt, ByVal p_format As LongInt, ByVal p_type As LongInt, ByVal p_pixels As LongInt) As LongInt
     Dim l_target As LongInt = p_target
     Dim l_level As LongInt = p_level
     Dim l_internalformat As LongInt = p_internalformat
@@ -902,7 +902,7 @@ Function JOGL10__m_glTexImage2D_9__pIIIIIIIIO(ByVal this_ As LongInt, ByVal p_ta
     Dim l_format As LongInt = p_format
     Dim l_type As LongInt = p_type
     Dim l_pixels As LongInt = p_pixels
-    jm_glTexImage2D_9__hIIIIIIIIO(JOGL10__uget_gl10(this_), l_target, l_level, l_internalformat, l_width, l_height, l_border, l_format, l_type, l_pixels)
+    jm_glTexImage2D_9__hIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer(JOGL10__uget_gl10(this_), l_target, l_level, l_internalformat, l_width, l_height, l_border, l_format, l_type, l_pixels)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -928,7 +928,7 @@ Function JOGL10__m_glTexParameteri_3__pIII(ByVal this_ As LongInt, ByVal p_targe
     End If
     Return 0
 End Function
-Function JOGL10__m_glTexSubImage2D_9__pIIIIIIIIO(ByVal this_ As LongInt, ByVal p_target As LongInt, ByVal p_level As LongInt, ByVal p_xoffset As LongInt, ByVal p_yoffset As LongInt, ByVal p_width As LongInt, ByVal p_height As LongInt, ByVal p_format As LongInt, ByVal p_type As LongInt, ByVal p_pixels As LongInt) As LongInt
+Function JOGL10__m_glTexSubImage2D_9__pIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer(ByVal this_ As LongInt, ByVal p_target As LongInt, ByVal p_level As LongInt, ByVal p_xoffset As LongInt, ByVal p_yoffset As LongInt, ByVal p_width As LongInt, ByVal p_height As LongInt, ByVal p_format As LongInt, ByVal p_type As LongInt, ByVal p_pixels As LongInt) As LongInt
     Dim l_target As LongInt = p_target
     Dim l_level As LongInt = p_level
     Dim l_xoffset As LongInt = p_xoffset
@@ -938,7 +938,7 @@ Function JOGL10__m_glTexSubImage2D_9__pIIIIIIIIO(ByVal this_ As LongInt, ByVal p
     Dim l_format As LongInt = p_format
     Dim l_type As LongInt = p_type
     Dim l_pixels As LongInt = p_pixels
-    jm_glTexSubImage2D_9__hIIIIIIIIO(JOGL10__uget_gl10(this_), l_target, l_level, l_xoffset, l_yoffset, l_width, l_height, l_format, l_type, l_pixels)
+    jm_glTexSubImage2D_9__hIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer(JOGL10__uget_gl10(this_), l_target, l_level, l_xoffset, l_yoffset, l_width, l_height, l_format, l_type, l_pixels)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -954,12 +954,12 @@ Function JOGL10__m_glTranslatef_3__pDDD(ByVal this_ As LongInt, ByVal p_x As Lon
     End If
     Return 0
 End Function
-Function JOGL10__m_glVertexPointer_4__pIIIO(ByVal this_ As LongInt, ByVal p_size As LongInt, ByVal p_type As LongInt, ByVal p_stride As LongInt, ByVal p_pointer As LongInt) As LongInt
+Function JOGL10__m_glVertexPointer_4__pIIIO__xint_int_int_Buffer(ByVal this_ As LongInt, ByVal p_size As LongInt, ByVal p_type As LongInt, ByVal p_stride As LongInt, ByVal p_pointer As LongInt) As LongInt
     Dim l_size As LongInt = p_size
     Dim l_type As LongInt = p_type
     Dim l_stride As LongInt = p_stride
     Dim l_pointer As LongInt = p_pointer
-    jm_glVertexPointer_4__hIIIO(JOGL10__uget_gl10(this_), l_size, l_type, l_stride, l_pointer)
+    jm_glVertexPointer_4__hIIIO__xint_int_int_Buffer(JOGL10__uget_gl10(this_), l_size, l_type, l_stride, l_pointer)
     If (jexc <> 0) Then
         Return 0
     End If

@@ -43,15 +43,15 @@ Function Paintable__new_0() As LongInt
     End If
     Return this_
 End Function
-Function Paintable__m_setBasicColorP_1__pO(ByVal this_ As LongInt, ByVal p_basicColor As LongInt) As LongInt
+Function Paintable__m_setBasicColorP_1__pO__xBasicColor(ByVal this_ As LongInt, ByVal p_basicColor As LongInt) As LongInt
     Dim l_basicColor As LongInt = p_basicColor
     Return 0
 End Function
-Function Paintable__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function Paintable__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Return 0
 End Function
-Function Paintable__m_paintThreed_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function Paintable__m_paintThreed_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Return 0
 End Function

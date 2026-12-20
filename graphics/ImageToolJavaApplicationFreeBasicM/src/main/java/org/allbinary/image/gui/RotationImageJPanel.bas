@@ -111,7 +111,7 @@ Function RotationImageJPanel__m_initComponents_0(ByVal this_ As LongInt) As Long
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setLayout_1__hO(RotationImageJPanel__uget_jPanel1(this_), l_jPanel1Layout)
+    jm_setLayout_1__hO__xGroupLayout(RotationImageJPanel__uget_jPanel1(this_), l_jPanel1Layout)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -127,15 +127,15 @@ Function RotationImageJPanel__m_initComponents_0(ByVal this_ As LongInt) As Long
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addActionListener_1__hO(RotationImageJPanel__uget_generateJButton(this_), RotationImageJPanel_3__new_1(this_))
+    jm_addActionListener_1__hO__xActionListener(RotationImageJPanel__uget_generateJButton(this_), RotationImageJPanel_3__new_1(this_))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setModel_1__hO(RotationImageJPanel__uget_totalAngleJComboBox(this_), DefaultComboBoxModel__new_1(jr_arrayOfN(4, CLngInt(jgetf_UP(RotationImageJPanel__uget_commonStrings(this_))), CLngInt(jgetf_DOWN(RotationImageJPanel__uget_commonStrings(this_))), CLngInt(jr_str(!"-90")), CLngInt(jr_str(!"90")))))
+    jm_setModel_1__hO__xDefaultComboBoxModel(RotationImageJPanel__uget_totalAngleJComboBox(this_), DefaultComboBoxModel__new_1(jr_arrayOfN(4, CLngInt(jgetf_UP(RotationImageJPanel__uget_commonStrings(this_))), CLngInt(jgetf_DOWN(RotationImageJPanel__uget_commonStrings(this_))), CLngInt(jr_str(!"-90")), CLngInt(jr_str(!"90")))))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addActionListener_1__hO(RotationImageJPanel__uget_totalAngleJComboBox(this_), RotationImageJPanel_4__new_1(this_))
+    jm_addActionListener_1__hO__xActionListener(RotationImageJPanel__uget_totalAngleJComboBox(this_), RotationImageJPanel_4__new_1(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -151,15 +151,15 @@ Function RotationImageJPanel__m_initComponents_0(ByVal this_ As LongInt) As Long
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setLayout_1__hO(RotationImageJPanel__uget_jPanel2(this_), l_jPanel2Layout)
+    jm_setLayout_1__hO__xGroupLayout(RotationImageJPanel__uget_jPanel2(this_), l_jPanel2Layout)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setHorizontalGroup_1__hU(l_jPanel2Layout, jm_add_1__hU(jm_createParallelGroup_1__hU(l_jPanel2Layout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jm_addContainerGap_2__hUI(jm_add_1__hO(jm_addPreferredGap_1__hU(jm_add_1__hO(jm_addPreferredGap_1__hU(jm_add_4__hOUUU(jm_addPreferredGap_1__hU(jm_add_1__hO(jm_addPreferredGap_1__hU(jm_add_1__hO(jm_add_3__hIII(jm_createSequentialGroup_0(l_jPanel2Layout), 8, 8, 8), RotationImageJPanel__uget_jLabel1(this_)), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), RotationImageJPanel__uget_jLabel3(this_)), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), RotationImageJPanel__uget_totalAngleJComboBox(this_), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), RotationImageJPanel__uget_writeOverOriginalJCheckBox(this_)), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), RotationImageJPanel__uget_generateJButton(this_)), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), Short__sget_MAX_VALUE())))
+    jm_setHorizontalGroup_1__hU(l_jPanel2Layout, jm_add_1__hU(jm_createParallelGroup_1__hU(l_jPanel2Layout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jm_addContainerGap_2__hUI(jm_add_1__hO__xJButton(jm_addPreferredGap_1__hU(jm_add_1__hO__xJCheckBox(jm_addPreferredGap_1__hU(jm_add_4__hOUUU(jm_addPreferredGap_1__hU(jm_add_1__hO__xJLabel(jm_addPreferredGap_1__hU(jm_add_1__hO__xJLabel(jm_add_3__hIII(jm_createSequentialGroup_0(l_jPanel2Layout), 8, 8, 8), RotationImageJPanel__uget_jLabel1(this_)), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), RotationImageJPanel__uget_jLabel3(this_)), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), RotationImageJPanel__uget_totalAngleJComboBox(this_), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), RotationImageJPanel__uget_writeOverOriginalJCheckBox(this_)), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), RotationImageJPanel__uget_generateJButton(this_)), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), Short__sget_MAX_VALUE())))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setVerticalGroup_1__hU(l_jPanel2Layout, jm_add_1__hU(jm_createParallelGroup_1__hU(l_jPanel2Layout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jm_add_1__hO(jm_add_1__hO(jm_add_4__hOUUU(jm_add_1__hO(jm_add_1__hO(jm_createParallelGroup_1__hI(l_jPanel2Layout, jgetf_BASELINE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), RotationImageJPanel__uget_jLabel1(this_)), RotationImageJPanel__uget_generateJButton(this_)), RotationImageJPanel__uget_totalAngleJComboBox(this_), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), RotationImageJPanel__uget_jLabel3(this_)), RotationImageJPanel__uget_writeOverOriginalJCheckBox(this_))))
+    jm_setVerticalGroup_1__hU(l_jPanel2Layout, jm_add_1__hU(jm_createParallelGroup_1__hU(l_jPanel2Layout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jm_add_1__hO__xJCheckBox(jm_add_1__hO__xJLabel(jm_add_4__hOUUU(jm_add_1__hO__xJButton(jm_add_1__hO__xJLabel(jm_createParallelGroup_1__hI(l_jPanel2Layout, jgetf_BASELINE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), RotationImageJPanel__uget_jLabel1(this_)), RotationImageJPanel__uget_generateJButton(this_)), RotationImageJPanel__uget_totalAngleJComboBox(this_), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), RotationImageJPanel__uget_jLabel3(this_)), RotationImageJPanel__uget_writeOverOriginalJCheckBox(this_))))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -171,15 +171,15 @@ Function RotationImageJPanel__m_initComponents_0(ByVal this_ As LongInt) As Long
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setLayout_1__hO(RotationImageJPanel__uget_jPanel3(this_), l_jPanel3Layout)
+    jm_setLayout_1__hO__xGroupLayout(RotationImageJPanel__uget_jPanel3(this_), l_jPanel3Layout)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setHorizontalGroup_1__hU(l_jPanel3Layout, jm_add_1__hU(jm_createParallelGroup_1__hU(l_jPanel3Layout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jm_addContainerGap_2__hII(jm_add_1__hO(jm_createSequentialGroup_0(l_jPanel3Layout), RotationImageJPanel__uget_jLabel2(this_)), 377, Short__sget_MAX_VALUE())))
+    jm_setHorizontalGroup_1__hU(l_jPanel3Layout, jm_add_1__hU(jm_createParallelGroup_1__hU(l_jPanel3Layout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jm_addContainerGap_2__hII(jm_add_1__hO__xJLabel(jm_createSequentialGroup_0(l_jPanel3Layout), RotationImageJPanel__uget_jLabel2(this_)), 377, Short__sget_MAX_VALUE())))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setVerticalGroup_1__hU(l_jPanel3Layout, jm_add_1__hO(jm_createParallelGroup_1__hU(l_jPanel3Layout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), RotationImageJPanel__uget_jLabel2(this_)))
+    jm_setVerticalGroup_1__hU(l_jPanel3Layout, jm_add_1__hO__xJLabel(jm_createParallelGroup_1__hU(l_jPanel3Layout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), RotationImageJPanel__uget_jLabel2(this_)))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -187,7 +187,7 @@ Function RotationImageJPanel__m_initComponents_0(ByVal this_ As LongInt) As Long
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setLayout_1__hO(this_, l_layout)
+    jm_setLayout_1__hO__xGroupLayout(this_, l_layout)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -201,7 +201,7 @@ Function RotationImageJPanel__m_initComponents_0(ByVal this_ As LongInt) As Long
     End If
     Return 0
 End Function
-Function RotationImageJPanel__m_generateJButtonActionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function RotationImageJPanel__m_generateJButtonActionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     jm_process_0(this_)
     If (jexc <> 0) Then
@@ -209,7 +209,7 @@ Function RotationImageJPanel__m_generateJButtonActionPerformed_1__pO(ByVal this_
     End If
     Return 0
 End Function
-Function RotationImageJPanel__m_totalAngleJComboBoxActionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function RotationImageJPanel__m_totalAngleJComboBoxActionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     Return 0
 End Function
@@ -217,12 +217,12 @@ Function RotationImageJPanel__m_getImageProcessorInput_0(ByVal this_ As LongInt)
     Return RotationImageJPanel__uget_imageProcessorInput(this_)
     Return 0
 End Function
-Function RotationImageJPanel__m_setImageProcessorInput_1__pO(ByVal this_ As LongInt, ByVal p_imageProcessorInput As LongInt) As LongInt
+Function RotationImageJPanel__m_setImageProcessorInput_1__pO__xImageProcessorInput(ByVal this_ As LongInt, ByVal p_imageProcessorInput As LongInt) As LongInt
     Dim l_imageProcessorInput As LongInt = p_imageProcessorInput
     RotationImageJPanel__uset_imageProcessorInput(this_, l_imageProcessorInput)
     Return 0
 End Function
-Function RotationImageJPanel__m_visit_3__pOSI(ByVal this_ As LongInt, ByVal p_generatedBufferedImage As LongInt, ByVal p_name As LongInt, ByVal p_index As LongInt) As LongInt
+Function RotationImageJPanel__m_visit_3__pOSI__xBufferedImage_String_int(ByVal this_ As LongInt, ByVal p_generatedBufferedImage As LongInt, ByVal p_name As LongInt, ByVal p_index As LongInt) As LongInt
     Dim l_generatedBufferedImage As LongInt = p_generatedBufferedImage
     Dim l_name As LongInt = p_name
     Dim l_index As LongInt = p_index
@@ -253,7 +253,7 @@ Function RotationImageJPanel__m_visit_3__pOSI(ByVal this_ As LongInt, ByVal p_ge
             Return 0
         End If
     End If
-    Dim l_isWritten As LongInt = ImageIO__s_write_3__hOSO(RotationImageJPanel__uget_result(this_), jgetf_PNG(RotationImageJPanel__uget_imageStrings(this_)), l_file)
+    Dim l_isWritten As LongInt = ImageIO__s_write_3__hOSO__xRenderedImage_String_File(RotationImageJPanel__uget_result(this_), jgetf_PNG(RotationImageJPanel__uget_imageStrings(this_)), l_file)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -336,7 +336,7 @@ Function RotationImageJPanel_2__new_1(ByVal p_jouter As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function RotationImageJPanel_2__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function RotationImageJPanel_2__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     If jt(jb((RotationImageJPanel_2__uget_result(this_) <> 0))) Then
         jm_drawImage_6__hUIIUUN(l_graphics, RotationImageJPanel_2__uget_result(this_), 0, 0, jm_getWidth_1__hN(RotationImageJPanel_2__uget_result(this_), 0), jm_getHeight_1__hN(RotationImageJPanel_2__uget_result(this_), 0), 0)
@@ -368,9 +368,9 @@ Function RotationImageJPanel_3__new_1(ByVal p_jouter As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function RotationImageJPanel_3__m_actionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function RotationImageJPanel_3__m_actionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
-    RotationImageJPanel_3__u_generateJButtonActionPerformed_1__hU(this_, l_evt)
+    RotationImageJPanel_3__u_generateJButtonActionPerformed_1__hU__xActionEvent(this_, l_evt)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -398,9 +398,9 @@ Function RotationImageJPanel_4__new_1(ByVal p_jouter As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function RotationImageJPanel_4__m_actionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function RotationImageJPanel_4__m_actionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
-    RotationImageJPanel_4__u_totalAngleJComboBoxActionPerformed_1__hU(this_, l_evt)
+    RotationImageJPanel_4__u_totalAngleJComboBoxActionPerformed_1__hU__xActionEvent(this_, l_evt)
     If (jexc <> 0) Then
         Return 0
     End If

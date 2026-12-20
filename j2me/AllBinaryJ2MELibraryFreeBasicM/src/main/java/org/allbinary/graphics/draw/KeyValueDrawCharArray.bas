@@ -57,7 +57,7 @@ Function KeyValueDrawCharArray__new_2(ByVal p_label As LongInt, ByVal p_x As Lon
     End If
     Return this_
 End Function
-Function KeyValueDrawCharArray__m_updateMeasurement_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function KeyValueDrawCharArray__m_updateMeasurement_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_labelWidth As LongInt = ji((jm_stringWidth_1__hS(jm_getFont_0(l_graphics), KeyValueDrawCharArray__uget_LABEL(this_)) - jm_length_0(KeyValueDrawCharArray__uget_LABEL(this_))))
     If (jexc <> 0) Then
@@ -70,10 +70,10 @@ Function KeyValueDrawCharArray__m_updateMeasurement_1__pO(ByVal this_ As LongInt
     End If
     Return 0
 End Function
-Function KeyValueDrawCharArray__m_paint_2__pOI(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_y As LongInt) As LongInt
+Function KeyValueDrawCharArray__m_paint_2__pOI__xGraphics_int(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_y As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_y As LongInt = p_y
-    jm_process_1__hO(KeyValueDrawCharArray__uget_myFontProcessor(this_), l_graphics)
+    jm_process_1__hO__xGraphics(KeyValueDrawCharArray__uget_myFontProcessor(this_), l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -87,7 +87,7 @@ Function KeyValueDrawCharArray__m_paint_2__pOI(ByVal this_ As LongInt, ByVal p_g
     End If
     Return 0
 End Function
-Function KeyValueDrawCharArray__m_update_2__pAI(ByVal this_ As LongInt, ByVal p_value As LongInt, ByVal p_len As LongInt) As LongInt
+Function KeyValueDrawCharArray__m_update_2__pAI__xcharA_int(ByVal this_ As LongInt, ByVal p_value As LongInt, ByVal p_len As LongInt) As LongInt
     Dim l_value As LongInt = p_value
     Dim l_len As LongInt = p_len
     KeyValueDrawCharArray__uset_value(this_, l_value)

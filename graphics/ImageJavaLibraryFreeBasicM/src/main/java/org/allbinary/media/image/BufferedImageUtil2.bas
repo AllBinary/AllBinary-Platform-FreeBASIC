@@ -50,7 +50,7 @@ Function BufferedImageUtil2__s_getInstance_0() As LongInt
     Return BufferedImageUtil2__sget_instance()
     Return 0
 End Function
-Function BufferedImageUtil2__m_createSpriteImage_1__pA(ByVal this_ As LongInt, ByVal p_bufferedImageArray As LongInt) As LongInt
+Function BufferedImageUtil2__m_createSpriteImage_1__pA__xBufferedImageA(ByVal this_ As LongInt, ByVal p_bufferedImageArray As LongInt) As LongInt
     Dim l_bufferedImageArray As LongInt = p_bufferedImageArray
     Dim l_columns As LongInt = jr_alen(l_bufferedImageArray)
     Dim l_max As LongInt = l_columns

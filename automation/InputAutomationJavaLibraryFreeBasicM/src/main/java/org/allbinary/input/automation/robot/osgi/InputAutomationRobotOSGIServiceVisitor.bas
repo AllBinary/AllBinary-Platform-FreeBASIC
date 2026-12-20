@@ -53,12 +53,12 @@ Function InputAutomationRobotOSGIServiceVisitor__new_0() As LongInt
     End If
     Return this_
 End Function
-Function InputAutomationRobotOSGIServiceVisitor__m_visit_1__pO(ByVal this_ As LongInt, ByVal p_anyType As LongInt) As LongInt
+Function InputAutomationRobotOSGIServiceVisitor__m_visit_1__pO__xAny(ByVal this_ As LongInt, ByVal p_anyType As LongInt) As LongInt
     Dim l_anyType As LongInt = p_anyType
-    Return jm_visit_1__hO(this_, l_anyType)
+    Return jm_visit_1__hO__xOSGIServiceInterface(this_, l_anyType)
     Return 0
 End Function
-Function InputAutomationRobotOSGIServiceVisitor__m_visit_1__pO(ByVal this_ As LongInt, ByVal p_osgiServiceInterface As LongInt) As LongInt
+Function InputAutomationRobotOSGIServiceVisitor__m_visit_1__pO__xOSGIServiceInterface(ByVal this_ As LongInt, ByVal p_osgiServiceInterface As LongInt) As LongInt
     Dim l_osgiServiceInterface As LongInt = p_osgiServiceInterface
     Do
         jm_putF_3__hSOS(InputAutomationRobotOSGIServiceVisitor__uget_logUtil(this_), jgetf_START(InputAutomationRobotOSGIServiceVisitor__uget_commonStrings(this_)), this_, jr_str(!"visit"))

@@ -104,7 +104,7 @@ Function Advertisement__m_getListPrice_0(ByVal this_ As LongInt) As LongInt
     Return Advertisement__uget_listPrice(this_)
     Return 0
 End Function
-Function Advertisement__m_setListPrice_1__pO(ByVal this_ As LongInt, ByVal p_listPrice As LongInt) As LongInt
+Function Advertisement__m_setListPrice_1__pO__xMoney(ByVal this_ As LongInt, ByVal p_listPrice As LongInt) As LongInt
     Dim l_listPrice As LongInt = p_listPrice
     Advertisement__uset_listPrice(this_, l_listPrice)
     Return 0
@@ -113,7 +113,7 @@ Function Advertisement__m_getOurPrice_0(ByVal this_ As LongInt) As LongInt
     Return Advertisement__uget_ourPrice(this_)
     Return 0
 End Function
-Function Advertisement__m_setOurPrice_1__pO(ByVal this_ As LongInt, ByVal p_ourPrice As LongInt) As LongInt
+Function Advertisement__m_setOurPrice_1__pO__xMoney(ByVal this_ As LongInt, ByVal p_ourPrice As LongInt) As LongInt
     Dim l_ourPrice As LongInt = p_ourPrice
     Advertisement__uset_ourPrice(this_, l_ourPrice)
     Return 0
@@ -131,7 +131,7 @@ Function Advertisement__m_getImage_0(ByVal this_ As LongInt) As LongInt
     Return Advertisement__uget_image(this_)
     Return 0
 End Function
-Function Advertisement__m_setImage_1__pO(ByVal this_ As LongInt, ByVal p_image As LongInt) As LongInt
+Function Advertisement__m_setImage_1__pO__xAdvertisementImageInterface(ByVal this_ As LongInt, ByVal p_image As LongInt) As LongInt
     Dim l_image As LongInt = p_image
     Advertisement__uset_image(this_, l_image)
     Return 0
@@ -140,7 +140,7 @@ Function Advertisement__m_getProduct_0(ByVal this_ As LongInt) As LongInt
     Return Advertisement__uget_product(this_)
     Return 0
 End Function
-Function Advertisement__m_setProduct_1__pO(ByVal this_ As LongInt, ByVal p_product As LongInt) As LongInt
+Function Advertisement__m_setProduct_1__pO__xAdvertisementProductInterface(ByVal this_ As LongInt, ByVal p_product As LongInt) As LongInt
     Dim l_product As LongInt = p_product
     Advertisement__uset_product(this_, l_product)
     Return 0
@@ -149,7 +149,7 @@ Function Advertisement__m_getThumbnail_0(ByVal this_ As LongInt) As LongInt
     Return Advertisement__uget_thumbnail(this_)
     Return 0
 End Function
-Function Advertisement__m_setThumbnail_1__pO(ByVal this_ As LongInt, ByVal p_thumbnail As LongInt) As LongInt
+Function Advertisement__m_setThumbnail_1__pO__xAdvertisementThumbnailInterface(ByVal this_ As LongInt, ByVal p_thumbnail As LongInt) As LongInt
     Dim l_thumbnail As LongInt = p_thumbnail
     Advertisement__uset_thumbnail(this_, l_thumbnail)
     Return 0

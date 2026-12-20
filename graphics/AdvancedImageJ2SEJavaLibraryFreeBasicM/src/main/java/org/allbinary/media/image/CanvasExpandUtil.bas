@@ -68,7 +68,7 @@ Function CanvasExpandUtil__s_getInstance_0() As LongInt
     Return CanvasExpandUtil__sget_instance()
     Return 0
 End Function
-Function CanvasExpandUtil__m_process_4__pOIIO(ByVal this_ As LongInt, ByVal p_imageProcessorInput As LongInt, ByVal p_increaseX As LongInt, ByVal p_increaseY As LongInt, ByVal p_visitor As LongInt) As LongInt
+Function CanvasExpandUtil__m_process_4__pOIIO__xImageProcessorInput_int_int_ImageProcessedVisitor(ByVal this_ As LongInt, ByVal p_imageProcessorInput As LongInt, ByVal p_increaseX As LongInt, ByVal p_increaseY As LongInt, ByVal p_visitor As LongInt) As LongInt
     Dim l_imageProcessorInput As LongInt = p_imageProcessorInput
     Dim l_increaseX As LongInt = p_increaseX
     Dim l_increaseY As LongInt = p_increaseY
@@ -102,7 +102,7 @@ Function CanvasExpandUtil__m_process_4__pOIIO(ByVal this_ As LongInt, ByVal p_im
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jr_aset(l_subBufferedImageArray, l_index, jm_createBufferedImage_4__hOIIZ(l_imageUtil, l_bufferedImage, ji((jm_getWidth_0(l_bufferedImage) + l_increaseX)), ji((jm_getHeight_0(l_bufferedImage) + l_increaseY)), 0))
+            jr_aset(l_subBufferedImageArray, l_index, jm_createBufferedImage_4__hOIIZ__xBufferedImage_int_int_boolean(l_imageUtil, l_bufferedImage, ji((jm_getWidth_0(l_bufferedImage) + l_increaseX)), ji((jm_getHeight_0(l_bufferedImage) + l_increaseY)), 0))
             If (jexc <> 0) Then
                 Exit Do
             End If

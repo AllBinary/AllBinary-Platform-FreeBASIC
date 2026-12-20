@@ -93,7 +93,7 @@ Function CollidableCompositeLayer__m_getCollidableInferface_0(ByVal this_ As Lon
     Return CollidableCompositeLayer__uget_collidableInferface(this_)
     Return 0
 End Function
-Function CollidableCompositeLayer__m_setCollidableInferface_1__pO(ByVal this_ As LongInt, ByVal p_collidableInferface As LongInt) As LongInt
+Function CollidableCompositeLayer__m_setCollidableInferface_1__pO__xCollidableBaseBehavior(ByVal this_ As LongInt, ByVal p_collidableInferface As LongInt) As LongInt
     Dim l_collidableInferface As LongInt = p_collidableInferface
     CollidableCompositeLayer__uset_collidableInferface(this_, l_collidableInferface)
     Return 0
@@ -102,13 +102,13 @@ Function CollidableCompositeLayer__m_implmentsCollidableInterface_0(ByVal this_ 
     Return 1
     Return 0
 End Function
-Function CollidableCompositeLayer__m_toStringAppend_1__pO(ByVal this_ As LongInt, ByVal p_stringBuffer As LongInt) As LongInt
+Function CollidableCompositeLayer__m_toStringAppend_1__pO__xStringMaker(ByVal this_ As LongInt, ByVal p_stringBuffer As LongInt) As LongInt
     Dim l_stringBuffer As LongInt = p_stringBuffer
     Dim l_commonSeps As LongInt = CommonSeps__s_getInstance_0()
     If (jexc <> 0) Then
         Return 0
     End If
-    AllBinaryGameLayer__m_toStringAppend_1__hO(this_, l_stringBuffer)
+    AllBinaryGameLayer__m_toStringAppend_1__hO__xStringMaker(this_, l_stringBuffer)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -127,7 +127,7 @@ Function CollidableCompositeLayer__m_toString_0(ByVal this_ As LongInt) As LongI
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_toStringAppend_1__hO(this_, l_stringBuffer)
+    jm_toStringAppend_1__hO__xStringMaker(this_, l_stringBuffer)
     If (jexc <> 0) Then
         Return 0
     End If

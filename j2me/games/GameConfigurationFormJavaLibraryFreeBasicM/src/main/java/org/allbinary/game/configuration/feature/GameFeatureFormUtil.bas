@@ -68,7 +68,7 @@ Function GameFeatureFormUtil__s_getInstance_0() As LongInt
     Return GameFeatureFormUtil__sget_instance()
     Return 0
 End Function
-Function GameFeatureFormUtil__m_getChoiceGroup_3__pOSI(ByVal this_ As LongInt, ByVal p_hashtable As LongInt, ByVal p_name As LongInt, ByVal p_option As LongInt) As LongInt
+Function GameFeatureFormUtil__m_getChoiceGroup_3__pOSI__xABHashtable_String_int(ByVal this_ As LongInt, ByVal p_hashtable As LongInt, ByVal p_name As LongInt, ByVal p_option As LongInt) As LongInt
     Dim l_hashtable As LongInt = p_hashtable
     Dim l_name As LongInt = p_name
     Dim l_option As LongInt = p_option
@@ -80,7 +80,7 @@ Function GameFeatureFormUtil__m_getChoiceGroup_3__pOSI(ByVal this_ As LongInt, B
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_list As LongInt = jm_get_1__hO(l_hashtable, l_name)
+    Dim l_list As LongInt = jm_get_1__hO__xAny(l_hashtable, l_name)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -96,12 +96,12 @@ Function GameFeatureFormUtil__m_getChoiceGroup_3__pOSI(ByVal this_ As LongInt, B
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N80676 As Boolean = True
+        Dim jfirst_N81198 As Boolean = True
         Do
-            If (Not jfirst_N80676) Then
+            If (Not jfirst_N81198) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N80676 = False
+            jfirst_N81198 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -121,7 +121,7 @@ Function GameFeatureFormUtil__m_getChoiceGroup_3__pOSI(ByVal this_ As LongInt, B
             If (jexc <> 0) Then
                 Exit Do
             End If
-            If jt(jm_isFeature_1__hO(l_features, l_gameFeature)) Then
+            If jt(jm_isFeature_1__hO__xFeature(l_features, l_gameFeature)) Then
                 jm_setSelectedIndex_2__hIZ(l_choiceGroup, l_index, 1)
                 If (jexc <> 0) Then
                     Exit Do
@@ -135,7 +135,7 @@ Function GameFeatureFormUtil__m_getChoiceGroup_3__pOSI(ByVal this_ As LongInt, B
     Return l_choiceGroup
     Return 0
 End Function
-Function GameFeatureFormUtil__m_addChoiceGroup_3__pOOI(ByVal this_ As LongInt, ByVal p_form As LongInt, ByVal p_hashtable As LongInt, ByVal p_option As LongInt) As LongInt
+Function GameFeatureFormUtil__m_addChoiceGroup_3__pOOI__xCommandForm_ABHashtable_int(ByVal this_ As LongInt, ByVal p_form As LongInt, ByVal p_hashtable As LongInt, ByVal p_option As LongInt) As LongInt
     Dim l_form As LongInt = p_form
     Dim l_hashtable As LongInt = p_hashtable
     Dim l_option As LongInt = p_option
@@ -149,19 +149,19 @@ Function GameFeatureFormUtil__m_addChoiceGroup_3__pOOI(ByVal this_ As LongInt, B
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_objectArray As LongInt = jm_getKeysAsArray_1__hO(HashtableUtil__s_getInstance_0(), l_hashtable)
+    Dim l_objectArray As LongInt = jm_getKeysAsArray_1__hO__xABHashtable(HashtableUtil__s_getInstance_0(), l_hashtable)
     If (jexc <> 0) Then
         Return 0
     End If
     Dim l_name As LongInt = 0
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N81493 As Boolean = True
+        Dim jfirst_N82015 As Boolean = True
         Do
-            If (Not jfirst_N81493) Then
+            If (Not jfirst_N82015) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N81493 = False
+            jfirst_N82015 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -177,7 +177,7 @@ Function GameFeatureFormUtil__m_addChoiceGroup_3__pOOI(ByVal this_ As LongInt, B
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_appendItem_2__hOO(GameFeatureFormUtil__uget_meUtil(this_), l_form, jm_getChoiceGroup_3__hOSI(this_, l_hashtable, l_name, l_option))
+            jm_appendItem_2__hOO(GameFeatureFormUtil__uget_meUtil(this_), l_form, jm_getChoiceGroup_3__hOSI__xABHashtable_String_int(this_, l_hashtable, l_name, l_option))
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -188,7 +188,7 @@ Function GameFeatureFormUtil__m_addChoiceGroup_3__pOOI(ByVal this_ As LongInt, B
     End If
     Return 0
 End Function
-Function GameFeatureFormUtil__m_setDefault_1__pO(ByVal this_ As LongInt, ByVal p_form As LongInt) As LongInt
+Function GameFeatureFormUtil__m_setDefault_1__pO__xCommandForm(ByVal this_ As LongInt, ByVal p_form As LongInt) As LongInt
     Dim l_form As LongInt = p_form
     Dim l_size As LongInt = jm_size_0(l_form)
     If (jexc <> 0) Then
@@ -196,12 +196,12 @@ Function GameFeatureFormUtil__m_setDefault_1__pO(ByVal this_ As LongInt, ByVal p
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N81983 As Boolean = True
+        Dim jfirst_N82505 As Boolean = True
         Do
-            If (Not jfirst_N81983) Then
+            If (Not jfirst_N82505) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N81983 = False
+            jfirst_N82505 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -210,12 +210,12 @@ Function GameFeatureFormUtil__m_setDefault_1__pO(ByVal this_ As LongInt, ByVal p
                 Exit Do
             End If
             If jt(jb(jisa(jclass(l_item), jcid_GameConfigurationGauge))) Then
-                jm_setDefault_1__hO(GameConfigurationUtil__s_getInstance_0(), l_item)
+                jm_setDefault_1__hO__xGameConfigurationGauge(GameConfigurationUtil__s_getInstance_0(), l_item)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
             ElseIf jt(jb(jisa(jclass(l_item), jcid_ChoiceGroup))) Then
-                jm_setDefault_1__hO(GameFeatureUtil__s_getInstance_0(), l_item)
+                jm_setDefault_1__hO__xChoiceGroup(GameFeatureUtil__s_getInstance_0(), l_item)
                 If (jexc <> 0) Then
                     Exit Do
                 End If

@@ -105,7 +105,7 @@ Function HorizontaRotationManeuverAI__m_transition_0(ByVal this_ As LongInt) As 
     End If
     Return 0
 End Function
-Function HorizontaRotationManeuverAI__m_processAI_1__pO(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt) As LongInt
+Function HorizontaRotationManeuverAI__m_processAI_1__pO__xAllBinaryLayerManager(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt) As LongInt
     Dim l_allBinaryLayerManager As LongInt = p_allBinaryLayerManager
     Dim l_rotationAnimationInterface As LongInt = (HorizontaRotationManeuverAI__uget_rotationAnimationInterface(this_))
     Dim l_angleIncrementInfo As LongInt = jm_getAngleIncrementInfo_0(jm_getAngleInfoP_0(l_rotationAnimationInterface))

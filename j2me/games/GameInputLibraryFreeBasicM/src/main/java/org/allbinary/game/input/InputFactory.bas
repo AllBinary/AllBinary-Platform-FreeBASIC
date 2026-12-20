@@ -116,7 +116,7 @@ Function InputFactory__new_0() As LongInt
     End If
     Return this_
 End Function
-Function InputFactory__m_add_2__pIO(ByVal this_ As LongInt, ByVal p_id As LongInt, ByVal p_input As LongInt) As LongInt
+Function InputFactory__m_add_2__pIO__xint_Input(ByVal this_ As LongInt, ByVal p_id As LongInt, ByVal p_input As LongInt) As LongInt
     Dim l_id As LongInt = p_id
     Dim l_input As LongInt = p_input
     jr_aset(InputFactory__uget_inputIntegerArray(this_), l_id, l_input)

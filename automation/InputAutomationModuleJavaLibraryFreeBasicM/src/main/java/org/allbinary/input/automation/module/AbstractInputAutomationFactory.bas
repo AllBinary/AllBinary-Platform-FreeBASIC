@@ -65,7 +65,7 @@ Function AbstractInputAutomationFactory__init_2(ByVal this_ As LongInt, ByVal p_
     If (jexc <> 0) Then
         Return 0
     End If
-    AbstractInputAutomationFactory__uset_helpSet(this_, jm_getHelpSet_1__hO(JavaHelpUtil__s_getInstance_0(), l_url))
+    AbstractInputAutomationFactory__uset_helpSet(this_, jm_getHelpSet_1__hO__xURL(JavaHelpUtil__s_getInstance_0(), l_url))
     If (jexc <> 0) Then
         Return 0
     End If

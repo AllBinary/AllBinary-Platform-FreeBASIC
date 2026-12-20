@@ -33,11 +33,11 @@ Function DownloadItemsTag__init_0(ByVal this_ As LongInt) As LongInt
         Return 0
     End If
     DownloadItemsTag__initFields(this_)
-    jm_setTagHelperFactory_1__hO(this_, DownloadItemsHelperFactory__new_0())
+    jm_setTagHelperFactory_1__hO__xDownloadItemsHelperFactory(this_, DownloadItemsHelperFactory__new_0())
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setTagRequestHelperFactory_1__hO(this_, DownloadItemsRequestHelperFactory__new_0())
+    jm_setTagRequestHelperFactory_1__hO__xDownloadItemsRequestHelperFactory(this_, DownloadItemsRequestHelperFactory__new_0())
     If (jexc <> 0) Then
         Return 0
     End If
@@ -65,7 +65,7 @@ Function DownloadItemsTag__m_doStartTag_0(ByVal this_ As LongInt) As LongInt
                     If (jexc <> 0) Then
                         Exit Do
                     End If
-                    jm_put_2__hSO(jm_getPropertiesHashMap_0(this_), AbTagData__sget_PARENT(), l_parentTag)
+                    jm_put_2__hSO__xString_Tag(jm_getPropertiesHashMap_0(this_), AbTagData__sget_PARENT(), l_parentTag)
                     If (jexc <> 0) Then
                         Exit Do
                     End If

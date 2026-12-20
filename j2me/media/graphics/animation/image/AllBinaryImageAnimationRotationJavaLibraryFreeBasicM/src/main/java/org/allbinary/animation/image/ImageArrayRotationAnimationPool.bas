@@ -61,9 +61,9 @@ Function ImageArrayRotationAnimationPool__s_getInstance_0() As LongInt
     Return ImageArrayRotationAnimationPool__sget_IMAGE_ROTATION_ANIMATION_POOL()
     Return 0
 End Function
-Function ImageArrayRotationAnimationPool__m_remove_1__pO(ByVal this_ As LongInt, ByVal p_key As LongInt) As LongInt
+Function ImageArrayRotationAnimationPool__m_remove_1__pO__xAny(ByVal this_ As LongInt, ByVal p_key As LongInt) As LongInt
     Dim l_key As LongInt = p_key
-    Dim l_cacheableInterface As LongInt = BasicArrayListResetablePool__m_remove_1__hO(this_, l_key)
+    Dim l_cacheableInterface As LongInt = BasicArrayListResetablePool__m_remove_1__hO__xAny(this_, l_key)
     If (jexc <> 0) Then
         Return 0
     End If

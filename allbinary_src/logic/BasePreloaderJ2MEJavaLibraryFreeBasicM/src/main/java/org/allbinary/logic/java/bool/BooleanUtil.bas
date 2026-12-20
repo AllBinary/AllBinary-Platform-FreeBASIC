@@ -110,7 +110,7 @@ Function BooleanUtil__m_isStringBoolean_1__pS(ByVal this_ As LongInt, ByVal p_bo
     Return 0
     Return 0
 End Function
-Function BooleanUtil__m_toStringFromBooleanArray_1__pA(ByVal this_ As LongInt, ByVal p_booleanArray As LongInt) As LongInt
+Function BooleanUtil__m_toStringFromBooleanArray_1__pA__xbooleanA(ByVal this_ As LongInt, ByVal p_booleanArray As LongInt) As LongInt
     Dim l_booleanArray As LongInt = p_booleanArray
     Dim l_stringMaker As LongInt = StringMaker__new_0()
     If (jexc <> 0) Then

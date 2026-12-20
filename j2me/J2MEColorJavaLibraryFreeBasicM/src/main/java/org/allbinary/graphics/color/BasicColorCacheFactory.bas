@@ -65,17 +65,17 @@ Function BasicColorCacheFactory__new_0() As LongInt
     End If
     Return this_
 End Function
-Function BasicColorCacheFactory__m_add_1__pO(ByVal this_ As LongInt, ByVal p_basicDefaultColor As LongInt) As LongInt
+Function BasicColorCacheFactory__m_add_1__pO__xBasicColor(ByVal this_ As LongInt, ByVal p_basicDefaultColor As LongInt) As LongInt
     Dim l_basicDefaultColor As LongInt = p_basicDefaultColor
-    jm_put_2__hOO(BasicColorCacheFactory__uget_hashtable(this_), Integer__new_1(jm_intValue_0(l_basicDefaultColor)), l_basicDefaultColor)
+    jm_put_2__hOO__xInteger_BasicColor(BasicColorCacheFactory__uget_hashtable(this_), Integer__new_1(jm_intValue_0(l_basicDefaultColor)), l_basicDefaultColor)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function BasicColorCacheFactory__m_getAndOrCreate_1__pO(ByVal this_ As LongInt, ByVal p_integer As LongInt) As LongInt
+Function BasicColorCacheFactory__m_getAndOrCreate_1__pO__xInteger(ByVal this_ As LongInt, ByVal p_integer As LongInt) As LongInt
     Dim l_integer As LongInt = p_integer
-    Dim l_basicColor As LongInt = jm_get_1__hO(BasicColorCacheFactory__uget_hashtable(this_), l_integer)
+    Dim l_basicColor As LongInt = jm_get_1__hO__xInteger(BasicColorCacheFactory__uget_hashtable(this_), l_integer)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -84,7 +84,7 @@ Function BasicColorCacheFactory__m_getAndOrCreate_1__pO(ByVal this_ As LongInt, 
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_put_2__hOO(BasicColorCacheFactory__uget_hashtable(this_), l_integer, l_basicColor)
+        jm_put_2__hOO__xInteger_BasicColor(BasicColorCacheFactory__uget_hashtable(this_), l_integer, l_basicColor)
         If (jexc <> 0) Then
             Return 0
         End If

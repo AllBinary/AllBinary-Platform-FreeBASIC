@@ -50,7 +50,7 @@ Function LoadGameForm__init_4(ByVal this_ As LongInt, ByVal p_commandListener As
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_initCommands_1__hO(this_, l_commandListener)
+    jm_initCommands_1__hO__xCommandListener(this_, l_commandListener)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -65,7 +65,7 @@ Function LoadGameForm__new_4(ByVal p_commandListener As LongInt, ByVal p_title A
     End If
     Return this_
 End Function
-Function LoadGameForm__m_initCommands_1__pO(ByVal this_ As LongInt, ByVal p_cmdListener As LongInt) As LongInt
+Function LoadGameForm__m_initCommands_1__pO__xCommandListener(ByVal this_ As LongInt, ByVal p_cmdListener As LongInt) As LongInt
     Dim l_cmdListener As LongInt = p_cmdListener
     Dim l_gameCommandsFactory As LongInt = GameCommandsFactory__s_getInstance_0()
     If (jexc <> 0) Then
@@ -87,7 +87,7 @@ Function LoadGameForm__m_initCommands_1__pO(ByVal this_ As LongInt, ByVal p_cmdL
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setCommandListener_1__hO(this_, l_cmdListener)
+    jm_setCommandListener_1__hO__xCommandListener(this_, l_cmdListener)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -103,7 +103,7 @@ Function LoadGameForm__m_update_0(ByVal this_ As LongInt) As LongInt
         Return 0
     End If
     If jt(jb((jm_size_0(l_list) > 0))) Then
-        jm_add_3__hOSI(this_, l_list, jr_str(!"Select A Saved Game"), Choice__sget_EXCLUSIVE())
+        jm_add_3__hOSI__xBasicArrayList_String_int(this_, l_list, jr_str(!"Select A Saved Game"), Choice__sget_EXCLUSIVE())
         If (jexc <> 0) Then
             Return 0
         End If
@@ -121,11 +121,11 @@ Function LoadGameForm__m_update_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function LoadGameForm__m_add_3__pOSI(ByVal this_ As LongInt, ByVal p_list As LongInt, ByVal p_name As LongInt, ByVal p_option As LongInt) As LongInt
+Function LoadGameForm__m_add_3__pOSI__xBasicArrayList_String_int(ByVal this_ As LongInt, ByVal p_list As LongInt, ByVal p_name As LongInt, ByVal p_option As LongInt) As LongInt
     Dim l_list As LongInt = p_list
     Dim l_name As LongInt = p_name
     Dim l_option As LongInt = p_option
-    Dim l_choiceGroup As LongInt = jm_getChoiceGroup_3__hOSI(this_, l_list, l_name, l_option)
+    Dim l_choiceGroup As LongInt = jm_getChoiceGroup_3__hOSI__xBasicArrayList_String_int(this_, l_list, l_name, l_option)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -141,7 +141,7 @@ Function LoadGameForm__m_add_3__pOSI(ByVal this_ As LongInt, ByVal p_list As Lon
     End If
     Return 0
 End Function
-Function LoadGameForm__m_getChoiceGroup_3__pOSI(ByVal this_ As LongInt, ByVal p_list As LongInt, ByVal p_name As LongInt, ByVal p_option As LongInt) As LongInt
+Function LoadGameForm__m_getChoiceGroup_3__pOSI__xBasicArrayList_String_int(ByVal this_ As LongInt, ByVal p_list As LongInt, ByVal p_name As LongInt, ByVal p_option As LongInt) As LongInt
     Dim l_list As LongInt = p_list
     Dim l_name As LongInt = p_name
     Dim l_option As LongInt = p_option
@@ -157,12 +157,12 @@ Function LoadGameForm__m_getChoiceGroup_3__pOSI(ByVal this_ As LongInt, ByVal p_
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N80747 As Boolean = True
+        Dim jfirst_N81226 As Boolean = True
         Do
-            If (Not jfirst_N80747) Then
+            If (Not jfirst_N81226) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N80747 = False
+            jfirst_N81226 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If

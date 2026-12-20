@@ -41,11 +41,11 @@ Function MotionRectangles__init_2(ByVal this_ As LongInt, ByVal p_name As LongIn
     End If
     MotionRectangles__initFields(this_)
     MotionRectangles__uset_name(this_, l_name)
-    jm_setImageComparisonResult_1__hO(this_, l_imageComparisonResult)
+    jm_setImageComparisonResult_1__hO__xImageComparisonResult(this_, l_imageComparisonResult)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setVector_1__hO(this_, BasicArrayListD__new_0())
+    jm_setVector_1__hO__xBasicArrayListD(this_, BasicArrayListD__new_0())
     If (jexc <> 0) Then
         Return 0
     End If
@@ -64,7 +64,7 @@ Function MotionRectangles__m_getVector_0(ByVal this_ As LongInt) As LongInt
     Return MotionRectangles__uget_rectangleVector(this_)
     Return 0
 End Function
-Function MotionRectangles__m_setVector_1__pO(ByVal this_ As LongInt, ByVal p_rectangleVector As LongInt) As LongInt
+Function MotionRectangles__m_setVector_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_rectangleVector As LongInt) As LongInt
     Dim l_rectangleVector As LongInt = p_rectangleVector
     MotionRectangles__uset_rectangleVector(this_, l_rectangleVector)
     Return 0
@@ -77,7 +77,7 @@ Function MotionRectangles__m_getImageComparisonResult_0(ByVal this_ As LongInt) 
     Return MotionRectangles__uget_imageComparisonResult(this_)
     Return 0
 End Function
-Function MotionRectangles__m_setImageComparisonResult_1__pO(ByVal this_ As LongInt, ByVal p_imageComparisonResult As LongInt) As LongInt
+Function MotionRectangles__m_setImageComparisonResult_1__pO__xImageComparisonResult(ByVal this_ As LongInt, ByVal p_imageComparisonResult As LongInt) As LongInt
     Dim l_imageComparisonResult As LongInt = p_imageComparisonResult
     MotionRectangles__uset_imageComparisonResult(this_, l_imageComparisonResult)
     Return 0

@@ -64,17 +64,17 @@ Function ThreadFactoryUtil__s_getInstance_0() As LongInt
     Return ThreadFactoryUtil__sget_instance()
     Return 0
 End Function
-Function ThreadFactoryUtil__m_getInstanceGameCanvasRunnable_1__pO(ByVal this_ As LongInt, ByVal p_runnable As LongInt) As LongInt
+Function ThreadFactoryUtil__m_getInstanceGameCanvasRunnable_1__pO__xGameCanvasRunnableInterface(ByVal this_ As LongInt, ByVal p_runnable As LongInt) As LongInt
     Dim l_runnable As LongInt = p_runnable
-    Return jm_getInstanceType_2__hOI(this_, l_runnable, jm_getType_0(l_runnable))
+    Return jm_getInstanceType_2__hOI__xGameCanvasRunnableInterface_int(this_, l_runnable, jm_getType_0(l_runnable))
     Return 0
 End Function
-Function ThreadFactoryUtil__m_getInstanceForRunnable_1__pO(ByVal this_ As LongInt, ByVal p_runnable As LongInt) As LongInt
+Function ThreadFactoryUtil__m_getInstanceForRunnable_1__pO__xABRunnable(ByVal this_ As LongInt, ByVal p_runnable As LongInt) As LongInt
     Dim l_runnable As LongInt = p_runnable
-    Return jm_getInstanceType_2__hOI(this_, l_runnable, jm_getType_0(l_runnable))
+    Return jm_getInstanceType_2__hOI__xABRunnable_int(this_, l_runnable, jm_getType_0(l_runnable))
     Return 0
 End Function
-Function ThreadFactoryUtil__m_getInstanceType_2__pOI(ByVal this_ As LongInt, ByVal p_runnable As LongInt, ByVal p_type As LongInt) As LongInt
+Function ThreadFactoryUtil__m_getInstanceType_2__pOI__xRunnable_int(ByVal this_ As LongInt, ByVal p_runnable As LongInt, ByVal p_type As LongInt) As LongInt
     Dim l_runnable As LongInt = p_runnable
     Dim l_type As LongInt = p_type
     Dim l_commonStrings As LongInt = CommonStrings__s_getInstance_0()
@@ -87,7 +87,7 @@ Function ThreadFactoryUtil__m_getInstanceType_2__pOI(ByVal this_ As LongInt, ByV
             If (jexc <> 0) Then
                 Return 0
             End If
-            PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(!"Using Pseudo Thread for DemoCanvas/AllBinaryGameCanvas under PlayN/HTML5: ")), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_runnable))), this_, jgetf_CONSTRUCTOR(l_commonStrings))
+            PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(!"Using Pseudo Thread for DemoCanvas/AllBinaryGameCanvas under PlayN/HTML5: ")), jm_toString_1__hO__xRunnable(StringUtil__s_getInstance_0(), l_runnable))), this_, jgetf_CONSTRUCTOR(l_commonStrings))
             If (jexc <> 0) Then
                 Return 0
             End If
@@ -95,12 +95,12 @@ Function ThreadFactoryUtil__m_getInstanceType_2__pOI(ByVal this_ As LongInt, ByV
             If (jexc <> 0) Then
                 Return 0
             End If
-            jm_runTask_1__hO(l_primaryThreadPool, l_demoGameSingleThreadStartRunnable)
+            jm_runTask_1__hO__xRunnableCanvasSingleThreadStartRunnable(l_primaryThreadPool, l_demoGameSingleThreadStartRunnable)
             If (jexc <> 0) Then
                 Return 0
             End If
         Else
-            PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(!"Using Pseudo Thread for Runnable under PlayN/HTML5: ")), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_runnable))), this_, jgetf_CONSTRUCTOR(l_commonStrings))
+            PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(!"Using Pseudo Thread for Runnable under PlayN/HTML5: ")), jm_toString_1__hO__xRunnable(StringUtil__s_getInstance_0(), l_runnable))), this_, jgetf_CONSTRUCTOR(l_commonStrings))
             If (jexc <> 0) Then
                 Return 0
             End If
@@ -108,7 +108,7 @@ Function ThreadFactoryUtil__m_getInstanceType_2__pOI(ByVal this_ As LongInt, ByV
             If (jexc <> 0) Then
                 Return 0
             End If
-            jm_runTask_1__hO(l_primaryThreadPool, l_runnable)
+            jm_runTask_1__hO__xRunnable(l_primaryThreadPool, l_runnable)
             If (jexc <> 0) Then
                 Return 0
             End If
@@ -125,7 +125,7 @@ Function ThreadFactoryUtil__m_getInstanceType_2__pOI(ByVal this_ As LongInt, ByV
     Return l_thread
     Return 0
 End Function
-Function ThreadFactoryUtil__m_start_1__pO(ByVal this_ As LongInt, ByVal p_thread As LongInt) As LongInt
+Function ThreadFactoryUtil__m_start_1__pO__xThread(ByVal this_ As LongInt, ByVal p_thread As LongInt) As LongInt
     Dim l_thread As LongInt = p_thread
     jm_start_0(l_thread)
     If (jexc <> 0) Then

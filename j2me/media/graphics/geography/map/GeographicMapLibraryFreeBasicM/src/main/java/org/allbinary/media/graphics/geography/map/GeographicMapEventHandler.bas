@@ -65,10 +65,10 @@ Function GeographicMapEventHandler__new_0() As LongInt
     End If
     Return this_
 End Function
-Function GeographicMapEventHandler__m_addListener_1__pO(ByVal this_ As LongInt, ByVal p_gameLayer As LongInt) As LongInt
+Function GeographicMapEventHandler__m_addListener_1__pO__xAllBinaryGameLayer(ByVal this_ As LongInt, ByVal p_gameLayer As LongInt) As LongInt
     Dim l_gameLayer As LongInt = p_gameLayer
-    If jt(jnot(jm_contains_1__hO(GeographicMapEventHandler__uget_list(this_), l_gameLayer))) Then
-        jm_add_1__hO(GeographicMapEventHandler__uget_list(this_), l_gameLayer)
+    If jt(jnot(jm_contains_1__hO__xAllBinaryGameLayer(GeographicMapEventHandler__uget_list(this_), l_gameLayer))) Then
+        jm_add_1__hO__xAllBinaryGameLayer(GeographicMapEventHandler__uget_list(this_), l_gameLayer)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -86,13 +86,13 @@ Function GeographicMapEventHandler__m_removeAllListeners_0(ByVal this_ As LongIn
     End If
     Return 0
 End Function
-Function GeographicMapEventHandler__m_removeListener_1__pO(ByVal this_ As LongInt, ByVal p_eventListenerInterface As LongInt) As LongInt
+Function GeographicMapEventHandler__m_removeListener_1__pO__xEventListenerInterface(ByVal this_ As LongInt, ByVal p_eventListenerInterface As LongInt) As LongInt
     Dim l_eventListenerInterface As LongInt = p_eventListenerInterface
-    jm_remove_1__hO(GeographicMapEventHandler__uget_list(this_), l_eventListenerInterface)
+    jm_remove_1__hO__xEventListenerInterface(GeographicMapEventHandler__uget_list(this_), l_eventListenerInterface)
     If (jexc <> 0) Then
         Return 0
     End If
-    BasicEventHandler__m_removeListener_1__hO(this_, l_eventListenerInterface)
+    BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this_, l_eventListenerInterface)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -101,9 +101,9 @@ End Function
 Function GeographicMapEventHandler__m_fireEvent_0(ByVal this_ As LongInt) As LongInt
     Scope
         Dim l_index As LongInt = jm_size_0(GeographicMapEventHandler__uget_list(this_))
-        Dim jfirst_N69961 As Boolean = True
+        Dim jfirst_N69976 As Boolean = True
         Do
-            jfirst_N69961 = False
+            jfirst_N69976 = False
             If (Not jt(jb((jr_predec(l_index) >= 0)))) Then
                 Exit Do
             End If

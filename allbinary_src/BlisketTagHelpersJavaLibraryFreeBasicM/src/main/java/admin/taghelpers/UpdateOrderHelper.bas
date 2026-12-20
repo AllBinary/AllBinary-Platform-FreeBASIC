@@ -365,7 +365,7 @@ Function UpdateOrderHelper__m_update_0(ByVal this_ As LongInt) As LongInt
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_update_2__hOO(OrderHistoryEntityFactory__s_getInstance_0(), l_whereHashMap, l_orderHashMap)
+        jm_update_2__hOO__xHashMap_HashMap(OrderHistoryEntityFactory__s_getInstance_0(), l_whereHashMap, l_orderHashMap)
         If (jexc <> 0) Then
             Exit Do
         End If

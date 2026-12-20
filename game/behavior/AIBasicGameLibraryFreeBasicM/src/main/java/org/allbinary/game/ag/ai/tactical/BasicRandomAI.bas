@@ -63,7 +63,7 @@ Function BasicRandomAI__new_4(ByVal p_ownerLayerInterface As LongInt, ByVal p_ga
     End If
     Return this_
 End Function
-Function BasicRandomAI__m_processAI_1__pO(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt) As LongInt
+Function BasicRandomAI__m_processAI_1__pO__xAllBinaryLayerManager(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt) As LongInt
     Dim l_allBinaryLayerManager As LongInt = p_allBinaryLayerManager
     If jt(jm_isTime_1__hL(jm_getTimeDelayHelper_0(BasicRandomAI__uget_inputProbability(this_)), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0()))) Then
         BasicRandomAI__uset_i_random(this_, jm_getAbsoluteNextInt_1__hI(BasicRandomAI__uget_myRandomFactory(this_), jm_getMax_0(BasicRandomAI__uget_inputProbability(this_))))
@@ -91,12 +91,12 @@ Function BasicRandomAI__m_processAI_1__pO(ByVal this_ As LongInt, ByVal p_allBin
             Dim l_likelyhoodIntegerKeyArray As LongInt = 0
             Scope
                 Dim l_index As LongInt = 0
-                Dim jfirst_N78216 As Boolean = True
+                Dim jfirst_N78309 As Boolean = True
                 Do
-                    If (Not jfirst_N78216) Then
+                    If (Not jfirst_N78309) Then
                         l_index = ji((l_index + 1))
                     End If
-                    jfirst_N78216 = False
+                    jfirst_N78309 = False
                     If (Not jt(jb((l_index < l_size)))) Then
                         Exit Do
                     End If

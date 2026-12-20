@@ -59,7 +59,7 @@ Function ItemIndexPaintable__s_getInstance_0() As LongInt
     Return ItemIndexPaintable__sget_instance()
     Return 0
 End Function
-Function ItemIndexPaintable__m_paint_5__pOIOII(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_index As LongInt, ByVal p_item As LongInt, ByVal p_dx As LongInt, ByVal p_dy As LongInt) As LongInt
+Function ItemIndexPaintable__m_paint_5__pOIOII__xGraphics_int_ABCustomItem_int_int(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_index As LongInt, ByVal p_item As LongInt, ByVal p_dx As LongInt, ByVal p_dy As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_index As LongInt = p_index
     Dim l_item As LongInt = p_item

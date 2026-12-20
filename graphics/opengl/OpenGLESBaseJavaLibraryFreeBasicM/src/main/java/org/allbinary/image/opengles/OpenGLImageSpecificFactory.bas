@@ -68,7 +68,7 @@ Function OpenGLImageSpecificFactory__s_getInstance_0() As LongInt
     Return OpenGLImageSpecificFactory__sget_instance()
     Return 0
 End Function
-Function OpenGLImageSpecificFactory__m_setImageFactory_1__pO(ByVal this_ As LongInt, ByVal p_imageFactory As LongInt) As LongInt
+Function OpenGLImageSpecificFactory__m_setImageFactory_1__pO__xOpenGLImageFactory(ByVal this_ As LongInt, ByVal p_imageFactory As LongInt) As LongInt
     Dim l_imageFactory As LongInt = p_imageFactory
     OpenGLImageSpecificFactory__uset_imageFactory(this_, l_imageFactory)
     PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(!"Selected Image Factory: ")), jm_toString_1__hO(StringUtil__s_getInstance_0(), OpenGLImageSpecificFactory__uget_imageFactory(this_)))), this_, jr_str(!"setImageFactory"))

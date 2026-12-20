@@ -45,12 +45,12 @@ Function AnimationDamageFloaters__init_4(ByVal this_ As LongInt, ByVal p_layerIn
     AnimationDamageFloaters__uset_animationInterfaceArray(this_, l_animationInterfaceArray)
     Scope
         Dim l_index As LongInt = ji((jr_alen(AnimationDamageFloaters__uget_animationInterfaceArray(this_)) - 1))
-        Dim jfirst_N71420 As Boolean = True
+        Dim jfirst_N71435 As Boolean = True
         Do
-            If (Not jfirst_N71420) Then
+            If (Not jfirst_N71435) Then
                 l_index = ji((l_index - 1))
             End If
-            jfirst_N71420 = False
+            jfirst_N71435 = False
             If (Not jt(jb((l_index >= 0)))) Then
                 Exit Do
             End If
@@ -97,7 +97,7 @@ Function AnimationDamageFloaters__m_add_1__pI(ByVal this_ As LongInt, ByVal p_da
     End If
     Return 0
 End Function
-Function AnimationDamageFloaters__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function AnimationDamageFloaters__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Do
         Dim l_viewPosition As LongInt = jm_getViewPosition_0(AnimationDamageFloaters__uget_layerInterface(this_))
@@ -114,12 +114,12 @@ Function AnimationDamageFloaters__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_
         End If
         Scope
             Dim l_index As LongInt = 0
-            Dim jfirst_N72148 As Boolean = True
+            Dim jfirst_N72163 As Boolean = True
             Do
-                If (Not jfirst_N72148) Then
+                If (Not jfirst_N72163) Then
                     l_index = ji((l_index + 1))
                 End If
-                jfirst_N72148 = False
+                jfirst_N72163 = False
                 If (Not jt(jb((l_index < jr_alen(AnimationDamageFloaters__uget_animationInterfaceArray(this_)))))) Then
                     Exit Do
                 End If
@@ -132,7 +132,7 @@ Function AnimationDamageFloaters__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_
                     If (jexc <> 0) Then
                         Exit Do
                     End If
-                    jm_paintXY_3__hOII(l_animationInterface, l_graphics, ji((l_x + AnimationDamageFloaters__uget_dx(this_))), ji((ji((l_y - l_delta)) + AnimationDamageFloaters__uget_dy(this_))))
+                    jm_paintXY_3__hOII__xGraphics_int_int(l_animationInterface, l_graphics, ji((l_x + AnimationDamageFloaters__uget_dx(this_))), ji((ji((l_y - l_delta)) + AnimationDamageFloaters__uget_dy(this_))))
                     If (jexc <> 0) Then
                         Exit Do
                     End If

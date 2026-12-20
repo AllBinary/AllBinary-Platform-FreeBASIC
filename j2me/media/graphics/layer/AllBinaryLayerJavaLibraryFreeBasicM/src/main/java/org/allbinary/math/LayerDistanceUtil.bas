@@ -64,7 +64,7 @@ Function LayerDistanceUtil__s_getInstance_0() As LongInt
     Return LayerDistanceUtil__sget_instance()
     Return 0
 End Function
-Function LayerDistanceUtil__m_getDistance_2__pOO(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt, ByVal p_layerInterface2 As LongInt) As LongInt
+Function LayerDistanceUtil__m_getDistance_2__pOO__xAllBinaryLayer_AllBinaryLayer(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt, ByVal p_layerInterface2 As LongInt) As LongInt
     Dim l_layerInterface As LongInt = p_layerInterface
     Dim l_layerInterface2 As LongInt = p_layerInterface2
     Dim l_dx As LongInt = ji(((ji((jm_getXP_0(l_layerInterface) + jm_getHalfWidth_0(l_layerInterface)))) - (ji((jm_getXP_0(l_layerInterface2) + jm_getHalfWidth_0(l_layerInterface2))))))
@@ -78,7 +78,7 @@ Function LayerDistanceUtil__m_getDistance_2__pOO(ByVal this_ As LongInt, ByVal p
     Return jm_sqrt_1__hI(LayerDistanceUtil__uget_mathUtil(this_), ji(((ji((l_dx * l_dx))) + (ji((l_dy * l_dy))))))
     Return 0
 End Function
-Function LayerDistanceUtil__m_getDistance3D_2__pOO(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt, ByVal p_layerInterface2 As LongInt) As LongInt
+Function LayerDistanceUtil__m_getDistance3D_2__pOO__xAllBinaryLayer_AllBinaryLayer(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt, ByVal p_layerInterface2 As LongInt) As LongInt
     Dim l_layerInterface As LongInt = p_layerInterface
     Dim l_layerInterface2 As LongInt = p_layerInterface2
     Dim l_dx As LongInt = ji(((ji((jm_getXP_0(l_layerInterface) + jm_getHalfWidth_0(l_layerInterface)))) - (ji((jm_getXP_0(l_layerInterface2) + jm_getHalfWidth_0(l_layerInterface2))))))
@@ -96,7 +96,7 @@ Function LayerDistanceUtil__m_getDistance3D_2__pOO(ByVal this_ As LongInt, ByVal
     Return jm_sqrt_1__hI(LayerDistanceUtil__uget_mathUtil(this_), ji((ji(((ji((l_dx * l_dx))) + (ji((l_dy * l_dy))))) + (ji((l_dz * l_dz))))))
     Return 0
 End Function
-Function LayerDistanceUtil__m_getDistanceAt_2__pOO(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt, ByVal p_point As LongInt) As LongInt
+Function LayerDistanceUtil__m_getDistanceAt_2__pOO__xAllBinaryLayer_GPoint(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt, ByVal p_point As LongInt) As LongInt
     Dim l_layerInterface As LongInt = p_layerInterface
     Dim l_point As LongInt = p_point
     Dim l_dx As LongInt = ji((jm_getXP_0(l_layerInterface) - jm_getX_0(l_point)))

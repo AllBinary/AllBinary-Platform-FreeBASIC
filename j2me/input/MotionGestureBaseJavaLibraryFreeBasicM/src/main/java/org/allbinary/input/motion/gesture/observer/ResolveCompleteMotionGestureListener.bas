@@ -46,7 +46,7 @@ Function ResolveCompleteMotionGestureListener__init_0(ByVal this_ As LongInt) As
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addListener_1__hO(CompleteMotionGestureInputEventHandler__s_getInstance_0(), GameKeyFromMotionGestureEventListener__new_0())
+    jm_addListener_1__hO__xGameKeyFromMotionGestureEventListener(CompleteMotionGestureInputEventHandler__s_getInstance_0(), GameKeyFromMotionGestureEventListener__new_0())
     If (jexc <> 0) Then
         Return 0
     End If
@@ -61,7 +61,7 @@ Function ResolveCompleteMotionGestureListener__new_0() As LongInt
     End If
     Return this_
 End Function
-Function ResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1__pO(ByVal this_ As LongInt, ByVal p_list As LongInt) As LongInt
+Function ResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_list As LongInt) As LongInt
     Dim l_list As LongInt = p_list
     Dim l_configuration As LongInt = MotionGestureConfigurationFactory__s_getInstance_0()
     If (jexc <> 0) Then
@@ -90,12 +90,12 @@ Function ResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1__pO(
             If (jexc <> 0) Then
                 Exit Do
             End If
-            If jt(jb((jm_isMotionGestureArrayEquals_1__hO(l_association, l_list) = 1))) Then
+            If jt(jb((jm_isMotionGestureArrayEquals_1__hO__xBasicArrayList(l_association, l_list) = 1))) Then
                 Dim l_completeMotionGestureInputEvent As LongInt = jm_getCommandAction_0(l_association)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                jm_fireEvent_1__hO(CompleteMotionGestureInputEventHandler__s_getInstance_0(), l_completeMotionGestureInputEvent)
+                jm_fireEvent_1__hO__xGameKeyCompleteMotionGestureInputEvent(CompleteMotionGestureInputEventHandler__s_getInstance_0(), l_completeMotionGestureInputEvent)
                 If (jexc <> 0) Then
                     Exit Do
                 End If

@@ -64,7 +64,7 @@ Function CategoryModifierTree__new_1(ByVal p_categoryFactoryInterface As LongInt
     End If
     Return this_
 End Function
-Function CategoryModifierTree__m_insert_2__pOO(ByVal this_ As LongInt, ByVal p_parentCategoryInterface As LongInt, ByVal p_newChildCategoryInterface As LongInt) As LongInt
+Function CategoryModifierTree__m_insert_2__pOO__xCategoryInterface_CategoryInterface(ByVal this_ As LongInt, ByVal p_parentCategoryInterface As LongInt, ByVal p_newChildCategoryInterface As LongInt) As LongInt
     Dim l_parentCategoryInterface As LongInt = p_parentCategoryInterface
     Dim l_newChildCategoryInterface As LongInt = p_newChildCategoryInterface
     Do
@@ -75,7 +75,7 @@ Function CategoryModifierTree__m_insert_2__pOO(ByVal this_ As LongInt, ByVal p_p
             End If
         End If
         If jt(jm_booleanValue_0(jm_isValid_0(l_parentCategoryInterface))) Then
-            jm_addChild_1__hO(l_parentCategoryInterface, l_newChildCategoryInterface)
+            jm_addChild_1__hO__xCategoryInterface(l_parentCategoryInterface, l_newChildCategoryInterface)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -83,7 +83,7 @@ Function CategoryModifierTree__m_insert_2__pOO(ByVal this_ As LongInt, ByVal p_p
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_create_1__hO(CategoryModifierTree__uget_directory(this_), l_directoryToBeCreatedAbPath)
+            jm_create_1__hO__xAbPath(CategoryModifierTree__uget_directory(this_), l_directoryToBeCreatedAbPath)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -93,11 +93,11 @@ Function CategoryModifierTree__m_insert_2__pOO(ByVal this_ As LongInt, ByVal p_p
                     Exit Do
                 End If
             End If
-            jm_save_1__hO(this_, l_parentCategoryInterface)
+            jm_save_1__hO__xCategoryInterface(this_, l_parentCategoryInterface)
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_save_1__hO(this_, l_newChildCategoryInterface)
+            jm_save_1__hO__xCategoryInterface(this_, l_newChildCategoryInterface)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -124,12 +124,12 @@ Function CategoryModifierTree__m_insert_2__pOO(ByVal this_ As LongInt, ByVal p_p
     End If
     Return 0
 End Function
-Function CategoryModifierTree__m_delete_2__pOO(ByVal this_ As LongInt, ByVal p_parentCategoryInterface As LongInt, ByVal p_existingChildCategoryInterface As LongInt) As LongInt
+Function CategoryModifierTree__m_delete_2__pOO__xCategoryInterface_CategoryInterface(ByVal this_ As LongInt, ByVal p_parentCategoryInterface As LongInt, ByVal p_existingChildCategoryInterface As LongInt) As LongInt
     Dim l_parentCategoryInterface As LongInt = p_parentCategoryInterface
     Dim l_existingChildCategoryInterface As LongInt = p_existingChildCategoryInterface
     Do
         If jt(jm_booleanValue_0(jm_isValid_0(l_parentCategoryInterface))) Then
-            jm_addChild_1__hO(l_parentCategoryInterface, l_existingChildCategoryInterface)
+            jm_addChild_1__hO__xCategoryInterface(l_parentCategoryInterface, l_existingChildCategoryInterface)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -137,19 +137,19 @@ Function CategoryModifierTree__m_delete_2__pOO(ByVal this_ As LongInt, ByVal p_p
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_delete_1__hO(this_, l_existingChildCategoryInterface)
+            jm_delete_1__hO__xCategoryInterface(this_, l_existingChildCategoryInterface)
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_removeChild_1__hO(l_parentCategoryInterface, l_existingChildCategoryInterface)
+            jm_removeChild_1__hO__xCategoryInterface(l_parentCategoryInterface, l_existingChildCategoryInterface)
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_save_1__hO(this_, l_parentCategoryInterface)
+            jm_save_1__hO__xCategoryInterface(this_, l_parentCategoryInterface)
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_remove_1__hO(CategoryModifierTree__uget_directory(this_), l_directoryToBeDeletedAbPath)
+            jm_remove_1__hO__xAbPath(CategoryModifierTree__uget_directory(this_), l_directoryToBeDeletedAbPath)
             If (jexc <> 0) Then
                 Exit Do
             End If

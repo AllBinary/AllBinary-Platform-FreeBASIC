@@ -122,32 +122,32 @@ Function MyCanvas__m_getCommandStack_0(ByVal this_ As LongInt) As LongInt
     Return MyCanvas__uget_commandStack(this_)
     Return 0
 End Function
-Function MyCanvas__m_isCommand_1__pO(ByVal this_ As LongInt, ByVal p_command As LongInt) As LongInt
+Function MyCanvas__m_isCommand_1__pO__xCommand(ByVal this_ As LongInt, ByVal p_command As LongInt) As LongInt
     Dim l_command As LongInt = p_command
-    Return jm_contains_1__hO(MyCanvas__uget_commandStack(this_), l_command)
+    Return jm_contains_1__hO__xCommand(MyCanvas__uget_commandStack(this_), l_command)
     Return 0
 End Function
-Function MyCanvas__m_addCommand_1__pO(ByVal this_ As LongInt, ByVal p_command As LongInt) As LongInt
+Function MyCanvas__m_addCommand_1__pO__xCommand(ByVal this_ As LongInt, ByVal p_command As LongInt) As LongInt
     Dim l_command As LongInt = p_command
-    If jt(jnot(jm_contains_1__hO(MyCanvas__uget_commandStack(this_), l_command))) Then
-        jm_push_1__hO(MyCanvas__uget_commandStack(this_), l_command)
+    If jt(jnot(jm_contains_1__hO__xCommand(MyCanvas__uget_commandStack(this_), l_command))) Then
+        jm_push_1__hO__xCommand(MyCanvas__uget_commandStack(this_), l_command)
         If (jexc <> 0) Then
             Return 0
         End If
-        Canvas__m_addCommand_1__hO(this_, l_command)
+        Canvas__m_addCommand_1__hO__xCommand(this_, l_command)
         If (jexc <> 0) Then
             Return 0
         End If
     End If
     Return 0
 End Function
-Function MyCanvas__m_removeCommand_1__pO(ByVal this_ As LongInt, ByVal p_command As LongInt) As LongInt
+Function MyCanvas__m_removeCommand_1__pO__xCommand(ByVal this_ As LongInt, ByVal p_command As LongInt) As LongInt
     Dim l_command As LongInt = p_command
-    jm_removeElement_1__hO(MyCanvas__uget_commandStack(this_), l_command)
+    jm_removeElement_1__hO__xCommand(MyCanvas__uget_commandStack(this_), l_command)
     If (jexc <> 0) Then
         Return 0
     End If
-    Canvas__m_removeCommand_1__hO(this_, l_command)
+    Canvas__m_removeCommand_1__hO__xCommand(this_, l_command)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -160,16 +160,16 @@ Function MyCanvas__m_removeAllCommands_0(ByVal this_ As LongInt) As LongInt
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N80596 As Boolean = True
+        Dim jfirst_N80708 As Boolean = True
         Do
-            If (Not jfirst_N80596) Then
+            If (Not jfirst_N80708) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N80596 = False
+            jfirst_N80708 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
-            Canvas__m_removeCommand_1__hO(this_, jm_pop_0(MyCanvas__uget_commandStack(this_)))
+            Canvas__m_removeCommand_1__hO__xCommand(this_, jm_pop_0(MyCanvas__uget_commandStack(this_)))
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -180,9 +180,9 @@ Function MyCanvas__m_removeAllCommands_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function MyCanvas__m_setCommandListener_1__pO(ByVal this_ As LongInt, ByVal p_l As LongInt) As LongInt
+Function MyCanvas__m_setCommandListener_1__pO__xCommandListener(ByVal this_ As LongInt, ByVal p_l As LongInt) As LongInt
     Dim l_l As LongInt = p_l
-    Canvas__m_setCommandListener_1__hO(this_, l_l)
+    Canvas__m_setCommandListener_1__hO__xCommandListener(this_, l_l)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -249,15 +249,15 @@ Function MyCanvas__m_process_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function MyCanvas__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function MyCanvas__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Return 0
 End Function
-Function MyCanvas__m_draw_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function MyCanvas__m_draw_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Return 0
 End Function
-Function MyCanvas__m_hasChild_1__pO(ByVal this_ As LongInt, ByVal p_displayable As LongInt) As LongInt
+Function MyCanvas__m_hasChild_1__pO__xMyCanvas(ByVal this_ As LongInt, ByVal p_displayable As LongInt) As LongInt
     Dim l_displayable As LongInt = p_displayable
     Return jm_contains_1__hS(MyCanvas__uget_childNameList(this_), jgetf_name(l_displayable))
     Return 0
@@ -316,7 +316,7 @@ Function MyCanvas__m_pointerReleased_2__pII(ByVal this_ As LongInt, ByVal p_x As
     End If
     Return 0
 End Function
-Function MyCanvas__m_nextSong_3__pOII(ByVal this_ As LongInt, ByVal p_nextSongSound As LongInt, ByVal p_leftVolume As LongInt, ByVal p_rightVolume As LongInt) As LongInt
+Function MyCanvas__m_nextSong_3__pOII__xSound_int_int(ByVal this_ As LongInt, ByVal p_nextSongSound As LongInt, ByVal p_leftVolume As LongInt, ByVal p_rightVolume As LongInt) As LongInt
     Dim l_nextSongSound As LongInt = p_nextSongSound
     Dim l_leftVolume As LongInt = p_leftVolume
     Dim l_rightVolume As LongInt = p_rightVolume

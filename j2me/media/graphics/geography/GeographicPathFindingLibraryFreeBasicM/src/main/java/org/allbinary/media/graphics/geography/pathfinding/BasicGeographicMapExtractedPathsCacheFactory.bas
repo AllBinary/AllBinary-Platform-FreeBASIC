@@ -62,7 +62,7 @@ Function BasicGeographicMapExtractedPathsCacheFactory__m_init_2__pII(ByVal this_
                 If (Not jt(jb((l_index >= BasicGeographicMapExtractedPathsCacheFactory__uget_maxConcurrentPaths(this_))))) Then
                     Exit Do
                 End If
-                jm_add_1__hO(BasicGeographicMapExtractedPathsCacheFactory__uget_list(this_), BasicArrayListS__new_1(l_maxPaths))
+                jm_add_1__hO__xBasicArrayListS(BasicGeographicMapExtractedPathsCacheFactory__uget_list(this_), BasicArrayListS__new_1(l_maxPaths))
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -84,7 +84,7 @@ Function BasicGeographicMapExtractedPathsCacheFactory__m_getPaths_0(ByVal this_ 
     End If
     Return 0
 End Function
-Function BasicGeographicMapExtractedPathsCacheFactory__m_release_1__pO(ByVal this_ As LongInt, ByVal p_list As LongInt) As LongInt
+Function BasicGeographicMapExtractedPathsCacheFactory__m_release_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_list As LongInt) As LongInt
     Dim l_list As LongInt = p_list
     Scope
         Dim l_index As LongInt = ji((jm_size_0(l_list) - 1))
@@ -97,7 +97,7 @@ Function BasicGeographicMapExtractedPathsCacheFactory__m_release_1__pO(ByVal thi
             If (Not jt(jb((l_index >= 0)))) Then
                 Exit Do
             End If
-            jm_release_1__hO(BasicGeographicMapExtractedPathCacheFactory__s_getInstance_0(), jm_get_1__hI(l_list, l_index))
+            jm_release_1__hO__xBasicArrayList(BasicGeographicMapExtractedPathCacheFactory__s_getInstance_0(), jm_get_1__hI(l_list, l_index))
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -110,7 +110,7 @@ Function BasicGeographicMapExtractedPathsCacheFactory__m_release_1__pO(ByVal thi
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_add_1__hO(BasicGeographicMapExtractedPathsCacheFactory__uget_list(this_), l_list)
+    jm_add_1__hO__xBasicArrayList(BasicGeographicMapExtractedPathsCacheFactory__uget_list(this_), l_list)
     If (jexc <> 0) Then
         Return 0
     End If

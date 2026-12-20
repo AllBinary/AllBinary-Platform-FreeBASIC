@@ -35,7 +35,7 @@ Function Item__init_1(ByVal this_ As LongInt, ByVal p_itemHashMap As LongInt) As
         Return 0
     End If
     Item__initFields(this_)
-    jm_setData_1__hO(this_, l_itemHashMap)
+    jm_setData_1__hO__xHashMap(this_, l_itemHashMap)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -79,7 +79,7 @@ Function Item__new_0() As LongInt
     End If
     Return this_
 End Function
-Function Item__m_setData_1__pO(ByVal this_ As LongInt, ByVal p_itemHashMap As LongInt) As LongInt
+Function Item__m_setData_1__pO__xHashMap(ByVal this_ As LongInt, ByVal p_itemHashMap As LongInt) As LongInt
     Dim l_itemHashMap As LongInt = p_itemHashMap
     Item__uset_group(this_, jm_get_1__hS(l_itemHashMap, ShippingMethodData__sget_GROUP()))
     If (jexc <> 0) Then
@@ -151,7 +151,7 @@ Function Item__m_setShippingCost_1__pS(ByVal this_ As LongInt, ByVal p_value As 
     Item__uset_shippingCost(this_, l_value)
     Return 0
 End Function
-Function Item__m_setShippingAddress_1__pO(ByVal this_ As LongInt, ByVal p_value As LongInt) As LongInt
+Function Item__m_setShippingAddress_1__pO__xStreetAddress(ByVal this_ As LongInt, ByVal p_value As LongInt) As LongInt
     Dim l_value As LongInt = p_value
     Item__uset_shippingAddress(this_, l_value)
     Return 0

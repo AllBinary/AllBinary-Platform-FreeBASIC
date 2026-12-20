@@ -68,7 +68,7 @@ Function CellPositionsUtil__s_getInstance_0() As LongInt
     Return CellPositionsUtil__sget_instance()
     Return 0
 End Function
-Function CellPositionsUtil__m_getAll_5__pOOIIO(ByVal this_ As LongInt, ByVal p_geographicMapInterface As LongInt, ByVal p_topRightGeographicMapCellPosition As LongInt, ByVal p_columns As LongInt, ByVal p_rows As LongInt, ByVal p_reusableList As LongInt) As LongInt
+Function CellPositionsUtil__m_getAll_5__pOOIIO__xBasicGeographicMap_GeographicMapCellPosition_int_int_BasicArrayList(ByVal this_ As LongInt, ByVal p_geographicMapInterface As LongInt, ByVal p_topRightGeographicMapCellPosition As LongInt, ByVal p_columns As LongInt, ByVal p_rows As LongInt, ByVal p_reusableList As LongInt) As LongInt
     Dim l_geographicMapInterface As LongInt = p_geographicMapInterface
     Dim l_topRightGeographicMapCellPosition As LongInt = p_topRightGeographicMapCellPosition
     Dim l_columns As LongInt = p_columns
@@ -119,7 +119,7 @@ Function CellPositionsUtil__m_getAll_5__pOOIIO(ByVal this_ As LongInt, ByVal p_g
                     If (jexc <> 0) Then
                         Exit Do
                     End If
-                    jm_add_1__hO(l_reusableList, l_geographicMapCellPosition)
+                    jm_add_1__hO__xGeographicMapCellPosition(l_reusableList, l_geographicMapCellPosition)
                     If (jexc <> 0) Then
                         Exit Do
                     End If
@@ -136,7 +136,7 @@ Function CellPositionsUtil__m_getAll_5__pOOIIO(ByVal this_ As LongInt, ByVal p_g
     Return l_reusableList
     Return 0
 End Function
-Function CellPositionsUtil__m_getAllSurrounding_3__pOOO(ByVal this_ As LongInt, ByVal p_geographicMapInterface As LongInt, ByVal p_occupyList As LongInt, ByVal p_reusableList As LongInt) As LongInt
+Function CellPositionsUtil__m_getAllSurrounding_3__pOOO__xBasicGeographicMap_BasicArrayList_BasicArrayList(ByVal this_ As LongInt, ByVal p_geographicMapInterface As LongInt, ByVal p_occupyList As LongInt, ByVal p_reusableList As LongInt) As LongInt
     Dim l_geographicMapInterface As LongInt = p_geographicMapInterface
     Dim l_occupyList As LongInt = p_occupyList
     Dim l_reusableList As LongInt = p_reusableList
@@ -178,8 +178,8 @@ Function CellPositionsUtil__m_getAllSurrounding_3__pOOO(ByVal this_ As LongInt, 
                     If (jexc <> 0) Then
                         Exit Do
                     End If
-                    If jt(jb((jt(jnot(jm_contains_1__hO(l_reusableList, l_geographicMapCellPosition))) AndAlso jt(jnot(jm_contains_1__hO(l_occupyList, l_geographicMapCellPosition)))))) Then
-                        jm_add_1__hO(l_reusableList, l_geographicMapCellPosition)
+                    If jt(jb((jt(jnot(jm_contains_1__hO__xGeographicMapCellPosition(l_reusableList, l_geographicMapCellPosition))) AndAlso jt(jnot(jm_contains_1__hO__xGeographicMapCellPosition(l_occupyList, l_geographicMapCellPosition)))))) Then
+                        jm_add_1__hO__xGeographicMapCellPosition(l_reusableList, l_geographicMapCellPosition)
                         If (jexc <> 0) Then
                             Exit Do
                         End If
@@ -197,7 +197,7 @@ Function CellPositionsUtil__m_getAllSurrounding_3__pOOO(ByVal this_ As LongInt, 
     Return l_reusableList
     Return 0
 End Function
-Function CellPositionsUtil__m_getAllSurroundingAt_3__pOOO(ByVal this_ As LongInt, ByVal p_geographicMapInterface As LongInt, ByVal p_layerGeographicMapCellPosition As LongInt, ByVal p_reusableSurroundingList As LongInt) As LongInt
+Function CellPositionsUtil__m_getAllSurroundingAt_3__pOOO__xBasicGeographicMap_GeographicMapCellPosition_BasicArrayList(ByVal this_ As LongInt, ByVal p_geographicMapInterface As LongInt, ByVal p_layerGeographicMapCellPosition As LongInt, ByVal p_reusableSurroundingList As LongInt) As LongInt
     Dim l_geographicMapInterface As LongInt = p_geographicMapInterface
     Dim l_layerGeographicMapCellPosition As LongInt = p_layerGeographicMapCellPosition
     Dim l_reusableSurroundingList As LongInt = p_reusableSurroundingList
@@ -239,7 +239,7 @@ Function CellPositionsUtil__m_getAllSurroundingAt_3__pOOO(ByVal this_ As LongInt
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                jm_add_1__hO(l_reusableSurroundingList, l_geographicMapCellPosition)
+                jm_add_1__hO__xGeographicMapCellPosition(l_reusableSurroundingList, l_geographicMapCellPosition)
                 If (jexc <> 0) Then
                     Exit Do
                 End If

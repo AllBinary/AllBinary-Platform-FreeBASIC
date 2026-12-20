@@ -87,7 +87,7 @@ Function RelativeRelationship__m_getTypesAllowedList_0(ByVal this_ As LongInt) A
     Return RelativeRelationship__uget_typesAllowedList(this_)
     Return 0
 End Function
-Function RelativeRelationship__m_setTypesAllowedList_1__pO(ByVal this_ As LongInt, ByVal p_typesAllowedList As LongInt) As LongInt
+Function RelativeRelationship__m_setTypesAllowedList_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_typesAllowedList As LongInt) As LongInt
     Dim l_typesAllowedList As LongInt = p_typesAllowedList
     RelativeRelationship__uset_typesAllowedList(this_, l_typesAllowedList)
     Return 0

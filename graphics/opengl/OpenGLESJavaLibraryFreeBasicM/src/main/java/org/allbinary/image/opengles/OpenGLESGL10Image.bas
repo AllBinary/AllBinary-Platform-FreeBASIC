@@ -103,10 +103,10 @@ Function OpenGLESGL10Image__m_initVertices_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function OpenGLESGL10Image__m_set_1__pO(ByVal this_ As LongInt, ByVal p_gl As LongInt) As LongInt
+Function OpenGLESGL10Image__m_set_1__pO__xGL(ByVal this_ As LongInt, ByVal p_gl As LongInt) As LongInt
     Dim l_gl As LongInt = p_gl
     Dim l_gl10 As LongInt = l_gl
-    If jt(OpenGLESImage__m_initTexture_1__hO(this_, l_gl10)) Then
+    If jt(OpenGLESImage__m_initTexture_1__hO__xGL10(this_, l_gl10)) Then
         jm_load_6__hOIIOIZ(OpenGLESGL10Image__uget_textureFactory(this_), l_gl10, GL10__sget_GL_TEXTURE_2D(), 0, this_, 0, 1)
         If (jexc <> 0) Then
             Return 0
@@ -123,7 +123,7 @@ Function OpenGLESGL10Image__m_set_1__pO(ByVal this_ As LongInt, ByVal p_gl As Lo
     End If
     Return 0
 End Function
-Function OpenGLESGL10Image__m_drawRegion_9__pOIDDDDIII(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_viewHeight As LongInt, ByVal p_x_src As LongInt, ByVal p_y_src As LongInt, ByVal p_width As LongInt, ByVal p_height As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt, ByVal p_z As LongInt) As LongInt
+Function OpenGLESGL10Image__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_viewHeight As LongInt, ByVal p_x_src As LongInt, ByVal p_y_src As LongInt, ByVal p_width As LongInt, ByVal p_height As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt, ByVal p_z As LongInt) As LongInt
     Dim l_gl As LongInt = p_gl
     Dim l_viewHeight As LongInt = p_viewHeight
     Dim l_x_src As LongInt = p_x_src
@@ -133,18 +133,18 @@ Function OpenGLESGL10Image__m_drawRegion_9__pOIDDDDIII(ByVal this_ As LongInt, B
     Dim l_x As LongInt = p_x
     Dim l_y As LongInt = p_y
     Dim l_z As LongInt = p_z
-    jm_drawRegion_9__hOIDDDDIII(OpenGLESGL10Image__uget_openGLESImageDraw(this_), l_gl, l_viewHeight, l_x_src, l_y_src, l_width, l_height, l_x, l_y, l_z)
+    jm_drawRegion_9__hOIDDDDIII__xGL10_int_float_float_float_float_int_int_int(OpenGLESGL10Image__uget_openGLESImageDraw(this_), l_gl, l_viewHeight, l_x_src, l_y_src, l_width, l_height, l_x, l_y, l_z)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function OpenGLESGL10Image__m_draw_4__pOIII(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt, ByVal p_z As LongInt) As LongInt
+Function OpenGLESGL10Image__m_draw_4__pOIII__xGL10_int_int_int(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt, ByVal p_z As LongInt) As LongInt
     Dim l_gl As LongInt = p_gl
     Dim l_x As LongInt = p_x
     Dim l_y As LongInt = p_y
     Dim l_z As LongInt = p_z
-    jm_draw_4__hOIII(OpenGLESGL10Image__uget_openGLESImageDraw(this_), l_gl, l_x, l_y, l_z)
+    jm_draw_4__hOIII__xGL10_int_int_int(OpenGLESGL10Image__uget_openGLESImageDraw(this_), l_gl, l_x, l_y, l_z)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -204,7 +204,7 @@ Function OpenGLESGL10Image_1__new_1(ByVal p_jouter As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function OpenGLESGL10Image_1__m_drawRegion_9__pOIDDDDIII(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_viewHeight As LongInt, ByVal p_x_src As LongInt, ByVal p_y_src As LongInt, ByVal p_width As LongInt, ByVal p_height As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt, ByVal p_z As LongInt) As LongInt
+Function OpenGLESGL10Image_1__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_viewHeight As LongInt, ByVal p_x_src As LongInt, ByVal p_y_src As LongInt, ByVal p_width As LongInt, ByVal p_height As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt, ByVal p_z As LongInt) As LongInt
     Dim l_gl As LongInt = p_gl
     Dim l_viewHeight As LongInt = p_viewHeight
     Dim l_x_src As LongInt = p_x_src
@@ -299,11 +299,11 @@ Function OpenGLESGL10Image_1__m_drawRegion_9__pOIDDDDIII(ByVal this_ As LongInt,
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_scale_3__hUDD(l_imageProcessor, l_gl, jgetf_scaleX(OpenGLESGL10Image_1__uget_openGLESImageProperties(this_)), jgetf_scaleY(OpenGLESGL10Image_1__uget_openGLESImageProperties(this_)))
+    jm_scale_3__hUDD__xGL10_float_float(l_imageProcessor, l_gl, jgetf_scaleX(OpenGLESGL10Image_1__uget_openGLESImageProperties(this_)), jgetf_scaleY(OpenGLESGL10Image_1__uget_openGLESImageProperties(this_)))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_colorMask_5__hUDDDD(l_imageProcessor, l_gl, jgetf_redf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this_)), jgetf_greenf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this_)), jgetf_bluef(OpenGLESGL10Image_1__uget_openGLESImageProperties(this_)), jgetf_alphaf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this_)))
+    jm_colorMask_5__hUDDDD__xGL10_float_float_float_float(l_imageProcessor, l_gl, jgetf_redf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this_)), jgetf_greenf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this_)), jgetf_bluef(OpenGLESGL10Image_1__uget_openGLESImageProperties(this_)), jgetf_alphaf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this_)))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -373,7 +373,7 @@ Function OpenGLESGL10Image_1__m_drawRegion_9__pOIDDDDIII(ByVal this_ As LongInt,
     End If
     Return 0
 End Function
-Function OpenGLESGL10Image_1__m_draw_4__pOIII(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt, ByVal p_z As LongInt) As LongInt
+Function OpenGLESGL10Image_1__m_draw_4__pOIII__xGL10_int_int_int(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt, ByVal p_z As LongInt) As LongInt
     Dim l_gl As LongInt = p_gl
     Dim l_x As LongInt = p_x
     Dim l_y As LongInt = p_y
@@ -451,11 +451,11 @@ Function OpenGLESGL10Image_1__m_draw_4__pOIII(ByVal this_ As LongInt, ByVal p_gl
         Return 0
     End If
     Dim l_imageProcessor As LongInt = OpenGLESGL10Image_1__uget_imageProcessor(this_)
-    jm_scale_3__hUDD(l_imageProcessor, l_gl, jgetf_scaleX(OpenGLESGL10Image_1__uget_openGLESImageProperties(this_)), jgetf_scaleY(OpenGLESGL10Image_1__uget_openGLESImageProperties(this_)))
+    jm_scale_3__hUDD__xGL10_float_float(l_imageProcessor, l_gl, jgetf_scaleX(OpenGLESGL10Image_1__uget_openGLESImageProperties(this_)), jgetf_scaleY(OpenGLESGL10Image_1__uget_openGLESImageProperties(this_)))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_colorMask_5__hUDDDD(l_imageProcessor, l_gl, jgetf_redf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this_)), jgetf_greenf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this_)), jgetf_bluef(OpenGLESGL10Image_1__uget_openGLESImageProperties(this_)), jgetf_alphaf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this_)))
+    jm_colorMask_5__hUDDDD__xGL10_float_float_float_float(l_imageProcessor, l_gl, jgetf_redf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this_)), jgetf_greenf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this_)), jgetf_bluef(OpenGLESGL10Image_1__uget_openGLESImageProperties(this_)), jgetf_alphaf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this_)))
     If (jexc <> 0) Then
         Return 0
     End If

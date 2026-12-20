@@ -57,7 +57,7 @@ Function ImageAnalysisResults__m_getImageColorRangeResults_0(ByVal this_ As Long
     Return ImageAnalysisResults__uget_imageColorRangeResults(this_)
     Return 0
 End Function
-Function ImageAnalysisResults__m_setImageColorRangeResults_1__pO(ByVal this_ As LongInt, ByVal p_imageColorRangeResults As LongInt) As LongInt
+Function ImageAnalysisResults__m_setImageColorRangeResults_1__pO__xImageColorRangeResults(ByVal this_ As LongInt, ByVal p_imageColorRangeResults As LongInt) As LongInt
     Dim l_imageColorRangeResults As LongInt = p_imageColorRangeResults
     ImageAnalysisResults__uset_imageColorRangeResults(this_, l_imageColorRangeResults)
     Return 0
@@ -75,7 +75,7 @@ Function ImageAnalysisResults__m_getImageColorResults_0(ByVal this_ As LongInt) 
     Return ImageAnalysisResults__uget_imageColorResults(this_)
     Return 0
 End Function
-Function ImageAnalysisResults__m_setImageColorResults_1__pO(ByVal this_ As LongInt, ByVal p_imageColorResults As LongInt) As LongInt
+Function ImageAnalysisResults__m_setImageColorResults_1__pO__xImageColorResults(ByVal this_ As LongInt, ByVal p_imageColorResults As LongInt) As LongInt
     Dim l_imageColorResults As LongInt = p_imageColorResults
     ImageAnalysisResults__uset_imageColorResults(this_, l_imageColorResults)
     Return 0

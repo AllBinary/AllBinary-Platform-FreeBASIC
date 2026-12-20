@@ -77,7 +77,7 @@ Function SmallBasicColorCacheFactory__new_0() As LongInt
     End If
     Return this_
 End Function
-Function SmallBasicColorCacheFactory__m_add_1__pO(ByVal this_ As LongInt, ByVal p_basicDefaultColor As LongInt) As LongInt
+Function SmallBasicColorCacheFactory__m_add_1__pO__xBasicColor(ByVal this_ As LongInt, ByVal p_basicDefaultColor As LongInt) As LongInt
     Dim l_basicDefaultColor As LongInt = p_basicDefaultColor
     jr_aset(SmallBasicColorCacheFactory__uget_BASIC_COLOR_ARRAY(this_), SmallBasicColorCacheFactory__uget_colorIndex(this_), l_basicDefaultColor)
     If (jexc <> 0) Then
@@ -117,7 +117,7 @@ Function SmallBasicColorCacheFactory__m_getAndOrCreate_1__pI(ByVal this_ As Long
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_add_1__hO(this_, l_basicColor)
+    jm_add_1__hO__xBasicColor(this_, l_basicColor)
     If (jexc <> 0) Then
         Return 0
     End If

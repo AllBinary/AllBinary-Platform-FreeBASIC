@@ -50,19 +50,19 @@ Function OpenGLBitmapFactory__s_getInstance_0() As LongInt
     Return OpenGLBitmapFactory__sget_instance()
     Return 0
 End Function
-Function OpenGLBitmapFactory__m_createBitmap_3__pIIO(ByVal this_ As LongInt, ByVal p_width As LongInt, ByVal p_height As LongInt, ByVal p_config As LongInt) As LongInt
+Function OpenGLBitmapFactory__m_createBitmap_3__pIIO__xint_int_OpenGLBitmapConfig(ByVal this_ As LongInt, ByVal p_width As LongInt, ByVal p_height As LongInt, ByVal p_config As LongInt) As LongInt
     Dim l_width As LongInt = p_width
     Dim l_height As LongInt = p_height
     Dim l_config As LongInt = p_config
     Return OpenGLBitmap__new_1(Image__s_createImageWH_2(l_width, l_height))
     Return 0
 End Function
-Function OpenGLBitmapFactory__m_decodeStream_1__pO(ByVal this_ As LongInt, ByVal p_inputStream As LongInt) As LongInt
+Function OpenGLBitmapFactory__m_decodeStream_1__pO__xInputStream(ByVal this_ As LongInt, ByVal p_inputStream As LongInt) As LongInt
     Dim l_inputStream As LongInt = p_inputStream
-    Return OpenGLBitmap__new_1(jm_createImageFromInputStream_1__hO(ImageFactory__s_getInstance_0(), l_inputStream))
+    Return OpenGLBitmap__new_1(jm_createImageFromInputStream_1__hO__xInputStream(ImageFactory__s_getInstance_0(), l_inputStream))
     Return 0
 End Function
-Function OpenGLBitmapFactory__m_createBitmap_1__pO(ByVal this_ As LongInt, ByVal p_image As LongInt) As LongInt
+Function OpenGLBitmapFactory__m_createBitmap_1__pO__xImage(ByVal this_ As LongInt, ByVal p_image As LongInt) As LongInt
     Dim l_image As LongInt = p_image
     Return OpenGLBitmap__new_1(l_image)
     Return 0

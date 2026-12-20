@@ -59,7 +59,7 @@ Function TiledLayerUtil__s_getInstance_0() As LongInt
     Return TiledLayerUtil__sget_instance()
     Return 0
 End Function
-Function TiledLayerUtil__m_keepOnBorderdMapX_4__pOIII(ByVal this_ As LongInt, ByVal p_terrainTiledLayer As LongInt, ByVal p_x As LongInt, ByVal p_width As LongInt, ByVal p_mapBorderBufferWidth As LongInt) As LongInt
+Function TiledLayerUtil__m_keepOnBorderdMapX_4__pOIII__xAllBinaryTiledLayer_int_int_int(ByVal this_ As LongInt, ByVal p_terrainTiledLayer As LongInt, ByVal p_x As LongInt, ByVal p_width As LongInt, ByVal p_mapBorderBufferWidth As LongInt) As LongInt
     Dim l_terrainTiledLayer As LongInt = p_terrainTiledLayer
     Dim l_x As LongInt = p_x
     Dim l_width As LongInt = p_width
@@ -78,7 +78,7 @@ Function TiledLayerUtil__m_keepOnBorderdMapX_4__pOIII(ByVal this_ As LongInt, By
     Return l_newX
     Return 0
 End Function
-Function TiledLayerUtil__m_keepOnBorderdMapY_4__pOIII(ByVal this_ As LongInt, ByVal p_terrainTiledLayer As LongInt, ByVal p_y As LongInt, ByVal p_height As LongInt, ByVal p_mapBorderBufferHeight As LongInt) As LongInt
+Function TiledLayerUtil__m_keepOnBorderdMapY_4__pOIII__xAllBinaryTiledLayer_int_int_int(ByVal this_ As LongInt, ByVal p_terrainTiledLayer As LongInt, ByVal p_y As LongInt, ByVal p_height As LongInt, ByVal p_mapBorderBufferHeight As LongInt) As LongInt
     Dim l_terrainTiledLayer As LongInt = p_terrainTiledLayer
     Dim l_y As LongInt = p_y
     Dim l_height As LongInt = p_height
@@ -97,7 +97,7 @@ Function TiledLayerUtil__m_keepOnBorderdMapY_4__pOIII(ByVal this_ As LongInt, By
     Return l_newY
     Return 0
 End Function
-Function TiledLayerUtil__m_keepOnMapX_3__pOII(ByVal this_ As LongInt, ByVal p_terrainTiledLayer As LongInt, ByVal p_x As LongInt, ByVal p_width As LongInt) As LongInt
+Function TiledLayerUtil__m_keepOnMapX_3__pOII__xAllBinaryTiledLayer_int_int(ByVal this_ As LongInt, ByVal p_terrainTiledLayer As LongInt, ByVal p_x As LongInt, ByVal p_width As LongInt) As LongInt
     Dim l_terrainTiledLayer As LongInt = p_terrainTiledLayer
     Dim l_x As LongInt = p_x
     Dim l_width As LongInt = p_width
@@ -115,7 +115,7 @@ Function TiledLayerUtil__m_keepOnMapX_3__pOII(ByVal this_ As LongInt, ByVal p_te
     Return l_newX
     Return 0
 End Function
-Function TiledLayerUtil__m_keepOnMapY_3__pOII(ByVal this_ As LongInt, ByVal p_terrainTiledLayer As LongInt, ByVal p_y As LongInt, ByVal p_height As LongInt) As LongInt
+Function TiledLayerUtil__m_keepOnMapY_3__pOII__xAllBinaryTiledLayer_int_int(ByVal this_ As LongInt, ByVal p_terrainTiledLayer As LongInt, ByVal p_y As LongInt, ByVal p_height As LongInt) As LongInt
     Dim l_terrainTiledLayer As LongInt = p_terrainTiledLayer
     Dim l_y As LongInt = p_y
     Dim l_height As LongInt = p_height

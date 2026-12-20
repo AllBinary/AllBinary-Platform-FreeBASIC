@@ -56,7 +56,7 @@ Function WorkWaypoint__new_1(ByVal p_ownerLayer As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function WorkWaypoint__m_visit_1__pO(ByVal this_ As LongInt, ByVal p_unitLayer As LongInt) As LongInt
+Function WorkWaypoint__m_visit_1__pO__xUnitLayer(ByVal this_ As LongInt, ByVal p_unitLayer As LongInt) As LongInt
     Dim l_unitLayer As LongInt = p_unitLayer
     If jt(jb((jr_aget(jm_getGroupInterface_0(l_unitLayer), 0) <> jr_aget(jm_getGroupInterface_0(WorkWaypoint__uget_ownerLayer(this_)), 0)))) Then
         Return 0
@@ -75,9 +75,9 @@ Function WorkWaypoint__m_visit_1__pO(ByVal this_ As LongInt, ByVal p_unitLayer A
         Dim l_geologicalResource As LongInt = 0
         Scope
             Dim l_index As LongInt = jm_size_0(l_occupyList)
-            Dim jfirst_N79331 As Boolean = True
+            Dim jfirst_N79346 As Boolean = True
             Do
-                jfirst_N79331 = False
+                jfirst_N79346 = False
                 If (Not jt(jb((jr_predec(l_index) >= 0)))) Then
                     Exit Do
                 End If
@@ -131,12 +131,12 @@ Function WorkWaypoint__m_visit_1__pO(ByVal this_ As LongInt, ByVal p_unitLayer A
                     Exit Do
                 End If
                 If jt(jm_isDestroyed_0(l_rtsLayer)) Then
-                    jm_remove_1__hO(jm_getConnectedWaypointList_0(this_), l_rtsLayer)
+                    jm_remove_1__hO__xRTSLayer(jm_getConnectedWaypointList_0(this_), l_rtsLayer)
                     If (jexc <> 0) Then
                         Exit Do
                     End If
                 Else
-                    jm_insertWaypoint_2__hIO(l_unitWaypointBehavior, 0, l_rtsLayer)
+                    jm_insertWaypoint_2__hIO__xint_RTSLayer(l_unitWaypointBehavior, 0, l_rtsLayer)
                     If (jexc <> 0) Then
                         Exit Do
                     End If

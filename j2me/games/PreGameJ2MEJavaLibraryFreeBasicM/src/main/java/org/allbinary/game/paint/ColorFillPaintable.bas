@@ -50,7 +50,7 @@ Function ColorFillPaintable__new_1(ByVal p_basicColor As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function ColorFillPaintable__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function ColorFillPaintable__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     jm_setColor_1__hU(l_graphics, ColorFillPaintable__uget_colorP(this_))
     If (jexc <> 0) Then

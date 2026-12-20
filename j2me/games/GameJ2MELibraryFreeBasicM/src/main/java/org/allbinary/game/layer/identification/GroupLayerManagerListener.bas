@@ -81,12 +81,12 @@ Function GroupLayerManagerListener__m_clear_0(ByVal this_ As LongInt) As LongInt
     End If
     Scope
         Dim l_index As LongInt = ji((l_size - 1))
-        Dim jfirst_N71357 As Boolean = True
+        Dim jfirst_N72567 As Boolean = True
         Do
-            If (Not jfirst_N71357) Then
+            If (Not jfirst_N72567) Then
                 l_index = ji((l_index - 1))
             End If
-            jfirst_N71357 = False
+            jfirst_N72567 = False
             If (Not jt(jb((l_index >= 0)))) Then
                 Exit Do
             End If
@@ -105,7 +105,7 @@ Function GroupLayerManagerListener__m_clear_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function GroupLayerManagerListener__m_getGroupSizeFromInterface_1__pO(ByVal this_ As LongInt, ByVal p_groupInterfaceCompositeInterface As LongInt) As LongInt
+Function GroupLayerManagerListener__m_getGroupSizeFromInterface_1__pO__xGroupInterfaceCompositeInterface(ByVal this_ As LongInt, ByVal p_groupInterfaceCompositeInterface As LongInt) As LongInt
     Dim l_groupInterfaceCompositeInterface As LongInt = p_groupInterfaceCompositeInterface
     Dim l_groupInterfaceArray As LongInt = jm_getGroupInterface_0(l_groupInterfaceCompositeInterface)
     If (jexc <> 0) Then
@@ -114,7 +114,7 @@ Function GroupLayerManagerListener__m_getGroupSizeFromInterface_1__pO(ByVal this
     Return jm_getGroupSize_1__hO(this_, jr_aget(l_groupInterfaceArray, 0))
     Return 0
 End Function
-Function GroupLayerManagerListener__m_getGroupSize_1__pO(ByVal this_ As LongInt, ByVal p_groupInterface As LongInt) As LongInt
+Function GroupLayerManagerListener__m_getGroupSize_1__pO__xGroup(ByVal this_ As LongInt, ByVal p_groupInterface As LongInt) As LongInt
     Dim l_groupInterface As LongInt = p_groupInterface
     Dim l_id As LongInt = jm_getGroupId_0(l_groupInterface)
     If (jexc <> 0) Then
@@ -123,7 +123,7 @@ Function GroupLayerManagerListener__m_getGroupSize_1__pO(ByVal this_ As LongInt,
     Return jm_getGroupSizeById_1__hI(this_, l_id)
     Return 0
 End Function
-Function GroupLayerManagerListener__m_getList_1__pO(ByVal this_ As LongInt, ByVal p_groupInterface As LongInt) As LongInt
+Function GroupLayerManagerListener__m_getList_1__pO__xGroup(ByVal this_ As LongInt, ByVal p_groupInterface As LongInt) As LongInt
     Dim l_groupInterface As LongInt = p_groupInterface
     Dim l_id As LongInt = jm_getGroupId_0(l_groupInterface)
     If (jexc <> 0) Then
@@ -154,7 +154,7 @@ Function GroupLayerManagerListener__m_getGroupSizeById_1__pI(ByVal this_ As Long
     Return l_size
     Return 0
 End Function
-Function GroupLayerManagerListener__m_areAllOtherGroupsEmpty_1__pO(ByVal this_ As LongInt, ByVal p_groupInterface As LongInt) As LongInt
+Function GroupLayerManagerListener__m_areAllOtherGroupsEmpty_1__pO__xGroup(ByVal this_ As LongInt, ByVal p_groupInterface As LongInt) As LongInt
     Dim l_groupInterface As LongInt = p_groupInterface
     Dim l_id As LongInt = jm_getGroupId_0(l_groupInterface)
     If (jexc <> 0) Then
@@ -166,12 +166,12 @@ Function GroupLayerManagerListener__m_areAllOtherGroupsEmpty_1__pO(ByVal this_ A
     End If
     Scope
         Dim l_index As LongInt = ji((l_size - 1))
-        Dim jfirst_N72390 As Boolean = True
+        Dim jfirst_N73600 As Boolean = True
         Do
-            If (Not jfirst_N72390) Then
+            If (Not jfirst_N73600) Then
                 l_index = ji((l_index - 1))
             End If
-            jfirst_N72390 = False
+            jfirst_N73600 = False
             If (Not jt(jb((l_index >= 0)))) Then
                 Exit Do
             End If
@@ -196,7 +196,7 @@ Function GroupLayerManagerListener__m_areAllOtherGroupsEmpty_1__pO(ByVal this_ A
     Return 1
     Return 0
 End Function
-Function GroupLayerManagerListener__m_isIdInList_2__pIO(ByVal this_ As LongInt, ByVal p_id As LongInt, ByVal p_excludeGroupList As LongInt) As LongInt
+Function GroupLayerManagerListener__m_isIdInList_2__pIO__xint_BasicArrayList(ByVal this_ As LongInt, ByVal p_id As LongInt, ByVal p_excludeGroupList As LongInt) As LongInt
     Dim l_id As LongInt = p_id
     Dim l_excludeGroupList As LongInt = p_excludeGroupList
     Dim l_size As LongInt = jm_size_0(l_excludeGroupList)
@@ -208,12 +208,12 @@ Function GroupLayerManagerListener__m_isIdInList_2__pIO(ByVal this_ As LongInt, 
     Dim l_groupId As LongInt = 0
     Scope
         Dim l_index As LongInt = ji((l_size - 1))
-        Dim jfirst_N72862 As Boolean = True
+        Dim jfirst_N74072 As Boolean = True
         Do
-            If (Not jfirst_N72862) Then
+            If (Not jfirst_N74072) Then
                 l_index = ji((l_index - 1))
             End If
-            jfirst_N72862 = False
+            jfirst_N74072 = False
             If (Not jt(jb((l_index >= 0)))) Then
                 Exit Do
             End If
@@ -224,12 +224,12 @@ Function GroupLayerManagerListener__m_isIdInList_2__pIO(ByVal this_ As LongInt, 
             Dim l_size2 As LongInt = jr_alen(l_groupInterfaceArray)
             Scope
                 Dim l_index2 As LongInt = 0
-                Dim jfirst_N72978 As Boolean = True
+                Dim jfirst_N74188 As Boolean = True
                 Do
-                    If (Not jfirst_N72978) Then
+                    If (Not jfirst_N74188) Then
                         l_index2 = ji((l_index2 + 1))
                     End If
-                    jfirst_N72978 = False
+                    jfirst_N74188 = False
                     If (Not jt(jb((l_index2 < l_size2)))) Then
                         Exit Do
                     End If
@@ -257,7 +257,7 @@ Function GroupLayerManagerListener__m_isIdInList_2__pIO(ByVal this_ As LongInt, 
     Return 0
     Return 0
 End Function
-Function GroupLayerManagerListener__m_areAllOtherGroupsLessThan_2__pOI(ByVal this_ As LongInt, ByVal p_excludeGroupList As LongInt, ByVal p_maxSize As LongInt) As LongInt
+Function GroupLayerManagerListener__m_areAllOtherGroupsLessThan_2__pOI__xBasicArrayList_int(ByVal this_ As LongInt, ByVal p_excludeGroupList As LongInt, ByVal p_maxSize As LongInt) As LongInt
     Dim l_excludeGroupList As LongInt = p_excludeGroupList
     Dim l_maxSize As LongInt = p_maxSize
     Dim l_size As LongInt = jm_size_0(GroupLayerManagerListener__uget_list(this_))
@@ -266,16 +266,16 @@ Function GroupLayerManagerListener__m_areAllOtherGroupsLessThan_2__pOI(ByVal thi
     End If
     Scope
         Dim l_index As LongInt = ji((l_size - 1))
-        Dim jfirst_N73379 As Boolean = True
+        Dim jfirst_N74589 As Boolean = True
         Do
-            If (Not jfirst_N73379) Then
+            If (Not jfirst_N74589) Then
                 l_index = ji((l_index - 1))
             End If
-            jfirst_N73379 = False
+            jfirst_N74589 = False
             If (Not jt(jb((l_index >= 0)))) Then
                 Exit Do
             End If
-            If jt(jnot(jm_isIdInList_2__hIO(this_, l_index, l_excludeGroupList))) Then
+            If jt(jnot(jm_isIdInList_2__hIO__xint_BasicArrayList(this_, l_index, l_excludeGroupList))) Then
                 Dim l_groupSize As LongInt = jm_getGroupSizeById_1__hI(this_, l_index)
                 If (jexc <> 0) Then
                     Exit Do
@@ -295,7 +295,7 @@ End Function
 Function GroupLayerManagerListener__m_init_1__pI(ByVal this_ As LongInt, ByVal p_total As LongInt) As LongInt
     Dim l_total As LongInt = p_total
     Do While jt(jb((jm_size_0(GroupLayerManagerListener__uget_list(this_)) <= ji((l_total + 1)))))
-        jm_add_1__hO(GroupLayerManagerListener__uget_list(this_), BasicArrayListD__new_0())
+        jm_add_1__hO__xBasicArrayListD(GroupLayerManagerListener__uget_list(this_), BasicArrayListD__new_0())
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -305,7 +305,7 @@ Function GroupLayerManagerListener__m_init_1__pI(ByVal this_ As LongInt, ByVal p
     End If
     Return 0
 End Function
-Function GroupLayerManagerListener__m_onEvent_1__pO(ByVal this_ As LongInt, ByVal p_eventObject As LongInt) As LongInt
+Function GroupLayerManagerListener__m_onEvent_1__pO__xAllBinaryEventObject(ByVal this_ As LongInt, ByVal p_eventObject As LongInt) As LongInt
     Dim l_eventObject As LongInt = p_eventObject
     ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this_)
     If (jexc <> 0) Then
@@ -313,7 +313,7 @@ Function GroupLayerManagerListener__m_onEvent_1__pO(ByVal this_ As LongInt, ByVa
     End If
     Return 0
 End Function
-Function GroupLayerManagerListener__m_onCreateLayerManagerEvent_1__pO(ByVal this_ As LongInt, ByVal p_layerManagerEvent As LongInt) As LongInt
+Function GroupLayerManagerListener__m_onCreateLayerManagerEvent_1__pO__xLayerManagerEvent(ByVal this_ As LongInt, ByVal p_layerManagerEvent As LongInt) As LongInt
     Dim l_layerManagerEvent As LongInt = p_layerManagerEvent
     Dim l_layerInterface As LongInt = jm_getLayerInterface_0(l_layerManagerEvent)
     If (jexc <> 0) Then
@@ -328,12 +328,12 @@ Function GroupLayerManagerListener__m_onCreateLayerManagerEvent_1__pO(ByVal this
     Dim l_groupList As LongInt = 0
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N74131 As Boolean = True
+        Dim jfirst_N75341 As Boolean = True
         Do
-            If (Not jfirst_N74131) Then
+            If (Not jfirst_N75341) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N74131 = False
+            jfirst_N75341 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -351,8 +351,8 @@ Function GroupLayerManagerListener__m_onCreateLayerManagerEvent_1__pO(ByVal this
                     Exit Do
                 End If
             End If
-            If jt(jnot(jm_contains_1__hO(l_groupList, l_layerInterface))) Then
-                jm_add_1__hO(l_groupList, l_layerInterface)
+            If jt(jnot(jm_contains_1__hO__xAllBinaryLayer(l_groupList, l_layerInterface))) Then
+                jm_add_1__hO__xAllBinaryLayer(l_groupList, l_layerInterface)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -365,7 +365,7 @@ Function GroupLayerManagerListener__m_onCreateLayerManagerEvent_1__pO(ByVal this
     End If
     Return 0
 End Function
-Function GroupLayerManagerListener__m_onDeleteLayerManagerEvent_1__pO(ByVal this_ As LongInt, ByVal p_layerManagerEvent As LongInt) As LongInt
+Function GroupLayerManagerListener__m_onDeleteLayerManagerEvent_1__pO__xLayerManagerEvent(ByVal this_ As LongInt, ByVal p_layerManagerEvent As LongInt) As LongInt
     Dim l_layerManagerEvent As LongInt = p_layerManagerEvent
     Dim l_layerInterface As LongInt = jm_getLayerInterface_0(l_layerManagerEvent)
     If (jexc <> 0) Then
@@ -380,12 +380,12 @@ Function GroupLayerManagerListener__m_onDeleteLayerManagerEvent_1__pO(ByVal this
     Dim l_groupList As LongInt = 0
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N74796 As Boolean = True
+        Dim jfirst_N76006 As Boolean = True
         Do
-            If (Not jfirst_N74796) Then
+            If (Not jfirst_N76006) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N74796 = False
+            jfirst_N76006 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -397,7 +397,7 @@ Function GroupLayerManagerListener__m_onDeleteLayerManagerEvent_1__pO(ByVal this
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_remove_1__hO(l_groupList, l_layerInterface)
+            jm_remove_1__hO__xAllBinaryLayer(l_groupList, l_layerInterface)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -428,12 +428,12 @@ Function GroupLayerManagerListener__m_log_0(ByVal this_ As LongInt) As LongInt
     End If
     Scope
         Dim l_index As LongInt = ji((l_size - 1))
-        Dim jfirst_N75334 As Boolean = True
+        Dim jfirst_N76544 As Boolean = True
         Do
-            If (Not jfirst_N75334) Then
+            If (Not jfirst_N76544) Then
                 l_index = ji((l_index - 1))
             End If
-            jfirst_N75334 = False
+            jfirst_N76544 = False
             If (Not jt(jb((l_index >= 0)))) Then
                 Exit Do
             End If

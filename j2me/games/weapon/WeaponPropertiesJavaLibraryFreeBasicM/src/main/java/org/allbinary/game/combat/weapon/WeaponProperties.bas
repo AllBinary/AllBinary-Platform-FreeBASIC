@@ -134,7 +134,7 @@ Function WeaponProperties__init_5(ByVal this_ As LongInt, ByVal p_reloadTime As 
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setSpeed_1__hO(this_, BasicDecimal__new_1(l_speed))
+    jm_setSpeed_1__hO__xBasicDecimal(this_, BasicDecimal__new_1(l_speed))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -186,7 +186,7 @@ Function WeaponProperties__m_getSpeed_0(ByVal this_ As LongInt) As LongInt
     Return WeaponProperties__uget_speed(this_)
     Return 0
 End Function
-Function WeaponProperties__m_setSpeed_1__pO(ByVal this_ As LongInt, ByVal p_speed As LongInt) As LongInt
+Function WeaponProperties__m_setSpeed_1__pO__xBasicDecimal(ByVal this_ As LongInt, ByVal p_speed As LongInt) As LongInt
     Dim l_speed As LongInt = p_speed
     WeaponProperties__uset_speed(this_, l_speed)
     Return 0

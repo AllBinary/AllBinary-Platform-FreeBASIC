@@ -49,7 +49,7 @@ Function HelperFactory__new_0() As LongInt
     End If
     Return this_
 End Function
-Function HelperFactory__s_getInstance_5__pOSSOO(ByVal p_abeClientInformation As LongInt, ByVal p_factoryName As LongInt, ByVal p_className As LongInt, ByVal p_hashMap As LongInt, ByVal p_httpServletRequest As LongInt) As LongInt
+Function HelperFactory__s_getInstance_5__pOSSOO__xAbeClientInformationInterface_String_String_HashMap_HttpServletRequest(ByVal p_abeClientInformation As LongInt, ByVal p_factoryName As LongInt, ByVal p_className As LongInt, ByVal p_hashMap As LongInt, ByVal p_httpServletRequest As LongInt) As LongInt
     HelperFactory__clinit()
     Dim l_abeClientInformation As LongInt = p_abeClientInformation
     Dim l_factoryName As LongInt = p_factoryName
@@ -77,7 +77,7 @@ Function HelperFactory__s_getInstance_5__pOSSOO(ByVal p_abeClientInformation As 
         If (jexc <> 0) Then
             Exit Do
         End If
-        jr_aset(l_classes, 1, jm_getClass_2__hOS(l_abeFactory, l_abeClientInformation, jr_str(!"javax.servlet.http.HttpServletRequest")))
+        jr_aset(l_classes, 1, jm_getClass_2__hOS__xAbeClientInformationInterface_String(l_abeFactory, l_abeClientInformation, jr_str(!"javax.servlet.http.HttpServletRequest")))
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -89,7 +89,7 @@ Function HelperFactory__s_getInstance_5__pOSSOO(ByVal p_abeClientInformation As 
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_anyType As LongInt = jm_getInstance_4__hOSAA(l_abeFactory, l_abeClientInformation, l_className, l_classes, l_params)
+        Dim l_anyType As LongInt = jm_getInstance_4__hOSAA__xAbeClientInformationInterface_String_ClassA_AnyA(l_abeFactory, l_abeClientInformation, l_className, l_classes, l_params)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -130,7 +130,7 @@ Function HelperFactory__s_getInstance_5__pOSSOO(ByVal p_abeClientInformation As 
     End If
     Return 0
 End Function
-Function HelperFactory__s_getInstance_5__pOSSOO(ByVal p_abeClientInformation As LongInt, ByVal p_factoryName As LongInt, ByVal p_className As LongInt, ByVal p_hashMap As LongInt, ByVal p_pageContext As LongInt) As LongInt
+Function HelperFactory__s_getInstance_5__pOSSOO__xAbeClientInformationInterface_String_String_HashMap_PageContext(ByVal p_abeClientInformation As LongInt, ByVal p_factoryName As LongInt, ByVal p_className As LongInt, ByVal p_hashMap As LongInt, ByVal p_pageContext As LongInt) As LongInt
     HelperFactory__clinit()
     Dim l_abeClientInformation As LongInt = p_abeClientInformation
     Dim l_factoryName As LongInt = p_factoryName
@@ -158,7 +158,7 @@ Function HelperFactory__s_getInstance_5__pOSSOO(ByVal p_abeClientInformation As 
         If (jexc <> 0) Then
             Exit Do
         End If
-        jr_aset(l_classes, 1, jm_getClass_2__hOS(l_abeFactory, l_abeClientInformation, jr_str(!"javax.servlet.jsp.PageContext")))
+        jr_aset(l_classes, 1, jm_getClass_2__hOS__xAbeClientInformationInterface_String(l_abeFactory, l_abeClientInformation, jr_str(!"javax.servlet.jsp.PageContext")))
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -170,7 +170,7 @@ Function HelperFactory__s_getInstance_5__pOSSOO(ByVal p_abeClientInformation As 
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_anyType As LongInt = jm_getInstance_4__hOSAA(l_abeFactory, l_abeClientInformation, l_className, l_classes, l_params)
+        Dim l_anyType As LongInt = jm_getInstance_4__hOSAA__xAbeClientInformationInterface_String_ClassA_AnyA(l_abeFactory, l_abeClientInformation, l_className, l_classes, l_params)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -247,7 +247,7 @@ Function HelperFactory__s_getInstance_6__pOSSOOO(ByVal p_abeClientInformation As
         If (jexc <> 0) Then
             Exit Do
         End If
-        jr_aset(l_classes, 2, jm_getClass_2__hOS(l_abeFactory, l_abeClientInformation, jr_str(!"javax.servlet.jsp.PageContext")))
+        jr_aset(l_classes, 2, jm_getClass_2__hOS__xAbeClientInformationInterface_String(l_abeFactory, l_abeClientInformation, jr_str(!"javax.servlet.jsp.PageContext")))
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -263,7 +263,7 @@ Function HelperFactory__s_getInstance_6__pOSSOOO(ByVal p_abeClientInformation As
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_anyType As LongInt = jm_getInstance_4__hOSAA(l_abeFactory, l_abeClientInformation, l_className, l_classes, l_params)
+        Dim l_anyType As LongInt = jm_getInstance_4__hOSAA__xAbeClientInformationInterface_String_ClassA_AnyA(l_abeFactory, l_abeClientInformation, l_className, l_classes, l_params)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -317,7 +317,7 @@ Function HelperFactory__s_getInstance_3__pOSS(ByVal p_abeClientInformation As Lo
         Return 0
     End If
     Do
-        Dim l_anyType As LongInt = jm_getInstance_2__hOS(AbeFactory__s_getInstance_0(), l_abeClientInformation, l_className)
+        Dim l_anyType As LongInt = jm_getInstance_2__hOS__xAbeClientInformationInterface_String(AbeFactory__s_getInstance_0(), l_abeClientInformation, l_className)
         If (jexc <> 0) Then
             Exit Do
         End If

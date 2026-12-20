@@ -163,7 +163,7 @@ Function XmlRpcAbeClient__new_2(ByVal p_clientInfo As LongInt, ByVal p_remoteMet
     End If
     Return this_
 End Function
-Function XmlRpcAbeClient__m_get_1__pO(ByVal this_ As LongInt, ByVal p_anyType As LongInt) As LongInt
+Function XmlRpcAbeClient__m_get_1__pO__xAny(ByVal this_ As LongInt, ByVal p_anyType As LongInt) As LongInt
     Dim l_anyType As LongInt = p_anyType
     ForcedLogUtil__s_log_2__hSO(jgetf_NOT_IMPLEMENTED(XmlRpcAbeClient__uget_commonStrings(this_)), this_)
     If (jexc <> 0) Then
@@ -172,7 +172,7 @@ Function XmlRpcAbeClient__m_get_1__pO(ByVal this_ As LongInt, ByVal p_anyType As
     Return jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())
     Return 0
 End Function
-Function XmlRpcAbeClient__m_tryAnother_1__pO(ByVal this_ As LongInt, ByVal p_anyType As LongInt) As LongInt
+Function XmlRpcAbeClient__m_tryAnother_1__pO__xAny(ByVal this_ As LongInt, ByVal p_anyType As LongInt) As LongInt
     Dim l_anyType As LongInt = p_anyType
     If jt(jb((XmlRpcAbeClient__u_getServer_0(this_) < XmlRpcAbeClient__u_getMaxServers_0(this_)))) Then
         jm_setServer_1__hI(this_, ji((XmlRpcAbeClient__u_getServer_0(this_) + 1)))
@@ -186,7 +186,7 @@ Function XmlRpcAbeClient__m_tryAnother_1__pO(ByVal this_ As LongInt, ByVal p_any
         End If
     End If
     If jt(jb((jt(jb((XmlRpcAbeClient__u_getServer_0(this_) <> XmlRpcAbeClient__u_getStart_0(this_)))) AndAlso jt(jnot(XmlRpcAbeClient__u_isIsDone_0(this_)))))) Then
-        Return jm_get_1__hO(this_, l_anyType)
+        Return jm_get_1__hO__xAny(this_, l_anyType)
     Else
         jm_setIsDone_1__hZ(this_, 1)
         If (jexc <> 0) Then
@@ -207,7 +207,7 @@ Function XmlRpcAbeClient__m_getClient_0(ByVal this_ As LongInt) As LongInt
     Return XmlRpcAbeClient__uget_client(this_)
     Return 0
 End Function
-Function XmlRpcAbeClient__m_setClient_1__pO(ByVal this_ As LongInt, ByVal p_client As LongInt) As LongInt
+Function XmlRpcAbeClient__m_setClient_1__pO__xXmlRpcClient(ByVal this_ As LongInt, ByVal p_client As LongInt) As LongInt
     Dim l_client As LongInt = p_client
     XmlRpcAbeClient__uset_client(this_, l_client)
     Return 0

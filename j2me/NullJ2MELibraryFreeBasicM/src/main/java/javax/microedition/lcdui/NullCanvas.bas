@@ -57,7 +57,7 @@ Function NullCanvas__m_getCommandStack_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function NullCanvas__m_isCommand_1__pO(ByVal this_ As LongInt, ByVal p_command As LongInt) As LongInt
+Function NullCanvas__m_isCommand_1__pO__xCommand(ByVal this_ As LongInt, ByVal p_command As LongInt) As LongInt
     Dim l_command As LongInt = p_command
     jthrow(RuntimeException__new_0())
     If (jexc <> 0) Then
@@ -65,18 +65,18 @@ Function NullCanvas__m_isCommand_1__pO(ByVal this_ As LongInt, ByVal p_command A
     End If
     Return 0
 End Function
-Function NullCanvas__m_addCommand_1__pO(ByVal this_ As LongInt, ByVal p_command As LongInt) As LongInt
+Function NullCanvas__m_addCommand_1__pO__xCommand(ByVal this_ As LongInt, ByVal p_command As LongInt) As LongInt
     Dim l_command As LongInt = p_command
     Return 0
 End Function
-Function NullCanvas__m_removeCommand_1__pO(ByVal this_ As LongInt, ByVal p_command As LongInt) As LongInt
+Function NullCanvas__m_removeCommand_1__pO__xCommand(ByVal this_ As LongInt, ByVal p_command As LongInt) As LongInt
     Dim l_command As LongInt = p_command
     Return 0
 End Function
 Function NullCanvas__m_removeAllCommands_0(ByVal this_ As LongInt) As LongInt
     Return 0
 End Function
-Function NullCanvas__m_setCommandListener_1__pO(ByVal this_ As LongInt, ByVal p_l As LongInt) As LongInt
+Function NullCanvas__m_setCommandListener_1__pO__xCommandListener(ByVal this_ As LongInt, ByVal p_l As LongInt) As LongInt
     Dim l_l As LongInt = p_l
     Return 0
 End Function
@@ -106,7 +106,7 @@ End Function
 Function NullCanvas__m_process_0(ByVal this_ As LongInt) As LongInt
     Return 0
 End Function
-Function NullCanvas__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function NullCanvas__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Return 0
 End Function

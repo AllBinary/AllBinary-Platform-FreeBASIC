@@ -56,7 +56,7 @@ Function CategoryLoader__new_1(ByVal p_categoryFactoryInterface As LongInt) As L
     End If
     Return this_
 End Function
-Function CategoryLoader__m_getDoc_1__pO(ByVal this_ As LongInt, ByVal p_categoryInterface As LongInt) As LongInt
+Function CategoryLoader__m_getDoc_1__pO__xCategoryInterface(ByVal this_ As LongInt, ByVal p_categoryInterface As LongInt) As LongInt
     Dim l_categoryInterface As LongInt = p_categoryInterface
     Do
         If jt(jb((jm_getPath_1__hU(jm_getProperties_0(l_categoryInterface), jm_getHierarchy_0(l_categoryInterface)) <> 0))) Then
@@ -76,7 +76,7 @@ Function CategoryLoader__m_getDoc_1__pO(ByVal this_ As LongInt, ByVal p_category
                             Exit Do
                         End If
                     End If
-                    jm_save_1__hO(this_, l_categoryInterface)
+                    jm_save_1__hO__xCategoryInterface(this_, l_categoryInterface)
                     If (jexc <> 0) Then
                         Exit Do
                     End If
@@ -90,7 +90,7 @@ Function CategoryLoader__m_getDoc_1__pO(ByVal this_ As LongInt, ByVal p_category
             If (jexc <> 0) Then
                 Exit Do
             End If
-            Dim l_document As LongInt = DomDocumentHelper__s_create_1__hU(jm_get_1__hO(l_cryptFileReader, l_fileAbPath))
+            Dim l_document As LongInt = DomDocumentHelper__s_create_1__hU(jm_get_1__hO__xAbPath(l_cryptFileReader, l_fileAbPath))
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -137,10 +137,10 @@ Function CategoryLoader__m_getDoc_1__pO(ByVal this_ As LongInt, ByVal p_category
     End If
     Return 0
 End Function
-Function CategoryLoader__m_get_1__pO(ByVal this_ As LongInt, ByVal p_categoryInterface As LongInt) As LongInt
+Function CategoryLoader__m_get_1__pO__xCategoryInterface(ByVal this_ As LongInt, ByVal p_categoryInterface As LongInt) As LongInt
     Dim l_categoryInterface As LongInt = p_categoryInterface
     Do
-        Dim l_document As LongInt = jm_getDoc_1__hO(this_, l_categoryInterface)
+        Dim l_document As LongInt = jm_getDoc_1__hO__xCategoryInterface(this_, l_categoryInterface)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -167,14 +167,14 @@ Function CategoryLoader__m_get_1__pO(ByVal this_ As LongInt, ByVal p_categoryInt
     End If
     Return 0
 End Function
-Function CategoryLoader__m_get_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function CategoryLoader__m_get_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Do
         Dim l_categoryNode As LongInt = DomSearchHelper__s_getNode_2__hSU(jgetf_NAME(CategoryData__s_getInstance_0()), jm_getChildNodes_0(l_document))
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_loadedCategoryInterface As LongInt = jm_getRootInstanceFromNode_1__hO(CategoryLoader__uget_categoryFactoryInterface(this_), l_categoryNode)
+        Dim l_loadedCategoryInterface As LongInt = jm_getRootInstanceFromNode_1__hO__xNode(CategoryLoader__uget_categoryFactoryInterface(this_), l_categoryNode)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -197,14 +197,14 @@ Function CategoryLoader__m_get_1__pO(ByVal this_ As LongInt, ByVal p_document As
     End If
     Return 0
 End Function
-Function CategoryLoader__m_getAll_1__pO(ByVal this_ As LongInt, ByVal p_categoryInterface As LongInt) As LongInt
+Function CategoryLoader__m_getAll_1__pO__xCategoryInterface(ByVal this_ As LongInt, ByVal p_categoryInterface As LongInt) As LongInt
     Dim l_categoryInterface As LongInt = p_categoryInterface
     Do
-        Dim l_document As LongInt = jm_getDoc_1__hO(this_, l_categoryInterface)
+        Dim l_document As LongInt = jm_getDoc_1__hO__xCategoryInterface(this_, l_categoryInterface)
         If (jexc <> 0) Then
             Exit Do
         End If
-        Return jm_getAll_1__hO(this_, l_document)
+        Return jm_getAll_1__hO__xDocument(this_, l_document)
         Exit Do
     Loop
     If ((jexc <> 0) AndAlso (jr_catch(jcid_Exception))) Then
@@ -223,14 +223,14 @@ Function CategoryLoader__m_getAll_1__pO(ByVal this_ As LongInt, ByVal p_category
     End If
     Return 0
 End Function
-Function CategoryLoader__m_getAll_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function CategoryLoader__m_getAll_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Do
         Dim l_categoryNode As LongInt = DomSearchHelper__s_getNode_2__hSU(jgetf_NAME(CategoryData__s_getInstance_0()), jm_getChildNodes_0(l_document))
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_loadedCategoryInterface As LongInt = jm_getRootInstanceFromNode_1__hO(CategoryLoader__uget_categoryFactoryInterface(this_), l_categoryNode)
+        Dim l_loadedCategoryInterface As LongInt = jm_getRootInstanceFromNode_1__hO__xNode(CategoryLoader__uget_categoryFactoryInterface(this_), l_categoryNode)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -253,19 +253,19 @@ Function CategoryLoader__m_getAll_1__pO(ByVal this_ As LongInt, ByVal p_document
     End If
     Return 0
 End Function
-Function CategoryLoader__m_getAll_2__pOO(ByVal this_ As LongInt, ByVal p_parentCategoryInterface As LongInt, ByVal p_categoryNodeList As LongInt) As LongInt
+Function CategoryLoader__m_getAll_2__pOO__xCategoryInterface_NodeList(ByVal this_ As LongInt, ByVal p_parentCategoryInterface As LongInt, ByVal p_categoryNodeList As LongInt) As LongInt
     Dim l_parentCategoryInterface As LongInt = p_parentCategoryInterface
     Dim l_categoryNodeList As LongInt = p_categoryNodeList
     Do
         If jt(jb((l_categoryNodeList <> 0))) Then
             Scope
                 Dim l_index As LongInt = 0
-                Dim jfirst_N74337 As Boolean = True
+                Dim jfirst_N75635 As Boolean = True
                 Do
-                    If (Not jfirst_N74337) Then
+                    If (Not jfirst_N75635) Then
                         l_index = ji((l_index + 1))
                     End If
-                    jfirst_N74337 = False
+                    jfirst_N75635 = False
                     If (Not jt(jb((l_index < jm_getLength_0(l_categoryNodeList))))) Then
                         Exit Do
                     End If
@@ -278,7 +278,7 @@ Function CategoryLoader__m_getAll_2__pOO(ByVal this_ As LongInt, ByVal p_parentC
                         If (jexc <> 0) Then
                             Exit Do
                         End If
-                        jm_addChild_1__hO(l_parentCategoryInterface, l_categoryInterface)
+                        jm_addChild_1__hO__xCategoryInterface(l_parentCategoryInterface, l_categoryInterface)
                         If (jexc <> 0) Then
                             Exit Do
                         End If
@@ -308,19 +308,19 @@ Function CategoryLoader__m_getAll_2__pOO(ByVal this_ As LongInt, ByVal p_parentC
     End If
     Return 0
 End Function
-Function CategoryLoader__m_addProperties_2__pOO(ByVal this_ As LongInt, ByVal p_loadedCategoryInterface As LongInt, ByVal p_categoryNodeList As LongInt) As LongInt
+Function CategoryLoader__m_addProperties_2__pOO__xCategoryInterface_NodeList(ByVal this_ As LongInt, ByVal p_loadedCategoryInterface As LongInt, ByVal p_categoryNodeList As LongInt) As LongInt
     Dim l_loadedCategoryInterface As LongInt = p_loadedCategoryInterface
     Dim l_categoryNodeList As LongInt = p_categoryNodeList
     Do
         If jt(jb((l_categoryNodeList <> 0))) Then
             Scope
                 Dim l_index As LongInt = 0
-                Dim jfirst_N74993 As Boolean = True
+                Dim jfirst_N76291 As Boolean = True
                 Do
-                    If (Not jfirst_N74993) Then
+                    If (Not jfirst_N76291) Then
                         l_index = ji((l_index + 1))
                     End If
-                    jfirst_N74993 = False
+                    jfirst_N76291 = False
                     If (Not jt(jb((l_index < jm_getLength_0(l_categoryNodeList))))) Then
                         Exit Do
                     End If
@@ -333,7 +333,7 @@ Function CategoryLoader__m_addProperties_2__pOO(ByVal this_ As LongInt, ByVal p_
                         If (jexc <> 0) Then
                             Exit Do
                         End If
-                        jm_addChildProperty_1__hO(l_loadedCategoryInterface, l_categoryPropertiesInterface)
+                        jm_addChildProperty_1__hO__xCategoryPropertiesInterface(l_loadedCategoryInterface, l_categoryPropertiesInterface)
                         If (jexc <> 0) Then
                             Exit Do
                         End If

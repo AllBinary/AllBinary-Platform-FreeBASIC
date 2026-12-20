@@ -64,12 +64,12 @@ Function CommandUriAction__s_getInstance_0() As LongInt
     Return CommandUriAction__sget_instance()
     Return 0
 End Function
-Function CommandUriAction__m_add_2__pOS(ByVal this_ As LongInt, ByVal p_command As LongInt, ByVal p_url As LongInt) As LongInt
+Function CommandUriAction__m_add_2__pOS__xCommand_String(ByVal this_ As LongInt, ByVal p_command As LongInt, ByVal p_url As LongInt) As LongInt
     Dim l_command As LongInt = p_command
     Dim l_url As LongInt = p_url
     Return 0
 End Function
-Function CommandUriAction__m_process_1__pO(ByVal this_ As LongInt, ByVal p_command As LongInt) As LongInt
+Function CommandUriAction__m_process_1__pO__xCommand(ByVal this_ As LongInt, ByVal p_command As LongInt) As LongInt
     Dim l_command As LongInt = p_command
     Return 0
 End Function

@@ -65,7 +65,7 @@ Function Globals__new_0() As LongInt
     End If
     Return this_
 End Function
-Function Globals__m_init_2__pOS(ByVal this_ As LongInt, ByVal p_classLoader As LongInt, ByVal p_pathString As LongInt) As LongInt
+Function Globals__m_init_2__pOS__xClassLoader_String(ByVal this_ As LongInt, ByVal p_classLoader As LongInt, ByVal p_pathString As LongInt) As LongInt
     Dim l_classLoader As LongInt = p_classLoader
     Dim l_pathString As LongInt = p_pathString
     Dim l_commonStrings As LongInt = CommonStrings__s_getInstance_0()
@@ -80,11 +80,11 @@ Function Globals__m_init_2__pOS(ByVal this_ As LongInt, ByVal p_classLoader As L
     If (jexc <> 0) Then
         Return 0
     End If
-    URLGLOBALS__s_init_1__hO(l_appUrlGlobals)
+    URLGLOBALS__s_init_1__hO__xAppUrlGlobals(l_appUrlGlobals)
     If (jexc <> 0) Then
         Return 0
     End If
-    WebappClassLoaderInfo__s_setLoader_1__hO(l_classLoader)
+    WebappClassLoaderInfo__s_setLoader_1__hO__xClassLoader(l_classLoader)
     If (jexc <> 0) Then
         Return 0
     End If

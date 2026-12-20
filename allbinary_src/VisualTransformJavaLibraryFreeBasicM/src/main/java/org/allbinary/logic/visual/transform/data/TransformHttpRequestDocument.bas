@@ -67,7 +67,7 @@ Function TransformHttpRequestDocument__init_2(ByVal this_ As LongInt, ByVal p_pa
     End If
     TransformHttpRequestDocument__initFields(this_)
     Do
-        Dim l_contentType As LongInt = jm_get_1__hO(AcceptableResponseGenerator__s_getInstance_0(), jm_getRequest_0(l_pageContext))
+        Dim l_contentType As LongInt = jm_get_1__hO__xHttpServletRequest(AcceptableResponseGenerator__s_getInstance_0(), jm_getRequest_0(l_pageContext))
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -88,15 +88,15 @@ Function TransformHttpRequestDocument__init_2(ByVal this_ As LongInt, ByVal p_pa
             Exit Do
         End If
         TransformHttpRequestDocument__uset_baseNode(this_, l_localTypeNode)
-        jm_appendChild_1__hO(l_languageTypeNode, l_localTypeNode)
+        jm_appendChild_1__hO__xNode(l_languageTypeNode, l_localTypeNode)
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_appendChild_1__hO(l_contentTypeNode, l_languageTypeNode)
+        jm_appendChild_1__hO__xNode(l_contentTypeNode, l_languageTypeNode)
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_appendChild_1__hO(TransformHttpRequestDocument__uget_document(this_), l_contentTypeNode)
+        jm_appendChild_1__hO__xNode(TransformHttpRequestDocument__uget_document(this_), l_contentTypeNode)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -165,15 +165,15 @@ Function TransformHttpRequestDocument__init_1(ByVal this_ As LongInt, ByVal p_se
             Exit Do
         End If
         TransformHttpRequestDocument__uset_baseNode(this_, l_localTypeNode)
-        jm_appendChild_1__hO(l_languageTypeNode, l_localTypeNode)
+        jm_appendChild_1__hO__xNode(l_languageTypeNode, l_localTypeNode)
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_appendChild_1__hO(l_contentTypeNode, l_languageTypeNode)
+        jm_appendChild_1__hO__xNode(l_contentTypeNode, l_languageTypeNode)
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_appendChild_1__hO(TransformHttpRequestDocument__uget_document(this_), l_contentTypeNode)
+        jm_appendChild_1__hO__xNode(TransformHttpRequestDocument__uget_document(this_), l_contentTypeNode)
         If (jexc <> 0) Then
             Exit Do
         End If

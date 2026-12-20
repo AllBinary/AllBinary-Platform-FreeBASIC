@@ -81,7 +81,7 @@ Function TimeHudWidget__new_5(ByVal p_location As LongInt, ByVal p_direction As 
     End If
     Return this_
 End Function
-Function TimeHudWidget__m_updateMeasurement_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function TimeHudWidget__m_updateMeasurement_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_font As LongInt = jm_getFont_0(l_graphics)
     If (jexc <> 0) Then
@@ -91,11 +91,11 @@ Function TimeHudWidget__m_updateMeasurement_1__pO(ByVal this_ As LongInt, ByVal 
     If (jexc <> 0) Then
         Return 0
     End If
-    TimeHudWidget__uset_offset(this_, ji((jm_stringWidth_1__hS(l_font, TimeHudWidget__uget_TIME_STRING(this_)) + MyFontProcessor__s_defaultStringWidth_2__hOI(l_font, 3))))
+    TimeHudWidget__uset_offset(this_, ji((jm_stringWidth_1__hS(l_font, TimeHudWidget__uget_TIME_STRING(this_)) + MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(l_font, 3))))
     If (jexc <> 0) Then
         Return 0
     End If
-    BasicHud__m_updateMeasurement_1__hO(this_, l_graphics)
+    BasicHud__m_updateMeasurement_1__hO__xGraphics(this_, l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -127,7 +127,7 @@ Function TimeHudWidget__m_getTimer_0(ByVal this_ As LongInt) As LongInt
     Return TimeHudWidget__uget_timer(this_)
     Return 0
 End Function
-Function TimeHudWidget__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function TimeHudWidget__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     BasicHud__m_paintDX_8__hOAIIAIII(this_, l_graphics, TimeHudWidget__uget_TIME_CHAR_ARRAY(this_), 0, jr_alen(TimeHudWidget__uget_TIME_CHAR_ARRAY(this_)), TimeHudWidget__uget_string(this_), 0, TimeHudWidget__uget_totalDigits(this_), TimeHudWidget__uget_offset(this_))
     If (jexc <> 0) Then

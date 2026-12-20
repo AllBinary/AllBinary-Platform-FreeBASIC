@@ -33,7 +33,7 @@ Function NoMotionRectangleConstraints__init_0(ByVal this_ As LongInt) As LongInt
         Return 0
     End If
     NoMotionRectangleConstraints__initFields(this_)
-    jm_setMinDimension_1__hO(this_, Dimension__new_2(0, 0))
+    jm_setMinDimension_1__hO__xDimension(this_, Dimension__new_2(0, 0))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -41,7 +41,7 @@ Function NoMotionRectangleConstraints__init_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setMaxDimension_1__hO(this_, Dimension__new_2(Integer__sget_MAX_VALUE(), Integer__sget_MAX_VALUE()))
+    jm_setMaxDimension_1__hO__xDimension(this_, Dimension__new_2(Integer__sget_MAX_VALUE(), Integer__sget_MAX_VALUE()))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -60,7 +60,7 @@ Function NoMotionRectangleConstraints__new_0() As LongInt
     End If
     Return this_
 End Function
-Function NoMotionRectangleConstraints__m_isValid_3__pOOO(ByVal this_ As LongInt, ByVal p_frame As LongInt, ByVal p_bufferedImage As LongInt, ByVal p_rectangle As LongInt) As LongInt
+Function NoMotionRectangleConstraints__m_isValid_3__pOOO__xLong_BufferedImage_Rectangle(ByVal this_ As LongInt, ByVal p_frame As LongInt, ByVal p_bufferedImage As LongInt, ByVal p_rectangle As LongInt) As LongInt
     Dim l_frame As LongInt = p_frame
     Dim l_bufferedImage As LongInt = p_bufferedImage
     Dim l_rectangle As LongInt = p_rectangle

@@ -60,7 +60,7 @@ Function MirrorMotionGestureEventUtil__new_0() As LongInt
     End If
     Return this_
 End Function
-Function MirrorMotionGestureEventUtil__m_mirrorVerticle_2__pOI(ByVal this_ As LongInt, ByVal p_motionGestureEvent As LongInt, ByVal p_halfWidth As LongInt) As LongInt
+Function MirrorMotionGestureEventUtil__m_mirrorVerticle_2__pOI__xMotionGestureEvent_int(ByVal this_ As LongInt, ByVal p_motionGestureEvent As LongInt, ByVal p_halfWidth As LongInt) As LongInt
     Dim l_motionGestureEvent As LongInt = p_motionGestureEvent
     Dim l_halfWidth As LongInt = p_halfWidth
     Dim l_event As LongInt = jm_getInstance_1__hU(MirrorMotionGestureEventUtil__uget_motionEventCircularPool(this_), jm_getMotionGesture_0(l_motionGestureEvent))
@@ -87,11 +87,11 @@ Function MirrorMotionGestureEventUtil__m_mirrorVerticle_2__pOI(ByVal this_ As Lo
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setPreviousPoint_1__hO(l_event, l_mirroredPreviousPoint)
+    jm_setPreviousPoint_1__hO__xGPoint(l_event, l_mirroredPreviousPoint)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setCurrentPoint_1__hO(l_event, l_mirroredCurrentPoint)
+    jm_setCurrentPoint_1__hO__xGPoint(l_event, l_mirroredCurrentPoint)
     If (jexc <> 0) Then
         Return 0
     End If

@@ -60,17 +60,17 @@ Function RaceTrackPickupLayer__new_0() As LongInt
     End If
     Return this_
 End Function
-Function RaceTrackPickupLayer__m_setTiledLayer_1__pO(ByVal this_ As LongInt, ByVal p_tiledLayer As LongInt) As LongInt
+Function RaceTrackPickupLayer__m_setTiledLayer_1__pO__xAllBinaryTiledLayer(ByVal this_ As LongInt, ByVal p_tiledLayer As LongInt) As LongInt
     Dim l_tiledLayer As LongInt = p_tiledLayer
     Dim l_viewPosition As LongInt = jm_getViewPosition_0(this_)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setTiledLayer_1__hO(l_viewPosition, l_tiledLayer)
+    jm_setTiledLayer_1__hO__xAllBinaryTiledLayer(l_viewPosition, l_tiledLayer)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addListener_1__hO(RaceTrackPickupLayer__uget_viewPositionEventHandler(this_), this_)
+    jm_addListener_1__hO__xAllBinaryLayer(RaceTrackPickupLayer__uget_viewPositionEventHandler(this_), this_)
     If (jexc <> 0) Then
         Return 0
     End If

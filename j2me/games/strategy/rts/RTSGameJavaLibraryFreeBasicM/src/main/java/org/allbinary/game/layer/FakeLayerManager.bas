@@ -57,7 +57,7 @@ Function FakeLayerManager__m_getGeographicMapInterface_0(ByVal this_ As LongInt)
     Return FakeLayerManager__uget_geographicMapInterfaceArray(this_)
     Return 0
 End Function
-Function FakeLayerManager__m_setGeographicMapInterface_1__pA(ByVal this_ As LongInt, ByVal p_geographicMapInterfaceArray As LongInt) As LongInt
+Function FakeLayerManager__m_setGeographicMapInterface_1__pA__xBasicGeographicMapA(ByVal this_ As LongInt, ByVal p_geographicMapInterfaceArray As LongInt) As LongInt
     Dim l_geographicMapInterfaceArray As LongInt = p_geographicMapInterfaceArray
     FakeLayerManager__uset_geographicMapInterfaceArray(this_, l_geographicMapInterfaceArray)
     FakeLayerManager__uset_cachedGeographicMapCellTypes(this_, jr_newArray(jr_alen(FakeLayerManager__uget_geographicMapInterfaceArray(this_))))

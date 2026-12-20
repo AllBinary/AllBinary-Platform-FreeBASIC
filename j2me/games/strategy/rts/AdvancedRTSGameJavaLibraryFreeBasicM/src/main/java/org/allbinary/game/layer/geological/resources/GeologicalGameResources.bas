@@ -62,7 +62,7 @@ Function GeologicalGameResources__init_0(ByVal this_ As LongInt) As LongInt
     Dim l_SIZE_FIVE As LongInt = l_SMALL
     Dim l_SIZE_SIX As LongInt = l_SMALL
     Dim l_SIZE As LongInt = jr_arrayOfN(5, CLngInt(l_SMALL), CLngInt(l_MEDIUM), CLngInt(l_SIZE_FOUR), CLngInt(l_SIZE_FIVE), CLngInt(l_SIZE_SIX))
-    BasicGameResources__m_init_2__hSA(this_, l_ROOT, l_SIZE)
+    BasicGameResources__m_init_2__hSA__xString_StringA(this_, l_ROOT, l_SIZE)
     If (jexc <> 0) Then
         Return 0
     End If

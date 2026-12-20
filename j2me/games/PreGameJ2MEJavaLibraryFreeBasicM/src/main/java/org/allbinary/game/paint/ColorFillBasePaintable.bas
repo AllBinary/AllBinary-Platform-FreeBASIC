@@ -39,7 +39,7 @@ Function ColorFillBasePaintable__init_1(ByVal this_ As LongInt, ByVal p_basicCol
         Return 0
     End If
     ColorFillBasePaintable__initFields(this_)
-    jm_setBasicColorP_1__hO(this_, l_basicColor)
+    jm_setBasicColorP_1__hO__xBasicColor(this_, l_basicColor)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -54,7 +54,7 @@ Function ColorFillBasePaintable__new_1(ByVal p_basicColor As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function ColorFillBasePaintable__m_setBasicColorP_1__pO(ByVal this_ As LongInt, ByVal p_basicColor As LongInt) As LongInt
+Function ColorFillBasePaintable__m_setBasicColorP_1__pO__xBasicColor(ByVal this_ As LongInt, ByVal p_basicColor As LongInt) As LongInt
     Dim l_basicColor As LongInt = p_basicColor
     ColorFillBasePaintable__uset_basicColor(this_, l_basicColor)
     jm_setColor_1__hI(this_, jm_intValue_0(jm_getBasicColorP_0(this_)))
@@ -76,7 +76,7 @@ Function ColorFillBasePaintable__m_setColor_1__pI(ByVal this_ As LongInt, ByVal 
     ColorFillBasePaintable__uset_colorP(this_, l_color)
     Return 0
 End Function
-Function ColorFillBasePaintable__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function ColorFillBasePaintable__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Return 0
 End Function

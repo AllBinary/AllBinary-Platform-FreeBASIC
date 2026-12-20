@@ -59,7 +59,7 @@ Function PointsUtil__s_getInstance_0() As LongInt
     Return PointsUtil__sget_instance()
     Return 0
 End Function
-Function PointsUtil__m_adjustXY_3__pAII(ByVal this_ As LongInt, ByVal p_points As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
+Function PointsUtil__m_adjustXY_3__pAII__xintAAA_int_int(ByVal this_ As LongInt, ByVal p_points As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
     Dim l_points As LongInt = p_points
     Dim l_x As LongInt = p_x
     Dim l_y As LongInt = p_y
@@ -130,13 +130,13 @@ Function PointsUtil__m_adjustXY_3__pAII(ByVal this_ As LongInt, ByVal p_points A
     Return l_newPoints
     Return 0
 End Function
-Function PointsUtil__m_adjust_2__pAI(ByVal this_ As LongInt, ByVal p_points As LongInt, ByVal p_both As LongInt) As LongInt
+Function PointsUtil__m_adjust_2__pAI__xintAA_int(ByVal this_ As LongInt, ByVal p_points As LongInt, ByVal p_both As LongInt) As LongInt
     Dim l_points As LongInt = p_points
     Dim l_both As LongInt = p_both
-    Return jm_adjust_3__hAII(this_, l_points, l_both, l_both)
+    Return jm_adjust_3__hAII__xintAA_int_int(this_, l_points, l_both, l_both)
     Return 0
 End Function
-Function PointsUtil__m_adjust_3__pAII(ByVal this_ As LongInt, ByVal p_points As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
+Function PointsUtil__m_adjust_3__pAII__xintAA_int_int(ByVal this_ As LongInt, ByVal p_points As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
     Dim l_points As LongInt = p_points
     Dim l_x As LongInt = p_x
     Dim l_y As LongInt = p_y

@@ -105,7 +105,7 @@ Function CommandForm__new_4(ByVal p_commandListener As LongInt, ByVal p_formTitl
     End If
     Return this_
 End Function
-Function CommandForm__m_initCommands_1__pO(ByVal this_ As LongInt, ByVal p_cmdListener As LongInt) As LongInt
+Function CommandForm__m_initCommands_1__pO__xCommandListener(ByVal this_ As LongInt, ByVal p_cmdListener As LongInt) As LongInt
     Dim l_cmdListener As LongInt = p_cmdListener
     Return 0
 End Function
@@ -134,13 +134,13 @@ Function CommandForm__m_getSourceId_0(ByVal this_ As LongInt) As LongInt
     Return 0
     Return 0
 End Function
-Function CommandForm__m_addCommand_1__pO(ByVal this_ As LongInt, ByVal p_command As LongInt) As LongInt
+Function CommandForm__m_addCommand_1__pO__xCommand(ByVal this_ As LongInt, ByVal p_command As LongInt) As LongInt
     Dim l_command As LongInt = p_command
-    jm_push_1__hO(CommandForm__uget_commandStack(this_), l_command)
+    jm_push_1__hO__xCommand(CommandForm__uget_commandStack(this_), l_command)
     If (jexc <> 0) Then
         Return 0
     End If
-    Form__m_addCommand_1__hO(this_, l_command)
+    Form__m_addCommand_1__hO__xCommand(this_, l_command)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -153,16 +153,16 @@ Function CommandForm__m_removeAllCommands_0(ByVal this_ As LongInt) As LongInt
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N77903 As Boolean = True
+        Dim jfirst_N78666 As Boolean = True
         Do
-            If (Not jfirst_N77903) Then
+            If (Not jfirst_N78666) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N77903 = False
+            jfirst_N78666 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
-            Form__m_removeCommand_1__hO(this_, jm_pop_0(CommandForm__uget_commandStack(this_)))
+            Form__m_removeCommand_1__hO__xCommand(this_, jm_pop_0(CommandForm__uget_commandStack(this_)))
             If (jexc <> 0) Then
                 Exit Do
             End If

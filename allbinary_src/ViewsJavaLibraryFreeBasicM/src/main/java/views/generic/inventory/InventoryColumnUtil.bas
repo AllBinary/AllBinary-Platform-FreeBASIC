@@ -68,7 +68,7 @@ Function InventoryColumnUtil__s_getInstance_0() As LongInt
     Return InventoryColumnUtil__sget_instance()
     Return 0
 End Function
-Function InventoryColumnUtil__m_getColumnWhereLike_3__pOSS(ByVal this_ As LongInt, ByVal p_inventoryEntity As LongInt, ByVal p_category As LongInt, ByVal p_column As LongInt) As LongInt
+Function InventoryColumnUtil__m_getColumnWhereLike_3__pOSS__xInventoryEntity_String_String(ByVal this_ As LongInt, ByVal p_inventoryEntity As LongInt, ByVal p_category As LongInt, ByVal p_column As LongInt) As LongInt
     Dim l_inventoryEntity As LongInt = p_inventoryEntity
     Dim l_category As LongInt = p_category
     Dim l_column As LongInt = p_column

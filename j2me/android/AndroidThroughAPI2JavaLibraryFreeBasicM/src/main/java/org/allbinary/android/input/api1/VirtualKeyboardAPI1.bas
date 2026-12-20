@@ -67,17 +67,17 @@ Function VirtualKeyboardAPI1__new_1(ByVal p_activity As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function VirtualKeyboardAPI1__m_onVirtualKeyboardEvent_1__pO(ByVal this_ As LongInt, ByVal p_virtualKeyboardEvent As LongInt) As LongInt
+Function VirtualKeyboardAPI1__m_onVirtualKeyboardEvent_1__pO__xVirtualKeyboardEvent(ByVal this_ As LongInt, ByVal p_virtualKeyboardEvent As LongInt) As LongInt
     Dim l_virtualKeyboardEvent As LongInt = p_virtualKeyboardEvent
-    VirtualKeyboard__m_onVirtualKeyboardEvent_1__hO(this_, l_virtualKeyboardEvent)
+    VirtualKeyboard__m_onVirtualKeyboardEvent_1__hO__xVirtualKeyboardEvent(this_, l_virtualKeyboardEvent)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function VirtualKeyboardAPI1__m_onEvent_1__pO(ByVal this_ As LongInt, ByVal p_eventObject As LongInt) As LongInt
+Function VirtualKeyboardAPI1__m_onEvent_1__pO__xAllBinaryEventObject(ByVal this_ As LongInt, ByVal p_eventObject As LongInt) As LongInt
     Dim l_eventObject As LongInt = p_eventObject
-    VirtualKeyboard__m_onEvent_1__hO(this_, l_eventObject)
+    VirtualKeyboard__m_onEvent_1__hO__xAllBinaryEventObject(this_, l_eventObject)
     If (jexc <> 0) Then
         Return 0
     End If

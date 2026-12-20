@@ -68,7 +68,7 @@ Function AssignWaypointsUtil__s_getInstance_0() As LongInt
     Return AssignWaypointsUtil__sget_instance()
     Return 0
 End Function
-Function AssignWaypointsUtil__m_set_2__pOO(ByVal this_ As LongInt, ByVal p_unitLayer As LongInt, ByVal p_ownerAdvancedRTSGameLayer As LongInt) As LongInt
+Function AssignWaypointsUtil__m_set_2__pOO__xUnitLayer_AdvancedRTSGameLayer(ByVal this_ As LongInt, ByVal p_unitLayer As LongInt, ByVal p_ownerAdvancedRTSGameLayer As LongInt) As LongInt
     Dim l_unitLayer As LongInt = p_unitLayer
     Dim l_ownerAdvancedRTSGameLayer As LongInt = p_ownerAdvancedRTSGameLayer
     Do
@@ -82,12 +82,12 @@ Function AssignWaypointsUtil__m_set_2__pOO(ByVal this_ As LongInt, ByVal p_unitL
         End If
         Scope
             Dim l_index As LongInt = ji((jm_size_0(l_list) - 1))
-            Dim jfirst_N79143 As Boolean = True
+            Dim jfirst_N79158 As Boolean = True
             Do
-                If (Not jfirst_N79143) Then
+                If (Not jfirst_N79158) Then
                     l_index = ji((l_index - 1))
                 End If
-                jfirst_N79143 = False
+                jfirst_N79158 = False
                 If (Not jt(jb((l_index >= 0)))) Then
                     Exit Do
                 End If
@@ -95,7 +95,7 @@ Function AssignWaypointsUtil__m_set_2__pOO(ByVal this_ As LongInt, ByVal p_unitL
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                jm_setRtsLayer_1__hO(AssignWaypointsUtil__uget_WAYPOINT_EVENT(this_), l_ownedWaypointLayer)
+                jm_setRtsLayer_1__hO__xRTSLayer(AssignWaypointsUtil__uget_WAYPOINT_EVENT(this_), l_ownedWaypointLayer)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -113,7 +113,7 @@ Function AssignWaypointsUtil__m_set_2__pOO(ByVal this_ As LongInt, ByVal p_unitL
             Exit Do
         End If
         If jt(jb((l_waypointLayer <> NullPathFindingLayer__sget_NULL_PATH_FINDING_LAYER()))) Then
-            jm_setRtsLayer_1__hO(AssignWaypointsUtil__uget_WAYPOINT_EVENT(this_), l_waypointLayer)
+            jm_setRtsLayer_1__hO__xPathFindingLayerInterface(AssignWaypointsUtil__uget_WAYPOINT_EVENT(this_), l_waypointLayer)
             If (jexc <> 0) Then
                 Exit Do
             End If

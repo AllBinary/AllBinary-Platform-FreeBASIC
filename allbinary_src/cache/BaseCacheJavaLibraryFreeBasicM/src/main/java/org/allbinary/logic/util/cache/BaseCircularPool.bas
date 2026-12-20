@@ -64,7 +64,7 @@ Function BaseCircularPool__m_getNextInstance_0(ByVal this_ As LongInt) As LongIn
     Return l_anyType
     Return 0
 End Function
-Function BaseCircularPool__m_init_1__pO(ByVal this_ As LongInt, ByVal p_allBinaryObjectFactoryInterface As LongInt) As LongInt
+Function BaseCircularPool__m_init_1__pO__xAllBinaryObjectFactoryInterface(ByVal this_ As LongInt, ByVal p_allBinaryObjectFactoryInterface As LongInt) As LongInt
     Dim l_allBinaryObjectFactoryInterface As LongInt = p_allBinaryObjectFactoryInterface
     jm_setIndex_1__hI(BaseCircularPool__uget_circularIndexUtil(this_), 0)
     If (jexc <> 0) Then

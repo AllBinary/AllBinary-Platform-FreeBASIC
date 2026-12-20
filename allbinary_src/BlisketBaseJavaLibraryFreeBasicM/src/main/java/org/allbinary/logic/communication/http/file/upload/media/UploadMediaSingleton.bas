@@ -238,7 +238,7 @@ Function UploadMediaSingleton__m_isWriterMedia_2__pSS(ByVal this_ As LongInt, By
     Return jm_isMedia_3__hSSO(this_, l_mediaFileType, l_aMediaType, UploadMediaSingleton__uget_writerFileTypesHashMap(this_))
     Return 0
 End Function
-Function UploadMediaSingleton__m_isMedia_3__pSSO(ByVal this_ As LongInt, ByVal p_mediaFileType As LongInt, ByVal p_aMediaType As LongInt, ByVal p_hashMap As LongInt) As LongInt
+Function UploadMediaSingleton__m_isMedia_3__pSSO__xString_String_HashMap(ByVal this_ As LongInt, ByVal p_mediaFileType As LongInt, ByVal p_aMediaType As LongInt, ByVal p_hashMap As LongInt) As LongInt
     Dim l_mediaFileType As LongInt = p_mediaFileType
     Dim l_aMediaType As LongInt = p_aMediaType
     Dim l_hashMap As LongInt = p_hashMap

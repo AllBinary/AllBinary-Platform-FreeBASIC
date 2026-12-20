@@ -71,7 +71,7 @@ Function ReleaseControlledMotionGestureListener__new_1(ByVal p_signed As LongInt
     End If
     Return this_
 End Function
-Function ReleaseControlledMotionGestureListener__m_onEvent_1__pO(ByVal this_ As LongInt, ByVal p_eventObject As LongInt) As LongInt
+Function ReleaseControlledMotionGestureListener__m_onEvent_1__pO__xAllBinaryEventObject(ByVal this_ As LongInt, ByVal p_eventObject As LongInt) As LongInt
     Dim l_eventObject As LongInt = p_eventObject
     ForcedLogUtil__s_log_2__hSO(jgetf_NOT_IMPLEMENTED(ReleaseControlledMotionGestureListener__uget_commonStrings(this_)), this_)
     If (jexc <> 0) Then
@@ -79,88 +79,88 @@ Function ReleaseControlledMotionGestureListener__m_onEvent_1__pO(ByVal this_ As 
     End If
     Return 0
 End Function
-Function ReleaseControlledMotionGestureListener__m_onUpMotionGestureEvent_1__pO(ByVal this_ As LongInt, ByVal p_ev As LongInt) As LongInt
+Function ReleaseControlledMotionGestureListener__m_onUpMotionGestureEvent_1__pO__xMotionGestureEvent(ByVal this_ As LongInt, ByVal p_ev As LongInt) As LongInt
     Dim l_ev As LongInt = p_ev
-    jm_onMotionGestureEvent_1__hO(this_, l_ev)
+    jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this_, l_ev)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function ReleaseControlledMotionGestureListener__m_onDownMotionGestureEvent_1__pO(ByVal this_ As LongInt, ByVal p_ev As LongInt) As LongInt
+Function ReleaseControlledMotionGestureListener__m_onDownMotionGestureEvent_1__pO__xMotionGestureEvent(ByVal this_ As LongInt, ByVal p_ev As LongInt) As LongInt
     Dim l_ev As LongInt = p_ev
-    jm_onMotionGestureEvent_1__hO(this_, l_ev)
+    jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this_, l_ev)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function ReleaseControlledMotionGestureListener__m_onLeftMotionGestureEvent_1__pO(ByVal this_ As LongInt, ByVal p_ev As LongInt) As LongInt
+Function ReleaseControlledMotionGestureListener__m_onLeftMotionGestureEvent_1__pO__xMotionGestureEvent(ByVal this_ As LongInt, ByVal p_ev As LongInt) As LongInt
     Dim l_ev As LongInt = p_ev
-    jm_onMotionGestureEvent_1__hO(this_, l_ev)
+    jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this_, l_ev)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function ReleaseControlledMotionGestureListener__m_onRightMotionGestureEvent_1__pO(ByVal this_ As LongInt, ByVal p_ev As LongInt) As LongInt
+Function ReleaseControlledMotionGestureListener__m_onRightMotionGestureEvent_1__pO__xMotionGestureEvent(ByVal this_ As LongInt, ByVal p_ev As LongInt) As LongInt
     Dim l_ev As LongInt = p_ev
-    jm_onMotionGestureEvent_1__hO(this_, l_ev)
+    jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this_, l_ev)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function ReleaseControlledMotionGestureListener__m_onDiagonalDownRightMotionGestureEvent_1__pO(ByVal this_ As LongInt, ByVal p_ev As LongInt) As LongInt
+Function ReleaseControlledMotionGestureListener__m_onDiagonalDownRightMotionGestureEvent_1__pO__xMotionGestureEvent(ByVal this_ As LongInt, ByVal p_ev As LongInt) As LongInt
     Dim l_ev As LongInt = p_ev
-    jm_onMotionGestureEvent_1__hO(this_, l_ev)
+    jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this_, l_ev)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function ReleaseControlledMotionGestureListener__m_onDiagonalDownLeftMotionGestureEvent_1__pO(ByVal this_ As LongInt, ByVal p_ev As LongInt) As LongInt
+Function ReleaseControlledMotionGestureListener__m_onDiagonalDownLeftMotionGestureEvent_1__pO__xMotionGestureEvent(ByVal this_ As LongInt, ByVal p_ev As LongInt) As LongInt
     Dim l_ev As LongInt = p_ev
-    jm_onMotionGestureEvent_1__hO(this_, l_ev)
+    jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this_, l_ev)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function ReleaseControlledMotionGestureListener__m_onDiagonalUpRightMotionGestureEvent_1__pO(ByVal this_ As LongInt, ByVal p_ev As LongInt) As LongInt
+Function ReleaseControlledMotionGestureListener__m_onDiagonalUpRightMotionGestureEvent_1__pO__xMotionGestureEvent(ByVal this_ As LongInt, ByVal p_ev As LongInt) As LongInt
     Dim l_ev As LongInt = p_ev
-    jm_onMotionGestureEvent_1__hO(this_, l_ev)
+    jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this_, l_ev)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function ReleaseControlledMotionGestureListener__m_onDiagonalUpLeftMotionGestureEvent_1__pO(ByVal this_ As LongInt, ByVal p_ev As LongInt) As LongInt
+Function ReleaseControlledMotionGestureListener__m_onDiagonalUpLeftMotionGestureEvent_1__pO__xMotionGestureEvent(ByVal this_ As LongInt, ByVal p_ev As LongInt) As LongInt
     Dim l_ev As LongInt = p_ev
-    jm_onMotionGestureEvent_1__hO(this_, l_ev)
+    jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this_, l_ev)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function ReleaseControlledMotionGestureListener__m_onPressedMotionGestureEvent_1__pO(ByVal this_ As LongInt, ByVal p_ev As LongInt) As LongInt
+Function ReleaseControlledMotionGestureListener__m_onPressedMotionGestureEvent_1__pO__xMotionGestureEvent(ByVal this_ As LongInt, ByVal p_ev As LongInt) As LongInt
     Dim l_ev As LongInt = p_ev
     ReleaseControlledMotionGestureListener__uset_isMouseGestureOccurring(this_, 1)
     ReleaseControlledMotionGestureListener__uset_currentMotionGesture(this_, jgetf_NO_MOTION(TouchMotionGestureFactory__s_getInstance_0()))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_onMotionGestureEvent_1__hO(this_, l_ev)
+    jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this_, l_ev)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function ReleaseControlledMotionGestureListener__m_onScrolledMotionGestureEvent_1__pO(ByVal this_ As LongInt, ByVal p_motionGestureEvent As LongInt) As LongInt
+Function ReleaseControlledMotionGestureListener__m_onScrolledMotionGestureEvent_1__pO__xMotionGestureEvent(ByVal this_ As LongInt, ByVal p_motionGestureEvent As LongInt) As LongInt
     Dim l_motionGestureEvent As LongInt = p_motionGestureEvent
     Return 0
 End Function
-Function ReleaseControlledMotionGestureListener__m_released_1__pO(ByVal this_ As LongInt, ByVal p_ev As LongInt) As LongInt
+Function ReleaseControlledMotionGestureListener__m_released_1__pO__xMotionGestureEvent(ByVal this_ As LongInt, ByVal p_ev As LongInt) As LongInt
     Dim l_ev As LongInt = p_ev
     Do
         If jt(jb((ReleaseControlledMotionGestureListener__uget_isMouseGestureOccurring(this_) = 0))) Then
@@ -190,7 +190,7 @@ Function ReleaseControlledMotionGestureListener__m_released_1__pO(ByVal this_ As
     End If
     Return 0
 End Function
-Function ReleaseControlledMotionGestureListener__m_onMotionGestureEvent_1__pO(ByVal this_ As LongInt, ByVal p_ev As LongInt) As LongInt
+Function ReleaseControlledMotionGestureListener__m_onMotionGestureEvent_1__pO__xMotionGestureEvent(ByVal this_ As LongInt, ByVal p_ev As LongInt) As LongInt
     Dim l_ev As LongInt = p_ev
     If jt(jb((ReleaseControlledMotionGestureListener__uget_isMouseGestureOccurring(this_) = 0))) Then
         Return 0
@@ -200,12 +200,12 @@ Function ReleaseControlledMotionGestureListener__m_onMotionGestureEvent_1__pO(By
         Return 0
     End If
     If jt(jb((l_motionGestureInput = jgetf_PRESSED(TouchMotionGestureFactory__s_getInstance_0())))) Then
-        jm_onPressedMotionGestureEvent_1__hO(this_, l_ev)
+        jm_onPressedMotionGestureEvent_1__hO__xMotionGestureEvent(this_, l_ev)
         If (jexc <> 0) Then
             Return 0
         End If
     ElseIf jt(jb((l_motionGestureInput = jgetf_RELEASED(TouchMotionGestureFactory__s_getInstance_0())))) Then
-        jm_released_1__hO(this_, l_ev)
+        jm_released_1__hO__xMotionGestureEvent(this_, l_ev)
         If (jexc <> 0) Then
             Return 0
         End If

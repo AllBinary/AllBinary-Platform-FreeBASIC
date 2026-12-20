@@ -45,24 +45,24 @@ Function CollidableWaypointBehavior__new_1(ByVal p_collidable As LongInt) As Lon
     End If
     Return this_
 End Function
-Function CollidableWaypointBehavior__m_isCollision_2__pOO(ByVal this_ As LongInt, ByVal p_ownerLayer As LongInt, ByVal p_collisionLayer As LongInt) As LongInt
+Function CollidableWaypointBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(ByVal this_ As LongInt, ByVal p_ownerLayer As LongInt, ByVal p_collisionLayer As LongInt) As LongInt
     Dim l_ownerLayer As LongInt = p_ownerLayer
     Dim l_collisionLayer As LongInt = p_collisionLayer
     Return 0
     Return 0
 End Function
-Function CollidableWaypointBehavior__m_collide_2__pOO(ByVal this_ As LongInt, ByVal p_ownerLayer As LongInt, ByVal p_collisionLayer As LongInt) As LongInt
+Function CollidableWaypointBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(ByVal this_ As LongInt, ByVal p_ownerLayer As LongInt, ByVal p_collisionLayer As LongInt) As LongInt
     Dim l_ownerLayer As LongInt = p_ownerLayer
     Dim l_collisionLayer As LongInt = p_collisionLayer
     Return 0
 End Function
-Function CollidableWaypointBehavior__m_isCollisionInterface_2__pOO(ByVal this_ As LongInt, ByVal p_ownerLayer As LongInt, ByVal p_collidableInterface As LongInt) As LongInt
+Function CollidableWaypointBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(ByVal this_ As LongInt, ByVal p_ownerLayer As LongInt, ByVal p_collidableInterface As LongInt) As LongInt
     Dim l_ownerLayer As LongInt = p_ownerLayer
     Dim l_collidableInterface As LongInt = p_collidableInterface
     Return 0
     Return 0
 End Function
-Function CollidableWaypointBehavior__m_collideInterface_2__pOO(ByVal this_ As LongInt, ByVal p_ownerLayer As LongInt, ByVal p_collidableInterface As LongInt) As LongInt
+Function CollidableWaypointBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(ByVal this_ As LongInt, ByVal p_ownerLayer As LongInt, ByVal p_collidableInterface As LongInt) As LongInt
     Dim l_ownerLayer As LongInt = p_ownerLayer
     Dim l_collidableInterface As LongInt = p_collidableInterface
     Return 0

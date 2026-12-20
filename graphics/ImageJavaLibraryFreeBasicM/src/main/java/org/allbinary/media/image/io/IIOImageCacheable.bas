@@ -51,9 +51,9 @@ Function IIOImageCacheable__m_getKey_0(ByVal this_ As LongInt) As LongInt
     Return IIOImageCacheable__uget_key(this_)
     Return 0
 End Function
-Function IIOImageCacheable__m_setBufferedImage_1__pO(ByVal this_ As LongInt, ByVal p_bufferedImage As LongInt) As LongInt
+Function IIOImageCacheable__m_setBufferedImage_1__pO__xBufferedImage(ByVal this_ As LongInt, ByVal p_bufferedImage As LongInt) As LongInt
     Dim l_bufferedImage As LongInt = p_bufferedImage
-    jm_setIioImage_1__hO(this_, IIOImage__new_3(l_bufferedImage, 0, 0))
+    jm_setIioImage_1__hO__xIIOImage(this_, IIOImage__new_3(l_bufferedImage, 0, 0))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -63,7 +63,7 @@ Function IIOImageCacheable__m_getIioImage_0(ByVal this_ As LongInt) As LongInt
     Return IIOImageCacheable__uget_iioImage(this_)
     Return 0
 End Function
-Function IIOImageCacheable__m_setIioImage_1__pO(ByVal this_ As LongInt, ByVal p_iioImage As LongInt) As LongInt
+Function IIOImageCacheable__m_setIioImage_1__pO__xIIOImage(ByVal this_ As LongInt, ByVal p_iioImage As LongInt) As LongInt
     Dim l_iioImage As LongInt = p_iioImage
     IIOImageCacheable__uset_iioImage(this_, l_iioImage)
     Return 0

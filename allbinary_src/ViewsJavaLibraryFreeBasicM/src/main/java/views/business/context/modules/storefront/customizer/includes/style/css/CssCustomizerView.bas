@@ -51,7 +51,7 @@ Function CssCustomizerView__new_1(ByVal p_transformInfoInterface As LongInt) As 
     Return this_
 End Function
 Function CssCustomizerView__m_addDomNodeInterfaces_0(ByVal this_ As LongInt) As LongInt
-    jm_addDomNodeInterface_1__hO(this_, CssCustomizerView__uget_styleValidationInterface(this_))
+    jm_addDomNodeInterface_1__hO__xDomNodeInterface(this_, CssCustomizerView__uget_styleValidationInterface(this_))
     If (jexc <> 0) Then
         Return 0
     End If

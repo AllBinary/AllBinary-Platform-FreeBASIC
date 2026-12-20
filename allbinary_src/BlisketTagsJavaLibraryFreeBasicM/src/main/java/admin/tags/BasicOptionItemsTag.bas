@@ -34,11 +34,11 @@ Function BasicOptionItemsTag__init_0(ByVal this_ As LongInt) As LongInt
         Return 0
     End If
     BasicOptionItemsTag__initFields(this_)
-    jm_setTagHelperFactory_1__hO(this_, BasicOptionItemsHelperFactory__new_0())
+    jm_setTagHelperFactory_1__hO__xBasicOptionItemsHelperFactory(this_, BasicOptionItemsHelperFactory__new_0())
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setTagRequestHelperFactory_1__hO(this_, BasicOptionItemsRequestHelperFactory__new_0())
+    jm_setTagRequestHelperFactory_1__hO__xBasicOptionItemsRequestHelperFactory(this_, BasicOptionItemsRequestHelperFactory__new_0())
     If (jexc <> 0) Then
         Return 0
     End If

@@ -57,7 +57,7 @@ Function CreateUserFactory__s_getInstance_1__pO(ByVal p_hashMap As LongInt) As L
             If (jexc <> 0) Then
                 Return 0
             End If
-            Return jm_getInstance_1__hO(jm_getUserFactory_0(l_role), l_hashMap)
+            Return jm_getInstance_1__hO__xHashMap(jm_getUserFactory_0(l_role), l_hashMap)
         Else
             jthrow(Exception__new_1(jr_str(!"No Role Specified")))
             If (jexc <> 0) Then

@@ -47,7 +47,7 @@ Function TransformInfoInterfaceView__new_1(ByVal p_transformInfoInterface As Lon
     End If
     Return this_
 End Function
-Function TransformInfoInterfaceView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function TransformInfoInterfaceView__m_toXmlNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Return ModDomHelper__s_createNameValueNodes_3__hOSU(l_document, jgetf_NAME(TransformInfoData__s_getInstance_0()), jm_toHashMap_0(TransformInfoInterfaceView__uget_transformInfoInterface(this_)))
     Return 0

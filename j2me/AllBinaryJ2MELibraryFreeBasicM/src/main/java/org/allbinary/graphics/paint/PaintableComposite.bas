@@ -47,7 +47,7 @@ Function PaintableComposite__new_1(ByVal p_paintableArray As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function PaintableComposite__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function PaintableComposite__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Scope
         Dim l_index As LongInt = ji((jr_alen(PaintableComposite__uget_paintableArray(this_)) - 1))
@@ -60,7 +60,7 @@ Function PaintableComposite__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graph
             If (Not jt(jb((l_index >= 0)))) Then
                 Exit Do
             End If
-            jm_paint_1__hO(jr_aget(PaintableComposite__uget_paintableArray(this_), l_index), l_graphics)
+            jm_paint_1__hO__xGraphics(jr_aget(PaintableComposite__uget_paintableArray(this_), l_index), l_graphics)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -71,7 +71,7 @@ Function PaintableComposite__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graph
     End If
     Return 0
 End Function
-Function PaintableComposite__m_paintThreed_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function PaintableComposite__m_paintThreed_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Scope
         Dim l_index As LongInt = ji((jr_alen(PaintableComposite__uget_paintableArray(this_)) - 1))
@@ -84,7 +84,7 @@ Function PaintableComposite__m_paintThreed_1__pO(ByVal this_ As LongInt, ByVal p
             If (Not jt(jb((l_index >= 0)))) Then
                 Exit Do
             End If
-            jm_paintThreed_1__hO(jr_aget(PaintableComposite__uget_paintableArray(this_), l_index), l_graphics)
+            jm_paintThreed_1__hO__xGraphics(jr_aget(PaintableComposite__uget_paintableArray(this_), l_index), l_graphics)
             If (jexc <> 0) Then
                 Exit Do
             End If

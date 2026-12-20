@@ -64,7 +64,7 @@ Function BasicGeographicMapUtil__s_getInstance_0() As LongInt
     Return BasicGeographicMapUtil__sget_instance()
     Return 0
 End Function
-Function BasicGeographicMapUtil__m_getBorderingRow_2__pIO(ByVal this_ As LongInt, ByVal p_direction As LongInt, ByVal p_oldGeographicMapCellPosition As LongInt) As LongInt
+Function BasicGeographicMapUtil__m_getBorderingRow_2__pIO__xint_GeographicMapCellPosition(ByVal this_ As LongInt, ByVal p_direction As LongInt, ByVal p_oldGeographicMapCellPosition As LongInt) As LongInt
     Dim l_direction As LongInt = p_direction
     Dim l_oldGeographicMapCellPosition As LongInt = p_oldGeographicMapCellPosition
     Dim l_LOCATION_CHANGE As LongInt = 1
@@ -92,7 +92,7 @@ Function BasicGeographicMapUtil__m_getBorderingRow_2__pIO(ByVal this_ As LongInt
     End If
     Return 0
 End Function
-Function BasicGeographicMapUtil__m_getBorderingColumn_2__pIO(ByVal this_ As LongInt, ByVal p_direction As LongInt, ByVal p_oldGeographicMapCellPosition As LongInt) As LongInt
+Function BasicGeographicMapUtil__m_getBorderingColumn_2__pIO__xint_GeographicMapCellPosition(ByVal this_ As LongInt, ByVal p_direction As LongInt, ByVal p_oldGeographicMapCellPosition As LongInt) As LongInt
     Dim l_direction As LongInt = p_direction
     Dim l_oldGeographicMapCellPosition As LongInt = p_oldGeographicMapCellPosition
     Dim l_LOCATION_CHANGE As LongInt = 1
@@ -120,7 +120,7 @@ Function BasicGeographicMapUtil__m_getBorderingColumn_2__pIO(ByVal this_ As Long
     End If
     Return 0
 End Function
-Function BasicGeographicMapUtil__m_isSameCellPosition_2__pOO(ByVal this_ As LongInt, ByVal p_fromGeographicMapCellPosition As LongInt, ByVal p_toGeographicMapCellPosition As LongInt) As LongInt
+Function BasicGeographicMapUtil__m_isSameCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition(ByVal this_ As LongInt, ByVal p_fromGeographicMapCellPosition As LongInt, ByVal p_toGeographicMapCellPosition As LongInt) As LongInt
     Dim l_fromGeographicMapCellPosition As LongInt = p_fromGeographicMapCellPosition
     Dim l_toGeographicMapCellPosition As LongInt = p_toGeographicMapCellPosition
     Dim l_fromColumn As LongInt = jm_getColumn_0(l_fromGeographicMapCellPosition)
@@ -146,16 +146,16 @@ Function BasicGeographicMapUtil__m_isSameCellPosition_2__pOO(ByVal this_ As Long
     End If
     Return 0
 End Function
-Function BasicGeographicMapUtil__m_createAllBinaryTiledLayerArray_1__pA(ByVal this_ As LongInt, ByVal p_geographicMapInterfaceArray As LongInt) As LongInt
+Function BasicGeographicMapUtil__m_createAllBinaryTiledLayerArray_1__pA__xBasicGeographicMapA(ByVal this_ As LongInt, ByVal p_geographicMapInterfaceArray As LongInt) As LongInt
     Dim l_geographicMapInterfaceArray As LongInt = p_geographicMapInterfaceArray
     Dim l_tiledLayerArray As LongInt = jr_newArray(jr_alen(l_geographicMapInterfaceArray))
     If (jexc <> 0) Then
         Return 0
     End If
-    Return jm_getAllBinaryTiledLayerArray_3__hAAI(this_, l_geographicMapInterfaceArray, l_tiledLayerArray, 0)
+    Return jm_getAllBinaryTiledLayerArray_3__hAAI__xBasicGeographicMapA_LayerA_int(this_, l_geographicMapInterfaceArray, l_tiledLayerArray, 0)
     Return 0
 End Function
-Function BasicGeographicMapUtil__m_getAllBinaryTiledLayerArray_3__pAAI(ByVal this_ As LongInt, ByVal p_geographicMapInterfaceArray As LongInt, ByVal p_tiledLayerArray As LongInt, ByVal p_startIndex As LongInt) As LongInt
+Function BasicGeographicMapUtil__m_getAllBinaryTiledLayerArray_3__pAAI__xBasicGeographicMapA_LayerA_int(ByVal this_ As LongInt, ByVal p_geographicMapInterfaceArray As LongInt, ByVal p_tiledLayerArray As LongInt, ByVal p_startIndex As LongInt) As LongInt
     Dim l_geographicMapInterfaceArray As LongInt = p_geographicMapInterfaceArray
     Dim l_tiledLayerArray As LongInt = p_tiledLayerArray
     Dim l_startIndex As LongInt = p_startIndex
@@ -186,7 +186,7 @@ Function BasicGeographicMapUtil__m_getAllBinaryTiledLayerArray_3__pAAI(ByVal thi
     Return l_tiledLayerArray
     Return 0
 End Function
-Function BasicGeographicMapUtil__m_move_3__pAII(ByVal this_ As LongInt, ByVal p_geographicMapInterfaceArray As LongInt, ByVal p_dx As LongInt, ByVal p_dy As LongInt) As LongInt
+Function BasicGeographicMapUtil__m_move_3__pAII__xBasicGeographicMapA_int_int(ByVal this_ As LongInt, ByVal p_geographicMapInterfaceArray As LongInt, ByVal p_dx As LongInt, ByVal p_dy As LongInt) As LongInt
     Dim l_geographicMapInterfaceArray As LongInt = p_geographicMapInterfaceArray
     Dim l_dx As LongInt = p_dx
     Dim l_dy As LongInt = p_dy
@@ -215,7 +215,7 @@ Function BasicGeographicMapUtil__m_move_3__pAII(ByVal this_ As LongInt, ByVal p_
     End If
     Return 0
 End Function
-Function BasicGeographicMapUtil__m_setPosition_3__pAII(ByVal this_ As LongInt, ByVal p_geographicMapInterfaceArray As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
+Function BasicGeographicMapUtil__m_setPosition_3__pAII__xBasicGeographicMapA_int_int(ByVal this_ As LongInt, ByVal p_geographicMapInterfaceArray As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
     Dim l_geographicMapInterfaceArray As LongInt = p_geographicMapInterfaceArray
     Dim l_x As LongInt = p_x
     Dim l_y As LongInt = p_y

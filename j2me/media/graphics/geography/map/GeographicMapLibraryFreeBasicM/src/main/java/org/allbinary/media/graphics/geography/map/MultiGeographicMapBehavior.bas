@@ -43,7 +43,7 @@ Function MultiGeographicMapBehavior__new_0() As LongInt
     End If
     Return this_
 End Function
-Function MultiGeographicMapBehavior__m_getCellTypeAt_3__pAAO(ByVal this_ As LongInt, ByVal p_geographicMapInterfaceArray As LongInt, ByVal p_geographicMapCellTypeArray As LongInt, ByVal p_geographicMapCellPosition As LongInt) As LongInt
+Function MultiGeographicMapBehavior__m_getCellTypeAt_3__pAAO__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition(ByVal this_ As LongInt, ByVal p_geographicMapInterfaceArray As LongInt, ByVal p_geographicMapCellTypeArray As LongInt, ByVal p_geographicMapCellPosition As LongInt) As LongInt
     Dim l_geographicMapInterfaceArray As LongInt = p_geographicMapInterfaceArray
     Dim l_geographicMapCellTypeArray As LongInt = p_geographicMapCellTypeArray
     Dim l_geographicMapCellPosition As LongInt = p_geographicMapCellPosition
@@ -57,7 +57,7 @@ Function MultiGeographicMapBehavior__m_getCellTypeAt_3__pAAO(ByVal this_ As Long
             If (Not jt(jb((jr_predec(l_index) >= 0)))) Then
                 Exit Do
             End If
-            l_cellType = jm_getCellTypeAt_1__hO(jr_aget(l_geographicMapInterfaceArray, l_index), l_geographicMapCellPosition)
+            l_cellType = jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(jr_aget(l_geographicMapInterfaceArray, l_index), l_geographicMapCellPosition)
             If (jexc <> 0) Then
                 Exit Do
             End If

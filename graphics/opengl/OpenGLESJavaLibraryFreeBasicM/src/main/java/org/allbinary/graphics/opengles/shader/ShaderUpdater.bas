@@ -68,7 +68,7 @@ Function ShaderUpdater__s_getInstance_0() As LongInt
     Return ShaderUpdater__sget_instance()
     Return 0
 End Function
-Function ShaderUpdater__m_onSurfaceCreated_2__pOO(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_eglConfig As LongInt) As LongInt
+Function ShaderUpdater__m_onSurfaceCreated_2__pOO__xGL10_EGLConfig(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_eglConfig As LongInt) As LongInt
     Dim l_gl As LongInt = p_gl
     Dim l_eglConfig As LongInt = p_eglConfig
     Return 0

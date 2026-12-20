@@ -63,7 +63,7 @@ Function GameInitializedEvent__m_getLevel_0(ByVal this_ As LongInt) As LongInt
     Return GameInitializedEvent__uget_level(this_)
     Return 0
 End Function
-Function GameInitializedEvent__m_setResourceLoadingLevel_1__pO(ByVal this_ As LongInt, ByVal p_resourceLoadingLevel As LongInt) As LongInt
+Function GameInitializedEvent__m_setResourceLoadingLevel_1__pO__xResourceLoadingLevel(ByVal this_ As LongInt, ByVal p_resourceLoadingLevel As LongInt) As LongInt
     Dim l_resourceLoadingLevel As LongInt = p_resourceLoadingLevel
     GameInitializedEvent__uset_resourceLoadingLevel(this_, l_resourceLoadingLevel)
     GameInitializedEvent__uset_level(this_, jm_getLevel_0(GameInitializedEvent__uget_resourceLoadingLevel(this_)))

@@ -75,7 +75,7 @@ Function InitDbHelperFactory__s_getInstance_2__pOO(ByVal p_abeClientInformation 
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_anyType As LongInt = jm_getInstance_4__hOSAA(AbeFactory__s_getInstance_0(), l_abeClientInformation, InitDbHelperFactory__uget_CLASSNAME(0), l_classes, l_params)
+    Dim l_anyType As LongInt = jm_getInstance_4__hOSAA__xAbeClientInformationInterface_String_ClassA_AnyA(AbeFactory__s_getInstance_0(), l_abeClientInformation, InitDbHelperFactory__uget_CLASSNAME(0), l_classes, l_params)
     If (jexc <> 0) Then
         Return 0
     End If

@@ -60,23 +60,23 @@ Function PathGenerator__new_0() As LongInt
     End If
     Return this_
 End Function
-Function PathGenerator__m_init_2__pOI(ByVal this_ As LongInt, ByVal p_geographicMapInterface As LongInt, ByVal p_totalPaths As LongInt) As LongInt
+Function PathGenerator__m_init_2__pOI__xAny_int(ByVal this_ As LongInt, ByVal p_geographicMapInterface As LongInt, ByVal p_totalPaths As LongInt) As LongInt
     Dim l_geographicMapInterface As LongInt = p_geographicMapInterface
     Dim l_totalPaths As LongInt = p_totalPaths
     Return 0
 End Function
-Function PathGenerator__m_getInstanceNoCache_3__pOOI(ByVal this_ As LongInt, ByVal p_geographicMapInterface As LongInt, ByVal p_pathFindingInfo As LongInt, ByVal p_totalPaths As LongInt) As LongInt
+Function PathGenerator__m_getInstanceNoCache_3__pOOI__xBasicGeographicMap_PathFindingInfo_int(ByVal this_ As LongInt, ByVal p_geographicMapInterface As LongInt, ByVal p_pathFindingInfo As LongInt, ByVal p_totalPaths As LongInt) As LongInt
     Dim l_geographicMapInterface As LongInt = p_geographicMapInterface
     Dim l_pathFindingInfo As LongInt = p_pathFindingInfo
     Dim l_totalPaths As LongInt = p_totalPaths
-    Dim l_geographicMapCellPositionBasicArrayList As LongInt = jm_create_3__hOOI(this_, l_geographicMapInterface, l_pathFindingInfo, l_totalPaths)
+    Dim l_geographicMapCellPositionBasicArrayList As LongInt = jm_create_3__hOOI__xBasicGeographicMap_PathFindingInfo_int(this_, l_geographicMapInterface, l_pathFindingInfo, l_totalPaths)
     If (jexc <> 0) Then
         Return 0
     End If
     Return l_geographicMapCellPositionBasicArrayList
     Return 0
 End Function
-Function PathGenerator__m_createList_4__pOOOI(ByVal this_ As LongInt, ByVal p_geographicMapInterface As LongInt, ByVal p_geographicMapCellHistory As LongInt, ByVal p_pathFindingInfo As LongInt, ByVal p_totalPaths As LongInt) As LongInt
+Function PathGenerator__m_createList_4__pOOOI__xBasicGeographicMap_GeographicMapCellHistory_PathFindingInfo_int(ByVal this_ As LongInt, ByVal p_geographicMapInterface As LongInt, ByVal p_geographicMapCellHistory As LongInt, ByVal p_pathFindingInfo As LongInt, ByVal p_totalPaths As LongInt) As LongInt
     Dim l_geographicMapInterface As LongInt = p_geographicMapInterface
     Dim l_geographicMapCellHistory As LongInt = p_geographicMapCellHistory
     Dim l_pathFindingInfo As LongInt = p_pathFindingInfo
@@ -87,7 +87,7 @@ Function PathGenerator__m_createList_4__pOOOI(ByVal this_ As LongInt, ByVal p_ge
     End If
     Return 0
 End Function
-Function PathGenerator__m_create_3__pOOI(ByVal this_ As LongInt, ByVal p_geographicMapInterface As LongInt, ByVal p_pathFindingInfo As LongInt, ByVal p_totalPaths As LongInt) As LongInt
+Function PathGenerator__m_create_3__pOOI__xBasicGeographicMap_PathFindingInfo_int(ByVal this_ As LongInt, ByVal p_geographicMapInterface As LongInt, ByVal p_pathFindingInfo As LongInt, ByVal p_totalPaths As LongInt) As LongInt
     Dim l_geographicMapInterface As LongInt = p_geographicMapInterface
     Dim l_pathFindingInfo As LongInt = p_pathFindingInfo
     Dim l_totalPaths As LongInt = p_totalPaths
@@ -103,14 +103,14 @@ Function PathGenerator__m_create_3__pOOI(ByVal this_ As LongInt, ByVal p_geograp
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_geographicMapCellPositionBasicArrayList As LongInt = jm_searchTotalPath_3__hOOI(l_geographicPathFinderInterface, l_startPathFindingNodeList, l_endPathFindingNodeList, l_totalPaths)
+    Dim l_geographicMapCellPositionBasicArrayList As LongInt = jm_searchTotalPath_3__hOOI__xBasicArrayList_BasicArrayList_int(l_geographicPathFinderInterface, l_startPathFindingNodeList, l_endPathFindingNodeList, l_totalPaths)
     If (jexc <> 0) Then
         Return 0
     End If
     Return l_geographicMapCellPositionBasicArrayList
     Return 0
 End Function
-Function PathGenerator__m_createN_4__pOOIO(ByVal this_ As LongInt, ByVal p_geographicMapInterface As LongInt, ByVal p_pathFindingInfo As LongInt, ByVal p_totalPaths As LongInt, ByVal p_multipassState As LongInt) As LongInt
+Function PathGenerator__m_createN_4__pOOIO__xBasicGeographicMap_PathFindingInfo_int_MultipassState(ByVal this_ As LongInt, ByVal p_geographicMapInterface As LongInt, ByVal p_pathFindingInfo As LongInt, ByVal p_totalPaths As LongInt, ByVal p_multipassState As LongInt) As LongInt
     Dim l_geographicMapInterface As LongInt = p_geographicMapInterface
     Dim l_pathFindingInfo As LongInt = p_pathFindingInfo
     Dim l_totalPaths As LongInt = p_totalPaths
@@ -127,14 +127,14 @@ Function PathGenerator__m_createN_4__pOOIO(ByVal this_ As LongInt, ByVal p_geogr
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_geographicMapCellPositionBasicArrayList As LongInt = jm_searchTotalPathN_4__hOOIO(l_geographicPathFinderInterface, l_startPathFindingNodeList, l_endPathFindingNodeList, l_totalPaths, l_multipassState)
+    Dim l_geographicMapCellPositionBasicArrayList As LongInt = jm_searchTotalPathN_4__hOOIO__xBasicArrayList_BasicArrayList_int_MultipassState(l_geographicPathFinderInterface, l_startPathFindingNodeList, l_endPathFindingNodeList, l_totalPaths, l_multipassState)
     If (jexc <> 0) Then
         Return 0
     End If
     Return l_geographicMapCellPositionBasicArrayList
     Return 0
 End Function
-Function PathGenerator__m_isValid_2__pOO(ByVal this_ As LongInt, ByVal p_pathList As LongInt, ByVal p_geographicMapCellHistory As LongInt) As LongInt
+Function PathGenerator__m_isValid_2__pOO__xBasicArrayList_GeographicMapCellHistory(ByVal this_ As LongInt, ByVal p_pathList As LongInt, ByVal p_geographicMapCellHistory As LongInt) As LongInt
     Dim l_pathList As LongInt = p_pathList
     Dim l_geographicMapCellHistory As LongInt = p_geographicMapCellHistory
     jthrow(RuntimeException__new_0())

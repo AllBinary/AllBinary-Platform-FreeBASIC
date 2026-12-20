@@ -59,7 +59,7 @@ Function AboutPaintableFactory__init_0(ByVal this_ As LongInt) As LongInt
         Return 0
     End If
     Dim l_DEVELOPERS As LongInt = jr_arrayOfN(2, CLngInt(jr_str(!"Developed By:")), CLngInt(jr_str(!"Travis Berthelot")))
-    AboutPaintableFactory__uset_paintableArray(this_, jm_getPaintableArrayInstance_0(AboutPaintable__s_getInstance_2__hAA(l_INFO, l_DEVELOPERS)))
+    AboutPaintableFactory__uset_paintableArray(this_, jm_getPaintableArrayInstance_0(AboutPaintable__s_getInstance_2__hAA__xStringA_StringA(l_INFO, l_DEVELOPERS)))
     If (jexc <> 0) Then
         Return 0
     End If

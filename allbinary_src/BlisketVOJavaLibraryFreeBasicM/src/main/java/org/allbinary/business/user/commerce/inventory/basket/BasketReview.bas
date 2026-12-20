@@ -53,9 +53,9 @@ Function BasketReview__m_isValid_0(ByVal this_ As LongInt) As LongInt
     Return 1
     Return 0
 End Function
-Function BasketReview__m_addItem_1__pO(ByVal this_ As LongInt, ByVal p_item As LongInt) As LongInt
+Function BasketReview__m_addItem_1__pO__xItem(ByVal this_ As LongInt, ByVal p_item As LongInt) As LongInt
     Dim l_item As LongInt = p_item
-    jm_add_1__hO(BasketReview__uget_items(this_), l_item)
+    jm_add_1__hO__xItem(BasketReview__uget_items(this_), l_item)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -74,12 +74,12 @@ Function BasketReview__m_removeItem_1__pS(ByVal this_ As LongInt, ByVal p_id As 
     Dim l_size As LongInt = jr_alen(l_itemArray)
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N72493 As Boolean = True
+        Dim jfirst_N73337 As Boolean = True
         Do
-            If (Not jfirst_N72493) Then
+            If (Not jfirst_N73337) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N72493 = False
+            jfirst_N73337 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -88,7 +88,7 @@ Function BasketReview__m_removeItem_1__pS(ByVal this_ As LongInt, ByVal p_id As 
                 Exit Do
             End If
             If jt(jb((jm_compareTo_1__hS(jm_getId_0(l_item), l_id) = 0))) Then
-                jm_remove_1__hO(BasketReview__uget_items(this_), l_item)
+                jm_remove_1__hO__xItem(BasketReview__uget_items(this_), l_item)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -110,12 +110,12 @@ Function BasketReview__m_adjustItem_2__pSS(ByVal this_ As LongInt, ByVal p_id As
     Dim l_size As LongInt = jr_alen(l_itemArray)
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N72864 As Boolean = True
+        Dim jfirst_N73708 As Boolean = True
         Do
-            If (Not jfirst_N72864) Then
+            If (Not jfirst_N73708) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N72864 = False
+            jfirst_N73708 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -145,12 +145,12 @@ Function BasketReview__m_getTotalWeight_0(ByVal this_ As LongInt) As LongInt
     Dim l_size As LongInt = jr_alen(l_itemArray)
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N73276 As Boolean = True
+        Dim jfirst_N74120 As Boolean = True
         Do
-            If (Not jfirst_N73276) Then
+            If (Not jfirst_N74120) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N73276 = False
+            jfirst_N74120 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -186,12 +186,12 @@ Function BasketReview__m_getIds_0(ByVal this_ As LongInt) As LongInt
     Dim l_size As LongInt = jr_alen(l_itemArray)
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N73741 As Boolean = True
+        Dim jfirst_N74585 As Boolean = True
         Do
-            If (Not jfirst_N73741) Then
+            If (Not jfirst_N74585) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N73741 = False
+            jfirst_N74585 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -220,12 +220,12 @@ Function BasketReview__m_getNumberOf_1__pS(ByVal this_ As LongInt, ByVal p_id As
     Dim l_size As LongInt = jr_alen(l_itemArray)
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N74071 As Boolean = True
+        Dim jfirst_N74915 As Boolean = True
         Do
-            If (Not jfirst_N74071) Then
+            If (Not jfirst_N74915) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N74071 = False
+            jfirst_N74915 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -244,7 +244,7 @@ Function BasketReview__m_getNumberOf_1__pS(ByVal this_ As LongInt, ByVal p_id As
     Return Integer__new_1(0)
     Return 0
 End Function
-Function BasketReview__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function BasketReview__m_toXmlNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Dim l_node As LongInt = jm_createElement_1__hS(l_document, BasketData__sget_BASKET())
     If (jexc <> 0) Then
@@ -257,12 +257,12 @@ Function BasketReview__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_documen
     Dim l_size As LongInt = jr_alen(l_itemArray)
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N74533 As Boolean = True
+        Dim jfirst_N75377 As Boolean = True
         Do
-            If (Not jfirst_N74533) Then
+            If (Not jfirst_N75377) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N74533 = False
+            jfirst_N75377 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -270,7 +270,7 @@ Function BasketReview__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_documen
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(ItemView__new_2(l_item, BasicArrayListD__new_0()), l_document))
+            jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(ItemView__new_2(l_item, BasicArrayListD__new_0()), l_document))
             If (jexc <> 0) Then
                 Exit Do
             End If

@@ -111,11 +111,11 @@ Function InitializeCloud__m_initialize_5__pSZZII(ByVal this_ As LongInt, ByVal p
             If (jexc <> 0) Then
                 Exit Do
             End If
-            Dim l_file As LongInt = AbFile__s_createAbFileFromAbPath_1__hO(l_path)
+            Dim l_file As LongInt = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_path)
             If (jexc <> 0) Then
                 Exit Do
             End If
-            Dim l_fileBasicArrayList As LongInt = jm_search_2__hOZ(Directory__s_getInstance_0(), l_file, 1)
+            Dim l_fileBasicArrayList As LongInt = jm_search_2__hOZ__xAbFile_boolean(Directory__s_getInstance_0(), l_file, 1)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -187,7 +187,7 @@ Function InitializeCloud__m_initialize_5__pSZZII(ByVal this_ As LongInt, ByVal p
                     End If
                     If jt(jm_isDirectory_0(l_nextFile)) Then
                     Else
-                        jm_copyToCloud_6__hOOOSZZ(FileUtil__s_getInstance_0(), l_nextFile, l_path, l_realPath, l_cloud, l_overwriteNewer, l_overwriteAll)
+                        jm_copyToCloud_6__hOOOSZZ__xAbFile_AbPath_AbPath_String_boolean_boolean(FileUtil__s_getInstance_0(), l_nextFile, l_path, l_realPath, l_cloud, l_overwriteNewer, l_overwriteAll)
                         If (jexc <> 0) Then
                             Exit Do
                         End If

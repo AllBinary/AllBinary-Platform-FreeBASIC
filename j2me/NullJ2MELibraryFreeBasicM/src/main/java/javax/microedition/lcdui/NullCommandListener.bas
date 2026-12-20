@@ -40,7 +40,7 @@ Function NullCommandListener__new_0() As LongInt
     End If
     Return this_
 End Function
-Function NullCommandListener__m_commandAction_2__pOO(ByVal this_ As LongInt, ByVal p_c As LongInt, ByVal p_d As LongInt) As LongInt
+Function NullCommandListener__m_commandAction_2__pOO__xCommand_Displayable(ByVal this_ As LongInt, ByVal p_c As LongInt, ByVal p_d As LongInt) As LongInt
     Dim l_c As LongInt = p_c
     Dim l_d As LongInt = p_d
     Return 0

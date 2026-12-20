@@ -45,10 +45,10 @@ Function SpecialFireGameInputInterfaceProcessor__new_1(ByVal p_collidableDestroy
     End If
     Return this_
 End Function
-Function SpecialFireGameInputInterfaceProcessor__m_processEvent_2__pOO(ByVal this_ As LongInt, ByVal p_allbinaryLayerManager As LongInt, ByVal p_gameKeyEvent As LongInt) As LongInt
+Function SpecialFireGameInputInterfaceProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(ByVal this_ As LongInt, ByVal p_allbinaryLayerManager As LongInt, ByVal p_gameKeyEvent As LongInt) As LongInt
     Dim l_allbinaryLayerManager As LongInt = p_allbinaryLayerManager
     Dim l_gameKeyEvent As LongInt = p_gameKeyEvent
-    jm_fire_2__hOO(SpecialFireGameInputInterfaceProcessor__uget_specialGameInputInterface(this_), l_allbinaryLayerManager, l_gameKeyEvent)
+    jm_fire_2__hOO__xAllBinaryLayerManager_GameKeyEvent(SpecialFireGameInputInterfaceProcessor__uget_specialGameInputInterface(this_), l_allbinaryLayerManager, l_gameKeyEvent)
     If (jexc <> 0) Then
         Return 0
     End If

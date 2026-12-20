@@ -55,16 +55,16 @@ Function GlobalsView__new_1(ByVal p_transformInfoInterface As LongInt) As LongIn
     Return this_
 End Function
 Function GlobalsView__m_addDomNodeInterfaces_0(ByVal this_ As LongInt) As LongInt
-    jm_addDomNodeInterface_1__hO(this_, GlobalsView__uget_globalsValidation(this_))
+    jm_addDomNodeInterface_1__hO__xDomNodeInterface(this_, GlobalsView__uget_globalsValidation(this_))
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function GlobalsView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function GlobalsView__m_toXmlNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Do
-        Return jm_toXmlNode_1__hO(GlobalsView__uget_globalsValidation(this_), l_document)
+        Return jm_toXmlNode_1__hO__xDocument(GlobalsView__uget_globalsValidation(this_), l_document)
         Exit Do
     Loop
     If ((jexc <> 0) AndAlso (jr_catch(jcid_Exception))) Then

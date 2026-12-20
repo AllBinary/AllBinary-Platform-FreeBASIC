@@ -73,18 +73,18 @@ Function PathCacheFactory__m_getSize_0(ByVal this_ As LongInt) As LongInt
     Return jm_size_0(PathCacheFactory__uget_hashtable(this_))
     Return 0
 End Function
-Function PathCacheFactory__m_add_2__pOO(ByVal this_ As LongInt, ByVal p_pathId As LongInt, ByVal p_list As LongInt) As LongInt
+Function PathCacheFactory__m_add_2__pOO__xInteger_BasicArrayList(ByVal this_ As LongInt, ByVal p_pathId As LongInt, ByVal p_list As LongInt) As LongInt
     Dim l_pathId As LongInt = p_pathId
     Dim l_list As LongInt = p_list
-    jm_put_2__hOO(PathCacheFactory__uget_hashtable(this_), l_pathId, l_list)
+    jm_put_2__hOO__xInteger_BasicArrayList(PathCacheFactory__uget_hashtable(this_), l_pathId, l_list)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function PathCacheFactory__m_remove_1__pO(ByVal this_ As LongInt, ByVal p_pathId As LongInt) As LongInt
+Function PathCacheFactory__m_remove_1__pO__xInteger(ByVal this_ As LongInt, ByVal p_pathId As LongInt) As LongInt
     Dim l_pathId As LongInt = p_pathId
-    jm_remove_1__hO(PathCacheFactory__uget_hashtable(this_), l_pathId)
+    jm_remove_1__hO__xInteger(PathCacheFactory__uget_hashtable(this_), l_pathId)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -103,9 +103,9 @@ Function PathCacheFactory__m_removeAll_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function PathCacheFactory__m_getOrCreate_1__pO(ByVal this_ As LongInt, ByVal p_pathIdInteger As LongInt) As LongInt
+Function PathCacheFactory__m_getOrCreate_1__pO__xInteger(ByVal this_ As LongInt, ByVal p_pathIdInteger As LongInt) As LongInt
     Dim l_pathIdInteger As LongInt = p_pathIdInteger
-    Dim l_listCanBeNull As LongInt = jm_get_1__hO(PathCacheFactory__uget_hashtable(this_), l_pathIdInteger)
+    Dim l_listCanBeNull As LongInt = jm_get_1__hO__xInteger(PathCacheFactory__uget_hashtable(this_), l_pathIdInteger)
     If (jexc <> 0) Then
         Return 0
     End If

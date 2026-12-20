@@ -88,9 +88,9 @@ Function WaypointRTSFormInput__new_2(ByVal p_groupInterface As LongInt, ByVal p_
     End If
     Return this_
 End Function
-Function WaypointRTSFormInput__m_setAllBinaryGameLayerManager_1__pO(ByVal this_ As LongInt, ByVal p_allBinaryGameLayerManager As LongInt) As LongInt
+Function WaypointRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager(ByVal this_ As LongInt, ByVal p_allBinaryGameLayerManager As LongInt) As LongInt
     Dim l_allBinaryGameLayerManager As LongInt = p_allBinaryGameLayerManager
-    RTSFormInput__m_setAllBinaryGameLayerManager_1__hO(this_, l_allBinaryGameLayerManager)
+    RTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this_, l_allBinaryGameLayerManager)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -125,12 +125,12 @@ Function WaypointRTSFormInput__m_setAllBinaryGameLayerManager_1__pO(ByVal this_ 
     End If
     Return 0
 End Function
-Function WaypointRTSFormInput__m_processAtPoint_4__pOOOO(ByVal this_ As LongInt, ByVal p_associatedRtsLayer As LongInt, ByVal p_rtsPlayerLayerInterface As LongInt, ByVal p_layerManager As LongInt, ByVal p_point As LongInt) As LongInt
+Function WaypointRTSFormInput__m_processAtPoint_4__pOOOO__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_GPoint(ByVal this_ As LongInt, ByVal p_associatedRtsLayer As LongInt, ByVal p_rtsPlayerLayerInterface As LongInt, ByVal p_layerManager As LongInt, ByVal p_point As LongInt) As LongInt
     Dim l_associatedRtsLayer As LongInt = p_associatedRtsLayer
     Dim l_rtsPlayerLayerInterface As LongInt = p_rtsPlayerLayerInterface
     Dim l_layerManager As LongInt = p_layerManager
     Dim l_point As LongInt = p_point
-    RTSFormInput__m_process_1__hO(this_, l_layerManager)
+    RTSFormInput__m_process_1__hO__xAllBinaryLayerManager(this_, l_layerManager)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -157,7 +157,7 @@ Function WaypointRTSFormInput__m_processAtPoint_4__pOOOO(ByVal this_ As LongInt,
             If (jexc <> 0) Then
                 Return 0
             End If
-            jm_processCellPosition_3__hOOO(this_, l_rtsPlayerLayerInterface, l_layerManager, l_geographicMapCellPosition)
+            jm_processCellPosition_3__hOOO__xRTSPlayerLayerInterface_AllBinaryLayerManager_GeographicMapCellPosition(this_, l_rtsPlayerLayerInterface, l_layerManager, l_geographicMapCellPosition)
             If (jexc <> 0) Then
                 Return 0
             End If
@@ -179,7 +179,7 @@ Function WaypointRTSFormInput__m_processAtPoint_4__pOOOO(ByVal this_ As LongInt,
     End If
     Return 0
 End Function
-Function WaypointRTSFormInput__m_processCellPosition_3__pOOO(ByVal this_ As LongInt, ByVal p_rtsPlayerLayerInterface As LongInt, ByVal p_layerManager As LongInt, ByVal p_geographicMapCellPosition As LongInt) As LongInt
+Function WaypointRTSFormInput__m_processCellPosition_3__pOOO__xRTSPlayerLayerInterface_AllBinaryLayerManager_GeographicMapCellPosition(ByVal this_ As LongInt, ByVal p_rtsPlayerLayerInterface As LongInt, ByVal p_layerManager As LongInt, ByVal p_geographicMapCellPosition As LongInt) As LongInt
     Dim l_rtsPlayerLayerInterface As LongInt = p_rtsPlayerLayerInterface
     Dim l_layerManager As LongInt = p_layerManager
     Dim l_geographicMapCellPosition As LongInt = p_geographicMapCellPosition
@@ -210,18 +210,18 @@ Function WaypointRTSFormInput__m_processCellPosition_3__pOOO(ByVal this_ As Long
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_update_1__hO(jgetf_geographicMapCellPositionAreaBase(l_rtsLayer), l_geographicMapInterface)
+        jm_update_1__hO__xBasicGeographicMap(jgetf_geographicMapCellPositionAreaBase(l_rtsLayer), l_geographicMapInterface)
         If (jexc <> 0) Then
             Return 0
         End If
     End If
-    jm_attemptBuild_4__hOOOI(this_, l_rtsPlayerLayerInterface, l_layerManager, jr_aget(WaypointRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray(this_), l_itemIndex), l_itemIndex)
+    jm_attemptBuild_4__hOOOI__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int(this_, l_rtsPlayerLayerInterface, l_layerManager, jr_aget(WaypointRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray(this_), l_itemIndex), l_itemIndex)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function WaypointRTSFormInput__m_processStickyGameSpecific_5__pOOOOI(ByVal this_ As LongInt, ByVal p_associatedRtsLayer As LongInt, ByVal p_rtsPlayerLayerInterface As LongInt, ByVal p_layerManager As LongInt, ByVal p_item As LongInt, ByVal p_index As LongInt) As LongInt
+Function WaypointRTSFormInput__m_processStickyGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int(ByVal this_ As LongInt, ByVal p_associatedRtsLayer As LongInt, ByVal p_rtsPlayerLayerInterface As LongInt, ByVal p_layerManager As LongInt, ByVal p_item As LongInt, ByVal p_index As LongInt) As LongInt
     Dim l_associatedRtsLayer As LongInt = p_associatedRtsLayer
     Dim l_rtsPlayerLayerInterface As LongInt = p_rtsPlayerLayerInterface
     Dim l_layerManager As LongInt = p_layerManager
@@ -231,7 +231,7 @@ Function WaypointRTSFormInput__m_processStickyGameSpecific_5__pOOOOI(ByVal this_
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setSelectedStickyItem_1__hO(this_, l_item)
+    jm_setSelectedStickyItem_1__hO__xABCustomItem(this_, l_item)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -250,7 +250,7 @@ Function WaypointRTSFormInput__m_processStickyGameSpecific_5__pOOOOI(ByVal this_
     End If
     Return 0
 End Function
-Function WaypointRTSFormInput__m_attemptBuild_4__pOOOI(ByVal this_ As LongInt, ByVal p_rtsPlayerLayerInterface As LongInt, ByVal p_layerManager As LongInt, ByVal p_layerInterface As LongInt, ByVal p_itemIndex As LongInt) As LongInt
+Function WaypointRTSFormInput__m_attemptBuild_4__pOOOI__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int(ByVal this_ As LongInt, ByVal p_rtsPlayerLayerInterface As LongInt, ByVal p_layerManager As LongInt, ByVal p_layerInterface As LongInt, ByVal p_itemIndex As LongInt) As LongInt
     Dim l_rtsPlayerLayerInterface As LongInt = p_rtsPlayerLayerInterface
     Dim l_layerManager As LongInt = p_layerManager
     Dim l_layerInterface As LongInt = p_layerInterface
@@ -271,7 +271,7 @@ Function WaypointRTSFormInput__m_attemptBuild_4__pOOOI(ByVal this_ As LongInt, B
     If (jexc <> 0) Then
         Return 0
     End If
-    If jt(jb((jt(jm_anyCellPositionWithDrop_1__hO(DropCellPositionHistory__s_getInstance_0(), l_list)) OrElse jt(jm_anyCellPositionWithDrop_1__hO(WaypointCellPositionHistory__s_getInstance_0(), l_list))))) Then
+    If jt(jb((jt(jm_anyCellPositionWithDrop_1__hO__xBasicArrayList(DropCellPositionHistory__s_getInstance_0(), l_list)) OrElse jt(jm_anyCellPositionWithDrop_1__hO__xBasicArrayList(WaypointCellPositionHistory__s_getInstance_0(), l_list))))) Then
         jm_add_1__hU(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0())
         If (jexc <> 0) Then
             Return 0
@@ -296,17 +296,17 @@ Function WaypointRTSFormInput__m_attemptBuild_4__pOOOI(ByVal this_ As LongInt, B
     Dim l_geographicMapCellType As LongInt = 0
     Scope
         Dim l_index As LongInt = jm_size_0(l_list)
-        Dim jfirst_N92894 As Boolean = True
+        Dim jfirst_N93658 As Boolean = True
         Do
-            jfirst_N92894 = False
+            jfirst_N93658 = False
             If (Not jt(jb((jr_predec(l_index) >= 0)))) Then
                 Exit Do
             End If
-            l_geographicMapCellType = jm_getCellTypeAt_1__hO(l_geographicMapInterface, jm_get_1__hI(l_list, l_index))
+            l_geographicMapCellType = jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(l_geographicMapInterface, jm_get_1__hI(l_list, l_index))
             If (jexc <> 0) Then
                 Exit Do
             End If
-            If jt(jm_isPath_1__hO(l_raceTrackGeographicMapCellTypeFactory, l_geographicMapCellType)) Then
+            If jt(jm_isPath_1__hO__xGeographicMapCellType(l_raceTrackGeographicMapCellTypeFactory, l_geographicMapCellType)) Then
                 jm_add_1__hU(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0())
                 If (jexc <> 0) Then
                     Exit Do
@@ -365,7 +365,7 @@ Function WaypointRTSFormInput__m_attemptBuild_4__pOOOI(ByVal this_ As LongInt, B
         Return 0
     End If
     If jt(jb((l_cost <= jm_getTotalMoney_0(l_capital)))) Then
-        jm_construct_1__hO(l_layerInterface, l_rtsPlayerLayerInterface)
+        jm_construct_1__hO__xRTSPlayerLayerInterface(l_layerInterface, l_rtsPlayerLayerInterface)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -377,7 +377,7 @@ Function WaypointRTSFormInput__m_attemptBuild_4__pOOOI(ByVal this_ As LongInt, B
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_addList_2__hOO(WaypointCellPositionHistory__s_getInstance_0(), l_list, l_layerInterface)
+        jm_addList_2__hOO__xBasicArrayList_RTSLayer(WaypointCellPositionHistory__s_getInstance_0(), l_list, l_layerInterface)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -386,7 +386,7 @@ Function WaypointRTSFormInput__m_attemptBuild_4__pOOOI(ByVal this_ As LongInt, B
             Return 0
         End If
         Dim l_waypointLayer As LongInt = l_layerInterface
-        jm_addWayPoint_1__hO(this_, l_waypointLayer)
+        jm_addWayPoint_1__hO__xWaypointLayer(this_, l_waypointLayer)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -394,12 +394,12 @@ Function WaypointRTSFormInput__m_attemptBuild_4__pOOOI(ByVal this_ As LongInt, B
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_setSelectedRTSLayer_2__hOO(l_rtsPlayerGameInput, l_layerInterface, l_geographicMapCellPosition)
+        jm_setSelectedRTSLayer_2__hOO__xRTSLayer_GeographicMapCellPosition(l_rtsPlayerGameInput, l_layerInterface, l_geographicMapCellPosition)
         If (jexc <> 0) Then
             Return 0
         End If
         Dim l_advancedRTSPlayerLayerInterface As LongInt = l_rtsPlayerLayerInterface
-        jm_addWaypoint_1__hO(jm_getAdvancedPlayerOwnedRTSLayers_0(l_advancedRTSPlayerLayerInterface), l_layerInterface)
+        jm_addWaypoint_1__hO__xRTSLayer(jm_getAdvancedPlayerOwnedRTSLayers_0(l_advancedRTSPlayerLayerInterface), l_layerInterface)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -434,28 +434,28 @@ Function WaypointRTSFormInput__m_attemptBuild_4__pOOOI(ByVal this_ As LongInt, B
     End If
     Return 0
 End Function
-Function WaypointRTSFormInput__m_addWayPoint_1__pO(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt) As LongInt
+Function WaypointRTSFormInput__m_addWayPoint_1__pO__xWaypointLayer(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt) As LongInt
     Dim l_layerInterface As LongInt = p_layerInterface
     Dim l_stickyAssociatedAdvandedRtsLayer As LongInt = WaypointRTSFormInput__uget_stickyAssociatedRtsLayer(this_)
     Dim l_list As LongInt = jm_getOwnedWaypointList_0(jm_getWaypointBehavior_0(l_stickyAssociatedAdvandedRtsLayer))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_destroyAndClear_1__hO(RTSLayerUtil__s_getInstance_0(), l_list)
+    jm_destroyAndClear_1__hO__xBasicArrayList(RTSLayerUtil__s_getInstance_0(), l_list)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_add_1__hO(l_list, l_layerInterface)
+    jm_add_1__hO__xWaypointLayer(l_list, l_layerInterface)
     If (jexc <> 0) Then
         Return 0
     End If
     If jt(WaypointRTSFormInput__uget_isPrimaryWaypointCreator(this_)) Then
-        jm_setWaypointLayer_1__hO(PrimaryWaypointHelper__s_getInstance_0(), l_layerInterface)
+        jm_setWaypointLayer_1__hO__xWaypointLayer(PrimaryWaypointHelper__s_getInstance_0(), l_layerInterface)
         If (jexc <> 0) Then
             Return 0
         End If
     End If
-    jm_setRtsLayer_1__hO(WaypointRTSFormInput__uget_WAYPOINT_EVENT(this_), l_layerInterface)
+    jm_setRtsLayer_1__hO__xWaypointLayer(WaypointRTSFormInput__uget_WAYPOINT_EVENT(this_), l_layerInterface)
     If (jexc <> 0) Then
         Return 0
     End If

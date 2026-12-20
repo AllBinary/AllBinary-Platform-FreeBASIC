@@ -176,7 +176,7 @@ Function GameKeyMappingFactory__m_getGameKey_1__pI(ByVal this_ As LongInt, ByVal
     Return jr_aget(GameKeyMappingFactory__uget_intKeyToGameKey(this_), l_key)
     Return 0
 End Function
-Function GameKeyMappingFactory__m_setGameKey_1__pO(ByVal this_ As LongInt, ByVal p_gameKey As LongInt) As LongInt
+Function GameKeyMappingFactory__m_setGameKey_1__pO__xGameKey(ByVal this_ As LongInt, ByVal p_gameKey As LongInt) As LongInt
     Dim l_gameKey As LongInt = p_gameKey
     jr_aset(GameKeyMappingFactory__uget_intKeyToGameKey(this_), jm_getId_0(l_gameKey), l_gameKey)
     If (jexc <> 0) Then

@@ -54,17 +54,17 @@ Function FileItemUtil__s_getInstance_0() As LongInt
     Return FileItemUtil__sget_instance()
     Return 0
 End Function
-Function FileItemUtil__m_getString_1__pA(ByVal this_ As LongInt, ByVal p_byteArray As LongInt) As LongInt
+Function FileItemUtil__m_getString_1__pA__xbyteA(ByVal this_ As LongInt, ByVal p_byteArray As LongInt) As LongInt
     Dim l_byteArray As LongInt = p_byteArray
     Return jr_newString1(l_byteArray)
     Return 0
 End Function
-Function FileItemUtil__m_getString_1__pO(ByVal this_ As LongInt, ByVal p_fileItem As LongInt) As LongInt
+Function FileItemUtil__m_getString_1__pO__xFileItemStream(ByVal this_ As LongInt, ByVal p_fileItem As LongInt) As LongInt
     Dim l_fileItem As LongInt = p_fileItem
-    Return jr_newString1(jm_getBytes_1__hO(this_, l_fileItem))
+    Return jr_newString1(jm_getBytes_1__hO__xFileItemStream(this_, l_fileItem))
     Return 0
 End Function
-Function FileItemUtil__m_getBytes_1__pO(ByVal this_ As LongInt, ByVal p_fileItem As LongInt) As LongInt
+Function FileItemUtil__m_getBytes_1__pO__xFileItemStream(ByVal this_ As LongInt, ByVal p_fileItem As LongInt) As LongInt
     Dim l_fileItem As LongInt = p_fileItem
     Dim l_streamUtil As LongInt = StreamUtil__s_getInstance_0()
     If (jexc <> 0) Then
@@ -112,7 +112,7 @@ Function FileItemUtil__m_getBytes_1__pO(ByVal this_ As LongInt, ByVal p_fileItem
                 Exit Do
             End If
         End If
-        l_outputStream = jm_get_3__hOOA(l_streamUtil, l_inputStream, l_outputStream, jr_newArray(16384))
+        l_outputStream = jm_get_3__hOOA__xInputStream_ByteArrayOutputStream_byteA(l_streamUtil, l_inputStream, l_outputStream, jr_newArray(16384))
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -122,11 +122,11 @@ Function FileItemUtil__m_getBytes_1__pO(ByVal this_ As LongInt, ByVal p_fileItem
     Scope
         Dim jsave_N70239 As LongInt = jexc
         jexc = 0
-        jm_close_1__hO(l_streamUtil, l_outputStream)
+        jm_close_1__hO__xByteArrayOutputStream(l_streamUtil, l_outputStream)
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_close_1__hO(l_streamUtil, l_inputStream)
+        jm_close_1__hO__xInputStream(l_streamUtil, l_inputStream)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -139,10 +139,10 @@ Function FileItemUtil__m_getBytes_1__pO(ByVal this_ As LongInt, ByVal p_fileItem
     End If
     Return 0
 End Function
-Function FileItemUtil__m_write_2__pOO(ByVal this_ As LongInt, ByVal p_fileItem As LongInt, ByVal p_file As LongInt) As LongInt
+Function FileItemUtil__m_write_2__pOO__xFileItem_AbFile(ByVal this_ As LongInt, ByVal p_fileItem As LongInt, ByVal p_file As LongInt) As LongInt
     Dim l_fileItem As LongInt = p_fileItem
     Dim l_file As LongInt = p_file
-    jm_write_1__hU(l_fileItem, AbFileNativeUtil__s_get_1__hO(l_file))
+    jm_write_1__hU(l_fileItem, AbFileNativeUtil__s_get_1__hO__xAbFile(l_file))
     If (jexc <> 0) Then
         Return 0
     End If

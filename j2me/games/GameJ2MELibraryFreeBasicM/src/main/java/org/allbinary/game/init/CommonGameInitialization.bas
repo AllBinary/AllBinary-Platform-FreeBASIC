@@ -51,11 +51,11 @@ Function CommonGameInitialization__new_2(ByVal p_resourceInitializationArray As 
     End If
     Return this_
 End Function
-Function CommonGameInitialization__m_init_3__pOOI(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_commandListener As LongInt, ByVal p_level As LongInt) As LongInt
+Function CommonGameInitialization__m_init_3__pOOI__xAbeClientInformationInterface_CommandListener_int(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_commandListener As LongInt, ByVal p_level As LongInt) As LongInt
     Dim l_abeClientInformation As LongInt = p_abeClientInformation
     Dim l_commandListener As LongInt = p_commandListener
     Dim l_level As LongInt = p_level
-    BaseGameInitialization__m_init_3__hOOI(this_, l_abeClientInformation, l_commandListener, l_level)
+    BaseGameInitialization__m_init_3__hOOI__xAbeClientInformationInterface_CommandListener_int(this_, l_abeClientInformation, l_commandListener, l_level)
     If (jexc <> 0) Then
         Return 0
     End If

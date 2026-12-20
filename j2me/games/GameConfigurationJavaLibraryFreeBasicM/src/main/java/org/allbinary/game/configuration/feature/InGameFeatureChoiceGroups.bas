@@ -85,10 +85,10 @@ Function InGameFeatureChoiceGroups__m_get_0(ByVal this_ As LongInt) As LongInt
     Return InGameFeatureChoiceGroups__uget_hashtable(this_)
     Return 0
 End Function
-Function InGameFeatureChoiceGroups__m_add_2__pSO(ByVal this_ As LongInt, ByVal p_name As LongInt, ByVal p_list As LongInt) As LongInt
+Function InGameFeatureChoiceGroups__m_add_2__pSO__xString_BasicArrayList(ByVal this_ As LongInt, ByVal p_name As LongInt, ByVal p_list As LongInt) As LongInt
     Dim l_name As LongInt = p_name
     Dim l_list As LongInt = p_list
-    jm_put_2__hSO(InGameFeatureChoiceGroups__uget_hashtable(this_), l_name, l_list)
+    jm_put_2__hSO__xString_BasicArrayList(InGameFeatureChoiceGroups__uget_hashtable(this_), l_name, l_list)
     If (jexc <> 0) Then
         Return 0
     End If

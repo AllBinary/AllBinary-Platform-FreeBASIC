@@ -77,7 +77,7 @@ Function LogUtil__new_0() As LongInt
     End If
     Return this_
 End Function
-Function LogUtil__m_putL_1__pO(ByVal this_ As LongInt, ByVal p_log As LongInt) As LongInt
+Function LogUtil__m_putL_1__pO__xLog(ByVal this_ As LongInt, ByVal p_log As LongInt) As LongInt
     Dim l_log As LongInt = p_log
     If jt(jb((l_log = 0))) Then
         Return 0
@@ -98,13 +98,13 @@ Function LogUtil__m_putL_1__pO(ByVal this_ As LongInt, ByVal p_log As LongInt) A
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_put_4__hSOSO(this_, l_specialMessage, l_anyType, l_functionName, l_exception)
+    jm_put_4__hSOSO__xString_Any_String_Any(this_, l_specialMessage, l_anyType, l_functionName, l_exception)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function LogUtil__m_putF_3__pSOS(ByVal this_ As LongInt, ByVal p_specialMessage As LongInt, ByVal p_anyType As LongInt, ByVal p_functionName As LongInt) As LongInt
+Function LogUtil__m_putF_3__pSOS__xString_Any_String(ByVal this_ As LongInt, ByVal p_specialMessage As LongInt, ByVal p_anyType As LongInt, ByVal p_functionName As LongInt) As LongInt
     Dim l_specialMessage As LongInt = p_specialMessage
     Dim l_anyType As LongInt = p_anyType
     Dim l_functionName As LongInt = p_functionName
@@ -116,7 +116,7 @@ Function LogUtil__m_putFS_3__pSSS(ByVal this_ As LongInt, ByVal p_specialMessage
     Dim l_functionName As LongInt = p_functionName
     Return 0
 End Function
-Function LogUtil__m_put_4__pSOSO(ByVal this_ As LongInt, ByVal p_specialMessage As LongInt, ByVal p_anyType As LongInt, ByVal p_functionName As LongInt, ByVal p_exception As LongInt) As LongInt
+Function LogUtil__m_put_4__pSOSO__xString_Any_String_Any(ByVal this_ As LongInt, ByVal p_specialMessage As LongInt, ByVal p_anyType As LongInt, ByVal p_functionName As LongInt, ByVal p_exception As LongInt) As LongInt
     Dim l_specialMessage As LongInt = p_specialMessage
     Dim l_anyType As LongInt = p_anyType
     Dim l_functionName As LongInt = p_functionName
@@ -140,7 +140,7 @@ Function LogUtil__m_put_4__pSOSO(ByVal this_ As LongInt, ByVal p_specialMessage 
                     Return 0
                 End If
             End If
-            Dim l_message As LongInt = jm_get_4__hSSSO(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception)
+            Dim l_message As LongInt = jm_get_4__hSSSO__xString_String_String_Any(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception)
             If (jexc <> 0) Then
                 Return 0
             End If
@@ -179,7 +179,7 @@ Function LogUtil__m_put_4__pSOSO(ByVal this_ As LongInt, ByVal p_specialMessage 
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                jm_get_1__hO(XmlRpcRemoteLogClient__new_1(LogUtil__uget_abeClientInformation(this_)), l_hashtable)
+                jm_get_1__hO__xABHashtable(XmlRpcRemoteLogClient__new_1(LogUtil__uget_abeClientInformation(this_)), l_hashtable)
                 If (jexc <> 0) Then
                     Exit Do
                 End If

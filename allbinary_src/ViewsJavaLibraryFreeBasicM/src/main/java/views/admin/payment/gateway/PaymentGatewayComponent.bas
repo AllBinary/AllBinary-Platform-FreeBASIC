@@ -65,7 +65,7 @@ Function PaymentGatewayComponent__m_addDomNodeInterfaces_0(ByVal this_ As LongIn
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addDomNodeInterface_1__hO(this_, l_domNodeInterface)
+    jm_addDomNodeInterface_1__hO__xDomNodeInterface(this_, l_domNodeInterface)
     If (jexc <> 0) Then
         Return 0
     End If

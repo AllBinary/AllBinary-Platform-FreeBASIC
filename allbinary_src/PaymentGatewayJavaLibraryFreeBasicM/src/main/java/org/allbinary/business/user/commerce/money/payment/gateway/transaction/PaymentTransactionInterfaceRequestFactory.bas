@@ -69,7 +69,7 @@ Function PaymentTransactionInterfaceRequestFactory__new_0() As LongInt
     End If
     Return this_
 End Function
-Function PaymentTransactionInterfaceRequestFactory__m_getInstance_1__pO(ByVal this_ As LongInt, ByVal p_transformInfoInterface As LongInt) As LongInt
+Function PaymentTransactionInterfaceRequestFactory__m_getInstance_1__pO__xTransformInfoInterface(ByVal this_ As LongInt, ByVal p_transformInfoInterface As LongInt) As LongInt
     Dim l_transformInfoInterface As LongInt = p_transformInfoInterface
     Do
         Dim l_httpTransformInfoInterface As LongInt = l_transformInfoInterface
@@ -86,7 +86,7 @@ Function PaymentTransactionInterfaceRequestFactory__m_getInstance_1__pO(ByVal th
             Exit Do
         End If
         If jt(jb((jt(jb((l_command <> 0))) AndAlso jt(jb((jm_compareTo_1__hS(l_command, GLOBALS2__sget_AUTHORIZEFORMEVALBODYONERROR()) = 0)))))) Then
-            Return jm_generateFromTestData_1__hO(this_, l_transformInfoInterface)
+            Return jm_generateFromTestData_1__hO__xTransformInfoInterface(this_, l_transformInfoInterface)
         Else
             Dim l_propertiesHashMap As LongInt = jm_getPropertiesHashMap_0(l_httpTransformInfoInterface)
             If (jexc <> 0) Then
@@ -128,7 +128,7 @@ Function PaymentTransactionInterfaceRequestFactory__m_getInstance_1__pO(ByVal th
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_setPaymentInfo_1__hO(l_orderReview, l_orderPaymentInfo)
+            jm_setPaymentInfo_1__hO__xPayment(l_orderReview, l_orderPaymentInfo)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -138,7 +138,7 @@ Function PaymentTransactionInterfaceRequestFactory__m_getInstance_1__pO(ByVal th
                     Exit Do
                 End If
             End If
-            Dim l_paymentTransactionInterface As LongInt = jm_getInstance_1__hO(PaymentTransactionInterfaceFactory__s_getInstance_0(), l_orderReview)
+            Dim l_paymentTransactionInterface As LongInt = jm_getInstance_1__hO__xOrderHistory(PaymentTransactionInterfaceFactory__s_getInstance_0(), l_orderReview)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -165,7 +165,7 @@ Function PaymentTransactionInterfaceRequestFactory__m_getInstance_1__pO(ByVal th
     End If
     Return 0
 End Function
-Function PaymentTransactionInterfaceRequestFactory__m_generateFromTestData_1__pO(ByVal this_ As LongInt, ByVal p_transformInfoInterface As LongInt) As LongInt
+Function PaymentTransactionInterfaceRequestFactory__m_generateFromTestData_1__pO__xTransformInfoInterface(ByVal this_ As LongInt, ByVal p_transformInfoInterface As LongInt) As LongInt
     Dim l_transformInfoInterface As LongInt = p_transformInfoInterface
     Do
         Dim l_httpTransformInfoInterface As LongInt = l_transformInfoInterface
@@ -360,11 +360,11 @@ Function PaymentTransactionInterfaceRequestFactory__m_generateFromTestData_1__pO
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_setTotal_1__hO(l_orderReview, Money__new_1(l_amount))
+            jm_setTotal_1__hO__xMoney(l_orderReview, Money__new_1(l_amount))
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_setBillingAddress_1__hO(l_orderReview, l_streetAddress)
+            jm_setBillingAddress_1__hO__xStreetAddress(l_orderReview, l_streetAddress)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -374,11 +374,11 @@ Function PaymentTransactionInterfaceRequestFactory__m_generateFromTestData_1__pO
                 Exit Do
             End If
         End If
-        jm_setPaymentInfo_1__hO(l_orderReview, l_payment)
+        jm_setPaymentInfo_1__hO__xPayment(l_orderReview, l_payment)
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_paymentTransactionInterface As LongInt = jm_getInstance_1__hO(PaymentTransactionInterfaceFactory__s_getInstance_0(), l_orderReview)
+        Dim l_paymentTransactionInterface As LongInt = jm_getInstance_1__hO__xOrderHistory(PaymentTransactionInterfaceFactory__s_getInstance_0(), l_orderReview)
         If (jexc <> 0) Then
             Exit Do
         End If

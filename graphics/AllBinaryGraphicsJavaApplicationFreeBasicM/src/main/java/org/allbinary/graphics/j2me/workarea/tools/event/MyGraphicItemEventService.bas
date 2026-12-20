@@ -113,7 +113,7 @@ End Function
 Function MyGraphicItemEventService__s_addListener_1__pO(ByVal p_listener As LongInt) As LongInt
     MyGraphicItemEventService__clinit()
     Dim l_listener As LongInt = p_listener
-    jm_add_2__hOO(MyGraphicItemEventService__sget_listenerList(), jr_classNameOf(l_listener), l_listener)
+    jm_add_2__hOO__xClass_EventListener(MyGraphicItemEventService__sget_listenerList(), jr_classNameOf(l_listener), l_listener)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -122,7 +122,7 @@ End Function
 Function MyGraphicItemEventService__s_removeListener_1__pO(ByVal p_listener As LongInt) As LongInt
     MyGraphicItemEventService__clinit()
     Dim l_listener As LongInt = p_listener
-    jm_remove_2__hOO(MyGraphicItemEventService__sget_listenerList(), jr_classNameOf(l_listener), l_listener)
+    jm_remove_2__hOO__xClass_EventListener(MyGraphicItemEventService__sget_listenerList(), jr_classNameOf(l_listener), l_listener)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -148,27 +148,27 @@ Function MyGraphicItemEventService__s_fire_1__pO(ByVal p_evt As LongInt) As Long
             End If
             If jt(jb((jr_aget(l_listeners, l_i) = jr_classNameOf(jr_aget(l_listeners, ji((l_i + 1))))))) Then
                 If jt(jb((jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyGraphicItemEventService__sget_SELECT()) = 0))) Then
-                    jm_highlight_1__hO((jr_aget(l_listeners, ji((l_i + 1)))), l_evt)
+                    jm_highlight_1__hO__xMyGraphicItemEvent((jr_aget(l_listeners, ji((l_i + 1)))), l_evt)
                     If (jexc <> 0) Then
                         Exit Do
                     End If
                 ElseIf jt(jb((jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyGraphicItemEventService__sget_DESELECT()) = 0))) Then
-                    jm_deselect_1__hO((jr_aget(l_listeners, ji((l_i + 1)))), l_evt)
+                    jm_deselect_1__hO__xMyGraphicItemEvent((jr_aget(l_listeners, ji((l_i + 1)))), l_evt)
                     If (jexc <> 0) Then
                         Exit Do
                     End If
                 ElseIf jt(jb((jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyGraphicItemEventService__sget_DELETE()) = 0))) Then
-                    jm_delete_1__hO((jr_aget(l_listeners, ji((l_i + 1)))), l_evt)
+                    jm_delete_1__hO__xMyGraphicItemEvent((jr_aget(l_listeners, ji((l_i + 1)))), l_evt)
                     If (jexc <> 0) Then
                         Exit Do
                     End If
                 ElseIf jt(jb((jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyGraphicItemEventService__sget_DUPLICATE()) = 0))) Then
-                    jm_duplicate_1__hO((jr_aget(l_listeners, ji((l_i + 1)))), l_evt)
+                    jm_duplicate_1__hO__xMyGraphicItemEvent((jr_aget(l_listeners, ji((l_i + 1)))), l_evt)
                     If (jexc <> 0) Then
                         Exit Do
                     End If
                 ElseIf jt(jb((jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyGraphicItemEventService__sget_ROTATE()) = 0))) Then
-                    jm_rotate_1__hO((jr_aget(l_listeners, ji((l_i + 1)))), l_evt)
+                    jm_rotate_1__hO__xMyGraphicItemEvent((jr_aget(l_listeners, ji((l_i + 1)))), l_evt)
                     If (jexc <> 0) Then
                         Exit Do
                     End If

@@ -65,7 +65,7 @@ Function LogConfig__init_1(ByVal this_ As LongInt, ByVal p_node As LongInt) As L
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_isEnabledString As LongInt = DomNodeHelper__s_getTextNodeValue_1__hO(l_enabledValueNode)
+    Dim l_isEnabledString As LongInt = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_enabledValueNode)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -81,7 +81,7 @@ Function LogConfig__init_1(ByVal this_ As LongInt, ByVal p_node As LongInt) As L
     If (jexc <> 0) Then
         Return 0
     End If
-    LogConfig__uset_name(this_, DomNodeHelper__s_getTextNodeValue_1__hO(l_nameValueNode))
+    LogConfig__uset_name(this_, DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_nameValueNode))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -89,7 +89,7 @@ Function LogConfig__init_1(ByVal this_ As LongInt, ByVal p_node As LongInt) As L
     If (jexc <> 0) Then
         Return 0
     End If
-    LogConfig__uset_description(this_, DomNodeHelper__s_getTextNodeValue_1__hO(l_descriptionValueNode))
+    LogConfig__uset_description(this_, DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_descriptionValueNode))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -97,7 +97,7 @@ Function LogConfig__init_1(ByVal this_ As LongInt, ByVal p_node As LongInt) As L
     If (jexc <> 0) Then
         Return 0
     End If
-    LogConfig__uset_fileName(this_, DomNodeHelper__s_getTextNodeValue_1__hO(l_fileValueNode))
+    LogConfig__uset_fileName(this_, DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_fileValueNode))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -177,7 +177,7 @@ Function LogConfig__m_getDoc_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_document As LongInt = DomDocumentHelper__s_create_1__hO(AbFileLocalInputStream__new_1(l_file))
+    Dim l_document As LongInt = DomDocumentHelper__s_create_1__hO__xAbFileLocalInputStream(AbFileLocalInputStream__new_1(l_file))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -211,12 +211,12 @@ Function LogConfig__m_getTypeVector_0(ByVal this_ As LongInt) As LongInt
     End If
     Scope
         Dim l_i As LongInt = 0
-        Dim jfirst_N73083 As Boolean = True
+        Dim jfirst_N74381 As Boolean = True
         Do
-            If (Not jfirst_N73083) Then
+            If (Not jfirst_N74381) Then
                 l_i = ji((l_i + 1))
             End If
-            jfirst_N73083 = False
+            jfirst_N74381 = False
             If (Not jt(jb((l_i < l_size)))) Then
                 Exit Do
             End If
@@ -224,11 +224,11 @@ Function LogConfig__m_getTypeVector_0(ByVal this_ As LongInt) As LongInt
             If (jexc <> 0) Then
                 Exit Do
             End If
-            Dim l_logType As LongInt = LogConfigTypes__s_getInstance_1__hO(l_node)
+            Dim l_logType As LongInt = LogConfigTypes__s_getInstance_1__hO__xNode(l_node)
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_add_1__hO(l_logKeyVector, l_logType)
+            jm_add_1__hO__xLogConfigType(l_logKeyVector, l_logType)
             If (jexc <> 0) Then
                 Exit Do
             End If

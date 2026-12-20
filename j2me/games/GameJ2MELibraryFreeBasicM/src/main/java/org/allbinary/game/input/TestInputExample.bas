@@ -64,11 +64,11 @@ End Function
 Function TestInputExample__m_strafeRight_0(ByVal this_ As LongInt) As LongInt
     Return 0
 End Function
-Function TestInputExample__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function TestInputExample__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Return 0
 End Function
-Function TestInputExample__m_paintThreed_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function TestInputExample__m_paintThreed_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Return 0
 End Function

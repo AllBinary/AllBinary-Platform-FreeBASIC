@@ -93,7 +93,7 @@ Function ImageSegmentAnimation__m_getSize_0(ByVal this_ As LongInt) As LongInt
     Return jm_getSize_0(ImageSegmentAnimation__uget_circularIndexUtil(this_))
     Return 0
 End Function
-Function ImageSegmentAnimation__m_setSequence_1__pA(ByVal this_ As LongInt, ByVal p_sequenceArray As LongInt) As LongInt
+Function ImageSegmentAnimation__m_setSequence_1__pA__xintA(ByVal this_ As LongInt, ByVal p_sequenceArray As LongInt) As LongInt
     Dim l_sequenceArray As LongInt = p_sequenceArray
     ImageSegmentAnimation__uset_sequenceArray(this_, l_sequenceArray)
     Return 0
@@ -102,7 +102,7 @@ Function ImageSegmentAnimation__m_getSequence_0(ByVal this_ As LongInt) As LongI
     Return ImageSegmentAnimation__uget_sequenceArray(this_)
     Return 0
 End Function
-Function ImageSegmentAnimation__m_paintXY_3__pOII(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
+Function ImageSegmentAnimation__m_paintXY_3__pOII__xGraphics_int_int(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_x As LongInt = p_x
     Dim l_y As LongInt = p_y

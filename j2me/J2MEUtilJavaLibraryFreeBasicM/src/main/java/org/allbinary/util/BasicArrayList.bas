@@ -52,7 +52,7 @@ Function BasicArrayList__new_1(ByVal p_objectArray As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function BasicArrayList__m_addAt_2__pIO(ByVal this_ As LongInt, ByVal p_index As LongInt, ByVal p_element As LongInt) As LongInt
+Function BasicArrayList__m_addAt_2__pIO__xint_Any(ByVal this_ As LongInt, ByVal p_index As LongInt, ByVal p_element As LongInt) As LongInt
     Dim l_index As LongInt = p_index
     Dim l_element As LongInt = p_element
     If jt(jb((jt(jb((l_index > BasicArrayList__uget_currentIndex(this_)))) OrElse jt(jb((l_index < 0)))))) Then
@@ -96,7 +96,7 @@ Function BasicArrayList__m_addAt_2__pIO(ByVal this_ As LongInt, ByVal p_index As
     BasicArrayList__uset_currentIndex(this_, ji((BasicArrayList__uget_currentIndex(this_) + 1)))
     Return 0
 End Function
-Function BasicArrayList__m_add_1__pO(ByVal this_ As LongInt, ByVal p_anyType As LongInt) As LongInt
+Function BasicArrayList__m_add_1__pO__xAny(ByVal this_ As LongInt, ByVal p_anyType As LongInt) As LongInt
     Dim l_anyType As LongInt = p_anyType
     jm_ensureCapacity_1__hI(this_, ji((BasicArrayList__uget_currentIndex(this_) + 1)))
     If (jexc <> 0) Then
@@ -155,7 +155,7 @@ Function BasicArrayList__m_removeAt_1__pI(ByVal this_ As LongInt, ByVal p_index 
     Return l_oldValue
     Return 0
 End Function
-Function BasicArrayList__m_remove_1__pO(ByVal this_ As LongInt, ByVal p_anyType As LongInt) As LongInt
+Function BasicArrayList__m_remove_1__pO__xAny(ByVal this_ As LongInt, ByVal p_anyType As LongInt) As LongInt
     Dim l_anyType As LongInt = p_anyType
     If jt(jb((l_anyType = 0))) Then
         Scope
@@ -223,7 +223,7 @@ Function BasicArrayList__m_remove_1__pO(ByVal this_ As LongInt, ByVal p_anyType 
     Return 0
     Return 0
 End Function
-Function BasicArrayList__m_removeAll2_1__pO(ByVal this_ As LongInt, ByVal p_list As LongInt) As LongInt
+Function BasicArrayList__m_removeAll2_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_list As LongInt) As LongInt
     Dim l_list As LongInt = p_list
     Dim l_result As LongInt = 1
     Dim l_size As LongInt = jm_size_0(l_list)
@@ -253,7 +253,7 @@ Function BasicArrayList__m_removeAll2_1__pO(ByVal this_ As LongInt, ByVal p_list
     Return l_result
     Return 0
 End Function
-Function BasicArrayList__m_addAll2_1__pO(ByVal this_ As LongInt, ByVal p_list As LongInt) As LongInt
+Function BasicArrayList__m_addAll2_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_list As LongInt) As LongInt
     Dim l_list As LongInt = p_list
     jm_ensureCapacity_1__hU(this_, ji((BasicArrayList__uget_currentIndex(this_) + jgetf_currentIndex(l_list))))
     If (jexc <> 0) Then
@@ -283,16 +283,16 @@ Function BasicArrayList__m_addAll2_1__pO(ByVal this_ As LongInt, ByVal p_list As
     Return 1
     Return 0
 End Function
-Function BasicArrayList__m_addAllList_1__pO(ByVal this_ As LongInt, ByVal p_list As LongInt) As LongInt
+Function BasicArrayList__m_addAllList_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_list As LongInt) As LongInt
     Dim l_list As LongInt = p_list
     Dim l_newObjectArray As LongInt = jm_toArray_0(l_list)
     If (jexc <> 0) Then
         Return 0
     End If
-    Return jm_addAll_1__hA(this_, l_newObjectArray)
+    Return jm_addAll_1__hA__xAnyA(this_, l_newObjectArray)
     Return 0
 End Function
-Function BasicArrayList__m_addAll_1__pA(ByVal this_ As LongInt, ByVal p_newObjectArray As LongInt) As LongInt
+Function BasicArrayList__m_addAll_1__pA__xAnyA(ByVal this_ As LongInt, ByVal p_newObjectArray As LongInt) As LongInt
     Dim l_newObjectArray As LongInt = p_newObjectArray
     Dim l_numSize As LongInt = jr_alen(l_newObjectArray)
     jm_ensureCapacity_1__hI(this_, ji((BasicArrayList__uget_currentIndex(this_) + l_numSize)))
@@ -332,7 +332,7 @@ Function BasicArrayList__m_trimToSize_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function BasicArrayList__m_indexOf_1__pO(ByVal this_ As LongInt, ByVal p_anyType As LongInt) As LongInt
+Function BasicArrayList__m_indexOf_1__pO__xAny(ByVal this_ As LongInt, ByVal p_anyType As LongInt) As LongInt
     Dim l_anyType As LongInt = p_anyType
     If jt(jb((l_anyType = 0))) Then
         Scope
@@ -378,7 +378,7 @@ Function BasicArrayList__m_indexOf_1__pO(ByVal this_ As LongInt, ByVal p_anyType
     Return ((-1))
     Return 0
 End Function
-Function BasicArrayList__m_lastIndexOf_1__pO(ByVal this_ As LongInt, ByVal p_anyType As LongInt) As LongInt
+Function BasicArrayList__m_lastIndexOf_1__pO__xAny(ByVal this_ As LongInt, ByVal p_anyType As LongInt) As LongInt
     Dim l_anyType As LongInt = p_anyType
     If jt(jb((l_anyType = 0))) Then
         Scope
@@ -455,7 +455,7 @@ Function BasicArrayList__m_get_1__pI(ByVal this_ As LongInt, ByVal p_index As Lo
     Return jr_aget(BasicArrayList__uget_objectArray(this_), l_index)
     Return 0
 End Function
-Function BasicArrayList__m_set_2__pIO(ByVal this_ As LongInt, ByVal p_index As LongInt, ByVal p_element As LongInt) As LongInt
+Function BasicArrayList__m_set_2__pIO__xint_Any(ByVal this_ As LongInt, ByVal p_index As LongInt, ByVal p_element As LongInt) As LongInt
     Dim l_index As LongInt = p_index
     Dim l_element As LongInt = p_element
     If jt(jb((l_index >= BasicArrayList__uget_currentIndex(this_)))) Then
@@ -527,16 +527,16 @@ Function BasicArrayList__m_isEmpty_0(ByVal this_ As LongInt) As LongInt
     Return jb((BasicArrayList__uget_currentIndex(this_) = 0))
     Return 0
 End Function
-Function BasicArrayList__m_contains_1__pO(ByVal this_ As LongInt, ByVal p_anyType As LongInt) As LongInt
+Function BasicArrayList__m_contains_1__pO__xAny(ByVal this_ As LongInt, ByVal p_anyType As LongInt) As LongInt
     Dim l_anyType As LongInt = p_anyType
-    Return jb((jm_indexOf_1__hO(this_, l_anyType) >= 0))
+    Return jb((jm_indexOf_1__hO__xAny(this_, l_anyType) >= 0))
     Return 0
 End Function
 Function BasicArrayList__m_toArray_0(ByVal this_ As LongInt) As LongInt
     Return jm_copyOf_2__hAI(BasicArrayList__uget_arrayUtil(this_), BasicArrayList__uget_objectArray(this_), BasicArrayList__uget_currentIndex(this_))
     Return 0
 End Function
-Function BasicArrayList__m_toArrayType_1__pA(ByVal this_ As LongInt, ByVal p_objectArray As LongInt) As LongInt
+Function BasicArrayList__m_toArrayType_1__pA__xAnyA(ByVal this_ As LongInt, ByVal p_objectArray As LongInt) As LongInt
     Dim l_objectArray As LongInt = p_objectArray
     If jt(jb((jr_alen(l_objectArray) < BasicArrayList__uget_currentIndex(this_)))) Then
         Return jm_copyOfType_3__hAIU(BasicArrayList__uget_arrayUtil(this_), BasicArrayList__uget_objectArray(this_), BasicArrayList__uget_currentIndex(this_), jr_classNameOf(l_objectArray))
@@ -579,7 +579,7 @@ Function BasicArrayList__m_clone_0(ByVal this_ As LongInt) As LongInt
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_add_1__hO(l_list, l_anyType)
+            jm_add_1__hO__xAny(l_list, l_anyType)
             If (jexc <> 0) Then
                 Exit Do
             End If

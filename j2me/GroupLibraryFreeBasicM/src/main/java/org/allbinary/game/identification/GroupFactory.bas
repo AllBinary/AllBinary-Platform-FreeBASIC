@@ -98,7 +98,7 @@ Function GroupFactory__m_getNextGroupByName_1__pS(ByVal this_ As LongInt, ByVal 
     Return l_group
     Return 0
 End Function
-Function GroupFactory__m_init_2__pIA(ByVal this_ As LongInt, ByVal p_groups As LongInt, ByVal p_nameArray As LongInt) As LongInt
+Function GroupFactory__m_init_2__pIA__xshort_StringA(ByVal this_ As LongInt, ByVal p_groups As LongInt, ByVal p_nameArray As LongInt) As LongInt
     Dim l_groups As LongInt = p_groups
     Dim l_nameArray As LongInt = p_nameArray
     Dim l_stringMaker As LongInt = StringMaker__new_0()
@@ -137,7 +137,7 @@ Function GroupFactory__m_init_2__pIA(ByVal this_ As LongInt, ByVal p_groups As L
                 Exit Do
             End If
         End If
-        jm_add_1__hO(GroupFactory__uget_list(this_), Group__new_2(l_name, jr_i16((ji((l_size + 3))))))
+        jm_add_1__hO__xGroup(GroupFactory__uget_list(this_), Group__new_2(l_name, jr_i16((ji((l_size + 3))))))
         If (jexc <> 0) Then
             Exit Do
         End If

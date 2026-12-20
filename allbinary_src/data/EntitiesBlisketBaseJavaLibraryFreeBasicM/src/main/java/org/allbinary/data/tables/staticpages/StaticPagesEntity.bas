@@ -61,10 +61,10 @@ Function StaticPagesEntity__new_0() As LongInt
     End If
     Return this_
 End Function
-Function StaticPagesEntity__m_insert_1__pO(ByVal this_ As LongInt, ByVal p_values As LongInt) As LongInt
+Function StaticPagesEntity__m_insert_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_values As LongInt) As LongInt
     Dim l_values As LongInt = p_values
     Do
-        AbSqlBean__m_insert_1__hO(this_, l_values)
+        AbSqlBean__m_insert_1__hO__xBasicArrayList(this_, l_values)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -106,7 +106,7 @@ Function StaticPagesEntity__m_getFile_2__pSS(ByVal this_ As LongInt, ByVal p_sto
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_file As LongInt = AbSqlBean__m_getField_2__hOS(this_, l_whereHashMap, SearchData__sget_PAGE())
+    Dim l_file As LongInt = AbSqlBean__m_getField_2__hOS__xHashMap_String(this_, l_whereHashMap, SearchData__sget_PAGE())
     If (jexc <> 0) Then
         Return 0
     End If
@@ -129,9 +129,9 @@ Function StaticPagesEntity__m_dropTable_0(ByVal this_ As LongInt) As LongInt
     Return l_returnStr
     Return 0
 End Function
-Function StaticPagesEntity__m_update_1__pO(ByVal this_ As LongInt, ByVal p_updatedValues As LongInt) As LongInt
+Function StaticPagesEntity__m_update_1__pO__xHashMap(ByVal this_ As LongInt, ByVal p_updatedValues As LongInt) As LongInt
     Dim l_updatedValues As LongInt = p_updatedValues
-    AbSqlBean__m_updateWhere_3__hSOO(this_, jgetf_KEYWORDS(StaticPagesEntity__uget_basicItemData(this_)), jm_get_1__hS(l_updatedValues, jgetf_KEYWORDS(StaticPagesEntity__uget_basicItemData(this_))), l_updatedValues)
+    AbSqlBean__m_updateWhere_3__hSOO__xString_String_HashMap(this_, jgetf_KEYWORDS(StaticPagesEntity__uget_basicItemData(this_)), jm_get_1__hS(l_updatedValues, jgetf_KEYWORDS(StaticPagesEntity__uget_basicItemData(this_))), l_updatedValues)
     If (jexc <> 0) Then
         Return 0
     End If

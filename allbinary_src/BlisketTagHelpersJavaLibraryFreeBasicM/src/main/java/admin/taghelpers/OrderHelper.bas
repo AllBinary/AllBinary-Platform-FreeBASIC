@@ -46,7 +46,7 @@ Function OrderHelper__init_2(ByVal this_ As LongInt, ByVal p_propertiesHashMap A
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_storeName As LongInt = jm_get_1__hU(l_propertiesHashMap, jgetf_NAME(StoreFrontData__s_getInstance_0()))
+    Dim l_storeName As LongInt = jm_get_1__hS(l_propertiesHashMap, jgetf_NAME(StoreFrontData__s_getInstance_0()))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -106,7 +106,7 @@ Function OrderHelper__m_setPaymentGateway_0(ByVal this_ As LongInt) As LongInt
             If (jexc <> 0) Then
                 Exit Do
             End If
-            Dim l_paymentGatewayInterface As LongInt = jm_getPaymentGatewayInterface_2__hSO(l_paymentGatewayEntityInterface, jm_getStoreName_0(OrderHelper__uget_weblisketSession(this_)), l_paymentType)
+            Dim l_paymentGatewayInterface As LongInt = jm_getPaymentGatewayInterface_2__hSO__xString_BasicPaymentType(l_paymentGatewayEntityInterface, jm_getStoreName_0(OrderHelper__uget_weblisketSession(this_)), l_paymentType)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -219,7 +219,7 @@ Function OrderHelper__m_process_0(ByVal this_ As LongInt) As LongInt
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_result As LongInt = jm_process_2__hSO(OrderProcessorUtil__s_getInstance_0(), jm_getUserName_0(OrderHelper__uget_weblisketSession(this_)), l_order)
+        Dim l_result As LongInt = jm_process_2__hSO__xString_Order(OrderProcessorUtil__s_getInstance_0(), jm_getUserName_0(OrderHelper__uget_weblisketSession(this_)), l_order)
         If (jexc <> 0) Then
             Exit Do
         End If

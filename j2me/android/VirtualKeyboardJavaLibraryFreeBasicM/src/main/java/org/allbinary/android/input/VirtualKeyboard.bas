@@ -54,7 +54,7 @@ Function VirtualKeyboard__new_0() As LongInt
     End If
     Return this_
 End Function
-Function VirtualKeyboard__m_onEvent_1__pO(ByVal this_ As LongInt, ByVal p_eventObject As LongInt) As LongInt
+Function VirtualKeyboard__m_onEvent_1__pO__xAllBinaryEventObject(ByVal this_ As LongInt, ByVal p_eventObject As LongInt) As LongInt
     Dim l_eventObject As LongInt = p_eventObject
     ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this_)
     If (jexc <> 0) Then
@@ -62,7 +62,7 @@ Function VirtualKeyboard__m_onEvent_1__pO(ByVal this_ As LongInt, ByVal p_eventO
     End If
     Return 0
 End Function
-Function VirtualKeyboard__m_onVirtualKeyboardEvent_1__pO(ByVal this_ As LongInt, ByVal p_virtualKeyboardEvent As LongInt) As LongInt
+Function VirtualKeyboard__m_onVirtualKeyboardEvent_1__pO__xVirtualKeyboardEvent(ByVal this_ As LongInt, ByVal p_virtualKeyboardEvent As LongInt) As LongInt
     Dim l_virtualKeyboardEvent As LongInt = p_virtualKeyboardEvent
     Return 0
 End Function

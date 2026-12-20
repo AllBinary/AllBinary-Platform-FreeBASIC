@@ -121,7 +121,7 @@ Function ProgressCanvas__new_3(ByVal p_title As LongInt, ByVal p_backgroundBasic
     End If
     Return this_
 End Function
-Function ProgressCanvas__m_updateMeasurement_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function ProgressCanvas__m_updateMeasurement_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_font As LongInt = jm_getFont_0(l_graphics)
     If (jexc <> 0) Then
@@ -137,16 +137,16 @@ Function ProgressCanvas__m_updateMeasurement_1__pO(ByVal this_ As LongInt, ByVal
     End If
     Return 0
 End Function
-Function ProgressCanvas__m_init_1__pO(ByVal this_ As LongInt, ByVal p_gameMidlet As LongInt) As LongInt
+Function ProgressCanvas__m_init_1__pO__xAllBinaryMidlet(ByVal this_ As LongInt, ByVal p_gameMidlet As LongInt) As LongInt
     Dim l_gameMidlet As LongInt = p_gameMidlet
     ProgressCanvas__uset_allbinaryMidlet(this_, l_gameMidlet)
     Return 0
 End Function
-Function ProgressCanvas__m_update_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function ProgressCanvas__m_update_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Return 0
 End Function
-Function ProgressCanvas__m_initCommands_1__pO(ByVal this_ As LongInt, ByVal p_cmdListener As LongInt) As LongInt
+Function ProgressCanvas__m_initCommands_1__pO__xCommandListener(ByVal this_ As LongInt, ByVal p_cmdListener As LongInt) As LongInt
     Dim l_cmdListener As LongInt = p_cmdListener
     Return 0
 End Function
@@ -338,17 +338,17 @@ Function ProgressCanvas__m_setValue_1__pI(ByVal this_ As LongInt, ByVal p_value 
     End If
     Return 0
 End Function
-Function ProgressCanvas__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function ProgressCanvas__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
-    jm_paint_1__hO(ProgressCanvas__uget_paintable(this_), l_graphics)
+    jm_paint_1__hO__xGraphics(ProgressCanvas__uget_paintable(this_), l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function ProgressCanvas__m_paint2_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function ProgressCanvas__m_paint2_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
-    jm_process_1__hO(ProgressCanvas__uget_myFontProcessor(this_), l_graphics)
+    jm_process_1__hO__xGraphics(ProgressCanvas__uget_myFontProcessor(this_), l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -360,14 +360,14 @@ Function ProgressCanvas__m_paint2_1__pO(ByVal this_ As LongInt, ByVal p_graphics
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_paintXY_3__hOII(ProgressCanvas__uget_gauge(this_), l_graphics, 0, 0)
+    jm_paintXY_3__hOII__xGraphics_int_int(ProgressCanvas__uget_gauge(this_), l_graphics, 0, 0)
     If (jexc <> 0) Then
         Return 0
     End If
     ProgressCanvas__uset_hasPainted(this_, 1)
     Return 0
 End Function
-Function ProgressCanvas__m_paintThreed_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function ProgressCanvas__m_paintThreed_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Return 0
 End Function

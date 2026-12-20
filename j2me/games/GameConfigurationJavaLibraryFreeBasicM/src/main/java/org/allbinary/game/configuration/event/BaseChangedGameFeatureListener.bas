@@ -60,7 +60,7 @@ Function BaseChangedGameFeatureListener__new_0() As LongInt
     End If
     Return this_
 End Function
-Function BaseChangedGameFeatureListener__m_onEvent_1__pO(ByVal this_ As LongInt, ByVal p_eventObject As LongInt) As LongInt
+Function BaseChangedGameFeatureListener__m_onEvent_1__pO__xAllBinaryEventObject(ByVal this_ As LongInt, ByVal p_eventObject As LongInt) As LongInt
     Dim l_eventObject As LongInt = p_eventObject
     ForcedLogUtil__s_log_2__hSO(jgetf_NOT_IMPLEMENTED(CommonStrings__s_getInstance_0()), this_)
     If (jexc <> 0) Then
@@ -68,7 +68,7 @@ Function BaseChangedGameFeatureListener__m_onEvent_1__pO(ByVal this_ As LongInt,
     End If
     Return 0
 End Function
-Function BaseChangedGameFeatureListener__m_onGameFeatureChange_1__pO(ByVal this_ As LongInt, ByVal p_gameFeatureEvent As LongInt) As LongInt
+Function BaseChangedGameFeatureListener__m_onGameFeatureChange_1__pO__xGameFeatureEvent(ByVal this_ As LongInt, ByVal p_gameFeatureEvent As LongInt) As LongInt
     Dim l_gameFeatureEvent As LongInt = p_gameFeatureEvent
     jm_putF_3__hSOS(BaseChangedGameFeatureListener__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_GAME_FEATURE_CHANGED(BaseChangedGameFeatureListener__uget_gameFeatureUtil(this_))), jm_getWhatChanged_0(l_gameFeatureEvent))), this_, jgetf_ON_GAME_FEATURE_CHANGE(BaseChangedGameFeatureListener__uget_gameFeatureUtil(this_)))
     If (jexc <> 0) Then
@@ -84,17 +84,17 @@ Function BaseChangedGameFeatureListener__m_onGameFeatureChange_1__pO(ByVal this_
     End If
     Return 0
 End Function
-Function BaseChangedGameFeatureListener__m_add_1__pO(ByVal this_ As LongInt, ByVal p_gameFeature As LongInt) As LongInt
+Function BaseChangedGameFeatureListener__m_add_1__pO__xFeature(ByVal this_ As LongInt, ByVal p_gameFeature As LongInt) As LongInt
     Dim l_gameFeature As LongInt = p_gameFeature
-    jm_add_1__hO(BaseChangedGameFeatureListener__uget_list(this_), l_gameFeature)
+    jm_add_1__hO__xFeature(BaseChangedGameFeatureListener__uget_list(this_), l_gameFeature)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function BaseChangedGameFeatureListener__m_remove_1__pO(ByVal this_ As LongInt, ByVal p_gameFeature As LongInt) As LongInt
+Function BaseChangedGameFeatureListener__m_remove_1__pO__xFeature(ByVal this_ As LongInt, ByVal p_gameFeature As LongInt) As LongInt
     Dim l_gameFeature As LongInt = p_gameFeature
-    jm_remove_1__hO(BaseChangedGameFeatureListener__uget_list(this_), l_gameFeature)
+    jm_remove_1__hO__xFeature(BaseChangedGameFeatureListener__uget_list(this_), l_gameFeature)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -111,9 +111,9 @@ Function BaseChangedGameFeatureListener__m_setChanged_1__pZ(ByVal this_ As LongI
     End If
     Return 0
 End Function
-Function BaseChangedGameFeatureListener__m_isChangedFeature_1__pO(ByVal this_ As LongInt, ByVal p_gameFeature As LongInt) As LongInt
+Function BaseChangedGameFeatureListener__m_isChangedFeature_1__pO__xFeature(ByVal this_ As LongInt, ByVal p_gameFeature As LongInt) As LongInt
     Dim l_gameFeature As LongInt = p_gameFeature
-    Dim l_isChanged As LongInt = jm_contains_1__hO(BaseChangedGameFeatureListener__uget_list(this_), l_gameFeature)
+    Dim l_isChanged As LongInt = jm_contains_1__hO__xFeature(BaseChangedGameFeatureListener__uget_list(this_), l_gameFeature)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -125,7 +125,7 @@ Function BaseChangedGameFeatureListener__m_isChangedFeature_1__pO(ByVal this_ As
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), l_gameFeature))
+    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xFeature(StringUtil__s_getInstance_0(), l_gameFeature))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -133,7 +133,7 @@ Function BaseChangedGameFeatureListener__m_isChangedFeature_1__pO(ByVal this_ As
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_appendboolean_1__hZ(l_stringBuffer, jm_isFeature_1__hO(Features__s_getInstance_0(), l_gameFeature))
+    jm_appendboolean_1__hZ(l_stringBuffer, jm_isFeature_1__hO__xFeature(Features__s_getInstance_0(), l_gameFeature))
     If (jexc <> 0) Then
         Return 0
     End If

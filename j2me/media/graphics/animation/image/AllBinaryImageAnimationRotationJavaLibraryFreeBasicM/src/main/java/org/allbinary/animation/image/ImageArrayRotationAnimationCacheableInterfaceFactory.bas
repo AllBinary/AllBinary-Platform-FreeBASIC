@@ -43,7 +43,7 @@ Function ImageArrayRotationAnimationCacheableInterfaceFactory__new_0() As LongIn
     End If
     Return this_
 End Function
-Function ImageArrayRotationAnimationCacheableInterfaceFactory__m_getInstance_1__pO(ByVal this_ As LongInt, ByVal p_key As LongInt) As LongInt
+Function ImageArrayRotationAnimationCacheableInterfaceFactory__m_getInstance_1__pO__xAny(ByVal this_ As LongInt, ByVal p_key As LongInt) As LongInt
     Dim l_key As LongInt = p_key
     Return ImageArrayRotationAnimationCacheable__new_2(l_key, AnimationBehavior__s_getInstance_0())
     Return 0

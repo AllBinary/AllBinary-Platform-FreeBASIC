@@ -91,7 +91,7 @@ Function UserConfiguration__m_getUserEmailConfigurationInterface_0(ByVal this_ A
     Return UserConfiguration__uget_userEmailConfigurationInterface(this_)
     Return 0
 End Function
-Function UserConfiguration__m_setUserEmailConfigurationInterface_1__pO(ByVal this_ As LongInt, ByVal p_userEmailConfigurationInterface As LongInt) As LongInt
+Function UserConfiguration__m_setUserEmailConfigurationInterface_1__pO__xUserEmailConfigurationInterface(ByVal this_ As LongInt, ByVal p_userEmailConfigurationInterface As LongInt) As LongInt
     Dim l_userEmailConfigurationInterface As LongInt = p_userEmailConfigurationInterface
     UserConfiguration__uset_userEmailConfigurationInterface(this_, l_userEmailConfigurationInterface)
     Return 0
@@ -104,12 +104,12 @@ Function UserConfiguration__m_getTimeLastModified_0(ByVal this_ As LongInt) As L
     Return UserConfiguration__uget_timeLastModified(this_)
     Return 0
 End Function
-Function UserConfiguration__m_setTimeCreated_1__pO(ByVal this_ As LongInt, ByVal p_timeCreated As LongInt) As LongInt
+Function UserConfiguration__m_setTimeCreated_1__pO__xTimeCreated(ByVal this_ As LongInt, ByVal p_timeCreated As LongInt) As LongInt
     Dim l_timeCreated As LongInt = p_timeCreated
     UserConfiguration__uset_timeCreated(this_, l_timeCreated)
     Return 0
 End Function
-Function UserConfiguration__m_setTimeLastModified_1__pO(ByVal this_ As LongInt, ByVal p_timeLastModified As LongInt) As LongInt
+Function UserConfiguration__m_setTimeLastModified_1__pO__xTimeLastModified(ByVal this_ As LongInt, ByVal p_timeLastModified As LongInt) As LongInt
     Dim l_timeLastModified As LongInt = p_timeLastModified
     UserConfiguration__uset_timeLastModified(this_, l_timeLastModified)
     Return 0

@@ -52,13 +52,13 @@ Function PreGameLockablePaintable__new_2(ByVal p_paintableForm As LongInt, ByVal
     End If
     Return this_
 End Function
-Function PreGameLockablePaintable__m_paint_4__pOIII(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_currentIndex As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
+Function PreGameLockablePaintable__m_paint_4__pOIII__xGraphics_int_int_int(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_currentIndex As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_currentIndex As LongInt = p_currentIndex
     Dim l_x As LongInt = p_x
     Dim l_y As LongInt = p_y
     If jt(jb((jt(jm_isLocked_0(LockedUtil__s_getInstance_0())) AndAlso jt(jb((jm_getSelectedIndex_0(jm_getPaintableForm_0(this_)) >= jm_getLockedIndex_0(this_))))))) Then
-        jm_paintXY_3__hOII(jm_getAnimation_0(this_), l_graphics, ji((jm_getDx_0(jm_getPaintableForm_0(this_)) - PreGameLockablePaintable__uget_halfWidth(this_))), ji((jm_getDy_0(jm_getPaintableForm_0(this_)) + 34)))
+        jm_paintXY_3__hOII__xGraphics_int_int(jm_getAnimation_0(this_), l_graphics, ji((jm_getDx_0(jm_getPaintableForm_0(this_)) - PreGameLockablePaintable__uget_halfWidth(this_))), ji((jm_getDy_0(jm_getPaintableForm_0(this_)) + 34)))
         If (jexc <> 0) Then
             Return 0
         End If

@@ -37,11 +37,11 @@ Function HtmlTextInput__init_4(ByVal this_ As LongInt, ByVal p_before As LongInt
         Return 0
     End If
     HtmlTextInput__initFields(this_)
-    HtmlTextInput__u_setSize_1__hO(this_, Integer__new_1(19))
+    HtmlTextInput__u_setSize_1__hO__xInteger(this_, Integer__new_1(19))
     If (jexc <> 0) Then
         Return 0
     End If
-    HtmlTextInput__u_setMaxLength_1__hO(this_, Integer__new_1(60))
+    HtmlTextInput__u_setMaxLength_1__hO__xInteger(this_, Integer__new_1(60))
     If (jexc <> 0) Then
         Return 0
     End If

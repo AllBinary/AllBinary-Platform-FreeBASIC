@@ -43,7 +43,7 @@ Function StoreFrontInventoryStatistics__init_1(ByVal this_ As LongInt, ByVal p_s
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_itemVector As LongInt = jm_getItems_1__hO(l_inventoryEntityInterface, l_storeFrontInterface)
+    Dim l_itemVector As LongInt = jm_getItems_1__hO__xStoreFrontInterface(l_inventoryEntityInterface, l_storeFrontInterface)
     If (jexc <> 0) Then
         Return 0
     End If

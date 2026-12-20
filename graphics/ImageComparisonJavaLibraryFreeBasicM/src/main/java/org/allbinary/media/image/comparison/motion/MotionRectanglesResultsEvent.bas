@@ -38,7 +38,7 @@ Function MotionRectanglesResultsEvent__init_3(ByVal this_ As LongInt, ByVal p_an
     End If
     MotionRectanglesResultsEvent__initFields(this_)
     MotionRectanglesResultsEvent__uset_frame(this_, l_frame)
-    jm_setMotionRectangles_1__hO(this_, l_motionRectangles)
+    jm_setMotionRectangles_1__hO__xMotionRectangles(this_, l_motionRectangles)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -57,7 +57,7 @@ Function MotionRectanglesResultsEvent__m_getMotionRectangles_0(ByVal this_ As Lo
     Return MotionRectanglesResultsEvent__uget_motionRectangles(this_)
     Return 0
 End Function
-Function MotionRectanglesResultsEvent__m_setMotionRectangles_1__pO(ByVal this_ As LongInt, ByVal p_motionRectangles As LongInt) As LongInt
+Function MotionRectanglesResultsEvent__m_setMotionRectangles_1__pO__xMotionRectangles(ByVal this_ As LongInt, ByVal p_motionRectangles As LongInt) As LongInt
     Dim l_motionRectangles As LongInt = p_motionRectangles
     MotionRectanglesResultsEvent__uset_motionRectangles(this_, l_motionRectangles)
     Return 0

@@ -75,12 +75,12 @@ Function UpdateTaxValidationView__m_isValid_0(ByVal this_ As LongInt) As LongInt
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N74074 As Boolean = True
+        Dim jfirst_N75202 As Boolean = True
         Do
-            If (Not jfirst_N74074) Then
+            If (Not jfirst_N75202) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N74074 = False
+            jfirst_N75202 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -110,7 +110,7 @@ Function UpdateTaxValidationView__m_toValidationInfoDoc_0(ByVal this_ As LongInt
     Return 0
     Return 0
 End Function
-Function UpdateTaxValidationView__m_toValidationInfoNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function UpdateTaxValidationView__m_toValidationInfoNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Return 0
     Return 0

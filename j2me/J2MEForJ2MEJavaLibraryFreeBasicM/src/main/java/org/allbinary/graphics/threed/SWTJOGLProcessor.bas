@@ -59,7 +59,7 @@ Function SWTJOGLProcessor__s_getInstance_0() As LongInt
     Return SWTJOGLProcessor__sget_instance()
     Return 0
 End Function
-Function SWTJOGLProcessor__m_init_2__pOO(ByVal this_ As LongInt, ByVal p_display As LongInt, ByVal p_comp As LongInt) As LongInt
+Function SWTJOGLProcessor__m_init_2__pOO__xAny_Any(ByVal this_ As LongInt, ByVal p_display As LongInt, ByVal p_comp As LongInt) As LongInt
     Dim l_display As LongInt = p_display
     Dim l_comp As LongInt = p_comp
     Return 0
@@ -68,7 +68,7 @@ Function SWTJOGLProcessor__m_isHolderCreated_0(ByVal this_ As LongInt) As LongIn
     Return 1
     Return 0
 End Function
-Function SWTJOGLProcessor__m_setRenderer_1__pO(ByVal this_ As LongInt, ByVal p_renderer As LongInt) As LongInt
+Function SWTJOGLProcessor__m_setRenderer_1__pO__xAny(ByVal this_ As LongInt, ByVal p_renderer As LongInt) As LongInt
     Dim l_renderer As LongInt = p_renderer
     Return 0
 End Function
@@ -82,7 +82,7 @@ End Function
 Function SWTJOGLProcessor__m_onSurfaceCreated_0(ByVal this_ As LongInt) As LongInt
     Return 0
 End Function
-Function SWTJOGLProcessor__m_onSurfaceChangedForEvent_1__pO(ByVal this_ As LongInt, ByVal p_event As LongInt) As LongInt
+Function SWTJOGLProcessor__m_onSurfaceChangedForEvent_1__pO__xAny(ByVal this_ As LongInt, ByVal p_event As LongInt) As LongInt
     Dim l_event As LongInt = p_event
     Return 0
 End Function
@@ -97,7 +97,7 @@ End Function
 Function SWTJOGLProcessor__m_addListener_0(ByVal this_ As LongInt) As LongInt
     Return 0
 End Function
-Function SWTJOGLProcessor__m_addListeners_1__pO(ByVal this_ As LongInt, ByVal p_midlet As LongInt) As LongInt
+Function SWTJOGLProcessor__m_addListeners_1__pO__xMIDlet(ByVal this_ As LongInt, ByVal p_midlet As LongInt) As LongInt
     Dim l_midlet As LongInt = p_midlet
     Return 0
 End Function
@@ -113,7 +113,7 @@ Function SWTJOGLProcessor__m_setCustom_3__pIID(ByVal this_ As LongInt, ByVal p_w
     Dim l_ratio As LongInt = p_ratio
     Return 0
 End Function
-Function SWTJOGLProcessor__m_setRatioProcessor_1__pO(ByVal this_ As LongInt, ByVal p_ratioProcessor As LongInt) As LongInt
+Function SWTJOGLProcessor__m_setRatioProcessor_1__pO__xRatioProcessor(ByVal this_ As LongInt, ByVal p_ratioProcessor As LongInt) As LongInt
     Dim l_ratioProcessor As LongInt = p_ratioProcessor
     Return 0
 End Function
@@ -121,7 +121,7 @@ Function SWTJOGLProcessor__m_isPortraitRatioProcessor_0(ByVal this_ As LongInt) 
     Return 1
     Return 0
 End Function
-Function SWTJOGLProcessor__m_charWidth_2__pOC(ByVal this_ As LongInt, ByVal p_font As LongInt, ByVal p_ch As LongInt) As LongInt
+Function SWTJOGLProcessor__m_charWidth_2__pOC__xFont_char(ByVal this_ As LongInt, ByVal p_font As LongInt, ByVal p_ch As LongInt) As LongInt
     Dim l_font As LongInt = p_font
     Dim l_ch As LongInt = p_ch
     jthrow(RuntimeException__new_0())
@@ -130,7 +130,7 @@ Function SWTJOGLProcessor__m_charWidth_2__pOC(ByVal this_ As LongInt, ByVal p_fo
     End If
     Return 0
 End Function
-Function SWTJOGLProcessor__m_charsWidth_4__pOAII(ByVal this_ As LongInt, ByVal p_font As LongInt, ByVal p_ch As LongInt, ByVal p_offset As LongInt, ByVal p_length As LongInt) As LongInt
+Function SWTJOGLProcessor__m_charsWidth_4__pOAII__xFont_charA_int_int(ByVal this_ As LongInt, ByVal p_font As LongInt, ByVal p_ch As LongInt, ByVal p_offset As LongInt, ByVal p_length As LongInt) As LongInt
     Dim l_font As LongInt = p_font
     Dim l_ch As LongInt = p_ch
     Dim l_offset As LongInt = p_offset
@@ -141,7 +141,7 @@ Function SWTJOGLProcessor__m_charsWidth_4__pOAII(ByVal this_ As LongInt, ByVal p
     End If
     Return 0
 End Function
-Function SWTJOGLProcessor__m_stringWidth_2__pOS(ByVal this_ As LongInt, ByVal p_font As LongInt, ByVal p_str As LongInt) As LongInt
+Function SWTJOGLProcessor__m_stringWidth_2__pOS__xFont_String(ByVal this_ As LongInt, ByVal p_font As LongInt, ByVal p_str As LongInt) As LongInt
     Dim l_font As LongInt = p_font
     Dim l_str As LongInt = p_str
     jthrow(RuntimeException__new_0())
@@ -150,7 +150,7 @@ Function SWTJOGLProcessor__m_stringWidth_2__pOS(ByVal this_ As LongInt, ByVal p_
     End If
     Return 0
 End Function
-Function SWTJOGLProcessor__m_substringWidth_4__pOSII(ByVal this_ As LongInt, ByVal p_font As LongInt, ByVal p_str As LongInt, ByVal p_offset As LongInt, ByVal p_len As LongInt) As LongInt
+Function SWTJOGLProcessor__m_substringWidth_4__pOSII__xFont_String_int_int(ByVal this_ As LongInt, ByVal p_font As LongInt, ByVal p_str As LongInt, ByVal p_offset As LongInt, ByVal p_len As LongInt) As LongInt
     Dim l_font As LongInt = p_font
     Dim l_str As LongInt = p_str
     Dim l_offset As LongInt = p_offset

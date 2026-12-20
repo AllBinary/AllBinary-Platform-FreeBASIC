@@ -47,7 +47,7 @@ Function LineAnimation__init_1(ByVal this_ As LongInt, ByVal p_basicColor As Lon
         Return 0
     End If
     LineAnimation__initFields(this_)
-    jm_setBasicColorP_1__hO(this_, l_basicColor)
+    jm_setBasicColorP_1__hO__xBasicColor(this_, l_basicColor)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -111,7 +111,7 @@ Function LineAnimation__m_setPosition_3__pIII(ByVal this_ As LongInt, ByVal p_x 
     LineAnimation__uset_newLine(this_, LineAnimation__uget_tempLine(this_))
     Return 0
 End Function
-Function LineAnimation__m_paintXY_3__pOII(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
+Function LineAnimation__m_paintXY_3__pOII__xGraphics_int_int(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_x As LongInt = p_x
     Dim l_y As LongInt = p_y
@@ -133,9 +133,9 @@ Function LineAnimation__m_getBasicColorP_0(ByVal this_ As LongInt) As LongInt
     Return Animation__m_getBasicColorP_0(this_)
     Return 0
 End Function
-Function LineAnimation__m_setBasicColorP_1__pO(ByVal this_ As LongInt, ByVal p_basicColor As LongInt) As LongInt
+Function LineAnimation__m_setBasicColorP_1__pO__xBasicColor(ByVal this_ As LongInt, ByVal p_basicColor As LongInt) As LongInt
     Dim l_basicColor As LongInt = p_basicColor
-    Animation__m_setBasicColorP_1__hO(this_, l_basicColor)
+    Animation__m_setBasicColorP_1__hO__xBasicColor(this_, l_basicColor)
     If (jexc <> 0) Then
         Return 0
     End If

@@ -61,7 +61,7 @@ Function CategoryPrivateTree__new_1(ByVal p_categoryFactoryInterface As LongInt)
     End If
     Return this_
 End Function
-Function CategoryPrivateTree__m_save_1__pO(ByVal this_ As LongInt, ByVal p_categoryInterface As LongInt) As LongInt
+Function CategoryPrivateTree__m_save_1__pO__xCategoryInterface(ByVal this_ As LongInt, ByVal p_categoryInterface As LongInt) As LongInt
     Dim l_categoryInterface As LongInt = p_categoryInterface
     If jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) Then
         jm_putF_3__hSOS(CategoryPrivateTree__uget_logUtil(this_), jr_concat(jr_str(!"Saving Category File: "), jr_strOf(jm_getFilePath_0(l_categoryInterface))), this_, jr_str(!"save()"))
@@ -89,7 +89,7 @@ Function CategoryPrivateTree__m_save_1__pO(ByVal this_ As LongInt, ByVal p_categ
     End If
     Return 0
 End Function
-Function CategoryPrivateTree__m_delete_1__pO(ByVal this_ As LongInt, ByVal p_categoryInterface As LongInt) As LongInt
+Function CategoryPrivateTree__m_delete_1__pO__xCategoryInterface(ByVal this_ As LongInt, ByVal p_categoryInterface As LongInt) As LongInt
     Dim l_categoryInterface As LongInt = p_categoryInterface
     If jt(jm_isLeaf_0(l_categoryInterface)) Then
         Dim l_categoryFile As LongInt = AbFile__s_createAbFileFromAbPath_1__hU(jm_getFilePath_0(l_categoryInterface))

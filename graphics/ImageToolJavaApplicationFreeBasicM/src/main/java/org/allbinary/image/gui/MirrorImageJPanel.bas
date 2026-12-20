@@ -123,7 +123,7 @@ Function MirrorImageJPanel__m_initComponents_0(ByVal this_ As LongInt) As LongIn
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setLayout_1__hO(MirrorImageJPanel__uget_jPanel1(this_), l_jPanel1Layout)
+    jm_setLayout_1__hO__xGroupLayout(MirrorImageJPanel__uget_jPanel1(this_), l_jPanel1Layout)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -159,7 +159,7 @@ Function MirrorImageJPanel__m_initComponents_0(ByVal this_ As LongInt) As LongIn
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addActionListener_1__hO(MirrorImageJPanel__uget_generateJButton(this_), MirrorImageJPanel_3__new_1(this_))
+    jm_addActionListener_1__hO__xActionListener(MirrorImageJPanel__uget_generateJButton(this_), MirrorImageJPanel_3__new_1(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -167,7 +167,7 @@ Function MirrorImageJPanel__m_initComponents_0(ByVal this_ As LongInt) As LongIn
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addActionListener_1__hO(MirrorImageJPanel__uget_renameJRadioButton(this_), MirrorImageJPanel_4__new_1(this_))
+    jm_addActionListener_1__hO__xActionListener(MirrorImageJPanel__uget_renameJRadioButton(this_), MirrorImageJPanel_4__new_1(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -179,15 +179,15 @@ Function MirrorImageJPanel__m_initComponents_0(ByVal this_ As LongInt) As LongIn
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setLayout_1__hO(MirrorImageJPanel__uget_jPanel2(this_), l_jPanel2Layout)
+    jm_setLayout_1__hO__xGroupLayout(MirrorImageJPanel__uget_jPanel2(this_), l_jPanel2Layout)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setHorizontalGroup_1__hU(l_jPanel2Layout, jm_add_1__hU(jm_createParallelGroup_1__hU(l_jPanel2Layout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jm_add_3__hIII(jm_add_1__hO(jm_addPreferredGap_1__hU(jm_add_1__hO(jm_addPreferredGap_1__hU(jm_add_1__hO(jm_addPreferredGap_1__hU(jm_add_1__hO(jm_addPreferredGap_1__hU(jm_add_1__hO(jm_addContainerGap_2__hUI(jm_createSequentialGroup_0(l_jPanel2Layout), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), Short__sget_MAX_VALUE()), MirrorImageJPanel__uget_verticleJCheckBox(this_)), jgetf_UNRELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), MirrorImageJPanel__uget_horizontalJCheckBox(this_)), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), MirrorImageJPanel__uget_writeOverOriginalJRadioButton(this_)), jgetf_UNRELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), MirrorImageJPanel__uget_renameJRadioButton(this_)), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), MirrorImageJPanel__uget_generateJButton(this_)), 37, 37, 37)))
+    jm_setHorizontalGroup_1__hU(l_jPanel2Layout, jm_add_1__hU(jm_createParallelGroup_1__hU(l_jPanel2Layout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jm_add_3__hIII(jm_add_1__hO__xJButton(jm_addPreferredGap_1__hU(jm_add_1__hO__xJRadioButton(jm_addPreferredGap_1__hU(jm_add_1__hO__xJRadioButton(jm_addPreferredGap_1__hU(jm_add_1__hO__xJCheckBox(jm_addPreferredGap_1__hU(jm_add_1__hO__xJCheckBox(jm_addContainerGap_2__hUI(jm_createSequentialGroup_0(l_jPanel2Layout), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), Short__sget_MAX_VALUE()), MirrorImageJPanel__uget_verticleJCheckBox(this_)), jgetf_UNRELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), MirrorImageJPanel__uget_horizontalJCheckBox(this_)), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), MirrorImageJPanel__uget_writeOverOriginalJRadioButton(this_)), jgetf_UNRELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), MirrorImageJPanel__uget_renameJRadioButton(this_)), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), MirrorImageJPanel__uget_generateJButton(this_)), 37, 37, 37)))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setVerticalGroup_1__hU(l_jPanel2Layout, jm_add_1__hU(jm_createParallelGroup_1__hU(l_jPanel2Layout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jm_addContainerGap_0(jm_add_1__hU(jm_createSequentialGroup_0(l_jPanel2Layout), jm_add_1__hO(jm_add_1__hO(jm_add_1__hO(jm_add_1__hO(jm_add_1__hO(jm_createParallelGroup_1__hI(l_jPanel2Layout, jgetf_BASELINE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), MirrorImageJPanel__uget_horizontalJCheckBox(this_)), MirrorImageJPanel__uget_verticleJCheckBox(this_)), MirrorImageJPanel__uget_writeOverOriginalJRadioButton(this_)), MirrorImageJPanel__uget_renameJRadioButton(this_)), MirrorImageJPanel__uget_generateJButton(this_))))))
+    jm_setVerticalGroup_1__hU(l_jPanel2Layout, jm_add_1__hU(jm_createParallelGroup_1__hU(l_jPanel2Layout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jm_addContainerGap_0(jm_add_1__hU(jm_createSequentialGroup_0(l_jPanel2Layout), jm_add_1__hO__xJButton(jm_add_1__hO__xJRadioButton(jm_add_1__hO__xJRadioButton(jm_add_1__hO__xJCheckBox(jm_add_1__hO__xJCheckBox(jm_createParallelGroup_1__hI(l_jPanel2Layout, jgetf_BASELINE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), MirrorImageJPanel__uget_horizontalJCheckBox(this_)), MirrorImageJPanel__uget_verticleJCheckBox(this_)), MirrorImageJPanel__uget_writeOverOriginalJRadioButton(this_)), MirrorImageJPanel__uget_renameJRadioButton(this_)), MirrorImageJPanel__uget_generateJButton(this_))))))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -199,15 +199,15 @@ Function MirrorImageJPanel__m_initComponents_0(ByVal this_ As LongInt) As LongIn
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setLayout_1__hO(MirrorImageJPanel__uget_jPanel3(this_), l_jPanel3Layout)
+    jm_setLayout_1__hO__xGroupLayout(MirrorImageJPanel__uget_jPanel3(this_), l_jPanel3Layout)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setHorizontalGroup_1__hU(l_jPanel3Layout, jm_add_1__hU(jm_createParallelGroup_1__hU(l_jPanel3Layout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jm_addContainerGap_2__hII(jm_add_1__hO(jm_createSequentialGroup_0(l_jPanel3Layout), MirrorImageJPanel__uget_jLabel2(this_)), 433, Short__sget_MAX_VALUE())))
+    jm_setHorizontalGroup_1__hU(l_jPanel3Layout, jm_add_1__hU(jm_createParallelGroup_1__hU(l_jPanel3Layout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jm_addContainerGap_2__hII(jm_add_1__hO__xJLabel(jm_createSequentialGroup_0(l_jPanel3Layout), MirrorImageJPanel__uget_jLabel2(this_)), 433, Short__sget_MAX_VALUE())))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setVerticalGroup_1__hU(l_jPanel3Layout, jm_add_1__hO(jm_createParallelGroup_1__hU(l_jPanel3Layout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), MirrorImageJPanel__uget_jLabel2(this_)))
+    jm_setVerticalGroup_1__hU(l_jPanel3Layout, jm_add_1__hO__xJLabel(jm_createParallelGroup_1__hU(l_jPanel3Layout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), MirrorImageJPanel__uget_jLabel2(this_)))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -215,7 +215,7 @@ Function MirrorImageJPanel__m_initComponents_0(ByVal this_ As LongInt) As LongIn
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setLayout_1__hO(this_, l_layout)
+    jm_setLayout_1__hO__xGroupLayout(this_, l_layout)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -229,7 +229,7 @@ Function MirrorImageJPanel__m_initComponents_0(ByVal this_ As LongInt) As LongIn
     End If
     Return 0
 End Function
-Function MirrorImageJPanel__m_generateJButtonActionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function MirrorImageJPanel__m_generateJButtonActionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     jm_process_0(this_)
     If (jexc <> 0) Then
@@ -237,7 +237,7 @@ Function MirrorImageJPanel__m_generateJButtonActionPerformed_1__pO(ByVal this_ A
     End If
     Return 0
 End Function
-Function MirrorImageJPanel__m_renameJRadioButtonActionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function MirrorImageJPanel__m_renameJRadioButtonActionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     Return 0
 End Function
@@ -245,7 +245,7 @@ Function MirrorImageJPanel__m_getImageProcessorInput_0(ByVal this_ As LongInt) A
     Return MirrorImageJPanel__uget_imageProcessorInput(this_)
     Return 0
 End Function
-Function MirrorImageJPanel__m_setImageProcessorInput_1__pO(ByVal this_ As LongInt, ByVal p_imageProcessorInput As LongInt) As LongInt
+Function MirrorImageJPanel__m_setImageProcessorInput_1__pO__xImageProcessorInput(ByVal this_ As LongInt, ByVal p_imageProcessorInput As LongInt) As LongInt
     Dim l_imageProcessorInput As LongInt = p_imageProcessorInput
     MirrorImageJPanel__uset_imageProcessorInput(this_, l_imageProcessorInput)
     Return 0
@@ -328,7 +328,7 @@ Function MirrorImageJPanel_1__m_run_0(ByVal this_ As LongInt) As LongInt
                         Exit Do
                     End If
                 End If
-                Dim l_isWritten As LongInt = ImageIO__s_write_3__hOSO(MirrorImageJPanel_1__uget_result(this_), jgetf_PNG(MirrorImageJPanel_1__uget_imageStrings(this_)), l_file)
+                Dim l_isWritten As LongInt = ImageIO__s_write_3__hOSO__xRenderedImage_String_File(MirrorImageJPanel_1__uget_result(this_), jgetf_PNG(MirrorImageJPanel_1__uget_imageStrings(this_)), l_file)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -382,7 +382,7 @@ Function MirrorImageJPanel_2__new_1(ByVal p_jouter As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function MirrorImageJPanel_2__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function MirrorImageJPanel_2__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     If jt(jb((MirrorImageJPanel_2__uget_result(this_) <> 0))) Then
         jm_drawImage_6__hUIIUUN(l_graphics, MirrorImageJPanel_2__uget_result(this_), 0, 0, jm_getWidth_1__hN(MirrorImageJPanel_2__uget_result(this_), 0), jm_getHeight_1__hN(MirrorImageJPanel_2__uget_result(this_), 0), 0)
@@ -414,9 +414,9 @@ Function MirrorImageJPanel_3__new_1(ByVal p_jouter As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function MirrorImageJPanel_3__m_actionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function MirrorImageJPanel_3__m_actionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
-    MirrorImageJPanel_3__u_generateJButtonActionPerformed_1__hU(this_, l_evt)
+    MirrorImageJPanel_3__u_generateJButtonActionPerformed_1__hU__xActionEvent(this_, l_evt)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -444,9 +444,9 @@ Function MirrorImageJPanel_4__new_1(ByVal p_jouter As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function MirrorImageJPanel_4__m_actionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function MirrorImageJPanel_4__m_actionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
-    MirrorImageJPanel_4__u_renameJRadioButtonActionPerformed_1__hU(this_, l_evt)
+    MirrorImageJPanel_4__u_renameJRadioButtonActionPerformed_1__hU__xActionEvent(this_, l_evt)
     If (jexc <> 0) Then
         Return 0
     End If

@@ -65,7 +65,7 @@ Function TransformInfoObjectConfigNoManipulationFactory__new_0() As LongInt
     End If
     Return this_
 End Function
-Function TransformInfoObjectConfigNoManipulationFactory__m_getInstance_2__pOO(ByVal this_ As LongInt, ByVal p_transformInfoInterface As LongInt, ByVal p_objectConfigFileAbPath As LongInt) As LongInt
+Function TransformInfoObjectConfigNoManipulationFactory__m_getInstance_2__pOO__xTransformInfoInterface_AbPath(ByVal this_ As LongInt, ByVal p_transformInfoInterface As LongInt, ByVal p_objectConfigFileAbPath As LongInt) As LongInt
     Dim l_transformInfoInterface As LongInt = p_transformInfoInterface
     Dim l_objectConfigFileAbPath As LongInt = p_objectConfigFileAbPath
     Do
@@ -73,7 +73,7 @@ Function TransformInfoObjectConfigNoManipulationFactory__m_getInstance_2__pOO(By
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_data As LongInt = jm_get_1__hO(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(l_transformInfoObjectConfigData), jgetf_ENCRYPTED_EXTENSION(jm_getInstance_0(l_transformInfoObjectConfigData))), l_objectConfigFileAbPath)
+        Dim l_data As LongInt = jm_get_1__hO__xAbPath(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(l_transformInfoObjectConfigData), jgetf_ENCRYPTED_EXTENSION(jm_getInstance_0(l_transformInfoObjectConfigData))), l_objectConfigFileAbPath)
         If (jexc <> 0) Then
             Exit Do
         End If

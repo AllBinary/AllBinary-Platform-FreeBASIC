@@ -198,7 +198,7 @@ Function Order__m_viewOrder_1__pS(ByVal this_ As LongInt, ByVal p_paymentMethod 
     Return jr_str(!"Create your own Order.viewOrder")
     Return 0
 End Function
-Function Order__m_emailOrder_3__pSSO(ByVal this_ As LongInt, ByVal p_userName As LongInt, ByVal p_paymentMethod As LongInt, ByVal p_storeFrontInterface As LongInt) As LongInt
+Function Order__m_emailOrder_3__pSSO__xString_String_StoreFrontInterface(ByVal this_ As LongInt, ByVal p_userName As LongInt, ByVal p_paymentMethod As LongInt, ByVal p_storeFrontInterface As LongInt) As LongInt
     Dim l_userName As LongInt = p_userName
     Dim l_paymentMethod As LongInt = p_paymentMethod
     Dim l_storeFrontInterface As LongInt = p_storeFrontInterface
@@ -249,7 +249,7 @@ Function Order__m_toHashMapOrder_0(ByVal this_ As LongInt) As LongInt
     Return l_hashMap
     Return 0
 End Function
-Function Order__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function Order__m_toXmlNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Dim l_hashMap As LongInt = jm_toHashMapOrder_0(this_)
     If (jexc <> 0) Then
@@ -270,12 +270,12 @@ Function Order__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document As Lo
     End If
     Scope
         Dim l_i As LongInt = 0
-        Dim jfirst_N73811 As Boolean = True
+        Dim jfirst_N75109 As Boolean = True
         Do
-            If (Not jfirst_N73811) Then
+            If (Not jfirst_N75109) Then
                 l_i = ji((l_i + 1))
             End If
-            jfirst_N73811 = False
+            jfirst_N75109 = False
             If (Not jt(jb((l_i < l_size)))) Then
                 Exit Do
             End If
@@ -291,7 +291,7 @@ Function Order__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document As Lo
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, l_name, l_value))
+            jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, l_name, l_value))
             If (jexc <> 0) Then
                 Exit Do
             End If

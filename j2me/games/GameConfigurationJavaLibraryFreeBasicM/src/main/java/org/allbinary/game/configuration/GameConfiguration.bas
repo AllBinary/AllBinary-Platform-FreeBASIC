@@ -77,7 +77,7 @@ Function GameConfiguration__init_4(ByVal this_ As LongInt, ByVal p_name As LongI
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setDefaultValue_1__hO(this_, l_defaultValue)
+    jm_setDefaultValue_1__hO__xInteger(this_, l_defaultValue)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -85,11 +85,11 @@ Function GameConfiguration__init_4(ByVal this_ As LongInt, ByVal p_name As LongI
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setMinValue_1__hO(this_, l_minValue)
+    jm_setMinValue_1__hO__xInteger(this_, l_minValue)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setMaxValue_1__hO(this_, l_maxValue)
+    jm_setMaxValue_1__hO__xInteger(this_, l_maxValue)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -108,12 +108,12 @@ Function GameConfiguration__new_4(ByVal p_name As LongInt, ByVal p_defaultValue 
     End If
     Return this_
 End Function
-Function GameConfiguration__m_setValue_1__pO(ByVal this_ As LongInt, ByVal p_value As LongInt) As LongInt
+Function GameConfiguration__m_setValue_1__pO__xInteger(ByVal this_ As LongInt, ByVal p_value As LongInt) As LongInt
     Dim l_value As LongInt = p_value
     If jt(jb((GameConfiguration__uget_value(this_) <> l_value))) Then
         Dim l_oldValue As LongInt = GameConfiguration__uget_value(this_)
         GameConfiguration__uset_value(this_, l_value)
-        jm_fireEvent_1__hO(GameFeatureEventHandler__s_getInstance_0(), GameFeatureEvent__new_2(this_, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), GameConfiguration__uget_name(this_)), jr_str(!" value: from: ")), jm_intValue_0(l_oldValue)), jr_str(!" to ")), jm_intValue_0(GameConfiguration__uget_value(this_))))))
+        jm_fireEvent_1__hO__xGameFeatureEvent(GameFeatureEventHandler__s_getInstance_0(), GameFeatureEvent__new_2(this_, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), GameConfiguration__uget_name(this_)), jr_str(!" value: from: ")), jm_intValue_0(l_oldValue)), jr_str(!" to ")), jm_intValue_0(GameConfiguration__uget_value(this_))))))
         If (jexc <> 0) Then
             Return 0
         End If
@@ -124,7 +124,7 @@ Function GameConfiguration__m_getValue_0(ByVal this_ As LongInt) As LongInt
     Return GameConfiguration__uget_value(this_)
     Return 0
 End Function
-Function GameConfiguration__m_setMaxValue_1__pO(ByVal this_ As LongInt, ByVal p_maxValue As LongInt) As LongInt
+Function GameConfiguration__m_setMaxValue_1__pO__xInteger(ByVal this_ As LongInt, ByVal p_maxValue As LongInt) As LongInt
     Dim l_maxValue As LongInt = p_maxValue
     GameConfiguration__uset_maxValue(this_, l_maxValue)
     Return 0
@@ -133,7 +133,7 @@ Function GameConfiguration__m_getMaxValue_0(ByVal this_ As LongInt) As LongInt
     Return GameConfiguration__uget_maxValue(this_)
     Return 0
 End Function
-Function GameConfiguration__m_setMinValue_1__pO(ByVal this_ As LongInt, ByVal p_minValue As LongInt) As LongInt
+Function GameConfiguration__m_setMinValue_1__pO__xInteger(ByVal this_ As LongInt, ByVal p_minValue As LongInt) As LongInt
     Dim l_minValue As LongInt = p_minValue
     GameConfiguration__uset_minValue(this_, l_minValue)
     Return 0
@@ -151,7 +151,7 @@ Function GameConfiguration__m_getName_0(ByVal this_ As LongInt) As LongInt
     Return GameConfiguration__uget_name(this_)
     Return 0
 End Function
-Function GameConfiguration__m_setDefaultValue_1__pO(ByVal this_ As LongInt, ByVal p_defaultValue As LongInt) As LongInt
+Function GameConfiguration__m_setDefaultValue_1__pO__xInteger(ByVal this_ As LongInt, ByVal p_defaultValue As LongInt) As LongInt
     Dim l_defaultValue As LongInt = p_defaultValue
     GameConfiguration__uset_defaultValue(this_, l_defaultValue)
     Return 0
@@ -223,7 +223,7 @@ Function GameConfiguration__m_toString_0(ByVal this_ As LongInt) As LongInt
     Return jm_toString_0(l_stringBuffer)
     Return 0
 End Function
-Function GameConfiguration__m_setModifiable_1__pO(ByVal this_ As LongInt, ByVal p_modifiable As LongInt) As LongInt
+Function GameConfiguration__m_setModifiable_1__pO__xBoolean(ByVal this_ As LongInt, ByVal p_modifiable As LongInt) As LongInt
     Dim l_modifiable As LongInt = p_modifiable
     GameConfiguration__uset_modifiable(this_, l_modifiable)
     Return 0

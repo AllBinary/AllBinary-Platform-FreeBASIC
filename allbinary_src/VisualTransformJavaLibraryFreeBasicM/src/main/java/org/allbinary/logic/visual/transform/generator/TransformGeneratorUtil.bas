@@ -65,7 +65,7 @@ Function TransformGeneratorUtil__new_0() As LongInt
     End If
     Return this_
 End Function
-Function TransformGeneratorUtil__m_generate_3__pOOO(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_transformInfoInterface As LongInt, ByVal p_ownerTransformInfoInterface As LongInt) As LongInt
+Function TransformGeneratorUtil__m_generate_3__pOOO__xAbeClientInformationInterface_TransformInfoInterface_TransformInfoInterface(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_transformInfoInterface As LongInt, ByVal p_ownerTransformInfoInterface As LongInt) As LongInt
     Dim l_abeClientInformation As LongInt = p_abeClientInformation
     Dim l_transformInfoInterface As LongInt = p_transformInfoInterface
     Dim l_ownerTransformInfoInterface As LongInt = p_ownerTransformInfoInterface
@@ -76,7 +76,7 @@ Function TransformGeneratorUtil__m_generate_3__pOOO(ByVal this_ As LongInt, ByVa
                 Exit Do
             End If
         End If
-        Dim l_componentInterface As LongInt = jm_getInstance_3__hOSO(TransformFactory__s_getInstance_0(), l_abeClientInformation, jm_getName_0(l_transformInfoInterface), l_ownerTransformInfoInterface)
+        Dim l_componentInterface As LongInt = jm_getInstance_3__hOSO__xAbeClientInformationInterface_String_TransformInfoInterface(TransformFactory__s_getInstance_0(), l_abeClientInformation, jm_getName_0(l_transformInfoInterface), l_ownerTransformInfoInterface)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -128,7 +128,7 @@ Function TransformGeneratorUtil__m_generate_3__pOOO(ByVal this_ As LongInt, ByVa
     End If
     Return 0
 End Function
-Function TransformGeneratorUtil__m_generate_3__pOOO(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_transformInfoDomNode As LongInt, ByVal p_ownerTransformInfoInterface As LongInt) As LongInt
+Function TransformGeneratorUtil__m_generate_3__pOOO__xAbeClientInformationInterface_TransformInfoDomNode_TransformInfoInterface(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_transformInfoDomNode As LongInt, ByVal p_ownerTransformInfoInterface As LongInt) As LongInt
     Dim l_abeClientInformation As LongInt = p_abeClientInformation
     Dim l_transformInfoDomNode As LongInt = p_transformInfoDomNode
     Dim l_ownerTransformInfoInterface As LongInt = p_ownerTransformInfoInterface

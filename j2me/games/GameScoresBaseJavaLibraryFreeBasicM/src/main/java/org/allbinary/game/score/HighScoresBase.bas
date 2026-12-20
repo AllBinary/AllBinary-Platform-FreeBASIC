@@ -49,7 +49,7 @@ Function HighScoresBase__new_0() As LongInt
     End If
     Return this_
 End Function
-Function HighScoresBase__m_fetchHighScores_2__pOO(ByVal this_ As LongInt, ByVal p_gameInfo As LongInt, ByVal p_highScoresResultsListener As LongInt) As LongInt
+Function HighScoresBase__m_fetchHighScores_2__pOO__xGameInfo_HighScoresResultsListener(ByVal this_ As LongInt, ByVal p_gameInfo As LongInt, ByVal p_highScoresResultsListener As LongInt) As LongInt
     Dim l_gameInfo As LongInt = p_gameInfo
     Dim l_highScoresResultsListener As LongInt = p_highScoresResultsListener
     jthrow(RuntimeException__new_0())
@@ -58,7 +58,7 @@ Function HighScoresBase__m_fetchHighScores_2__pOO(ByVal this_ As LongInt, ByVal 
     End If
     Return 0
 End Function
-Function HighScoresBase__m_fetchHighScoresPreload_3__pOOZ(ByVal this_ As LongInt, ByVal p_gameInfo As LongInt, ByVal p_highScoresResultsListener As LongInt, ByVal p_preload As LongInt) As LongInt
+Function HighScoresBase__m_fetchHighScoresPreload_3__pOOZ__xGameInfo_HighScoresResultsListener_boolean(ByVal this_ As LongInt, ByVal p_gameInfo As LongInt, ByVal p_highScoresResultsListener As LongInt, ByVal p_preload As LongInt) As LongInt
     Dim l_gameInfo As LongInt = p_gameInfo
     Dim l_highScoresResultsListener As LongInt = p_highScoresResultsListener
     Dim l_preload As LongInt = p_preload

@@ -67,7 +67,7 @@ Function BasicStoreFrontsEntity__m_getStoreFrontInterface_1__pS(ByVal this_ As L
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_storeHashMap As LongInt = InitSql__m_getRow_1__hO(this_, l_keysAndValues)
+    Dim l_storeHashMap As LongInt = InitSql__m_getRow_1__hO__xHashMap(this_, l_keysAndValues)
     If (jexc <> 0) Then
         Return 0
     End If

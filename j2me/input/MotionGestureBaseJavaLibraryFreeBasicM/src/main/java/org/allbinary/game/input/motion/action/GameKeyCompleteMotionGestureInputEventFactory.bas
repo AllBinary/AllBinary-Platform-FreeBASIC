@@ -68,9 +68,9 @@ Function GameKeyCompleteMotionGestureInputEventFactory__s_getInstance_0() As Lon
     Return GameKeyCompleteMotionGestureInputEventFactory__sget_SINGLETON()
     Return 0
 End Function
-Function GameKeyCompleteMotionGestureInputEventFactory__m_add_1__pO(ByVal this_ As LongInt, ByVal p_gameKeyCompleteMotionGestureInputEvent As LongInt) As LongInt
+Function GameKeyCompleteMotionGestureInputEventFactory__m_add_1__pO__xGameKeyCompleteMotionGestureInputEvent(ByVal this_ As LongInt, ByVal p_gameKeyCompleteMotionGestureInputEvent As LongInt) As LongInt
     Dim l_gameKeyCompleteMotionGestureInputEvent As LongInt = p_gameKeyCompleteMotionGestureInputEvent
-    jm_add_1__hO(GameKeyCompleteMotionGestureInputEventFactory__uget_eventList(this_), l_gameKeyCompleteMotionGestureInputEvent)
+    jm_add_1__hO__xGameKeyCompleteMotionGestureInputEvent(GameKeyCompleteMotionGestureInputEventFactory__uget_eventList(this_), l_gameKeyCompleteMotionGestureInputEvent)
     If (jexc <> 0) Then
         Return 0
     End If

@@ -58,12 +58,12 @@ Function DemoCanvasBasicStartInputProcessor__m_processInputList_0(ByVal this_ As
     Dim l_gameKeyEvent As LongInt = 0
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N76742 As Boolean = True
+        Dim jfirst_N76820 As Boolean = True
         Do
-            If (Not jfirst_N76742) Then
+            If (Not jfirst_N76820) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N76742 = False
+            jfirst_N76820 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -71,7 +71,7 @@ Function DemoCanvasBasicStartInputProcessor__m_processInputList_0(ByVal this_ As
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_putF_3__hSOS(DemoCanvasBasicStartInputProcessor__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(!"Start GameKey: ")), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_gameKeyEvent))), this_, jgetf_PROCESS_INPUT(GameInputStrings__s_getInstance_0()))
+            jm_putF_3__hSOS(DemoCanvasBasicStartInputProcessor__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(!"Start GameKey: ")), jm_toString_1__hO__xGameKeyEvent(StringUtil__s_getInstance_0(), l_gameKeyEvent))), this_, jgetf_PROCESS_INPUT(GameInputStrings__s_getInstance_0()))
             If (jexc <> 0) Then
                 Exit Do
             End If

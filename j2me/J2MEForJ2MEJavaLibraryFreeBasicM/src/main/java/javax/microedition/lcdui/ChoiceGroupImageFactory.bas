@@ -120,7 +120,7 @@ Function ChoiceGroupImageFactory__m_getImageArray_0(ByVal this_ As LongInt) As L
     Return ChoiceGroupImageFactory__uget_imageArray(this_)
     Return 0
 End Function
-Function ChoiceGroupImageFactory__m_init_1__pA(ByVal this_ As LongInt, ByVal p_imageArray As LongInt) As LongInt
+Function ChoiceGroupImageFactory__m_init_1__pA__xImageA(ByVal this_ As LongInt, ByVal p_imageArray As LongInt) As LongInt
     Dim l_imageArray As LongInt = p_imageArray
     ChoiceGroupImageFactory__uset_imgMultiOff(this_, jr_aget(l_imageArray, 0))
     If (jexc <> 0) Then

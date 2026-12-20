@@ -73,11 +73,11 @@ Function SystemHardwareFactory__new_0() As LongInt
     End If
     Return this_
 End Function
-Function SystemHardwareFactory__m_getInstance_1__pO(ByVal this_ As LongInt, ByVal p_operatingSystemInterface As LongInt) As LongInt
+Function SystemHardwareFactory__m_getInstance_1__pO__xGenericOperatingSystem(ByVal this_ As LongInt, ByVal p_operatingSystemInterface As LongInt) As LongInt
     Dim l_operatingSystemInterface As LongInt = p_operatingSystemInterface
     Do
         If jt(jb((SystemHardwareFactory__uget_hardwareInterface(this_) = NoHardware__s_getInstance_0()))) Then
-            SystemHardwareFactory__uset_hardwareInterface(this_, jm_getInstance_1__hO(HardwareFactory__s_getInstance_0(), l_operatingSystemInterface))
+            SystemHardwareFactory__uset_hardwareInterface(this_, jm_getInstance_1__hO__xGenericOperatingSystem(HardwareFactory__s_getInstance_0(), l_operatingSystemInterface))
             If (jexc <> 0) Then
                 Exit Do
             End If

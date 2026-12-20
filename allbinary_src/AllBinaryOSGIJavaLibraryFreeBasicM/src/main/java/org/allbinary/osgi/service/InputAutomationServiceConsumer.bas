@@ -53,11 +53,11 @@ Function InputAutomationServiceConsumer__init_3(ByVal this_ As LongInt, ByVal p_
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setBundleContext_1__hO(this_, l_bundleContext)
+    jm_setBundleContext_1__hO__xBundleContext(this_, l_bundleContext)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setOsgiServiceVisitorInterface_1__hO(this_, l_osgiServiceVisitorInterface)
+    jm_setOsgiServiceVisitorInterface_1__hO__xOSGIServiceVisitorInterface(this_, l_osgiServiceVisitorInterface)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -105,7 +105,7 @@ Function InputAutomationServiceConsumer__m_process_0(ByVal this_ As LongInt) As 
             If (jexc <> 0) Then
                 Exit Do
             End If
-            If jt(jnot(jm_visit_1__hO(InputAutomationServiceConsumer__u_getOsgiServiceVisitorInterface_0(this_), l_osgiServiceInterface))) Then
+            If jt(jnot(jm_visit_1__hO__xOSGIServiceInterface(InputAutomationServiceConsumer__u_getOsgiServiceVisitorInterface_0(this_), l_osgiServiceInterface))) Then
                 jthrow(Exception__new_1(jr_concat(jr_str(!"Unable to process service: "), jr_strOf(l_osgiServiceInterface))))
                 If (jexc <> 0) Then
                     Exit Do
@@ -126,7 +126,7 @@ Function InputAutomationServiceConsumer__m_getBundleContext_0(ByVal this_ As Lon
     Return InputAutomationServiceConsumer__uget_bundleContext(this_)
     Return 0
 End Function
-Function InputAutomationServiceConsumer__m_setBundleContext_1__pO(ByVal this_ As LongInt, ByVal p_aBundleContext As LongInt) As LongInt
+Function InputAutomationServiceConsumer__m_setBundleContext_1__pO__xBundleContext(ByVal this_ As LongInt, ByVal p_aBundleContext As LongInt) As LongInt
     Dim l_aBundleContext As LongInt = p_aBundleContext
     InputAutomationServiceConsumer__uset_bundleContext(this_, l_aBundleContext)
     Return 0
@@ -144,7 +144,7 @@ Function InputAutomationServiceConsumer__m_getOsgiServiceVisitorInterface_0(ByVa
     Return InputAutomationServiceConsumer__uget_osgiServiceVisitorInterface(this_)
     Return 0
 End Function
-Function InputAutomationServiceConsumer__m_setOsgiServiceVisitorInterface_1__pO(ByVal this_ As LongInt, ByVal p_osgiServiceVisitorInterface As LongInt) As LongInt
+Function InputAutomationServiceConsumer__m_setOsgiServiceVisitorInterface_1__pO__xOSGIServiceVisitorInterface(ByVal this_ As LongInt, ByVal p_osgiServiceVisitorInterface As LongInt) As LongInt
     Dim l_osgiServiceVisitorInterface As LongInt = p_osgiServiceVisitorInterface
     InputAutomationServiceConsumer__uset_osgiServiceVisitorInterface(this_, l_osgiServiceVisitorInterface)
     Return 0

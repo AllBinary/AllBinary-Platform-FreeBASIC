@@ -48,36 +48,36 @@ Function BasePathFindingInfoFactory__new_0() As LongInt
     End If
     Return this_
 End Function
-Function BasePathFindingInfoFactory__m_init_3__pOOA(ByVal this_ As LongInt, ByVal p_geographicMapInterface As LongInt, ByVal p_pathFindingInfo As LongInt, ByVal p_mapArray As LongInt) As LongInt
+Function BasePathFindingInfoFactory__m_init_3__pOOA__xBasicGeographicMap_PathFindingInfo_intAA(ByVal this_ As LongInt, ByVal p_geographicMapInterface As LongInt, ByVal p_pathFindingInfo As LongInt, ByVal p_mapArray As LongInt) As LongInt
     Dim l_geographicMapInterface As LongInt = p_geographicMapInterface
     Dim l_pathFindingInfo As LongInt = p_pathFindingInfo
     Dim l_mapArray As LongInt = p_mapArray
     ' local class RaceTrackGeographicMapCellPositionFactoryInitVisitor
-    jm_visit_1__hO(jm_getGeographicMapCellPositionFactory_0(l_geographicMapInterface), RaceTrackGeographicMapCellPositionFactoryInitVisitor__new_4(this_, l_geographicMapInterface, l_pathFindingInfo, l_mapArray))
+    jm_visit_1__hO__xRaceTrackGeographicMapCellPositionFactoryInitVisitor(jm_getGeographicMapCellPositionFactory_0(l_geographicMapInterface), RaceTrackGeographicMapCellPositionFactoryInitVisitor__new_4(this_, l_geographicMapInterface, l_pathFindingInfo, l_mapArray))
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function BasePathFindingInfoFactory__m_addStartPathFindingNode_2__pOO(ByVal this_ As LongInt, ByVal p_pathFindingInfo As LongInt, ByVal p_startGeographicMapCellPosition As LongInt) As LongInt
+Function BasePathFindingInfoFactory__m_addStartPathFindingNode_2__pOO__xPathFindingInfo_GeographicMapCellPosition(ByVal this_ As LongInt, ByVal p_pathFindingInfo As LongInt, ByVal p_startGeographicMapCellPosition As LongInt) As LongInt
     Dim l_pathFindingInfo As LongInt = p_pathFindingInfo
     Dim l_startGeographicMapCellPosition As LongInt = p_startGeographicMapCellPosition
-    jm_addStartPathFindingNode_1__hO(l_pathFindingInfo, PathFindingNode__new_2(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()), l_startGeographicMapCellPosition))
+    jm_addStartPathFindingNode_1__hO__xPathFindingNode(l_pathFindingInfo, PathFindingNode__new_2(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()), l_startGeographicMapCellPosition))
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function BasePathFindingInfoFactory__m_addEndPathFindingNode_2__pOO(ByVal this_ As LongInt, ByVal p_pathFindingInfo As LongInt, ByVal p_endGeographicMapCellPosition As LongInt) As LongInt
+Function BasePathFindingInfoFactory__m_addEndPathFindingNode_2__pOO__xPathFindingInfo_GeographicMapCellPosition(ByVal this_ As LongInt, ByVal p_pathFindingInfo As LongInt, ByVal p_endGeographicMapCellPosition As LongInt) As LongInt
     Dim l_pathFindingInfo As LongInt = p_pathFindingInfo
     Dim l_endGeographicMapCellPosition As LongInt = p_endGeographicMapCellPosition
-    jm_addEndPathFindingNode_1__hO(l_pathFindingInfo, PathFindingNode__new_2(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()), l_endGeographicMapCellPosition))
+    jm_addEndPathFindingNode_1__hO__xPathFindingNode(l_pathFindingInfo, PathFindingNode__new_2(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()), l_endGeographicMapCellPosition))
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function BasePathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA(ByVal this_ As LongInt, ByVal p_geographicMapInterface As LongInt, ByVal p_graphArray As LongInt) As LongInt
+Function BasePathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA__xBasicGeographicMap_intAA(ByVal this_ As LongInt, ByVal p_geographicMapInterface As LongInt, ByVal p_graphArray As LongInt) As LongInt
     Dim l_geographicMapInterface As LongInt = p_geographicMapInterface
     Dim l_graphArray As LongInt = p_graphArray
     jthrow(RuntimeException__new_0())
@@ -101,7 +101,7 @@ End Function
 Function RaceTrackGeographicMapCellPositionFactoryInitVisitor__initFields(ByVal this_ As LongInt) As LongInt
     Return 0
 End Function
-Function BasePathFindingInfoFactory__init_4(ByVal this_ As LongInt, ByVal p_pathFindingInfoFactory As LongInt, ByVal p_geographicMapInterface As LongInt, ByVal p_pathFindingInfo As LongInt, ByVal p_mapArray As LongInt) As LongInt
+Function RaceTrackGeographicMapCellPositionFactoryInitVisitor__init_4(ByVal this_ As LongInt, ByVal p_pathFindingInfoFactory As LongInt, ByVal p_geographicMapInterface As LongInt, ByVal p_pathFindingInfo As LongInt, ByVal p_mapArray As LongInt) As LongInt
     Dim l_pathFindingInfoFactory As LongInt = p_pathFindingInfoFactory
     Dim l_geographicMapInterface As LongInt = p_geographicMapInterface
     Dim l_pathFindingInfo As LongInt = p_pathFindingInfo
@@ -110,35 +110,35 @@ Function BasePathFindingInfoFactory__init_4(ByVal this_ As LongInt, ByVal p_path
     If (jexc <> 0) Then
         Return 0
     End If
-    BasePathFindingInfoFactory__initFields(this_)
-    BasePathFindingInfoFactory__uset_pathFindingInfoFactory(this_, l_pathFindingInfoFactory)
-    BasePathFindingInfoFactory__uset_geographicMapInterface(this_, l_geographicMapInterface)
-    BasePathFindingInfoFactory__uset_pathFindingInfo(this_, l_pathFindingInfo)
-    BasePathFindingInfoFactory__uset_mapArray(this_, l_mapArray)
+    RaceTrackGeographicMapCellPositionFactoryInitVisitor__initFields(this_)
+    RaceTrackGeographicMapCellPositionFactoryInitVisitor__uset_pathFindingInfoFactory(this_, l_pathFindingInfoFactory)
+    RaceTrackGeographicMapCellPositionFactoryInitVisitor__uset_geographicMapInterface(this_, l_geographicMapInterface)
+    RaceTrackGeographicMapCellPositionFactoryInitVisitor__uset_pathFindingInfo(this_, l_pathFindingInfo)
+    RaceTrackGeographicMapCellPositionFactoryInitVisitor__uset_mapArray(this_, l_mapArray)
     Dim l_raceTrackGeographicMapCellTypeFactory As LongInt = jm_getGeographicMapCellTypeFactory_0(l_geographicMapInterface)
     If (jexc <> 0) Then
         Return 0
     End If
-    BasePathFindingInfoFactory__uset_startLineId(this_, jm_getStartType_0(l_raceTrackGeographicMapCellTypeFactory))
+    RaceTrackGeographicMapCellPositionFactoryInitVisitor__uset_startLineId(this_, jm_getStartType_0(l_raceTrackGeographicMapCellTypeFactory))
     If (jexc <> 0) Then
         Return 0
     End If
-    BasePathFindingInfoFactory__uset_finishLineId(this_, jm_getEndType_0(l_raceTrackGeographicMapCellTypeFactory))
+    RaceTrackGeographicMapCellPositionFactoryInitVisitor__uset_finishLineId(this_, jm_getEndType_0(l_raceTrackGeographicMapCellTypeFactory))
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function BasePathFindingInfoFactory__new_4(ByVal p_pathFindingInfoFactory As LongInt, ByVal p_geographicMapInterface As LongInt, ByVal p_pathFindingInfo As LongInt, ByVal p_mapArray As LongInt) As LongInt
-    BasePathFindingInfoFactory__clinit()
-    Dim this_ As LongInt = jnew(jcid_BasePathFindingInfoFactory, jsize_BasePathFindingInfoFactory)
-    BasePathFindingInfoFactory__init_4(this_, p_pathFindingInfoFactory, p_geographicMapInterface, p_pathFindingInfo, p_mapArray)
+Function RaceTrackGeographicMapCellPositionFactoryInitVisitor__new_4(ByVal p_pathFindingInfoFactory As LongInt, ByVal p_geographicMapInterface As LongInt, ByVal p_pathFindingInfo As LongInt, ByVal p_mapArray As LongInt) As LongInt
+    RaceTrackGeographicMapCellPositionFactoryInitVisitor__clinit()
+    Dim this_ As LongInt = jnew(jcid_RaceTrackGeographicMapCellPositionFactoryInitVisitor, jsize_RaceTrackGeographicMapCellPositionFactoryInitVisitor)
+    RaceTrackGeographicMapCellPositionFactoryInitVisitor__init_4(this_, p_pathFindingInfoFactory, p_geographicMapInterface, p_pathFindingInfo, p_mapArray)
     If (jexc <> 0) Then
         Return 0
     End If
     Return this_
 End Function
-Function BasePathFindingInfoFactory__m_visit_2__pOO(ByVal this_ As LongInt, ByVal p_tiledLayer As LongInt, ByVal p_cellPosition As LongInt) As LongInt
+Function RaceTrackGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pOO__xAllBinaryTiledLayer_GeographicMapCellPosition(ByVal this_ As LongInt, ByVal p_tiledLayer As LongInt, ByVal p_cellPosition As LongInt) As LongInt
     Dim l_tiledLayer As LongInt = p_tiledLayer
     Dim l_cellPosition As LongInt = p_cellPosition
     Dim l_row As LongInt = jm_getRow_0(l_cellPosition)
@@ -150,34 +150,34 @@ Function BasePathFindingInfoFactory__m_visit_2__pOO(ByVal this_ As LongInt, ByVa
         Return 0
     End If
     Do
-        Dim l_cellTypeId As LongInt = jr_aget(jr_aget(BasePathFindingInfoFactory__uget_mapArray(this_), l_row), l_column)
+        Dim l_cellTypeId As LongInt = jr_aget(jr_aget(RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_mapArray(this_), l_row), l_column)
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_geographicCellType As LongInt = jm_getCellTypeFromMapCellTypeInt_1__hI(BasePathFindingInfoFactory__uget_geographicMapInterface(this_), l_cellTypeId)
+        Dim l_geographicCellType As LongInt = jm_getCellTypeFromMapCellTypeInt_1__hI(RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_geographicMapInterface(this_), l_cellTypeId)
         If (jexc <> 0) Then
             Exit Do
         End If
-        If jt(jb((l_geographicCellType = BasePathFindingInfoFactory__uget_startLineId(this_)))) Then
-            jm_addStartPathFindingNode_2__hOO(BasePathFindingInfoFactory__uget_pathFindingInfoFactory(this_), BasePathFindingInfoFactory__uget_pathFindingInfo(this_), l_cellPosition)
+        If jt(jb((l_geographicCellType = RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_startLineId(this_)))) Then
+            jm_addStartPathFindingNode_2__hOO(RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_pathFindingInfoFactory(this_), RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_pathFindingInfo(this_), l_cellPosition)
             If (jexc <> 0) Then
                 Exit Do
             End If
         End If
-        If jt(jb((l_geographicCellType = BasePathFindingInfoFactory__uget_finishLineId(this_)))) Then
-            If jt(jb((l_geographicCellType = BasePathFindingInfoFactory__uget_startLineId(this_)))) Then
-                jm_addEndPathFindingNode_2__hOU(BasePathFindingInfoFactory__uget_pathFindingInfoFactory(this_), BasePathFindingInfoFactory__uget_pathFindingInfo(this_), jm_getInstance_7__hOIIIIII(jm_getGeographicMapCellPositionFactoryInterface_0(BasePathFindingInfoFactory__uget_geographicMapInterface(this_)), BasePathFindingInfoFactory__uget_geographicMapInterface(this_), jm_getColumn_0(l_cellPosition), jm_getRow_0(l_cellPosition), jm_getColumns_0(l_tiledLayer), jm_getRows_0(l_tiledLayer), jm_getCellWidth_0(l_tiledLayer), jm_getCellHeight_0(l_tiledLayer)))
+        If jt(jb((l_geographicCellType = RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_finishLineId(this_)))) Then
+            If jt(jb((l_geographicCellType = RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_startLineId(this_)))) Then
+                jm_addEndPathFindingNode_2__hOU(RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_pathFindingInfoFactory(this_), RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_pathFindingInfo(this_), jm_getInstance_7__hOIIIIII(jm_getGeographicMapCellPositionFactoryInterface_0(RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_geographicMapInterface(this_)), RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_geographicMapInterface(this_), jm_getColumn_0(l_cellPosition), jm_getRow_0(l_cellPosition), jm_getColumns_0(l_tiledLayer), jm_getRows_0(l_tiledLayer), jm_getCellWidth_0(l_tiledLayer), jm_getCellHeight_0(l_tiledLayer)))
                 If (jexc <> 0) Then
                     Exit Do
                 End If
             Else
-                jm_addEndPathFindingNode_2__hOO(BasePathFindingInfoFactory__uget_pathFindingInfoFactory(this_), BasePathFindingInfoFactory__uget_pathFindingInfo(this_), l_cellPosition)
+                jm_addEndPathFindingNode_2__hOO(RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_pathFindingInfoFactory(this_), RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_pathFindingInfo(this_), l_cellPosition)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
             End If
         End If
-        Dim l_raceTrackGeographicMapCellTypeFactory As LongInt = jm_getGeographicMapCellTypeFactory_0(BasePathFindingInfoFactory__uget_geographicMapInterface(this_))
+        Dim l_raceTrackGeographicMapCellTypeFactory As LongInt = jm_getGeographicMapCellTypeFactory_0(RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_geographicMapInterface(this_))
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -186,7 +186,7 @@ Function BasePathFindingInfoFactory__m_visit_2__pOO(ByVal this_ As LongInt, ByVa
             Exit Do
         End If
         If jt(jm_isPath_1__hU(l_raceTrackGeographicMapCellTypeFactory, jm_get_1__hI(l_geographicMapCellTypeFactory, l_geographicCellType))) Then
-            jm_track_1__hO(RaceTrackRoadsGeographicMapCellHistoryFactory__s_getInstance_0(), l_cellPosition)
+            jm_track_1__hO__xGeographicMapCellPosition(RaceTrackRoadsGeographicMapCellHistoryFactory__s_getInstance_0(), l_cellPosition)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -201,7 +201,7 @@ Function BasePathFindingInfoFactory__m_visit_2__pOO(ByVal this_ As LongInt, ByVa
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_put_4__hSOSU(jgetf_logUtil(BasePathFindingInfoFactory__uget_pathFindingInfoFactory(this_)), jm_toString_0(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_BRACKET_OPEN(l_commonSeps)), l_row), jgetf_BRACKET_CLOSE(l_commonSeps)), jgetf_BRACKET_OPEN(l_commonSeps)), l_column), jr_str(!"] in [")), jr_alen(BasePathFindingInfoFactory__uget_mapArray(this_))), jgetf_BRACKET_CLOSE(l_commonSeps)), jgetf_BRACKET_OPEN(l_commonSeps)), jr_alen(jr_aget(BasePathFindingInfoFactory__uget_mapArray(this_), 0))), jgetf_BRACKET_CLOSE(l_commonSeps))), this_, jr_str(!"visit"), l_e)
+        jm_put_4__hSOSU(jgetf_logUtil(RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_pathFindingInfoFactory(this_)), jm_toString_0(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_BRACKET_OPEN(l_commonSeps)), l_row), jgetf_BRACKET_CLOSE(l_commonSeps)), jgetf_BRACKET_OPEN(l_commonSeps)), l_column), jr_str(!"] in [")), jr_alen(RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_mapArray(this_))), jgetf_BRACKET_CLOSE(l_commonSeps)), jgetf_BRACKET_OPEN(l_commonSeps)), jr_alen(jr_aget(RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_mapArray(this_), 0))), jgetf_BRACKET_CLOSE(l_commonSeps))), this_, jr_str(!"visit"), l_e)
         If (jexc <> 0) Then
             Return 0
         End If

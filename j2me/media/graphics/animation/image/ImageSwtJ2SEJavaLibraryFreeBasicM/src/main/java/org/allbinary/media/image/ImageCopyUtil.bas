@@ -105,7 +105,7 @@ Function ImageCopyUtil__new_0() As LongInt
     End If
     Return this_
 End Function
-Function ImageCopyUtil__m_createImageForRotation_1__pO(ByVal this_ As LongInt, ByVal p_originalImage As LongInt) As LongInt
+Function ImageCopyUtil__m_createImageForRotation_1__pO__xImage(ByVal this_ As LongInt, ByVal p_originalImage As LongInt) As LongInt
     Dim l_originalImage As LongInt = p_originalImage
     If jt(jm_isFeature_1__hU(ImageCopyUtil__uget_features(this_), jgetf_OPENGL(ImageCopyUtil__uget_openGLFeatureFactory(this_)))) Then
         Dim l_image As LongInt = l_originalImage
@@ -115,11 +115,11 @@ Function ImageCopyUtil__m_createImageForRotation_1__pO(ByVal this_ As LongInt, B
         End If
         Return l_image
     Else
-        Return jm_createImage_1__hO(this_, l_originalImage)
+        Return jm_createImage_1__hO__xImage(this_, l_originalImage)
     End If
     Return 0
 End Function
-Function ImageCopyUtil__m_createImage_1__pO(ByVal this_ As LongInt, ByVal p_originalImage As LongInt) As LongInt
+Function ImageCopyUtil__m_createImage_1__pO__xImage(ByVal this_ As LongInt, ByVal p_originalImage As LongInt) As LongInt
     Dim l_originalImage As LongInt = p_originalImage
     If jt(jnot(jm_isFeature_1__hU(ImageCopyUtil__uget_features(this_), jgetf_POST_IMAGE_LOADING_MODIFICATION(ImageCopyUtil__uget_gameFeatureFactory(this_))))) Then
         jm_putF_3__hSOS(ImageCopyUtil__uget_logUtil(this_), ImageCopyUtil__uget_NO_COPY(this_), this_, jgetf_CONSTRUCTOR(ImageCopyUtil__uget_commonStrings(this_)))
@@ -131,11 +131,11 @@ Function ImageCopyUtil__m_createImage_1__pO(ByVal this_ As LongInt, ByVal p_orig
     Dim l_originalImage2 As LongInt = l_originalImage
     If jt(jm_isFeature_1__hU(ImageCopyUtil__uget_features(this_), jgetf_OPENGL(ImageCopyUtil__uget_openGLFeatureFactory(this_)))) Then
         If jt(jb((jm_getType_0(l_originalImage) >= OpenGLESImage__sget_TYPE()))) Then
-            Dim l_openGLESImage As LongInt = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(l_originalImage)
+            Dim l_openGLESImage As LongInt = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(l_originalImage)
             If (jexc <> 0) Then
                 Return 0
             End If
-            l_originalImage2 = SwtOpenGLESImageBridge__s_getBitmapImage_1__hO(l_openGLESImage)
+            l_originalImage2 = SwtOpenGLESImageBridge__s_getBitmapImage_1__hO__xOpenGLESImage(l_openGLESImage)
             If (jexc <> 0) Then
                 Return 0
             End If
@@ -162,7 +162,7 @@ Function ImageCopyUtil__m_createImage_1__pO(ByVal this_ As LongInt, ByVal p_orig
     Return l_image
     Return 0
 End Function
-Function ImageCopyUtil__m_createImageWH_4__pOIIZ(ByVal this_ As LongInt, ByVal p_originalImage As LongInt, ByVal p_width As LongInt, ByVal p_height As LongInt, ByVal p_mutable As LongInt) As LongInt
+Function ImageCopyUtil__m_createImageWH_4__pOIIZ__xImage_int_int_boolean(ByVal this_ As LongInt, ByVal p_originalImage As LongInt, ByVal p_width As LongInt, ByVal p_height As LongInt, ByVal p_mutable As LongInt) As LongInt
     Dim l_originalImage As LongInt = p_originalImage
     Dim l_width As LongInt = p_width
     Dim l_height As LongInt = p_height
@@ -177,14 +177,14 @@ Function ImageCopyUtil__m_createImageWH_4__pOIIZ(ByVal this_ As LongInt, ByVal p
     End If
     If jt(jm_isFeature_1__hU(ImageCopyUtil__uget_features(this_), jgetf_OPENGL(ImageCopyUtil__uget_openGLFeatureFactory(this_)))) Then
         If jt(SwtOpenGLESImageBridge__s_isCustomScaling_2__hOO(ImageCopyUtil__uget_openGLESImageExclusionUtil(this_), l_originalImage)) Then
-            Return jm_createImage2_4__hOIIZ(this_, l_originalImage, l_width, l_height, l_mutable)
+            Return jm_createImage2_4__hOIIZ__xImage_int_int_boolean(this_, l_originalImage, l_width, l_height, l_mutable)
         End If
         If jt(jb((jm_getType_0(l_originalImage) >= OpenGLESImage__sget_TYPE()))) Then
-            Dim l_openGLESImage As LongInt = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(l_originalImage)
+            Dim l_openGLESImage As LongInt = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(l_originalImage)
             If (jexc <> 0) Then
                 Return 0
             End If
-            l_originalImage2 = SwtOpenGLESImageBridge__s_getBitmapImage_1__hO(l_openGLESImage)
+            l_originalImage2 = SwtOpenGLESImageBridge__s_getBitmapImage_1__hO__xOpenGLESImage(l_openGLESImage)
             If (jexc <> 0) Then
                 Return 0
             End If
@@ -202,7 +202,7 @@ Function ImageCopyUtil__m_createImageWH_4__pOIIZ(ByVal this_ As LongInt, ByVal p
             If (jexc <> 0) Then
                 Return 0
             End If
-            l_image = SwtMutableImage__new_1(SwtDeviceComponent__s_createImage_1__hO(l_imageData))
+            l_image = SwtMutableImage__new_1(SwtDeviceComponent__s_createImage_1__hO__xImageData(l_imageData))
             If (jexc <> 0) Then
                 Return 0
             End If
@@ -224,7 +224,7 @@ Function ImageCopyUtil__m_createImageWH_4__pOIIZ(ByVal this_ As LongInt, ByVal p
                 If (jexc <> 0) Then
                     Return 0
                 End If
-                l_image = SwtImmutableImage__new_2(jm_getName_0(l_originalImage), SwtDeviceComponent__s_createImage_1__hO(l_imageData))
+                l_image = SwtImmutableImage__new_2(jm_getName_0(l_originalImage), SwtDeviceComponent__s_createImage_1__hO__xImageData(l_imageData))
                 If (jexc <> 0) Then
                     Return 0
                 End If
@@ -252,7 +252,7 @@ Function ImageCopyUtil__m_createImageWH_4__pOIIZ(ByVal this_ As LongInt, ByVal p
     Return l_image
     Return 0
 End Function
-Function ImageCopyUtil__m_createImage2_4__pOIIZ(ByVal this_ As LongInt, ByVal p_originalImage As LongInt, ByVal p_width As LongInt, ByVal p_height As LongInt, ByVal p_mutable As LongInt) As LongInt
+Function ImageCopyUtil__m_createImage2_4__pOIIZ__xImage_int_int_boolean(ByVal this_ As LongInt, ByVal p_originalImage As LongInt, ByVal p_width As LongInt, ByVal p_height As LongInt, ByVal p_mutable As LongInt) As LongInt
     Dim l_originalImage As LongInt = p_originalImage
     Dim l_width As LongInt = p_width
     Dim l_height As LongInt = p_height
@@ -272,7 +272,7 @@ Function ImageCopyUtil__m_createImage2_4__pOIIZ(ByVal this_ As LongInt, ByVal p_
             Return 0
         End If
         If jt(jb((jm_getType_0(l_originalImage) >= OpenGLESImage__sget_TYPE()))) Then
-            Dim l_openGLESImage As LongInt = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(l_originalImage)
+            Dim l_openGLESImage As LongInt = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(l_originalImage)
             If (jexc <> 0) Then
                 Return 0
             End If
@@ -295,7 +295,7 @@ Function ImageCopyUtil__m_createImage2_4__pOIIZ(ByVal this_ As LongInt, ByVal p_
                 jsetf_scaleX2(l_openGLESImageProperties, jd2f(jd((jf(jgetf_scaleX2(l_openGLESImageProperties)) + jf(jd2f(jd((jf(jd(1.0)) / jf(jd2f(jl2d(l_openGLWidth)))))))))))
                 jsetf_scaleY2(l_openGLESImageProperties, jd2f(jd((jf(jgetf_scaleY2(l_openGLESImageProperties)) + jf(jd2f(jd((jf(jd(1.0)) / jf(jd2f(jl2d(l_openGLHeight)))))))))))
             End If
-            l_image = SwtOpenGLESImageBridge__s_asImage_1__hO(l_openGLESImage)
+            l_image = SwtOpenGLESImageBridge__s_asImage_1__hO__xOpenGLESImage(l_openGLESImage)
             If (jexc <> 0) Then
                 Return 0
             End If
@@ -352,7 +352,7 @@ Function ImageCopyUtil__m_createImage2_4__pOIIZ(ByVal this_ As LongInt, ByVal p_
                     jsetf_scaleY(l_openGLESImageProperties, jd(1.0))
                 End If
             End If
-            l_image = SwtOpenGLESImageBridge__s_asImage_1__hO(l_openGLESImage)
+            l_image = SwtOpenGLESImageBridge__s_asImage_1__hO__xOpenGLESImage(l_openGLESImage)
             If (jexc <> 0) Then
                 Return 0
             End If
@@ -369,7 +369,7 @@ Function ImageCopyUtil__m_createImage2_4__pOIIZ(ByVal this_ As LongInt, ByVal p_
                 If (jexc <> 0) Then
                     Return 0
                 End If
-                l_image = SwtMutableImage__new_1(SwtDeviceComponent__s_createImage_1__hO(l_imageData))
+                l_image = SwtMutableImage__new_1(SwtDeviceComponent__s_createImage_1__hO__xImageData(l_imageData))
                 If (jexc <> 0) Then
                     Return 0
                 End If
@@ -390,7 +390,7 @@ Function ImageCopyUtil__m_createImage2_4__pOIIZ(ByVal this_ As LongInt, ByVal p_
                 If (jexc <> 0) Then
                     Return 0
                 End If
-                l_image = SwtImmutableImage__new_2(jm_getName_0(l_originalImage), SwtDeviceComponent__s_createImage_1__hO(l_imageData))
+                l_image = SwtImmutableImage__new_2(jm_getName_0(l_originalImage), SwtDeviceComponent__s_createImage_1__hO__xImageData(l_imageData))
                 If (jexc <> 0) Then
                     Return 0
                 End If
@@ -409,7 +409,7 @@ Function ImageCopyUtil__m_createImage2_4__pOIIZ(ByVal this_ As LongInt, ByVal p_
     Return l_image
     Return 0
 End Function
-Function ImageCopyUtil__m_createImageScale_3__pODZ(ByVal this_ As LongInt, ByVal p_originalImage As LongInt, ByVal p_canvasScale As LongInt, ByVal p_resize As LongInt) As LongInt
+Function ImageCopyUtil__m_createImageScale_3__pODZ__xImage_float_boolean(ByVal this_ As LongInt, ByVal p_originalImage As LongInt, ByVal p_canvasScale As LongInt, ByVal p_resize As LongInt) As LongInt
     Dim l_originalImage As LongInt = p_originalImage
     Dim l_canvasScale As LongInt = p_canvasScale
     Dim l_resize As LongInt = p_resize
@@ -436,7 +436,7 @@ Function ImageCopyUtil__m_createImageScale_3__pODZ(ByVal this_ As LongInt, ByVal
             l_newHeight = l_newWidth
         End If
     End If
-    Dim l_image As LongInt = jm_createImageWH_4__hOIIZ(this_, l_originalImage, l_newWidth, l_newHeight, 1)
+    Dim l_image As LongInt = jm_createImageWH_4__hOIIZ__xImage_int_int_boolean(this_, l_originalImage, l_newWidth, l_newHeight, 1)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -472,16 +472,16 @@ Function ImageCopyUtil__m_createImageScale_3__pODZ(ByVal this_ As LongInt, ByVal
         End If
         Scope
             Dim l_i As LongInt = 0
-            Dim jfirst_N91542 As Boolean = True
+            Dim jfirst_N91888 As Boolean = True
             Do
-                If (Not jfirst_N91542) Then
+                If (Not jfirst_N91888) Then
                     l_i = ji((l_i + 1))
                 End If
-                jfirst_N91542 = False
+                jfirst_N91888 = False
                 If (Not jt(jb((l_i < l_height)))) Then
                     Exit Do
                 End If
-                jm_getPixels_5__hIIIAI(l_originalImageData, 0, l_i, l_width, l_originalPixelArray, (ji((l_i * l_width))))
+                jm_getPixels_5__hIIIAI__xint_int_int_intA_int(l_originalImageData, 0, l_i, l_width, l_originalPixelArray, (ji((l_i * l_width))))
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -492,23 +492,23 @@ Function ImageCopyUtil__m_createImageScale_3__pODZ(ByVal this_ As LongInt, ByVal
         End If
         Scope
             Dim l_index As LongInt = l_halfWidthDelta
-            Dim jfirst_N91692 As Boolean = True
+            Dim jfirst_N92038 As Boolean = True
             Do
-                If (Not jfirst_N91692) Then
+                If (Not jfirst_N92038) Then
                     l_index = ji((l_index + 1))
                 End If
-                jfirst_N91692 = False
+                jfirst_N92038 = False
                 If (Not jt(jb((l_index < l_width)))) Then
                     Exit Do
                 End If
                 Scope
                     Dim l_index2 As LongInt = l_halfHeightDelta
-                    Dim jfirst_N91700 As Boolean = True
+                    Dim jfirst_N92046 As Boolean = True
                     Do
-                        If (Not jfirst_N91700) Then
+                        If (Not jfirst_N92046) Then
                             l_index2 = ji((l_index2 + 1))
                         End If
-                        jfirst_N91700 = False
+                        jfirst_N92046 = False
                         If (Not jt(jb((l_index2 < l_height)))) Then
                             Exit Do
                         End If
@@ -526,7 +526,7 @@ Function ImageCopyUtil__m_createImageScale_3__pODZ(ByVal this_ As LongInt, ByVal
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_setPixels_5__hIIIAI(jm_getImageData_0((jm_getImage_0(l_mutableImage2))), 0, 0, jm_getWidth_0(l_image), l_newPixelArray, 0)
+        jm_setPixels_5__hIIIAI__xint_int_int_intA_int(jm_getImageData_0((jm_getImage_0(l_mutableImage2))), 0, 0, jm_getWidth_0(l_image), l_newPixelArray, 0)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -563,16 +563,16 @@ Function ImageCopyUtil__m_createImageScale_3__pODZ(ByVal this_ As LongInt, ByVal
         End If
         Scope
             Dim l_i As LongInt = 0
-            Dim jfirst_N90388 As Boolean = True
+            Dim jfirst_N90734 As Boolean = True
             Do
-                If (Not jfirst_N90388) Then
+                If (Not jfirst_N90734) Then
                     l_i = ji((l_i + 1))
                 End If
-                jfirst_N90388 = False
+                jfirst_N90734 = False
                 If (Not jt(jb((l_i < l_height)))) Then
                     Exit Do
                 End If
-                jm_getPixels_5__hIIIAI(l_originalImageData, 0, l_i, l_width, l_originalPixelArray, (ji((l_i * l_width))))
+                jm_getPixels_5__hIIIAI__xint_int_int_intA_int(l_originalImageData, 0, l_i, l_width, l_originalPixelArray, (ji((l_i * l_width))))
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -583,23 +583,23 @@ Function ImageCopyUtil__m_createImageScale_3__pODZ(ByVal this_ As LongInt, ByVal
         End If
         Scope
             Dim l_index As LongInt = l_halfWidthDelta
-            Dim jfirst_N90538 As Boolean = True
+            Dim jfirst_N90884 As Boolean = True
             Do
-                If (Not jfirst_N90538) Then
+                If (Not jfirst_N90884) Then
                     l_index = ji((l_index + 1))
                 End If
-                jfirst_N90538 = False
+                jfirst_N90884 = False
                 If (Not jt(jb((l_index < l_width)))) Then
                     Exit Do
                 End If
                 Scope
                     Dim l_index2 As LongInt = l_halfHeightDelta
-                    Dim jfirst_N90546 As Boolean = True
+                    Dim jfirst_N90892 As Boolean = True
                     Do
-                        If (Not jfirst_N90546) Then
+                        If (Not jfirst_N90892) Then
                             l_index2 = ji((l_index2 + 1))
                         End If
-                        jfirst_N90546 = False
+                        jfirst_N90892 = False
                         If (Not jt(jb((l_index2 < l_height)))) Then
                             Exit Do
                         End If
@@ -617,7 +617,7 @@ Function ImageCopyUtil__m_createImageScale_3__pODZ(ByVal this_ As LongInt, ByVal
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_setPixels_5__hIIIAI(jm_getImageData_0((jm_getImage_0(l_originalImmutableImage))), 0, 0, jm_getWidth_0(l_image), l_newPixelArray, 0)
+        jm_setPixels_5__hIIIAI__xint_int_int_intA_int(jm_getImageData_0((jm_getImage_0(l_originalImmutableImage))), 0, 0, jm_getWidth_0(l_image), l_newPixelArray, 0)
         If (jexc <> 0) Then
             Return 0
         End If

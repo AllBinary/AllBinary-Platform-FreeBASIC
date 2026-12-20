@@ -34,7 +34,7 @@ Function TerrainEventListener__new_0() As LongInt
     End If
     Return this_
 End Function
-Function TerrainEventListener__m_onEvent_1__pO(ByVal this_ As LongInt, ByVal p_eventObject As LongInt) As LongInt
+Function TerrainEventListener__m_onEvent_1__pO__xAllBinaryEventObject(ByVal this_ As LongInt, ByVal p_eventObject As LongInt) As LongInt
     Dim l_eventObject As LongInt = p_eventObject
     ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this_)
     If (jexc <> 0) Then
@@ -42,13 +42,13 @@ Function TerrainEventListener__m_onEvent_1__pO(ByVal this_ As LongInt, ByVal p_e
     End If
     Return 0
 End Function
-Function TerrainEventListener__m_onTerrainEvent_1__pO(ByVal this_ As LongInt, ByVal p_terrainEvent As LongInt) As LongInt
+Function TerrainEventListener__m_onTerrainEvent_1__pO__xTerrainEvent(ByVal this_ As LongInt, ByVal p_terrainEvent As LongInt) As LongInt
     Dim l_terrainEvent As LongInt = p_terrainEvent
     jm_clear_0(TerrainEventListener__uget_list(this_))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_add_1__hO(TerrainEventListener__uget_list(this_), l_terrainEvent)
+    jm_add_1__hO__xTerrainEvent(TerrainEventListener__uget_list(this_), l_terrainEvent)
     If (jexc <> 0) Then
         Return 0
     End If

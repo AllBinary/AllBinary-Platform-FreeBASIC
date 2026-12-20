@@ -69,7 +69,7 @@ Function TableTag__m_isEnabled_0(ByVal this_ As LongInt) As LongInt
     Return 0
     Return 0
 End Function
-Function TableTag__m_setTagHelperFactory_1__pO(ByVal this_ As LongInt, ByVal p_tagHelperFactoryInterface As LongInt) As LongInt
+Function TableTag__m_setTagHelperFactory_1__pO__xTagHelperFactoryInterface(ByVal this_ As LongInt, ByVal p_tagHelperFactoryInterface As LongInt) As LongInt
     Dim l_tagHelperFactoryInterface As LongInt = p_tagHelperFactoryInterface
     TableTag__uset_tagHelperFactoryInterface(this_, l_tagHelperFactoryInterface)
     Return 0
@@ -78,7 +78,7 @@ Function TableTag__m_getTagHelperFactoryInterface_0(ByVal this_ As LongInt) As L
     Return TableTag__uget_tagHelperFactoryInterface(this_)
     Return 0
 End Function
-Function TableTag__m_setTagRequestHelperFactory_1__pO(ByVal this_ As LongInt, ByVal p_tagHelperFactoryInterface As LongInt) As LongInt
+Function TableTag__m_setTagRequestHelperFactory_1__pO__xTagHelperFactoryInterface(ByVal this_ As LongInt, ByVal p_tagHelperFactoryInterface As LongInt) As LongInt
     Dim l_tagHelperFactoryInterface As LongInt = p_tagHelperFactoryInterface
     TableTag__uset_tagRequestHelperFactoryInterface(this_, l_tagHelperFactoryInterface)
     Return 0
@@ -87,7 +87,7 @@ Function TableTag__m_getTagRequestHelperFactoryInterface_0(ByVal this_ As LongIn
     Return TableTag__uget_tagRequestHelperFactoryInterface(this_)
     Return 0
 End Function
-Function TableTag__m_setCurrent_1__pO(ByVal this_ As LongInt, ByVal p_current As LongInt) As LongInt
+Function TableTag__m_setCurrent_1__pO__xInteger(ByVal this_ As LongInt, ByVal p_current As LongInt) As LongInt
     Dim l_current As LongInt = p_current
     TableTag__uset_current(this_, l_current)
     Return 0
@@ -96,7 +96,7 @@ Function TableTag__m_getCurrent_0(ByVal this_ As LongInt) As LongInt
     Return TableTag__uget_current(this_)
     Return 0
 End Function
-Function TableTag__m_setTotal_1__pO(ByVal this_ As LongInt, ByVal p_total As LongInt) As LongInt
+Function TableTag__m_setTotal_1__pO__xInteger(ByVal this_ As LongInt, ByVal p_total As LongInt) As LongInt
     Dim l_total As LongInt = p_total
     TableTag__uset_total(this_, l_total)
     Return 0

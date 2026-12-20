@@ -76,7 +76,7 @@ Function PreGameSelectionGameInputProcessor__m_process_0(ByVal this_ As LongInt)
     End If
     Return 0
 End Function
-Function PreGameSelectionGameInputProcessor__m_onInput_1__pO(ByVal this_ As LongInt, ByVal p_list As LongInt) As LongInt
+Function PreGameSelectionGameInputProcessor__m_onInput_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_list As LongInt) As LongInt
     Dim l_list As LongInt = p_list
     Dim l_size As LongInt = jm_size_0(l_list)
     If (jexc <> 0) Then
@@ -97,7 +97,7 @@ Function PreGameSelectionGameInputProcessor__m_onInput_1__pO(ByVal this_ As Long
             If (jexc <> 0) Then
                 Exit Do
             End If
-            Dim l_key As LongInt = GameKeyEventUtil__s_getKey_1__hO(l_anyType)
+            Dim l_key As LongInt = GameKeyEventUtil__s_getKey_1__hO__xAny(l_anyType)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -124,7 +124,7 @@ Function PreGameSelectionGameInputProcessor__m_onInput_1__pO(ByVal this_ As Long
                         If (jexc <> 0) Then
                             Exit Do
                         End If
-                        jm_processThread_1__hO(ThreadObjectUtil__s_getInstance_0(), PreGameSelectionGameInputProcessor__uget_abRunnable(this_))
+                        jm_processThread_1__hO__xABRunnable(ThreadObjectUtil__s_getInstance_0(), PreGameSelectionGameInputProcessor__uget_abRunnable(this_))
                         If (jexc <> 0) Then
                             Exit Do
                         End If
@@ -152,7 +152,7 @@ Function PreGameSelectionGameInputProcessor__m_getPreGameSelectorPaintable_0(ByV
     Return PreGameSelectionGameInputProcessor__uget_preGameSelectorPaintable(this_)
     Return 0
 End Function
-Function PreGameSelectionGameInputProcessor__m_processInput_1__pO(ByVal this_ As LongInt, ByVal p_layerManager As LongInt) As LongInt
+Function PreGameSelectionGameInputProcessor__m_processInput_1__pO__xAllBinaryLayerManager(ByVal this_ As LongInt, ByVal p_layerManager As LongInt) As LongInt
     Dim l_layerManager As LongInt = p_layerManager
     Return 0
 End Function
@@ -167,7 +167,7 @@ Function PreGameSelectionGameInputProcessor__m_getPlayerGameInput_0(ByVal this_ 
     Return PreGameSelectionGameInputProcessor__uget_playerGameInput(this_)
     Return 0
 End Function
-' jclass PreGameSelectionRunnable extends Processor
+' jclass PreGameSelectionRunnable extends ABRunnable
 ' jfield PreGameSelectionRunnable jouter inputProcessor
 ' jouter PreGameSelectionRunnable PreGameSelectionGameInputProcessor
 Dim Shared PreGameSelectionRunnable__sinit As LongInt = 0
@@ -176,32 +176,33 @@ Function PreGameSelectionRunnable__clinit() As LongInt
         Return 0
     End If
     PreGameSelectionRunnable__sinit = 1
-    Processor__clinit()
+    ABRunnable__clinit()
     Return 0
 End Function
 Function PreGameSelectionRunnable__initFields(ByVal this_ As LongInt) As LongInt
     Return 0
 End Function
-Function PreGameSelectionGameInputProcessor__init_1(ByVal this_ As LongInt, ByVal p_inputProcessor As LongInt) As LongInt
+Function PreGameSelectionRunnable__init_2(ByVal this_ As LongInt, ByVal p_jouter As LongInt, ByVal p_inputProcessor As LongInt) As LongInt
+    PreGameSelectionRunnable__uset_jouter(this_, p_jouter)
     Dim l_inputProcessor As LongInt = p_inputProcessor
-    Processor__init_0(this_)
+    ABRunnable__init_0(this_)
     If (jexc <> 0) Then
         Return 0
     End If
-    PreGameSelectionGameInputProcessor__initFields(this_)
-    PreGameSelectionGameInputProcessor__uset_inputProcessor(this_, l_inputProcessor)
+    PreGameSelectionRunnable__initFields(this_)
+    PreGameSelectionRunnable__uset_inputProcessor(this_, l_inputProcessor)
     Return 0
 End Function
-Function PreGameSelectionGameInputProcessor__new_1(ByVal p_inputProcessor As LongInt) As LongInt
-    PreGameSelectionGameInputProcessor__clinit()
-    Dim this_ As LongInt = jnew(jcid_PreGameSelectionGameInputProcessor, jsize_PreGameSelectionGameInputProcessor)
-    PreGameSelectionGameInputProcessor__init_1(this_, p_inputProcessor)
+Function PreGameSelectionRunnable__new_2(ByVal p_jouter As LongInt, ByVal p_inputProcessor As LongInt) As LongInt
+    PreGameSelectionRunnable__clinit()
+    Dim this_ As LongInt = jnew(jcid_PreGameSelectionRunnable, jsize_PreGameSelectionRunnable)
+    PreGameSelectionRunnable__init_2(this_, p_jouter, p_inputProcessor)
     If (jexc <> 0) Then
         Return 0
     End If
     Return this_
 End Function
-Function PreGameSelectionGameInputProcessor__m_run_0(ByVal this_ As LongInt) As LongInt
+Function PreGameSelectionRunnable__m_run_0(ByVal this_ As LongInt) As LongInt
     Do
         jm_setRunning_1__hZ(this_, 1)
         If (jexc <> 0) Then
@@ -211,11 +212,11 @@ Function PreGameSelectionGameInputProcessor__m_run_0(ByVal this_ As LongInt) As 
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_setGameState_1__hU(jgetf_gameCanvas(PreGameSelectionGameInputProcessor__uget_inputProcessor(this_)), jgetf_nextGameState(PreGameSelectionGameInputProcessor__uget_inputProcessor(this_)))
+        jm_setGameState_1__hU(jgetf_gameCanvas(PreGameSelectionRunnable__uget_inputProcessor(this_)), jgetf_nextGameState(PreGameSelectionRunnable__uget_inputProcessor(this_)))
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_removeListener_1__hU(GameKeyEventHandler__s_getInstance_0(), jm_getPlayerGameInput_0(PreGameSelectionGameInputProcessor__uget_inputProcessor(this_)))
+        jm_removeListener_1__hU(GameKeyEventHandler__s_getInstance_0(), jm_getPlayerGameInput_0(PreGameSelectionRunnable__uget_inputProcessor(this_)))
         If (jexc <> 0) Then
             Exit Do
         End If

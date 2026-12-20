@@ -125,13 +125,13 @@ Function BufferedWriterUtil__m_overwrite_2__pSS(ByVal this_ As LongInt, ByVal p_
             End If
         End If
     End If
-    jm_write_2__hOS(this_, l_abFile, l_data)
+    jm_write_2__hOS__xAbFile_String(this_, l_abFile, l_data)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function BufferedWriterUtil__m_overwrite_2__pOS(ByVal this_ As LongInt, ByVal p_abFile As LongInt, ByVal p_data As LongInt) As LongInt
+Function BufferedWriterUtil__m_overwrite_2__pOS__xAbFile_String(ByVal this_ As LongInt, ByVal p_abFile As LongInt, ByVal p_data As LongInt) As LongInt
     Dim l_abFile As LongInt = p_abFile
     Dim l_data As LongInt = p_data
     If jt(jm_exists_0(l_abFile)) Then
@@ -176,16 +176,16 @@ Function BufferedWriterUtil__m_overwrite_2__pOS(ByVal this_ As LongInt, ByVal p_
             End If
         End If
     End If
-    jm_write_2__hOS(this_, l_abFile, l_data)
+    jm_write_2__hOS__xAbFile_String(this_, l_abFile, l_data)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function BufferedWriterUtil__m_write_2__pOS(ByVal this_ As LongInt, ByVal p_abFile As LongInt, ByVal p_data As LongInt) As LongInt
+Function BufferedWriterUtil__m_write_2__pOS__xAbFile_String(ByVal this_ As LongInt, ByVal p_abFile As LongInt, ByVal p_data As LongInt) As LongInt
     Dim l_abFile As LongInt = p_abFile
     Dim l_data As LongInt = p_data
-    Dim l_fileOut As LongInt = BufferedWriter__new_1(FileWriter__new_1(AbFileNativeUtil__s_get_1__hO(l_abFile)))
+    Dim l_fileOut As LongInt = BufferedWriter__new_1(FileWriter__new_1(AbFileNativeUtil__s_get_1__hO__xAbFile(l_abFile)))
     If (jexc <> 0) Then
         Return 0
     End If

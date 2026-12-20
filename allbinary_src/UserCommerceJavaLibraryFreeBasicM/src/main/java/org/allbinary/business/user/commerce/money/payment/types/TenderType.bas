@@ -47,7 +47,7 @@ Function TenderType__new_1(ByVal p_name As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function TenderType__m_isEqual_1__pO(ByVal this_ As LongInt, ByVal p_tenderType As LongInt) As LongInt
+Function TenderType__m_isEqual_1__pO__xTenderType(ByVal this_ As LongInt, ByVal p_tenderType As LongInt) As LongInt
     Dim l_tenderType As LongInt = p_tenderType
     If jt(jb((jm_compareTo_1__hS(jm_toString_0(this_), jm_toString_0(l_tenderType)) = 0))) Then
         Return 1

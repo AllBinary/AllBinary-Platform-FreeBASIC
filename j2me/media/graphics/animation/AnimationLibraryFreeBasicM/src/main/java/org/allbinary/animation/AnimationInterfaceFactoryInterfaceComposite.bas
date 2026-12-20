@@ -56,7 +56,7 @@ Function AnimationInterfaceFactoryInterfaceComposite__m_getAnimationInterfaceFac
     Return AnimationInterfaceFactoryInterfaceComposite__uget_animationInterfaceFactoryInterfaceArray(this_)
     Return 0
 End Function
-Function AnimationInterfaceFactoryInterfaceComposite__m_setInitialScale_1__pO(ByVal this_ As LongInt, ByVal p_scaleProperties As LongInt) As LongInt
+Function AnimationInterfaceFactoryInterfaceComposite__m_setInitialScale_1__pO__xScaleProperties(ByVal this_ As LongInt, ByVal p_scaleProperties As LongInt) As LongInt
     Dim l_scaleProperties As LongInt = p_scaleProperties
     Return 0
 End Function

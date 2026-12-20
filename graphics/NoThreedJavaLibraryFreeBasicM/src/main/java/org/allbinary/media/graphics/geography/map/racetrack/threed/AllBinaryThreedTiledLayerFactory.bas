@@ -59,7 +59,7 @@ Function AllBinaryThreedTiledLayerFactory__s_getInstance_0() As LongInt
     Return AllBinaryThreedTiledLayerFactory__sget_instance()
     Return 0
 End Function
-Function AllBinaryThreedTiledLayerFactory__m_getInstance_2__pOO(ByVal this_ As LongInt, ByVal p_raceTrackInfo As LongInt, ByVal p_raceTrackData As LongInt) As LongInt
+Function AllBinaryThreedTiledLayerFactory__m_getInstance_2__pOO__xRaceTrackInfo_RaceTrackData(ByVal this_ As LongInt, ByVal p_raceTrackInfo As LongInt, ByVal p_raceTrackData As LongInt) As LongInt
     Dim l_raceTrackInfo As LongInt = p_raceTrackInfo
     Dim l_raceTrackData As LongInt = p_raceTrackData
     jthrow(Exception__new_1(jr_str(!"No Threed")))

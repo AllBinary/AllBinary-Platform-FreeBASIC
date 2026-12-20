@@ -99,14 +99,14 @@ Function SimpleFileUtil__s_nullReader_0() As LongInt
     Return NullReader__sget_NULL_READER()
     Return 0
 End Function
-Function SimpleFileUtil__m_loadFileAsList_3__pOIA(ByVal this_ As LongInt, ByVal p_inputStream As LongInt, ByVal p_max As LongInt, ByVal p_byteArray1 As LongInt) As LongInt
+Function SimpleFileUtil__m_loadFileAsList_3__pOIA__xInputStream_int_byteA(ByVal this_ As LongInt, ByVal p_inputStream As LongInt, ByVal p_max As LongInt, ByVal p_byteArray1 As LongInt) As LongInt
     Dim l_inputStream As LongInt = p_inputStream
     Dim l_max As LongInt = p_max
     Dim l_byteArray1 As LongInt = p_byteArray1
-    Return jm_loadFileAsListReturnLine_4__hOIAI(this_, l_inputStream, l_max, l_byteArray1, 0)
+    Return jm_loadFileAsListReturnLine_4__hOIAI__xInputStream_int_byteA_int(this_, l_inputStream, l_max, l_byteArray1, 0)
     Return 0
 End Function
-Function SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI(ByVal this_ As LongInt, ByVal p_inputStream As LongInt, ByVal p_max As LongInt, ByVal p_byteArray1 As LongInt, ByVal p_includeReturnLine As LongInt) As LongInt
+Function SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI__xInputStream_int_byteA_int(ByVal this_ As LongInt, ByVal p_inputStream As LongInt, ByVal p_max As LongInt, ByVal p_byteArray1 As LongInt, ByVal p_includeReturnLine As LongInt) As LongInt
     Dim l_inputStream As LongInt = p_inputStream
     Dim l_max As LongInt = p_max
     Dim l_byteArray1 As LongInt = p_byteArray1
@@ -124,11 +124,11 @@ Function SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI(ByVal this_ As Long
         If (jexc <> 0) Then
             Exit Do
         End If
-        l_byteArray = jm_getByteArray_3__hOOA(SimpleFileUtil__uget_streamUtil(this_), l_inputStream, l_outputStream2, l_byteArray1)
+        l_byteArray = jm_getByteArray_3__hOOA__xInputStream_ByteArrayOutputStream_byteA(SimpleFileUtil__uget_streamUtil(this_), l_inputStream, l_outputStream2, l_byteArray1)
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_close_1__hO(SimpleFileUtil__uget_streamUtil(this_), l_inputStream)
+        jm_close_1__hO__xInputStream(SimpleFileUtil__uget_streamUtil(this_), l_inputStream)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -137,7 +137,7 @@ Function SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI(ByVal this_ As Long
     If ((jexc <> 0) AndAlso (jr_catch(jcid_Exception))) Then
         Dim l_e As LongInt = jexc
         jexc = 0
-        jm_close_1__hO(SimpleFileUtil__uget_streamUtil(this_), l_inputStream)
+        jm_close_1__hO__xInputStream(SimpleFileUtil__uget_streamUtil(this_), l_inputStream)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -187,7 +187,7 @@ Function SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI(ByVal this_ As Long
     Return l_stringList
     Return 0
 End Function
-Function SimpleFileUtil__m_createStringFromArrayOfStrings_1__pA(ByVal this_ As LongInt, ByVal p_stringArray As LongInt) As LongInt
+Function SimpleFileUtil__m_createStringFromArrayOfStrings_1__pA__xStringA(ByVal this_ As LongInt, ByVal p_stringArray As LongInt) As LongInt
     Dim l_stringArray As LongInt = p_stringArray
     Dim l_stringMaker As LongInt = StringMaker__new_0()
     If (jexc <> 0) Then
@@ -196,12 +196,12 @@ Function SimpleFileUtil__m_createStringFromArrayOfStrings_1__pA(ByVal this_ As L
     Dim l_size As LongInt = jr_alen(l_stringArray)
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N71858 As Boolean = True
+        Dim jfirst_N73413 As Boolean = True
         Do
-            If (Not jfirst_N71858) Then
+            If (Not jfirst_N73413) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N71858 = False
+            jfirst_N73413 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If

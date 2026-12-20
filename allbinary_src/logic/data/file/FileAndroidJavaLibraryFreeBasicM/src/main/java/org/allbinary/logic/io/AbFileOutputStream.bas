@@ -31,7 +31,7 @@ End Function
 Function AbFileOutputStream__s_createFromAbFile_1__pO(ByVal p_file As LongInt) As LongInt
     AbFileOutputStream__clinit()
     Dim l_file As LongInt = p_file
-    Return AbFileOutputStream__new_1(FileOutputStream__new_1(AbFileNativeUtil__s_get_1__hO(l_file)))
+    Return AbFileOutputStream__new_1(FileOutputStream__new_1(AbFileNativeUtil__s_get_1__hO__xAbFile(l_file)))
     Return 0
 End Function
 Function AbFileOutputStream__s_createFromAbFileAppend_2__pOZ(ByVal p_file As LongInt, ByVal p_append As LongInt) As LongInt
@@ -84,19 +84,19 @@ Function AbFileOutputStream__m_getChannel_0(ByVal this_ As LongInt) As LongInt
     Return jm_getChannel_0(AbFileOutputStream__uget_fileOutputStream(this_))
     Return 0
 End Function
-Function AbFileOutputStream__m_write_1__pA(ByVal this_ As LongInt, ByVal p_buffer As LongInt) As LongInt
+Function AbFileOutputStream__m_write_1__pA__xbyteA(ByVal this_ As LongInt, ByVal p_buffer As LongInt) As LongInt
     Dim l_buffer As LongInt = p_buffer
-    jm_write_1__hA(AbFileOutputStream__uget_fileOutputStream(this_), l_buffer)
+    jm_write_1__hA__xbyteA(AbFileOutputStream__uget_fileOutputStream(this_), l_buffer)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function AbFileOutputStream__m_write_3__pAII(ByVal this_ As LongInt, ByVal p_buffer As LongInt, ByVal p_offset As LongInt, ByVal p_count As LongInt) As LongInt
+Function AbFileOutputStream__m_write_3__pAII__xbyteA_int_int(ByVal this_ As LongInt, ByVal p_buffer As LongInt, ByVal p_offset As LongInt, ByVal p_count As LongInt) As LongInt
     Dim l_buffer As LongInt = p_buffer
     Dim l_offset As LongInt = p_offset
     Dim l_count As LongInt = p_count
-    jm_write_3__hAII(AbFileOutputStream__uget_fileOutputStream(this_), l_buffer, l_offset, l_count)
+    jm_write_3__hAII__xbyteA_int_int(AbFileOutputStream__uget_fileOutputStream(this_), l_buffer, l_offset, l_count)
     If (jexc <> 0) Then
         Return 0
     End If

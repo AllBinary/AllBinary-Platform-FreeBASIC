@@ -34,11 +34,11 @@ End Function
 Function ARectangleFilledAnimation__m_nextFrame_0(ByVal this_ As LongInt) As LongInt
     Return 0
 End Function
-Function ARectangleFilledAnimation__m_paintXY_3__pOII(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_unusedX As LongInt, ByVal p_unusedY As LongInt) As LongInt
+Function ARectangleFilledAnimation__m_paintXY_3__pOII__xGraphics_int_int(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_unusedX As LongInt, ByVal p_unusedY As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_unusedX As LongInt = p_unusedX
     Dim l_unusedY As LongInt = p_unusedY
-    RectangleFilledAnimation__m_paintXY_3__hOII(this_, l_graphics, ARectangleFilledAnimation__uget_x(this_), ARectangleFilledAnimation__uget_y(this_))
+    RectangleFilledAnimation__m_paintXY_3__hOII__xGraphics_int_int(this_, l_graphics, ARectangleFilledAnimation__uget_x(this_), ARectangleFilledAnimation__uget_y(this_))
     If (jexc <> 0) Then
         Return 0
     End If

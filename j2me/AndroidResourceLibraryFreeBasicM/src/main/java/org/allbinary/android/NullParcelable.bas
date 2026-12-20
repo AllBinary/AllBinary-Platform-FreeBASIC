@@ -61,7 +61,7 @@ Function NullParcelable__m_describeContents_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function NullParcelable__m_writeToParcel_2__pOI(ByVal this_ As LongInt, ByVal p_dest As LongInt, ByVal p_flags As LongInt) As LongInt
+Function NullParcelable__m_writeToParcel_2__pOI__xParcel_int(ByVal this_ As LongInt, ByVal p_dest As LongInt, ByVal p_flags As LongInt) As LongInt
     Dim l_dest As LongInt = p_dest
     Dim l_flags As LongInt = p_flags
     Return 0

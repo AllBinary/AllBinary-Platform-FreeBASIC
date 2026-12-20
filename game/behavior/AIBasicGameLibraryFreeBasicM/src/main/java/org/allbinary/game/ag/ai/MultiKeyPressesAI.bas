@@ -60,7 +60,7 @@ Function MultiKeyPressesAI__new_3(ByVal p_hashtable As LongInt, ByVal p_ownerLay
     End If
     Return this_
 End Function
-Function MultiKeyPressesAI__m_processAI_1__pO(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt) As LongInt
+Function MultiKeyPressesAI__m_processAI_1__pO__xAllBinaryLayerManager(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt) As LongInt
     Dim l_allBinaryLayerManager As LongInt = p_allBinaryLayerManager
     Return 0
 End Function
@@ -74,12 +74,12 @@ Function MultiKeyPressesAI__m_update_0(ByVal this_ As LongInt) As LongInt
     If jt(jm_isOn_0(this_)) Then
         Scope
             Dim l_index As LongInt = 0
-            Dim jfirst_N71785 As Boolean = True
+            Dim jfirst_N71843 As Boolean = True
             Do
-                If (Not jfirst_N71785) Then
+                If (Not jfirst_N71843) Then
                     l_index = ji((l_index + 1))
                 End If
-                jfirst_N71785 = False
+                jfirst_N71843 = False
                 If (Not jt(jb((l_index < l_size)))) Then
                     Exit Do
                 End If
@@ -101,12 +101,12 @@ Function MultiKeyPressesAI__m_update_0(ByVal this_ As LongInt) As LongInt
     Else
         Scope
             Dim l_index As LongInt = 0
-            Dim jfirst_N71564 As Boolean = True
+            Dim jfirst_N71622 As Boolean = True
             Do
-                If (Not jfirst_N71564) Then
+                If (Not jfirst_N71622) Then
                     l_index = ji((l_index + 1))
                 End If
-                jfirst_N71564 = False
+                jfirst_N71622 = False
                 If (Not jt(jb((l_index < l_size)))) Then
                     Exit Do
                 End If

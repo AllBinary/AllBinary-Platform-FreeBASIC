@@ -124,7 +124,7 @@ Function TitleAnimation__m_isComplete_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function TitleAnimation__m_setSequence_1__pA(ByVal this_ As LongInt, ByVal p_sequence As LongInt) As LongInt
+Function TitleAnimation__m_setSequence_1__pA__xintA(ByVal this_ As LongInt, ByVal p_sequence As LongInt) As LongInt
     Dim l_sequence As LongInt = p_sequence
     Return 0
 End Function
@@ -209,7 +209,7 @@ Function TitleAnimation__m_previousFrame_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function TitleAnimation__m_paintFrameXY_4__pOIII(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_frame As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
+Function TitleAnimation__m_paintFrameXY_4__pOIII__xGraphics_int_int_int(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_frame As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_frame As LongInt = p_frame
     Dim l_x As LongInt = p_x
@@ -218,13 +218,13 @@ Function TitleAnimation__m_paintFrameXY_4__pOIII(ByVal this_ As LongInt, ByVal p
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_paintXY_3__hOII(this_, l_graphics, l_x, l_y)
+    jm_paintXY_3__hOII__xGraphics_int_int(this_, l_graphics, l_x, l_y)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function TitleAnimation__m_paintXY_3__pOII(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_ax As LongInt, ByVal p_ay As LongInt) As LongInt
+Function TitleAnimation__m_paintXY_3__pOII__xGraphics_int_int(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_ax As LongInt, ByVal p_ay As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_ax As LongInt = p_ax
     Dim l_ay As LongInt = p_ay
@@ -262,7 +262,7 @@ Function TitleAnimation__m_paintXY_3__pOII(ByVal this_ As LongInt, ByVal p_graph
                     Exit Do
                 End If
             End If
-            jm_paintXY_3__hOII(jr_aget(TitleAnimation__uget_animationInterfaceArray(this_), l_index), l_graphics, l_deltaX, l_deltaY)
+            jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(TitleAnimation__uget_animationInterfaceArray(this_), l_index), l_graphics, l_deltaX, l_deltaY)
             If (jexc <> 0) Then
                 Exit Do
             End If

@@ -81,7 +81,7 @@ Function LicenseRegistrationUtil__s_process_2__pOS(ByVal p_abeClientInformation 
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_get_1__hO(XmlRpcRemoteLicenseRegistrationClient__new_1(l_abeClientInformation), l_hashtable)
+        jm_get_1__hO__xABHashtable(XmlRpcRemoteLicenseRegistrationClient__new_1(l_abeClientInformation), l_hashtable)
         If (jexc <> 0) Then
             Exit Do
         End If

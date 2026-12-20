@@ -94,7 +94,7 @@ Function OpenGLUtil__s_getInstance_0() As LongInt
     Return OpenGLUtil__sget_instance()
     Return 0
 End Function
-Function OpenGLUtil__m_onSurfaceCreated_1__pO(ByVal this_ As LongInt, ByVal p_gl As LongInt) As LongInt
+Function OpenGLUtil__m_onSurfaceCreated_1__pO__xGL10(ByVal this_ As LongInt, ByVal p_gl As LongInt) As LongInt
     Dim l_gl As LongInt = p_gl
     Do
         If jt(jnot(OpenGLUtil__uget_created(this_))) Then
@@ -119,15 +119,15 @@ Function OpenGLUtil__m_onSurfaceCreated_1__pO(ByVal this_ As LongInt, ByVal p_gl
     End If
     Return 0
 End Function
-Function OpenGLUtil__m_onSurfaceCreated_2__pOO(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_loadTextures As LongInt) As LongInt
+Function OpenGLUtil__m_onSurfaceCreated_2__pOO__xGL10_LoadTextures(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_loadTextures As LongInt) As LongInt
     Dim l_gl As LongInt = p_gl
     Dim l_loadTextures As LongInt = p_loadTextures
     Do
-        jm_load_1__hO(l_loadTextures, l_gl)
+        jm_load_1__hO__xGL10(l_loadTextures, l_gl)
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_logError_1__hO(OpenGLLogUtil__s_getInstance_0(), l_gl)
+        jm_logError_1__hO__xGL10(OpenGLLogUtil__s_getInstance_0(), l_gl)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -146,7 +146,7 @@ Function OpenGLUtil__m_onSurfaceCreated_2__pOO(ByVal this_ As LongInt, ByVal p_g
     End If
     Return 0
 End Function
-Function OpenGLUtil__m_onSurfaceChanged_2__pOO(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function OpenGLUtil__m_onSurfaceChanged_2__pOO__xGL10_OpenGLESGraphics(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_gl As LongInt = p_gl
     Dim l_graphics As LongInt = p_graphics
     If jt(jnot(OpenGLUtil__uget_surfaceCreatedAndInitialized(this_))) Then
@@ -164,11 +164,11 @@ Function OpenGLUtil__m_onSurfaceChanged_2__pOO(ByVal this_ As LongInt, ByVal p_g
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_update_1__hO(l_progressCanvas, l_graphics)
+    jm_update_1__hO__xOpenGLESGraphics(l_progressCanvas, l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_update_1__hO((OpenGLImageCacheFactory__s_getInstance_0()), l_gl)
+    jm_update_1__hO__xGL10((OpenGLImageCacheFactory__s_getInstance_0()), l_gl)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -176,21 +176,21 @@ Function OpenGLUtil__m_onSurfaceChanged_2__pOO(ByVal this_ As LongInt, ByVal p_g
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_set_1__hO(this_, l_gl)
+    jm_set_1__hO__xGL10(this_, l_gl)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function OpenGLUtil__m_addImage_1__pO(ByVal this_ As LongInt, ByVal p_image As LongInt) As LongInt
+Function OpenGLUtil__m_addImage_1__pO__xImage(ByVal this_ As LongInt, ByVal p_image As LongInt) As LongInt
     Dim l_image As LongInt = p_image
-    Dim l_encapsulateImage As LongInt = jm_encapsulate_1__hO(OpenGLUtil__uget_preResourceImageUtil(this_), l_image)
+    Dim l_encapsulateImage As LongInt = jm_encapsulate_1__hO__xImage(OpenGLUtil__uget_preResourceImageUtil(this_), l_image)
     If (jexc <> 0) Then
         Return 0
     End If
     If jt(jb((l_encapsulateImage <> l_image))) Then
         Scope
-            jm_add_1__hO(OpenGLUtil__uget_list(this_), l_encapsulateImage)
+            jm_add_1__hO__xImage(OpenGLUtil__uget_list(this_), l_encapsulateImage)
             If (jexc <> 0) Then
                 Return 0
             End If
@@ -209,11 +209,11 @@ Function OpenGLUtil__m_clear_0(ByVal this_ As LongInt) As LongInt
     End Scope
     Return 0
 End Function
-Function OpenGLUtil__m_addRunnable_1__pO(ByVal this_ As LongInt, ByVal p_runnable As LongInt) As LongInt
+Function OpenGLUtil__m_addRunnable_1__pO__xRunnable(ByVal this_ As LongInt, ByVal p_runnable As LongInt) As LongInt
     Dim l_runnable As LongInt = p_runnable
     Scope
-        If jt(jnot(jm_contains_1__hO(OpenGLUtil__uget_runnableList(this_), l_runnable))) Then
-            jm_add_1__hO(OpenGLUtil__uget_runnableList(this_), l_runnable)
+        If jt(jnot(jm_contains_1__hO__xRunnable(OpenGLUtil__uget_runnableList(this_), l_runnable))) Then
+            jm_add_1__hO__xRunnable(OpenGLUtil__uget_runnableList(this_), l_runnable)
             If (jexc <> 0) Then
                 Return 0
             End If
@@ -234,12 +234,12 @@ Function OpenGLUtil__m_processRunnables_0(ByVal this_ As LongInt) As LongInt
         End If
         Scope
             Dim l_index As LongInt = 0
-            Dim jfirst_N88818 As Boolean = True
+            Dim jfirst_N88931 As Boolean = True
             Do
-                If (Not jfirst_N88818) Then
+                If (Not jfirst_N88931) Then
                     l_index = ji((l_index + 1))
                 End If
-                jfirst_N88818 = False
+                jfirst_N88931 = False
                 If (Not jt(jb((l_index < l_size)))) Then
                     Exit Do
                 End If
@@ -263,7 +263,7 @@ Function OpenGLUtil__m_processRunnables_0(ByVal this_ As LongInt) As LongInt
     End Scope
     Return 0
 End Function
-Function OpenGLUtil__m_set_1__pO(ByVal this_ As LongInt, ByVal p_gl As LongInt) As LongInt
+Function OpenGLUtil__m_set_1__pO__xGL10(ByVal this_ As LongInt, ByVal p_gl As LongInt) As LongInt
     Dim l_gl As LongInt = p_gl
     Dim l_size As LongInt = jm_size_0(OpenGLUtil__uget_list(this_))
     If (jexc <> 0) Then
@@ -272,12 +272,12 @@ Function OpenGLUtil__m_set_1__pO(ByVal this_ As LongInt, ByVal p_gl As LongInt) 
     Dim l_image As LongInt = 0
     Scope
         Dim l_index2 As LongInt = 0
-        Dim jfirst_N89117 As Boolean = True
+        Dim jfirst_N89230 As Boolean = True
         Do
-            If (Not jfirst_N89117) Then
+            If (Not jfirst_N89230) Then
                 l_index2 = ji((l_index2 + 1))
             End If
-            jfirst_N89117 = False
+            jfirst_N89230 = False
             If (Not jt(jb((l_index2 < l_size)))) Then
                 Exit Do
             End If
@@ -285,7 +285,7 @@ Function OpenGLUtil__m_set_1__pO(ByVal this_ As LongInt, ByVal p_gl As LongInt) 
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_set_1__hO(l_image, l_gl)
+            jm_set_1__hO__xGL10(l_image, l_gl)
             If (jexc <> 0) Then
                 Exit Do
             End If

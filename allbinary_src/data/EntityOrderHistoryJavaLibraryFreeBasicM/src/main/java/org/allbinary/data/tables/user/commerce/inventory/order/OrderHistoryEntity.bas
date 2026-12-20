@@ -57,7 +57,7 @@ Function OrderHistoryEntity__new_0() As LongInt
     End If
     Return this_
 End Function
-Function OrderHistoryEntity__m_insert_2__pSO(ByVal this_ As LongInt, ByVal p_userName As LongInt, ByVal p_order As LongInt) As LongInt
+Function OrderHistoryEntity__m_insert_2__pSO__xString_Order(ByVal this_ As LongInt, ByVal p_userName As LongInt, ByVal p_order As LongInt) As LongInt
     Dim l_userName As LongInt = p_userName
     Dim l_order As LongInt = p_order
     Dim l_vector As LongInt = BasicArrayListD__new_0()
@@ -89,7 +89,7 @@ Function OrderHistoryEntity__m_insert_2__pSO(ByVal this_ As LongInt, ByVal p_use
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_shippingCost As LongInt = jm_getCost_1__hO(l_shippingInterface, l_order)
+        Dim l_shippingCost As LongInt = jm_getCost_1__hO__xOrder(l_shippingInterface, l_order)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -101,7 +101,7 @@ Function OrderHistoryEntity__m_insert_2__pSO(ByVal this_ As LongInt, ByVal p_use
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_taxRate As LongInt = jm_getTaxRate_2__hOO(jm_getInstance_2__hOO(TaxFactory__s_getInstance_0(), l_abeClientInformation, l_storeFrontInterface), l_shippingAddress, l_storeFrontInterface)
+        Dim l_taxRate As LongInt = jm_getTaxRate_2__hOO__xStreetAddress_StoreFrontInterface(jm_getInstance_2__hOO__xAbeClientInformationInterface_StoreFrontInterface(TaxFactory__s_getInstance_0(), l_abeClientInformation, l_storeFrontInterface), l_shippingAddress, l_storeFrontInterface)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -125,7 +125,7 @@ Function OrderHistoryEntity__m_insert_2__pSO(ByVal this_ As LongInt, ByVal p_use
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_multiply_1__hO(l_tax, l_taxRate)
+        jm_multiply_1__hO__xFloat(l_tax, l_taxRate)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -378,7 +378,7 @@ Function OrderHistoryEntity__m_insert_2__pSO(ByVal this_ As LongInt, ByVal p_use
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_insert_1__hO(this_, l_vector)
+        jm_insert_1__hO__xBasicArrayList(this_, l_vector)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -405,10 +405,10 @@ Function OrderHistoryEntity__m_insert_2__pSO(ByVal this_ As LongInt, ByVal p_use
     End If
     Return 0
 End Function
-Function OrderHistoryEntity__m_insert_1__pO(ByVal this_ As LongInt, ByVal p_values As LongInt) As LongInt
+Function OrderHistoryEntity__m_insert_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_values As LongInt) As LongInt
     Dim l_values As LongInt = p_values
     Do
-        AbSqlBean__m_insert_1__hO(this_, l_values)
+        AbSqlBean__m_insert_1__hO__xBasicArrayList(this_, l_values)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -466,7 +466,7 @@ Function OrderHistoryEntity__m_setStatus_2__pSS(ByVal this_ As LongInt, ByVal p_
                 Exit Do
             End If
         End If
-        AbSqlBean__m_updateWhere_3__hSSO(this_, OrderData__sget_ID(), l_orderId, l_updateHashMap)
+        AbSqlBean__m_updateWhere_3__hSSO__xString_String_HashMap(this_, OrderData__sget_ID(), l_orderId, l_updateHashMap)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -511,7 +511,7 @@ Function OrderHistoryEntity__m_setPaymentMethod_2__pSS(ByVal this_ As LongInt, B
         If (jexc <> 0) Then
             Exit Do
         End If
-        AbSqlBean__m_updateWhere_3__hSSO(this_, OrderData__sget_ID(), l_orderId, l_updateHashMap)
+        AbSqlBean__m_updateWhere_3__hSSO__xString_String_HashMap(this_, OrderData__sget_ID(), l_orderId, l_updateHashMap)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -532,7 +532,7 @@ Function OrderHistoryEntity__m_setPaymentMethod_2__pSS(ByVal this_ As LongInt, B
     End If
     Return 0
 End Function
-Function OrderHistoryEntity__m_getStoreOrders_1__pO(ByVal this_ As LongInt, ByVal p_storeFrontInterface As LongInt) As LongInt
+Function OrderHistoryEntity__m_getStoreOrders_1__pO__xStoreFrontInterface(ByVal this_ As LongInt, ByVal p_storeFrontInterface As LongInt) As LongInt
     Dim l_storeFrontInterface As LongInt = p_storeFrontInterface
     Dim l_orderReviewVector As LongInt = BasicArrayListD__new_0()
     If (jexc <> 0) Then
@@ -546,7 +546,7 @@ Function OrderHistoryEntity__m_getStoreOrders_1__pO(ByVal this_ As LongInt, ByVa
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_orderHashMapVector As LongInt = AbSqlBean__m_getRows_1__hO(this_, l_whereHashMap)
+    Dim l_orderHashMapVector As LongInt = AbSqlBean__m_getRows_1__hO__xHashMap(this_, l_whereHashMap)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -556,12 +556,12 @@ Function OrderHistoryEntity__m_getStoreOrders_1__pO(ByVal this_ As LongInt, ByVa
     End If
     Scope
         Dim l_i As LongInt = 0
-        Dim jfirst_N86272 As Boolean = True
+        Dim jfirst_N86374 As Boolean = True
         Do
-            If (Not jfirst_N86272) Then
+            If (Not jfirst_N86374) Then
                 l_i = ji((l_i + 1))
             End If
-            jfirst_N86272 = False
+            jfirst_N86374 = False
             If (Not jt(jb((l_i < l_size)))) Then
                 Exit Do
             End If
@@ -573,7 +573,7 @@ Function OrderHistoryEntity__m_getStoreOrders_1__pO(ByVal this_ As LongInt, ByVa
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_add_1__hO(l_orderReviewVector, l_orderReview)
+            jm_add_1__hO__xOrderHistory(l_orderReviewVector, l_orderReview)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -599,7 +599,7 @@ Function OrderHistoryEntity__m_getOrders_1__pS(ByVal this_ As LongInt, ByVal p_u
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_orderHashMapVector As LongInt = AbSqlBean__m_getRows_1__hO(this_, l_whereHashMap)
+    Dim l_orderHashMapVector As LongInt = AbSqlBean__m_getRows_1__hO__xHashMap(this_, l_whereHashMap)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -609,12 +609,12 @@ Function OrderHistoryEntity__m_getOrders_1__pS(ByVal this_ As LongInt, ByVal p_u
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N86814 As Boolean = True
+        Dim jfirst_N86916 As Boolean = True
         Do
-            If (Not jfirst_N86814) Then
+            If (Not jfirst_N86916) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N86814 = False
+            jfirst_N86916 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -626,7 +626,7 @@ Function OrderHistoryEntity__m_getOrders_1__pS(ByVal this_ As LongInt, ByVal p_u
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_add_1__hO(l_orderReviewVector, l_orderReview)
+            jm_add_1__hO__xOrderHistory(l_orderReviewVector, l_orderReview)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -654,7 +654,7 @@ Function OrderHistoryEntity__m_getOrders_3__pSSS(ByVal this_ As LongInt, ByVal p
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_orderHashMapVector As LongInt = AbSqlBean__m_getRowsWhereBetween_4__hOSSS(this_, l_whereHashMap, OrderHistoryData__sget_ORDERDATE(), l_fromDate, l_toDate)
+    Dim l_orderHashMapVector As LongInt = AbSqlBean__m_getRowsWhereBetween_4__hOSSS__xHashMap_String_String_String(this_, l_whereHashMap, OrderHistoryData__sget_ORDERDATE(), l_fromDate, l_toDate)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -664,12 +664,12 @@ Function OrderHistoryEntity__m_getOrders_3__pSSS(ByVal this_ As LongInt, ByVal p
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N87384 As Boolean = True
+        Dim jfirst_N87486 As Boolean = True
         Do
-            If (Not jfirst_N87384) Then
+            If (Not jfirst_N87486) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N87384 = False
+            jfirst_N87486 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -681,7 +681,7 @@ Function OrderHistoryEntity__m_getOrders_3__pSSS(ByVal this_ As LongInt, ByVal p
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_add_1__hO(l_orderReviewVector, l_orderReview)
+            jm_add_1__hO__xOrderHistory(l_orderReviewVector, l_orderReview)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -710,12 +710,12 @@ Function OrderHistoryEntity__m_getOrders_2__pSS(ByVal this_ As LongInt, ByVal p_
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N87882 As Boolean = True
+        Dim jfirst_N87984 As Boolean = True
         Do
-            If (Not jfirst_N87882) Then
+            If (Not jfirst_N87984) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N87882 = False
+            jfirst_N87984 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -727,7 +727,7 @@ Function OrderHistoryEntity__m_getOrders_2__pSS(ByVal this_ As LongInt, ByVal p_
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_add_1__hO(l_orderReviewVector, l_orderReview)
+            jm_add_1__hO__xOrderHistory(l_orderReviewVector, l_orderReview)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -749,7 +749,7 @@ Function OrderHistoryEntity__m_getOrder_1__pS(ByVal this_ As LongInt, ByVal p_id
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_orderReviewHashMap As LongInt = AbSqlBean__m_getRow_1__hO(this_, l_whereHashMap)
+    Dim l_orderReviewHashMap As LongInt = AbSqlBean__m_getRow_1__hO__xHashMap(this_, l_whereHashMap)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -1104,11 +1104,11 @@ Function OrderHistoryEntity__m_dropTable_0(ByVal this_ As LongInt) As LongInt
     Return AbSqlBean__m_dropTable_0(this_)
     Return 0
 End Function
-Function OrderHistoryEntity__m_update_2__pOO(ByVal this_ As LongInt, ByVal p_whereHashMap As LongInt, ByVal p_orderHashMap As LongInt) As LongInt
+Function OrderHistoryEntity__m_update_2__pOO__xHashMap_HashMap(ByVal this_ As LongInt, ByVal p_whereHashMap As LongInt, ByVal p_orderHashMap As LongInt) As LongInt
     Dim l_whereHashMap As LongInt = p_whereHashMap
     Dim l_orderHashMap As LongInt = p_orderHashMap
     Do
-        OrderHistoryEntity__u_updateWhere_2__hOO(this_, l_whereHashMap, l_orderHashMap)
+        OrderHistoryEntity__u_updateWhere_2__hOO__xHashMap_HashMap(this_, l_whereHashMap, l_orderHashMap)
         If (jexc <> 0) Then
             Exit Do
         End If

@@ -75,7 +75,7 @@ Function BasicEmailInfo__m_getEmailServerConfigurationInterface_0(ByVal this_ As
     Return BasicEmailInfo__uget_emailServerConfigurationInterface(this_)
     Return 0
 End Function
-Function BasicEmailInfo__m_setEmailServerConfigurationInterface_1__pO(ByVal this_ As LongInt, ByVal p_emailServerConfigurationInterface As LongInt) As LongInt
+Function BasicEmailInfo__m_setEmailServerConfigurationInterface_1__pO__xEmailServerConfigurationInterface(ByVal this_ As LongInt, ByVal p_emailServerConfigurationInterface As LongInt) As LongInt
     Dim l_emailServerConfigurationInterface As LongInt = p_emailServerConfigurationInterface
     BasicEmailInfo__uset_emailServerConfigurationInterface(this_, l_emailServerConfigurationInterface)
     Return 0

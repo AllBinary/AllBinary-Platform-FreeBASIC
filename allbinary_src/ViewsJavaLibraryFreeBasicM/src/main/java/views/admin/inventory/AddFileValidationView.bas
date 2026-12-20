@@ -170,7 +170,7 @@ Function AddFileValidationView__m_isValid_0(ByVal this_ As LongInt) As LongInt
         If (jexc <> 0) Then
             Exit Do
         End If
-        If jt(jm_isValid_1__hO(HttpFileUploadUtil__s_getInstance_0(), l_imageFileItemObject)) Then
+        If jt(jm_isValid_1__hO__xAny(HttpFileUploadUtil__s_getInstance_0(), l_imageFileItemObject)) Then
             Dim l_fileItem As LongInt = l_imageFileItemObject
             Dim l_fileName As LongInt = jm_getName_0(l_fileItem)
             If (jexc <> 0) Then
@@ -180,7 +180,7 @@ Function AddFileValidationView__m_isValid_0(ByVal this_ As LongInt) As LongInt
             If (jexc <> 0) Then
                 Exit Do
             End If
-            HttpFileUploadUtil__s_log_1__hO(l_fileItem)
+            HttpFileUploadUtil__s_log_1__hO__xFileItem(l_fileItem)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -211,7 +211,7 @@ Function AddFileValidationView__m_toValidationInfoDoc_0(ByVal this_ As LongInt) 
     Return 0
     Return 0
 End Function
-Function AddFileValidationView__m_toValidationInfoNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function AddFileValidationView__m_toValidationInfoNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Return 0
     Return 0
@@ -301,7 +301,7 @@ Function AddFileValidationView__m_validationInfo_0(ByVal this_ As LongInt) As Lo
         If (jexc <> 0) Then
             Exit Do
         End If
-        If jt(jm_isValid_1__hO(HttpFileUploadUtil__s_getInstance_0(), l_anyType)) Then
+        If jt(jm_isValid_1__hO__xAny(HttpFileUploadUtil__s_getInstance_0(), l_anyType)) Then
             Dim l_fileItem As LongInt = l_anyType
             Dim l_fileName As LongInt = jm_getName_0(l_fileItem)
             If (jexc <> 0) Then
@@ -315,7 +315,7 @@ Function AddFileValidationView__m_validationInfo_0(ByVal this_ As LongInt) As Lo
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_validationInfo_4__hOSSL(this_, l_stringBuffer, l_fileName, l_fileItemFieldName, l_size)
+            jm_validationInfo_4__hOSSL__xStringMaker_String_String_long(this_, l_stringBuffer, l_fileName, l_fileItemFieldName, l_size)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -432,7 +432,7 @@ Function AddFileValidationView__m_isValid_2__pSL(ByVal this_ As LongInt, ByVal p
     Return 1
     Return 0
 End Function
-Function AddFileValidationView__m_validationInfo_4__pOSSL(ByVal this_ As LongInt, ByVal p_stringBuffer As LongInt, ByVal p_fileName As LongInt, ByVal p_fileItemFieldName As LongInt, ByVal p_size As LongInt) As LongInt
+Function AddFileValidationView__m_validationInfo_4__pOSSL__xStringMaker_String_String_long(ByVal this_ As LongInt, ByVal p_stringBuffer As LongInt, ByVal p_fileName As LongInt, ByVal p_fileItemFieldName As LongInt, ByVal p_size As LongInt) As LongInt
     Dim l_stringBuffer As LongInt = p_stringBuffer
     Dim l_fileName As LongInt = p_fileName
     Dim l_fileItemFieldName As LongInt = p_fileItemFieldName

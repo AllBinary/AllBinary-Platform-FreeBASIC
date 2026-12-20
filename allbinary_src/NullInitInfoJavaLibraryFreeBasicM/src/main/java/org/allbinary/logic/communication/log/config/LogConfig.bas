@@ -65,7 +65,7 @@ Function LogConfig__init_1(ByVal this_ As LongInt, ByVal p_node As LongInt) As L
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_isEnabledString As LongInt = DomNodeHelper__s_getTextNodeValue_1__hO(l_enabledValueNode)
+    Dim l_isEnabledString As LongInt = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_enabledValueNode)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -81,7 +81,7 @@ Function LogConfig__init_1(ByVal this_ As LongInt, ByVal p_node As LongInt) As L
     If (jexc <> 0) Then
         Return 0
     End If
-    LogConfig__uset_name(this_, DomNodeHelper__s_getTextNodeValue_1__hO(l_nameValueNode))
+    LogConfig__uset_name(this_, DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_nameValueNode))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -89,7 +89,7 @@ Function LogConfig__init_1(ByVal this_ As LongInt, ByVal p_node As LongInt) As L
     If (jexc <> 0) Then
         Return 0
     End If
-    LogConfig__uset_description(this_, DomNodeHelper__s_getTextNodeValue_1__hO(l_descriptionValueNode))
+    LogConfig__uset_description(this_, DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_descriptionValueNode))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -97,7 +97,7 @@ Function LogConfig__init_1(ByVal this_ As LongInt, ByVal p_node As LongInt) As L
     If (jexc <> 0) Then
         Return 0
     End If
-    LogConfig__uset_fileName(this_, DomNodeHelper__s_getTextNodeValue_1__hO(l_fileValueNode))
+    LogConfig__uset_fileName(this_, DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_fileValueNode))
     If (jexc <> 0) Then
         Return 0
     End If

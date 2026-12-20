@@ -75,7 +75,7 @@ Function CustomTextBoxIndexedAnimationFactory__m_getInstance_1__pI(ByVal this_ A
     Return CustomTextBoxIndexedAnimation__new_1(l_customTextBox)
     Return 0
 End Function
-Function CustomTextBoxIndexedAnimationFactory__m_setInitialScale_1__pO(ByVal this_ As LongInt, ByVal p_scaleProperties As LongInt) As LongInt
+Function CustomTextBoxIndexedAnimationFactory__m_setInitialScale_1__pO__xScaleProperties(ByVal this_ As LongInt, ByVal p_scaleProperties As LongInt) As LongInt
     Dim l_scaleProperties As LongInt = p_scaleProperties
     Dim l_fontSize As LongInt = jgetf_scaleHeight(CustomTextBoxIndexedAnimationFactory__uget_scaleProperties(this_))
     CustomTextBoxIndexedAnimationFactory__uset_scaleProperties(this_, l_scaleProperties)

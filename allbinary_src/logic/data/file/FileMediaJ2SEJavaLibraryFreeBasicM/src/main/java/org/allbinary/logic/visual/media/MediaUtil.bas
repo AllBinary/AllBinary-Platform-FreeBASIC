@@ -51,7 +51,7 @@ Function MediaUtil__new_0() As LongInt
     End If
     Return this_
 End Function
-Function MediaUtil__m_saveImageFile_6__pOSSOII(ByVal this_ As LongInt, ByVal p_originalImageFile As LongInt, ByVal p_newImageFileName As LongInt, ByVal p_category As LongInt, ByVal p_mediaData As LongInt, ByVal p_newWidth As LongInt, ByVal p_newHeight As LongInt) As LongInt
+Function MediaUtil__m_saveImageFile_6__pOSSOII__xAbFile_String_String_MediaData_int_int(ByVal this_ As LongInt, ByVal p_originalImageFile As LongInt, ByVal p_newImageFileName As LongInt, ByVal p_category As LongInt, ByVal p_mediaData As LongInt, ByVal p_newWidth As LongInt, ByVal p_newHeight As LongInt) As LongInt
     Dim l_originalImageFile As LongInt = p_originalImageFile
     Dim l_newImageFileName As LongInt = p_newImageFileName
     Dim l_category As LongInt = p_category
@@ -64,7 +64,7 @@ Function MediaUtil__m_saveImageFile_6__pOSSOII(ByVal this_ As LongInt, ByVal p_o
             Return 0
         End If
     End If
-    Dim l_bufferedImage As LongInt = ImageIOUtil__s_read_1__hO(l_originalImageFile)
+    Dim l_bufferedImage As LongInt = ImageIOUtil__s_read_1__hO__xAbFile(l_originalImageFile)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -75,7 +75,7 @@ Function MediaUtil__m_saveImageFile_6__pOSSOII(ByVal this_ As LongInt, ByVal p_o
         End If
     End If
     If jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) Then
-        Dim l_hashMap As LongInt = jm_getImageBufferPropertyHashMap_1__hO(this_, l_bufferedImage)
+        Dim l_hashMap As LongInt = jm_getImageBufferPropertyHashMap_1__hO__xBufferedImage(this_, l_bufferedImage)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -96,11 +96,11 @@ Function MediaUtil__m_saveImageFile_6__pOSSOII(ByVal this_ As LongInt, ByVal p_o
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_newBufferedImage As LongInt = jm_createBufferedImageForSave_3__hOII(l_imageUtil, l_bufferedImage, l_newWidth, l_newHeight)
+    Dim l_newBufferedImage As LongInt = jm_createBufferedImageForSave_3__hOII__xBufferedImage_int_int(l_imageUtil, l_bufferedImage, l_newWidth, l_newHeight)
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_isWritten As LongInt = ImageIOUtil__s_write_3__hOSO(l_newBufferedImage, jm_getName_0(l_mediaData), l_imageFile)
+    Dim l_isWritten As LongInt = ImageIOUtil__s_write_3__hOSO__xRenderedImage_String_AbFile(l_newBufferedImage, jm_getName_0(l_mediaData), l_imageFile)
     If (jexc <> 0) Then
         Return 0
     End If

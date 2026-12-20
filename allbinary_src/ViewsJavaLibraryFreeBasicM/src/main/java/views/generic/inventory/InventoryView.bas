@@ -50,7 +50,7 @@ Function InventoryView__new_1(ByVal p_transformInfoInterface As LongInt) As Long
     End If
     Return this_
 End Function
-Function InventoryView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function InventoryView__m_toXmlNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Do
         If jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) Then
@@ -71,7 +71,7 @@ Function InventoryView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_docume
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_appendChild_1__hU(l_inventoryNode, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, SearchData__sget_TOTAL_NUMBER_ITEMS_ON_THIS_PAGE(), jm_toString_0(Integer__new_1(jm_size_0(l_itemVector)))))
+        jm_appendChild_1__hU(l_inventoryNode, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, SearchData__sget_TOTAL_NUMBER_ITEMS_ON_THIS_PAGE(), jm_toString_0(Integer__new_1(jm_size_0(l_itemVector)))))
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -81,12 +81,12 @@ Function InventoryView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_docume
         End If
         Scope
             Dim l_index As LongInt = 0
-            Dim jfirst_N75994 As Boolean = True
+            Dim jfirst_N77122 As Boolean = True
             Do
-                If (Not jfirst_N75994) Then
+                If (Not jfirst_N77122) Then
                     l_index = ji((l_index + 1))
                 End If
-                jfirst_N75994 = False
+                jfirst_N77122 = False
                 If (Not jt(jb((l_index < l_size)))) Then
                     Exit Do
                 End If
@@ -95,11 +95,11 @@ Function InventoryView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_docume
                     Exit Do
                 End If
                 If jt(jb((l_itemInterface <> 0))) Then
-                    Dim l_node As LongInt = jm_toXmlNode_1__hO(BasicItemView__new_2(l_itemInterface, BasicArrayListD__new_0()), l_document)
+                    Dim l_node As LongInt = jm_toXmlNode_1__hO__xDocument(BasicItemView__new_2(l_itemInterface, BasicArrayListD__new_0()), l_document)
                     If (jexc <> 0) Then
                         Exit Do
                     End If
-                    jm_appendChild_1__hO(l_inventoryNode, l_node)
+                    jm_appendChild_1__hO__xNode(l_inventoryNode, l_node)
                     If (jexc <> 0) Then
                         Exit Do
                     End If
@@ -137,7 +137,7 @@ Function InventoryView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_docume
     Return 0
 End Function
 Function InventoryView__m_addDomNodeInterfaces_0(ByVal this_ As LongInt) As LongInt
-    jm_addDomNodeInterface_1__hO(this_, this_)
+    jm_addDomNodeInterface_1__hO__xDomNodeInterface(this_, this_)
     If (jexc <> 0) Then
         Return 0
     End If

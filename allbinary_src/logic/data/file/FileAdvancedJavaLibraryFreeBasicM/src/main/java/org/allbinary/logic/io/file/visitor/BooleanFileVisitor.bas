@@ -39,7 +39,7 @@ Function BooleanFileVisitor__init_1(ByVal this_ As LongInt, ByVal p_filterString
         Return 0
     End If
     BooleanFileVisitor__initFields(this_)
-    jm_setFilterStringBasicArrayList_1__hO(this_, l_filterStringBasicArrayList)
+    jm_setFilterStringBasicArrayList_1__hO__xBasicArrayList(this_, l_filterStringBasicArrayList)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -58,12 +58,12 @@ Function BooleanFileVisitor__new_1(ByVal p_filterStringBasicArrayList As LongInt
     End If
     Return this_
 End Function
-Function BooleanFileVisitor__m_visit_1__pO(ByVal this_ As LongInt, ByVal p_anyType As LongInt) As LongInt
+Function BooleanFileVisitor__m_visit_1__pO__xAny(ByVal this_ As LongInt, ByVal p_anyType As LongInt) As LongInt
     Dim l_anyType As LongInt = p_anyType
-    Return jm_visit_1__hO(this_, l_anyType)
+    Return jm_visit_1__hO__xAbFile(this_, l_anyType)
     Return 0
 End Function
-Function BooleanFileVisitor__m_visit_1__pO(ByVal this_ As LongInt, ByVal p_file As LongInt) As LongInt
+Function BooleanFileVisitor__m_visit_1__pO__xAbFile(ByVal this_ As LongInt, ByVal p_file As LongInt) As LongInt
     Dim l_file As LongInt = p_file
     Dim l_list As LongInt = jm_getFilterStringBasicArrayList_0(this_)
     If (jexc <> 0) Then
@@ -89,7 +89,7 @@ Function BooleanFileVisitor__m_visit_1__pO(ByVal this_ As LongInt, ByVal p_file 
             If (jexc <> 0) Then
                 Exit Do
             End If
-            If jt(jm_booleanValue_0(jm_visit_2__hOS(this_, l_file, l_nextFileFilterString))) Then
+            If jt(jm_booleanValue_0(jm_visit_2__hOS__xAbFile_String(this_, l_file, l_nextFileFilterString))) Then
                 Return 1
             End If
         Loop
@@ -104,12 +104,12 @@ Function BooleanFileVisitor__m_getFilterStringBasicArrayList_0(ByVal this_ As Lo
     Return BooleanFileVisitor__uget_filterStringBasicArrayList(this_)
     Return 0
 End Function
-Function BooleanFileVisitor__m_setFilterStringBasicArrayList_1__pO(ByVal this_ As LongInt, ByVal p_filterStringBasicArrayList As LongInt) As LongInt
+Function BooleanFileVisitor__m_setFilterStringBasicArrayList_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_filterStringBasicArrayList As LongInt) As LongInt
     Dim l_filterStringBasicArrayList As LongInt = p_filterStringBasicArrayList
     BooleanFileVisitor__uset_filterStringBasicArrayList(this_, l_filterStringBasicArrayList)
     Return 0
 End Function
-Function BooleanFileVisitor__m_visit_2__pOS(ByVal this_ As LongInt, ByVal p_file As LongInt, ByVal p_fileNameString As LongInt) As LongInt
+Function BooleanFileVisitor__m_visit_2__pOS__xAbFile_String(ByVal this_ As LongInt, ByVal p_file As LongInt, ByVal p_fileNameString As LongInt) As LongInt
     Dim l_file As LongInt = p_file
     Dim l_fileNameString As LongInt = p_fileNameString
     Return 0

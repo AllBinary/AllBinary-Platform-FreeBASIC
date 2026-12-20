@@ -59,7 +59,7 @@ Function TouchScreenTypeFactory__s_getInstance_0() As LongInt
     Return TouchScreenTypeFactory__sget_instance()
     Return 0
 End Function
-Function TouchScreenTypeFactory__m_update_1__pO(ByVal this_ As LongInt, ByVal p_activity As LongInt) As LongInt
+Function TouchScreenTypeFactory__m_update_1__pO__xActivity(ByVal this_ As LongInt, ByVal p_activity As LongInt) As LongInt
     Dim l_activity As LongInt = p_activity
     Dim l_commonStrings As LongInt = CommonStrings__s_getInstance_0()
     If (jexc <> 0) Then

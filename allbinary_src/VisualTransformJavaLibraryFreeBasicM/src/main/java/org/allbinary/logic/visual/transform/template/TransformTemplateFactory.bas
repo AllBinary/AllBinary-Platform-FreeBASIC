@@ -65,7 +65,7 @@ Function TransformTemplateFactory__new_0() As LongInt
     End If
     Return this_
 End Function
-Function TransformTemplateFactory__m_getInstance_4__pOSOO(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_templateName As LongInt, ByVal p_propertiesHashMap As LongInt, ByVal p_pageContext As LongInt) As LongInt
+Function TransformTemplateFactory__m_getInstance_4__pOSOO__xAbeClientInformationInterface_String_HashMap_PageContext(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_templateName As LongInt, ByVal p_propertiesHashMap As LongInt, ByVal p_pageContext As LongInt) As LongInt
     Dim l_abeClientInformation As LongInt = p_abeClientInformation
     Dim l_templateName As LongInt = p_templateName
     Dim l_propertiesHashMap As LongInt = p_propertiesHashMap
@@ -75,11 +75,11 @@ Function TransformTemplateFactory__m_getInstance_4__pOSOO(ByVal this_ As LongInt
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_transformInfoInterface As LongInt = jm_get_3__hSOO(l_transformInfoEntity, l_templateName, l_propertiesHashMap, l_pageContext)
+        Dim l_transformInfoInterface As LongInt = jm_get_3__hSOO__xString_HashMap_PageContext(l_transformInfoEntity, l_templateName, l_propertiesHashMap, l_pageContext)
         If (jexc <> 0) Then
             Exit Do
         End If
-        Return jm_getInstance_2__hOO(TransformInfoObjectFactory__s_getInstance_0(), l_abeClientInformation, l_transformInfoInterface)
+        Return jm_getInstance_2__hOO__xAbeClientInformationInterface_TransformInfoInterface(TransformInfoObjectFactory__s_getInstance_0(), l_abeClientInformation, l_transformInfoInterface)
         Exit Do
     Loop
     If ((jexc <> 0) AndAlso (jr_catch(jcid_Exception))) Then

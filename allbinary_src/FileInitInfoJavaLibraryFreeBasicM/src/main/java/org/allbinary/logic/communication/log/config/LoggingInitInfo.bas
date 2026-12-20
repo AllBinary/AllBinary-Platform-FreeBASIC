@@ -98,11 +98,11 @@ Function LoggingInitInfo__s_getDoc_0() As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_file As LongInt = AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH)
+    Dim l_file As LongInt = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_FILEABPATH)
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_document As LongInt = DomDocumentHelper__s_create_1__hO(AbFileLocalInputStream__new_1(l_file))
+    Dim l_document As LongInt = DomDocumentHelper__s_create_1__hO__xAbFileLocalInputStream(AbFileLocalInputStream__new_1(l_file))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -157,12 +157,12 @@ Function LoggingInitInfo__s_read_0() As LongInt
         End If
         Scope
             Dim l_i As LongInt = 0
-            Dim jfirst_N71818 As Boolean = True
+            Dim jfirst_N73116 As Boolean = True
             Do
-                If (Not jfirst_N71818) Then
+                If (Not jfirst_N73116) Then
                     l_i = ji((l_i + 1))
                 End If
-                jfirst_N71818 = False
+                jfirst_N73116 = False
                 If (Not jt(jb((l_i < l_size)))) Then
                     Exit Do
                 End If
@@ -174,7 +174,7 @@ Function LoggingInitInfo__s_read_0() As LongInt
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                jm_add_1__hO(LoggingInitInfo__sget_logConfigInfoList(), l_logConfigInfo)
+                jm_add_1__hO__xLogConfig(LoggingInitInfo__sget_logConfigInfoList(), l_logConfigInfo)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -264,12 +264,12 @@ Function LoggingInitInfo__s_getTypeNameList_0() As LongInt
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N72777 As Boolean = True
+        Dim jfirst_N74075 As Boolean = True
         Do
-            If (Not jfirst_N72777) Then
+            If (Not jfirst_N74075) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N72777 = False
+            jfirst_N74075 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -282,7 +282,7 @@ Function LoggingInitInfo__s_getTypeNameList_0() As LongInt
                 Exit Do
             End If
             If jt(jm_isEnabled_0(l_logConfigInfo)) Then
-                jm_addAllList_1__hO(l_allLogTypeVector, l_logTypeVector)
+                jm_addAllList_1__hO__xBasicArrayList(l_allLogTypeVector, l_logTypeVector)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -311,12 +311,12 @@ Function LoggingInitInfo__s_getTypeList_0() As LongInt
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N73211 As Boolean = True
+        Dim jfirst_N74509 As Boolean = True
         Do
-            If (Not jfirst_N73211) Then
+            If (Not jfirst_N74509) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N73211 = False
+            jfirst_N74509 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -329,7 +329,7 @@ Function LoggingInitInfo__s_getTypeList_0() As LongInt
                 Exit Do
             End If
             If jt(jm_isEnabled_0(l_logConfigInfo)) Then
-                jm_addAllList_1__hO(l_allLogTypeVector, l_logTypeVector)
+                jm_addAllList_1__hO__xBasicArrayList(l_allLogTypeVector, l_logTypeVector)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -352,7 +352,7 @@ Function LoggingInitInfo__m_toString_0(ByVal this_ As LongInt) As LongInt
         If (jexc <> 0) Then
             Exit Do
         End If
-        Return XmlDocumentHelper__s_toString_1__hO(l_document)
+        Return XmlDocumentHelper__s_toString_1__hO__xDocument(l_document)
         Exit Do
     Loop
     If ((jexc <> 0) AndAlso (jr_catch(jcid_Exception))) Then

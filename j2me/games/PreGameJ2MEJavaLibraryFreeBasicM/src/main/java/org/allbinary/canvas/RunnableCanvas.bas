@@ -126,7 +126,7 @@ Function RunnableCanvas__init_3(ByVal this_ As LongInt, ByVal p_commandListener 
         Return 0
     End If
     If jt(jb((l_commandListener <> 0))) Then
-        jm_initCommands_1__hO(this_, l_commandListener)
+        jm_initCommands_1__hO__xCommandListener(this_, l_commandListener)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -147,7 +147,7 @@ Function RunnableCanvas__new_3(ByVal p_commandListener As LongInt, ByVal p_child
     End If
     Return this_
 End Function
-Function RunnableCanvas__m_initCommands_1__pO(ByVal this_ As LongInt, ByVal p_cmdListener As LongInt) As LongInt
+Function RunnableCanvas__m_initCommands_1__pO__xCommandListener(ByVal this_ As LongInt, ByVal p_cmdListener As LongInt) As LongInt
     Dim l_cmdListener As LongInt = p_cmdListener
     jm_putF_3__hSOS(RunnableCanvas__uget_logUtil(this_), jgetf_NOT_IMPLEMENTED(RunnableCanvas__uget_commonStrings(this_)), this_, jr_str(!"initCommands"))
     If (jexc <> 0) Then
@@ -163,7 +163,7 @@ Function RunnableCanvas__m_isMainCanvas_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function RunnableCanvas__m_setThread_1__pO(ByVal this_ As LongInt, ByVal p_thread As LongInt) As LongInt
+Function RunnableCanvas__m_setThread_1__pO__xThread(ByVal this_ As LongInt, ByVal p_thread As LongInt) As LongInt
     Dim l_thread As LongInt = p_thread
     RunnableCanvas__uset_thread(this_, l_thread)
     Return 0

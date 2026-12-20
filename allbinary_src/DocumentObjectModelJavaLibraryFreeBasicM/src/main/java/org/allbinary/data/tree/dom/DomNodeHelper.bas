@@ -58,12 +58,12 @@ Function DomNodeHelper__s_getFirstChildElement_1__pO(ByVal p_parentNode As LongI
         End If
         Scope
             Dim l_index As LongInt = 0
-            Dim jfirst_N67243 As Boolean = True
+            Dim jfirst_N68371 As Boolean = True
             Do
-                If (Not jfirst_N67243) Then
+                If (Not jfirst_N68371) Then
                     l_index = ji((l_index + 1))
                 End If
-                jfirst_N67243 = False
+                jfirst_N68371 = False
                 If (Not jt(jb((l_index < jm_getLength_0(l_nodeList))))) Then
                     Exit Do
                 End If
@@ -101,11 +101,11 @@ Function DomNodeHelper__s_getTextNodeValue_2__pSO(ByVal p_nodeName As LongInt, B
     DomNodeHelper__clinit()
     Dim l_nodeName As LongInt = p_nodeName
     Dim l_nodeList As LongInt = p_nodeList
-    Dim l_node As LongInt = DomSearchHelper__s_getNode_2__hSO(l_nodeName, l_nodeList)
+    Dim l_node As LongInt = DomSearchHelper__s_getNode_2__hSO__xString_NodeList(l_nodeName, l_nodeList)
     If (jexc <> 0) Then
         Return 0
     End If
-    Return DomNodeHelper__s_getTextNodeValue_1__hO(l_node)
+    Return DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_node)
     Return 0
 End Function
 Function DomNodeHelper__s_getTextNodesValue_1__pO(ByVal p_node As LongInt) As LongInt
@@ -121,12 +121,12 @@ Function DomNodeHelper__s_getTextNodesValue_1__pO(ByVal p_node As LongInt) As Lo
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N67917 As Boolean = True
+        Dim jfirst_N69045 As Boolean = True
         Do
-            If (Not jfirst_N67917) Then
+            If (Not jfirst_N69045) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N67917 = False
+            jfirst_N69045 = False
             If (Not jt(jb((l_index < jm_getLength_0(l_nodeList))))) Then
                 Exit Do
             End If

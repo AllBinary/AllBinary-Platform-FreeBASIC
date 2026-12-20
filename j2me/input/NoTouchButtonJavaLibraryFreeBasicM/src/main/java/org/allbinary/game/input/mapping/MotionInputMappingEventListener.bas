@@ -43,7 +43,7 @@ Function MotionInputMappingEventListener__new_0() As LongInt
     End If
     Return this_
 End Function
-Function MotionInputMappingEventListener__m_onEvent_1__pO(ByVal this_ As LongInt, ByVal p_eventObject As LongInt) As LongInt
+Function MotionInputMappingEventListener__m_onEvent_1__pO__xAllBinaryEventObject(ByVal this_ As LongInt, ByVal p_eventObject As LongInt) As LongInt
     Dim l_eventObject As LongInt = p_eventObject
     ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this_)
     If (jexc <> 0) Then
@@ -51,7 +51,7 @@ Function MotionInputMappingEventListener__m_onEvent_1__pO(ByVal this_ As LongInt
     End If
     Return 0
 End Function
-Function MotionInputMappingEventListener__m_onInputMappingEvent_1__pO(ByVal this_ As LongInt, ByVal p_inputMappingEvent As LongInt) As LongInt
+Function MotionInputMappingEventListener__m_onInputMappingEvent_1__pO__xInputMappingEvent(ByVal this_ As LongInt, ByVal p_inputMappingEvent As LongInt) As LongInt
     Dim l_inputMappingEvent As LongInt = p_inputMappingEvent
     Return 0
 End Function

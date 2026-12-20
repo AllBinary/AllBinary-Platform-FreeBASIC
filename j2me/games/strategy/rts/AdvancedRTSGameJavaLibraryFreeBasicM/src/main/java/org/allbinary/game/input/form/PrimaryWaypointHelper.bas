@@ -69,7 +69,7 @@ Function PrimaryWaypointHelper__m_getWaypointLayer_0(ByVal this_ As LongInt) As 
     Return PrimaryWaypointHelper__uget_waypointLayer(this_)
     Return 0
 End Function
-Function PrimaryWaypointHelper__m_setWaypointLayer_1__pO(ByVal this_ As LongInt, ByVal p_waypointLayer As LongInt) As LongInt
+Function PrimaryWaypointHelper__m_setWaypointLayer_1__pO__xWaypointLayer(ByVal this_ As LongInt, ByVal p_waypointLayer As LongInt) As LongInt
     Dim l_waypointLayer As LongInt = p_waypointLayer
     PrimaryWaypointHelper__uset_waypointLayer(this_, l_waypointLayer)
     Return 0

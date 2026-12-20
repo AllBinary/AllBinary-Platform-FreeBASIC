@@ -69,7 +69,7 @@ Function WaypointBehaviorBase__m_isRunning_0(ByVal this_ As LongInt) As LongInt
     Return 0
     Return 0
 End Function
-Function WaypointBehaviorBase__m_processTick_1__pO(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt) As LongInt
+Function WaypointBehaviorBase__m_processTick_1__pO__xAllBinaryLayerManager(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt) As LongInt
     Dim l_allBinaryLayerManager As LongInt = p_allBinaryLayerManager
     Return 0
 End Function
@@ -81,7 +81,7 @@ Function WaypointBehaviorBase__m_getWaypoint_0(ByVal this_ As LongInt) As LongIn
     Return WaypointBehaviorBase__uget_waypoint(this_)
     Return 0
 End Function
-Function WaypointBehaviorBase__m_setWaypoint_1__pO(ByVal this_ As LongInt, ByVal p_waypoint As LongInt) As LongInt
+Function WaypointBehaviorBase__m_setWaypoint_1__pO__xWaypointBase(ByVal this_ As LongInt, ByVal p_waypoint As LongInt) As LongInt
     Dim l_waypoint As LongInt = p_waypoint
     WaypointBehaviorBase__uset_waypoint(this_, l_waypoint)
     Return 0
@@ -104,7 +104,7 @@ Function WaypointBehaviorBase__m_isWaypointListEmptyOrOnlyTargets_0(ByVal this_ 
     End If
     Return 0
 End Function
-Function WaypointBehaviorBase__m_isInSensorRange_2__pOI(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt, ByVal p_targetDistance As LongInt) As LongInt
+Function WaypointBehaviorBase__m_isInSensorRange_2__pOI__xCollidableDestroyableDamageableLayer_int(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt, ByVal p_targetDistance As LongInt) As LongInt
     Dim l_layerInterface As LongInt = p_layerInterface
     Dim l_targetDistance As LongInt = p_targetDistance
     jthrow(RuntimeException__new_0())
@@ -166,7 +166,7 @@ Function WaypointBehaviorBase__m_needToMove_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function WaypointBehaviorBase__m_setWaypointPathsList_1__pO(ByVal this_ As LongInt, ByVal p_waypointPathsList As LongInt) As LongInt
+Function WaypointBehaviorBase__m_setWaypointPathsList_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_waypointPathsList As LongInt) As LongInt
     Dim l_waypointPathsList As LongInt = p_waypointPathsList
     jthrow(RuntimeException__new_0())
     If (jexc <> 0) Then
@@ -181,7 +181,7 @@ Function WaypointBehaviorBase__m_getWaypointPathsList_0(ByVal this_ As LongInt) 
     End If
     Return 0
 End Function
-Function WaypointBehaviorBase__m_setTarget_1__pO(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt) As LongInt
+Function WaypointBehaviorBase__m_setTarget_1__pO__xPathFindingLayerInterface(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt) As LongInt
     Dim l_layerInterface As LongInt = p_layerInterface
     jthrow(RuntimeException__new_0())
     If (jexc <> 0) Then
@@ -189,7 +189,7 @@ Function WaypointBehaviorBase__m_setTarget_1__pO(ByVal this_ As LongInt, ByVal p
     End If
     Return 0
 End Function
-Function WaypointBehaviorBase__m_setTargetWithDistance_2__pOI(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt, ByVal p_anotherTargetDistance As LongInt) As LongInt
+Function WaypointBehaviorBase__m_setTargetWithDistance_2__pOI__xPathFindingLayerInterface_int(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt, ByVal p_anotherTargetDistance As LongInt) As LongInt
     Dim l_layerInterface As LongInt = p_layerInterface
     Dim l_anotherTargetDistance As LongInt = p_anotherTargetDistance
     jthrow(RuntimeException__new_0())

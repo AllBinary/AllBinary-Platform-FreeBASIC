@@ -52,7 +52,7 @@ Function AnyRandomDropCellPositionGenerator__new_0() As LongInt
     End If
     Return this_
 End Function
-Function AnyRandomDropCellPositionGenerator__m_update_2__pOO(ByVal this_ As LongInt, ByVal p_allBinaryGameLayerManager As LongInt, ByVal p_geographicMapInterface As LongInt) As LongInt
+Function AnyRandomDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap(ByVal this_ As LongInt, ByVal p_allBinaryGameLayerManager As LongInt, ByVal p_geographicMapInterface As LongInt) As LongInt
     Dim l_allBinaryGameLayerManager As LongInt = p_allBinaryGameLayerManager
     Dim l_geographicMapInterface As LongInt = p_geographicMapInterface
     AnyRandomDropCellPositionGenerator__uset_geographicMapInterface(this_, l_geographicMapInterface)
@@ -95,8 +95,8 @@ Function AnyRandomDropCellPositionGenerator__m_update_2__pOO(ByVal this_ As Long
             If (jexc <> 0) Then
                 Exit Do
             End If
-            If jt(jm_isDropAllowedAt_1__hO(this_, l_geographicMapCellPosition)) Then
-                jm_add_1__hO(AnyRandomDropCellPositionGenerator__uget_list(this_), l_geographicMapCellPosition)
+            If jt(jm_isDropAllowedAt_1__hO__xGeographicMapCellPosition(this_, l_geographicMapCellPosition)) Then
+                jm_add_1__hO__xGeographicMapCellPosition(AnyRandomDropCellPositionGenerator__uget_list(this_), l_geographicMapCellPosition)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -108,7 +108,7 @@ Function AnyRandomDropCellPositionGenerator__m_update_2__pOO(ByVal this_ As Long
     End If
     Return 0
 End Function
-Function AnyRandomDropCellPositionGenerator__m_processTick_1__pO(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt) As LongInt
+Function AnyRandomDropCellPositionGenerator__m_processTick_1__pO__xAllBinaryLayerManager(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt) As LongInt
     Dim l_allBinaryLayerManager As LongInt = p_allBinaryLayerManager
     Return 0
 End Function

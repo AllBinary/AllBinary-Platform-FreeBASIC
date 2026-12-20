@@ -60,30 +60,30 @@ End Function
 Function CaptionAnimation__m_nextFrame_0(ByVal this_ As LongInt) As LongInt
     Return 0
 End Function
-Function CaptionAnimation__m_paintXY_3__pOII(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
+Function CaptionAnimation__m_paintXY_3__pOII__xGraphics_int_int(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_x As LongInt = p_x
     Dim l_y As LongInt = p_y
-    jm_paintXY_3__hOII(CaptionAnimation__uget_animationInterface(this_), l_graphics, ji((l_x + CaptionAnimation__uget_captionDx(this_))), ji((l_y + CaptionAnimation__uget_captionDy(this_))))
+    jm_paintXY_3__hOII__xGraphics_int_int(CaptionAnimation__uget_animationInterface(this_), l_graphics, ji((l_x + CaptionAnimation__uget_captionDx(this_))), ji((l_y + CaptionAnimation__uget_captionDy(this_))))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_paintXY_3__hOII(CaptionAnimation__uget_overlayAnimationInterface(this_), l_graphics, ji((ji((l_x + CaptionAnimation__uget_captionDx(this_))) + CaptionAnimation__uget_dx(this_))), ji((ji((l_y + CaptionAnimation__uget_captionDy(this_))) + CaptionAnimation__uget_dy(this_))))
+    jm_paintXY_3__hOII__xGraphics_int_int(CaptionAnimation__uget_overlayAnimationInterface(this_), l_graphics, ji((ji((l_x + CaptionAnimation__uget_captionDx(this_))) + CaptionAnimation__uget_dx(this_))), ji((ji((l_y + CaptionAnimation__uget_captionDy(this_))) + CaptionAnimation__uget_dy(this_))))
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function CaptionAnimation__m_paintThreedXYZ_4__pOIII(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt, ByVal p_z As LongInt) As LongInt
+Function CaptionAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt, ByVal p_z As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_x As LongInt = p_x
     Dim l_y As LongInt = p_y
     Dim l_z As LongInt = p_z
-    jm_paintThreedXYZ_4__hOIII(CaptionAnimation__uget_animationInterface(this_), l_graphics, ji((l_x + CaptionAnimation__uget_captionDx(this_))), ji((l_y + CaptionAnimation__uget_captionDy(this_))), l_z)
+    jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(CaptionAnimation__uget_animationInterface(this_), l_graphics, ji((l_x + CaptionAnimation__uget_captionDx(this_))), ji((l_y + CaptionAnimation__uget_captionDy(this_))), l_z)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_paintThreedXYZ_4__hOIII(CaptionAnimation__uget_overlayAnimationInterface(this_), l_graphics, ji((ji((l_x + CaptionAnimation__uget_captionDx(this_))) + CaptionAnimation__uget_dx(this_))), ji((ji((l_y + CaptionAnimation__uget_captionDy(this_))) + CaptionAnimation__uget_dy(this_))), l_z)
+    jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(CaptionAnimation__uget_overlayAnimationInterface(this_), l_graphics, ji((ji((l_x + CaptionAnimation__uget_captionDx(this_))) + CaptionAnimation__uget_dx(this_))), ji((ji((l_y + CaptionAnimation__uget_captionDy(this_))) + CaptionAnimation__uget_dy(this_))), l_z)
     If (jexc <> 0) Then
         Return 0
     End If

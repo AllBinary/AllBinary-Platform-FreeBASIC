@@ -45,7 +45,7 @@ Function SpecialLeftGameInputProcessor__new_1(ByVal p_collidableDestroyableDamag
     End If
     Return this_
 End Function
-Function SpecialLeftGameInputProcessor__m_processEvent_2__pOO(ByVal this_ As LongInt, ByVal p_allbinaryLayerManager As LongInt, ByVal p_gameKeyEvent As LongInt) As LongInt
+Function SpecialLeftGameInputProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(ByVal this_ As LongInt, ByVal p_allbinaryLayerManager As LongInt, ByVal p_gameKeyEvent As LongInt) As LongInt
     Dim l_allbinaryLayerManager As LongInt = p_allbinaryLayerManager
     Dim l_gameKeyEvent As LongInt = p_gameKeyEvent
     jm_left_0(SpecialLeftGameInputProcessor__uget_collidableDestroyableDamageableLayer(this_))

@@ -58,7 +58,7 @@ Function BaseServiceReference__m_getPropertyKeys_0(ByVal this_ As LongInt) As Lo
     End If
     Return 0
 End Function
-Function BaseServiceReference__m_compareTo_1__pO(ByVal this_ As LongInt, ByVal p_o As LongInt) As LongInt
+Function BaseServiceReference__m_compareTo_1__pO__xAny(ByVal this_ As LongInt, ByVal p_o As LongInt) As LongInt
     Dim l_o As LongInt = p_o
     jthrow(RuntimeException__new_0())
     If (jexc <> 0) Then

@@ -64,7 +64,7 @@ Function EndGameInfo__new_0() As LongInt
     End If
     Return this_
 End Function
-Function EndGameInfo__m_update_2__pOO(ByVal this_ As LongInt, ByVal p_gameInfo As LongInt, ByVal p_myCanvas As LongInt) As LongInt
+Function EndGameInfo__m_update_2__pOO__xGameInfo_MyCanvas(ByVal this_ As LongInt, ByVal p_gameInfo As LongInt, ByVal p_myCanvas As LongInt) As LongInt
     Dim l_gameInfo As LongInt = p_gameInfo
     Dim l_myCanvas As LongInt = p_myCanvas
     If jt(jm_isLastLevel_0(l_gameInfo)) Then

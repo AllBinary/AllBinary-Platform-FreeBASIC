@@ -66,7 +66,7 @@ Function CssProperty__init_b_1(ByVal this_ As LongInt, ByVal p_node As LongInt) 
     If (jexc <> 0) Then
         Return 0
     End If
-    CssProperty__uset_propertyName(this_, DomNodeHelper__s_getTextNodeValue_1__hO(l_propertyNode))
+    CssProperty__uset_propertyName(this_, DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_propertyNode))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -76,7 +76,7 @@ Function CssProperty__init_b_1(ByVal this_ As LongInt, ByVal p_node As LongInt) 
             Return 0
         End If
     End If
-    Dim l_propertyValuesNode As LongInt = DomSearchHelper__s_getNode_2__hUU(jgetf_VALUES(CssPropertyData__s_getInstance_0()), jm_getChildNodes_0(l_node))
+    Dim l_propertyValuesNode As LongInt = DomSearchHelper__s_getNode_2__hSU(jgetf_VALUES(CssPropertyData__s_getInstance_0()), jm_getChildNodes_0(l_node))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -111,7 +111,7 @@ Function CssProperty__m_toHashMap_0(ByVal this_ As LongInt) As LongInt
     Return l_hashMap
     Return 0
 End Function
-Function CssProperty__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function CssProperty__m_toXmlNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Dim l_hashMap As LongInt = jm_toHashMap_0(this_)
     If (jexc <> 0) Then
@@ -123,11 +123,11 @@ Function CssProperty__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document
             Return 0
         End If
     End If
-    Dim l_node As LongInt = ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, jgetf_NAME(CssPropertyData__s_getInstance_0()), CssProperty__uget_propertyName(this_))
+    Dim l_node As LongInt = ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, jgetf_NAME(CssPropertyData__s_getInstance_0()), CssProperty__uget_propertyName(this_))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(CssProperty__uget_cssPropertyValues(this_), l_document))
+    jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(CssProperty__uget_cssPropertyValues(this_), l_document))
     If (jexc <> 0) Then
         Return 0
     End If

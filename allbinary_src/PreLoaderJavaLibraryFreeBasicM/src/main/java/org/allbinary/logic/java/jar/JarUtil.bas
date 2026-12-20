@@ -70,7 +70,7 @@ Function JarUtil__m_show_0(ByVal this_ As LongInt) As LongInt
                 If jt(jnot(jm_isDirectory_0(l_entry))) Then
                     Dim l_offset As LongInt = 0
                     Dim l_i As LongInt = 0
-                    Do While jt(jb(((jasg(l_i, jm_read_3__hAII(l_jis, l_cache, l_offset, ji((jr_alen(l_cache) - l_offset))))) <> ((-1)))))
+                    Do While jt(jb(((jasg(l_i, jm_read_3__hAII__xbyteA_int_int(l_jis, l_cache, l_offset, ji((jr_alen(l_cache) - l_offset))))) <> ((-1)))))
                         l_offset = ji((l_offset + l_i))
                         If jt(jb((l_offset >= jr_alen(l_cache)))) Then
                             Dim l_newcache As LongInt = jr_newArray(ji((jr_alen(l_cache) + 1024)))

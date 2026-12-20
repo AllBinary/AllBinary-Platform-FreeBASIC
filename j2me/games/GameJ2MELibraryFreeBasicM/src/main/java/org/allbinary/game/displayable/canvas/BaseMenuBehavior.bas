@@ -59,12 +59,12 @@ Function BaseMenuBehavior__s_getInstance_0() As LongInt
     Return BaseMenuBehavior__sget_instance()
     Return 0
 End Function
-Function BaseMenuBehavior__m_onDisplayChangeEvent_2__pOO(ByVal this_ As LongInt, ByVal p_allBinaryGameCanvas As LongInt, ByVal p_displayChangeEvent As LongInt) As LongInt
+Function BaseMenuBehavior__m_onDisplayChangeEvent_2__pOO__xAllBinaryGameCanvas_DisplayChangeEvent(ByVal this_ As LongInt, ByVal p_allBinaryGameCanvas As LongInt, ByVal p_displayChangeEvent As LongInt) As LongInt
     Dim l_allBinaryGameCanvas As LongInt = p_allBinaryGameCanvas
     Dim l_displayChangeEvent As LongInt = p_displayChangeEvent
     Return 0
 End Function
-Function BaseMenuBehavior__m_initSpecialPaint_1__pO(ByVal this_ As LongInt, ByVal p_allBinaryGameCanvas As LongInt) As LongInt
+Function BaseMenuBehavior__m_initSpecialPaint_1__pO__xAllBinaryGameCanvas(ByVal this_ As LongInt, ByVal p_allBinaryGameCanvas As LongInt) As LongInt
     Dim l_allBinaryGameCanvas As LongInt = p_allBinaryGameCanvas
     jm_setNonBotPaintableP_1__hU(l_allBinaryGameCanvas, NullPaintable__s_getInstance_0())
     If (jexc <> 0) Then
@@ -72,19 +72,19 @@ Function BaseMenuBehavior__m_initSpecialPaint_1__pO(ByVal this_ As LongInt, ByVa
     End If
     Return 0
 End Function
-Function BaseMenuBehavior__m_initMenu_1__pO(ByVal this_ As LongInt, ByVal p_allBinaryGameCanvas As LongInt) As LongInt
+Function BaseMenuBehavior__m_initMenu_1__pO__xAllBinaryGameCanvas(ByVal this_ As LongInt, ByVal p_allBinaryGameCanvas As LongInt) As LongInt
     Dim l_allBinaryGameCanvas As LongInt = p_allBinaryGameCanvas
     Return 0
 End Function
-Function BaseMenuBehavior__m_updateMenu_1__pO(ByVal this_ As LongInt, ByVal p_allBinaryGameCanvas As LongInt) As LongInt
+Function BaseMenuBehavior__m_updateMenu_1__pO__xAllBinaryGameCanvas(ByVal this_ As LongInt, ByVal p_allBinaryGameCanvas As LongInt) As LongInt
     Dim l_allBinaryGameCanvas As LongInt = p_allBinaryGameCanvas
     Return 0
 End Function
-Function BaseMenuBehavior__m_popupMenu_1__pO(ByVal this_ As LongInt, ByVal p_allBinaryGameCanvas As LongInt) As LongInt
+Function BaseMenuBehavior__m_popupMenu_1__pO__xAllBinaryGameCanvas(ByVal this_ As LongInt, ByVal p_allBinaryGameCanvas As LongInt) As LongInt
     Dim l_allBinaryGameCanvas As LongInt = p_allBinaryGameCanvas
     Return 0
 End Function
-Function BaseMenuBehavior__m_closeMenu_1__pO(ByVal this_ As LongInt, ByVal p_allBinaryGameCanvas As LongInt) As LongInt
+Function BaseMenuBehavior__m_closeMenu_1__pO__xAllBinaryGameCanvas(ByVal this_ As LongInt, ByVal p_allBinaryGameCanvas As LongInt) As LongInt
     Dim l_allBinaryGameCanvas As LongInt = p_allBinaryGameCanvas
     Return 0
 End Function

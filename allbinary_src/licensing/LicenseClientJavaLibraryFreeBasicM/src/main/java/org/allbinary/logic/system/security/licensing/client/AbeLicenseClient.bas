@@ -57,7 +57,7 @@ Function AbeLicenseClient__new_0() As LongInt
     End If
     Return this_
 End Function
-Function AbeLicenseClient__m_get_1__pO(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt) As LongInt
+Function AbeLicenseClient__m_get_1__pO__xAbeClientInformationInterface(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt) As LongInt
     Dim l_abeClientInformation As LongInt = p_abeClientInformation
     Do
         jm_putF_3__hSOS(AbeLicenseClient__uget_logUtil(this_), jgetf_START(AbeLicenseClient__uget_commonStrings(this_)), this_, jgetf_GET(AbeLicenseClient__uget_commonStrings(this_)))
@@ -89,7 +89,7 @@ Function AbeLicenseClient__m_get_1__pO(ByVal this_ As LongInt, ByVal p_abeClient
         If jt(jb((jt(jm_isEmpty_1__hS(l_stringValidationUtil, jm_getLicenseId_0(l_abeClientInformation))) AndAlso jt(jnot(jm_isSameId_1__hS(l_abeClientInformation, l_licenseId)))))) Then
             l_isNewLicenseId = 1
         End If
-        If jt(jb((jt(jb((jm_size_0(l_servers) >= AbeLicenseClient__uget_MINSERVERS(this_)))) AndAlso jt(jm_isLargerOrDifferentServerList_1__hO(l_abeClientInformation, l_servers))))) Then
+        If jt(jb((jt(jb((jm_size_0(l_servers) >= AbeLicenseClient__uget_MINSERVERS(this_)))) AndAlso jt(jm_isLargerOrDifferentServerList_1__hO__xBasicArrayList(l_abeClientInformation, l_servers))))) Then
             l_isBetterServerList = 1
         End If
         If jt(jb((jt(l_isBetterServerList) OrElse jt(l_isNewLicenseId)))) Then
@@ -101,11 +101,11 @@ Function AbeLicenseClient__m_get_1__pO(ByVal this_ As LongInt, ByVal p_abeClient
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_setServerList_1__hO(l_initInfo, l_servers)
+            jm_setServerList_1__hO__xBasicArrayList(l_initInfo, l_servers)
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_write_1__hO(LicenseInitInfoUtil__s_getInstance_0(), l_initInfo)
+            jm_write_1__hO__xLicenseInitInfo(LicenseInitInfoUtil__s_getInstance_0(), l_initInfo)
             If (jexc <> 0) Then
                 Exit Do
             End If

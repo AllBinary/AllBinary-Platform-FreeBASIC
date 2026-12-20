@@ -51,7 +51,7 @@ Function UserEmailEventsConfigurationView__init_1(ByVal this_ As LongInt, ByVal 
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_emailEventConfigurationNodeVector As LongInt = DomSearchHelper__s_getAllNodesNoThrow_2__hSO(UserEmailEventConfigurationData__sget_NAME(), l_childNodeList)
+    Dim l_emailEventConfigurationNodeVector As LongInt = DomSearchHelper__s_getAllNodesNoThrow_2__hSO__xString_NodeList(UserEmailEventConfigurationData__sget_NAME(), l_childNodeList)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -61,12 +61,12 @@ Function UserEmailEventsConfigurationView__init_1(ByVal this_ As LongInt, ByVal 
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N69887 As Boolean = True
+        Dim jfirst_N71015 As Boolean = True
         Do
-            If (Not jfirst_N69887) Then
+            If (Not jfirst_N71015) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N69887 = False
+            jfirst_N71015 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -121,7 +121,7 @@ Function UserEmailEventsConfigurationView__m_getUserEmailEventsConfigurationInte
     Return UserEmailEventsConfigurationView__uget_userEmailEventsConfigurationInterface(this_)
     Return 0
 End Function
-Function UserEmailEventsConfigurationView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function UserEmailEventsConfigurationView__m_toXmlNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Dim l_userEmailConfigurationMapping As LongInt = UserEmailEventsConfigurationMapping__new_1(UserEmailEventsConfigurationView__uget_userEmailEventsConfigurationInterface(this_))
     If (jexc <> 0) Then
@@ -152,12 +152,12 @@ Function UserEmailEventsConfigurationView__m_toXmlNode_1__pO(ByVal this_ As Long
     Dim l_size As LongInt = jr_alen(l_eventNameArray)
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N70731 As Boolean = True
+        Dim jfirst_N71859 As Boolean = True
         Do
-            If (Not jfirst_N70731) Then
+            If (Not jfirst_N71859) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N70731 = False
+            jfirst_N71859 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -173,7 +173,7 @@ Function UserEmailEventsConfigurationView__m_toXmlNode_1__pO(ByVal this_ As Long
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_userEmailEventConfigurationView, l_document))
+            jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_userEmailEventConfigurationView, l_document))
             If (jexc <> 0) Then
                 Exit Do
             End If

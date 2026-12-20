@@ -123,10 +123,10 @@ Function OpenGLESGL11VBOImage__m_initVertices_0(ByVal this_ As LongInt) As LongI
     End If
     Return 0
 End Function
-Function OpenGLESGL11VBOImage__m_set_1__pO(ByVal this_ As LongInt, ByVal p_gl As LongInt) As LongInt
+Function OpenGLESGL11VBOImage__m_set_1__pO__xGL(ByVal this_ As LongInt, ByVal p_gl As LongInt) As LongInt
     Dim l_gl As LongInt = p_gl
     Dim l_gl10 As LongInt = l_gl
-    If jt(OpenGLESImage__m_initTexture_1__hO(this_, l_gl10)) Then
+    If jt(OpenGLESImage__m_initTexture_1__hO__xGL10(this_, l_gl10)) Then
         jm_load_6__hOIIOIZ(OpenGLESGL11VBOImage__uget_textureFactory(this_), l_gl10, GL10__sget_GL_TEXTURE_2D(), 0, this_, 0, 1)
         If (jexc <> 0) Then
             Return 0
@@ -142,7 +142,7 @@ Function OpenGLESGL11VBOImage__m_set_1__pO(ByVal this_ As LongInt, ByVal p_gl As
     End If
     Return 0
 End Function
-Function OpenGLESGL11VBOImage__m_drawRegion_9__pOIDDDDIII(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_viewHeight As LongInt, ByVal p_x_src As LongInt, ByVal p_y_src As LongInt, ByVal p_width As LongInt, ByVal p_height As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt, ByVal p_z As LongInt) As LongInt
+Function OpenGLESGL11VBOImage__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_viewHeight As LongInt, ByVal p_x_src As LongInt, ByVal p_y_src As LongInt, ByVal p_width As LongInt, ByVal p_height As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt, ByVal p_z As LongInt) As LongInt
     Dim l_gl As LongInt = p_gl
     Dim l_viewHeight As LongInt = p_viewHeight
     Dim l_x_src As LongInt = p_x_src
@@ -266,7 +266,7 @@ Function OpenGLESGL11VBOImage__m_drawRegion_9__pOIDDDDIII(ByVal this_ As LongInt
     End If
     Return 0
 End Function
-Function OpenGLESGL11VBOImage__m_draw_4__pOIII(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt, ByVal p_z As LongInt) As LongInt
+Function OpenGLESGL11VBOImage__m_draw_4__pOIII__xGL10_int_int_int(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt, ByVal p_z As LongInt) As LongInt
     Dim l_gl As LongInt = p_gl
     Dim l_x As LongInt = p_x
     Dim l_y As LongInt = p_y

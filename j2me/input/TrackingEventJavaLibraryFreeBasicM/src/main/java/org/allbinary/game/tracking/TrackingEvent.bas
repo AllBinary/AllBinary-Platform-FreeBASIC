@@ -40,7 +40,7 @@ Function TrackingEvent__init_1(ByVal this_ As LongInt, ByVal p_allBinaryLayerInt
     End If
     TrackingEvent__initFields(this_)
     If jt(jb((l_allBinaryLayerInterface <> TrackingEventHandler__s_getInstance_0()))) Then
-        jm_setLayerInterface_1__hO(this_, l_allBinaryLayerInterface)
+        jm_setLayerInterface_1__hO__xAllBinaryLayer(this_, l_allBinaryLayerInterface)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -56,9 +56,9 @@ Function TrackingEvent__new_1(ByVal p_allBinaryLayerInterface As LongInt) As Lon
     End If
     Return this_
 End Function
-Function TrackingEvent__m_init_1__pO(ByVal this_ As LongInt, ByVal p_anyType As LongInt) As LongInt
+Function TrackingEvent__m_init_1__pO__xAny(ByVal this_ As LongInt, ByVal p_anyType As LongInt) As LongInt
     Dim l_anyType As LongInt = p_anyType
-    jm_setSource_1__hO(this_, l_anyType)
+    jm_setSource_1__hO__xAny(this_, l_anyType)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -68,12 +68,12 @@ Function TrackingEvent__m_getLayerInterface_0(ByVal this_ As LongInt) As LongInt
     Return TrackingEvent__uget_layerInterface(this_)
     Return 0
 End Function
-Function TrackingEvent__m_setLayerInterface_1__pO(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt) As LongInt
+Function TrackingEvent__m_setLayerInterface_1__pO__xAllBinaryLayer(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt) As LongInt
     Dim l_layerInterface As LongInt = p_layerInterface
     TrackingEvent__uset_layerInterface(this_, l_layerInterface)
     Return 0
 End Function
-Function TrackingEvent__m_setLayerInterfaceForCircularStaticPool_1__pO(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt) As LongInt
+Function TrackingEvent__m_setLayerInterfaceForCircularStaticPool_1__pO__xAllBinaryLayer(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt) As LongInt
     Dim l_layerInterface As LongInt = p_layerInterface
     TrackingEvent__uset_layerInterface(this_, l_layerInterface)
     Return 0

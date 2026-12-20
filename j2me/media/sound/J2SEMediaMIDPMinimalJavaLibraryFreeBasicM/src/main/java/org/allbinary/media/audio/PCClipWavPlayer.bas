@@ -48,11 +48,11 @@ Function PCClipWavPlayer__init_1(ByVal this_ As LongInt, ByVal p_inputStream As 
         Return 0
     End If
     Do
-        l_audioInputStream = AudioSystem__s_getAudioInputStream_1__hO(l_inputStream)
+        l_audioInputStream = AudioSystem__s_getAudioInputStream_1__hO__xInputStream(l_inputStream)
         If (jexc <> 0) Then
             Exit Do
         End If
-        l_clip = jm_create_1__hO(this_, l_audioInputStream)
+        l_clip = jm_create_1__hO__xAudioInputStream(this_, l_audioInputStream)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -93,7 +93,7 @@ Function PCClipWavPlayer__new_1(ByVal p_inputStream As LongInt) As LongInt
     Return this_
 End Function
 Function PCClipWavPlayer__m_close_0(ByVal this_ As LongInt) As LongInt
-    jm_runTask_1__hO(MusicThreadPool__s_getInstance_0(), PCClipWavPlayer_1__new_1(this_))
+    jm_runTask_1__hO__xARunnable(MusicThreadPool__s_getInstance_0(), PCClipWavPlayer_1__new_1(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -119,7 +119,7 @@ Function PCClipWavPlayer__m_getContentType_0(ByVal this_ As LongInt) As LongInt
     Return 0
 End Function
 Function PCClipWavPlayer__m_start_0(ByVal this_ As LongInt) As LongInt
-    jm_runTask_1__hO(MusicThreadPool__s_getInstance_0(), PCClipWavPlayer_2__new_1(this_))
+    jm_runTask_1__hO__xARunnable(MusicThreadPool__s_getInstance_0(), PCClipWavPlayer_2__new_1(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -144,7 +144,7 @@ Function PCClipWavPlayer__m_start2_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function PCClipWavPlayer__m_create_1__pO(ByVal this_ As LongInt, ByVal p_audioInputStream As LongInt) As LongInt
+Function PCClipWavPlayer__m_create_1__pO__xAudioInputStream(ByVal this_ As LongInt, ByVal p_audioInputStream As LongInt) As LongInt
     Dim l_audioInputStream As LongInt = p_audioInputStream
     Dim l_clip As LongInt = AudioSystem__s_getClip_0()
     If (jexc <> 0) Then
@@ -154,7 +154,7 @@ Function PCClipWavPlayer__m_create_1__pO(ByVal this_ As LongInt, ByVal p_audioIn
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_open_1__hO(l_clip, l_audioInputStream)
+    jm_open_1__hO__xAudioInputStream(l_clip, l_audioInputStream)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -162,7 +162,7 @@ Function PCClipWavPlayer__m_create_1__pO(ByVal this_ As LongInt, ByVal p_audioIn
     Return 0
 End Function
 Function PCClipWavPlayer__m_stop_0(ByVal this_ As LongInt) As LongInt
-    jm_runTask_1__hO(MusicThreadPool__s_getInstance_0(), PCClipWavPlayer_3__new_1(this_))
+    jm_runTask_1__hO__xARunnable(MusicThreadPool__s_getInstance_0(), PCClipWavPlayer_3__new_1(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -227,7 +227,7 @@ Function PCClipWavPlayer__m_getDuration_0(ByVal this_ As LongInt) As LongInt
     Return jldiv(jm_getMicrosecondLength_0(PCClipWavPlayer__uget_clip(this_)), 1000)
     Return 0
 End Function
-Function PCClipWavPlayer__m_update_1__pO(ByVal this_ As LongInt, ByVal p_event As LongInt) As LongInt
+Function PCClipWavPlayer__m_update_1__pO__xLineEvent(ByVal this_ As LongInt, ByVal p_event As LongInt) As LongInt
     Dim l_event As LongInt = p_event
     If jt(jm_equals_1__hU(jm_getType_0(l_event), jgetf_STOP(LineEvent__sget_Type()))) Then
         Dim l_size As LongInt = jm_size_0(PCClipWavPlayer__uget_listenersList(this_))
@@ -236,12 +236,12 @@ Function PCClipWavPlayer__m_update_1__pO(ByVal this_ As LongInt, ByVal p_event A
         End If
         Scope
             Dim l_index As LongInt = 0
-            Dim jfirst_N85687 As Boolean = True
+            Dim jfirst_N85747 As Boolean = True
             Do
-                If (Not jfirst_N85687) Then
+                If (Not jfirst_N85747) Then
                     l_index = ji((l_index + 1))
                 End If
-                jfirst_N85687 = False
+                jfirst_N85747 = False
                 If (Not jt(jb((l_index < l_size)))) Then
                     Exit Do
                 End If

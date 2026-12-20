@@ -85,16 +85,16 @@ Function AbFileInputStream__m_read_0(ByVal this_ As LongInt) As LongInt
     Return jm_read_0(AbFileInputStream__uget_fileInputStream(this_))
     Return 0
 End Function
-Function AbFileInputStream__m_read_1__pA(ByVal this_ As LongInt, ByVal p_b As LongInt) As LongInt
+Function AbFileInputStream__m_read_1__pA__xbyteA(ByVal this_ As LongInt, ByVal p_b As LongInt) As LongInt
     Dim l_b As LongInt = p_b
-    Return jm_read_1__hA(AbFileInputStream__uget_fileInputStream(this_), l_b)
+    Return jm_read_1__hA__xbyteA(AbFileInputStream__uget_fileInputStream(this_), l_b)
     Return 0
 End Function
-Function AbFileInputStream__m_read_3__pAII(ByVal this_ As LongInt, ByVal p_buffer As LongInt, ByVal p_offset As LongInt, ByVal p_count As LongInt) As LongInt
+Function AbFileInputStream__m_read_3__pAII__xbyteA_int_int(ByVal this_ As LongInt, ByVal p_buffer As LongInt, ByVal p_offset As LongInt, ByVal p_count As LongInt) As LongInt
     Dim l_buffer As LongInt = p_buffer
     Dim l_offset As LongInt = p_offset
     Dim l_count As LongInt = p_count
-    Return jm_read_3__hAII(AbFileInputStream__uget_fileInputStream(this_), l_buffer, l_offset, l_count)
+    Return jm_read_3__hAII__xbyteA_int_int(AbFileInputStream__uget_fileInputStream(this_), l_buffer, l_offset, l_count)
     Return 0
 End Function
 Function AbFileInputStream__m_skip_1__pL(ByVal this_ As LongInt, ByVal p_n As LongInt) As LongInt

@@ -68,7 +68,7 @@ Function RandomRotationFactory__s_getInstance_0() As LongInt
     Return RandomRotationFactory__sget_instance()
     Return 0
 End Function
-Function RandomRotationFactory__m_getInstanceList_2__pOI(ByVal this_ As LongInt, ByVal p_vector As LongInt, ByVal p_howMuch As LongInt) As LongInt
+Function RandomRotationFactory__m_getInstanceList_2__pOI__xBasicArrayList_int(ByVal this_ As LongInt, ByVal p_vector As LongInt, ByVal p_howMuch As LongInt) As LongInt
     Dim l_vector As LongInt = p_vector
     Dim l_howMuch As LongInt = p_howMuch
     Dim l_graphicsPipe As LongInt = BasicGraphicsPipeline__new_1(l_vector)

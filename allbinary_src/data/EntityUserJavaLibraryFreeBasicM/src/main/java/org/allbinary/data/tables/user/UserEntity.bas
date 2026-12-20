@@ -85,10 +85,10 @@ Function UserEntity__new_0() As LongInt
     End If
     Return this_
 End Function
-Function UserEntity__m_insert_1__pO(ByVal this_ As LongInt, ByVal p_values As LongInt) As LongInt
+Function UserEntity__m_insert_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_values As LongInt) As LongInt
     Dim l_values As LongInt = p_values
     Do
-        AbSqlBean__m_insert_1__hO(this_, l_values)
+        AbSqlBean__m_insert_1__hO__xBasicArrayList(this_, l_values)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -119,7 +119,7 @@ Function UserEntity__m_getAdministrators_0(ByVal this_ As LongInt) As LongInt
     Return jm_getUsersWithRole_1__hU(this_, jgetf_ADMINISTRATOR(UserRoleFactory__s_getInstance_0()))
     Return 0
 End Function
-Function UserEntity__m_getStoreManagers_1__pO(ByVal this_ As LongInt, ByVal p_storeFrontInterface As LongInt) As LongInt
+Function UserEntity__m_getStoreManagers_1__pO__xStoreFrontInterface(ByVal this_ As LongInt, ByVal p_storeFrontInterface As LongInt) As LongInt
     Dim l_storeFrontInterface As LongInt = p_storeFrontInterface
     Dim l_keysAndValues As LongInt = jm_createHashMap_0(StdUtil__s_getInstance_0())
     If (jexc <> 0) Then
@@ -137,7 +137,7 @@ Function UserEntity__m_getStoreManagers_1__pO(ByVal this_ As LongInt, ByVal p_st
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_usersHashMapVector As LongInt = AbSqlBean__m_getRows_1__hO(this_, l_keysAndValues)
+    Dim l_usersHashMapVector As LongInt = AbSqlBean__m_getRows_1__hO__xHashMap(this_, l_keysAndValues)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -147,12 +147,12 @@ Function UserEntity__m_getStoreManagers_1__pO(ByVal this_ As LongInt, ByVal p_st
     End If
     Scope
         Dim l_i As LongInt = 0
-        Dim jfirst_N79182 As Boolean = True
+        Dim jfirst_N79284 As Boolean = True
         Do
-            If (Not jfirst_N79182) Then
+            If (Not jfirst_N79284) Then
                 l_i = ji((l_i + 1))
             End If
-            jfirst_N79182 = False
+            jfirst_N79284 = False
             If (Not jt(jb((l_i < l_size)))) Then
                 Exit Do
             End If
@@ -161,7 +161,7 @@ Function UserEntity__m_getStoreManagers_1__pO(ByVal this_ As LongInt, ByVal p_st
                 Exit Do
             End If
             If jt(jb((l_userHashMap <> 0))) Then
-                jm_add_1__hO(l_usersVector, User__new_1(l_userHashMap))
+                jm_add_1__hO__xUser(l_usersVector, User__new_1(l_userHashMap))
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -178,7 +178,7 @@ Function UserEntity__m_getCustomers_0(ByVal this_ As LongInt) As LongInt
     Return jm_getUsersWithRole_1__hU(this_, jgetf_CUSTOMER(UserRoleFactory__s_getInstance_0()))
     Return 0
 End Function
-Function UserEntity__m_getUsersWithRole_1__pO(ByVal this_ As LongInt, ByVal p_userRole As LongInt) As LongInt
+Function UserEntity__m_getUsersWithRole_1__pO__xUserRole(ByVal this_ As LongInt, ByVal p_userRole As LongInt) As LongInt
     Dim l_userRole As LongInt = p_userRole
     Dim l_keysAndValues As LongInt = jm_createHashMap_0(StdUtil__s_getInstance_0())
     If (jexc <> 0) Then
@@ -192,7 +192,7 @@ Function UserEntity__m_getUsersWithRole_1__pO(ByVal this_ As LongInt, ByVal p_us
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_usersHashMapVector As LongInt = AbSqlBean__m_getRows_1__hO(this_, l_keysAndValues)
+    Dim l_usersHashMapVector As LongInt = AbSqlBean__m_getRows_1__hO__xHashMap(this_, l_keysAndValues)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -202,12 +202,12 @@ Function UserEntity__m_getUsersWithRole_1__pO(ByVal this_ As LongInt, ByVal p_us
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N79792 As Boolean = True
+        Dim jfirst_N79894 As Boolean = True
         Do
-            If (Not jfirst_N79792) Then
+            If (Not jfirst_N79894) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N79792 = False
+            jfirst_N79894 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -216,7 +216,7 @@ Function UserEntity__m_getUsersWithRole_1__pO(ByVal this_ As LongInt, ByVal p_us
                 Exit Do
             End If
             If jt(jb((l_userHashMap <> 0))) Then
-                jm_add_1__hO(l_usersVector, User__new_1(l_userHashMap))
+                jm_add_1__hO__xUser(l_usersVector, User__new_1(l_userHashMap))
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -229,7 +229,7 @@ Function UserEntity__m_getUsersWithRole_1__pO(ByVal this_ As LongInt, ByVal p_us
     Return l_usersVector
     Return 0
 End Function
-Function UserEntity__m_getUsers_1__pO(ByVal this_ As LongInt, ByVal p_storeFrontInterface As LongInt) As LongInt
+Function UserEntity__m_getUsers_1__pO__xStoreFrontInterface(ByVal this_ As LongInt, ByVal p_storeFrontInterface As LongInt) As LongInt
     Dim l_storeFrontInterface As LongInt = p_storeFrontInterface
     Dim l_keysAndValues As LongInt = jm_createHashMap_0(StdUtil__s_getInstance_0())
     If (jexc <> 0) Then
@@ -243,7 +243,7 @@ Function UserEntity__m_getUsers_1__pO(ByVal this_ As LongInt, ByVal p_storeFront
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_usersHashMapVector As LongInt = AbSqlBean__m_getRows_1__hO(this_, l_keysAndValues)
+    Dim l_usersHashMapVector As LongInt = AbSqlBean__m_getRows_1__hO__xHashMap(this_, l_keysAndValues)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -253,12 +253,12 @@ Function UserEntity__m_getUsers_1__pO(ByVal this_ As LongInt, ByVal p_storeFront
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N80319 As Boolean = True
+        Dim jfirst_N80421 As Boolean = True
         Do
-            If (Not jfirst_N80319) Then
+            If (Not jfirst_N80421) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N80319 = False
+            jfirst_N80421 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -267,7 +267,7 @@ Function UserEntity__m_getUsers_1__pO(ByVal this_ As LongInt, ByVal p_storeFront
                 Exit Do
             End If
             If jt(jb((l_userHashMap <> 0))) Then
-                jm_add_1__hO(l_usersVector, User__new_1(l_userHashMap))
+                jm_add_1__hO__xUser(l_usersVector, User__new_1(l_userHashMap))
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -290,12 +290,12 @@ Function UserEntity__m_getUser_1__pS(ByVal this_ As LongInt, ByVal p_userName As
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_userHashMap As LongInt = AbSqlBean__m_getRow_1__hO(this_, l_row)
+    Dim l_userHashMap As LongInt = AbSqlBean__m_getRow_1__hO__xHashMap(this_, l_row)
     If (jexc <> 0) Then
         Return 0
     End If
     If jt(jb((l_userHashMap <> 0))) Then
-        Return CreateUserFactory__s_getInstance_1__hO(l_userHashMap)
+        Return CreateUserFactory__s_getInstance_1__hO__xHashMap(l_userHashMap)
     Else
         Return 0
     End If
@@ -454,10 +454,10 @@ Function UserEntity__m_login_2__pSS(ByVal this_ As LongInt, ByVal p_userName As 
     End If
     Return 0
 End Function
-Function UserEntity__m_update_2__pSO(ByVal this_ As LongInt, ByVal p_userName As LongInt, ByVal p_updatedValues As LongInt) As LongInt
+Function UserEntity__m_update_2__pSO__xString_HashMap(ByVal this_ As LongInt, ByVal p_userName As LongInt, ByVal p_updatedValues As LongInt) As LongInt
     Dim l_userName As LongInt = p_userName
     Dim l_updatedValues As LongInt = p_updatedValues
-    AbSqlBean__m_updateWhere_3__hSSO(this_, UserData__sget_USERNAME(), l_userName, l_updatedValues)
+    AbSqlBean__m_updateWhere_3__hSSO__xString_String_HashMap(this_, UserData__sget_USERNAME(), l_userName, l_updatedValues)
     If (jexc <> 0) Then
         Return 0
     End If

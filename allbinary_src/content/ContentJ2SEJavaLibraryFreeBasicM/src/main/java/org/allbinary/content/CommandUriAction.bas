@@ -72,16 +72,16 @@ Function CommandUriAction__s_getInstance_0() As LongInt
     Return CommandUriAction__sget_instance()
     Return 0
 End Function
-Function CommandUriAction__m_add_2__pOS(ByVal this_ As LongInt, ByVal p_command As LongInt, ByVal p_url As LongInt) As LongInt
+Function CommandUriAction__m_add_2__pOS__xCommand_String(ByVal this_ As LongInt, ByVal p_command As LongInt, ByVal p_url As LongInt) As LongInt
     Dim l_command As LongInt = p_command
     Dim l_url As LongInt = p_url
-    jm_put_2__hOS(CommandUriAction__uget_hashtable(this_), l_command, l_url)
+    jm_put_2__hOS__xCommand_String(CommandUriAction__uget_hashtable(this_), l_command, l_url)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function CommandUriAction__m_process_1__pO(ByVal this_ As LongInt, ByVal p_command As LongInt) As LongInt
+Function CommandUriAction__m_process_1__pO__xCommand(ByVal this_ As LongInt, ByVal p_command As LongInt) As LongInt
     Dim l_command As LongInt = p_command
     Do
         Exit Do
@@ -99,9 +99,9 @@ Function CommandUriAction__m_process_1__pO(ByVal this_ As LongInt, ByVal p_comma
     End If
     Return 0
 End Function
-Function CommandUriAction__m_getIntent_1__pO(ByVal this_ As LongInt, ByVal p_command As LongInt) As LongInt
+Function CommandUriAction__m_getIntent_1__pO__xCommand(ByVal this_ As LongInt, ByVal p_command As LongInt) As LongInt
     Dim l_command As LongInt = p_command
-    Dim l_url As LongInt = jm_get_1__hO(CommandUriAction__uget_hashtable(this_), l_command)
+    Dim l_url As LongInt = jm_get_1__hO__xCommand(CommandUriAction__uget_hashtable(this_), l_command)
     If (jexc <> 0) Then
         Return 0
     End If

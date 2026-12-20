@@ -43,11 +43,11 @@ Function AllBinaryTiledLayerFactory__new_0() As LongInt
     End If
     Return this_
 End Function
-Function AllBinaryTiledLayerFactory__m_getInstance_2__pOO(ByVal this_ As LongInt, ByVal p_raceTrackInfo As LongInt, ByVal p_raceTrackData As LongInt) As LongInt
+Function AllBinaryTiledLayerFactory__m_getInstance_2__pOO__xRaceTrackInfo_RaceTrackData(ByVal this_ As LongInt, ByVal p_raceTrackInfo As LongInt, ByVal p_raceTrackData As LongInt) As LongInt
     Dim l_raceTrackInfo As LongInt = p_raceTrackInfo
     Dim l_raceTrackData As LongInt = p_raceTrackData
     Dim l_allbinaryTiledLayer As LongInt = 0
-    Dim l_tiledLayer As LongInt = jm_getInstance_1__hO(TiledLayerFactory__new_0(), l_raceTrackData)
+    Dim l_tiledLayer As LongInt = jm_getInstance_1__hO__xRaceTrackData(TiledLayerFactory__new_0(), l_raceTrackData)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -62,13 +62,13 @@ Function AllBinaryTiledLayerFactory__m_getInstance_2__pOO(ByVal this_ As LongInt
     Return l_allbinaryTiledLayer
     Return 0
 End Function
-Function AllBinaryTiledLayerFactory__m_getMiniInstance_1__pO(ByVal this_ As LongInt, ByVal p_raceTrackData As LongInt) As LongInt
+Function AllBinaryTiledLayerFactory__m_getMiniInstance_1__pO__xRaceTrackData(ByVal this_ As LongInt, ByVal p_raceTrackData As LongInt) As LongInt
     Dim l_raceTrackData As LongInt = p_raceTrackData
     Dim l_smallIntegerSingletonFactory As LongInt = SmallIntegerSingletonFactory__s_getInstance_0()
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_tiledLayer As LongInt = jm_getMiniInstance_1__hO(TiledLayerFactory__new_0(), l_raceTrackData)
+    Dim l_tiledLayer As LongInt = jm_getMiniInstance_1__hO__xRaceTrackData(TiledLayerFactory__new_0(), l_raceTrackData)
     If (jexc <> 0) Then
         Return 0
     End If

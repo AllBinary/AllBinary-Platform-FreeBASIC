@@ -60,7 +60,7 @@ Function PacePatrolAI__new_3(ByVal p_hashtable As LongInt, ByVal p_ownerLayerInt
     End If
     Return this_
 End Function
-Function PacePatrolAI__m_processAI_1__pO(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt) As LongInt
+Function PacePatrolAI__m_processAI_1__pO__xAllBinaryLayerManager(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt) As LongInt
     Dim l_allBinaryLayerManager As LongInt = p_allBinaryLayerManager
     jm_update_0(this_)
     If (jexc <> 0) Then
@@ -129,12 +129,12 @@ Function PacePatrolAI__m_setFiringDirectionForTargetIfInRange_0(ByVal this_ As L
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N79276 As Boolean = True
+        Dim jfirst_N79412 As Boolean = True
         Do
-            If (Not jfirst_N79276) Then
+            If (Not jfirst_N79412) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N79276 = False
+            jfirst_N79412 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -194,7 +194,7 @@ End Function
 Function PacePatrolAI__m_disable_0(ByVal this_ As LongInt) As LongInt
     Return 0
 End Function
-Function PacePatrolAI__m_onEvent_1__pO(ByVal this_ As LongInt, ByVal p_eventObject As LongInt) As LongInt
+Function PacePatrolAI__m_onEvent_1__pO__xAllBinaryEventObject(ByVal this_ As LongInt, ByVal p_eventObject As LongInt) As LongInt
     Dim l_eventObject As LongInt = p_eventObject
     ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this_)
     If (jexc <> 0) Then
@@ -202,13 +202,13 @@ Function PacePatrolAI__m_onEvent_1__pO(ByVal this_ As LongInt, ByVal p_eventObje
     End If
     Return 0
 End Function
-Function PacePatrolAI__m_onMovement_1__pO(ByVal this_ As LongInt, ByVal p_trackingEvent As LongInt) As LongInt
+Function PacePatrolAI__m_onMovement_1__pO__xTrackingEvent(ByVal this_ As LongInt, ByVal p_trackingEvent As LongInt) As LongInt
     Dim l_trackingEvent As LongInt = p_trackingEvent
     jm_clear_0(PacePatrolAI__uget_trackingList(this_))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_add_1__hO(PacePatrolAI__uget_trackingList(this_), l_trackingEvent)
+    jm_add_1__hO__xTrackingEvent(PacePatrolAI__uget_trackingList(this_), l_trackingEvent)
     If (jexc <> 0) Then
         Return 0
     End If

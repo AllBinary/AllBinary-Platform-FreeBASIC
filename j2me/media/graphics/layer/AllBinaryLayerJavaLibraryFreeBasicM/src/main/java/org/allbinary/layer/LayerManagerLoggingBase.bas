@@ -43,20 +43,20 @@ Function LayerManagerLoggingBase__new_0() As LongInt
     End If
     Return this_
 End Function
-Function LayerManagerLoggingBase__m_append_1__pO(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt) As LongInt
+Function LayerManagerLoggingBase__m_append_1__pO__xAllBinaryLayer(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt) As LongInt
     Dim l_layerInterface As LongInt = p_layerInterface
     Return 0
 End Function
-Function LayerManagerLoggingBase__m_appendAt_2__pOI(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt, ByVal p_index As LongInt) As LongInt
+Function LayerManagerLoggingBase__m_appendAt_2__pOI__xAllBinaryLayer_int(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt, ByVal p_index As LongInt) As LongInt
     Dim l_layerInterface As LongInt = p_layerInterface
     Dim l_index As LongInt = p_index
     Return 0
 End Function
-Function LayerManagerLoggingBase__m_remove_1__pO(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt) As LongInt
+Function LayerManagerLoggingBase__m_remove_1__pO__xAllBinaryLayer(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt) As LongInt
     Dim l_layerInterface As LongInt = p_layerInterface
     Return 0
 End Function
-Function LayerManagerLoggingBase__m_removeResult_3__pOOZ(ByVal this_ As LongInt, ByVal p_layerManager As LongInt, ByVal p_layerInterface As LongInt, ByVal p_result As LongInt) As LongInt
+Function LayerManagerLoggingBase__m_removeResult_3__pOOZ__xLayerManager_AllBinaryLayer_boolean(ByVal this_ As LongInt, ByVal p_layerManager As LongInt, ByVal p_layerInterface As LongInt, ByVal p_result As LongInt) As LongInt
     Dim l_layerManager As LongInt = p_layerManager
     Dim l_layerInterface As LongInt = p_layerInterface
     Dim l_result As LongInt = p_result

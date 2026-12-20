@@ -112,7 +112,7 @@ Function AbFileItem__m_getString_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function AbFileItem__m_write_1__pO(ByVal this_ As LongInt, ByVal p_file As LongInt) As LongInt
+Function AbFileItem__m_write_1__pO__xFile(ByVal this_ As LongInt, ByVal p_file As LongInt) As LongInt
     Dim l_file As LongInt = p_file
     jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(AbFileItem__uget_commonStrings(this_))))
     If (jexc <> 0) Then
@@ -120,7 +120,7 @@ Function AbFileItem__m_write_1__pO(ByVal this_ As LongInt, ByVal p_file As LongI
     End If
     Return 0
 End Function
-Function AbFileItem__m_write_1__pO(ByVal this_ As LongInt, ByVal p_file As LongInt) As LongInt
+Function AbFileItem__m_write_1__pO__xAbFile(ByVal this_ As LongInt, ByVal p_file As LongInt) As LongInt
     Dim l_file As LongInt = p_file
     jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(AbFileItem__uget_commonStrings(this_))))
     If (jexc <> 0) Then
@@ -170,7 +170,7 @@ Function AbFileItem__m_getHeaders_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function AbFileItem__m_setHeaders_1__pO(ByVal this_ As LongInt, ByVal p_fih As LongInt) As LongInt
+Function AbFileItem__m_setHeaders_1__pO__xFileItemHeaders(ByVal this_ As LongInt, ByVal p_fih As LongInt) As LongInt
     Dim l_fih As LongInt = p_fih
     jthrow(RuntimeException__new_1(jgetf_NOT_IMPLEMENTED(AbFileItem__uget_commonStrings(this_))))
     If (jexc <> 0) Then

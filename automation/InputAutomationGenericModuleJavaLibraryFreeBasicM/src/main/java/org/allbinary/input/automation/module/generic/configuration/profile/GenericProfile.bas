@@ -39,7 +39,7 @@ Function GenericProfile__init_1(ByVal this_ As LongInt, ByVal p_node As LongInt)
         Return 0
     End If
     GenericProfile__initFields(this_)
-    jm_setName_1__hS(this_, DomNodeHelper__s_getTextNodeValue_1__hO(l_node))
+    jm_setName_1__hS(this_, DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_node))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -57,12 +57,12 @@ Function GenericProfile__init_1(ByVal this_ As LongInt, ByVal p_node As LongInt)
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N71119 As Boolean = True
+        Dim jfirst_N72417 As Boolean = True
         Do
-            If (Not jfirst_N71119) Then
+            If (Not jfirst_N72417) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N71119 = False
+            jfirst_N72417 = False
             If (Not jt(jb((l_index < jm_getLength_0(l_nodeList))))) Then
                 Exit Do
             End If
@@ -71,7 +71,7 @@ Function GenericProfile__init_1(ByVal this_ As LongInt, ByVal p_node As LongInt)
                 Exit Do
             End If
             If jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_profileNode), GenericProfileDataWorkerData__sget_NAME()) = 0))) Then
-                Dim l_genericProfileDataWorkerType As LongInt = GenericProfileDataWorkerType__s_getInstance_1__hO(l_profileNode)
+                Dim l_genericProfileDataWorkerType As LongInt = GenericProfileDataWorkerType__s_getInstance_1__hO__xNode(l_profileNode)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -79,7 +79,7 @@ Function GenericProfile__init_1(ByVal this_ As LongInt, ByVal p_node As LongInt)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                jm_add_1__hO(GenericProfile__uget_vector(this_), l_genericProfileDataWorkerType)
+                jm_add_1__hO__xGenericProfileDataWorkerType(GenericProfile__uget_vector(this_), l_genericProfileDataWorkerType)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -130,27 +130,27 @@ Function GenericProfile__m_getGenericProfileDataWorkerTypeVector_0(ByVal this_ A
     Return GenericProfile__uget_vector(this_)
     Return 0
 End Function
-Function GenericProfile__m_add_1__pO(ByVal this_ As LongInt, ByVal p_genericProfileDataWorkerType As LongInt) As LongInt
+Function GenericProfile__m_add_1__pO__xGenericProfileDataWorkerType(ByVal this_ As LongInt, ByVal p_genericProfileDataWorkerType As LongInt) As LongInt
     Dim l_genericProfileDataWorkerType As LongInt = p_genericProfileDataWorkerType
-    If jt(jnot(jm_contains_1__hO(GenericProfile__uget_vector(this_), l_genericProfileDataWorkerType))) Then
-        jm_add_1__hO(GenericProfile__uget_vector(this_), l_genericProfileDataWorkerType)
+    If jt(jnot(jm_contains_1__hO__xGenericProfileDataWorkerType(GenericProfile__uget_vector(this_), l_genericProfileDataWorkerType))) Then
+        jm_add_1__hO__xGenericProfileDataWorkerType(GenericProfile__uget_vector(this_), l_genericProfileDataWorkerType)
         If (jexc <> 0) Then
             Return 0
         End If
     End If
     Return 0
 End Function
-Function GenericProfile__m_remove_1__pO(ByVal this_ As LongInt, ByVal p_genericProfileDataWorkerType As LongInt) As LongInt
+Function GenericProfile__m_remove_1__pO__xGenericProfileDataWorkerType(ByVal this_ As LongInt, ByVal p_genericProfileDataWorkerType As LongInt) As LongInt
     Dim l_genericProfileDataWorkerType As LongInt = p_genericProfileDataWorkerType
-    jm_remove_1__hO(GenericProfile__uget_vector(this_), l_genericProfileDataWorkerType)
+    jm_remove_1__hO__xGenericProfileDataWorkerType(GenericProfile__uget_vector(this_), l_genericProfileDataWorkerType)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function GenericProfile__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function GenericProfile__m_toXmlNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
-    Dim l_node As LongInt = ModDomHelper__s_createTextNode_3__hOSS(l_document, GenericProfileData__sget_NAME(), GenericProfile__uget_name(this_))
+    Dim l_node As LongInt = ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String(l_document, GenericProfileData__sget_NAME(), GenericProfile__uget_name(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -160,12 +160,12 @@ Function GenericProfile__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_docum
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N71978 As Boolean = True
+        Dim jfirst_N73276 As Boolean = True
         Do
-            If (Not jfirst_N71978) Then
+            If (Not jfirst_N73276) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N71978 = False
+            jfirst_N73276 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -173,7 +173,7 @@ Function GenericProfile__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_docum
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_genericProfileDataWorkerType, l_document))
+            jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_genericProfileDataWorkerType, l_document))
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -198,7 +198,7 @@ Function GenericProfile__m_getGenericProfileActions_0(ByVal this_ As LongInt) As
     Return GenericProfile__uget_genericProfileActions(this_)
     Return 0
 End Function
-Function GenericProfile__m_setGenericProfileActions_1__pO(ByVal this_ As LongInt, ByVal p_genericProfileActions As LongInt) As LongInt
+Function GenericProfile__m_setGenericProfileActions_1__pO__xGenericProfileActions(ByVal this_ As LongInt, ByVal p_genericProfileActions As LongInt) As LongInt
     Dim l_genericProfileActions As LongInt = p_genericProfileActions
     GenericProfile__uset_genericProfileActions(this_, l_genericProfileActions)
     Return 0

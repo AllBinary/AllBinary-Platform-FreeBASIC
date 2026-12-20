@@ -96,7 +96,7 @@ Function SpriteSplitterUtil__s_getInstance_0() As LongInt
     Return SpriteSplitterUtil__sget_instance()
     Return 0
 End Function
-Function SpriteSplitterUtil__m_process_9__pOIIIIIISO(ByVal this_ As LongInt, ByVal p_imageProcessorInput As LongInt, ByVal p_totalFrames As LongInt, ByVal p_totalAnimations As LongInt, ByVal p_widthReduction As LongInt, ByVal p_heightReduction As LongInt, ByVal p_increaseWidth As LongInt, ByVal p_increaseHeight As LongInt, ByVal p_spriteType As LongInt, ByVal p_visitor As LongInt) As LongInt
+Function SpriteSplitterUtil__m_process_9__pOIIIIIISO__xImageProcessorInput_int_int_int_int_int_int_String_ImageProcessedVisitor(ByVal this_ As LongInt, ByVal p_imageProcessorInput As LongInt, ByVal p_totalFrames As LongInt, ByVal p_totalAnimations As LongInt, ByVal p_widthReduction As LongInt, ByVal p_heightReduction As LongInt, ByVal p_increaseWidth As LongInt, ByVal p_increaseHeight As LongInt, ByVal p_spriteType As LongInt, ByVal p_visitor As LongInt) As LongInt
     Dim l_imageProcessorInput As LongInt = p_imageProcessorInput
     Dim l_totalFrames As LongInt = p_totalFrames
     Dim l_totalAnimations As LongInt = p_totalAnimations
@@ -233,7 +233,7 @@ Function SpriteSplitterUtil__m_process_9__pOIIIIIISO(ByVal this_ As LongInt, ByV
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                jm_setImageUnifierCell_1__hO(l_imageUnifierProperties, l_imageUnifierCell)
+                jm_setImageUnifierCell_1__hO__xImageUnifierCell(l_imageUnifierProperties, l_imageUnifierCell)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -277,11 +277,11 @@ Function SpriteSplitterUtil__m_process_9__pOIIIIIISO(ByVal this_ As LongInt, ByV
                         If (jexc <> 0) Then
                             Exit Do
                         End If
-                        Dim l_generatedBufferedImage As LongInt = jm_getImage_2__hAO(ImageUnifierUtil__s_getInstance_0(), l_tempBufferedImageArray, l_imageUnifierProperties)
+                        Dim l_generatedBufferedImage As LongInt = jm_getImage_2__hAO__xBufferedImageA_ImageUnifierProperties(ImageUnifierUtil__s_getInstance_0(), l_tempBufferedImageArray, l_imageUnifierProperties)
                         If (jexc <> 0) Then
                             Exit Do
                         End If
-                        jm_visit_3__hOSI(l_visitor, l_generatedBufferedImage, l_nameEnding, l_index)
+                        jm_visit_3__hOSI__xBufferedImage_String_int(l_visitor, l_generatedBufferedImage, l_nameEnding, l_index)
                         If (jexc <> 0) Then
                             Exit Do
                         End If
@@ -382,7 +382,7 @@ Function SpriteSplitterUtil__m_process_9__pOIIIIIISO(ByVal this_ As LongInt, ByV
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                jm_setImageUnifierCell_1__hO(l_imageUnifierProperties, l_imageUnifierCell)
+                jm_setImageUnifierCell_1__hO__xImageUnifierCell(l_imageUnifierProperties, l_imageUnifierCell)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -430,11 +430,11 @@ Function SpriteSplitterUtil__m_process_9__pOIIIIIISO(ByVal this_ As LongInt, ByV
                         If (jexc <> 0) Then
                             Exit Do
                         End If
-                        Dim l_generatedBufferedImage As LongInt = jm_getImage_2__hAO(ImageUnifierUtil__s_getInstance_0(), l_tempBufferedImageArray, l_imageUnifierProperties)
+                        Dim l_generatedBufferedImage As LongInt = jm_getImage_2__hAO__xBufferedImageA_ImageUnifierProperties(ImageUnifierUtil__s_getInstance_0(), l_tempBufferedImageArray, l_imageUnifierProperties)
                         If (jexc <> 0) Then
                             Exit Do
                         End If
-                        jm_visit_3__hOSI(l_visitor, l_generatedBufferedImage, l_nameEnding, l_index)
+                        jm_visit_3__hOSI__xBufferedImage_String_int(l_visitor, l_generatedBufferedImage, l_nameEnding, l_index)
                         If (jexc <> 0) Then
                             Exit Do
                         End If

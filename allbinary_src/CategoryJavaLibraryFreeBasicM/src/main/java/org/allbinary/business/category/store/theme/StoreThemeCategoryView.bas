@@ -45,9 +45,9 @@ Function StoreThemeCategoryView__new_1(ByVal p_categoryInterface As LongInt) As 
     End If
     Return this_
 End Function
-Function StoreThemeCategoryView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function StoreThemeCategoryView__m_toXmlNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
-    Dim l_node As LongInt = CategoryView__m_toXmlNode_1__hO(this_, l_document)
+    Dim l_node As LongInt = CategoryView__m_toXmlNode_1__hO__xDocument(this_, l_document)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -59,19 +59,19 @@ Function StoreThemeCategoryView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal
     If (jexc <> 0) Then
         Return 0
     End If
-    Arrays__s_sort_2__hAO(l_themeValidationArray, ThemeComparator__new_0())
+    Arrays__s_sort_2__hAO__xThemeValidationA_ThemeComparator(l_themeValidationArray, ThemeComparator__new_0())
     If (jexc <> 0) Then
         Return 0
     End If
     Dim l_size As LongInt = jr_alen(l_themeValidationArray)
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N68743 As Boolean = True
+        Dim jfirst_N69871 As Boolean = True
         Do
-            If (Not jfirst_N68743) Then
+            If (Not jfirst_N69871) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N68743 = False
+            jfirst_N69871 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -79,7 +79,7 @@ Function StoreThemeCategoryView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_themeValidation, l_document))
+            jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_themeValidation, l_document))
             If (jexc <> 0) Then
                 Exit Do
             End If

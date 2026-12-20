@@ -71,11 +71,11 @@ Function DeleteCloud__m_delete_3__pSII(ByVal this_ As LongInt, ByVal p_prePath A
             If (jexc <> 0) Then
                 Exit Do
             End If
-            Dim l_file As LongInt = AbFile__s_createAbFileFromAbPath_1__hO(l_path)
+            Dim l_file As LongInt = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_path)
             If (jexc <> 0) Then
                 Exit Do
             End If
-            Dim l_fileBasicArrayList As LongInt = jm_search_2__hOZ(Directory__s_getInstance_0(), l_file, 1)
+            Dim l_fileBasicArrayList As LongInt = jm_search_2__hOZ__xAbFile_boolean(Directory__s_getInstance_0(), l_file, 1)
             If (jexc <> 0) Then
                 Exit Do
             End If

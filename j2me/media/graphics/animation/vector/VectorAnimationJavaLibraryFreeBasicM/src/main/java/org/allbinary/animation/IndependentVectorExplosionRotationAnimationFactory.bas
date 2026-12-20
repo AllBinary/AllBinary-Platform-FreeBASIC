@@ -70,7 +70,7 @@ Function IndependentVectorExplosionRotationAnimationFactory__m_init_0(ByVal this
     End If
     Return 0
 End Function
-Function IndependentVectorExplosionRotationAnimationFactory__m_getInstanceAnimation_1__pO(ByVal this_ As LongInt, ByVal p_animationInterface As LongInt) As LongInt
+Function IndependentVectorExplosionRotationAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation(ByVal this_ As LongInt, ByVal p_animationInterface As LongInt) As LongInt
     Dim l_animationInterface As LongInt = p_animationInterface
     Dim l_frame As LongInt = 0
     If jt(jb((l_animationInterface <> 0))) Then

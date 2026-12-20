@@ -74,7 +74,7 @@ Function GameNotificationEventHandler__m_removeAllListeners_0(ByVal this_ As Lon
         Return 0
     End If
     If jt(jb((l_eventListenerInterface <> NullEventListener__sget_NULL_EVENT_LISTENER()))) Then
-        jm_addListenerInterface_1__hO(this_, l_eventListenerInterface)
+        jm_addListenerInterface_1__hO__xEventListenerInterface(this_, l_eventListenerInterface)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -86,14 +86,14 @@ Function GameNotificationEventHandler__s_getInstance_0() As LongInt
     Return GameNotificationEventHandler__sget_instance()
     Return 0
 End Function
-Function GameNotificationEventHandler__m_process_2__pOO(ByVal this_ As LongInt, ByVal p_eventObject As LongInt, ByVal p_eventListenerInterface As LongInt) As LongInt
+Function GameNotificationEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface(ByVal this_ As LongInt, ByVal p_eventObject As LongInt, ByVal p_eventListenerInterface As LongInt) As LongInt
     Dim l_eventObject As LongInt = p_eventObject
     Dim l_eventListenerInterface As LongInt = p_eventListenerInterface
     If jt(jnot(GameNotificationEventHandler__uget_enabled(this_))) Then
         Return 0
     End If
     Dim l_gameNotificationListenerInterface As LongInt = l_eventListenerInterface
-    jm_onGameNotificationEvent_1__hO(l_gameNotificationListenerInterface, l_eventObject)
+    jm_onGameNotificationEvent_1__hO__xGameNotificationEvent(l_gameNotificationListenerInterface, l_eventObject)
     If (jexc <> 0) Then
         Return 0
     End If

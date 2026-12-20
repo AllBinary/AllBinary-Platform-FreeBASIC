@@ -94,7 +94,7 @@ Function StoreThemeCategory__init_b_4(ByVal this_ As LongInt, ByVal p_transformI
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addThemes_1__hO(this_, l_node)
+    jm_addThemes_1__hO__xNode(this_, l_node)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -125,7 +125,7 @@ Function StoreThemeCategory__init_5(ByVal this_ As LongInt, ByVal p_transformInf
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addThemes_1__hO(this_, l_node)
+    jm_addThemes_1__hO__xNode(this_, l_node)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -144,7 +144,7 @@ Function StoreThemeCategory__m_getTransformInfoInterface_0(ByVal this_ As LongIn
     Return StoreThemeCategory__uget_transformInfoInterface(this_)
     Return 0
 End Function
-Function StoreThemeCategory__m_addThemes_1__pO(ByVal this_ As LongInt, ByVal p_node As LongInt) As LongInt
+Function StoreThemeCategory__m_addThemes_1__pO__xNode(ByVal this_ As LongInt, ByVal p_node As LongInt) As LongInt
     Dim l_node As LongInt = p_node
     Dim l_themesNode As LongInt = DomSearchHelper__s_getNode_2__hSU(jgetf_NAME(ThemesData__s_getInstance_0()), jm_getChildNodes_0(l_node))
     If (jexc <> 0) Then
@@ -156,12 +156,12 @@ Function StoreThemeCategory__m_addThemes_1__pO(ByVal this_ As LongInt, ByVal p_n
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N71278 As Boolean = True
+        Dim jfirst_N72576 As Boolean = True
         Do
-            If (Not jfirst_N71278) Then
+            If (Not jfirst_N72576) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N71278 = False
+            jfirst_N72576 = False
             If (Not jt(jb((l_index < jm_getLength_0(l_nodeList))))) Then
                 Exit Do
             End If
@@ -170,7 +170,7 @@ Function StoreThemeCategory__m_addThemes_1__pO(ByVal this_ As LongInt, ByVal p_n
                 Exit Do
             End If
             If jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_themeNode), jgetf_NAME(ThemeData__s_getInstance_0())) = 0))) Then
-                jm_add_1__hO(StoreThemeCategory__uget_themeVector(this_), ThemeValidation__new_2(this_, l_themeNode))
+                jm_add_1__hO__xThemeValidation(StoreThemeCategory__uget_themeVector(this_), ThemeValidation__new_2(this_, l_themeNode))
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -182,9 +182,9 @@ Function StoreThemeCategory__m_addThemes_1__pO(ByVal this_ As LongInt, ByVal p_n
     End If
     Return 0
 End Function
-Function StoreThemeCategory__m_addTheme_1__pO(ByVal this_ As LongInt, ByVal p_themeValidation As LongInt) As LongInt
+Function StoreThemeCategory__m_addTheme_1__pO__xThemeValidation(ByVal this_ As LongInt, ByVal p_themeValidation As LongInt) As LongInt
     Dim l_themeValidation As LongInt = p_themeValidation
-    jm_add_1__hO(StoreThemeCategory__uget_themeVector(this_), l_themeValidation)
+    jm_add_1__hO__xThemeValidation(StoreThemeCategory__uget_themeVector(this_), l_themeValidation)
     If (jexc <> 0) Then
         Return 0
     End If

@@ -43,12 +43,12 @@ Function NoCrypt__new_0() As LongInt
     End If
     Return this_
 End Function
-Function NoCrypt__m_encrypt_1__pA(ByVal this_ As LongInt, ByVal p_array As LongInt) As LongInt
+Function NoCrypt__m_encrypt_1__pA__xbyteA(ByVal this_ As LongInt, ByVal p_array As LongInt) As LongInt
     Dim l_array As LongInt = p_array
     Return l_array
     Return 0
 End Function
-Function NoCrypt__m_decrypt_1__pA(ByVal this_ As LongInt, ByVal p_array As LongInt) As LongInt
+Function NoCrypt__m_decrypt_1__pA__xbyteA(ByVal this_ As LongInt, ByVal p_array As LongInt) As LongInt
     Dim l_array As LongInt = p_array
     Return l_array
     Return 0

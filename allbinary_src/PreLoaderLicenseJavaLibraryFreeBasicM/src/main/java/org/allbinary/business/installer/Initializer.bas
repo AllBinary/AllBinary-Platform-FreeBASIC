@@ -119,7 +119,7 @@ Function Initializer__init_1(ByVal this_ As LongInt, ByVal p_map As LongInt) As 
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_put_2__hOO(l_hashMap, jr_newString1(l_key), jr_newString1(jr_aget(l_values, 0)))
+            jm_put_2__hOO__xString_String(l_hashMap, jr_newString1(l_key), jr_newString1(jr_aget(l_values, 0)))
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -152,7 +152,7 @@ Function Initializer__init_1(ByVal this_ As LongInt, ByVal p_map As LongInt) As 
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_getFormData_1__hO(this_, l_hashMap)
+    jm_getFormData_1__hO__xHashMap(this_, l_hashMap)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -174,7 +174,7 @@ Function Initializer__init_b_1(ByVal this_ As LongInt, ByVal p_initHashMap As Lo
         Return 0
     End If
     Initializer__initFields(this_)
-    jm_getFormData_1__hO(this_, l_initHashMap)
+    jm_getFormData_1__hO__xHashMap(this_, l_initHashMap)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -189,7 +189,7 @@ Function Initializer__new_b_1(ByVal p_initHashMap As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function Initializer__m_getFormData_1__pO(ByVal this_ As LongInt, ByVal p_hashMap As LongInt) As LongInt
+Function Initializer__m_getFormData_1__pO__xHashMap(ByVal this_ As LongInt, ByVal p_hashMap As LongInt) As LongInt
     Dim l_hashMap As LongInt = p_hashMap
     Do
         Dim l_initializerData As LongInt = InitializerData__s_getInstance_0()

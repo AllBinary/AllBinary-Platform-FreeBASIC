@@ -45,7 +45,7 @@ Function GenericProfileAction__init_2(ByVal this_ As LongInt, ByVal p_genericPro
         Return 0
     End If
     If jt(jb((l_actionNameNode <> 0))) Then
-        GenericProfileAction__uset_name(this_, DomNodeHelper__s_getTextNodeValue_1__hO(l_actionNameNode))
+        GenericProfileAction__uset_name(this_, DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_actionNameNode))
         If (jexc <> 0) Then
             Return 0
         End If
@@ -55,7 +55,7 @@ Function GenericProfileAction__init_2(ByVal this_ As LongInt, ByVal p_genericPro
             Return 0
         End If
     End If
-    jm_setGenericProfileActionScript_1__hO(this_, GenericProfileActionScript__new_2(GenericProfileAction__uget_genericProfileActionJPanel(this_), l_node))
+    jm_setGenericProfileActionScript_1__hO__xGenericProfileActionScript(this_, GenericProfileActionScript__new_2(GenericProfileAction__uget_genericProfileActionJPanel(this_), l_node))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -78,7 +78,7 @@ Function GenericProfileAction__init_1(ByVal this_ As LongInt, ByVal p_name As Lo
     End If
     GenericProfileAction__initFields(this_)
     GenericProfileAction__uset_name(this_, l_name)
-    jm_setGenericProfileActionScript_1__hO(this_, GenericProfileActionScript__new_1(GenericProfileAction__uget_genericProfileActionJPanel(this_)))
+    jm_setGenericProfileActionScript_1__hO__xGenericProfileActionScript(this_, GenericProfileActionScript__new_1(GenericProfileAction__uget_genericProfileActionJPanel(this_)))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -118,13 +118,13 @@ Function GenericProfileAction__m_toHashMap_0(ByVal this_ As LongInt) As LongInt
     Return l_hashMap
     Return 0
 End Function
-Function GenericProfileAction__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function GenericProfileAction__m_toXmlNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Dim l_node As LongInt = ModDomHelper__s_createNodeWithValueNodes_3__hOSO(l_document, GenericProfileActionData__sget_NAME(), jm_toHashMap_0(this_))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(GenericProfileAction__u_getGenericProfileActionScript_0(this_), l_document))
+    jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(GenericProfileAction__u_getGenericProfileActionScript_0(this_), l_document))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -135,7 +135,7 @@ Function GenericProfileAction__m_getGenericProfileActionScript_0(ByVal this_ As 
     Return GenericProfileAction__uget_genericProfileActionScript(this_)
     Return 0
 End Function
-Function GenericProfileAction__m_setGenericProfileActionScript_1__pO(ByVal this_ As LongInt, ByVal p_genericProfileActionScript As LongInt) As LongInt
+Function GenericProfileAction__m_setGenericProfileActionScript_1__pO__xGenericProfileActionScript(ByVal this_ As LongInt, ByVal p_genericProfileActionScript As LongInt) As LongInt
     Dim l_genericProfileActionScript As LongInt = p_genericProfileActionScript
     GenericProfileAction__uset_genericProfileActionScript(this_, l_genericProfileActionScript)
     Return 0

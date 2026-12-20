@@ -62,7 +62,7 @@ Function TransformInfoRequestHelper__m_update_0(ByVal this_ As LongInt) As LongI
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_update_1__hO(TransformInfoEntityBuilder__s_getInstance_0(), l_hashMapData)
+        jm_update_1__hO__xHashMap(TransformInfoEntityBuilder__s_getInstance_0(), l_hashMapData)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -99,7 +99,7 @@ Function TransformInfoRequestHelper__m_insert_0(ByVal this_ As LongInt) As LongI
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_insert_1__hO(TransformInfoEntityBuilder__s_getInstance_0(), l_values)
+        jm_insert_1__hO__xBasicArrayList(TransformInfoEntityBuilder__s_getInstance_0(), l_values)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -132,7 +132,7 @@ End Function
 Function TransformInfoRequestHelper__m_delete_0(ByVal this_ As LongInt) As LongInt
     Do
         Dim l_success As LongInt = jr_str(!"Delete Successfully")
-        jm_delete_1__hO(TransformInfoEntityBuilder__s_getInstance_0(), jm_getKey_0(TransformInfoRequestHelper__uget_transformInfoInterface(this_)))
+        jm_delete_1__hO__xString(TransformInfoEntityBuilder__s_getInstance_0(), jm_getKey_0(TransformInfoRequestHelper__uget_transformInfoInterface(this_)))
         If (jexc <> 0) Then
             Exit Do
         End If

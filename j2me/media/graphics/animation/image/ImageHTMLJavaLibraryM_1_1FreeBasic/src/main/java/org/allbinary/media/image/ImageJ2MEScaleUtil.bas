@@ -65,7 +65,7 @@ Function ImageJ2MEScaleUtil__new_0() As LongInt
     End If
     Return this_
 End Function
-Function ImageJ2MEScaleUtil__m_scaleArray_3__pAII(ByVal this_ As LongInt, ByVal p_images As LongInt, ByVal p_width As LongInt, ByVal p_height As LongInt) As LongInt
+Function ImageJ2MEScaleUtil__m_scaleArray_3__pAII__xImageA_int_int(ByVal this_ As LongInt, ByVal p_images As LongInt, ByVal p_width As LongInt, ByVal p_height As LongInt) As LongInt
     Dim l_images As LongInt = p_images
     Dim l_width As LongInt = p_width
     Dim l_height As LongInt = p_height
@@ -75,9 +75,9 @@ Function ImageJ2MEScaleUtil__m_scaleArray_3__pAII(ByVal this_ As LongInt, ByVal 
     End If
     Scope
         Dim l_index As LongInt = jr_alen(l_images)
-        Dim jfirst_N71999 As Boolean = True
+        Dim jfirst_N72026 As Boolean = True
         Do
-            jfirst_N71999 = False
+            jfirst_N72026 = False
             If (Not jt(jb((jr_predec(l_index) >= 0)))) Then
                 Exit Do
             End If
@@ -93,7 +93,7 @@ Function ImageJ2MEScaleUtil__m_scaleArray_3__pAII(ByVal this_ As LongInt, ByVal 
     Return l_scaledImages
     Return 0
 End Function
-Function ImageJ2MEScaleUtil__m_scale_3__pOII(ByVal this_ As LongInt, ByVal p_image As LongInt, ByVal p_width As LongInt, ByVal p_height As LongInt) As LongInt
+Function ImageJ2MEScaleUtil__m_scale_3__pOII__xImage_int_int(ByVal this_ As LongInt, ByVal p_image As LongInt, ByVal p_width As LongInt, ByVal p_height As LongInt) As LongInt
     Dim l_image As LongInt = p_image
     Dim l_width As LongInt = p_width
     Dim l_height As LongInt = p_height
@@ -120,11 +120,11 @@ Function ImageJ2MEScaleUtil__m_scale_3__pOII(ByVal this_ As LongInt, ByVal p_ima
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_canvasSurface As LongInt = jm_getCanvasSurface_1__hO(l_htmlImage, l_canvasImage)
+    Dim l_canvasSurface As LongInt = jm_getCanvasSurface_1__hO__xCanvasImage(l_htmlImage, l_canvasImage)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_drawImage_9__hOIIIIIIII(l_canvasSurface, l_originalPlayNImage, 0, 0, jm_getWidth_0(l_scaledImage), jm_getHeight_0(l_scaledImage), 0, 0, jm_getWidth_0(l_image), jm_getHeight_0(l_image))
+    jm_drawImage_9__hOIIIIIIII__xImage_int_int_int_int_int_int_int_int(l_canvasSurface, l_originalPlayNImage, 0, 0, jm_getWidth_0(l_scaledImage), jm_getHeight_0(l_scaledImage), 0, 0, jm_getWidth_0(l_image), jm_getHeight_0(l_image))
     If (jexc <> 0) Then
         Return 0
     End If

@@ -115,7 +115,7 @@ Function AbSqlRow__m_getValue_1__pS(ByVal this_ As LongInt, ByVal p_value As Lon
     End If
     Return 0
 End Function
-Function AbSqlRow__m_updateWhere_3__pSSO(ByVal this_ As LongInt, ByVal p_key As LongInt, ByVal p_value As LongInt, ByVal p_updatedKeyValuePairs As LongInt) As LongInt
+Function AbSqlRow__m_updateWhere_3__pSSO__xString_String_HashMap(ByVal this_ As LongInt, ByVal p_key As LongInt, ByVal p_value As LongInt, ByVal p_updatedKeyValuePairs As LongInt) As LongInt
     Dim l_key As LongInt = p_key
     Dim l_value As LongInt = p_value
     Dim l_updatedKeyValuePairs As LongInt = p_updatedKeyValuePairs
@@ -250,7 +250,7 @@ Function AbSqlRow__m_updateWhere_3__pSSO(ByVal this_ As LongInt, ByVal p_key As 
     End If
     Return 0
 End Function
-Function AbSqlRow__m_updateWhere_2__pOO(ByVal this_ As LongInt, ByVal p_whereKeyValuePairs As LongInt, ByVal p_updatedKeyValuePairs As LongInt) As LongInt
+Function AbSqlRow__m_updateWhere_2__pOO__xHashMap_HashMap(ByVal this_ As LongInt, ByVal p_whereKeyValuePairs As LongInt, ByVal p_updatedKeyValuePairs As LongInt) As LongInt
     Dim l_whereKeyValuePairs As LongInt = p_whereKeyValuePairs
     Dim l_updatedKeyValuePairs As LongInt = p_updatedKeyValuePairs
     Dim l_stringBuffer As LongInt = StringMaker__new_0()
@@ -506,7 +506,7 @@ Function AbSqlRow__m_deleteWhere_2__pSS(ByVal this_ As LongInt, ByVal p_key As L
     End If
     Return 0
 End Function
-Function AbSqlRow__m_deleteWhere_1__pO(ByVal this_ As LongInt, ByVal p_keysAndValues As LongInt) As LongInt
+Function AbSqlRow__m_deleteWhere_1__pO__xHashMap(ByVal this_ As LongInt, ByVal p_keysAndValues As LongInt) As LongInt
     Dim l_keysAndValues As LongInt = p_keysAndValues
     Dim l_stringBuffer As LongInt = StringMaker__new_0()
     If (jexc <> 0) Then
@@ -615,7 +615,7 @@ Function AbSqlRow__m_deleteWhere_1__pO(ByVal this_ As LongInt, ByVal p_keysAndVa
     End If
     Return 0
 End Function
-Function AbSqlRow__m_insert_1__pO(ByVal this_ As LongInt, ByVal p_values As LongInt) As LongInt
+Function AbSqlRow__m_insert_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_values As LongInt) As LongInt
     Dim l_values As LongInt = p_values
     Dim l_stringBuffer As LongInt = StringMaker__new_0()
     If (jexc <> 0) Then
@@ -645,7 +645,7 @@ Function AbSqlRow__m_insert_1__pO(ByVal this_ As LongInt, ByVal p_values As Long
                 If (Not jt(jb((l_i < ji((jm_size_0(l_values) - 1)))))) Then
                     Exit Do
                 End If
-                Dim l_value As LongInt = jm_getValue_1__hO(this_, jm_get_1__hI(l_values, l_i))
+                Dim l_value As LongInt = jm_getValue_1__hO__xString(this_, jm_get_1__hI(l_values, l_i))
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -666,7 +666,7 @@ Function AbSqlRow__m_insert_1__pO(ByVal this_ As LongInt, ByVal p_values As Long
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_value As LongInt = jm_getValue_1__hO(this_, jm_get_1__hI(l_values, ji((jm_size_0(l_values) - 1))))
+        Dim l_value As LongInt = jm_getValue_1__hO__xString(this_, jm_get_1__hI(l_values, ji((jm_size_0(l_values) - 1))))
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -713,7 +713,7 @@ Function AbSqlRow__m_insert_1__pO(ByVal this_ As LongInt, ByVal p_values As Long
     End If
     Return 0
 End Function
-Function AbSqlRow__m_getRow_1__pO(ByVal this_ As LongInt, ByVal p_keysAndValues As LongInt) As LongInt
+Function AbSqlRow__m_getRow_1__pO__xHashMap(ByVal this_ As LongInt, ByVal p_keysAndValues As LongInt) As LongInt
     Dim l_keysAndValues As LongInt = p_keysAndValues
     Dim l_stringBuffer As LongInt = StringMaker__new_0()
     If (jexc <> 0) Then
@@ -879,12 +879,12 @@ Function AbSqlRow__m_getRow_1__pO(ByVal this_ As LongInt, ByVal p_keysAndValues 
     End If
     Return 0
 End Function
-Function AbSqlRow__m_getRows_1__pO(ByVal this_ As LongInt, ByVal p_keysAndValues As LongInt) As LongInt
+Function AbSqlRow__m_getRows_1__pO__xHashMap(ByVal this_ As LongInt, ByVal p_keysAndValues As LongInt) As LongInt
     Dim l_keysAndValues As LongInt = p_keysAndValues
-    Return jm_getRows_2__hOS(this_, l_keysAndValues, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
+    Return jm_getRows_2__hOS__xHashMap_String(this_, l_keysAndValues, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
     Return 0
 End Function
-Function AbSqlRow__m_getRows_2__pOS(ByVal this_ As LongInt, ByVal p_keysAndValues As LongInt, ByVal p_more As LongInt) As LongInt
+Function AbSqlRow__m_getRows_2__pOS__xHashMap_String(ByVal this_ As LongInt, ByVal p_keysAndValues As LongInt, ByVal p_more As LongInt) As LongInt
     Dim l_keysAndValues As LongInt = p_keysAndValues
     Dim l_more As LongInt = p_more
     Dim l_stringBuffer As LongInt = StringMaker__new_0()
@@ -1032,7 +1032,7 @@ Function AbSqlRow__m_getRows_2__pOS(ByVal this_ As LongInt, ByVal p_keysAndValue
                     Exit Do
                 End If
             End If
-            jm_add_1__hO(l_rows, l_result)
+            jm_add_1__hO__xHashMap(l_rows, l_result)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -1138,7 +1138,7 @@ Function AbSqlRow__m_getAllRows_0(ByVal this_ As LongInt) As LongInt
                     Exit Do
                 End If
             End If
-            jm_add_1__hO(l_rows, l_result)
+            jm_add_1__hO__xHashMap(l_rows, l_result)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -1165,7 +1165,7 @@ Function AbSqlRow__m_getAllRows_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function AbSqlRow__m_getRowsWhereBetween_4__pOSSS(ByVal this_ As LongInt, ByVal p_whereKeyValuePairs As LongInt, ByVal p_betweenColumn As LongInt, ByVal p_smallest As LongInt, ByVal p_largest As LongInt) As LongInt
+Function AbSqlRow__m_getRowsWhereBetween_4__pOSSS__xHashMap_String_String_String(ByVal this_ As LongInt, ByVal p_whereKeyValuePairs As LongInt, ByVal p_betweenColumn As LongInt, ByVal p_smallest As LongInt, ByVal p_largest As LongInt) As LongInt
     Dim l_whereKeyValuePairs As LongInt = p_whereKeyValuePairs
     Dim l_betweenColumn As LongInt = p_betweenColumn
     Dim l_smallest As LongInt = p_smallest
@@ -1352,7 +1352,7 @@ Function AbSqlRow__m_getRowsWhereBetween_4__pOSSS(ByVal this_ As LongInt, ByVal 
                     Exit Do
                 End If
             End If
-            jm_add_1__hO(l_rows, l_result)
+            jm_add_1__hO__xHashMap(l_rows, l_result)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -1510,7 +1510,7 @@ Function AbSqlRow__m_getRowsWhereBetween_3__pSSS(ByVal this_ As LongInt, ByVal p
                     Exit Do
                 End If
             End If
-            jm_add_1__hO(l_rows, l_result)
+            jm_add_1__hO__xHashMap(l_rows, l_result)
             If (jexc <> 0) Then
                 Exit Do
             End If

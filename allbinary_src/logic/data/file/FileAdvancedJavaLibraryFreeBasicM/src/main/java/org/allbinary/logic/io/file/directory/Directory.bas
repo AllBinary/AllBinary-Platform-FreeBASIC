@@ -60,12 +60,12 @@ Function Directory__new_0() As LongInt
     End If
     Return this_
 End Function
-Function Directory__m_create_1__pO(ByVal this_ As LongInt, ByVal p_directoryAbPath As LongInt) As LongInt
+Function Directory__m_create_1__pO__xAbPath(ByVal this_ As LongInt, ByVal p_directoryAbPath As LongInt) As LongInt
     Dim l_directoryAbPath As LongInt = p_directoryAbPath
     Return jm_create_1__hS(this_, jm_toFileSystemString_0(l_directoryAbPath))
     Return 0
 End Function
-Function Directory__m_remove_1__pO(ByVal this_ As LongInt, ByVal p_existingDirectoryAbPath As LongInt) As LongInt
+Function Directory__m_remove_1__pO__xAbPath(ByVal this_ As LongInt, ByVal p_existingDirectoryAbPath As LongInt) As LongInt
     Dim l_existingDirectoryAbPath As LongInt = p_existingDirectoryAbPath
     jm_remove_1__hS(this_, jm_toFileSystemString_0(l_existingDirectoryAbPath))
     If (jexc <> 0) Then
@@ -132,13 +132,13 @@ Function Directory__m_remove_1__pS(ByVal this_ As LongInt, ByVal p_existingDirec
     End If
     Return 0
 End Function
-Function Directory__m_search_2__pOO(ByVal this_ As LongInt, ByVal p_fileFilter As LongInt, ByVal p_file As LongInt) As LongInt
+Function Directory__m_search_2__pOO__xFileFilter_AbFile(ByVal this_ As LongInt, ByVal p_fileFilter As LongInt, ByVal p_file As LongInt) As LongInt
     Dim l_fileFilter As LongInt = p_fileFilter
     Dim l_file As LongInt = p_file
-    Return jm_search_3__hOOZ(this_, l_fileFilter, l_file, 0)
+    Return jm_search_3__hOOZ__xFileFilter_AbFile_boolean(this_, l_fileFilter, l_file, 0)
     Return 0
 End Function
-Function Directory__m_search_3__pOOZ(ByVal this_ As LongInt, ByVal p_fileFilter As LongInt, ByVal p_file As LongInt, ByVal p_isRecursiveSearch As LongInt) As LongInt
+Function Directory__m_search_3__pOOZ__xFileFilter_AbFile_boolean(ByVal this_ As LongInt, ByVal p_fileFilter As LongInt, ByVal p_file As LongInt, ByVal p_isRecursiveSearch As LongInt) As LongInt
     Dim l_fileFilter As LongInt = p_fileFilter
     Dim l_file As LongInt = p_file
     Dim l_isRecursiveSearch As LongInt = p_isRecursiveSearch
@@ -148,14 +148,14 @@ Function Directory__m_search_3__pOOZ(ByVal this_ As LongInt, ByVal p_fileFilter 
     End If
     Dim l_recursiveFileList As LongInt = 0
     If jt(jm_isDirectory_0(l_file)) Then
-        Dim l_fileArray As LongInt = jm_listFilesFileFilter_1__hO(l_file, l_fileFilter)
+        Dim l_fileArray As LongInt = jm_listFilesFileFilter_1__hO__xFileFilter(l_file, l_fileFilter)
         If (jexc <> 0) Then
             Return 0
         End If
         If jt(jb((l_fileArray = 0))) Then
             Return l_fileList
         End If
-        Dim l_files As LongInt = FileWrapperUtil__s_wrapFiles_1__hA(l_fileArray)
+        Dim l_files As LongInt = FileWrapperUtil__s_wrapFiles_1__hA__xAnyA(l_fileArray)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -165,12 +165,12 @@ Function Directory__m_search_3__pOOZ(ByVal this_ As LongInt, ByVal p_fileFilter 
         Dim l_size As LongInt = jr_alen(l_files)
         Scope
             Dim l_index As LongInt = 0
-            Dim jfirst_N69872 As Boolean = True
+            Dim jfirst_N69992 As Boolean = True
             Do
-                If (Not jfirst_N69872) Then
+                If (Not jfirst_N69992) Then
                     l_index = ji((l_index + 1))
                 End If
-                jfirst_N69872 = False
+                jfirst_N69992 = False
                 If (Not jt(jb((l_index < l_size)))) Then
                     Exit Do
                 End If
@@ -183,7 +183,7 @@ Function Directory__m_search_3__pOOZ(ByVal this_ As LongInt, ByVal p_fileFilter 
                     If (jexc <> 0) Then
                         Exit Do
                     End If
-                    jm_addAllList_1__hO(l_fileList, l_recursiveFileList)
+                    jm_addAllList_1__hO__xBasicArrayList(l_fileList, l_recursiveFileList)
                     If (jexc <> 0) Then
                         Exit Do
                     End If
@@ -197,12 +197,12 @@ Function Directory__m_search_3__pOOZ(ByVal this_ As LongInt, ByVal p_fileFilter 
     Return l_fileList
     Return 0
 End Function
-Function Directory__m_search_1__pO(ByVal this_ As LongInt, ByVal p_file As LongInt) As LongInt
+Function Directory__m_search_1__pO__xAbFile(ByVal this_ As LongInt, ByVal p_file As LongInt) As LongInt
     Dim l_file As LongInt = p_file
-    Return jm_search_2__hOZ(this_, l_file, 0)
+    Return jm_search_2__hOZ__xAbFile_boolean(this_, l_file, 0)
     Return 0
 End Function
-Function Directory__m_search_2__pOZ(ByVal this_ As LongInt, ByVal p_file As LongInt, ByVal p_isRecursiveSearch As LongInt) As LongInt
+Function Directory__m_search_2__pOZ__xAbFile_boolean(ByVal this_ As LongInt, ByVal p_file As LongInt, ByVal p_isRecursiveSearch As LongInt) As LongInt
     Dim l_file As LongInt = p_file
     Dim l_isRecursiveSearch As LongInt = p_isRecursiveSearch
     Dim l_fileList As LongInt = BasicArrayListD__new_0()
@@ -218,7 +218,7 @@ Function Directory__m_search_2__pOZ(ByVal this_ As LongInt, ByVal p_file As Long
         If jt(jb((l_fileArray = 0))) Then
             Return l_fileList
         End If
-        Dim l_files As LongInt = FileWrapperUtil__s_wrapFiles_1__hA(l_fileArray)
+        Dim l_files As LongInt = FileWrapperUtil__s_wrapFiles_1__hA__xAnyA(l_fileArray)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -227,12 +227,12 @@ Function Directory__m_search_2__pOZ(ByVal this_ As LongInt, ByVal p_file As Long
         End If
         Scope
             Dim l_index As LongInt = 0
-            Dim jfirst_N70609 As Boolean = True
+            Dim jfirst_N70729 As Boolean = True
             Do
-                If (Not jfirst_N70609) Then
+                If (Not jfirst_N70729) Then
                     l_index = ji((l_index + 1))
                 End If
-                jfirst_N70609 = False
+                jfirst_N70729 = False
                 If (Not jt(jb((l_index < jr_alen(l_files))))) Then
                     Exit Do
                 End If
@@ -245,7 +245,7 @@ Function Directory__m_search_2__pOZ(ByVal this_ As LongInt, ByVal p_file As Long
                     If (jexc <> 0) Then
                         Exit Do
                     End If
-                    jm_addAllList_1__hO(l_fileList, l_recursiveFileList)
+                    jm_addAllList_1__hO__xBasicArrayList(l_fileList, l_recursiveFileList)
                     If (jexc <> 0) Then
                         Exit Do
                     End If
@@ -259,13 +259,13 @@ Function Directory__m_search_2__pOZ(ByVal this_ As LongInt, ByVal p_file As Long
     Return l_fileList
     Return 0
 End Function
-Function Directory__m_search_2__pSO(ByVal this_ As LongInt, ByVal p_searchValue As LongInt, ByVal p_file As LongInt) As LongInt
+Function Directory__m_search_2__pSO__xString_AbFile(ByVal this_ As LongInt, ByVal p_searchValue As LongInt, ByVal p_file As LongInt) As LongInt
     Dim l_searchValue As LongInt = p_searchValue
     Dim l_file As LongInt = p_file
-    Return jm_search_3__hSOZ(this_, l_searchValue, l_file, 0)
+    Return jm_search_3__hSOZ__xString_AbFile_boolean(this_, l_searchValue, l_file, 0)
     Return 0
 End Function
-Function Directory__m_search_3__pSOZ(ByVal this_ As LongInt, ByVal p_searchValue As LongInt, ByVal p_file As LongInt, ByVal p_isRecursiveSearch As LongInt) As LongInt
+Function Directory__m_search_3__pSOZ__xString_AbFile_boolean(ByVal this_ As LongInt, ByVal p_searchValue As LongInt, ByVal p_file As LongInt, ByVal p_isRecursiveSearch As LongInt) As LongInt
     Dim l_searchValue As LongInt = p_searchValue
     Dim l_file As LongInt = p_file
     Dim l_isRecursiveSearch As LongInt = p_isRecursiveSearch
@@ -282,7 +282,7 @@ Function Directory__m_search_3__pSOZ(ByVal this_ As LongInt, ByVal p_searchValue
         If jt(jb((l_fileArray = 0))) Then
             Return l_fileList
         End If
-        Dim l_files As LongInt = FileWrapperUtil__s_wrapFiles_1__hA(l_fileArray)
+        Dim l_files As LongInt = FileWrapperUtil__s_wrapFiles_1__hA__xAnyA(l_fileArray)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -291,12 +291,12 @@ Function Directory__m_search_3__pSOZ(ByVal this_ As LongInt, ByVal p_searchValue
         End If
         Scope
             Dim l_index As LongInt = 0
-            Dim jfirst_N71354 As Boolean = True
+            Dim jfirst_N71474 As Boolean = True
             Do
-                If (Not jfirst_N71354) Then
+                If (Not jfirst_N71474) Then
                     l_index = ji((l_index + 1))
                 End If
-                jfirst_N71354 = False
+                jfirst_N71474 = False
                 If (Not jt(jb((l_index < jr_alen(l_files))))) Then
                     Exit Do
                 End If
@@ -311,7 +311,7 @@ Function Directory__m_search_3__pSOZ(ByVal this_ As LongInt, ByVal p_searchValue
                     If (jexc <> 0) Then
                         Exit Do
                     End If
-                    jm_addAllList_1__hO(l_fileList, l_recursiveFileList)
+                    jm_addAllList_1__hO__xBasicArrayList(l_fileList, l_recursiveFileList)
                     If (jexc <> 0) Then
                         Exit Do
                     End If
@@ -325,13 +325,13 @@ Function Directory__m_search_3__pSOZ(ByVal this_ As LongInt, ByVal p_searchValue
     Return l_fileList
     Return 0
 End Function
-Function Directory__m_search_2__pIO(ByVal this_ As LongInt, ByVal p_level As LongInt, ByVal p_file As LongInt) As LongInt
+Function Directory__m_search_2__pIO__xint_AbFile(ByVal this_ As LongInt, ByVal p_level As LongInt, ByVal p_file As LongInt) As LongInt
     Dim l_level As LongInt = p_level
     Dim l_file As LongInt = p_file
-    Return jm_search_3__hIOZ(this_, l_level, l_file, 0)
+    Return jm_search_3__hIOZ__xint_AbFile_boolean(this_, l_level, l_file, 0)
     Return 0
 End Function
-Function Directory__m_search_3__pIOZ(ByVal this_ As LongInt, ByVal p_level As LongInt, ByVal p_file As LongInt, ByVal p_isRecursiveSearch As LongInt) As LongInt
+Function Directory__m_search_3__pIOZ__xint_AbFile_boolean(ByVal this_ As LongInt, ByVal p_level As LongInt, ByVal p_file As LongInt, ByVal p_isRecursiveSearch As LongInt) As LongInt
     Dim l_level As LongInt = p_level
     Dim l_file As LongInt = p_file
     Dim l_isRecursiveSearch As LongInt = p_isRecursiveSearch
@@ -348,7 +348,7 @@ Function Directory__m_search_3__pIOZ(ByVal this_ As LongInt, ByVal p_level As Lo
         If jt(jb((l_fileArray = 0))) Then
             Return l_fileList
         End If
-        Dim l_files As LongInt = FileWrapperUtil__s_wrapFiles_1__hA(l_fileArray)
+        Dim l_files As LongInt = FileWrapperUtil__s_wrapFiles_1__hA__xAnyA(l_fileArray)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -357,12 +357,12 @@ Function Directory__m_search_3__pIOZ(ByVal this_ As LongInt, ByVal p_level As Lo
         End If
         Scope
             Dim l_index As LongInt = 0
-            Dim jfirst_N72194 As Boolean = True
+            Dim jfirst_N72314 As Boolean = True
             Do
-                If (Not jfirst_N72194) Then
+                If (Not jfirst_N72314) Then
                     l_index = ji((l_index + 1))
                 End If
-                jfirst_N72194 = False
+                jfirst_N72314 = False
                 If (Not jt(jb((l_index < jr_alen(l_files))))) Then
                     Exit Do
                 End If
@@ -377,7 +377,7 @@ Function Directory__m_search_3__pIOZ(ByVal this_ As LongInt, ByVal p_level As Lo
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                jm_addAllList_1__hO(l_fileList, l_recursiveFileList)
+                jm_addAllList_1__hO__xBasicArrayList(l_fileList, l_recursiveFileList)
                 If (jexc <> 0) Then
                     Exit Do
                 End If

@@ -59,13 +59,13 @@ Function ChangeColorProcessor__s_getInstance_0() As LongInt
     Return ChangeColorProcessor__sget_instanceC()
     Return 0
 End Function
-Function ChangeColorProcessor__m_updateColor_5__pOOOIO(ByVal this_ As LongInt, ByVal p_imageModifierUtil As LongInt, ByVal p_originalImage As LongInt, ByVal p_imageToShow As LongInt, ByVal p_index As LongInt, ByVal p_basicColor As LongInt) As LongInt
+Function ChangeColorProcessor__m_updateColor_5__pOOOIO__xImageModifierUtil_Image_Image_int_BasicColor(ByVal this_ As LongInt, ByVal p_imageModifierUtil As LongInt, ByVal p_originalImage As LongInt, ByVal p_imageToShow As LongInt, ByVal p_index As LongInt, ByVal p_basicColor As LongInt) As LongInt
     Dim l_imageModifierUtil As LongInt = p_imageModifierUtil
     Dim l_originalImage As LongInt = p_originalImage
     Dim l_imageToShow As LongInt = p_imageToShow
     Dim l_index As LongInt = p_index
     Dim l_basicColor As LongInt = p_basicColor
-    jm_changeColor_4__hOOIO(l_imageModifierUtil, l_originalImage, l_imageToShow, l_index, l_basicColor)
+    jm_changeColor_4__hOOIO__xImage_Image_int_BasicColor(l_imageModifierUtil, l_originalImage, l_imageToShow, l_index, l_basicColor)
     If (jexc <> 0) Then
         Return 0
     End If

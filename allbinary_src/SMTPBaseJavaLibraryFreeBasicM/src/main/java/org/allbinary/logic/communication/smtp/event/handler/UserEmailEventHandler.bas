@@ -49,7 +49,7 @@ Function UserEmailEventHandler__new_0() As LongInt
     End If
     Return this_
 End Function
-Function UserEmailEventHandler__m_receiveEmailInfo_2__pOO(ByVal this_ As LongInt, ByVal p_userEmailEventNameData As LongInt, ByVal p_emailInfo As LongInt) As LongInt
+Function UserEmailEventHandler__m_receiveEmailInfo_2__pOO__xUserEmailEventNameData_EmailInfo(ByVal this_ As LongInt, ByVal p_userEmailEventNameData As LongInt, ByVal p_emailInfo As LongInt) As LongInt
     Dim l_userEmailEventNameData As LongInt = p_userEmailEventNameData
     Dim l_emailInfo As LongInt = p_emailInfo
     UserEmailEventHandler__uset_userEmailEventNameData(this_, l_userEmailEventNameData)
@@ -60,7 +60,7 @@ Function UserEmailEventHandler__m_receiveEmailInfo_2__pOO(ByVal this_ As LongInt
     End If
     Return 0
 End Function
-Function UserEmailEventHandler__m_addListener_1__pO(ByVal this_ As LongInt, ByVal p_vector As LongInt) As LongInt
+Function UserEmailEventHandler__m_addListener_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_vector As LongInt) As LongInt
     Dim l_vector As LongInt = p_vector
     Dim l_size As LongInt = jm_size_0(l_vector)
     If (jexc <> 0) Then
@@ -81,7 +81,7 @@ Function UserEmailEventHandler__m_addListener_1__pO(ByVal this_ As LongInt, ByVa
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_addListener_1__hO(this_, l_userEmailEventListenerInterface)
+            jm_addListener_1__hO__xUserEmailEventListenerInterface(this_, l_userEmailEventListenerInterface)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -92,17 +92,17 @@ Function UserEmailEventHandler__m_addListener_1__pO(ByVal this_ As LongInt, ByVa
     End If
     Return 0
 End Function
-Function UserEmailEventHandler__m_addListener_1__pO(ByVal this_ As LongInt, ByVal p_emailEventListenerInterface As LongInt) As LongInt
+Function UserEmailEventHandler__m_addListener_1__pO__xUserEmailEventListenerInterface(ByVal this_ As LongInt, ByVal p_emailEventListenerInterface As LongInt) As LongInt
     Dim l_emailEventListenerInterface As LongInt = p_emailEventListenerInterface
-    jm_add_1__hO(UserEmailEventHandler__uget_emailVector(this_), l_emailEventListenerInterface)
+    jm_add_1__hO__xUserEmailEventListenerInterface(UserEmailEventHandler__uget_emailVector(this_), l_emailEventListenerInterface)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function UserEmailEventHandler__m_removeListener_1__pO(ByVal this_ As LongInt, ByVal p_emailEventListenerInterface As LongInt) As LongInt
+Function UserEmailEventHandler__m_removeListener_1__pO__xUserEmailEventListenerInterface(ByVal this_ As LongInt, ByVal p_emailEventListenerInterface As LongInt) As LongInt
     Dim l_emailEventListenerInterface As LongInt = p_emailEventListenerInterface
-    jm_remove_1__hO(UserEmailEventHandler__uget_emailVector(this_), l_emailEventListenerInterface)
+    jm_remove_1__hO__xUserEmailEventListenerInterface(UserEmailEventHandler__uget_emailVector(this_), l_emailEventListenerInterface)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -132,7 +132,7 @@ Function UserEmailEventHandler__m_fireEmailEvent_0(ByVal this_ As LongInt) As Lo
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_onEmailSendRequest_1__hO(l_emailEventListenerInterface, l_emailEvent)
+            jm_onEmailSendRequest_1__hO__xEmailEvent(l_emailEventListenerInterface, l_emailEvent)
             If (jexc <> 0) Then
                 Exit Do
             End If

@@ -56,10 +56,10 @@ Function Advertisements__new_0() As LongInt
     End If
     Return this_
 End Function
-Function Advertisements__m_addPage_1__pO(ByVal this_ As LongInt, ByVal p_advertisementProcessorInterface As LongInt) As LongInt
+Function Advertisements__m_addPage_1__pO__xAdvertisementProcessorInterface(ByVal this_ As LongInt, ByVal p_advertisementProcessorInterface As LongInt) As LongInt
     Dim l_advertisementProcessorInterface As LongInt = p_advertisementProcessorInterface
-    If jt(jnot(jm_contains_1__hO(Advertisements__uget_pageList(this_), l_advertisementProcessorInterface))) Then
-        jm_add_1__hO(Advertisements__uget_pageList(this_), l_advertisementProcessorInterface)
+    If jt(jnot(jm_contains_1__hO__xAdvertisementProcessorInterface(Advertisements__uget_pageList(this_), l_advertisementProcessorInterface))) Then
+        jm_add_1__hO__xAdvertisementProcessorInterface(Advertisements__uget_pageList(this_), l_advertisementProcessorInterface)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -134,10 +134,10 @@ Function Advertisements__m_stopAllPage_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function Advertisements__m_addBanner_1__pO(ByVal this_ As LongInt, ByVal p_advertisementProcessorInterface As LongInt) As LongInt
+Function Advertisements__m_addBanner_1__pO__xAdvertisementProcessorInterface(ByVal this_ As LongInt, ByVal p_advertisementProcessorInterface As LongInt) As LongInt
     Dim l_advertisementProcessorInterface As LongInt = p_advertisementProcessorInterface
-    If jt(jnot(jm_contains_1__hO(Advertisements__uget_bannerList(this_), l_advertisementProcessorInterface))) Then
-        jm_add_1__hO(Advertisements__uget_bannerList(this_), l_advertisementProcessorInterface)
+    If jt(jnot(jm_contains_1__hO__xAdvertisementProcessorInterface(Advertisements__uget_bannerList(this_), l_advertisementProcessorInterface))) Then
+        jm_add_1__hO__xAdvertisementProcessorInterface(Advertisements__uget_bannerList(this_), l_advertisementProcessorInterface)
         If (jexc <> 0) Then
             Return 0
         End If

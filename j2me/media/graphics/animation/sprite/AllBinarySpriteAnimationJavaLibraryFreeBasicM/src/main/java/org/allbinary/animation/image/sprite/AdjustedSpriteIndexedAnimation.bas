@@ -53,7 +53,7 @@ Function AdjustedSpriteIndexedAnimation__new_6(ByVal p_sprite As LongInt, ByVal 
     End If
     Return this_
 End Function
-Function AdjustedSpriteIndexedAnimation__m_paintFrame_4__pOIII(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_frame As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
+Function AdjustedSpriteIndexedAnimation__m_paintFrame_4__pOIII__xGraphics_int_int_int(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_frame As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_frame As LongInt = p_frame
     Dim l_x As LongInt = p_x
@@ -66,13 +66,13 @@ Function AdjustedSpriteIndexedAnimation__m_paintFrame_4__pOIII(ByVal this_ As Lo
     If (jexc <> 0) Then
         Return 0
     End If
-    SpriteIndexedAnimation__m_paint_1__hO(this_, l_graphics)
+    SpriteIndexedAnimation__m_paint_1__hO__xGraphics(this_, l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function AdjustedSpriteIndexedAnimation__m_paintXY_3__pOII(ByVal this_ As LongInt, ByVal p_g As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
+Function AdjustedSpriteIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int(ByVal this_ As LongInt, ByVal p_g As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
     Dim l_g As LongInt = p_g
     Dim l_x As LongInt = p_x
     Dim l_y As LongInt = p_y
@@ -80,19 +80,19 @@ Function AdjustedSpriteIndexedAnimation__m_paintXY_3__pOII(ByVal this_ As LongIn
     If (jexc <> 0) Then
         Return 0
     End If
-    SpriteIndexedAnimation__m_paint_1__hO(this_, l_g)
+    SpriteIndexedAnimation__m_paint_1__hO__xGraphics(this_, l_g)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function AdjustedSpriteIndexedAnimation__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_g As LongInt) As LongInt
+Function AdjustedSpriteIndexedAnimation__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_g As LongInt) As LongInt
     Dim l_g As LongInt = p_g
     jm_setPosition_2__hII(AdjustedSpriteIndexedAnimation__uget_sprite(this_), AdjustedSpriteIndexedAnimation__uget_dx(this_), AdjustedSpriteIndexedAnimation__uget_dy(this_))
     If (jexc <> 0) Then
         Return 0
     End If
-    SpriteIndexedAnimation__m_paint_1__hO(this_, l_g)
+    SpriteIndexedAnimation__m_paint_1__hO__xGraphics(this_, l_g)
     If (jexc <> 0) Then
         Return 0
     End If

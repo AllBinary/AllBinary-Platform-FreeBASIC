@@ -50,7 +50,7 @@ Function XmlRpcAbeLicenseRetrievalClient__new_1(ByVal p_clientInfo As LongInt) A
     End If
     Return this_
 End Function
-Function XmlRpcAbeLicenseRetrievalClient__m_get_2__pOO(ByVal this_ As LongInt, ByVal p_anyType As LongInt, ByVal p_cryptInterface As LongInt) As LongInt
+Function XmlRpcAbeLicenseRetrievalClient__m_get_2__pOO__xAny_CryptInterface(ByVal this_ As LongInt, ByVal p_anyType As LongInt, ByVal p_cryptInterface As LongInt) As LongInt
     Dim l_anyType As LongInt = p_anyType
     Dim l_cryptInterface As LongInt = p_cryptInterface
     Do
@@ -90,7 +90,7 @@ Function XmlRpcAbeLicenseRetrievalClient__m_get_2__pOO(ByVal this_ As LongInt, B
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_setClient_1__hO(this_, l_xmlRpcClient)
+        jm_setClient_1__hO__xXmlRpcClient(this_, l_xmlRpcClient)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -106,7 +106,7 @@ Function XmlRpcAbeLicenseRetrievalClient__m_get_2__pOO(ByVal this_ As LongInt, B
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_add_1__hO(l_param, l_hashtable)
+        jm_add_1__hO__xABHashtable(l_param, l_hashtable)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -119,12 +119,12 @@ Function XmlRpcAbeLicenseRetrievalClient__m_get_2__pOO(ByVal this_ As LongInt, B
             Exit Do
         End If
         Dim l_resultHashtable As LongInt = l_result
-        If jt(jnot(AbeClientLicense__s_hasRequiredKeys_1__hO(l_resultHashtable))) Then
+        If jt(jnot(AbeClientLicense__s_hasRequiredKeys_1__hO__xABHashtable(l_resultHashtable))) Then
             jm_putF_3__hUOS(XmlRpcAbeLicenseRetrievalClient__uget_logUtil(this_), XmlRpcAbeLicenseRetrievalClient__uget_INVALID(this_), this_, jgetf_GET(XmlRpcAbeLicenseRetrievalClient__uget_commonStrings(this_)))
             If (jexc <> 0) Then
                 Exit Do
             End If
-            Return jm_tryAnother_1__hO(this_, l_anyType)
+            Return jm_tryAnother_1__hO__xAny(this_, l_anyType)
         End If
         Dim l_abeLicenseInterface As LongInt = AbeClientLicense__new_1(l_resultHashtable)
         If (jexc <> 0) Then
@@ -150,7 +150,7 @@ Function XmlRpcAbeLicenseRetrievalClient__m_get_2__pOO(ByVal this_ As LongInt, B
             Return 0
         End If
         If jt(jnot(jm_startsWith_1__hU(jm_getMessage_0(l_e), XmlRpcAbeLicenseRetrievalClient__uget_HOST_NOT_RESOLVED(this_)))) Then
-            Return jm_tryAnother_1__hO(this_, l_anyType)
+            Return jm_tryAnother_1__hO__xAny(this_, l_anyType)
         Else
             XmlRpcAbeLicenseRetrievalClient__uset_isOnline(this_, 0)
             jthrow(Exception__new_1(XmlRpcAbeLicenseRetrievalClient__uget_HOST_NOT_RESOLVED_MSG(this_)))
@@ -165,7 +165,7 @@ Function XmlRpcAbeLicenseRetrievalClient__m_get_2__pOO(ByVal this_ As LongInt, B
         If (jexc <> 0) Then
             Return 0
         End If
-        Return jm_tryAnother_1__hO(this_, l_anyType)
+        Return jm_tryAnother_1__hO__xAny(this_, l_anyType)
     ElseIf ((jexc <> 0) AndAlso (jr_catch(jcid_Exception))) Then
         Dim l_e As LongInt = jexc
         jexc = 0
@@ -173,7 +173,7 @@ Function XmlRpcAbeLicenseRetrievalClient__m_get_2__pOO(ByVal this_ As LongInt, B
         If (jexc <> 0) Then
             Return 0
         End If
-        Return jm_tryAnother_1__hO(this_, l_anyType)
+        Return jm_tryAnother_1__hO__xAny(this_, l_anyType)
     End If
     If (jexc <> 0) Then
         Return 0

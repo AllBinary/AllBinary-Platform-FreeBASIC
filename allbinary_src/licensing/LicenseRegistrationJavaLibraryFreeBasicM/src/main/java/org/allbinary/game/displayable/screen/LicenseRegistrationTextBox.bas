@@ -82,7 +82,7 @@ Function LicenseRegistrationTextBox__new_3(ByVal p_cmdListener As LongInt, ByVal
     End If
     Return this_
 End Function
-Function LicenseRegistrationTextBox__m_initCommands_1__pO(ByVal this_ As LongInt, ByVal p_cmdListener As LongInt) As LongInt
+Function LicenseRegistrationTextBox__m_initCommands_1__pO__xCommandListener(ByVal this_ As LongInt, ByVal p_cmdListener As LongInt) As LongInt
     Dim l_cmdListener As LongInt = p_cmdListener
     jm_removeAllCommands_0(this_)
     If (jexc <> 0) Then
@@ -96,11 +96,11 @@ Function LicenseRegistrationTextBox__m_initCommands_1__pO(ByVal this_ As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addCommand_1__hO(this_, LicenseRegistrationTextBox__uget_SUBMIT_COMMAND(this_))
+    jm_addCommand_1__hO__xCommand(this_, LicenseRegistrationTextBox__uget_SUBMIT_COMMAND(this_))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setCommandListener_1__hO(this_, l_cmdListener)
+    jm_setCommandListener_1__hO__xCommandListener(this_, l_cmdListener)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -177,13 +177,13 @@ Function LicenseRegistrationTextBox__m_close_0(ByVal this_ As LongInt) As LongIn
     End If
     Return 0
 End Function
-Function LicenseRegistrationTextBox__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function LicenseRegistrationTextBox__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
-    CustomTextBox__m_paint_1__hO(this_, l_graphics)
+    CustomTextBox__m_paint_1__hO__xGraphics(this_, l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_paint_1__hO(LicenseRegistrationTextBox__uget_paintable(this_), l_graphics)
+    jm_paint_1__hO__xGraphics(LicenseRegistrationTextBox__uget_paintable(this_), l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If

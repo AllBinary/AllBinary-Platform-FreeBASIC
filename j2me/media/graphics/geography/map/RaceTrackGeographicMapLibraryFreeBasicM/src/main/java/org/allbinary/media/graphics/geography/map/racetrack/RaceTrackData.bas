@@ -99,7 +99,7 @@ Function RaceTrackData__new_7(ByVal p_id As LongInt, ByVal p_cellWidth As LongIn
     End If
     Return this_
 End Function
-Function RaceTrackData__m_setMapArray_1__pA(ByVal this_ As LongInt, ByVal p_mapArray As LongInt) As LongInt
+Function RaceTrackData__m_setMapArray_1__pA__xintAA(ByVal this_ As LongInt, ByVal p_mapArray As LongInt) As LongInt
     Dim l_mapArray As LongInt = p_mapArray
     RaceTrackData__uset_mapArray(this_, l_mapArray)
     Return 0
@@ -108,7 +108,7 @@ Function RaceTrackData__m_getMapArray_0(ByVal this_ As LongInt) As LongInt
     Return RaceTrackData__uget_mapArray(this_)
     Return 0
 End Function
-Function RaceTrackData__m_setCellTypeIdToGeographicMapCellTypeArray_1__pA(ByVal this_ As LongInt, ByVal p_cellTypeIdToGeographicMapCellTypeArray As LongInt) As LongInt
+Function RaceTrackData__m_setCellTypeIdToGeographicMapCellTypeArray_1__pA__xintA(ByVal this_ As LongInt, ByVal p_cellTypeIdToGeographicMapCellTypeArray As LongInt) As LongInt
     Dim l_cellTypeIdToGeographicMapCellTypeArray As LongInt = p_cellTypeIdToGeographicMapCellTypeArray
     RaceTrackData__uset_cellTypeIdToGeographicMapCellTypeArray(this_, l_cellTypeIdToGeographicMapCellTypeArray)
     Return 0
@@ -139,7 +139,7 @@ Function RaceTrackData__m_getOverPassGeographicMapCellPositionArray_0(ByVal this
     Return RaceTrackData__uget_overPassGeographicMapCellPositionArray(this_)
     Return 0
 End Function
-Function RaceTrackData__m_setOverPassGeographicMapCellPositionArray_1__pA(ByVal this_ As LongInt, ByVal p_overPassGeographicMapCellPositionArray As LongInt) As LongInt
+Function RaceTrackData__m_setOverPassGeographicMapCellPositionArray_1__pA__xCellPositionA(ByVal this_ As LongInt, ByVal p_overPassGeographicMapCellPositionArray As LongInt) As LongInt
     Dim l_overPassGeographicMapCellPositionArray As LongInt = p_overPassGeographicMapCellPositionArray
     RaceTrackData__uset_overPassGeographicMapCellPositionArray(this_, l_overPassGeographicMapCellPositionArray)
     Return 0
@@ -148,7 +148,7 @@ Function RaceTrackData__m_getTileSetImage_0(ByVal this_ As LongInt) As LongInt
     Return RaceTrackData__uget_tileSetImage(this_)
     Return 0
 End Function
-Function RaceTrackData__m_setTileSetImage_1__pO(ByVal this_ As LongInt, ByVal p_tileSetImage As LongInt) As LongInt
+Function RaceTrackData__m_setTileSetImage_1__pO__xImage(ByVal this_ As LongInt, ByVal p_tileSetImage As LongInt) As LongInt
     Dim l_tileSetImage As LongInt = p_tileSetImage
     RaceTrackData__uset_tileSetImage(this_, l_tileSetImage)
     Return 0
@@ -157,7 +157,7 @@ Function RaceTrackData__m_getMiniTileSetImage_0(ByVal this_ As LongInt) As LongI
     Return RaceTrackData__uget_miniTileSetImage(this_)
     Return 0
 End Function
-Function RaceTrackData__m_setMiniTileSetImage_1__pO(ByVal this_ As LongInt, ByVal p_miniTileSetImage As LongInt) As LongInt
+Function RaceTrackData__m_setMiniTileSetImage_1__pO__xImage(ByVal this_ As LongInt, ByVal p_miniTileSetImage As LongInt) As LongInt
     Dim l_miniTileSetImage As LongInt = p_miniTileSetImage
     RaceTrackData__uset_miniTileSetImage(this_, l_miniTileSetImage)
     Return 0
@@ -180,7 +180,7 @@ Function RaceTrackData__m_setMiniCellHeight_1__pI(ByVal this_ As LongInt, ByVal 
     RaceTrackData__uset_miniCellHeight(this_, l_miniCellHeight)
     Return 0
 End Function
-Function RaceTrackData__m_setId_1__pO(ByVal this_ As LongInt, ByVal p_id As LongInt) As LongInt
+Function RaceTrackData__m_setId_1__pO__xInteger(ByVal this_ As LongInt, ByVal p_id As LongInt) As LongInt
     Dim l_id As LongInt = p_id
     RaceTrackData__uset_id(this_, l_id)
     Return 0

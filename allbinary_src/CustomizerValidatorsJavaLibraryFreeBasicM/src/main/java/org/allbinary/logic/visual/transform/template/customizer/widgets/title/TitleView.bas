@@ -80,7 +80,7 @@ Function TitleView__init_1(ByVal this_ As LongInt, ByVal p_node As LongInt) As L
     If (jexc <> 0) Then
         Return 0
     End If
-    TitleView__uset_title(this_, DomNodeHelper__s_getTextNodeValue_1__hO(l_valueNode))
+    TitleView__uset_title(this_, DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_valueNode))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -117,7 +117,7 @@ Function TitleView__init_b_1(ByVal this_ As LongInt, ByVal p_hashMap As LongInt)
             Return 0
         End If
     End If
-    jm_getFormData_1__hO(this_, l_hashMap)
+    jm_getFormData_1__hO__xHashMap(this_, l_hashMap)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -136,7 +136,7 @@ Function TitleView__m_getTitle_0(ByVal this_ As LongInt) As LongInt
     Return TitleView__uget_title(this_)
     Return 0
 End Function
-Function TitleView__m_getFormData_1__pO(ByVal this_ As LongInt, ByVal p_hashMap As LongInt) As LongInt
+Function TitleView__m_getFormData_1__pO__xHashMap(ByVal this_ As LongInt, ByVal p_hashMap As LongInt) As LongInt
     Dim l_hashMap As LongInt = p_hashMap
     TitleView__uset_title(this_, jm_get_1__hS(l_hashMap, jgetf_TEXT(TitleData__s_getInstance_0())))
     If (jexc <> 0) Then
@@ -159,7 +159,7 @@ Function TitleView__m_toHashMap_0(ByVal this_ As LongInt) As LongInt
     Return l_hashMap
     Return 0
 End Function
-Function TitleView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function TitleView__m_toXmlNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Dim l_hashMap As LongInt = jm_toHashMap_0(this_)
     If (jexc <> 0) Then
@@ -171,7 +171,7 @@ Function TitleView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document A
             Return 0
         End If
     End If
-    Return ModDomHelper__s_createNameValueNodes_3__hOSO(l_document, jgetf_NAME(TitleData__s_getInstance_0()), l_hashMap)
+    Return ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap(l_document, jgetf_NAME(TitleData__s_getInstance_0()), l_hashMap)
     Return 0
 End Function
 

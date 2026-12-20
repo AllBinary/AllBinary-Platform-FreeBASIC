@@ -59,9 +59,9 @@ Function DataOutputStreamFactory__s_getInstance_0() As LongInt
     Return DataOutputStreamFactory__sget_instance()
     Return 0
 End Function
-Function DataOutputStreamFactory__m_getInstanceForAbFile_1__pO(ByVal this_ As LongInt, ByVal p_file As LongInt) As LongInt
+Function DataOutputStreamFactory__m_getInstanceForAbFile_1__pO__xAbFile(ByVal this_ As LongInt, ByVal p_file As LongInt) As LongInt
     Dim l_file As LongInt = p_file
-    Dim l_idFileOutputStream As LongInt = AbFileOutputStream__s_createFromAbFile_1__hO(l_file)
+    Dim l_idFileOutputStream As LongInt = AbFileOutputStream__s_createFromAbFile_1__hO__xAbFile(l_file)
     If (jexc <> 0) Then
         Return 0
     End If

@@ -66,10 +66,10 @@ Function KeyValueFactory__s_getInstance_0() As LongInt
 End Function
 Function KeyValueFactory__m_get_1__pS(ByVal this_ As LongInt, ByVal p_key As LongInt) As LongInt
     Dim l_key As LongInt = p_key
-    If jt(jnot(jm_containsKey_1__hO(KeyValueFactory__uget_MAP(this_), l_key))) Then
+    If jt(jnot(jm_containsKey_1__hO__xAny(KeyValueFactory__uget_MAP(this_), l_key))) Then
         Return l_key
     End If
-    Return jm_get_1__hO(KeyValueFactory__uget_MAP(this_), l_key)
+    Return jm_get_1__hO__xAny(KeyValueFactory__uget_MAP(this_), l_key)
     Return 0
 End Function
 

@@ -113,7 +113,7 @@ Function DomDocumentHelper__s_create_1__pO(ByVal p_inputStream As LongInt) As Lo
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_document As LongInt = jm_parse_1__hO(l_builder, l_inputStream)
+        Dim l_document As LongInt = jm_parse_1__hO__xInputStream(l_builder, l_inputStream)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -145,7 +145,7 @@ Function DomDocumentHelper__s_create_1__pS(ByVal p_xmlString As LongInt) As Long
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_document As LongInt = jm_parse_1__hO(l_builder, StringBufferInputStream__new_1(l_xmlString))
+        Dim l_document As LongInt = jm_parse_1__hO__xStringBufferInputStream(l_builder, StringBufferInputStream__new_1(l_xmlString))
         If (jexc <> 0) Then
             Exit Do
         End If

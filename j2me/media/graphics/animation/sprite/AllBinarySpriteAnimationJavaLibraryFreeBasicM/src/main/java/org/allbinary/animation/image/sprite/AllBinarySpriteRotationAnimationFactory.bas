@@ -53,7 +53,7 @@ Function AllBinarySpriteRotationAnimationFactory__s_createWH_2__pOO(ByVal p_imag
     AllBinarySpriteRotationAnimationFactory__clinit()
     Dim l_image As LongInt = p_image
     Dim l_animationBehaviorFactory As LongInt = p_animationBehaviorFactory
-    Return AllBinarySpriteRotationAnimationFactory__s_createWHDY_4__hOIIO(l_image, 0, 0, l_animationBehaviorFactory)
+    Return AllBinarySpriteRotationAnimationFactory__s_createWHDY_4__hOIIO__xImage_int_int_AnimationBehaviorFactory(l_image, 0, 0, l_animationBehaviorFactory)
     Return 0
 End Function
 Function AllBinarySpriteRotationAnimationFactory__s_createDXY_4__pOIIO(ByVal p_image As LongInt, ByVal p_dx As LongInt, ByVal p_dy As LongInt, ByVal p_animationBehaviorFactory As LongInt) As LongInt
@@ -165,7 +165,7 @@ Function AllBinarySpriteRotationAnimationFactory__m_getInstance_1__pI(ByVal this
     End If
     Return 0
 End Function
-Function AllBinarySpriteRotationAnimationFactory__m_getInstanceAnimation_1__pO(ByVal this_ As LongInt, ByVal p_animationInterface As LongInt) As LongInt
+Function AllBinarySpriteRotationAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation(ByVal this_ As LongInt, ByVal p_animationInterface As LongInt) As LongInt
     Dim l_animationInterface As LongInt = p_animationInterface
     Return jm_getInstance_1__hI(this_, 0)
     Return 0

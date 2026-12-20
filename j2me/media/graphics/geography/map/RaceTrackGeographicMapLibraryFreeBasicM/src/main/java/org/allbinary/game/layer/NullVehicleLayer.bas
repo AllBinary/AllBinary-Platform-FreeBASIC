@@ -243,7 +243,7 @@ Function NullVehicleLayer__m_getRotationAnimationInterface_0(ByVal this_ As Long
     End If
     Return 0
 End Function
-Function NullVehicleLayer__m_setRotationAnimationInterface_1__pO(ByVal this_ As LongInt, ByVal p_animationInterface As LongInt) As LongInt
+Function NullVehicleLayer__m_setRotationAnimationInterface_1__pO__xRotationAnimation(ByVal this_ As LongInt, ByVal p_animationInterface As LongInt) As LongInt
     Dim l_animationInterface As LongInt = p_animationInterface
     jthrow(RuntimeException__new_0())
     If (jexc <> 0) Then
@@ -293,7 +293,7 @@ Function NullVehicleLayer__m_getGeographicMapCellHistoryArray_0(ByVal this_ As L
     End If
     Return 0
 End Function
-Function NullVehicleLayer__m_setGeographicMapCellHistoryArray_1__pA(ByVal this_ As LongInt, ByVal p_geographicMapCellHistory As LongInt) As LongInt
+Function NullVehicleLayer__m_setGeographicMapCellHistoryArray_1__pA__xGeographicMapCellHistoryA(ByVal this_ As LongInt, ByVal p_geographicMapCellHistory As LongInt) As LongInt
     Dim l_geographicMapCellHistory As LongInt = p_geographicMapCellHistory
     jthrow(RuntimeException__new_0())
     If (jexc <> 0) Then
@@ -301,11 +301,11 @@ Function NullVehicleLayer__m_setGeographicMapCellHistoryArray_1__pA(ByVal this_ 
     End If
     Return 0
 End Function
-Function NullVehicleLayer__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function NullVehicleLayer__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Return 0
 End Function
-Function NullVehicleLayer__m_paintThreed_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function NullVehicleLayer__m_paintThreed_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Return 0
 End Function

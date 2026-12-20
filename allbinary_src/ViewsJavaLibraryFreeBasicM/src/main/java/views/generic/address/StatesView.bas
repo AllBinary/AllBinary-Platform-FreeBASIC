@@ -53,7 +53,7 @@ Function StatesView__new_0() As LongInt
     End If
     Return this_
 End Function
-Function StatesView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function StatesView__m_toXmlNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Do
         Dim l_node As LongInt = jm_createElement_1__hS(l_document, StreetAddressData__sget_STATES())
@@ -73,7 +73,7 @@ Function StatesView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document 
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, StreetAddressData__sget_STATE(), l_option))
+            jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, StreetAddressData__sget_STATE(), l_option))
             If (jexc <> 0) Then
                 Exit Do
             End If

@@ -85,7 +85,7 @@ Function ImageSwtRotationUtil__new_0() As LongInt
     End If
     Return this_
 End Function
-Function ImageSwtRotationUtil__m_getRotatedImage_2__pOI(ByVal this_ As LongInt, ByVal p_bufferedImage As LongInt, ByVal p_totalAngle As LongInt) As LongInt
+Function ImageSwtRotationUtil__m_getRotatedImage_2__pOI__xSwtGraphicsImage_int(ByVal this_ As LongInt, ByVal p_bufferedImage As LongInt, ByVal p_totalAngle As LongInt) As LongInt
     Dim l_bufferedImage As LongInt = p_bufferedImage
     Dim l_totalAngle As LongInt = p_totalAngle
     If jt(jnot(jm_isFeature_1__hU(ImageSwtRotationUtil__uget_features(this_), jgetf_POST_IMAGE_LOADING_MODIFICATION(ImageSwtRotationUtil__uget_gameFeatureFactory(this_))))) Then
@@ -98,7 +98,7 @@ Function ImageSwtRotationUtil__m_getRotatedImage_2__pOI(ByVal this_ As LongInt, 
     Return l_bufferedImage
     Return 0
 End Function
-Function ImageSwtRotationUtil__m_getRotatedImage2_4__pOOOD(ByVal this_ As LongInt, ByVal p_bufferedImage As LongInt, ByVal p_newBufferedImage As LongInt, ByVal p_gc As LongInt, ByVal p_angle As LongInt) As LongInt
+Function ImageSwtRotationUtil__m_getRotatedImage2_4__pOOOD__xSwtGraphicsImage_SwtGraphicsImage_GC_float(ByVal this_ As LongInt, ByVal p_bufferedImage As LongInt, ByVal p_newBufferedImage As LongInt, ByVal p_gc As LongInt, ByVal p_angle As LongInt) As LongInt
     Dim l_bufferedImage As LongInt = p_bufferedImage
     Dim l_newBufferedImage As LongInt = p_newBufferedImage
     Dim l_gc As LongInt = p_gc
@@ -113,23 +113,23 @@ Function ImageSwtRotationUtil__m_getRotatedImage2_4__pOOOD(ByVal this_ As LongIn
     Return l_bufferedImage
     Return 0
 End Function
-Function ImageSwtRotationUtil__m_rotateImage_4__pOOOI(ByVal this_ As LongInt, ByVal p_originalSwtImage As LongInt, ByVal p_newSwtImage As LongInt, ByVal p_gc As LongInt, ByVal p_totalAngle As LongInt) As LongInt
+Function ImageSwtRotationUtil__m_rotateImage_4__pOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int(ByVal this_ As LongInt, ByVal p_originalSwtImage As LongInt, ByVal p_newSwtImage As LongInt, ByVal p_gc As LongInt, ByVal p_totalAngle As LongInt) As LongInt
     Dim l_originalSwtImage As LongInt = p_originalSwtImage
     Dim l_newSwtImage As LongInt = p_newSwtImage
     Dim l_gc As LongInt = p_gc
     Dim l_totalAngle As LongInt = p_totalAngle
-    Return jm_getRotatedImage2_4__hOOOI(this_, l_originalSwtImage, l_newSwtImage, l_gc, l_totalAngle)
+    Return jm_getRotatedImage2_4__hOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int(this_, l_originalSwtImage, l_newSwtImage, l_gc, l_totalAngle)
     Return 0
 End Function
-Function ImageSwtRotationUtil__m_getRotatedImageSWT_4__pOOOI(ByVal this_ As LongInt, ByVal p_bufferedImage As LongInt, ByVal p_newSwtImage As LongInt, ByVal p_gc As LongInt, ByVal p_totalAngle As LongInt) As LongInt
+Function ImageSwtRotationUtil__m_getRotatedImageSWT_4__pOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int(ByVal this_ As LongInt, ByVal p_bufferedImage As LongInt, ByVal p_newSwtImage As LongInt, ByVal p_gc As LongInt, ByVal p_totalAngle As LongInt) As LongInt
     Dim l_bufferedImage As LongInt = p_bufferedImage
     Dim l_newSwtImage As LongInt = p_newSwtImage
     Dim l_gc As LongInt = p_gc
     Dim l_totalAngle As LongInt = p_totalAngle
-    Return jm_getRotatedImage2_4__hOOOI(this_, l_bufferedImage, l_newSwtImage, l_gc, l_totalAngle)
+    Return jm_getRotatedImage2_4__hOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int(this_, l_bufferedImage, l_newSwtImage, l_gc, l_totalAngle)
     Return 0
 End Function
-Function ImageSwtRotationUtil__m_getRotatedImages_3__pOII(ByVal this_ As LongInt, ByVal p_bufferedImage As LongInt, ByVal p_numberOfFrames As LongInt, ByVal p_totalAngle As LongInt) As LongInt
+Function ImageSwtRotationUtil__m_getRotatedImages_3__pOII__xSwtGraphicsImage_int_int(ByVal this_ As LongInt, ByVal p_bufferedImage As LongInt, ByVal p_numberOfFrames As LongInt, ByVal p_totalAngle As LongInt) As LongInt
     Dim l_bufferedImage As LongInt = p_bufferedImage
     Dim l_numberOfFrames As LongInt = p_numberOfFrames
     Dim l_totalAngle As LongInt = p_totalAngle
@@ -141,17 +141,17 @@ Function ImageSwtRotationUtil__m_getRotatedImages_3__pOII(ByVal this_ As LongInt
     Dim l_size As LongInt = jr_alen(l_bufferedImageArray)
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N76485 As Boolean = True
+        Dim jfirst_N76648 As Boolean = True
         Do
-            If (Not jfirst_N76485) Then
+            If (Not jfirst_N76648) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N76485 = False
+            jfirst_N76648 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
             l_angle = ji(((jidiv(l_totalAngle, l_size)) * l_index))
-            jr_aset(l_bufferedImageArray, l_index, jm_getRotatedImage_2__hOI(this_, l_bufferedImage, l_angle))
+            jr_aset(l_bufferedImageArray, l_index, jm_getRotatedImage_2__hOI__xSwtGraphicsImage_int(this_, l_bufferedImage, l_angle))
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -163,7 +163,7 @@ Function ImageSwtRotationUtil__m_getRotatedImages_3__pOII(ByVal this_ As LongInt
     Return l_bufferedImageArray
     Return 0
 End Function
-Function ImageSwtRotationUtil__m_createSpriteImage_1__pA(ByVal this_ As LongInt, ByVal p_bufferedImageArray As LongInt) As LongInt
+Function ImageSwtRotationUtil__m_createSpriteImage_1__pA__xSwtGraphicsImageA(ByVal this_ As LongInt, ByVal p_bufferedImageArray As LongInt) As LongInt
     Dim l_bufferedImageArray As LongInt = p_bufferedImageArray
     Dim l_columns As LongInt = 9
     Dim l_rows As LongInt = 0
@@ -204,12 +204,12 @@ Function ImageSwtRotationUtil__m_createSpriteImage_1__pA(ByVal this_ As LongInt,
     Dim l_nextBufferedImage As LongInt = 0
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N77475 As Boolean = True
+        Dim jfirst_N77638 As Boolean = True
         Do
-            If (Not jfirst_N77475) Then
+            If (Not jfirst_N77638) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N77475 = False
+            jfirst_N77638 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If

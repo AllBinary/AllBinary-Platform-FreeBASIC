@@ -52,7 +52,7 @@ End Function
 Function ImageTool__s_main_1__pA(ByVal p_args As LongInt) As LongInt
     ImageTool__clinit()
     Dim l_args As LongInt = p_args
-    EventQueue__s_invokeLater_1__hO(ImageTool_1__new_1(0))
+    EventQueue__s_invokeLater_1__hO__xARunnable(ImageTool_1__new_1(0))
     If (jexc <> 0) Then
         Return 0
     End If

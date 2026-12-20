@@ -59,7 +59,7 @@ Function ScaleBaseProcessor__s_getInstance_0() As LongInt
     Return ScaleBaseProcessor__sget_instance()
     Return 0
 End Function
-Function ScaleBaseProcessor__m_update_8__pOAAIDDDD(ByVal this_ As LongInt, ByVal p_originalImage As LongInt, ByVal p_originalImageArray As LongInt, ByVal p_imageToShowArray As LongInt, ByVal p_index As LongInt, ByVal p_scaleX As LongInt, ByVal p_scaleY As LongInt, ByVal p_maxScaleX As LongInt, ByVal p_maxScaleY As LongInt) As LongInt
+Function ScaleBaseProcessor__m_update_8__pOAAIDDDD__xImage_ImageA_ImageA_int_float_float_float_float(ByVal this_ As LongInt, ByVal p_originalImage As LongInt, ByVal p_originalImageArray As LongInt, ByVal p_imageToShowArray As LongInt, ByVal p_index As LongInt, ByVal p_scaleX As LongInt, ByVal p_scaleY As LongInt, ByVal p_maxScaleX As LongInt, ByVal p_maxScaleY As LongInt) As LongInt
     Dim l_originalImage As LongInt = p_originalImage
     Dim l_originalImageArray As LongInt = p_originalImageArray
     Dim l_imageToShowArray As LongInt = p_imageToShowArray

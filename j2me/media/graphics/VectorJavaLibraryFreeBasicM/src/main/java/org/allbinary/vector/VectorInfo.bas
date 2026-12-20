@@ -75,7 +75,7 @@ Function VectorInfo__m_getPoints_0(ByVal this_ As LongInt) As LongInt
     Return VectorInfo__uget_points(this_)
     Return 0
 End Function
-Function VectorInfo__m_setPoints_1__pA(ByVal this_ As LongInt, ByVal p_points As LongInt) As LongInt
+Function VectorInfo__m_setPoints_1__pA__xintAA(ByVal this_ As LongInt, ByVal p_points As LongInt) As LongInt
     Dim l_points As LongInt = p_points
     VectorInfo__uset_points(this_, l_points)
     Return 0

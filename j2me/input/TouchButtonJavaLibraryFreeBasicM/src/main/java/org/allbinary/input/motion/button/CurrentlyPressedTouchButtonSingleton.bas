@@ -74,9 +74,9 @@ Function CurrentlyPressedTouchButtonSingleton__m_removeAt_1__pI(ByVal this_ As L
     Return jm_removeAt_1__hI(CurrentlyPressedTouchButtonSingleton__uget_list(this_), l_index)
     Return 0
 End Function
-Function CurrentlyPressedTouchButtonSingleton__m_remove_1__pO(ByVal this_ As LongInt, ByVal p_touchButtonInput As LongInt) As LongInt
+Function CurrentlyPressedTouchButtonSingleton__m_remove_1__pO__xTouchButtonInput(ByVal this_ As LongInt, ByVal p_touchButtonInput As LongInt) As LongInt
     Dim l_touchButtonInput As LongInt = p_touchButtonInput
-    Return jm_remove_1__hO(CurrentlyPressedTouchButtonSingleton__uget_list(this_), l_touchButtonInput)
+    Return jm_remove_1__hO__xTouchButtonInput(CurrentlyPressedTouchButtonSingleton__uget_list(this_), l_touchButtonInput)
     Return 0
 End Function
 Function CurrentlyPressedTouchButtonSingleton__m_get_1__pI(ByVal this_ As LongInt, ByVal p_index As LongInt) As LongInt
@@ -84,14 +84,14 @@ Function CurrentlyPressedTouchButtonSingleton__m_get_1__pI(ByVal this_ As LongIn
     Return jr_aget(jgetf_objectArray(CurrentlyPressedTouchButtonSingleton__uget_list(this_)), l_index)
     Return 0
 End Function
-Function CurrentlyPressedTouchButtonSingleton__m_contains_1__pO(ByVal this_ As LongInt, ByVal p_touchButtonInput As LongInt) As LongInt
+Function CurrentlyPressedTouchButtonSingleton__m_contains_1__pO__xTouchButtonInput(ByVal this_ As LongInt, ByVal p_touchButtonInput As LongInt) As LongInt
     Dim l_touchButtonInput As LongInt = p_touchButtonInput
-    Return jm_contains_1__hO(CurrentlyPressedTouchButtonSingleton__uget_list(this_), l_touchButtonInput)
+    Return jm_contains_1__hO__xTouchButtonInput(CurrentlyPressedTouchButtonSingleton__uget_list(this_), l_touchButtonInput)
     Return 0
 End Function
-Function CurrentlyPressedTouchButtonSingleton__m_add_1__pO(ByVal this_ As LongInt, ByVal p_touchButtonInput As LongInt) As LongInt
+Function CurrentlyPressedTouchButtonSingleton__m_add_1__pO__xTouchButtonInput(ByVal this_ As LongInt, ByVal p_touchButtonInput As LongInt) As LongInt
     Dim l_touchButtonInput As LongInt = p_touchButtonInput
-    jm_add_1__hO(CurrentlyPressedTouchButtonSingleton__uget_list(this_), l_touchButtonInput)
+    jm_add_1__hO__xTouchButtonInput(CurrentlyPressedTouchButtonSingleton__uget_list(this_), l_touchButtonInput)
     If (jexc <> 0) Then
         Return 0
     End If

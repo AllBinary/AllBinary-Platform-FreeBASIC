@@ -68,7 +68,7 @@ Function DestroyedLayerProcessor__s_getInstance_0() As LongInt
     Return DestroyedLayerProcessor__sget_DESTROYED_LAYER_PROCESSOR()
     Return 0
 End Function
-Function DestroyedLayerProcessor__m_process_1__pO(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt) As LongInt
+Function DestroyedLayerProcessor__m_process_1__pO__xAllBinaryLayerManager(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt) As LongInt
     Dim l_allBinaryLayerManager As LongInt = p_allBinaryLayerManager
     Dim l_list As LongInt = jm_getList_0(this_)
     If (jexc <> 0) Then
@@ -90,12 +90,12 @@ Function DestroyedLayerProcessor__m_process_1__pO(ByVal this_ As LongInt, ByVal 
     Dim l_layerInterface As LongInt = 0
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N74046 As Boolean = True
+        Dim jfirst_N74061 As Boolean = True
         Do
-            If (Not jfirst_N74046) Then
+            If (Not jfirst_N74061) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N74046 = False
+            jfirst_N74061 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -105,15 +105,15 @@ Function DestroyedLayerProcessor__m_process_1__pO(ByVal this_ As LongInt, ByVal 
             End If
             If jt(jb((l_layerInterfaceCanBeNull <> 0))) Then
                 l_layerInterface = l_layerInterfaceCanBeNull
-                jm_remove_1__hO(l_allBinaryLayerManager, l_layerInterface)
+                jm_remove_1__hO__xAllBinaryLayer(l_allBinaryLayerManager, l_layerInterface)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                l_destroyedEvent = jm_getInstanceForLayer_1__hO(l_destroyEventCircularStaticPool, l_layerInterface)
+                l_destroyedEvent = jm_getInstanceForLayer_1__hO__xAllBinaryLayer(l_destroyEventCircularStaticPool, l_layerInterface)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                jm_fireEvent_1__hO(l_destroyedEventHandler, l_destroyedEvent)
+                jm_fireEvent_1__hO__xDestroyedEvent(l_destroyedEventHandler, l_destroyedEvent)
                 If (jexc <> 0) Then
                     Exit Do
                 End If

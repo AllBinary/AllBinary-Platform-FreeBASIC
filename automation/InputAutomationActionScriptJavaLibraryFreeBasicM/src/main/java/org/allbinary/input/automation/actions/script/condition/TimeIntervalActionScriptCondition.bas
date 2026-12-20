@@ -61,12 +61,12 @@ Function TimeIntervalActionScriptCondition__init_1(ByVal this_ As LongInt, ByVal
         End If
         Scope
             Dim l_index As LongInt = 0
-            Dim jfirst_N70347 As Boolean = True
+            Dim jfirst_N71645 As Boolean = True
             Do
-                If (Not jfirst_N70347) Then
+                If (Not jfirst_N71645) Then
                     l_index = ji((l_index + 1))
                 End If
-                jfirst_N70347 = False
+                jfirst_N71645 = False
                 If (Not jt(jb((l_index < jm_getLength_0(l_nodeList))))) Then
                     Exit Do
                 End If
@@ -75,11 +75,11 @@ Function TimeIntervalActionScriptCondition__init_1(ByVal this_ As LongInt, ByVal
                     Exit Do
                 End If
                 If jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), TimeIntervalActionScriptConditionData__sget_TIME()) = 0))) Then
-                    Dim l_interval As LongInt = DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode)
+                    Dim l_interval As LongInt = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode)
                     If (jexc <> 0) Then
                         Exit Do
                     End If
-                    jm_setTimeDelayHelper_1__hO(this_, TimeDelayHelper__new_1(Integer__s_valueOfString_1(l_interval)))
+                    jm_setTimeDelayHelper_1__hO__xTimeDelayHelper(this_, TimeDelayHelper__new_1(Integer__s_valueOfString_1(l_interval)))
                     If (jexc <> 0) Then
                         Exit Do
                     End If
@@ -121,7 +121,7 @@ Function TimeIntervalActionScriptCondition__init_0(ByVal this_ As LongInt) As Lo
         Return 0
     End If
     TimeIntervalActionScriptCondition__initFields(this_)
-    jm_setTimeDelayHelper_1__hO(this_, TimeDelayHelper__new_1(0))
+    jm_setTimeDelayHelper_1__hO__xTimeDelayHelper(this_, TimeDelayHelper__new_1(0))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -170,9 +170,9 @@ Function TimeIntervalActionScriptCondition__m_toHashMap_0(ByVal this_ As LongInt
     Return l_hashMap
     Return 0
 End Function
-Function TimeIntervalActionScriptCondition__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function TimeIntervalActionScriptCondition__m_toXmlNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
-    Dim l_node As LongInt = BasicProfileActionScriptCondition__m_toXmlNode_1__hO(this_, l_document)
+    Dim l_node As LongInt = BasicProfileActionScriptCondition__m_toXmlNode_1__hO__xDocument(this_, l_document)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -194,12 +194,12 @@ Function TimeIntervalActionScriptCondition__m_getTimeDelayHelper_0(ByVal this_ A
     Return TimeIntervalActionScriptCondition__uget_timeHelper(this_)
     Return 0
 End Function
-Function TimeIntervalActionScriptCondition__m_setTimeDelayHelper_1__pO(ByVal this_ As LongInt, ByVal p_timeHelper As LongInt) As LongInt
+Function TimeIntervalActionScriptCondition__m_setTimeDelayHelper_1__pO__xTimeDelayHelper(ByVal this_ As LongInt, ByVal p_timeHelper As LongInt) As LongInt
     Dim l_timeHelper As LongInt = p_timeHelper
     TimeIntervalActionScriptCondition__uset_timeHelper(this_, l_timeHelper)
     Return 0
 End Function
-Function TimeIntervalActionScriptCondition__m_shouldProcess_1__pO(ByVal this_ As LongInt, ByVal p_frame As LongInt) As LongInt
+Function TimeIntervalActionScriptCondition__m_shouldProcess_1__pO__xLong(ByVal this_ As LongInt, ByVal p_frame As LongInt) As LongInt
     Dim l_frame As LongInt = p_frame
     Dim l_timeHelper As LongInt = jm_getTimeDelayHelper_0(this_)
     If (jexc <> 0) Then
@@ -210,7 +210,7 @@ Function TimeIntervalActionScriptCondition__m_shouldProcess_1__pO(ByVal this_ As
         If (jexc <> 0) Then
             Return 0
         End If
-        Return BasicProfileActionScriptCondition__m_shouldProcess_1__hO(this_, l_frame)
+        Return BasicProfileActionScriptCondition__m_shouldProcess_1__hO__xLong(this_, l_frame)
     End If
     Return 0
     Return 0

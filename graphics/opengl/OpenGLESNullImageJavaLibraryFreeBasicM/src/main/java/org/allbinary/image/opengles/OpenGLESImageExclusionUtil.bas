@@ -64,7 +64,7 @@ Function OpenGLESImageExclusionUtil__s_getInstance_0() As LongInt
     Return OpenGLESImageExclusionUtil__sget_instance()
     Return 0
 End Function
-Function OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO(ByVal this_ As LongInt, ByVal p_image As LongInt) As LongInt
+Function OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO__xImage(ByVal this_ As LongInt, ByVal p_image As LongInt) As LongInt
     Dim l_image As LongInt = p_image
     Return 0
     Return 0

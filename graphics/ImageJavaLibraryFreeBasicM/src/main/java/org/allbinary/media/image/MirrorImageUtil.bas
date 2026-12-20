@@ -69,7 +69,7 @@ Function MirrorImageUtil__new_0() As LongInt
     End If
     Return this_
 End Function
-Function MirrorImageUtil__m_getImage_3__pOZZ(ByVal this_ As LongInt, ByVal p_bufferedImage As LongInt, ByVal p_verticle As LongInt, ByVal p_horizontal As LongInt) As LongInt
+Function MirrorImageUtil__m_getImage_3__pOZZ__xBufferedImage_boolean_boolean(ByVal this_ As LongInt, ByVal p_bufferedImage As LongInt, ByVal p_verticle As LongInt, ByVal p_horizontal As LongInt) As LongInt
     Dim l_bufferedImage As LongInt = p_bufferedImage
     Dim l_verticle As LongInt = p_verticle
     Dim l_horizontal As LongInt = p_horizontal
@@ -132,7 +132,7 @@ Function MirrorImageUtil__m_getImage_3__pOZZ(ByVal this_ As LongInt, ByVal p_buf
     Return l_newBufferedImage
     Return 0
 End Function
-Function MirrorImageUtil__m_getImages_3__pOZZ(ByVal this_ As LongInt, ByVal p_bufferedImage As LongInt, ByVal p_verticle As LongInt, ByVal p_horizontal As LongInt) As LongInt
+Function MirrorImageUtil__m_getImages_3__pOZZ__xBufferedImage_boolean_boolean(ByVal this_ As LongInt, ByVal p_bufferedImage As LongInt, ByVal p_verticle As LongInt, ByVal p_horizontal As LongInt) As LongInt
     Dim l_bufferedImage As LongInt = p_bufferedImage
     Dim l_verticle As LongInt = p_verticle
     Dim l_horizontal As LongInt = p_horizontal

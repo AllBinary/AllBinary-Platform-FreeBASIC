@@ -64,13 +64,13 @@ Function GameLevelDisplayChangeEventListenersFactory__s_getInstance_0() As LongI
     Return GameLevelDisplayChangeEventListenersFactory__sget_instance()
     Return 0
 End Function
-Function GameLevelDisplayChangeEventListenersFactory__m_add_1__pO(ByVal this_ As LongInt, ByVal p_displayChangeEventListener As LongInt) As LongInt
+Function GameLevelDisplayChangeEventListenersFactory__m_add_1__pO__xDisplayChangeEventListener(ByVal this_ As LongInt, ByVal p_displayChangeEventListener As LongInt) As LongInt
     Dim l_displayChangeEventListener As LongInt = p_displayChangeEventListener
-    jm_add_1__hO(GameLevelDisplayChangeEventListenersFactory__uget_list(this_), l_displayChangeEventListener)
+    jm_add_1__hO__xDisplayChangeEventListener(GameLevelDisplayChangeEventListenersFactory__uget_list(this_), l_displayChangeEventListener)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addListenerInterface_1__hO(DisplayChangeEventHandler__s_getInstance_0(), l_displayChangeEventListener)
+    jm_addListenerInterface_1__hO__xDisplayChangeEventListener(DisplayChangeEventHandler__s_getInstance_0(), l_displayChangeEventListener)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -94,7 +94,7 @@ Function GameLevelDisplayChangeEventListenersFactory__m_clear_0(ByVal this_ As L
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_removeListener_1__hO(l_displayChangeEventHandler, l_displayChangeEventListener)
+            jm_removeListener_1__hO__xDisplayChangeEventListener(l_displayChangeEventHandler, l_displayChangeEventListener)
             If (jexc <> 0) Then
                 Exit Do
             End If

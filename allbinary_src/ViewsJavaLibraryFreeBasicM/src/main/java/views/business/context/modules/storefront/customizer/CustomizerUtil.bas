@@ -65,7 +65,7 @@ Function CustomizerUtil__new_0() As LongInt
     End If
     Return this_
 End Function
-Function CustomizerUtil__m_getTransformInfoInterfaceToCustomize_2__pOO(ByVal this_ As LongInt, ByVal p_customizerTransformInfoInterface As LongInt, ByVal p_transformInfoInterface As LongInt) As LongInt
+Function CustomizerUtil__m_getTransformInfoInterfaceToCustomize_2__pOO__xTransformInfoInterface_TransformInfoInterface(ByVal this_ As LongInt, ByVal p_customizerTransformInfoInterface As LongInt, ByVal p_transformInfoInterface As LongInt) As LongInt
     Dim l_customizerTransformInfoInterface As LongInt = p_customizerTransformInfoInterface
     Dim l_transformInfoInterface As LongInt = p_transformInfoInterface
     If jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) Then
@@ -90,7 +90,7 @@ Function CustomizerUtil__m_getTransformInfoInterfaceToCustomize_2__pOO(ByVal thi
     Return l_customizedTransformInfoInterface
     Return 0
 End Function
-Function CustomizerUtil__m_getTransformInfoObjectConfigComponentNodesToCustomize_2__pOO(ByVal this_ As LongInt, ByVal p_customizerTransformInfoInterface As LongInt, ByVal p_transformInfoInterface As LongInt) As LongInt
+Function CustomizerUtil__m_getTransformInfoObjectConfigComponentNodesToCustomize_2__pOO__xTransformInfoInterface_TransformInfoInterface(ByVal this_ As LongInt, ByVal p_customizerTransformInfoInterface As LongInt, ByVal p_transformInfoInterface As LongInt) As LongInt
     Dim l_customizerTransformInfoInterface As LongInt = p_customizerTransformInfoInterface
     Dim l_transformInfoInterface As LongInt = p_transformInfoInterface
     If jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) Then
@@ -112,10 +112,10 @@ Function CustomizerUtil__m_getTransformInfoObjectConfigComponentNodesToCustomize
     If (jexc <> 0) Then
         Return 0
     End If
-    Return jm_getTransformInfoObjectConfigComponentNodes_1__hO(this_, l_customizedTransformInfoInterface)
+    Return jm_getTransformInfoObjectConfigComponentNodes_1__hO__xTransformInfoInterface(this_, l_customizedTransformInfoInterface)
     Return 0
 End Function
-Function CustomizerUtil__m_getTransformInfoObjectConfigComponentNodes_1__pO(ByVal this_ As LongInt, ByVal p_transformInfoInterface As LongInt) As LongInt
+Function CustomizerUtil__m_getTransformInfoObjectConfigComponentNodes_1__pO__xTransformInfoInterface(ByVal this_ As LongInt, ByVal p_transformInfoInterface As LongInt) As LongInt
     Dim l_transformInfoInterface As LongInt = p_transformInfoInterface
     If jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) Then
         jm_putF_3__hSOS(CustomizerUtil__uget_logUtil(this_), jr_concat(jr_str(!"View Name: "), jm_getName_0(l_transformInfoInterface)), this_, jr_str(!"getTransformInfoObjectConfigComponentNodes()"))
@@ -130,7 +130,7 @@ Function CustomizerUtil__m_getTransformInfoObjectConfigComponentNodes_1__pO(ByVa
     Return jm_getTransforms_0(l_transformInfoObjectConfigInterface)
     Return 0
 End Function
-Function CustomizerUtil__m_getTransformInfoObjectConfigGroupComponentNodes_1__pO(ByVal this_ As LongInt, ByVal p_transformInfoInterface As LongInt) As LongInt
+Function CustomizerUtil__m_getTransformInfoObjectConfigGroupComponentNodes_1__pO__xTransformInfoInterface(ByVal this_ As LongInt, ByVal p_transformInfoInterface As LongInt) As LongInt
     Dim l_transformInfoInterface As LongInt = p_transformInfoInterface
     If jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) Then
         jm_putF_3__hSOS(CustomizerUtil__uget_logUtil(this_), jr_concat(jr_str(!"View Name: "), jm_getName_0(l_transformInfoInterface)), this_, jr_str(!"getTransformInfoObjectConfigComponentNodes()"))
@@ -145,7 +145,7 @@ Function CustomizerUtil__m_getTransformInfoObjectConfigGroupComponentNodes_1__pO
     Return jm_getGroupTransforms_0(l_transformInfoObjectConfigInterface)
     Return 0
 End Function
-Function CustomizerUtil__m_insert_2__pOO(ByVal this_ As LongInt, ByVal p_transformInfoInterface As LongInt, ByVal p_domNodeInterface As LongInt) As LongInt
+Function CustomizerUtil__m_insert_2__pOO__xTransformInfoInterface_DomNodeInterface(ByVal this_ As LongInt, ByVal p_transformInfoInterface As LongInt, ByVal p_domNodeInterface As LongInt) As LongInt
     Dim l_transformInfoInterface As LongInt = p_transformInfoInterface
     Dim l_domNodeInterface As LongInt = p_domNodeInterface
     If jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) Then
@@ -158,7 +158,7 @@ Function CustomizerUtil__m_insert_2__pOO(ByVal this_ As LongInt, ByVal p_transfo
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_allViewsToBeModified As LongInt = jm_getTransformInfoObjectConfigGroupComponentNodes_1__hO(this_, l_transformInfoInterface)
+    Dim l_allViewsToBeModified As LongInt = jm_getTransformInfoObjectConfigGroupComponentNodes_1__hO__xTransformInfoInterface(this_, l_transformInfoInterface)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -166,11 +166,11 @@ Function CustomizerUtil__m_insert_2__pOO(ByVal this_ As LongInt, ByVal p_transfo
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_appendChild_1__hU(l_document, jm_toXmlNode_1__hO(l_domNodeInterface, l_document))
+    jm_appendChild_1__hU(l_document, jm_toXmlNode_1__hO__xDocument(l_domNodeInterface, l_document))
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_documentString As LongInt = XmlDocumentHelper__s_toString_1__hO(l_document)
+    Dim l_documentString As LongInt = XmlDocumentHelper__s_toString_1__hO__xDocument(l_document)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -210,12 +210,12 @@ Function CustomizerUtil__m_insert_2__pOO(ByVal this_ As LongInt, ByVal p_transfo
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N75553 As Boolean = True
+        Dim jfirst_N76681 As Boolean = True
         Do
-            If (Not jfirst_N75553) Then
+            If (Not jfirst_N76681) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N75553 = False
+            jfirst_N76681 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -318,7 +318,7 @@ Function CustomizerUtil__m_insert_2__pOO(ByVal this_ As LongInt, ByVal p_transfo
                         Exit Do
                     End If
                 End If
-                jm_write_2__hOS(this_, l_specifiedTransformInfoInterface, l_documentString)
+                jm_write_2__hOS__xTransformInfoInterface_String(this_, l_specifiedTransformInfoInterface, l_documentString)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -330,7 +330,7 @@ Function CustomizerUtil__m_insert_2__pOO(ByVal this_ As LongInt, ByVal p_transfo
     End If
     Return 0
 End Function
-Function CustomizerUtil__m_write_2__pOS(ByVal this_ As LongInt, ByVal p_specifiedTransformInfoInterface As LongInt, ByVal p_documentString As LongInt) As LongInt
+Function CustomizerUtil__m_write_2__pOS__xTransformInfoInterface_String(ByVal this_ As LongInt, ByVal p_specifiedTransformInfoInterface As LongInt, ByVal p_documentString As LongInt) As LongInt
     Dim l_specifiedTransformInfoInterface As LongInt = p_specifiedTransformInfoInterface
     Dim l_documentString As LongInt = p_documentString
     If jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) Then
@@ -353,7 +353,7 @@ Function CustomizerUtil__m_write_2__pOS(ByVal this_ As LongInt, ByVal p_specifie
     End If
     Return 0
 End Function
-Function CustomizerUtil__m_getViewDataForComponentsInObjectConfig_1__pO(ByVal this_ As LongInt, ByVal p_transformInfoInterface As LongInt) As LongInt
+Function CustomizerUtil__m_getViewDataForComponentsInObjectConfig_1__pO__xTransformInfoInterface(ByVal this_ As LongInt, ByVal p_transformInfoInterface As LongInt) As LongInt
     Dim l_transformInfoInterface As LongInt = p_transformInfoInterface
     If jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) Then
         jm_putF_3__hSOS(CustomizerUtil__uget_logUtil(this_), jr_concat(jr_str(!"View Name: "), jm_getName_0(l_transformInfoInterface)), this_, jr_str(!"getViewDataForComponentsInObjectConfig()"))
@@ -379,12 +379,12 @@ Function CustomizerUtil__m_getViewDataForComponentsInObjectConfig_1__pO(ByVal th
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N77610 As Boolean = True
+        Dim jfirst_N78738 As Boolean = True
         Do
-            If (Not jfirst_N77610) Then
+            If (Not jfirst_N78738) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N77610 = False
+            jfirst_N78738 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If

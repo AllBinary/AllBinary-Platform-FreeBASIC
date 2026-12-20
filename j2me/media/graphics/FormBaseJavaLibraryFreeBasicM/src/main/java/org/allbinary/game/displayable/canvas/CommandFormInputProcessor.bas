@@ -132,7 +132,7 @@ Function CommandFormInputProcessor__m_processCommand_0(ByVal this_ As LongInt) A
             Return 0
         End If
     Else
-        jm_runTask_1__hO(PrimaryThreadPool__s_getInstance_0(), CommandRunnable__new_2(this_, l_command))
+        jm_runTask_1__hO__xCommandRunnable(PrimaryThreadPool__s_getInstance_0(), CommandRunnable__new_2(this_, l_command))
         If (jexc <> 0) Then
             Return 0
         End If
@@ -162,12 +162,12 @@ Function CommandFormInputProcessor__m_processInputList_0(ByVal this_ As LongInt)
         Dim l_gameKeyEvent As LongInt = 0
         Scope
             Dim l_index As LongInt = 0
-            Dim jfirst_N83522 As Boolean = True
+            Dim jfirst_N83635 As Boolean = True
             Do
-                If (Not jfirst_N83522) Then
+                If (Not jfirst_N83635) Then
                     l_index = ji((l_index + 1))
                 End If
-                jfirst_N83522 = False
+                jfirst_N83635 = False
                 If (Not jt(jb((l_index < l_size)))) Then
                     Exit Do
                 End If
@@ -224,7 +224,7 @@ Function CommandFormInputProcessor__m_processMotionInputs_0(ByVal this_ As LongI
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_processMotionInput_1__hO(this_, l_motionGestureEvent)
+        jm_processMotionInput_1__hO__xMotionGestureEvent(this_, l_motionGestureEvent)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -236,7 +236,7 @@ Function CommandFormInputProcessor__m_processMotionInputs_0(ByVal this_ As LongI
     Return l_lastIndex
     Return 0
 End Function
-Function CommandFormInputProcessor__m_processMotionInput_1__pO(ByVal this_ As LongInt, ByVal p_motionGestureEvent As LongInt) As LongInt
+Function CommandFormInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent(ByVal this_ As LongInt, ByVal p_motionGestureEvent As LongInt) As LongInt
     Dim l_motionGestureEvent As LongInt = p_motionGestureEvent
     Dim l_touchMotionGestureFactory As LongInt = TouchMotionGestureFactory__s_getInstance_0()
     If (jexc <> 0) Then
@@ -251,8 +251,8 @@ Function CommandFormInputProcessor__m_processMotionInput_1__pO(ByVal this_ As Lo
         If (jexc <> 0) Then
             Return 0
         End If
-        If jt(jm_isInForm_1__hO(CommandFormInputProcessor__uget_form(this_), l_point)) Then
-            Dim l_index As LongInt = jm_getSelectedIndexForPoint_1__hO(CommandFormInputProcessor__uget_form(this_), l_point)
+        If jt(jm_isInForm_1__hO__xGPoint(CommandFormInputProcessor__uget_form(this_), l_point)) Then
+            Dim l_index As LongInt = jm_getSelectedIndexForPoint_1__hO__xGPoint(CommandFormInputProcessor__uget_form(this_), l_point)
             If (jexc <> 0) Then
                 Return 0
             End If

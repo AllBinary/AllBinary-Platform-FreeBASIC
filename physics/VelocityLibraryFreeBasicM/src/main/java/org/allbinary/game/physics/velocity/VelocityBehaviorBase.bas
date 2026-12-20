@@ -43,19 +43,19 @@ Function VelocityBehaviorBase__new_0() As LongInt
     End If
     Return this_
 End Function
-Function VelocityBehaviorBase__m_reduce_3__pOII(ByVal this_ As LongInt, ByVal p_velocityProperties As LongInt, ByVal p_nominator As LongInt, ByVal p_denominator As LongInt) As LongInt
+Function VelocityBehaviorBase__m_reduce_3__pOII__xBasicVelocityProperties_int_int(ByVal this_ As LongInt, ByVal p_velocityProperties As LongInt, ByVal p_nominator As LongInt, ByVal p_denominator As LongInt) As LongInt
     Dim l_velocityProperties As LongInt = p_velocityProperties
     Dim l_nominator As LongInt = p_nominator
     Dim l_denominator As LongInt = p_denominator
     Return 0
 End Function
-Function VelocityBehaviorBase__m_reduceX_3__pOII(ByVal this_ As LongInt, ByVal p_velocityProperties As LongInt, ByVal p_nominator As LongInt, ByVal p_denominator As LongInt) As LongInt
+Function VelocityBehaviorBase__m_reduceX_3__pOII__xBasicVelocityProperties_int_int(ByVal this_ As LongInt, ByVal p_velocityProperties As LongInt, ByVal p_nominator As LongInt, ByVal p_denominator As LongInt) As LongInt
     Dim l_velocityProperties As LongInt = p_velocityProperties
     Dim l_nominator As LongInt = p_nominator
     Dim l_denominator As LongInt = p_denominator
     Return 0
 End Function
-Function VelocityBehaviorBase__m_reduceY_3__pOII(ByVal this_ As LongInt, ByVal p_velocityProperties As LongInt, ByVal p_nominator As LongInt, ByVal p_denominator As LongInt) As LongInt
+Function VelocityBehaviorBase__m_reduceY_3__pOII__xBasicVelocityProperties_int_int(ByVal this_ As LongInt, ByVal p_velocityProperties As LongInt, ByVal p_nominator As LongInt, ByVal p_denominator As LongInt) As LongInt
     Dim l_velocityProperties As LongInt = p_velocityProperties
     Dim l_nominator As LongInt = p_nominator
     Dim l_denominator As LongInt = p_denominator

@@ -72,7 +72,7 @@ Function InventorySearchProductUtil__s_getInstance_0() As LongInt
     Return InventorySearchProductUtil__sget_instance()
     Return 0
 End Function
-Function InventorySearchProductUtil__m_getProduct_3__pOOS(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_searchRequest As LongInt, ByVal p_product As LongInt) As LongInt
+Function InventorySearchProductUtil__m_getProduct_3__pOOS__xAbeClientInformationInterface_SearchRequest_String(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_searchRequest As LongInt, ByVal p_product As LongInt) As LongInt
     Dim l_abeClientInformation As LongInt = p_abeClientInformation
     Dim l_searchRequest As LongInt = p_searchRequest
     Dim l_product As LongInt = p_product
@@ -86,7 +86,7 @@ Function InventorySearchProductUtil__m_getProduct_3__pOOS(ByVal this_ As LongInt
             Exit Do
         End If
         If jt(jb((l_itemInterface <> 0))) Then
-            Dim l_viewDocumentInterface As LongInt = TransformStoreDocumentFactory__s_getInstance_1__hO(l_searchRequest)
+            Dim l_viewDocumentInterface As LongInt = TransformStoreDocumentFactory__s_getInstance_1__hO__xSearchRequest(l_searchRequest)
             If (jexc <> 0) Then
                 Exit Do
             End If

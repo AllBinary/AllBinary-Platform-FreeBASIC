@@ -140,12 +140,12 @@ Function CategoryRequestHelper__m_getXmlData_0(ByVal this_ As LongInt) As LongIn
                 Exit Do
             End If
             If jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPER(LogConfigTypeFactory__s_getInstance_0()))) Then
-                jm_putF_3__hSOS(CategoryRequestHelper__uget_logUtil(this_), XmlDocumentHelper__s_toString_1__hO(l_document), this_, jr_str(!"getXmlData()"))
+                jm_putF_3__hSOS(CategoryRequestHelper__uget_logUtil(this_), XmlDocumentHelper__s_toString_1__hO__xDocument(l_document), this_, jr_str(!"getXmlData()"))
                 If (jexc <> 0) Then
                     Exit Do
                 End If
             End If
-            jm_setCategoryLoader_1__hO(this_, l_requestNode)
+            jm_setCategoryLoader_1__hO__xNode(this_, l_requestNode)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -157,7 +157,7 @@ Function CategoryRequestHelper__m_getXmlData_0(ByVal this_ As LongInt) As LongIn
             If (jexc <> 0) Then
                 Exit Do
             End If
-            CategoryRequestHelper__uset_categoryInterface(this_, jm_getRootInstanceFromNode_1__hO(StoreCategoryFactory__new_1(CategoryRequestHelper__uget_transformInfoInterface(this_)), l_categoryNode))
+            CategoryRequestHelper__uset_categoryInterface(this_, jm_getRootInstanceFromNode_1__hO__xNode(StoreCategoryFactory__new_1(CategoryRequestHelper__uget_transformInfoInterface(this_)), l_categoryNode))
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -186,7 +186,7 @@ Function CategoryRequestHelper__m_getXmlData_0(ByVal this_ As LongInt) As LongIn
                         Exit Do
                     End If
                 End If
-                CategoryRequestHelper__uset_childCategoryInterface(this_, jm_getInstance_1__hO(StoreCategoryFactory__new_1(CategoryRequestHelper__uget_transformInfoInterface(this_)), l_childCategoryNode))
+                CategoryRequestHelper__uset_childCategoryInterface(this_, jm_getInstance_1__hO__xNode(StoreCategoryFactory__new_1(CategoryRequestHelper__uget_transformInfoInterface(this_)), l_childCategoryNode))
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -221,14 +221,14 @@ Function CategoryRequestHelper__m_getXmlData_0(ByVal this_ As LongInt) As LongIn
     End If
     Return 0
 End Function
-Function CategoryRequestHelper__m_setCategoryLoader_1__pO(ByVal this_ As LongInt, ByVal p_requestNode As LongInt) As LongInt
+Function CategoryRequestHelper__m_setCategoryLoader_1__pO__xNode(ByVal this_ As LongInt, ByVal p_requestNode As LongInt) As LongInt
     Dim l_requestNode As LongInt = p_requestNode
     Dim l_storeNameNode As LongInt = DomSearchHelper__s_getNode_2__hSU(jgetf_NAME(StoreFrontData__s_getInstance_0()), jm_getChildNodes_0(l_requestNode))
     If (jexc <> 0) Then
         Return 0
     End If
     If jt(jb((l_storeNameNode <> 0))) Then
-        Dim l_storeName As LongInt = DomNodeHelper__s_getTextNodeValue_1__hO(l_storeNameNode)
+        Dim l_storeName As LongInt = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_storeNameNode)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -251,7 +251,7 @@ Function CategoryRequestHelper__m_setCategoryLoader_1__pO(ByVal this_ As LongInt
             If (jexc <> 0) Then
                 Return 0
             End If
-            CategoryRequestHelper__uset_categoryLoaderInterface(this_, CategoryLoaderFactory__s_getInstance_1__hO(l_storeCategoryFactory))
+            CategoryRequestHelper__uset_categoryLoaderInterface(this_, CategoryLoaderFactory__s_getInstance_1__hO__xStoreCategoryFactory(l_storeCategoryFactory))
             If (jexc <> 0) Then
                 Return 0
             End If
@@ -372,7 +372,7 @@ Function CategoryRequestHelper__m_viewCategory_0(ByVal this_ As LongInt) As Long
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_xmlString As LongInt = XmlDocumentHelper__s_toString_1__hO(l_document)
+        Dim l_xmlString As LongInt = XmlDocumentHelper__s_toString_1__hO__xDocument(l_document)
         If (jexc <> 0) Then
             Exit Do
         End If

@@ -87,12 +87,12 @@ Function FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getRectangleXY_3__
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N69182 As Boolean = True
+        Dim jfirst_N69194 As Boolean = True
         Do
-            If (Not jfirst_N69182) Then
+            If (Not jfirst_N69194) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N69182 = False
+            jfirst_N69194 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -148,12 +148,12 @@ Function FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationI
     Dim l_animationInterfaceFactoryInterface As LongInt = 0
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N70174 As Boolean = True
+        Dim jfirst_N70186 As Boolean = True
         Do
-            If (Not jfirst_N70174) Then
+            If (Not jfirst_N70186) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N70174 = False
+            jfirst_N70186 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -162,7 +162,7 @@ Function FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationI
                 Exit Do
             End If
             If jt(jm_isFeature_0(l_featureInterface)) Then
-                jm_add_1__hO(l_resourceTypeAvailableList, l_featureInterface)
+                jm_add_1__hO__xFeatureResourceAnimationInterfaceFactoryInterface(l_resourceTypeAvailableList, l_featureInterface)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -215,12 +215,12 @@ Function FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationI
         End If
         Scope
             Dim l_index As LongInt = 0
-            Dim jfirst_N71419 As Boolean = True
+            Dim jfirst_N71431 As Boolean = True
             Do
-                If (Not jfirst_N71419) Then
+                If (Not jfirst_N71431) Then
                     l_index = ji((l_index + 1))
                 End If
-                jfirst_N71419 = False
+                jfirst_N71431 = False
                 If (Not jt(jb((l_index < l_size2)))) Then
                     Exit Do
                 End If
@@ -247,12 +247,12 @@ Function FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationI
         End If
         Scope
             Dim l_index As LongInt = 0
-            Dim jfirst_N71660 As Boolean = True
+            Dim jfirst_N71672 As Boolean = True
             Do
-                If (Not jfirst_N71660) Then
+                If (Not jfirst_N71672) Then
                     l_index = ji((l_index + 1))
                 End If
-                jfirst_N71660 = False
+                jfirst_N71672 = False
                 If (Not jt(jb((l_index < l_size)))) Then
                     Exit Do
                 End If
@@ -265,7 +265,7 @@ Function FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationI
                     Exit Do
                 End If
                 If jt(jm_isFeature_0(l_featureInterface)) Then
-                    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), l_featureInterface))
+                    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xFeatureResourceAnimationInterfaceFactoryInterface(StringUtil__s_getInstance_0(), l_featureInterface))
                     If (jexc <> 0) Then
                         Exit Do
                     End If
@@ -298,12 +298,12 @@ Function FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationI
         End If
         Scope
             Dim l_index As LongInt = 0
-            Dim jfirst_N70538 As Boolean = True
+            Dim jfirst_N70550 As Boolean = True
             Do
-                If (Not jfirst_N70538) Then
+                If (Not jfirst_N70550) Then
                     l_index = ji((l_index + 1))
                 End If
-                jfirst_N70538 = False
+                jfirst_N70550 = False
                 If (Not jt(jb((l_index < l_size)))) Then
                     Exit Do
                 End If

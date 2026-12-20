@@ -216,7 +216,7 @@ Function Health__m_getHealth_0(ByVal this_ As LongInt) As LongInt
     Return Health__uget_health(this_)
     Return 0
 End Function
-Function Health__m_addListener_1__pO(ByVal this_ As LongInt, ByVal p_healthGraphic As LongInt) As LongInt
+Function Health__m_addListener_1__pO__xHealthListenerInterface(ByVal this_ As LongInt, ByVal p_healthGraphic As LongInt) As LongInt
     Dim l_healthGraphic As LongInt = p_healthGraphic
     Health__uset_healthListenerInterface(this_, l_healthGraphic)
     Return 0

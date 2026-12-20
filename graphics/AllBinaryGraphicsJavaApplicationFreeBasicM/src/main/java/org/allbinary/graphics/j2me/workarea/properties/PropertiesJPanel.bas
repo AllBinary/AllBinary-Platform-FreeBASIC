@@ -49,9 +49,9 @@ Function PropertiesJPanel__new_0() As LongInt
     End If
     Return this_
 End Function
-Function PropertiesJPanel__m_set_1__pO(ByVal this_ As LongInt, ByVal p_panel As LongInt) As LongInt
+Function PropertiesJPanel__m_set_1__pO__xJPanel(ByVal this_ As LongInt, ByVal p_panel As LongInt) As LongInt
     Dim l_panel As LongInt = p_panel
-    jm_add_1__hO(PropertiesJPanel__uget_workAreaPropertiesJPanel(this_), l_panel)
+    jm_add_1__hO__xJPanel(PropertiesJPanel__uget_workAreaPropertiesJPanel(this_), l_panel)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -114,11 +114,11 @@ Function PropertiesJPanel__m_initComponents_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    PropertiesJPanel__u_setLayout_1__hO(this_, GridLayout__new_2(2, 1))
+    PropertiesJPanel__u_setLayout_1__hO__xGridLayout(this_, GridLayout__new_2(2, 1))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setLayout_1__hO(PropertiesJPanel__uget_workAreaPropertiesJPanel(this_), GridLayout__new_0())
+    jm_setLayout_1__hO__xGridLayout(PropertiesJPanel__uget_workAreaPropertiesJPanel(this_), GridLayout__new_0())
     If (jexc <> 0) Then
         Return 0
     End If
@@ -126,11 +126,11 @@ Function PropertiesJPanel__m_initComponents_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setLayout_1__hO(PropertiesJPanel__uget_modifierJPanel(this_), GridLayout__new_2(6, 0))
+    jm_setLayout_1__hO__xGridLayout(PropertiesJPanel__uget_modifierJPanel(this_), GridLayout__new_2(6, 0))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setFont_1__hO(PropertiesJPanel__uget_copyVerticalJButton(this_), Font__new_3(jr_str(!"Dialog"), 0, 10))
+    jm_setFont_1__hO__xFont(PropertiesJPanel__uget_copyVerticalJButton(this_), Font__new_3(jr_str(!"Dialog"), 0, 10))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -142,7 +142,7 @@ Function PropertiesJPanel__m_initComponents_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setFont_1__hO(PropertiesJPanel__uget_copyHorizontalJButton(this_), Font__new_3(jr_str(!"Dialog"), 0, 10))
+    jm_setFont_1__hO__xFont(PropertiesJPanel__uget_copyHorizontalJButton(this_), Font__new_3(jr_str(!"Dialog"), 0, 10))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -154,11 +154,11 @@ Function PropertiesJPanel__m_initComponents_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setLayout_1__hO(PropertiesJPanel__uget_rotateJPanel(this_), GridLayout__new_2(1, 2))
+    jm_setLayout_1__hO__xGridLayout(PropertiesJPanel__uget_rotateJPanel(this_), GridLayout__new_2(1, 2))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setFont_1__hO(PropertiesJPanel__uget_rotateJButton(this_), Font__new_3(jr_str(!"Dialog"), 0, 10))
+    jm_setFont_1__hO__xFont(PropertiesJPanel__uget_rotateJButton(this_), Font__new_3(jr_str(!"Dialog"), 0, 10))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -182,11 +182,11 @@ Function PropertiesJPanel__m_initComponents_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setLayout_1__hO(PropertiesJPanel__uget_jPanel7(this_), GridLayout__new_2(1, 2))
+    jm_setLayout_1__hO__xGridLayout(PropertiesJPanel__uget_jPanel7(this_), GridLayout__new_2(1, 2))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setFont_1__hO(PropertiesJPanel__uget_upJButton(this_), Font__new_3(jr_str(!"Dialog"), 0, 10))
+    jm_setFont_1__hO__xFont(PropertiesJPanel__uget_upJButton(this_), Font__new_3(jr_str(!"Dialog"), 0, 10))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -198,7 +198,7 @@ Function PropertiesJPanel__m_initComponents_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setFont_1__hO(PropertiesJPanel__uget_downJButton(this_), Font__new_3(jr_str(!"Dialog"), 0, 10))
+    jm_setFont_1__hO__xFont(PropertiesJPanel__uget_downJButton(this_), Font__new_3(jr_str(!"Dialog"), 0, 10))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -214,11 +214,11 @@ Function PropertiesJPanel__m_initComponents_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setLayout_1__hO(PropertiesJPanel__uget_jPanel8(this_), GridLayout__new_2(1, 2))
+    jm_setLayout_1__hO__xGridLayout(PropertiesJPanel__uget_jPanel8(this_), GridLayout__new_2(1, 2))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setFont_1__hO(PropertiesJPanel__uget_leftJButton(this_), Font__new_3(jr_str(!"Dialog"), 0, 10))
+    jm_setFont_1__hO__xFont(PropertiesJPanel__uget_leftJButton(this_), Font__new_3(jr_str(!"Dialog"), 0, 10))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -230,7 +230,7 @@ Function PropertiesJPanel__m_initComponents_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setFont_1__hO(PropertiesJPanel__uget_rightJButton(this_), Font__new_3(jr_str(!"Dialog"), 0, 10))
+    jm_setFont_1__hO__xFont(PropertiesJPanel__uget_rightJButton(this_), Font__new_3(jr_str(!"Dialog"), 0, 10))
     If (jexc <> 0) Then
         Return 0
     End If

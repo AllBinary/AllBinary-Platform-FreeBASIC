@@ -63,7 +63,7 @@ Function PaymentGatewayEntity__new_0() As LongInt
     End If
     Return this_
 End Function
-Function PaymentGatewayEntity__m_add_1__pO(ByVal this_ As LongInt, ByVal p_paymentGatewayInterface As LongInt) As LongInt
+Function PaymentGatewayEntity__m_add_1__pO__xPaymentGatewayInterface(ByVal this_ As LongInt, ByVal p_paymentGatewayInterface As LongInt) As LongInt
     Dim l_paymentGatewayInterface As LongInt = p_paymentGatewayInterface
     Do
         If jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) Then
@@ -100,7 +100,7 @@ Function PaymentGatewayEntity__m_add_1__pO(ByVal this_ As LongInt, ByVal p_payme
         If (jexc <> 0) Then
             Exit Do
         End If
-        AbSqlBean__m_insert_1__hO(this_, l_vector)
+        AbSqlBean__m_insert_1__hO__xBasicArrayList(this_, l_vector)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -127,7 +127,7 @@ Function PaymentGatewayEntity__m_add_1__pO(ByVal this_ As LongInt, ByVal p_payme
     End If
     Return 0
 End Function
-Function PaymentGatewayEntity__m_update_1__pO(ByVal this_ As LongInt, ByVal p_paymentGatewayInterface As LongInt) As LongInt
+Function PaymentGatewayEntity__m_update_1__pO__xPaymentGatewayInterface(ByVal this_ As LongInt, ByVal p_paymentGatewayInterface As LongInt) As LongInt
     Dim l_paymentGatewayInterface As LongInt = p_paymentGatewayInterface
     Do
         Dim l_calendar As LongInt = Calendar__s_getInstance_0()
@@ -164,7 +164,7 @@ Function PaymentGatewayEntity__m_update_1__pO(ByVal this_ As LongInt, ByVal p_pa
         If (jexc <> 0) Then
             Exit Do
         End If
-        AbSqlBean__m_updateWhere_2__hOO(this_, l_whereKeyValuePairs, l_updateHashMap)
+        AbSqlBean__m_updateWhere_2__hOO__xHashMap_HashMap(this_, l_whereKeyValuePairs, l_updateHashMap)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -191,7 +191,7 @@ Function PaymentGatewayEntity__m_update_1__pO(ByVal this_ As LongInt, ByVal p_pa
     End If
     Return 0
 End Function
-Function PaymentGatewayEntity__m_getPaymentGatewayInterface_2__pSO(ByVal this_ As LongInt, ByVal p_storeName As LongInt, ByVal p_paymentType As LongInt) As LongInt
+Function PaymentGatewayEntity__m_getPaymentGatewayInterface_2__pSO__xString_BasicPaymentType(ByVal this_ As LongInt, ByVal p_storeName As LongInt, ByVal p_paymentType As LongInt) As LongInt
     Dim l_storeName As LongInt = p_storeName
     Dim l_paymentType As LongInt = p_paymentType
     Do
@@ -211,7 +211,7 @@ Function PaymentGatewayEntity__m_getPaymentGatewayInterface_2__pSO(ByVal this_ A
         If (jexc <> 0) Then
             Exit Do
         End If
-        l_paymentGatewayHashMap = AbSqlBean__m_getRow_1__hO(this_, l_whereKeyAndValue)
+        l_paymentGatewayHashMap = AbSqlBean__m_getRow_1__hO__xHashMap(this_, l_whereKeyAndValue)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -308,7 +308,7 @@ Function PaymentGatewayEntity__m_getPaymentGatewayInterface_2__pSO(ByVal this_ A
             If (jexc <> 0) Then
                 Exit Do
             End If
-            Dim l_paymentGatewayInterface As LongInt = jm_getInstance_1__hO(PaymentGatewayInterfaceFactory__new_0(), l_paymentGatewayHashMap)
+            Dim l_paymentGatewayInterface As LongInt = jm_getInstance_1__hO__xHashMap(PaymentGatewayInterfaceFactory__new_0(), l_paymentGatewayHashMap)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -320,7 +320,7 @@ Function PaymentGatewayEntity__m_getPaymentGatewayInterface_2__pSO(ByVal this_ A
             End If
             Return l_paymentGatewayInterface
         Else
-            Return jm_getInstance_1__hO(PaymentGatewayInterfaceFactory__new_0(), l_paymentType)
+            Return jm_getInstance_1__hO__xBasicPaymentType(PaymentGatewayInterfaceFactory__new_0(), l_paymentType)
         End If
         Exit Do
     Loop
@@ -379,7 +379,7 @@ Function PaymentGatewayEntity__m_findPaymentTypeVectorByStore_1__pS(ByVal this_ 
                     If (jexc <> 0) Then
                         Exit Do
                     End If
-                    jm_add_1__hO(l_paymentGatewayVector, l_paymentType)
+                    jm_add_1__hO__xBasicPaymentType(l_paymentGatewayVector, l_paymentType)
                     If (jexc <> 0) Then
                         Exit Do
                     End If
@@ -416,7 +416,7 @@ Function PaymentGatewayEntity__m_findPaymentTypeVectorByStore_1__pS(ByVal this_ 
     End If
     Return 0
 End Function
-Function PaymentGatewayEntity__m_remove_2__pSO(ByVal this_ As LongInt, ByVal p_storeName As LongInt, ByVal p_paymentType As LongInt) As LongInt
+Function PaymentGatewayEntity__m_remove_2__pSO__xString_BasicPaymentType(ByVal this_ As LongInt, ByVal p_storeName As LongInt, ByVal p_paymentType As LongInt) As LongInt
     Dim l_storeName As LongInt = p_storeName
     Dim l_paymentType As LongInt = p_paymentType
     Do
@@ -432,7 +432,7 @@ Function PaymentGatewayEntity__m_remove_2__pSO(ByVal this_ As LongInt, ByVal p_s
         If (jexc <> 0) Then
             Exit Do
         End If
-        AbSqlBean__m_deleteWhere_1__hO(this_, l_whereHashMap)
+        AbSqlBean__m_deleteWhere_1__hO__xHashMap(this_, l_whereHashMap)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -492,7 +492,7 @@ Function PaymentGatewayEntity__m_createTableStatement_0(ByVal this_ As LongInt) 
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_append_1__hU(l_stringBuffer, jgetf_NAME(StoreFrontData__s_getInstance_0()))
+    jm_append_1__hS(l_stringBuffer, jgetf_NAME(StoreFrontData__s_getInstance_0()))
     If (jexc <> 0) Then
         Return 0
     End If

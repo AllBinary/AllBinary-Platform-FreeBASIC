@@ -57,7 +57,7 @@ Function NoShippingModule__new_0() As LongInt
     End If
     Return this_
 End Function
-Function NoShippingModule__m_getCost_1__pO(ByVal this_ As LongInt, ByVal p_order As LongInt) As LongInt
+Function NoShippingModule__m_getCost_1__pO__xOrderInterface(ByVal this_ As LongInt, ByVal p_order As LongInt) As LongInt
     Dim l_order As LongInt = p_order
     Return Money__new_0()
     Return 0

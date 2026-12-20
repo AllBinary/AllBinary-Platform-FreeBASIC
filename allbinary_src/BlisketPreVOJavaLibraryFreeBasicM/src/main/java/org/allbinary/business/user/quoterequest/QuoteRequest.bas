@@ -56,23 +56,23 @@ Function QuoteRequest__init_2(ByVal this_ As LongInt, ByVal p_userName As LongIn
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setProjectInfo_1__hO(this_, jm_getParameter_1__hS(l_request, jgetf_PROJECT_INFO(l_quoteRequestData)))
+    jm_setProjectInfo_1__hO__xString(this_, jm_getParameter_1__hS(l_request, jgetf_PROJECT_INFO(l_quoteRequestData)))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setUserComments_1__hO(this_, jm_getParameter_1__hS(l_request, jgetf_CUSTOMER_COMMENTS(l_quoteRequestData)))
+    jm_setUserComments_1__hO__xString(this_, jm_getParameter_1__hS(l_request, jgetf_CUSTOMER_COMMENTS(l_quoteRequestData)))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setBudget_1__hO(this_, jm_getParameter_1__hS(l_request, jgetf_BUDGET(l_quoteRequestData)))
+    jm_setBudget_1__hO__xString(this_, jm_getParameter_1__hS(l_request, jgetf_BUDGET(l_quoteRequestData)))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setTimeFrame_1__hO(this_, jm_getParameter_1__hS(l_request, jgetf_TIMEFRAME(l_quoteRequestData)))
+    jm_setTimeFrame_1__hO__xString(this_, jm_getParameter_1__hS(l_request, jgetf_TIMEFRAME(l_quoteRequestData)))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setComments_1__hO(this_, jm_getParameter_1__hS(l_request, jgetf_COMMENTS(l_quoteRequestData)))
+    jm_setComments_1__hO__xString(this_, jm_getParameter_1__hS(l_request, jgetf_COMMENTS(l_quoteRequestData)))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -108,27 +108,27 @@ Function QuoteRequest__init_1(ByVal this_ As LongInt, ByVal p_hashMap As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setUserName_1__hO(this_, jm_get_1__hS(l_hashMap, UserData__sget_USERNAME()))
+    jm_setUserName_1__hO__xString(this_, jm_get_1__hS(l_hashMap, UserData__sget_USERNAME()))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setProjectInfo_1__hO(this_, jm_get_1__hS(l_hashMap, jgetf_PROJECT_INFO(l_quoteRequestData)))
+    jm_setProjectInfo_1__hO__xString(this_, jm_get_1__hS(l_hashMap, jgetf_PROJECT_INFO(l_quoteRequestData)))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setUserComments_1__hO(this_, jm_get_1__hS(l_hashMap, jgetf_CUSTOMER_COMMENTS(l_quoteRequestData)))
+    jm_setUserComments_1__hO__xString(this_, jm_get_1__hS(l_hashMap, jgetf_CUSTOMER_COMMENTS(l_quoteRequestData)))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setBudget_1__hO(this_, jm_get_1__hS(l_hashMap, jgetf_BUDGET(l_quoteRequestData)))
+    jm_setBudget_1__hO__xString(this_, jm_get_1__hS(l_hashMap, jgetf_BUDGET(l_quoteRequestData)))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setTimeFrame_1__hO(this_, jm_get_1__hS(l_hashMap, jgetf_TIMEFRAME(l_quoteRequestData)))
+    jm_setTimeFrame_1__hO__xString(this_, jm_get_1__hS(l_hashMap, jgetf_TIMEFRAME(l_quoteRequestData)))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setComments_1__hO(this_, jm_get_1__hS(l_hashMap, jgetf_COMMENTS(l_quoteRequestData)))
+    jm_setComments_1__hO__xString(this_, jm_get_1__hS(l_hashMap, jgetf_COMMENTS(l_quoteRequestData)))
     If (jexc <> 0) Then
         Return 0
     End If

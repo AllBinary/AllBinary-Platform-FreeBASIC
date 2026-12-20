@@ -48,7 +48,7 @@ Function WizardWebStoreAdminUserFactory__m_getInstance_0(ByVal this_ As LongInt)
     Return WizardWebStoreAdminUser__new_0()
     Return 0
 End Function
-Function WizardWebStoreAdminUserFactory__m_getInstance_1__pO(ByVal this_ As LongInt, ByVal p_hashMap As LongInt) As LongInt
+Function WizardWebStoreAdminUserFactory__m_getInstance_1__pO__xHashMap(ByVal this_ As LongInt, ByVal p_hashMap As LongInt) As LongInt
     Dim l_hashMap As LongInt = p_hashMap
     Return WizardWebStoreAdminUser__new_1(l_hashMap)
     Return 0

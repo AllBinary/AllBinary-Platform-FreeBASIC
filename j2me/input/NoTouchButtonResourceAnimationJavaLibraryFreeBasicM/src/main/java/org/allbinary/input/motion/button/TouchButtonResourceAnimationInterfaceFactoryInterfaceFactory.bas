@@ -58,7 +58,7 @@ Function TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_init_1_
     End If
     Return 0
 End Function
-Function TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI(ByVal this_ As LongInt, ByVal p_imageCache As LongInt, ByVal p_level As LongInt) As LongInt
+Function TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI__xImageCache_int(ByVal this_ As LongInt, ByVal p_imageCache As LongInt, ByVal p_level As LongInt) As LongInt
     Dim l_imageCache As LongInt = p_imageCache
     Dim l_level As LongInt = p_level
     If jt(jm_isInitialized_0(this_)) Then

@@ -54,9 +54,9 @@ Function HtmlTags__m_get_1__pI(ByVal this_ As LongInt, ByVal p_index As LongInt)
     Return jm_get_1__hI(HtmlTags__uget_htmlTagVector(this_), l_index)
     Return 0
 End Function
-Function HtmlTags__m_add_1__pO(ByVal this_ As LongInt, ByVal p_htmlTag As LongInt) As LongInt
+Function HtmlTags__m_add_1__pO__xHtmlTag(ByVal this_ As LongInt, ByVal p_htmlTag As LongInt) As LongInt
     Dim l_htmlTag As LongInt = p_htmlTag
-    jm_add_1__hO(HtmlTags__uget_htmlTagVector(this_), l_htmlTag)
+    jm_add_1__hO__xHtmlTag(HtmlTags__uget_htmlTagVector(this_), l_htmlTag)
     If (jexc <> 0) Then
         Return 0
     End If

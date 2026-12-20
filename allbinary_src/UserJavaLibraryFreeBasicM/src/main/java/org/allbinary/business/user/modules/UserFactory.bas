@@ -44,7 +44,7 @@ Function UserFactory__new_0() As LongInt
     End If
     Return this_
 End Function
-Function UserFactory__m_getInstance_1__pO(ByVal this_ As LongInt, ByVal p_hashMap As LongInt) As LongInt
+Function UserFactory__m_getInstance_1__pO__xHashMap(ByVal this_ As LongInt, ByVal p_hashMap As LongInt) As LongInt
     Dim l_hashMap As LongInt = p_hashMap
     Return User__new_1(l_hashMap)
     Return 0

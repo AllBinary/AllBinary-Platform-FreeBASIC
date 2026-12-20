@@ -92,7 +92,7 @@ Function DomHelper__m_createDocument_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function DomHelper__m_createDocument_1__pO(ByVal this_ As LongInt, ByVal p_xmlFile As LongInt) As LongInt
+Function DomHelper__m_createDocument_1__pO__xFile(ByVal this_ As LongInt, ByVal p_xmlFile As LongInt) As LongInt
     Dim l_xmlFile As LongInt = p_xmlFile
     Do
         Dim l_factory As LongInt = DocumentBuilderFactory__s_newInstance_0()
@@ -103,7 +103,7 @@ Function DomHelper__m_createDocument_1__pO(ByVal this_ As LongInt, ByVal p_xmlFi
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_document As LongInt = jm_parse_1__hO(l_builder, l_xmlFile)
+        Dim l_document As LongInt = jm_parse_1__hO__xFile(l_builder, l_xmlFile)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -123,7 +123,7 @@ Function DomHelper__m_createDocument_1__pO(ByVal this_ As LongInt, ByVal p_xmlFi
     End If
     Return 0
 End Function
-Function DomHelper__m_toString_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function DomHelper__m_toString_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Do
         Dim l_domSource As LongInt = DOMSource__new_1(l_document)
@@ -146,7 +146,7 @@ Function DomHelper__m_toString_1__pO(ByVal this_ As LongInt, ByVal p_document As
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_transform_2__hOO(l_copyTransformer, l_domSource, l_streamResult)
+        jm_transform_2__hOO__xDOMSource_StreamResult(l_copyTransformer, l_domSource, l_streamResult)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -166,7 +166,7 @@ Function DomHelper__m_toString_1__pO(ByVal this_ As LongInt, ByVal p_document As
     End If
     Return 0
 End Function
-Function DomHelper__m_save_2__pOO(ByVal this_ As LongInt, ByVal p_file As LongInt, ByVal p_document As LongInt) As LongInt
+Function DomHelper__m_save_2__pOO__xFile_Document(ByVal this_ As LongInt, ByVal p_file As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_file As LongInt = p_file
     Dim l_document As LongInt = p_document
     Do
@@ -190,7 +190,7 @@ Function DomHelper__m_save_2__pOO(ByVal this_ As LongInt, ByVal p_file As LongIn
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_transform_2__hOO(l_copyTransformer, l_domSource, l_streamResult)
+        jm_transform_2__hOO__xDOMSource_StreamResult(l_copyTransformer, l_domSource, l_streamResult)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -209,7 +209,7 @@ Function DomHelper__m_save_2__pOO(ByVal this_ As LongInt, ByVal p_file As LongIn
     End If
     Return 0
 End Function
-Function DomHelper__m_getChildNodeList_2__pSO(ByVal this_ As LongInt, ByVal p_nodeName As LongInt, ByVal p_nodeList As LongInt) As LongInt
+Function DomHelper__m_getChildNodeList_2__pSO__xString_NodeList(ByVal this_ As LongInt, ByVal p_nodeName As LongInt, ByVal p_nodeList As LongInt) As LongInt
     Dim l_nodeName As LongInt = p_nodeName
     Dim l_nodeList As LongInt = p_nodeList
     Dim l_numberOfNodes As LongInt = jm_getLength_0(l_nodeList)
@@ -218,12 +218,12 @@ Function DomHelper__m_getChildNodeList_2__pSO(ByVal this_ As LongInt, ByVal p_no
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N70216 As Boolean = True
+        Dim jfirst_N71514 As Boolean = True
         Do
-            If (Not jfirst_N70216) Then
+            If (Not jfirst_N71514) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N70216 = False
+            jfirst_N71514 = False
             If (Not jt(jb((l_index < l_numberOfNodes)))) Then
                 Exit Do
             End If
@@ -245,14 +245,14 @@ Function DomHelper__m_getChildNodeList_2__pSO(ByVal this_ As LongInt, ByVal p_no
     End If
     Return 0
 End Function
-Function DomHelper__m_getChildrenWithoutTextNodes_2__pSO(ByVal this_ As LongInt, ByVal p_nodeName As LongInt, ByVal p_nodeList As LongInt) As LongInt
+Function DomHelper__m_getChildrenWithoutTextNodes_2__pSO__xString_NodeList(ByVal this_ As LongInt, ByVal p_nodeName As LongInt, ByVal p_nodeList As LongInt) As LongInt
     Dim l_nodeName As LongInt = p_nodeName
     Dim l_nodeList As LongInt = p_nodeList
     Dim l_list As LongInt = BasicArrayListD__new_0()
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_childNodeList As LongInt = jm_getChildNodeList_2__hSO(this_, l_nodeName, l_nodeList)
+    Dim l_childNodeList As LongInt = jm_getChildNodeList_2__hSO__xString_NodeList(this_, l_nodeName, l_nodeList)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -262,12 +262,12 @@ Function DomHelper__m_getChildrenWithoutTextNodes_2__pSO(ByVal this_ As LongInt,
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N70668 As Boolean = True
+        Dim jfirst_N71966 As Boolean = True
         Do
-            If (Not jfirst_N70668) Then
+            If (Not jfirst_N71966) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N70668 = False
+            jfirst_N71966 = False
             If (Not jt(jb((l_index < l_numberOfChildren)))) Then
                 Exit Do
             End If
@@ -276,7 +276,7 @@ Function DomHelper__m_getChildrenWithoutTextNodes_2__pSO(ByVal this_ As LongInt,
                 Exit Do
             End If
             If jt(jb((jm_getNodeType_0(l_node) <> Node__sget_TEXT_NODE()))) Then
-                jm_add_1__hO(l_list, l_node)
+                jm_add_1__hO__xNode(l_list, l_node)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -289,7 +289,7 @@ Function DomHelper__m_getChildrenWithoutTextNodes_2__pSO(ByVal this_ As LongInt,
     Return l_list
     Return 0
 End Function
-Function DomHelper__m_getWithoutTextNodes_1__pO(ByVal this_ As LongInt, ByVal p_nodeList As LongInt) As LongInt
+Function DomHelper__m_getWithoutTextNodes_1__pO__xNodeList(ByVal this_ As LongInt, ByVal p_nodeList As LongInt) As LongInt
     Dim l_nodeList As LongInt = p_nodeList
     Dim l_list As LongInt = BasicArrayListD__new_0()
     If (jexc <> 0) Then
@@ -301,12 +301,12 @@ Function DomHelper__m_getWithoutTextNodes_1__pO(ByVal this_ As LongInt, ByVal p_
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N71043 As Boolean = True
+        Dim jfirst_N72341 As Boolean = True
         Do
-            If (Not jfirst_N71043) Then
+            If (Not jfirst_N72341) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N71043 = False
+            jfirst_N72341 = False
             If (Not jt(jb((l_index < l_numberOfChildren)))) Then
                 Exit Do
             End If
@@ -315,7 +315,7 @@ Function DomHelper__m_getWithoutTextNodes_1__pO(ByVal this_ As LongInt, ByVal p_
                 Exit Do
             End If
             If jt(jb((jm_getNodeType_0(l_node) <> Node__sget_TEXT_NODE()))) Then
-                jm_add_1__hO(l_list, l_node)
+                jm_add_1__hO__xNode(l_list, l_node)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -328,7 +328,7 @@ Function DomHelper__m_getWithoutTextNodes_1__pO(ByVal this_ As LongInt, ByVal p_
     Return l_list
     Return 0
 End Function
-Function DomHelper__m_searchNodeList_2__pSO(ByVal this_ As LongInt, ByVal p_nodeName As LongInt, ByVal p_nodeList As LongInt) As LongInt
+Function DomHelper__m_searchNodeList_2__pSO__xString_NodeList(ByVal this_ As LongInt, ByVal p_nodeName As LongInt, ByVal p_nodeList As LongInt) As LongInt
     Dim l_nodeName As LongInt = p_nodeName
     Dim l_nodeList As LongInt = p_nodeList
     Dim l_numberOfNodes As LongInt = jm_getLength_0(l_nodeList)
@@ -337,12 +337,12 @@ Function DomHelper__m_searchNodeList_2__pSO(ByVal this_ As LongInt, ByVal p_node
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N71362 As Boolean = True
+        Dim jfirst_N72660 As Boolean = True
         Do
-            If (Not jfirst_N71362) Then
+            If (Not jfirst_N72660) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N71362 = False
+            jfirst_N72660 = False
             If (Not jt(jb((l_index < l_numberOfNodes)))) Then
                 Exit Do
             End If
@@ -368,7 +368,7 @@ Function DomHelper__m_searchNodeList_2__pSO(ByVal this_ As LongInt, ByVal p_node
     End If
     Return 0
 End Function
-Function DomHelper__m_searchNodeList_2__pSO(ByVal this_ As LongInt, ByVal p_nodeName As LongInt, ByVal p_nodeList As LongInt) As LongInt
+Function DomHelper__m_searchNodeList_2__pSO__xString_BasicArrayList(ByVal this_ As LongInt, ByVal p_nodeName As LongInt, ByVal p_nodeList As LongInt) As LongInt
     Dim l_nodeName As LongInt = p_nodeName
     Dim l_nodeList As LongInt = p_nodeList
     Dim l_numberOfNodes As LongInt = jm_size_0(l_nodeList)
@@ -377,12 +377,12 @@ Function DomHelper__m_searchNodeList_2__pSO(ByVal this_ As LongInt, ByVal p_node
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N71768 As Boolean = True
+        Dim jfirst_N73066 As Boolean = True
         Do
-            If (Not jfirst_N71768) Then
+            If (Not jfirst_N73066) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N71768 = False
+            jfirst_N73066 = False
             If (Not jt(jb((l_index < l_numberOfNodes)))) Then
                 Exit Do
             End If

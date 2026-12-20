@@ -338,7 +338,7 @@ Function AllBinaryGameCanvas__init_5(ByVal this_ As LongInt, ByVal p_commandList
         Return 0
     End If
     AllBinaryGameCanvas__uset_gameInitializationInterfaceFactoryInterface(this_, l_gameInitializationInterfaceFactoryInterface)
-    jm_init_2__hOZ(this_, l_gameLayerManager, l_buffered)
+    jm_init_2__hOZ__xAllBinaryGameLayerManager_boolean(this_, l_gameLayerManager, l_buffered)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -389,14 +389,14 @@ Function AllBinaryGameCanvas__new_5(ByVal p_commandListener As LongInt, ByVal p_
     End If
     Return this_
 End Function
-Function AllBinaryGameCanvas__m_updateMeasurement_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function AllBinaryGameCanvas__m_updateMeasurement_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Do
         Dim l_font As LongInt = jm_getFont_0(l_graphics)
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_putF_3__hSOS(AllBinaryGameCanvas__uget_logUtil(this_), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START(AllBinaryGameCanvas__uget_commonStrings(this_))), jgetf_FD_WIDTH(AllBinaryGameCanvas__uget_canvasStrings(this_))), MyFontProcessor__s_defaultCharWidth_1__hO(l_font)), jgetf_FD_HEIGHT(AllBinaryGameCanvas__uget_canvasStrings(this_))), jm_getHeight_0(l_font))), this_, jgetf_UPDATE_MEASUREMENT(AllBinaryGameCanvas__uget_canvasStrings(this_)))
+        jm_putF_3__hSOS(AllBinaryGameCanvas__uget_logUtil(this_), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START(AllBinaryGameCanvas__uget_commonStrings(this_))), jgetf_FD_WIDTH(AllBinaryGameCanvas__uget_canvasStrings(this_))), MyFontProcessor__s_defaultCharWidth_1__hO__xFont(l_font)), jgetf_FD_HEIGHT(AllBinaryGameCanvas__uget_canvasStrings(this_))), jm_getHeight_0(l_font))), this_, jgetf_UPDATE_MEASUREMENT(AllBinaryGameCanvas__uget_canvasStrings(this_)))
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -404,7 +404,7 @@ Function AllBinaryGameCanvas__m_updateMeasurement_1__pO(ByVal this_ As LongInt, 
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_updateMeasurement_1__hO(AllBinaryGameCanvas__uget_myFormUtil(this_), l_graphics)
+        jm_updateMeasurement_1__hO__xGraphics(AllBinaryGameCanvas__uget_myFormUtil(this_), l_graphics)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -416,7 +416,7 @@ Function AllBinaryGameCanvas__m_updateMeasurement_1__pO(ByVal this_ As LongInt, 
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_init_1__hO(l_basicPopupMenuPaintable, l_popupMenuRectangle)
+        jm_init_1__hO__xRectangle(l_basicPopupMenuPaintable, l_popupMenuRectangle)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -425,7 +425,7 @@ Function AllBinaryGameCanvas__m_updateMeasurement_1__pO(ByVal this_ As LongInt, 
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_init_1__hO(l_popupMenuInputProcessor, l_popupMenuRectangle)
+            jm_init_1__hO__xRectangle(l_popupMenuInputProcessor, l_popupMenuRectangle)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -467,7 +467,7 @@ Function AllBinaryGameCanvas__m_setCurrentThread_0(ByVal this_ As LongInt) As Lo
     End If
     Return 0
 End Function
-Function AllBinaryGameCanvas__m_onEvent_1__pO(ByVal this_ As LongInt, ByVal p_eventObject As LongInt) As LongInt
+Function AllBinaryGameCanvas__m_onEvent_1__pO__xAllBinaryEventObject(ByVal this_ As LongInt, ByVal p_eventObject As LongInt) As LongInt
     Dim l_eventObject As LongInt = p_eventObject
     ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this_)
     If (jexc <> 0) Then
@@ -475,7 +475,7 @@ Function AllBinaryGameCanvas__m_onEvent_1__pO(ByVal this_ As LongInt, ByVal p_ev
     End If
     Return 0
 End Function
-Function AllBinaryGameCanvas__m_onDisplayChangeEvent_1__pO(ByVal this_ As LongInt, ByVal p_displayChangeEvent As LongInt) As LongInt
+Function AllBinaryGameCanvas__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent(ByVal this_ As LongInt, ByVal p_displayChangeEvent As LongInt) As LongInt
     Dim l_displayChangeEvent As LongInt = p_displayChangeEvent
     Do
         jm_putF_3__hSOS(AllBinaryGameCanvas__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START(AllBinaryGameCanvas__uget_commonStrings(this_))), jm_toString_0(DisplayInfoSingleton__s_getInstance_0()))), this_, jgetf_UPDATE_MEASUREMENT(AllBinaryGameCanvas__uget_canvasStrings(this_)))
@@ -502,7 +502,7 @@ Function AllBinaryGameCanvas__m_onDisplayChangeEvent_1__pO(ByVal this_ As LongIn
     End If
     Return 0
 End Function
-Function AllBinaryGameCanvas__m_updateMenuFromEvent_1__pO(ByVal this_ As LongInt, ByVal p_displayChangeEvent As LongInt) As LongInt
+Function AllBinaryGameCanvas__m_updateMenuFromEvent_1__pO__xDisplayChangeEvent(ByVal this_ As LongInt, ByVal p_displayChangeEvent As LongInt) As LongInt
     Dim l_displayChangeEvent As LongInt = p_displayChangeEvent
     Dim l_formType As LongInt = jm_getFormType_0(FormTypeFactory__s_getInstance_0())
     If (jexc <> 0) Then
@@ -512,7 +512,7 @@ Function AllBinaryGameCanvas__m_updateMenuFromEvent_1__pO(ByVal this_ As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_init_2__hOO(AllBinaryGameCanvas__uget_menuForm(this_), l_rectangle, l_formType)
+    jm_init_2__hOO__xRectangle_FormType(AllBinaryGameCanvas__uget_menuForm(this_), l_rectangle, l_formType)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -557,11 +557,11 @@ Function AllBinaryGameCanvas__m_initPopupMenu_0(ByVal this_ As LongInt) As LongI
             Return 0
         End If
         If jt(jm_isFeature_1__hU(l_features, jgetf_TOUCH_ENABLED(AllBinaryGameCanvas__uget_touchFeatureFactory(this_)))) Then
-            jm_setOpenMenuPaintable_1__hO(this_, BasicPopupMenuPaintable__new_3(l_popupMenuRectangle, jm_getBackgroundBasicColor_0(AllBinaryGameCanvas__uget_gameLayerManager(this_)), jm_getForegroundBasicColor_0(AllBinaryGameCanvas__uget_gameLayerManager(this_))))
+            jm_setOpenMenuPaintable_1__hO__xBasicPopupMenuPaintable(this_, BasicPopupMenuPaintable__new_3(l_popupMenuRectangle, jm_getBackgroundBasicColor_0(AllBinaryGameCanvas__uget_gameLayerManager(this_)), jm_getForegroundBasicColor_0(AllBinaryGameCanvas__uget_gameLayerManager(this_))))
             If (jexc <> 0) Then
                 Return 0
             End If
-            jm_setPopupMenuInputProcessor_1__hO(this_, PopupMenuInputProcessor__new_4(BasicArrayListD__new_0(), ((-1)), this_, l_popupMenuRectangle))
+            jm_setPopupMenuInputProcessor_1__hO__xPopupMenuInputProcessor(this_, PopupMenuInputProcessor__new_4(BasicArrayListD__new_0(), ((-1)), this_, l_popupMenuRectangle))
             If (jexc <> 0) Then
                 Return 0
             End If
@@ -640,7 +640,7 @@ Function AllBinaryGameCanvas__m_initMenu2_0(ByVal this_ As LongInt) As LongInt
         Return 0
     End If
     If jt(jb((l_scrollSelectionForm <> ScrollSelectionFormNoneFactory__s_getInstance_0()))) Then
-        jm_setFormPaintable_1__hO(this_, FormPaintable__new_1(l_scrollSelectionForm))
+        jm_setFormPaintable_1__hO__xFormPaintable(this_, FormPaintable__new_1(l_scrollSelectionForm))
         If (jexc <> 0) Then
             Return 0
         End If
@@ -697,12 +697,12 @@ Function AllBinaryGameCanvas__m_updateMenu2_0(ByVal this_ As LongInt) As LongInt
     Dim l_size As LongInt = jr_alen(l_items)
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N112075 As Boolean = True
+        Dim jfirst_N112531 As Boolean = True
         Do
-            If (Not jfirst_N112075) Then
+            If (Not jfirst_N112531) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N112075 = False
+            jfirst_N112531 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -723,7 +723,7 @@ Function AllBinaryGameCanvas__m_updateMenu2_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_init_2__hOO(l_scrollSelectionForm, l_rectangle, l_formType)
+    jm_init_2__hOO__xRectangle_FormType(l_scrollSelectionForm, l_rectangle, l_formType)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -915,7 +915,7 @@ Function AllBinaryGameCanvas__m_processorInit_0(ByVal this_ As LongInt) As LongI
     Return 0
 End Function
 Function AllBinaryGameCanvas__m_setProcessGameProcessorInit_0(ByVal this_ As LongInt) As LongInt
-    jm_setProcessGameProcessor_1__hO(this_, GameProcessor__new_1(this_))
+    jm_setProcessGameProcessor_1__hO__xGameProcessor(this_, GameProcessor__new_1(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -928,7 +928,7 @@ Function AllBinaryGameCanvas__m_initSpecialPaint_0(ByVal this_ As LongInt) As Lo
     End If
     Return 0
 End Function
-Function AllBinaryGameCanvas__m_init_2__pOZ(ByVal this_ As LongInt, ByVal p_gameLayerManager As LongInt, ByVal p_buffered As LongInt) As LongInt
+Function AllBinaryGameCanvas__m_init_2__pOZ__xAllBinaryGameLayerManager_boolean(ByVal this_ As LongInt, ByVal p_gameLayerManager As LongInt, ByVal p_buffered As LongInt) As LongInt
     Dim l_gameLayerManager As LongInt = p_gameLayerManager
     Dim l_buffered As LongInt = p_buffered
     jm_setStartTimeTNT_0(AllBinaryGameCanvas__uget_gameStateTimeHelper(this_))
@@ -939,7 +939,7 @@ Function AllBinaryGameCanvas__m_init_2__pOZ(ByVal this_ As LongInt, ByVal p_game
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setLayerManager_1__hO(this_, l_gameLayerManager)
+    jm_setLayerManager_1__hO__xAllBinaryGameLayerManager(this_, l_gameLayerManager)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -996,7 +996,7 @@ Function AllBinaryGameCanvas__m_init_2__pOZ(ByVal this_ As LongInt, ByVal p_game
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setEndGameStatePaintable_1__hO(this_, EndGamePaintable__new_1(this_))
+    jm_setEndGameStatePaintable_1__hO__xEndGamePaintable(this_, EndGamePaintable__new_1(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -1044,7 +1044,7 @@ Function AllBinaryGameCanvas__m_mediaInit_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function AllBinaryGameCanvas__m_initConfigurable_1__pO(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt) As LongInt
+Function AllBinaryGameCanvas__m_initConfigurable_1__pO__xAbeClientInformationInterface(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt) As LongInt
     Dim l_abeClientInformation As LongInt = p_abeClientInformation
     Dim l_progressCanvas As LongInt = ProgressCanvasFactory__s_getInstance_0()
     If (jexc <> 0) Then
@@ -1112,9 +1112,9 @@ Function AllBinaryGameCanvas__m_initConfigurable_1__pO(ByVal this_ As LongInt, B
     End If
     Return 0
 End Function
-Function AllBinaryGameCanvas__m_initApp_1__pO(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt) As LongInt
+Function AllBinaryGameCanvas__m_initApp_1__pO__xAbeClientInformationInterface(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt) As LongInt
     Dim l_abeClientInformation As LongInt = p_abeClientInformation
-    jm_initConfigurable_1__hO(this_, l_abeClientInformation)
+    jm_initConfigurable_1__hO__xAbeClientInformationInterface(this_, l_abeClientInformation)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -1149,7 +1149,7 @@ Function AllBinaryGameCanvas__m_initTouch_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_fireEvent_1__hO(GameInitializedEventHandler__s_getInstance_0(), l_gameInitializedEvent)
+    jm_fireEvent_1__hO__xGameInitializedEvent(GameInitializedEventHandler__s_getInstance_0(), l_gameInitializedEvent)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -1167,7 +1167,7 @@ Function AllBinaryGameCanvas__m_initTouch_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function AllBinaryGameCanvas__m_updateCurrentTouchInputFactory_1__pO(ByVal this_ As LongInt, ByVal p_nextTouchInput As LongInt) As LongInt
+Function AllBinaryGameCanvas__m_updateCurrentTouchInputFactory_1__pO__xBaseTouchInput(ByVal this_ As LongInt, ByVal p_nextTouchInput As LongInt) As LongInt
     Dim l_nextTouchInput As LongInt = p_nextTouchInput
     If jt(jb((l_nextTouchInput <> AllBinaryGameCanvas__uget_currentTouchInputFactory(this_)))) Then
         AllBinaryGameCanvas__uset_currentTouchInputFactory(this_, l_nextTouchInput)
@@ -1215,7 +1215,7 @@ Function AllBinaryGameCanvas__m_postInitTouch_0(ByVal this_ As LongInt) As LongI
     End If
     Return 0
 End Function
-Function AllBinaryGameCanvas__m_initCommands_1__pO(ByVal this_ As LongInt, ByVal p_cmdListener As LongInt) As LongInt
+Function AllBinaryGameCanvas__m_initCommands_1__pO__xCommandListener(ByVal this_ As LongInt, ByVal p_cmdListener As LongInt) As LongInt
     Dim l_cmdListener As LongInt = p_cmdListener
     jm_removeAllCommands_0(this_)
     If (jexc <> 0) Then
@@ -1225,7 +1225,7 @@ Function AllBinaryGameCanvas__m_initCommands_1__pO(ByVal this_ As LongInt, ByVal
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setCommandListener_1__hO(this_, l_cmdListener)
+    jm_setCommandListener_1__hO__xCommandListener(this_, l_cmdListener)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -1282,7 +1282,7 @@ Function AllBinaryGameCanvas__m_addCommands_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function AllBinaryGameCanvas__m_itemStateChanged_1__pO(ByVal this_ As LongInt, ByVal p_item As LongInt) As LongInt
+Function AllBinaryGameCanvas__m_itemStateChanged_1__pO__xLcduiItem(ByVal this_ As LongInt, ByVal p_item As LongInt) As LongInt
     Dim l_item As LongInt = p_item
     Do
         Dim l_itemLabel As LongInt = jm_getLabel_0(l_item)
@@ -1299,12 +1299,12 @@ Function AllBinaryGameCanvas__m_itemStateChanged_1__pO(ByVal this_ As LongInt, B
                 Exit Do
             End If
             If jt(jm_isExclusive_1__hS(l_gameFeatureUtil, l_itemLabel)) Then
-                jm_updateExclusiveForChoiceGroup_1__hO(l_gameFeatureUtil, l_item)
+                jm_updateExclusiveForChoiceGroup_1__hO__xChoiceGroup(l_gameFeatureUtil, l_item)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
             Else
-                jm_updateMultiple_1__hO(l_gameFeatureUtil, l_item)
+                jm_updateMultiple_1__hO__xChoiceGroup(l_gameFeatureUtil, l_item)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -1384,7 +1384,7 @@ Function AllBinaryGameCanvas__m_getLayerManager_0(ByVal this_ As LongInt) As Lon
     Return AllBinaryGameCanvas__uget_gameLayerManager(this_)
     Return 0
 End Function
-Function AllBinaryGameCanvas__m_setLayerManager_1__pO(ByVal this_ As LongInt, ByVal p_layerManager As LongInt) As LongInt
+Function AllBinaryGameCanvas__m_setLayerManager_1__pO__xAllBinaryGameLayerManager(ByVal this_ As LongInt, ByVal p_layerManager As LongInt) As LongInt
     Dim l_layerManager As LongInt = p_layerManager
     AllBinaryGameCanvas__uset_gameLayerManager(this_, l_layerManager)
     Return 0
@@ -1444,9 +1444,9 @@ Function AllBinaryGameCanvas__m_getGameState_0(ByVal this_ As LongInt) As LongIn
     Return AllBinaryGameCanvas__uget_gameState(this_)
     Return 0
 End Function
-Function AllBinaryGameCanvas__m_setGameState_1__pO(ByVal this_ As LongInt, ByVal p_gameState As LongInt) As LongInt
+Function AllBinaryGameCanvas__m_setGameState_1__pO__xGameState(ByVal this_ As LongInt, ByVal p_gameState As LongInt) As LongInt
     Dim l_gameState As LongInt = p_gameState
-    jm_putF_3__hSOS(AllBinaryGameCanvas__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_GAME_STATE(AllBinaryGameCanvas__uget_gameStrings(this_))), jm_toString_1__hO(AllBinaryGameCanvas__uget_stringUtil(this_), l_gameState))), this_, jgetf_SET_GAME_STATE(AllBinaryGameCanvas__uget_gameStrings(this_)))
+    jm_putF_3__hSOS(AllBinaryGameCanvas__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_GAME_STATE(AllBinaryGameCanvas__uget_gameStrings(this_))), jm_toString_1__hO__xGameState(AllBinaryGameCanvas__uget_stringUtil(this_), l_gameState))), this_, jgetf_SET_GAME_STATE(AllBinaryGameCanvas__uget_gameStrings(this_)))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -1513,12 +1513,12 @@ Function AllBinaryGameCanvas__m_removeAllGameKeyInputListeners2_0(ByVal this_ As
     End If
     Scope
         Dim l_index As LongInt = ji((jm_size_0(AllBinaryGameCanvas__uget_localPlayerGameInputList(this_)) - 1))
-        Dim jfirst_N120916 As Boolean = True
+        Dim jfirst_N121372 As Boolean = True
         Do
-            If (Not jfirst_N120916) Then
+            If (Not jfirst_N121372) Then
                 l_index = ji((l_index - 1))
             End If
-            jfirst_N120916 = False
+            jfirst_N121372 = False
             If (Not jt(jb((l_index >= 0)))) Then
                 Exit Do
             End If
@@ -1526,7 +1526,7 @@ Function AllBinaryGameCanvas__m_removeAllGameKeyInputListeners2_0(ByVal this_ As
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_removeKeyInputListener_1__hO(this_, l_playerGameInput)
+            jm_removeKeyInputListener_1__hO__xPlayerGameInput(this_, l_playerGameInput)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -1541,9 +1541,9 @@ Function AllBinaryGameCanvas__m_removeAllGameKeyInputListeners2_0(ByVal this_ As
     End If
     Return 0
 End Function
-Function AllBinaryGameCanvas__m_removeKeyInputListener_1__pO(ByVal this_ As LongInt, ByVal p_playerGameInput As LongInt) As LongInt
+Function AllBinaryGameCanvas__m_removeKeyInputListener_1__pO__xPlayerGameInput(ByVal this_ As LongInt, ByVal p_playerGameInput As LongInt) As LongInt
     Dim l_playerGameInput As LongInt = p_playerGameInput
-    jm_removeListener_1__hO(AllBinaryGameCanvas__uget_gameKeyEventHandler(this_), l_playerGameInput)
+    jm_removeListener_1__hO__xPlayerGameInput(AllBinaryGameCanvas__uget_gameKeyEventHandler(this_), l_playerGameInput)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -1601,17 +1601,17 @@ Function AllBinaryGameCanvas__m_cleanupGame_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function AllBinaryGameCanvas__m_loadResourceLoadingLevel_1__pO(ByVal this_ As LongInt, ByVal p_resourceLoadingLevel As LongInt) As LongInt
+Function AllBinaryGameCanvas__m_loadResourceLoadingLevel_1__pO__xResourceLoadingLevel(ByVal this_ As LongInt, ByVal p_resourceLoadingLevel As LongInt) As LongInt
     Dim l_resourceLoadingLevel As LongInt = p_resourceLoadingLevel
     Dim l_gameInitializedEvent As LongInt = jgetf_EVENT(GameInitializationUtil__s_getInstance_0())
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setResourceLoadingLevel_1__hO(l_gameInitializedEvent, l_resourceLoadingLevel)
+    jm_setResourceLoadingLevel_1__hO__xResourceLoadingLevel(l_gameInitializedEvent, l_resourceLoadingLevel)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_fireEvent_1__hO(GameInitializedEventHandler__s_getInstance_0(), l_gameInitializedEvent)
+    jm_fireEvent_1__hO__xGameInitializedEvent(GameInitializedEventHandler__s_getInstance_0(), l_gameInitializedEvent)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -1627,7 +1627,7 @@ Function AllBinaryGameCanvas__m_loadResources_1__pI(ByVal this_ As LongInt, ByVa
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_fireEvent_1__hO(GameInitializedEventHandler__s_getInstance_0(), l_gameInitializedEvent)
+    jm_fireEvent_1__hO__xGameInitializedEvent(GameInitializedEventHandler__s_getInstance_0(), l_gameInitializedEvent)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -1765,12 +1765,12 @@ Function AllBinaryGameCanvas__m_buildGame2_0(ByVal this_ As LongInt) As LongInt
     Dim l_playerGameInput As LongInt = 0
     Scope
         Dim l_index As LongInt = ji((jm_size_0(AllBinaryGameCanvas__uget_localPlayerGameInputList(this_)) - 1))
-        Dim jfirst_N123512 As Boolean = True
+        Dim jfirst_N123968 As Boolean = True
         Do
-            If (Not jfirst_N123512) Then
+            If (Not jfirst_N123968) Then
                 l_index = ji((l_index - 1))
             End If
-            jfirst_N123512 = False
+            jfirst_N123968 = False
             If (Not jt(jb((l_index >= 0)))) Then
                 Exit Do
             End If
@@ -1786,7 +1786,7 @@ Function AllBinaryGameCanvas__m_buildGame2_0(ByVal this_ As LongInt) As LongInt
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_addKeyInputListener_1__hO(this_, l_playerGameInput)
+            jm_addKeyInputListener_1__hO__xPlayerGameInput(this_, l_playerGameInput)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -1797,15 +1797,15 @@ Function AllBinaryGameCanvas__m_buildGame2_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function AllBinaryGameCanvas__m_addKeyInputListener_1__pO(ByVal this_ As LongInt, ByVal p_playerGameInput As LongInt) As LongInt
+Function AllBinaryGameCanvas__m_addKeyInputListener_1__pO__xPlayerGameInput(ByVal this_ As LongInt, ByVal p_playerGameInput As LongInt) As LongInt
     Dim l_playerGameInput As LongInt = p_playerGameInput
-    jm_addListenerForPlayer_2__hOI(GameKeyEventHandler__s_getInstance_0(), l_playerGameInput, jm_getPlayerInputId_0(l_playerGameInput))
+    jm_addListenerForPlayer_2__hOI__xPlayerGameInput_int(GameKeyEventHandler__s_getInstance_0(), l_playerGameInput, jm_getPlayerInputId_0(l_playerGameInput))
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function AllBinaryGameCanvas__m_setGameCanvasStartListener_1__pO(ByVal this_ As LongInt, ByVal p_gameCanvasStartListener As LongInt) As LongInt
+Function AllBinaryGameCanvas__m_setGameCanvasStartListener_1__pO__xDemoPaintableInterface(ByVal this_ As LongInt, ByVal p_gameCanvasStartListener As LongInt) As LongInt
     Dim l_gameCanvasStartListener As LongInt = p_gameCanvasStartListener
     AllBinaryGameCanvas__uset_gameCanvasStartListener(this_, l_gameCanvasStartListener)
     Return 0
@@ -1820,7 +1820,7 @@ Function AllBinaryGameCanvas__m_loadState_0(ByVal this_ As LongInt) As LongInt
         Return 0
     End If
     If jt(jb((jt(jb((l_hashtable <> 0))) AndAlso jt(jb((jm_size_0(l_hashtable) > 0)))))) Then
-        Dim l_levelAsString As LongInt = jm_get_1__hO(l_hashtable, GameInfo__sget_LEVEL_NAME())
+        Dim l_levelAsString As LongInt = jm_get_1__hO__xAny(l_hashtable, GameInfo__sget_LEVEL_NAME())
         If (jexc <> 0) Then
             Return 0
         End If
@@ -1847,9 +1847,9 @@ Function AllBinaryGameCanvas__m_getLoadStateHashtable_0(ByVal this_ As LongInt) 
     Return AllBinaryGameCanvas__uget_hashtable(this_)
     Return 0
 End Function
-Function AllBinaryGameCanvas__m_setLoadStateHashtable_1__pO(ByVal this_ As LongInt, ByVal p_hashtable As LongInt) As LongInt
+Function AllBinaryGameCanvas__m_setLoadStateHashtable_1__pO__xABHashtable(ByVal this_ As LongInt, ByVal p_hashtable As LongInt) As LongInt
     Dim l_hashtable As LongInt = p_hashtable
-    jm_putF_3__hSOS(AllBinaryGameCanvas__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(AllBinaryGameCanvas__uget_commonLabels(this_))), jm_toString_1__hO(AllBinaryGameCanvas__uget_stringUtil(this_), l_hashtable))), this_, jr_str(!"setLoadStateHashtable"))
+    jm_putF_3__hSOS(AllBinaryGameCanvas__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(AllBinaryGameCanvas__uget_commonLabels(this_))), jm_toString_1__hO__xABHashtable(AllBinaryGameCanvas__uget_stringUtil(this_), l_hashtable))), this_, jr_str(!"setLoadStateHashtable"))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -1869,14 +1869,14 @@ Function AllBinaryGameCanvas__m_getCurrentStateHashtable_0(ByVal this_ As LongIn
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_putF_3__hSOS(AllBinaryGameCanvas__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(!"End: ")), jm_toString_1__hO(AllBinaryGameCanvas__uget_stringUtil(this_), l_hashtable))), this_, jr_str(!"getCurrentStateHashtable"))
+    jm_putF_3__hSOS(AllBinaryGameCanvas__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(!"End: ")), jm_toString_1__hO__xABHashtable(AllBinaryGameCanvas__uget_stringUtil(this_), l_hashtable))), this_, jr_str(!"getCurrentStateHashtable"))
     If (jexc <> 0) Then
         Return 0
     End If
     Return l_hashtable
     Return 0
 End Function
-Function AllBinaryGameCanvas__m_paintGameOver_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function AllBinaryGameCanvas__m_paintGameOver_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     ForcedLogUtil__s_log_2__hSO(jgetf_NOT_IMPLEMENTED(AllBinaryGameCanvas__uget_commonStrings(this_)), this_)
     If (jexc <> 0) Then
@@ -1884,9 +1884,9 @@ Function AllBinaryGameCanvas__m_paintGameOver_1__pO(ByVal this_ As LongInt, ByVa
     End If
     Return 0
 End Function
-Function AllBinaryGameCanvas__m_draw_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function AllBinaryGameCanvas__m_draw_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
-    jm_paint_1__hO(AllBinaryGameCanvas__uget_colorFillPaintable(this_), l_graphics)
+    jm_paint_1__hO__xGraphics(AllBinaryGameCanvas__uget_colorFillPaintable(this_), l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -1894,23 +1894,23 @@ Function AllBinaryGameCanvas__m_draw_1__pO(ByVal this_ As LongInt, ByVal p_graph
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_paint_1__hO(AllBinaryGameCanvas__uget_gameSpecificPaintable(this_), l_graphics)
+    jm_paint_1__hO__xGraphics(AllBinaryGameCanvas__uget_gameSpecificPaintable(this_), l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function AllBinaryGameCanvas__m_clear_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function AllBinaryGameCanvas__m_clear_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
-    jm_paint_1__hO(AllBinaryGameCanvas__uget_colorFillPaintable(this_), l_graphics)
+    jm_paint_1__hO__xGraphics(AllBinaryGameCanvas__uget_colorFillPaintable(this_), l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function AllBinaryGameCanvas__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function AllBinaryGameCanvas__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
-    jm_process_1__hO(AllBinaryGameCanvas__uget_myFontProcessor(this_), l_graphics)
+    jm_process_1__hO__xGraphics(AllBinaryGameCanvas__uget_myFontProcessor(this_), l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -1918,48 +1918,48 @@ Function AllBinaryGameCanvas__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_grap
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_draw_1__hO(this_, l_graphics)
+    jm_draw_1__hO__xGraphics(this_, l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_paint_1__hO(AllBinaryGameCanvas__uget_menuPaintable(this_), l_graphics)
+    jm_paint_1__hO__xGraphics(AllBinaryGameCanvas__uget_menuPaintable(this_), l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_paint_1__hO(AllBinaryGameCanvas__uget_progressPaintable(this_), l_graphics)
+    jm_paint_1__hO__xGraphics(AllBinaryGameCanvas__uget_progressPaintable(this_), l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function AllBinaryGameCanvas__m_paintThreed_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function AllBinaryGameCanvas__m_paintThreed_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Return 0
 End Function
 Function AllBinaryGameCanvas__m_processEndLevelIntermissionGameState_0(ByVal this_ As LongInt) As LongInt
     Return 0
 End Function
-Function AllBinaryGameCanvas__m_nonBotPaint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function AllBinaryGameCanvas__m_nonBotPaint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
-    jm_paint_1__hO(AllBinaryGameCanvas__uget_endGamePaintable(this_), l_graphics)
+    jm_paint_1__hO__xGraphics(AllBinaryGameCanvas__uget_endGamePaintable(this_), l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_paint_1__hO(AllBinaryGameCanvas__uget_intermissionPaintable(this_), l_graphics)
+    jm_paint_1__hO__xGraphics(AllBinaryGameCanvas__uget_intermissionPaintable(this_), l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_paintIntermission_1__hO(this_, l_graphics)
+    jm_paintIntermission_1__hO__xGraphics(this_, l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_paint_1__hO(AllBinaryGameCanvas__uget_touchPaintable(this_), l_graphics)
+    jm_paint_1__hO__xGraphics(AllBinaryGameCanvas__uget_touchPaintable(this_), l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function AllBinaryGameCanvas__m_paintIntermission_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function AllBinaryGameCanvas__m_paintIntermission_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Return 0
 End Function
@@ -2420,7 +2420,7 @@ Function AllBinaryGameCanvas__m_createHighScore_1__pL(ByVal this_ As LongInt, By
     Return HighScore__new_4(0, jr_str(!"NONE"), GameInfo__new_5(jm_getGameType_0(l_gameInfo), jm_getGameMode_0(l_gameInfo), jgetf_PLAYER_TYPE_ONE(PlayerTypesFactory__s_getInstance_0()), 0, 0), l_score)
     Return 0
 End Function
-Function AllBinaryGameCanvas__m_setHighScore_5__pOSLZZ(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_name As LongInt, ByVal p_score As LongInt, ByVal p_autoSubmit As LongInt, ByVal p_isLast As LongInt) As LongInt
+Function AllBinaryGameCanvas__m_setHighScore_5__pOSLZZ__xAbeClientInformationInterface_String_long_boolean_boolean(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_name As LongInt, ByVal p_score As LongInt, ByVal p_autoSubmit As LongInt, ByVal p_isLast As LongInt) As LongInt
     Dim l_abeClientInformation As LongInt = p_abeClientInformation
     Dim l_name As LongInt = p_name
     Dim l_score As LongInt = p_score
@@ -2432,7 +2432,7 @@ Function AllBinaryGameCanvas__m_setHighScore_5__pOSLZZ(ByVal this_ As LongInt, B
     End If
     Return 0
 End Function
-Function AllBinaryGameCanvas__m_setHighScore2_5__pOSLZZ(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_name As LongInt, ByVal p_score As LongInt, ByVal p_autoSubmit As LongInt, ByVal p_isLast As LongInt) As LongInt
+Function AllBinaryGameCanvas__m_setHighScore2_5__pOSLZZ__xAbeClientInformationInterface_String_long_boolean_boolean(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_name As LongInt, ByVal p_score As LongInt, ByVal p_autoSubmit As LongInt, ByVal p_isLast As LongInt) As LongInt
     Dim l_abeClientInformation As LongInt = p_abeClientInformation
     Dim l_name As LongInt = p_name
     Dim l_score As LongInt = p_score
@@ -2453,7 +2453,7 @@ Function AllBinaryGameCanvas__m_setHighScore2_5__pOSLZZ(ByVal this_ As LongInt, 
         End If
     End If
     If jt(l_autoSubmit) Then
-        jm_runTask_1__hO(SecondaryThreadPool__s_getInstance_0(), SaveHighScoreRunnable__new_2(l_isLast, l_textBox))
+        jm_runTask_1__hO__xSaveHighScoreRunnable(SecondaryThreadPool__s_getInstance_0(), SaveHighScoreRunnable__new_2(l_isLast, l_textBox))
         If (jexc <> 0) Then
             Return 0
         End If
@@ -2477,7 +2477,7 @@ Function AllBinaryGameCanvas__m_getSourceId_0(ByVal this_ As LongInt) As LongInt
     Return AllBinaryGameCanvas__sget_id()
     Return 0
 End Function
-Function AllBinaryGameCanvas__m_setProgressPaintable_1__pO(ByVal this_ As LongInt, ByVal p_paintable As LongInt) As LongInt
+Function AllBinaryGameCanvas__m_setProgressPaintable_1__pO__xPaintableInterface(ByVal this_ As LongInt, ByVal p_paintable As LongInt) As LongInt
     Dim l_paintable As LongInt = p_paintable
     AllBinaryGameCanvas__uset_progressPaintable(this_, l_paintable)
     Return 0
@@ -2490,7 +2490,7 @@ Function AllBinaryGameCanvas__m_getEndLevelIntermissionInterface_0(ByVal this_ A
     Return AllBinaryGameCanvas__uget_endLevelIntermissionInterface(this_)
     Return 0
 End Function
-Function AllBinaryGameCanvas__m_setTouchPaintableP_1__pO(ByVal this_ As LongInt, ByVal p_paintable As LongInt) As LongInt
+Function AllBinaryGameCanvas__m_setTouchPaintableP_1__pO__xPaintable(ByVal this_ As LongInt, ByVal p_paintable As LongInt) As LongInt
     Dim l_paintable As LongInt = p_paintable
     AllBinaryGameCanvas__uset_touchPaintable(this_, l_paintable)
     Return 0
@@ -2499,7 +2499,7 @@ Function AllBinaryGameCanvas__m_getTouchPaintableP_0(ByVal this_ As LongInt) As 
     Return AllBinaryGameCanvas__uget_touchPaintable(this_)
     Return 0
 End Function
-Function AllBinaryGameCanvas__m_setEndGamePaintable_1__pO(ByVal this_ As LongInt, ByVal p_endGamePaintable As LongInt) As LongInt
+Function AllBinaryGameCanvas__m_setEndGamePaintable_1__pO__xPaintable(ByVal this_ As LongInt, ByVal p_endGamePaintable As LongInt) As LongInt
     Dim l_endGamePaintable As LongInt = p_endGamePaintable
     AllBinaryGameCanvas__uset_endGamePaintable(this_, l_endGamePaintable)
     Return 0
@@ -2508,7 +2508,7 @@ Function AllBinaryGameCanvas__m_getEndGamePaintable_0(ByVal this_ As LongInt) As
     Return AllBinaryGameCanvas__uget_endGamePaintable(this_)
     Return 0
 End Function
-Function AllBinaryGameCanvas__m_setIntermissionPaintable_1__pO(ByVal this_ As LongInt, ByVal p_intermissionPaintable As LongInt) As LongInt
+Function AllBinaryGameCanvas__m_setIntermissionPaintable_1__pO__xPaintable(ByVal this_ As LongInt, ByVal p_intermissionPaintable As LongInt) As LongInt
     Dim l_intermissionPaintable As LongInt = p_intermissionPaintable
     AllBinaryGameCanvas__uset_intermissionPaintable(this_, l_intermissionPaintable)
     Return 0
@@ -2521,7 +2521,7 @@ Function AllBinaryGameCanvas__m_getEndGameInfoP_0(ByVal this_ As LongInt) As Lon
     Return AllBinaryGameCanvas__uget_endGameInfo(this_)
     Return 0
 End Function
-Function AllBinaryGameCanvas__m_setHighScoresPaintable_1__pO(ByVal this_ As LongInt, ByVal p_highScoresPaintable As LongInt) As LongInt
+Function AllBinaryGameCanvas__m_setHighScoresPaintable_1__pO__xPaintable(ByVal this_ As LongInt, ByVal p_highScoresPaintable As LongInt) As LongInt
     Dim l_highScoresPaintable As LongInt = p_highScoresPaintable
     AllBinaryGameCanvas__uset_highScoresPaintable(this_, l_highScoresPaintable)
     Return 0
@@ -2538,12 +2538,12 @@ Function AllBinaryGameCanvas__m_clearPlayerGameInputList_0(ByVal this_ As LongIn
     Dim l_playerGameInput As LongInt = 0
     Scope
         Dim l_index As LongInt = ji((jm_size_0(AllBinaryGameCanvas__uget_localPlayerGameInputList(this_)) - 1))
-        Dim jfirst_N132911 As Boolean = True
+        Dim jfirst_N133367 As Boolean = True
         Do
-            If (Not jfirst_N132911) Then
+            If (Not jfirst_N133367) Then
                 l_index = ji((l_index - 1))
             End If
-            jfirst_N132911 = False
+            jfirst_N133367 = False
             If (Not jt(jb((l_index >= 0)))) Then
                 Exit Do
             End If
@@ -2551,7 +2551,7 @@ Function AllBinaryGameCanvas__m_clearPlayerGameInputList_0(ByVal this_ As LongIn
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_removeListener_1__hO(AllBinaryGameCanvas__uget_gameKeyEventHandler(this_), l_playerGameInput)
+            jm_removeListener_1__hO__xPlayerGameInput(AllBinaryGameCanvas__uget_gameKeyEventHandler(this_), l_playerGameInput)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -2566,15 +2566,15 @@ Function AllBinaryGameCanvas__m_clearPlayerGameInputList_0(ByVal this_ As LongIn
     End If
     Return 0
 End Function
-Function AllBinaryGameCanvas__m_addPlayerGameInput_1__pO(ByVal this_ As LongInt, ByVal p_playerGameInput As LongInt) As LongInt
+Function AllBinaryGameCanvas__m_addPlayerGameInput_1__pO__xPlayerGameInput(ByVal this_ As LongInt, ByVal p_playerGameInput As LongInt) As LongInt
     Dim l_playerGameInput As LongInt = p_playerGameInput
-    jm_add_1__hO(AllBinaryGameCanvas__uget_localPlayerGameInputList(this_), l_playerGameInput)
+    jm_add_1__hO__xPlayerGameInput(AllBinaryGameCanvas__uget_localPlayerGameInputList(this_), l_playerGameInput)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function AllBinaryGameCanvas__m_setMenuInputProcessor_1__pO(ByVal this_ As LongInt, ByVal p_menuInputProcessor As LongInt) As LongInt
+Function AllBinaryGameCanvas__m_setMenuInputProcessor_1__pO__xBasicMenuInputProcessor(ByVal this_ As LongInt, ByVal p_menuInputProcessor As LongInt) As LongInt
     Dim l_menuInputProcessor As LongInt = p_menuInputProcessor
     AllBinaryGameCanvas__uset_menuInputProcessor(this_, l_menuInputProcessor)
     Return 0
@@ -2587,7 +2587,7 @@ Function AllBinaryGameCanvas__m_getMenuForm_0(ByVal this_ As LongInt) As LongInt
     Return AllBinaryGameCanvas__uget_menuForm(this_)
     Return 0
 End Function
-Function AllBinaryGameCanvas__m_setMenuForm_1__pO(ByVal this_ As LongInt, ByVal p_menuForm As LongInt) As LongInt
+Function AllBinaryGameCanvas__m_setMenuForm_1__pO__xScrollSelectionForm(ByVal this_ As LongInt, ByVal p_menuForm As LongInt) As LongInt
     Dim l_menuForm As LongInt = p_menuForm
     AllBinaryGameCanvas__uset_menuForm(this_, l_menuForm)
     Return 0
@@ -2601,7 +2601,7 @@ Function AllBinaryGameCanvas__m_setStartLevel_1__pI(ByVal this_ As LongInt, ByVa
     AllBinaryGameCanvas__uset_startLevel(this_, l_startLevel)
     Return 0
 End Function
-Function AllBinaryGameCanvas__m_setTouchButtonsPaintable_1__pO(ByVal this_ As LongInt, ByVal p_touchButtonsPaintable As LongInt) As LongInt
+Function AllBinaryGameCanvas__m_setTouchButtonsPaintable_1__pO__xPaintable(ByVal this_ As LongInt, ByVal p_touchButtonsPaintable As LongInt) As LongInt
     Dim l_touchButtonsPaintable As LongInt = p_touchButtonsPaintable
     AllBinaryGameCanvas__uset_touchButtonsPaintable(this_, l_touchButtonsPaintable)
     Return 0
@@ -2610,7 +2610,7 @@ Function AllBinaryGameCanvas__m_getTouchButtonsPaintable_0(ByVal this_ As LongIn
     Return AllBinaryGameCanvas__uget_touchButtonsPaintable(this_)
     Return 0
 End Function
-Function AllBinaryGameCanvas__m_setGameInputProcessor_1__pO(ByVal this_ As LongInt, ByVal p_gameInputProcessor As LongInt) As LongInt
+Function AllBinaryGameCanvas__m_setGameInputProcessor_1__pO__xProcessor(ByVal this_ As LongInt, ByVal p_gameInputProcessor As LongInt) As LongInt
     Dim l_gameInputProcessor As LongInt = p_gameInputProcessor
     AllBinaryGameCanvas__uset_gameInputProcessor(this_, l_gameInputProcessor)
     Return 0
@@ -2619,7 +2619,7 @@ Function AllBinaryGameCanvas__m_getGameInputProcessor_0(ByVal this_ As LongInt) 
     Return AllBinaryGameCanvas__uget_gameInputProcessor(this_)
     Return 0
 End Function
-Function AllBinaryGameCanvas__m_setEndGameProcessor_1__pO(ByVal this_ As LongInt, ByVal p_endGameProcessor As LongInt) As LongInt
+Function AllBinaryGameCanvas__m_setEndGameProcessor_1__pO__xProcessor(ByVal this_ As LongInt, ByVal p_endGameProcessor As LongInt) As LongInt
     Dim l_endGameProcessor As LongInt = p_endGameProcessor
     AllBinaryGameCanvas__uset_endGameProcessor(this_, l_endGameProcessor)
     Return 0
@@ -2628,7 +2628,7 @@ Function AllBinaryGameCanvas__m_getEndGameProcessor_0(ByVal this_ As LongInt) As
     Return AllBinaryGameCanvas__uget_endGameProcessor(this_)
     Return 0
 End Function
-Function AllBinaryGameCanvas__m_setEndGameStatePaintable_1__pO(ByVal this_ As LongInt, ByVal p_endGameStatePaintable As LongInt) As LongInt
+Function AllBinaryGameCanvas__m_setEndGameStatePaintable_1__pO__xPaintable(ByVal this_ As LongInt, ByVal p_endGameStatePaintable As LongInt) As LongInt
     Dim l_endGameStatePaintable As LongInt = p_endGameStatePaintable
     AllBinaryGameCanvas__uset_endGameStatePaintable(this_, l_endGameStatePaintable)
     Return 0
@@ -2637,7 +2637,7 @@ Function AllBinaryGameCanvas__m_getEndGameStatePaintable_0(ByVal this_ As LongIn
     Return AllBinaryGameCanvas__uget_endGameStatePaintable(this_)
     Return 0
 End Function
-Function AllBinaryGameCanvas__m_setNonBotPaintableP_1__pO(ByVal this_ As LongInt, ByVal p_nonBotPaintable As LongInt) As LongInt
+Function AllBinaryGameCanvas__m_setNonBotPaintableP_1__pO__xPaintable(ByVal this_ As LongInt, ByVal p_nonBotPaintable As LongInt) As LongInt
     Dim l_nonBotPaintable As LongInt = p_nonBotPaintable
     AllBinaryGameCanvas__uset_nonBotPaintable(this_, l_nonBotPaintable)
     Return 0
@@ -2646,7 +2646,7 @@ Function AllBinaryGameCanvas__m_getNonBotPaintableP_0(ByVal this_ As LongInt) As
     Return AllBinaryGameCanvas__uget_nonBotPaintable(this_)
     Return 0
 End Function
-Function AllBinaryGameCanvas__m_setStartIntermissionPaintable_1__pO(ByVal this_ As LongInt, ByVal p_startIntermissionPaintable As LongInt) As LongInt
+Function AllBinaryGameCanvas__m_setStartIntermissionPaintable_1__pO__xInitUpdatePaintable(ByVal this_ As LongInt, ByVal p_startIntermissionPaintable As LongInt) As LongInt
     Dim l_startIntermissionPaintable As LongInt = p_startIntermissionPaintable
     AllBinaryGameCanvas__uset_startIntermissionPaintable(this_, l_startIntermissionPaintable)
     Return 0
@@ -2655,7 +2655,7 @@ Function AllBinaryGameCanvas__m_getStartIntermissionPaintable_0(ByVal this_ As L
     Return AllBinaryGameCanvas__uget_startIntermissionPaintable(this_)
     Return 0
 End Function
-Function AllBinaryGameCanvas__m_setMainStateProcessor_1__pO(ByVal this_ As LongInt, ByVal p_mainStateProcessor As LongInt) As LongInt
+Function AllBinaryGameCanvas__m_setMainStateProcessor_1__pO__xProcessor(ByVal this_ As LongInt, ByVal p_mainStateProcessor As LongInt) As LongInt
     Dim l_mainStateProcessor As LongInt = p_mainStateProcessor
     AllBinaryGameCanvas__uset_mainStateProcessor(this_, l_mainStateProcessor)
     Return 0
@@ -2664,7 +2664,7 @@ Function AllBinaryGameCanvas__m_getMainStateProcessor_0(ByVal this_ As LongInt) 
     Return AllBinaryGameCanvas__uget_mainStateProcessor(this_)
     Return 0
 End Function
-Function AllBinaryGameCanvas__m_setProcessGameProcessor_1__pO(ByVal this_ As LongInt, ByVal p_processGameProcessor As LongInt) As LongInt
+Function AllBinaryGameCanvas__m_setProcessGameProcessor_1__pO__xProcessor(ByVal this_ As LongInt, ByVal p_processGameProcessor As LongInt) As LongInt
     Dim l_processGameProcessor As LongInt = p_processGameProcessor
     AllBinaryGameCanvas__uset_processGameProcessor(this_, l_processGameProcessor)
     Return 0
@@ -2673,7 +2673,7 @@ Function AllBinaryGameCanvas__m_getProcessGameProcessor_0(ByVal this_ As LongInt
     Return AllBinaryGameCanvas__uget_processGameProcessor(this_)
     Return 0
 End Function
-Function AllBinaryGameCanvas__m_setOpenMenuPaintable_1__pO(ByVal this_ As LongInt, ByVal p_openMenuPaintable As LongInt) As LongInt
+Function AllBinaryGameCanvas__m_setOpenMenuPaintable_1__pO__xPaintable(ByVal this_ As LongInt, ByVal p_openMenuPaintable As LongInt) As LongInt
     Dim l_openMenuPaintable As LongInt = p_openMenuPaintable
     AllBinaryGameCanvas__uset_openMenuPaintable(this_, l_openMenuPaintable)
     Return 0
@@ -2682,7 +2682,7 @@ Function AllBinaryGameCanvas__m_getOpenMenuPaintable_0(ByVal this_ As LongInt) A
     Return AllBinaryGameCanvas__uget_openMenuPaintable(this_)
     Return 0
 End Function
-Function AllBinaryGameCanvas__m_setPopupMenuInputProcessor_1__pO(ByVal this_ As LongInt, ByVal p_popupMenuInputProcessor As LongInt) As LongInt
+Function AllBinaryGameCanvas__m_setPopupMenuInputProcessor_1__pO__xBasicMenuInputProcessor(ByVal this_ As LongInt, ByVal p_popupMenuInputProcessor As LongInt) As LongInt
     Dim l_popupMenuInputProcessor As LongInt = p_popupMenuInputProcessor
     AllBinaryGameCanvas__uset_popupMenuInputProcessor(this_, l_popupMenuInputProcessor)
     Return 0
@@ -2703,7 +2703,7 @@ Function AllBinaryGameCanvas__m_getRawInputProcessor_0(ByVal this_ As LongInt) A
     Return AllBinaryGameCanvas__uget_rawInputProcessor(this_)
     Return 0
 End Function
-Function AllBinaryGameCanvas__m_setInputProcessor_1__pO(ByVal this_ As LongInt, ByVal p_inputProcessor As LongInt) As LongInt
+Function AllBinaryGameCanvas__m_setInputProcessor_1__pO__xInputProcessor(ByVal this_ As LongInt, ByVal p_inputProcessor As LongInt) As LongInt
     Dim l_inputProcessor As LongInt = p_inputProcessor
     AllBinaryGameCanvas__uset_inputProcessor(this_, l_inputProcessor)
     Return 0
@@ -2712,7 +2712,7 @@ Function AllBinaryGameCanvas__m_getInputProcessor_0(ByVal this_ As LongInt) As L
     Return AllBinaryGameCanvas__uget_inputProcessor(this_)
     Return 0
 End Function
-Function AllBinaryGameCanvas__m_setMenuPaintable_1__pO(ByVal this_ As LongInt, ByVal p_menuPaintable As LongInt) As LongInt
+Function AllBinaryGameCanvas__m_setMenuPaintable_1__pO__xPaintable(ByVal this_ As LongInt, ByVal p_menuPaintable As LongInt) As LongInt
     Dim l_menuPaintable As LongInt = p_menuPaintable
     AllBinaryGameCanvas__uset_menuPaintable(this_, l_menuPaintable)
     Return 0
@@ -2721,7 +2721,7 @@ Function AllBinaryGameCanvas__m_getMenuPaintable_0(ByVal this_ As LongInt) As Lo
     Return AllBinaryGameCanvas__uget_menuPaintable(this_)
     Return 0
 End Function
-Function AllBinaryGameCanvas__m_setFormPaintable_1__pO(ByVal this_ As LongInt, ByVal p_formPaintable As LongInt) As LongInt
+Function AllBinaryGameCanvas__m_setFormPaintable_1__pO__xPaintable(ByVal this_ As LongInt, ByVal p_formPaintable As LongInt) As LongInt
     Dim l_formPaintable As LongInt = p_formPaintable
     AllBinaryGameCanvas__uset_formPaintable(this_, l_formPaintable)
     Return 0
@@ -2730,7 +2730,7 @@ Function AllBinaryGameCanvas__m_getFormPaintable_0(ByVal this_ As LongInt) As Lo
     Return AllBinaryGameCanvas__uget_formPaintable(this_)
     Return 0
 End Function
-Function AllBinaryGameCanvas__m_setGameSpecificPaintableP_1__pO(ByVal this_ As LongInt, ByVal p_gameSpecificPaintable As LongInt) As LongInt
+Function AllBinaryGameCanvas__m_setGameSpecificPaintableP_1__pO__xPaintable(ByVal this_ As LongInt, ByVal p_gameSpecificPaintable As LongInt) As LongInt
     Dim l_gameSpecificPaintable As LongInt = p_gameSpecificPaintable
     AllBinaryGameCanvas__uset_gameSpecificPaintable(this_, l_gameSpecificPaintable)
     Return 0

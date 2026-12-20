@@ -52,7 +52,7 @@ Function HighScoresHelperBase__new_0() As LongInt
     End If
     Return this_
 End Function
-Function HighScoresHelperBase__m_setHighScoresArray_1__pA(ByVal this_ As LongInt, ByVal p_highScoresArrayP As LongInt) As LongInt
+Function HighScoresHelperBase__m_setHighScoresArray_1__pA__xHighScoresA(ByVal this_ As LongInt, ByVal p_highScoresArrayP As LongInt) As LongInt
     Dim l_highScoresArrayP As LongInt = p_highScoresArrayP
     If jt(jb((l_highScoresArrayP <> 0))) Then
         Dim l_commonStrings As LongInt = CommonStrings__s_getInstance_0()
@@ -87,7 +87,7 @@ Function HighScoresHelperBase__m_isAnyHighScores_0(ByVal this_ As LongInt) As Lo
     End If
     Return 0
 End Function
-Function HighScoresHelperBase__m_setSelectedHighScores_1__pO(ByVal this_ As LongInt, ByVal p_selectedHighScores As LongInt) As LongInt
+Function HighScoresHelperBase__m_setSelectedHighScores_1__pO__xHighScores(ByVal this_ As LongInt, ByVal p_selectedHighScores As LongInt) As LongInt
     Dim l_selectedHighScores As LongInt = p_selectedHighScores
     Return 0
 End Function

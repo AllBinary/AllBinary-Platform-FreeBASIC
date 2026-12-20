@@ -161,7 +161,7 @@ Function ClientInformation__m_toHashtable_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_hardwareInterface As LongInt = jm_getInstance_1__hO(SystemHardwareFactory__s_getInstance_0(), l_genericOperatingSystem)
+    Dim l_hardwareInterface As LongInt = jm_getInstance_1__hO__xGenericOperatingSystem(SystemHardwareFactory__s_getInstance_0(), l_genericOperatingSystem)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -185,7 +185,7 @@ Function ClientInformation__m_isSameId_1__pS(ByVal this_ As LongInt, ByVal p_ali
     End If
     Return 0
 End Function
-Function ClientInformation__m_isLargerOrDifferentServerList_1__pO(ByVal this_ As LongInt, ByVal p_list As LongInt) As LongInt
+Function ClientInformation__m_isLargerOrDifferentServerList_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_list As LongInt) As LongInt
     Dim l_list As LongInt = p_list
     Dim l_size As LongInt = ji((jm_size_0(l_list) - 1))
     If (jexc <> 0) Then
@@ -200,12 +200,12 @@ Function ClientInformation__m_isLargerOrDifferentServerList_1__pO(ByVal this_ As
     End If
     Scope
         Dim l_index As LongInt = l_size
-        Dim jfirst_N89900 As Boolean = True
+        Dim jfirst_N89949 As Boolean = True
         Do
-            If (Not jfirst_N89900) Then
+            If (Not jfirst_N89949) Then
                 l_index = ji((l_index - 1))
             End If
-            jfirst_N89900 = False
+            jfirst_N89949 = False
             If (Not jt(jb((l_index >= 0)))) Then
                 Exit Do
             End If
@@ -215,12 +215,12 @@ Function ClientInformation__m_isLargerOrDifferentServerList_1__pO(ByVal this_ As
             End If
             Scope
                 Dim l_index2 As LongInt = l_currentSize
-                Dim jfirst_N89982 As Boolean = True
+                Dim jfirst_N90031 As Boolean = True
                 Do
-                    If (Not jfirst_N89982) Then
+                    If (Not jfirst_N90031) Then
                         l_index2 = ji((l_index2 - 1))
                     End If
-                    jfirst_N89982 = False
+                    jfirst_N90031 = False
                     If (Not jt(jb((l_index2 >= 0)))) Then
                         Exit Do
                     End If
@@ -253,7 +253,7 @@ Function ClientInformation__m_isHardSale_0(ByVal this_ As LongInt) As LongInt
     Return ClientInformation__uget_hardSale(this_)
     Return 0
 End Function
-Function ClientInformation__m_setOperatingSystemInterface_1__pO(ByVal this_ As LongInt, ByVal p_operatingSystemInterface As LongInt) As LongInt
+Function ClientInformation__m_setOperatingSystemInterface_1__pO__xGenericOperatingSystem(ByVal this_ As LongInt, ByVal p_operatingSystemInterface As LongInt) As LongInt
     Dim l_operatingSystemInterface As LongInt = p_operatingSystemInterface
     ClientInformation__uset_operatingSystemInterface(this_, l_operatingSystemInterface)
     Return 0
@@ -263,7 +263,7 @@ Function ClientInformation__m_setLicenseId_1__pS(ByVal this_ As LongInt, ByVal p
     ClientInformation__uset_licenseId(this_, l_licenseId)
     Return 0
 End Function
-Function ClientInformation__m_setLicenseServers_1__pO(ByVal this_ As LongInt, ByVal p_licenseServers As LongInt) As LongInt
+Function ClientInformation__m_setLicenseServers_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_licenseServers As LongInt) As LongInt
     Dim l_licenseServers As LongInt = p_licenseServers
     ClientInformation__uset_licenseServers(this_, l_licenseServers)
     Return 0

@@ -131,7 +131,7 @@ Function BasicGeographicMapCellPositionFactory__m_init_0(ByVal this_ As LongInt)
     End If
     Return 0
 End Function
-Function BasicGeographicMapCellPositionFactory__m_visit_1__pO(ByVal this_ As LongInt, ByVal p_geographicMapCelPositionFactoryInitVisitorInterface As LongInt) As LongInt
+Function BasicGeographicMapCellPositionFactory__m_visit_1__pO__xGeographicMapCellPositionFactoryInitVisitorInterface(ByVal this_ As LongInt, ByVal p_geographicMapCelPositionFactoryInitVisitorInterface As LongInt) As LongInt
     Dim l_geographicMapCelPositionFactoryInitVisitorInterface As LongInt = p_geographicMapCelPositionFactoryInitVisitorInterface
     Dim l_tiledLayer As LongInt = BasicGeographicMapCellPositionFactory__uget_tiledLayer(this_)
     Dim l_columns As LongInt = jm_getColumns_0(this_)
@@ -170,7 +170,7 @@ Function BasicGeographicMapCellPositionFactory__m_visit_1__pO(ByVal this_ As Lon
                         If (jexc <> 0) Then
                             Exit Do
                         End If
-                        jm_visit_2__hOO(l_geographicMapCelPositionFactoryInitVisitorInterface, l_tiledLayer, l_cellPosition)
+                        jm_visit_2__hOO__xAllBinaryTiledLayer_GeographicMapCellPosition(l_geographicMapCelPositionFactoryInitVisitorInterface, l_tiledLayer, l_cellPosition)
                         If (jexc <> 0) Then
                             Exit Do
                         End If
@@ -213,7 +213,7 @@ Function BasicGeographicMapCellPositionFactory__m_getAt_2__pII(ByVal this_ As Lo
     Return jr_aget(jr_aget(BasicGeographicMapCellPositionFactory__uget_geographicMapCellPositionArray(this_), l_i_row), l_i_column)
     Return 0
 End Function
-Function BasicGeographicMapCellPositionFactory__m_getInstance_1__pO(ByVal this_ As LongInt, ByVal p_anotherMapGeographicMapCellPosition As LongInt) As LongInt
+Function BasicGeographicMapCellPositionFactory__m_getInstance_1__pO__xGeographicMapCellPosition(ByVal this_ As LongInt, ByVal p_anotherMapGeographicMapCellPosition As LongInt) As LongInt
     Dim l_anotherMapGeographicMapCellPosition As LongInt = p_anotherMapGeographicMapCellPosition
     Return jm_getAt_2__hII(this_, jm_getColumn_0(l_anotherMapGeographicMapCellPosition), jm_getRow_0(l_anotherMapGeographicMapCellPosition))
     Return 0

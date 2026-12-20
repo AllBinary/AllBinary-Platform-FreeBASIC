@@ -51,7 +51,7 @@ Function AutoCompoundRotationAnimationInterfaceFactory__m_createArray_1__pI(ByVa
     Return jr_newArray(l_size)
     Return 0
 End Function
-Function AutoCompoundRotationAnimationInterfaceFactory__m_createAnimation_1__pA(ByVal this_ As LongInt, ByVal p_animationInterfaceArray As LongInt) As LongInt
+Function AutoCompoundRotationAnimationInterfaceFactory__m_createAnimation_1__pA__xAnimationA(ByVal this_ As LongInt, ByVal p_animationInterfaceArray As LongInt) As LongInt
     Dim l_animationInterfaceArray As LongInt = p_animationInterfaceArray
     Return AutoCompoundRotationAnimation__new_2(l_animationInterfaceArray, jm_getOrCreateInstance_0(AutoCompoundRotationAnimationInterfaceFactory__uget_animationBehaviorFactory(this_)))
     Return 0

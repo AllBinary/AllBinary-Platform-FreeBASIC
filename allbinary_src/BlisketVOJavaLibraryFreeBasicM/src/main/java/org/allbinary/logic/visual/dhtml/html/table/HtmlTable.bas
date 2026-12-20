@@ -145,7 +145,7 @@ Function HtmlTable__new_4(ByVal p_before As LongInt, ByVal p_cellpadding As Long
     End If
     Return this_
 End Function
-Function HtmlTable__m_addRow_1__pO(ByVal this_ As LongInt, ByVal p_htmlRow As LongInt) As LongInt
+Function HtmlTable__m_addRow_1__pO__xHtmlRow(ByVal this_ As LongInt, ByVal p_htmlRow As LongInt) As LongInt
     Dim l_htmlRow As LongInt = p_htmlRow
     If jt(jb((HtmlTable__uget_numberOfColumns(this_) < jm_getNumberOfColumns_0(l_htmlRow)))) Then
         HtmlTable__uset_numberOfColumns(this_, jm_getNumberOfColumns_0(l_htmlRow))
@@ -153,7 +153,7 @@ Function HtmlTable__m_addRow_1__pO(ByVal this_ As LongInt, ByVal p_htmlRow As Lo
             Return 0
         End If
     End If
-    jm_add_1__hO(HtmlTable__uget_htmlRowsVector(this_), l_htmlRow)
+    jm_add_1__hO__xHtmlRow(HtmlTable__uget_htmlRowsVector(this_), l_htmlRow)
     If (jexc <> 0) Then
         Return 0
     End If

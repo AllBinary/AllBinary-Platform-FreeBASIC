@@ -83,7 +83,7 @@ Function UserNameOrderHistoryView__new_1(ByVal p_transformInfoInterface As LongI
     Return this_
 End Function
 Function UserNameOrderHistoryView__m_addDomNodeInterfaces_0(ByVal this_ As LongInt) As LongInt
-    jm_addDomNodeInterface_1__hO(this_, this_)
+    jm_addDomNodeInterface_1__hO__xDomNodeInterface(this_, this_)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -117,7 +117,7 @@ Function UserNameOrderHistoryView__m_view_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function UserNameOrderHistoryView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function UserNameOrderHistoryView__m_toXmlNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Do
         Dim l_node As LongInt = jm_createElement_1__hS(l_document, OrderData__sget_ORDERS())
@@ -138,12 +138,12 @@ Function UserNameOrderHistoryView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByV
         End If
         Scope
             Dim l_index As LongInt = 0
-            Dim jfirst_N77180 As Boolean = True
+            Dim jfirst_N78308 As Boolean = True
             Do
-                If (Not jfirst_N77180) Then
+                If (Not jfirst_N78308) Then
                     l_index = ji((l_index + 1))
                 End If
-                jfirst_N77180 = False
+                jfirst_N78308 = False
                 If (Not jt(jb((l_index < l_size)))) Then
                     Exit Do
                 End If
@@ -151,7 +151,7 @@ Function UserNameOrderHistoryView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByV
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                Dim l_orderHistoryNode As LongInt = jm_toXmlNode_1__hO(l_orderHistory, l_document)
+                Dim l_orderHistoryNode As LongInt = jm_toXmlNode_1__hO__xDocument(l_orderHistory, l_document)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -159,7 +159,7 @@ Function UserNameOrderHistoryView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByV
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_orderHistory, l_document))
+                jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_orderHistory, l_document))
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -174,23 +174,23 @@ Function UserNameOrderHistoryView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByV
                 Exit Do
             End If
         End If
-        jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, OrderHistoryData__sget_PREPROCESSINGNAME(), OrderHistoryData__sget_PREPROCESSING()))
+        jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, OrderHistoryData__sget_PREPROCESSINGNAME(), OrderHistoryData__sget_PREPROCESSING()))
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, OrderHistoryData__sget_PROCESSINGNAME(), OrderHistoryData__sget_PROCESSING()))
+        jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, OrderHistoryData__sget_PROCESSINGNAME(), OrderHistoryData__sget_PROCESSING()))
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, OrderHistoryData__sget_CANCELLEDNAME(), OrderHistoryData__sget_CANCELLED()))
+        jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, OrderHistoryData__sget_CANCELLEDNAME(), OrderHistoryData__sget_CANCELLED()))
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, OrderHistoryData__sget_PARTIALLYSHIPPEDNAME(), OrderHistoryData__sget_PARTIALLYSHIPPED()))
+        jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, OrderHistoryData__sget_PARTIALLYSHIPPEDNAME(), OrderHistoryData__sget_PARTIALLYSHIPPED()))
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, OrderHistoryData__sget_SHIPPEDNAME(), OrderHistoryData__sget_SHIPPED()))
+        jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, OrderHistoryData__sget_SHIPPEDNAME(), OrderHistoryData__sget_SHIPPED()))
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -234,7 +234,7 @@ Function UserNameOrderHistoryView__m_toValidationInfoDoc_0(ByVal this_ As LongIn
     Return 0
     Return 0
 End Function
-Function UserNameOrderHistoryView__m_toValidationInfoNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function UserNameOrderHistoryView__m_toValidationInfoNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Return 0
     Return 0

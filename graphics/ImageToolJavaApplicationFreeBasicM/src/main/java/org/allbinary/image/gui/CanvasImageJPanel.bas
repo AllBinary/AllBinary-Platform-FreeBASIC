@@ -135,7 +135,7 @@ Function CanvasImageJPanel__m_initComponents_0(ByVal this_ As LongInt) As LongIn
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addActionListener_1__hO(CanvasImageJPanel__uget_writeOverOriginalJCheckBox(this_), CanvasImageJPanel_3__new_1(this_))
+    jm_addActionListener_1__hO__xActionListener(CanvasImageJPanel__uget_writeOverOriginalJCheckBox(this_), CanvasImageJPanel_3__new_1(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -143,7 +143,7 @@ Function CanvasImageJPanel__m_initComponents_0(ByVal this_ As LongInt) As LongIn
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setLayout_1__hO(CanvasImageJPanel__uget_jPanel1(this_), l_jPanel1Layout)
+    jm_setLayout_1__hO__xGroupLayout(CanvasImageJPanel__uget_jPanel1(this_), l_jPanel1Layout)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -159,7 +159,7 @@ Function CanvasImageJPanel__m_initComponents_0(ByVal this_ As LongInt) As LongIn
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addActionListener_1__hO(CanvasImageJPanel__uget_generateJButton(this_), CanvasImageJPanel_4__new_1(this_))
+    jm_addActionListener_1__hO__xActionListener(CanvasImageJPanel__uget_generateJButton(this_), CanvasImageJPanel_4__new_1(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -175,7 +175,7 @@ Function CanvasImageJPanel__m_initComponents_0(ByVal this_ As LongInt) As LongIn
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addActionListener_1__hO(CanvasImageJPanel__uget_widthReductionTextField(this_), CanvasImageJPanel_5__new_1(this_))
+    jm_addActionListener_1__hO__xActionListener(CanvasImageJPanel__uget_widthReductionTextField(this_), CanvasImageJPanel_5__new_1(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -191,7 +191,7 @@ Function CanvasImageJPanel__m_initComponents_0(ByVal this_ As LongInt) As LongIn
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addActionListener_1__hO(CanvasImageJPanel__uget_widthReductionTextField1(this_), CanvasImageJPanel_6__new_1(this_))
+    jm_addActionListener_1__hO__xActionListener(CanvasImageJPanel__uget_widthReductionTextField1(this_), CanvasImageJPanel_6__new_1(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -211,15 +211,15 @@ Function CanvasImageJPanel__m_initComponents_0(ByVal this_ As LongInt) As LongIn
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setLayout_1__hO(CanvasImageJPanel__uget_jPanel2(this_), l_jPanel2Layout)
+    jm_setLayout_1__hO__xGroupLayout(CanvasImageJPanel__uget_jPanel2(this_), l_jPanel2Layout)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setHorizontalGroup_1__hU(l_jPanel2Layout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_jPanel2Layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addContainerGap_2__hII(jm_addComponent_4__hOUIU(jm_addPreferredGap_1__hU(jm_addComponent_1__hO(jm_addPreferredGap_1__hU(jm_addComponent_4__hOUIU(jm_addPreferredGap_1__hU(jm_addComponent_1__hO(jm_addPreferredGap_1__hU(jm_addComponent_4__hOUIU(jm_addPreferredGap_1__hU(jm_addComponent_1__hO(jm_addPreferredGap_1__hU(jm_addComponent_4__hOUIU(jm_addPreferredGap_1__hU(jm_addComponent_1__hO(jm_addContainerGap_0(jm_createSequentialGroup_0(l_jPanel2Layout)), CanvasImageJPanel__uget_jLabel8(this_)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), CanvasImageJPanel__uget_widthReductionTextField1(this_), GroupLayout__sget_PREFERRED_SIZE(), 41, GroupLayout__sget_PREFERRED_SIZE()), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), CanvasImageJPanel__uget_jLabel5(this_)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), CanvasImageJPanel__uget_widthReductionTextField(this_), GroupLayout__sget_PREFERRED_SIZE(), 41, GroupLayout__sget_PREFERRED_SIZE()), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), CanvasImageJPanel__uget_jLabel7(this_)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), CanvasImageJPanel__uget_heightReductionTextField1(this_), GroupLayout__sget_PREFERRED_SIZE(), 46, GroupLayout__sget_PREFERRED_SIZE()), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), CanvasImageJPanel__uget_jLabel6(this_)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), CanvasImageJPanel__uget_heightReductionTextField(this_), GroupLayout__sget_PREFERRED_SIZE(), 46, GroupLayout__sget_PREFERRED_SIZE()), 140, Short__sget_MAX_VALUE())))
+    jm_setHorizontalGroup_1__hU(l_jPanel2Layout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_jPanel2Layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addContainerGap_2__hII(jm_addComponent_4__hOUIU(jm_addPreferredGap_1__hU(jm_addComponent_1__hO__xJLabel(jm_addPreferredGap_1__hU(jm_addComponent_4__hOUIU(jm_addPreferredGap_1__hU(jm_addComponent_1__hO__xJLabel(jm_addPreferredGap_1__hU(jm_addComponent_4__hOUIU(jm_addPreferredGap_1__hU(jm_addComponent_1__hO__xJLabel(jm_addPreferredGap_1__hU(jm_addComponent_4__hOUIU(jm_addPreferredGap_1__hU(jm_addComponent_1__hO__xJLabel(jm_addContainerGap_0(jm_createSequentialGroup_0(l_jPanel2Layout)), CanvasImageJPanel__uget_jLabel8(this_)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), CanvasImageJPanel__uget_widthReductionTextField1(this_), GroupLayout__sget_PREFERRED_SIZE(), 41, GroupLayout__sget_PREFERRED_SIZE()), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), CanvasImageJPanel__uget_jLabel5(this_)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), CanvasImageJPanel__uget_widthReductionTextField(this_), GroupLayout__sget_PREFERRED_SIZE(), 41, GroupLayout__sget_PREFERRED_SIZE()), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), CanvasImageJPanel__uget_jLabel7(this_)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), CanvasImageJPanel__uget_heightReductionTextField1(this_), GroupLayout__sget_PREFERRED_SIZE(), 46, GroupLayout__sget_PREFERRED_SIZE()), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), CanvasImageJPanel__uget_jLabel6(this_)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), CanvasImageJPanel__uget_heightReductionTextField(this_), GroupLayout__sget_PREFERRED_SIZE(), 46, GroupLayout__sget_PREFERRED_SIZE()), 140, Short__sget_MAX_VALUE())))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setVerticalGroup_1__hU(l_jPanel2Layout, jm_addGroup_2__hUU(jm_createParallelGroup_1__hU(l_jPanel2Layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jgetf_TRAILING(GroupLayout__sget_Alignment()), jm_addGroup_1__hU(jm_addGap_3__hIII(jm_createSequentialGroup_0(l_jPanel2Layout), 0, 16, Short__sget_MAX_VALUE()), jm_addGroup_1__hU(jm_addGroup_1__hU(jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_jPanel2Layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addComponent_4__hOUUU(jm_addComponent_1__hO(jm_createParallelGroup_1__hI(l_jPanel2Layout, jgetf_BASELINE(GroupLayout__sget_Alignment())), CanvasImageJPanel__uget_jLabel6(this_)), CanvasImageJPanel__uget_heightReductionTextField(this_), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE())), jm_addComponent_4__hOUUU(jm_addComponent_1__hO(jm_addComponent_4__hOUIU(jm_addComponent_1__hO(jm_createParallelGroup_1__hI(l_jPanel2Layout, jgetf_BASELINE(GroupLayout__sget_Alignment())), CanvasImageJPanel__uget_jLabel8(this_)), CanvasImageJPanel__uget_widthReductionTextField1(this_), GroupLayout__sget_PREFERRED_SIZE(), 22, GroupLayout__sget_PREFERRED_SIZE()), CanvasImageJPanel__uget_jLabel7(this_)), CanvasImageJPanel__uget_heightReductionTextField1(this_), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE())), jm_addComponent_4__hOUIU(jm_addComponent_1__hO(jm_createParallelGroup_1__hI(l_jPanel2Layout, jgetf_BASELINE(GroupLayout__sget_Alignment())), CanvasImageJPanel__uget_jLabel5(this_)), CanvasImageJPanel__uget_widthReductionTextField(this_), GroupLayout__sget_PREFERRED_SIZE(), 22, GroupLayout__sget_PREFERRED_SIZE())))))
+    jm_setVerticalGroup_1__hU(l_jPanel2Layout, jm_addGroup_2__hUU(jm_createParallelGroup_1__hU(l_jPanel2Layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jgetf_TRAILING(GroupLayout__sget_Alignment()), jm_addGroup_1__hU(jm_addGap_3__hIII(jm_createSequentialGroup_0(l_jPanel2Layout), 0, 16, Short__sget_MAX_VALUE()), jm_addGroup_1__hU(jm_addGroup_1__hU(jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_jPanel2Layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addComponent_4__hOUUU(jm_addComponent_1__hO__xJLabel(jm_createParallelGroup_1__hI(l_jPanel2Layout, jgetf_BASELINE(GroupLayout__sget_Alignment())), CanvasImageJPanel__uget_jLabel6(this_)), CanvasImageJPanel__uget_heightReductionTextField(this_), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE())), jm_addComponent_4__hOUUU(jm_addComponent_1__hO__xJLabel(jm_addComponent_4__hOUIU(jm_addComponent_1__hO__xJLabel(jm_createParallelGroup_1__hI(l_jPanel2Layout, jgetf_BASELINE(GroupLayout__sget_Alignment())), CanvasImageJPanel__uget_jLabel8(this_)), CanvasImageJPanel__uget_widthReductionTextField1(this_), GroupLayout__sget_PREFERRED_SIZE(), 22, GroupLayout__sget_PREFERRED_SIZE()), CanvasImageJPanel__uget_jLabel7(this_)), CanvasImageJPanel__uget_heightReductionTextField1(this_), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE())), jm_addComponent_4__hOUIU(jm_addComponent_1__hO__xJLabel(jm_createParallelGroup_1__hI(l_jPanel2Layout, jgetf_BASELINE(GroupLayout__sget_Alignment())), CanvasImageJPanel__uget_jLabel5(this_)), CanvasImageJPanel__uget_widthReductionTextField(this_), GroupLayout__sget_PREFERRED_SIZE(), 22, GroupLayout__sget_PREFERRED_SIZE())))))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -227,25 +227,25 @@ Function CanvasImageJPanel__m_initComponents_0(ByVal this_ As LongInt) As LongIn
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setLayout_1__hO(this_, l_layout)
+    jm_setLayout_1__hO__xGroupLayout(this_, l_layout)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setHorizontalGroup_1__hU(l_layout, jm_addGroup_1__hU(jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addGap_3__hIII(jm_addComponent_4__hOUUI(jm_createSequentialGroup_0(l_layout), CanvasImageJPanel__uget_jPanel2(this_), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), Short__sget_MAX_VALUE()), 78, 78, 78)), jm_addContainerGap_0(jm_addGroup_1__hU(jm_createSequentialGroup_0(l_layout), jm_addGroup_1__hU(jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addComponent_4__hOUUI(jm_addContainerGap_0(jm_createSequentialGroup_0(l_layout)), CanvasImageJPanel__uget_jPanel1(this_), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), Short__sget_MAX_VALUE())), jm_addGap_3__hIII(jm_addGroup_1__hU(jm_createSequentialGroup_0(l_layout), jm_addGroup_1__hU(jm_addComponent_1__hO(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), CanvasImageJPanel__uget_jLabel4(this_)), jm_addComponent_1__hO(jm_addPreferredGap_1__hU(jm_addComponent_1__hO(jm_createSequentialGroup_0(l_layout), CanvasImageJPanel__uget_writeOverOriginalJCheckBox(this_)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), CanvasImageJPanel__uget_generateJButton(this_)))), 0, 0, Short__sget_MAX_VALUE()))))))
+    jm_setHorizontalGroup_1__hU(l_layout, jm_addGroup_1__hU(jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addGap_3__hIII(jm_addComponent_4__hOUUI(jm_createSequentialGroup_0(l_layout), CanvasImageJPanel__uget_jPanel2(this_), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), Short__sget_MAX_VALUE()), 78, 78, 78)), jm_addContainerGap_0(jm_addGroup_1__hU(jm_createSequentialGroup_0(l_layout), jm_addGroup_1__hU(jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addComponent_4__hOUUI(jm_addContainerGap_0(jm_createSequentialGroup_0(l_layout)), CanvasImageJPanel__uget_jPanel1(this_), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), Short__sget_MAX_VALUE())), jm_addGap_3__hIII(jm_addGroup_1__hU(jm_createSequentialGroup_0(l_layout), jm_addGroup_1__hU(jm_addComponent_1__hO__xJLabel(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), CanvasImageJPanel__uget_jLabel4(this_)), jm_addComponent_1__hO__xJButton(jm_addPreferredGap_1__hU(jm_addComponent_1__hO__xJCheckBox(jm_createSequentialGroup_0(l_layout), CanvasImageJPanel__uget_writeOverOriginalJCheckBox(this_)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), CanvasImageJPanel__uget_generateJButton(this_)))), 0, 0, Short__sget_MAX_VALUE()))))))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setVerticalGroup_1__hU(l_layout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addComponent_4__hOUUI(jm_addPreferredGap_1__hU(jm_addComponent_1__hO(jm_addPreferredGap_1__hU(jm_addGroup_1__hU(jm_addPreferredGap_1__hU(jm_addComponent_4__hOUUU(jm_createSequentialGroup_0(l_layout), CanvasImageJPanel__uget_jPanel2(this_), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE()), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), jm_addComponent_1__hO(jm_addComponent_1__hO(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), CanvasImageJPanel__uget_generateJButton(this_)), CanvasImageJPanel__uget_writeOverOriginalJCheckBox(this_))), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), CanvasImageJPanel__uget_jLabel4(this_)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), CanvasImageJPanel__uget_jPanel1(this_), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), Short__sget_MAX_VALUE())))
+    jm_setVerticalGroup_1__hU(l_layout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addComponent_4__hOUUI(jm_addPreferredGap_1__hU(jm_addComponent_1__hO__xJLabel(jm_addPreferredGap_1__hU(jm_addGroup_1__hU(jm_addPreferredGap_1__hU(jm_addComponent_4__hOUUU(jm_createSequentialGroup_0(l_layout), CanvasImageJPanel__uget_jPanel2(this_), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE()), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), jm_addComponent_1__hO__xJCheckBox(jm_addComponent_1__hO__xJButton(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), CanvasImageJPanel__uget_generateJButton(this_)), CanvasImageJPanel__uget_writeOverOriginalJCheckBox(this_))), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), CanvasImageJPanel__uget_jLabel4(this_)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), CanvasImageJPanel__uget_jPanel1(this_), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), Short__sget_MAX_VALUE())))
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function CanvasImageJPanel__m_writeOverOriginalJCheckBoxActionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function CanvasImageJPanel__m_writeOverOriginalJCheckBoxActionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     Return 0
 End Function
-Function CanvasImageJPanel__m_generateJButtonActionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function CanvasImageJPanel__m_generateJButtonActionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     jm_process_0(this_)
     If (jexc <> 0) Then
@@ -253,11 +253,11 @@ Function CanvasImageJPanel__m_generateJButtonActionPerformed_1__pO(ByVal this_ A
     End If
     Return 0
 End Function
-Function CanvasImageJPanel__m_widthReductionTextFieldActionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function CanvasImageJPanel__m_widthReductionTextFieldActionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     Return 0
 End Function
-Function CanvasImageJPanel__m_widthReductionTextField1ActionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function CanvasImageJPanel__m_widthReductionTextField1ActionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     Return 0
 End Function
@@ -265,12 +265,12 @@ Function CanvasImageJPanel__m_getImageProcessorInput_0(ByVal this_ As LongInt) A
     Return CanvasImageJPanel__uget_imageProcessorInput(this_)
     Return 0
 End Function
-Function CanvasImageJPanel__m_setImageProcessorInput_1__pO(ByVal this_ As LongInt, ByVal p_imageProcessorInput As LongInt) As LongInt
+Function CanvasImageJPanel__m_setImageProcessorInput_1__pO__xImageProcessorInput(ByVal this_ As LongInt, ByVal p_imageProcessorInput As LongInt) As LongInt
     Dim l_imageProcessorInput As LongInt = p_imageProcessorInput
     CanvasImageJPanel__uset_imageProcessorInput(this_, l_imageProcessorInput)
     Return 0
 End Function
-Function CanvasImageJPanel__m_visit_3__pOSI(ByVal this_ As LongInt, ByVal p_generatedBufferedImage As LongInt, ByVal p_name As LongInt, ByVal p_index As LongInt) As LongInt
+Function CanvasImageJPanel__m_visit_3__pOSI__xBufferedImage_String_int(ByVal this_ As LongInt, ByVal p_generatedBufferedImage As LongInt, ByVal p_name As LongInt, ByVal p_index As LongInt) As LongInt
     Dim l_generatedBufferedImage As LongInt = p_generatedBufferedImage
     Dim l_name As LongInt = p_name
     Dim l_index As LongInt = p_index
@@ -305,11 +305,11 @@ Function CanvasImageJPanel__m_visit_3__pOSI(ByVal this_ As LongInt, ByVal p_gene
             Return 0
         End If
     End If
-    Dim l_isWritten As LongInt = ImageIO__s_write_3__hOSO(CanvasImageJPanel__uget_result(this_), jgetf_PNG(CanvasImageJPanel__uget_imageStrings(this_)), l_file)
+    Dim l_isWritten As LongInt = ImageIO__s_write_3__hOSO__xRenderedImage_String_File(CanvasImageJPanel__uget_result(this_), jgetf_PNG(CanvasImageJPanel__uget_imageStrings(this_)), l_file)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_putF_3__hSOS(CanvasImageJPanel__uget_logUtil(this_), jm_toString_0(jm_appendboolean_1__hZ(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(!"File: ")), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_file)), jr_str(!" Wrote: ")), l_isWritten)), this_, jgetf_RUN(CanvasImageJPanel__uget_commonStrings(this_)))
+    jm_putF_3__hSOS(CanvasImageJPanel__uget_logUtil(this_), jm_toString_0(jm_appendboolean_1__hZ(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(!"File: ")), jm_toString_1__hO__xFile(StringUtil__s_getInstance_0(), l_file)), jr_str(!" Wrote: ")), l_isWritten)), this_, jgetf_RUN(CanvasImageJPanel__uget_commonStrings(this_)))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -415,7 +415,7 @@ Function CanvasImageJPanel_2__new_1(ByVal p_jouter As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function CanvasImageJPanel_2__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function CanvasImageJPanel_2__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     If jt(jb((CanvasImageJPanel_2__uget_result(this_) <> 0))) Then
         jm_drawImage_6__hUIIUUN(l_graphics, CanvasImageJPanel_2__uget_result(this_), 0, 0, jm_getWidth_1__hN(CanvasImageJPanel_2__uget_result(this_), 0), jm_getHeight_1__hN(CanvasImageJPanel_2__uget_result(this_), 0), 0)
@@ -447,9 +447,9 @@ Function CanvasImageJPanel_3__new_1(ByVal p_jouter As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function CanvasImageJPanel_3__m_actionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function CanvasImageJPanel_3__m_actionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
-    CanvasImageJPanel_3__u_writeOverOriginalJCheckBoxActionPerformed_1__hU(this_, l_evt)
+    CanvasImageJPanel_3__u_writeOverOriginalJCheckBoxActionPerformed_1__hU__xActionEvent(this_, l_evt)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -477,9 +477,9 @@ Function CanvasImageJPanel_4__new_1(ByVal p_jouter As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function CanvasImageJPanel_4__m_actionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function CanvasImageJPanel_4__m_actionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
-    CanvasImageJPanel_4__u_generateJButtonActionPerformed_1__hU(this_, l_evt)
+    CanvasImageJPanel_4__u_generateJButtonActionPerformed_1__hU__xActionEvent(this_, l_evt)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -507,9 +507,9 @@ Function CanvasImageJPanel_5__new_1(ByVal p_jouter As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function CanvasImageJPanel_5__m_actionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function CanvasImageJPanel_5__m_actionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
-    CanvasImageJPanel_5__u_widthReductionTextFieldActionPerformed_1__hU(this_, l_evt)
+    CanvasImageJPanel_5__u_widthReductionTextFieldActionPerformed_1__hU__xActionEvent(this_, l_evt)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -537,9 +537,9 @@ Function CanvasImageJPanel_6__new_1(ByVal p_jouter As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function CanvasImageJPanel_6__m_actionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function CanvasImageJPanel_6__m_actionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
-    CanvasImageJPanel_6__u_widthReductionTextField1ActionPerformed_1__hU(this_, l_evt)
+    CanvasImageJPanel_6__u_widthReductionTextField1ActionPerformed_1__hU__xActionEvent(this_, l_evt)
     If (jexc <> 0) Then
         Return 0
     End If

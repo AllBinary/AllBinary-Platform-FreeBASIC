@@ -50,7 +50,7 @@ Function MiniBasketView__new_1(ByVal p_transformInfoInterface As LongInt) As Lon
     End If
     Return this_
 End Function
-Function MiniBasketView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function MiniBasketView__m_toXmlNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Do
         Dim l_basketInterface As LongInt = jm_getBasket_0(jm_getOrder_0(jm_getWeblisketSession_0(this_)))
@@ -69,7 +69,7 @@ Function MiniBasketView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_docum
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_appendChild_1__hO(l_totalNumberNode, l_totalNumberTextNode)
+        jm_appendChild_1__hO__xNode(l_totalNumberNode, l_totalNumberTextNode)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -81,7 +81,7 @@ Function MiniBasketView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_docum
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_appendChild_1__hO(l_totalWeightNode, l_totalWeightTextNode)
+        jm_appendChild_1__hO__xNode(l_totalWeightNode, l_totalWeightTextNode)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -93,19 +93,19 @@ Function MiniBasketView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_docum
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_appendChild_1__hO(l_subTotalNode, l_subTotalTextNode)
+        jm_appendChild_1__hO__xNode(l_subTotalNode, l_subTotalTextNode)
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_appendChild_1__hO(l_basketNode, l_totalNumberNode)
+        jm_appendChild_1__hO__xNode(l_basketNode, l_totalNumberNode)
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_appendChild_1__hO(l_basketNode, l_totalWeightNode)
+        jm_appendChild_1__hO__xNode(l_basketNode, l_totalWeightNode)
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_appendChild_1__hO(l_basketNode, l_subTotalNode)
+        jm_appendChild_1__hO__xNode(l_basketNode, l_subTotalNode)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -132,7 +132,7 @@ Function MiniBasketView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_docum
     Return 0
 End Function
 Function MiniBasketView__m_addDomNodeInterfaces_0(ByVal this_ As LongInt) As LongInt
-    jm_addDomNodeInterface_1__hO(this_, this_)
+    jm_addDomNodeInterface_1__hO__xDomNodeInterface(this_, this_)
     If (jexc <> 0) Then
         Return 0
     End If

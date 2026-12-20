@@ -66,7 +66,7 @@ Function BasicProfileActionScriptOutputNode__new_0() As LongInt
     End If
     Return this_
 End Function
-Function BasicProfileActionScriptOutputNode__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function BasicProfileActionScriptOutputNode__m_toXmlNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Dim l_node As LongInt = jm_createElement_1__hS(l_document, GenericProfileActionScriptOutputData__sget_NAME())
     If (jexc <> 0) Then

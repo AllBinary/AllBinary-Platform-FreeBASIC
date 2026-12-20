@@ -48,7 +48,7 @@ Function AdjustOrderStoreAdminUserFactory__m_getInstance_0(ByVal this_ As LongIn
     Return AdjustOrderStoreAdminUser__new_0()
     Return 0
 End Function
-Function AdjustOrderStoreAdminUserFactory__m_getInstance_1__pO(ByVal this_ As LongInt, ByVal p_hashMap As LongInt) As LongInt
+Function AdjustOrderStoreAdminUserFactory__m_getInstance_1__pO__xHashMap(ByVal this_ As LongInt, ByVal p_hashMap As LongInt) As LongInt
     Dim l_hashMap As LongInt = p_hashMap
     Return AdjustOrderStoreAdminUser__new_1(l_hashMap)
     Return 0

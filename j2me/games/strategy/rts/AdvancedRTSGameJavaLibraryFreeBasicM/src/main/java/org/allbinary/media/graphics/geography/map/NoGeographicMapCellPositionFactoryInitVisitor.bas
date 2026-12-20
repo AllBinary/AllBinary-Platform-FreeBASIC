@@ -43,7 +43,7 @@ Function NoGeographicMapCellPositionFactoryInitVisitor__new_0() As LongInt
     End If
     Return this_
 End Function
-Function NoGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pOO(ByVal this_ As LongInt, ByVal p_tiledLayer As LongInt, ByVal p_cellPosition As LongInt) As LongInt
+Function NoGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pOO__xAllBinaryTiledLayer_GeographicMapCellPosition(ByVal this_ As LongInt, ByVal p_tiledLayer As LongInt, ByVal p_cellPosition As LongInt) As LongInt
     Dim l_tiledLayer As LongInt = p_tiledLayer
     Dim l_cellPosition As LongInt = p_cellPosition
     Return 0

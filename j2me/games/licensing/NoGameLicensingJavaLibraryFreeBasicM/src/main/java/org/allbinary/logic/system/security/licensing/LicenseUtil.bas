@@ -70,7 +70,7 @@ Function LicenseUtil__m_setRunning_1__pZ(ByVal this_ As LongInt, ByVal p_running
     Dim l_running As LongInt = p_running
     Return 0
 End Function
-Function LicenseUtil__m_shouldWait_1__pO(ByVal this_ As LongInt, ByVal p_commandListener As LongInt) As LongInt
+Function LicenseUtil__m_shouldWait_1__pO__xCommandListener(ByVal this_ As LongInt, ByVal p_commandListener As LongInt) As LongInt
     Dim l_commandListener As LongInt = p_commandListener
     Return jm_isRunning_0(this_)
     Return 0

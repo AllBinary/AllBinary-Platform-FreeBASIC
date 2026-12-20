@@ -45,25 +45,25 @@ Function PolygonRasterizer__s_getInstance_0() As LongInt
     Return PolygonRasterizer__sget_instance()
     Return 0
 End Function
-Function PolygonRasterizer__m_getPixelBuffer_6__pSAAAII(ByVal this_ As LongInt, ByVal p_svgPath As LongInt, ByVal p_pathX As LongInt, ByVal p_pathY As LongInt, ByVal p_pixelBuffer As LongInt, ByVal p_width As LongInt, ByVal p_height As LongInt) As LongInt
+Function PolygonRasterizer__m_getPixelBuffer_6__pSAAAII__xString_intA_intA_intA_int_int(ByVal this_ As LongInt, ByVal p_svgPath As LongInt, ByVal p_pathX As LongInt, ByVal p_pathY As LongInt, ByVal p_pixelBuffer As LongInt, ByVal p_width As LongInt, ByVal p_height As LongInt) As LongInt
     Dim l_svgPath As LongInt = p_svgPath
     Dim l_pathX As LongInt = p_pathX
     Dim l_pathY As LongInt = p_pathY
     Dim l_pixelBuffer As LongInt = p_pixelBuffer
     Dim l_width As LongInt = p_width
     Dim l_height As LongInt = p_height
-    Dim l_pointCount As LongInt = PathParser__s_parsePath_4__hSAAI(l_svgPath, l_pathX, l_pathY, jr_alen(l_pathX))
+    Dim l_pointCount As LongInt = PathParser__s_parsePath_4__hSAAI__xString_intA_intA_int(l_svgPath, l_pathX, l_pathY, jr_alen(l_pathX))
     If (jexc <> 0) Then
         Return 0
     End If
     Scope
         Dim l_i As LongInt = 0
-        Dim jfirst_N66171 As Boolean = True
+        Dim jfirst_N66157 As Boolean = True
         Do
-            If (Not jfirst_N66171) Then
+            If (Not jfirst_N66157) Then
                 l_i = ji((l_i + 1))
             End If
-            jfirst_N66171 = False
+            jfirst_N66157 = False
             If (Not jt(jb((l_i < jr_alen(l_pixelBuffer))))) Then
                 Exit Do
             End If
@@ -76,14 +76,14 @@ Function PolygonRasterizer__m_getPixelBuffer_6__pSAAAII(ByVal this_ As LongInt, 
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_fillPolygon_7__hAAIAIII(PolygonRasterizer__s_getInstance_0(), l_pathX, l_pathY, l_pointCount, l_pixelBuffer, l_width, l_height, ji(&hFFFF00FF))
+    jm_fillPolygon_7__hAAIAIII__xintA_intA_int_intA_int_int_int(PolygonRasterizer__s_getInstance_0(), l_pathX, l_pathY, l_pointCount, l_pixelBuffer, l_width, l_height, ji(&hFFFF00FF))
     If (jexc <> 0) Then
         Return 0
     End If
     Return l_pixelBuffer
     Return 0
 End Function
-Function PolygonRasterizer__m_fillPolygon_7__pAAIAIII(ByVal this_ As LongInt, ByVal p_polyX As LongInt, ByVal p_polyY As LongInt, ByVal p_numPoints As LongInt, ByVal p_buffer As LongInt, ByVal p_width As LongInt, ByVal p_height As LongInt, ByVal p_colorRGB As LongInt) As LongInt
+Function PolygonRasterizer__m_fillPolygon_7__pAAIAIII__xintA_intA_int_intA_int_int_int(ByVal this_ As LongInt, ByVal p_polyX As LongInt, ByVal p_polyY As LongInt, ByVal p_numPoints As LongInt, ByVal p_buffer As LongInt, ByVal p_width As LongInt, ByVal p_height As LongInt, ByVal p_colorRGB As LongInt) As LongInt
     Dim l_polyX As LongInt = p_polyX
     Dim l_polyY As LongInt = p_polyY
     Dim l_numPoints As LongInt = p_numPoints
@@ -110,12 +110,12 @@ Function PolygonRasterizer__m_fillPolygon_7__pAAIAIII(ByVal this_ As LongInt, By
     Dim l_maxY As LongInt = 0
     Scope
         Dim l_i As LongInt = 0
-        Dim jfirst_N66781 As Boolean = True
+        Dim jfirst_N66767 As Boolean = True
         Do
-            If (Not jfirst_N66781) Then
+            If (Not jfirst_N66767) Then
                 l_i = ji((l_i + 1))
             End If
-            jfirst_N66781 = False
+            jfirst_N66767 = False
             If (Not jt(jb((l_i < l_numPoints)))) Then
                 Exit Do
             End If
@@ -156,24 +156,24 @@ Function PolygonRasterizer__m_fillPolygon_7__pAAIAIII(ByVal this_ As LongInt, By
     End If
     Scope
         Dim l_scanY As LongInt = l_minY
-        Dim jfirst_N67299 As Boolean = True
+        Dim jfirst_N67285 As Boolean = True
         Do
-            If (Not jfirst_N67299) Then
+            If (Not jfirst_N67285) Then
                 l_scanY = ji((l_scanY + 1))
             End If
-            jfirst_N67299 = False
+            jfirst_N67285 = False
             If (Not jt(jb((l_scanY <= l_maxY)))) Then
                 Exit Do
             End If
             Dim l_intersectCount As LongInt = 0
             Scope
                 Dim l_i As LongInt = 0
-                Dim jfirst_N67334 As Boolean = True
+                Dim jfirst_N67320 As Boolean = True
                 Do
-                    If (Not jfirst_N67334) Then
+                    If (Not jfirst_N67320) Then
                         l_i = ji((l_i + 1))
                     End If
-                    jfirst_N67334 = False
+                    jfirst_N67320 = False
                     If (Not jt(jb((l_i < l_numPoints)))) Then
                         Exit Do
                     End If
@@ -204,23 +204,23 @@ Function PolygonRasterizer__m_fillPolygon_7__pAAIAIII(ByVal this_ As LongInt, By
             End If
             Scope
                 Dim l_i As LongInt = 0
-                Dim jfirst_N67936 As Boolean = True
+                Dim jfirst_N67922 As Boolean = True
                 Do
-                    If (Not jfirst_N67936) Then
+                    If (Not jfirst_N67922) Then
                         l_i = ji((l_i + 1))
                     End If
-                    jfirst_N67936 = False
+                    jfirst_N67922 = False
                     If (Not jt(jb((l_i < ji((l_intersectCount - 1)))))) Then
                         Exit Do
                     End If
                     Scope
                         Dim l_j As LongInt = ji((l_i + 1))
-                        Dim jfirst_N67944 As Boolean = True
+                        Dim jfirst_N67930 As Boolean = True
                         Do
-                            If (Not jfirst_N67944) Then
+                            If (Not jfirst_N67930) Then
                                 l_j = ji((l_j + 1))
                             End If
-                            jfirst_N67944 = False
+                            jfirst_N67930 = False
                             If (Not jt(jb((l_j < l_intersectCount)))) Then
                                 Exit Do
                             End If
@@ -250,12 +250,12 @@ Function PolygonRasterizer__m_fillPolygon_7__pAAIAIII(ByVal this_ As LongInt, By
             End If
             Scope
                 Dim l_i As LongInt = 0
-                Dim jfirst_N68295 As Boolean = True
+                Dim jfirst_N68281 As Boolean = True
                 Do
-                    If (Not jfirst_N68295) Then
+                    If (Not jfirst_N68281) Then
                         l_i = ji((l_i + 2))
                     End If
-                    jfirst_N68295 = False
+                    jfirst_N68281 = False
                     If (Not jt(jb((l_i < l_intersectCount)))) Then
                         Exit Do
                     End If
@@ -279,12 +279,12 @@ Function PolygonRasterizer__m_fillPolygon_7__pAAIAIII(ByVal this_ As LongInt, By
                     Dim l_rowOffset As LongInt = ji((l_scanY * l_width))
                     Scope
                         Dim l_pixelX As LongInt = l_startX
-                        Dim jfirst_N68580 As Boolean = True
+                        Dim jfirst_N68566 As Boolean = True
                         Do
-                            If (Not jfirst_N68580) Then
+                            If (Not jfirst_N68566) Then
                                 l_pixelX = ji((l_pixelX + 1))
                             End If
-                            jfirst_N68580 = False
+                            jfirst_N68566 = False
                             If (Not jt(jb((l_pixelX <= l_endX)))) Then
                                 Exit Do
                             End If
@@ -309,7 +309,7 @@ Function PolygonRasterizer__m_fillPolygon_7__pAAIAIII(ByVal this_ As LongInt, By
     End If
     Return 0
 End Function
-Function PolygonRasterizer__m_main_1__pA(ByVal this_ As LongInt, ByVal p_args As LongInt) As LongInt
+Function PolygonRasterizer__m_main_1__pA__xStringA(ByVal this_ As LongInt, ByVal p_args As LongInt) As LongInt
     Dim l_args As LongInt = p_args
     Dim l_width As LongInt = 100
     Dim l_height As LongInt = 100
@@ -326,7 +326,7 @@ Function PolygonRasterizer__m_main_1__pA(ByVal this_ As LongInt, ByVal p_args As
         Return 0
     End If
     Dim l_svgPath As LongInt = jr_str(!"M 32.139812,81.554575 14.450128,74.294372 V 50.000034 25.705697 l 17.73231,-7.268329 C 41.935209,14.439788 49.953112,11.168898 50,11.168723 c 0.04689,-1.74e-4 8.064791,3.270238 17.817562,7.267583 l 17.73231,7.267899 V 50 74.295795 l -17.73231,7.2679 c -9.752771,3.997344 -17.789855,7.264116 -17.860188,7.259492 -0.07033,-0.0046 -8.088235,-3.275499 -17.817562,-7.268612 z")
-    jm_getPixelBuffer_6__hSAAAII(PolygonRasterizer__s_getInstance_0(), l_svgPath, l_pathX, l_pathY, l_pixelBuffer, l_width, l_height)
+    jm_getPixelBuffer_6__hSAAAII__xString_intA_intA_intA_int_int(PolygonRasterizer__s_getInstance_0(), l_svgPath, l_pathX, l_pathY, l_pixelBuffer, l_width, l_height)
     If (jexc <> 0) Then
         Return 0
     End If

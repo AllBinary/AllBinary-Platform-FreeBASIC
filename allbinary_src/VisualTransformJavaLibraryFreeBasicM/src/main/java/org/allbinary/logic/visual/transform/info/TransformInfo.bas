@@ -129,7 +129,7 @@ Function TransformInfo__new_5(ByVal p_name As LongInt, ByVal p_objectFileName As
     End If
     Return this_
 End Function
-Function TransformInfo__m_override_1__pO(ByVal this_ As LongInt, ByVal p_hashMap As LongInt) As LongInt
+Function TransformInfo__m_override_1__pO__xHashMap(ByVal this_ As LongInt, ByVal p_hashMap As LongInt) As LongInt
     Dim l_hashMap As LongInt = p_hashMap
     Dim l_transformInfoData As LongInt = TransformInfoData__s_getInstance_0()
     If (jexc <> 0) Then
@@ -221,7 +221,7 @@ Function TransformInfo__m_override_1__pO(ByVal this_ As LongInt, ByVal p_hashMap
                 Return 0
             End If
         End If
-        Dim l_fileDataString As LongInt = jm_get_1__hO(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoObjectData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoObjectData__s_getInstance_0())), AbPath__new_2(jm_toString_0(l_fileAbPath), l_aObject))
+        Dim l_fileDataString As LongInt = jm_get_1__hO__xAbPath(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoObjectData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoObjectData__s_getInstance_0())), AbPath__new_2(jm_toString_0(l_fileAbPath), l_aObject))
         If (jexc <> 0) Then
             Return 0
         End If
@@ -229,14 +229,14 @@ Function TransformInfo__m_override_1__pO(ByVal this_ As LongInt, ByVal p_hashMap
             TransformInfo__uset_anyType(this_, l_fileDataString)
         End If
     End If
-    If jt(jnot(jm_isEmpty_1__hO(l_stringValidationUtil, jm_get_1__hS(l_hashMap, jgetf_OBJECTCONFIG(l_transformInfoData))))) Then
+    If jt(jnot(jm_isEmpty_1__hO__xString(l_stringValidationUtil, jm_get_1__hS(l_hashMap, jgetf_OBJECTCONFIG(l_transformInfoData))))) Then
         If jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) Then
             jm_putF_3__hSOS(TransformInfo__uget_logUtil(this_), jr_concat(jr_str(!"TransformInfo override ObjectConfig for: "), jm_getName_0(this_)), this_, jr_str(!"override(HashMap hashMap)"))
             If (jexc <> 0) Then
                 Return 0
             End If
         End If
-        jm_setObjectConfig_1__hO(this_, jm_get_1__hS(l_hashMap, jgetf_OBJECTCONFIG(l_transformInfoData)))
+        jm_setObjectConfig_1__hO__xString(this_, jm_get_1__hS(l_hashMap, jgetf_OBJECTCONFIG(l_transformInfoData)))
         If (jexc <> 0) Then
             Return 0
         End If
@@ -263,7 +263,7 @@ Function TransformInfo__m_override_1__pO(ByVal this_ As LongInt, ByVal p_hashMap
     End If
     If jt(jnot(jm_isEmpty_1__hS(l_stringValidationUtil, l_type))) Then
         If jt(jb((jm_getObjectConfigInterface_0(this_) = 0))) Then
-            jm_setObjectConfigInterface_1__hO(this_, TransformInfoObjectConfig__new_1(this_))
+            jm_setObjectConfigInterface_1__hO__xTransformInfoObjectConfig(this_, TransformInfoObjectConfig__new_1(this_))
             If (jexc <> 0) Then
                 Return 0
             End If
@@ -291,7 +291,7 @@ Function TransformInfo__m_override_1__pO(ByVal this_ As LongInt, ByVal p_hashMap
                 Return 0
             End If
         End If
-        Dim l_fileDataString As LongInt = jm_get_1__hO(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoTemplateData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoTemplateData__s_getInstance_0())), AbPath__new_2(jm_toString_0(l_fileAbPath), l_aTemplate))
+        Dim l_fileDataString As LongInt = jm_get_1__hO__xAbPath(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoTemplateData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoTemplateData__s_getInstance_0())), AbPath__new_2(jm_toString_0(l_fileAbPath), l_aTemplate))
         If (jexc <> 0) Then
             Return 0
         End If
@@ -317,7 +317,7 @@ Function TransformInfo__m_override_1__pO(ByVal this_ As LongInt, ByVal p_hashMap
                 Return 0
             End If
         End If
-        Dim l_fileDataString As LongInt = jm_get_1__hO(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoDataData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoDataData__s_getInstance_0())), AbPath__new_2(jm_toString_0(l_fileAbPath), l_aData))
+        Dim l_fileDataString As LongInt = jm_get_1__hO__xAbPath(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoDataData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoDataData__s_getInstance_0())), AbPath__new_2(jm_toString_0(l_fileAbPath), l_aData))
         If (jexc <> 0) Then
             Return 0
         End If
@@ -489,7 +489,7 @@ Function TransformInfo__m_getStoreName_0(ByVal this_ As LongInt) As LongInt
     Return TransformInfo__uget_storeName(this_)
     Return 0
 End Function
-Function TransformInfo__m_setObject_1__pO(ByVal this_ As LongInt, ByVal p_anyType As LongInt) As LongInt
+Function TransformInfo__m_setObject_1__pO__xAny(ByVal this_ As LongInt, ByVal p_anyType As LongInt) As LongInt
     Dim l_anyType As LongInt = p_anyType
     TransformInfo__uset_anyType(this_, l_anyType)
     Return 0
@@ -859,7 +859,7 @@ Function TransformInfo__m_getObjectConfigInterface_0(ByVal this_ As LongInt) As 
     Return TransformInfo__uget_objectConfigInterface(this_)
     Return 0
 End Function
-Function TransformInfo__m_setObjectConfigInterface_1__pO(ByVal this_ As LongInt, ByVal p_objectConfigInterface As LongInt) As LongInt
+Function TransformInfo__m_setObjectConfigInterface_1__pO__xTransformInfoObjectConfigInterface(ByVal this_ As LongInt, ByVal p_objectConfigInterface As LongInt) As LongInt
     Dim l_objectConfigInterface As LongInt = p_objectConfigInterface
     TransformInfo__uset_objectConfigInterface(this_, l_objectConfigInterface)
     Return 0

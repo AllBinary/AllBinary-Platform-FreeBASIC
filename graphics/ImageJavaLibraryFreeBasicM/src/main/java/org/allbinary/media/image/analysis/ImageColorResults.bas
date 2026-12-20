@@ -34,7 +34,7 @@ Function ImageColorResults__init_0(ByVal this_ As LongInt) As LongInt
         Return 0
     End If
     ImageColorResults__initFields(this_)
-    jm_setColorRange_1__hO(this_, ColorRange__new_0())
+    jm_setColorRange_1__hO__xColorRange(this_, ColorRange__new_0())
     If (jexc <> 0) Then
         Return 0
     End If
@@ -62,7 +62,7 @@ Function ImageColorResults__init_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setColorAverage_1__hO(this_, ColorAverage__new_0())
+    jm_setColorAverage_1__hO__xColorAverage(this_, ColorAverage__new_0())
     If (jexc <> 0) Then
         Return 0
     End If
@@ -81,7 +81,7 @@ Function ImageColorResults__m_getColorRange_0(ByVal this_ As LongInt) As LongInt
     Return ImageColorResults__uget_colorRange(this_)
     Return 0
 End Function
-Function ImageColorResults__m_setColorRange_1__pO(ByVal this_ As LongInt, ByVal p_colorRange As LongInt) As LongInt
+Function ImageColorResults__m_setColorRange_1__pO__xColorRange(ByVal this_ As LongInt, ByVal p_colorRange As LongInt) As LongInt
     Dim l_colorRange As LongInt = p_colorRange
     ImageColorResults__uset_colorRange(this_, l_colorRange)
     Return 0
@@ -90,7 +90,7 @@ Function ImageColorResults__m_getColorAverage_0(ByVal this_ As LongInt) As LongI
     Return ImageColorResults__uget_colorAverage(this_)
     Return 0
 End Function
-Function ImageColorResults__m_setColorAverage_1__pO(ByVal this_ As LongInt, ByVal p_colorAverage As LongInt) As LongInt
+Function ImageColorResults__m_setColorAverage_1__pO__xColorAverage(ByVal this_ As LongInt, ByVal p_colorAverage As LongInt) As LongInt
     Dim l_colorAverage As LongInt = p_colorAverage
     ImageColorResults__uset_colorAverage(this_, l_colorAverage)
     Return 0

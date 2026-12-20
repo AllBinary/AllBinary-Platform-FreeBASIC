@@ -43,7 +43,7 @@ Function TouchButtonVisitor__new_0() As LongInt
     End If
     Return this_
 End Function
-Function TouchButtonVisitor__m_process_2__pOS(ByVal this_ As LongInt, ByVal p_touchButtonInput As LongInt, ByVal p_string As LongInt) As LongInt
+Function TouchButtonVisitor__m_process_2__pOS__xTouchButtonInput_String(ByVal this_ As LongInt, ByVal p_touchButtonInput As LongInt, ByVal p_string As LongInt) As LongInt
     Dim l_touchButtonInput As LongInt = p_touchButtonInput
     Dim l_string As LongInt = p_string
     Return 0

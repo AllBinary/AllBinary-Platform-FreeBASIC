@@ -65,7 +65,7 @@ Function SWTProcessor__new_0() As LongInt
     End If
     Return this_
 End Function
-Function SWTProcessor__m_process_1__pO(ByVal this_ As LongInt, ByVal p_display As LongInt) As LongInt
+Function SWTProcessor__m_process_1__pO__xEclipseDisplay(ByVal this_ As LongInt, ByVal p_display As LongInt) As LongInt
     Dim l_display As LongInt = p_display
     jm_sleep_0(l_display)
     If (jexc <> 0) Then

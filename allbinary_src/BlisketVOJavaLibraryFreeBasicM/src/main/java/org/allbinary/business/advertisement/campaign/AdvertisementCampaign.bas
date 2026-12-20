@@ -71,7 +71,7 @@ Function AdvertisementCampaign__m_setName_1__pS(ByVal this_ As LongInt, ByVal p_
     End If
     Return 0
 End Function
-Function AdvertisementCampaign__m_search_1__pO(ByVal this_ As LongInt, ByVal p_advertisementSearchInterface As LongInt) As LongInt
+Function AdvertisementCampaign__m_search_1__pO__xAdvertisementSearchInterface(ByVal this_ As LongInt, ByVal p_advertisementSearchInterface As LongInt) As LongInt
     Dim l_advertisementSearchInterface As LongInt = p_advertisementSearchInterface
     Return 0
     Return 0

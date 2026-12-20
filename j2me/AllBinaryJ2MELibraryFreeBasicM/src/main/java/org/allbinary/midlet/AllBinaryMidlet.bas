@@ -99,7 +99,7 @@ Function AllBinaryMidlet__new_0() As LongInt
     End If
     Return this_
 End Function
-Function AllBinaryMidlet__m_setDisplay_1__pO(ByVal this_ As LongInt, ByVal p_newDisplay As LongInt) As LongInt
+Function AllBinaryMidlet__m_setDisplay_1__pO__xDisplayable(ByVal this_ As LongInt, ByVal p_newDisplay As LongInt) As LongInt
     Dim l_newDisplay As LongInt = p_newDisplay
     Dim l_title As LongInt = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
     If (jexc <> 0) Then
@@ -110,7 +110,7 @@ Function AllBinaryMidlet__m_setDisplay_1__pO(ByVal this_ As LongInt, ByVal p_new
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_putF_3__hSOS(AllBinaryMidlet__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), AllBinaryMidlet__uget_SETTING_(this_)), l_title), AllBinaryMidlet__uget__DISPLAY_(this_)), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_newDisplay))), this_, AllBinaryMidlet__uget_SET_DISPLAY(this_))
+        jm_putF_3__hSOS(AllBinaryMidlet__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), AllBinaryMidlet__uget_SETTING_(this_)), l_title), AllBinaryMidlet__uget__DISPLAY_(this_)), jm_toString_1__hO__xDisplayable(StringUtil__s_getInstance_0(), l_newDisplay))), this_, AllBinaryMidlet__uget_SET_DISPLAY(this_))
         If (jexc <> 0) Then
             Return 0
         End If
@@ -119,7 +119,7 @@ Function AllBinaryMidlet__m_setDisplay_1__pO(ByVal this_ As LongInt, ByVal p_new
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setCurrent_1__hO(l_display, l_newDisplay)
+    jm_setCurrent_1__hO__xDisplayable(l_display, l_newDisplay)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -192,9 +192,9 @@ Function AllBinaryMidlet__m_destroyApp_1__pZ(ByVal this_ As LongInt, ByVal p_unc
     End If
     Return 0
 End Function
-Function AllBinaryMidlet__m_setStartStateHashtable_1__pO(ByVal this_ As LongInt, ByVal p_hashtable As LongInt) As LongInt
+Function AllBinaryMidlet__m_setStartStateHashtable_1__pO__xABHashtable(ByVal this_ As LongInt, ByVal p_hashtable As LongInt) As LongInt
     Dim l_hashtable As LongInt = p_hashtable
-    jm_putF_3__hSOS(AllBinaryMidlet__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_hashtable))), this_, jr_str(!"setStartStateHashtable"))
+    jm_putF_3__hSOS(AllBinaryMidlet__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_1__hO__xABHashtable(StringUtil__s_getInstance_0(), l_hashtable))), this_, jr_str(!"setStartStateHashtable"))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -217,7 +217,7 @@ Function AllBinaryMidlet__m_getCurrentStateHashtable_0(ByVal this_ As LongInt) A
     Return jgetf_NULL_TABLE(StdUtil__s_getInstance_0())
     Return 0
 End Function
-Function AllBinaryMidlet__m_commandAction_2__pOO(ByVal this_ As LongInt, ByVal p_command As LongInt, ByVal p_displayable As LongInt) As LongInt
+Function AllBinaryMidlet__m_commandAction_2__pOO__xCommand_Displayable(ByVal this_ As LongInt, ByVal p_command As LongInt, ByVal p_displayable As LongInt) As LongInt
     Dim l_command As LongInt = p_command
     Dim l_displayable As LongInt = p_displayable
     Return 0

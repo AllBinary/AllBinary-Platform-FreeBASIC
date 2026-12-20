@@ -59,7 +59,7 @@ Function PlatformTextureBaseFactory__new_0() As LongInt
     End If
     Return this_
 End Function
-Function PlatformTextureBaseFactory__m_load_6__pOIIOIZ(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_target As LongInt, ByVal p_level As LongInt, ByVal p_image As LongInt, ByVal p_border As LongInt, ByVal p_flip As LongInt) As LongInt
+Function PlatformTextureBaseFactory__m_load_6__pOIIOIZ__xGL10_int_int_Image_int_boolean(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_target As LongInt, ByVal p_level As LongInt, ByVal p_image As LongInt, ByVal p_border As LongInt, ByVal p_flip As LongInt) As LongInt
     Dim l_gl As LongInt = p_gl
     Dim l_target As LongInt = p_target
     Dim l_level As LongInt = p_level

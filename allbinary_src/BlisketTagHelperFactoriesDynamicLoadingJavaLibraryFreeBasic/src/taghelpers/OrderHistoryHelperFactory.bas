@@ -70,7 +70,7 @@ Function OrderHistoryHelperFactory__s_getInstance_2__pOO(ByVal p_hashMap As Long
     OrderHistoryHelperFactory__clinit()
     Dim l_hashMap As LongInt = p_hashMap
     Dim l_pageContext As LongInt = p_pageContext
-    Return HelperFactory__s_getInstance_4__hSSOO(OrderHistoryHelperFactory__uget_FACTORYNAME(0), OrderHistoryHelperFactory__uget_CLASSNAME(0), l_hashMap, l_pageContext)
+    Return HelperFactory__s_getInstance_4__hSSOO__xString_String_HashMap_PageContext(OrderHistoryHelperFactory__uget_FACTORYNAME(0), OrderHistoryHelperFactory__uget_CLASSNAME(0), l_hashMap, l_pageContext)
     Return 0
 End Function
 

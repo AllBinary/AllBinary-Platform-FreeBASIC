@@ -50,12 +50,12 @@ Function FixedPoint__s_getInstance_0() As LongInt
     Return FixedPoint__sget_instance()
     Return 0
 End Function
-Function FixedPoint__m_toFixed_1__pD(ByVal this_ As LongInt, ByVal p_val As LongInt) As LongInt
+Function FixedPoint__m_toFixed_1__pD__xdouble(ByVal this_ As LongInt, ByVal p_val As LongInt) As LongInt
     Dim l_val As LongInt = p_val
     Return jr_d2i((jd((jf(l_val) * jf(jd(65536.0))))))
     Return 0
 End Function
-Function FixedPoint__m_toFixed_1__pD(ByVal this_ As LongInt, ByVal p_val As LongInt) As LongInt
+Function FixedPoint__m_toFixed_1__pD__xfloat(ByVal this_ As LongInt, ByVal p_val As LongInt) As LongInt
     Dim l_val As LongInt = p_val
     Return jr_d2i((jd2f(jd((jf(l_val) * jf(jd(65536.0)))))))
     Return 0

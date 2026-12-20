@@ -99,7 +99,7 @@ Function JavaHelpSetNotifier__s_isNotified_1__pO(ByVal p_helpSet As LongInt) As 
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_add_1__hO(JavaHelpSetNotifier__sget_vector(), l_url)
+    jm_add_1__hO__xURL(JavaHelpSetNotifier__sget_vector(), l_url)
     If (jexc <> 0) Then
         Return 0
     End If

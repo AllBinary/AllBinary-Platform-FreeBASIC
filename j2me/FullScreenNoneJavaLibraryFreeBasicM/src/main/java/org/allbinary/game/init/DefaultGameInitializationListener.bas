@@ -54,7 +54,7 @@ Function DefaultGameInitializationListener__init_0(ByVal this_ As LongInt) As Lo
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addListenerInterface_1__hO(l_gameInitializedEventHandler, this_)
+    jm_addListenerInterface_1__hO__xGameInitializedListenerInterface(l_gameInitializedEventHandler, this_)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -69,7 +69,7 @@ Function DefaultGameInitializationListener__new_0() As LongInt
     End If
     Return this_
 End Function
-Function DefaultGameInitializationListener__m_onEvent_1__pO(ByVal this_ As LongInt, ByVal p_eventObject As LongInt) As LongInt
+Function DefaultGameInitializationListener__m_onEvent_1__pO__xAllBinaryEventObject(ByVal this_ As LongInt, ByVal p_eventObject As LongInt) As LongInt
     Dim l_eventObject As LongInt = p_eventObject
     ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this_)
     If (jexc <> 0) Then
@@ -77,7 +77,7 @@ Function DefaultGameInitializationListener__m_onEvent_1__pO(ByVal this_ As LongI
     End If
     Return 0
 End Function
-Function DefaultGameInitializationListener__m_onGameInitialized_1__pO(ByVal this_ As LongInt, ByVal p_gameInitializedEvent As LongInt) As LongInt
+Function DefaultGameInitializationListener__m_onGameInitialized_1__pO__xGameInitializedEvent(ByVal this_ As LongInt, ByVal p_gameInitializedEvent As LongInt) As LongInt
     Dim l_gameInitializedEvent As LongInt = p_gameInitializedEvent
     Dim l_ON_GAME_INITIALIZED As LongInt = jr_str(!"onGameInitialized")
     Dim l_commonStrings As LongInt = CommonStrings__s_getInstance_0()

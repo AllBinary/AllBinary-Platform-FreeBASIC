@@ -34,6 +34,7 @@ Function AllMotionRectanglesResultsCacheSingleton__clinit() As LongInt
     AllMotionRectanglesResultsCacheSingleton__sinit = 1
     Object__clinit()
     AllMotionRectanglesResultsCacheSingleton__sv_cacheInterface = 0
+    Scope
     Dim l_logUtil As LongInt = LogUtil__s_getInstance_0()
     If (jexc <> 0) Then
         Return 0
@@ -70,6 +71,7 @@ Function AllMotionRectanglesResultsCacheSingleton__clinit() As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
+    End Scope
     Return 0
 End Function
 Function AllMotionRectanglesResultsCacheSingleton__initFields(ByVal this_ As LongInt) As LongInt

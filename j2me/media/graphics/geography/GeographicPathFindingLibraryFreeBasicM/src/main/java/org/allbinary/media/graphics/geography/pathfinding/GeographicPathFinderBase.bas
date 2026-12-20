@@ -59,7 +59,7 @@ Function GeographicPathFinderBase__new_0() As LongInt
     End If
     Return this_
 End Function
-Function GeographicPathFinderBase__m_searchTotalPath_3__pOOI(ByVal this_ As LongInt, ByVal p_startPathFindingNodeList As LongInt, ByVal p_endPathFindingNodeList As LongInt, ByVal p_totalPaths As LongInt) As LongInt
+Function GeographicPathFinderBase__m_searchTotalPath_3__pOOI__xBasicArrayList_BasicArrayList_int(ByVal this_ As LongInt, ByVal p_startPathFindingNodeList As LongInt, ByVal p_endPathFindingNodeList As LongInt, ByVal p_totalPaths As LongInt) As LongInt
     Dim l_startPathFindingNodeList As LongInt = p_startPathFindingNodeList
     Dim l_endPathFindingNodeList As LongInt = p_endPathFindingNodeList
     Dim l_totalPaths As LongInt = p_totalPaths
@@ -69,7 +69,7 @@ Function GeographicPathFinderBase__m_searchTotalPath_3__pOOI(ByVal this_ As Long
     End If
     Return 0
 End Function
-Function GeographicPathFinderBase__m_searchTotalPathN_4__pOOIO(ByVal this_ As LongInt, ByVal p_startPathFindingNodeList As LongInt, ByVal p_endPathFindingNodeList As LongInt, ByVal p_totalPaths As LongInt, ByVal p_multipassState As LongInt) As LongInt
+Function GeographicPathFinderBase__m_searchTotalPathN_4__pOOIO__xBasicArrayList_BasicArrayList_int_MultipassState(ByVal this_ As LongInt, ByVal p_startPathFindingNodeList As LongInt, ByVal p_endPathFindingNodeList As LongInt, ByVal p_totalPaths As LongInt, ByVal p_multipassState As LongInt) As LongInt
     Dim l_startPathFindingNodeList As LongInt = p_startPathFindingNodeList
     Dim l_endPathFindingNodeList As LongInt = p_endPathFindingNodeList
     Dim l_totalPaths As LongInt = p_totalPaths

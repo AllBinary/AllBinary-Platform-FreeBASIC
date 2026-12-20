@@ -65,7 +65,7 @@ Function AbKeys__new_0() As LongInt
     End If
     Return this_
 End Function
-Function AbKeys__m_getKey_2__pOS(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_keyName As LongInt) As LongInt
+Function AbKeys__m_getKey_2__pOS__xAbeClientInformationInterface_String(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_keyName As LongInt) As LongInt
     Dim l_abeClientInformation As LongInt = p_abeClientInformation
     Dim l_keyName As LongInt = p_keyName
     Do
@@ -76,7 +76,7 @@ Function AbKeys__m_getKey_2__pOS(ByVal this_ As LongInt, ByVal p_abeClientInform
         If jt(jb((jt(jb((jt(jb((jt(jb((jm_compareTo_1__hS(l_keyName, jr_str(!"DirectX 8")) = 0))) OrElse jt(jb((jm_compareTo_1__hS(l_keyName, jr_str(!"DirectX")) = 0)))))) OrElse jt(jb((jm_compareTo_1__hS(l_keyName, jr_str(!"Low Level")) = 0)))))) OrElse jt(jb((jm_compareTo_1__hS(l_keyName, jr_str(!"System Drivers")) = 0)))))) Then
             Return jr_str(!"Temp For Input Library")
         End If
-        Return jm_getKey_1__hS(jm_getLicenseInstance_1__hO(AbeLicenseInterfaceFactory__s_getInstance_0(), l_abeClientInformation), l_keyName)
+        Return jm_getKey_1__hS(jm_getLicenseInstance_1__hO__xAbeClientInformationInterface(AbeLicenseInterfaceFactory__s_getInstance_0(), l_abeClientInformation), l_keyName)
         Exit Do
     Loop
     If ((jexc <> 0) AndAlso (jr_catch(jcid_LicensingException))) Then

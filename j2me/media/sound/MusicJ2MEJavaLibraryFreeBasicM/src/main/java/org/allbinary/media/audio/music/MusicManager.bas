@@ -112,7 +112,7 @@ Function MusicManager__m_startNewSong_0(ByVal this_ As LongInt) As LongInt
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_nextSong_3__hOII(this_, l_randomSongSound, 0, 0)
+        jm_nextSong_3__hOII__xSound_int_int(this_, l_randomSongSound, 0, 0)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -123,7 +123,7 @@ Function MusicManager__m_startNewSong_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function MusicManager__m_nextSong_3__pOII(ByVal this_ As LongInt, ByVal p_nextSongSound As LongInt, ByVal p_leftVolume As LongInt, ByVal p_rightVolume As LongInt) As LongInt
+Function MusicManager__m_nextSong_3__pOII__xSound_int_int(ByVal this_ As LongInt, ByVal p_nextSongSound As LongInt, ByVal p_leftVolume As LongInt, ByVal p_rightVolume As LongInt) As LongInt
     Dim l_nextSongSound As LongInt = p_nextSongSound
     Dim l_leftVolume As LongInt = p_leftVolume
     Dim l_rightVolume As LongInt = p_rightVolume
@@ -180,7 +180,7 @@ Function MusicManager__m_process_0(ByVal this_ As LongInt) As LongInt
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                jm_addPlayerListener_1__hO(jm_getPlayerP_0(MusicManager__uget_currentSongSound(this_)), MusicManager__uget_playerListener(this_))
+                jm_addPlayerListener_1__hO__xPlayerListener(jm_getPlayerP_0(MusicManager__uget_currentSongSound(this_)), MusicManager__uget_playerListener(this_))
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -200,7 +200,7 @@ Function MusicManager__m_process_0(ByVal this_ As LongInt) As LongInt
                     If (jexc <> 0) Then
                         Exit Do
                     End If
-                    jm_waitForStateChange_2__hOO(this_, l_endingCurrentSongSound, l_startingCurrentSongSound)
+                    jm_waitForStateChange_2__hOO__xSound_Sound(this_, l_endingCurrentSongSound, l_startingCurrentSongSound)
                     If (jexc <> 0) Then
                         Exit Do
                     End If
@@ -214,7 +214,7 @@ Function MusicManager__m_process_0(ByVal this_ As LongInt) As LongInt
                         If (jexc <> 0) Then
                             Exit Do
                         End If
-                        jm_waitForStateChange_2__hOO(this_, l_endingCurrentSongSound, l_startingCurrentSongSound)
+                        jm_waitForStateChange_2__hOO__xSound_Sound(this_, l_endingCurrentSongSound, l_startingCurrentSongSound)
                         If (jexc <> 0) Then
                             Exit Do
                         End If
@@ -275,7 +275,7 @@ Function MusicManager__m_process_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function MusicManager__m_waitForStateChange_2__pOO(ByVal this_ As LongInt, ByVal p_endingCurrentSongSound As LongInt, ByVal p_startingCurrentSongSound As LongInt) As LongInt
+Function MusicManager__m_waitForStateChange_2__pOO__xSound_Sound(ByVal this_ As LongInt, ByVal p_endingCurrentSongSound As LongInt, ByVal p_startingCurrentSongSound As LongInt) As LongInt
     Dim l_endingCurrentSongSound As LongInt = p_endingCurrentSongSound
     Dim l_startingCurrentSongSound As LongInt = p_startingCurrentSongSound
     Do While jt(jb((jm_getState_0(jm_getPlayerP_0(l_endingCurrentSongSound)) = Player__sget_STARTED())))
@@ -319,7 +319,7 @@ Function MusicManager__m_stop_0(ByVal this_ As LongInt) As LongInt
         If (jexc <> 0) Then
             Exit Do
         End If
-        PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_END(MusicManager__uget_commonStrings(this_))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_currentSongSound))), this_, jgetf_END(MusicManager__uget_commonStrings(this_)))
+        PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_END(MusicManager__uget_commonStrings(this_))), jm_toString_1__hO__xSound(StringUtil__s_getInstance_0(), l_currentSongSound))), this_, jgetf_END(MusicManager__uget_commonStrings(this_)))
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -332,8 +332,8 @@ Function MusicManager__m_stop_0(ByVal this_ As LongInt) As LongInt
         If (jexc <> 0) Then
             Return 0
         End If
-        If jt(jb((l_currentSongSound <> NoSound__s_getInstance_0()))) Then
-            l_resource = jm_getResource_0(l_currentSongSound)
+        If jt(jb((MusicManager__uget_currentSongSound(this_) <> NoSound__s_getInstance_0()))) Then
+            l_resource = jm_getResource_0(MusicManager__uget_currentSongSound(this_))
             If (jexc <> 0) Then
                 Return 0
             End If
@@ -363,35 +363,36 @@ End Function
 Function MusicManagerPlayerListener__initFields(ByVal this_ As LongInt) As LongInt
     Return 0
 End Function
-Function MusicManager__init_1(ByVal this_ As LongInt, ByVal p_musicManager As LongInt) As LongInt
+Function MusicManagerPlayerListener__init_2(ByVal this_ As LongInt, ByVal p_jouter As LongInt, ByVal p_musicManager As LongInt) As LongInt
+    MusicManagerPlayerListener__uset_jouter(this_, p_jouter)
     Dim l_musicManager As LongInt = p_musicManager
     Object__init_0(this_)
     If (jexc <> 0) Then
         Return 0
     End If
-    MusicManager__initFields(this_)
-    MusicManager__uset_musicManager(this_, l_musicManager)
+    MusicManagerPlayerListener__initFields(this_)
+    MusicManagerPlayerListener__uset_musicManager(this_, l_musicManager)
     Return 0
 End Function
-Function MusicManager__new_1(ByVal p_musicManager As LongInt) As LongInt
-    MusicManager__clinit()
-    Dim this_ As LongInt = jnew(jcid_MusicManager, jsize_MusicManager)
-    MusicManager__init_1(this_, p_musicManager)
+Function MusicManagerPlayerListener__new_2(ByVal p_jouter As LongInt, ByVal p_musicManager As LongInt) As LongInt
+    MusicManagerPlayerListener__clinit()
+    Dim this_ As LongInt = jnew(jcid_MusicManagerPlayerListener, jsize_MusicManagerPlayerListener)
+    MusicManagerPlayerListener__init_2(this_, p_jouter, p_musicManager)
     If (jexc <> 0) Then
         Return 0
     End If
     Return this_
 End Function
-Function MusicManager__m_playerUpdate_3__pOSO(ByVal this_ As LongInt, ByVal p_player As LongInt, ByVal p_event As LongInt, ByVal p_eventData As LongInt) As LongInt
+Function MusicManagerPlayerListener__m_playerUpdate_3__pOSO__xPlayer_String_Any(ByVal this_ As LongInt, ByVal p_player As LongInt, ByVal p_event As LongInt, ByVal p_eventData As LongInt) As LongInt
     Dim l_player As LongInt = p_player
     Dim l_event As LongInt = p_event
     Dim l_eventData As LongInt = p_eventData
-    PreLogUtil__s_put_3__hSOS(l_event, this_, jgetf_PROCESS(jgetf_commonStrings(MusicManager__uget_musicManager(this_))))
+    PreLogUtil__s_put_3__hSOS(l_event, this_, jgetf_PROCESS(jgetf_commonStrings(MusicManagerPlayerListener__uget_musicManager(this_))))
     If (jexc <> 0) Then
         Return 0
     End If
     If jt(jb((jt(jb((jt(jb((l_event = PlayerListener__sget_END_OF_MEDIA()))) OrElse jt(jb((l_event = PlayerListener__sget_STOPPED())))))) OrElse jt(jb((l_event = PlayerListener__sget_CLOSED())))))) Then
-        jm_reset_0(MusicManager__uget_musicManager(this_))
+        jm_reset_0(MusicManagerPlayerListener__uget_musicManager(this_))
         If (jexc <> 0) Then
             Return 0
         End If

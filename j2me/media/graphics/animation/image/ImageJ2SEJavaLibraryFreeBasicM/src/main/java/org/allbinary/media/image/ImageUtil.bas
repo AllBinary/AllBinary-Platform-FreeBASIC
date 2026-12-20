@@ -99,7 +99,7 @@ Function ImageUtil__m_create_2__pII(ByVal this_ As LongInt, ByVal p_width As Lon
     Return jm_createCompatibleImage_3__hIIU(l_graphicsConfiguration, l_width, l_height, Transparency__sget_TRANSLUCENT())
     Return 0
 End Function
-Function ImageUtil__m_createBufferedImageForResize_3__pAIZ(ByVal this_ As LongInt, ByVal p_bufferedImageArray As LongInt, ByVal p_percent As LongInt, ByVal p_scale As LongInt) As LongInt
+Function ImageUtil__m_createBufferedImageForResize_3__pAIZ__xBufferedImageA_int_boolean(ByVal this_ As LongInt, ByVal p_bufferedImageArray As LongInt, ByVal p_percent As LongInt, ByVal p_scale As LongInt) As LongInt
     Dim l_bufferedImageArray As LongInt = p_bufferedImageArray
     Dim l_percent As LongInt = p_percent
     Dim l_scale As LongInt = p_scale
@@ -111,12 +111,12 @@ Function ImageUtil__m_createBufferedImageForResize_3__pAIZ(ByVal this_ As LongIn
     Dim l_bufferedImage As LongInt = 0
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N72239 As Boolean = True
+        Dim jfirst_N72266 As Boolean = True
         Do
-            If (Not jfirst_N72239) Then
+            If (Not jfirst_N72266) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N72239 = False
+            jfirst_N72266 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -132,7 +132,7 @@ Function ImageUtil__m_createBufferedImageForResize_3__pAIZ(ByVal this_ As LongIn
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jr_aset(l_scaledBufferedImageArray, l_index, jm_createBufferedImage_4__hOIIZ(this_, l_bufferedImage, l_newWidth, l_newHeight, l_scale))
+            jr_aset(l_scaledBufferedImageArray, l_index, jm_createBufferedImage_4__hOIIZ__xBufferedImage_int_int_boolean(this_, l_bufferedImage, l_newWidth, l_newHeight, l_scale))
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -144,7 +144,7 @@ Function ImageUtil__m_createBufferedImageForResize_3__pAIZ(ByVal this_ As LongIn
     Return l_scaledBufferedImageArray
     Return 0
 End Function
-Function ImageUtil__m_createBufferedImage2_3__pADZ(ByVal this_ As LongInt, ByVal p_bufferedImageArray As LongInt, ByVal p_percent As LongInt, ByVal p_scale As LongInt) As LongInt
+Function ImageUtil__m_createBufferedImage2_3__pADZ__xBufferedImageA_float_boolean(ByVal this_ As LongInt, ByVal p_bufferedImageArray As LongInt, ByVal p_percent As LongInt, ByVal p_scale As LongInt) As LongInt
     Dim l_bufferedImageArray As LongInt = p_bufferedImageArray
     Dim l_percent As LongInt = p_percent
     Dim l_scale As LongInt = p_scale
@@ -156,12 +156,12 @@ Function ImageUtil__m_createBufferedImage2_3__pADZ(ByVal this_ As LongInt, ByVal
     Dim l_bufferedImage As LongInt = 0
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N72854 As Boolean = True
+        Dim jfirst_N72881 As Boolean = True
         Do
-            If (Not jfirst_N72854) Then
+            If (Not jfirst_N72881) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N72854 = False
+            jfirst_N72881 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -177,7 +177,7 @@ Function ImageUtil__m_createBufferedImage2_3__pADZ(ByVal this_ As LongInt, ByVal
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jr_aset(l_scaledBufferedImageArray, l_index, jm_createBufferedImage_4__hOIIZ(this_, l_bufferedImage, l_newWidth, l_newHeight, l_scale))
+            jr_aset(l_scaledBufferedImageArray, l_index, jm_createBufferedImage_4__hOIIZ__xBufferedImage_int_int_boolean(this_, l_bufferedImage, l_newWidth, l_newHeight, l_scale))
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -189,7 +189,7 @@ Function ImageUtil__m_createBufferedImage2_3__pADZ(ByVal this_ As LongInt, ByVal
     Return l_scaledBufferedImageArray
     Return 0
 End Function
-Function ImageUtil__m_createBufferedImage3_4__pAIIZ(ByVal this_ As LongInt, ByVal p_bufferedImageArray As LongInt, ByVal p_width As LongInt, ByVal p_height As LongInt, ByVal p_scale As LongInt) As LongInt
+Function ImageUtil__m_createBufferedImage3_4__pAIIZ__xBufferedImageA_int_int_boolean(ByVal this_ As LongInt, ByVal p_bufferedImageArray As LongInt, ByVal p_width As LongInt, ByVal p_height As LongInt, ByVal p_scale As LongInt) As LongInt
     Dim l_bufferedImageArray As LongInt = p_bufferedImageArray
     Dim l_width As LongInt = p_width
     Dim l_height As LongInt = p_height
@@ -201,12 +201,12 @@ Function ImageUtil__m_createBufferedImage3_4__pAIIZ(ByVal this_ As LongInt, ByVa
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N73424 As Boolean = True
+        Dim jfirst_N73451 As Boolean = True
         Do
-            If (Not jfirst_N73424) Then
+            If (Not jfirst_N73451) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N73424 = False
+            jfirst_N73451 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -222,22 +222,22 @@ Function ImageUtil__m_createBufferedImage3_4__pAIIZ(ByVal this_ As LongInt, ByVa
     Return l_scaledBufferedImageArray
     Return 0
 End Function
-Function ImageUtil__m_createBufferedImageForSave_3__pOII(ByVal this_ As LongInt, ByVal p_bufferedImage As LongInt, ByVal p_newWidth As LongInt, ByVal p_newHeight As LongInt) As LongInt
+Function ImageUtil__m_createBufferedImageForSave_3__pOII__xBufferedImage_int_int(ByVal this_ As LongInt, ByVal p_bufferedImage As LongInt, ByVal p_newWidth As LongInt, ByVal p_newHeight As LongInt) As LongInt
     Dim l_bufferedImage As LongInt = p_bufferedImage
     Dim l_newWidth As LongInt = p_newWidth
     Dim l_newHeight As LongInt = p_newHeight
-    Return jm_createBufferedImage_4__hOIIZ(this_, l_bufferedImage, l_newWidth, l_newHeight, 1)
+    Return jm_createBufferedImage_4__hOIIZ__xBufferedImage_int_int_boolean(this_, l_bufferedImage, l_newWidth, l_newHeight, 1)
     Return 0
 End Function
-Function ImageUtil__m_createBufferedImage_4__pOIIZ(ByVal this_ As LongInt, ByVal p_bufferedImage As LongInt, ByVal p_newWidth As LongInt, ByVal p_newHeight As LongInt, ByVal p_scale As LongInt) As LongInt
+Function ImageUtil__m_createBufferedImage_4__pOIIZ__xBufferedImage_int_int_boolean(ByVal this_ As LongInt, ByVal p_bufferedImage As LongInt, ByVal p_newWidth As LongInt, ByVal p_newHeight As LongInt, ByVal p_scale As LongInt) As LongInt
     Dim l_bufferedImage As LongInt = p_bufferedImage
     Dim l_newWidth As LongInt = p_newWidth
     Dim l_newHeight As LongInt = p_newHeight
     Dim l_scale As LongInt = p_scale
-    Return jm_createBufferedImageAllowTranslate_5__hOIIZZ(this_, l_bufferedImage, l_newWidth, l_newHeight, l_scale, 0)
+    Return jm_createBufferedImageAllowTranslate_5__hOIIZZ__xBufferedImage_int_int_boolean_boolean(this_, l_bufferedImage, l_newWidth, l_newHeight, l_scale, 0)
     Return 0
 End Function
-Function ImageUtil__m_createBufferedImageAllowTranslate_5__pOIIZZ(ByVal this_ As LongInt, ByVal p_bufferedImage As LongInt, ByVal p_newWidth As LongInt, ByVal p_newHeight As LongInt, ByVal p_scale As LongInt, ByVal p_allowTranslate As LongInt) As LongInt
+Function ImageUtil__m_createBufferedImageAllowTranslate_5__pOIIZZ__xBufferedImage_int_int_boolean_boolean(ByVal this_ As LongInt, ByVal p_bufferedImage As LongInt, ByVal p_newWidth As LongInt, ByVal p_newHeight As LongInt, ByVal p_scale As LongInt, ByVal p_allowTranslate As LongInt) As LongInt
     Dim l_bufferedImage As LongInt = p_bufferedImage
     Dim l_newWidth As LongInt = p_newWidth
     Dim l_newHeight As LongInt = p_newHeight
@@ -281,14 +281,14 @@ Function ImageUtil__m_createBufferedImageAllowTranslate_5__pOIIZZ(ByVal this_ As
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_drawRenderedImage_2__hOO(l_graphics, l_bufferedImage, l_affineTransform)
+    jm_drawRenderedImage_2__hOO__xBufferedImage_AffineTransform(l_graphics, l_bufferedImage, l_affineTransform)
     If (jexc <> 0) Then
         Return 0
     End If
     Return l_newBufferedImage
     Return 0
 End Function
-Function ImageUtil__m_createBufferedImageWithLargerCanvas_3__pOII(ByVal this_ As LongInt, ByVal p_bufferedImage As LongInt, ByVal p_newWidth As LongInt, ByVal p_newHeight As LongInt) As LongInt
+Function ImageUtil__m_createBufferedImageWithLargerCanvas_3__pOII__xBufferedImage_int_int(ByVal this_ As LongInt, ByVal p_bufferedImage As LongInt, ByVal p_newWidth As LongInt, ByVal p_newHeight As LongInt) As LongInt
     Dim l_bufferedImage As LongInt = p_bufferedImage
     Dim l_newWidth As LongInt = p_newWidth
     Dim l_newHeight As LongInt = p_newHeight
@@ -325,7 +325,7 @@ Function ImageUtil__m_createBufferedImageWithLargerCanvas_3__pOII(ByVal this_ As
     Return l_newBufferedImage
     Return 0
 End Function
-Function ImageUtil__m_convertToBufferedImage_1__pO(ByVal this_ As LongInt, ByVal p_toolkitImage As LongInt) As LongInt
+Function ImageUtil__m_convertToBufferedImage_1__pO__xjava_awt_Image(ByVal this_ As LongInt, ByVal p_toolkitImage As LongInt) As LongInt
     Dim l_toolkitImage As LongInt = p_toolkitImage
     If jt(jb((l_toolkitImage = 0))) Then
         Return 0
@@ -349,7 +349,7 @@ Function ImageUtil__m_convertToBufferedImage_1__pO(ByVal this_ As LongInt, ByVal
     Return l_bufferedImage
     Return 0
 End Function
-Function ImageUtil__m_getBufferedImage_1__pO(ByVal this_ As LongInt, ByVal p_image As LongInt) As LongInt
+Function ImageUtil__m_getBufferedImage_1__pO__xImage(ByVal this_ As LongInt, ByVal p_image As LongInt) As LongInt
     Dim l_image As LongInt = p_image
     Dim l_bufferedImage As LongInt = 0
     If jt(jm_isMutable_0(l_image)) Then
@@ -368,7 +368,7 @@ Function ImageUtil__m_getBufferedImage_1__pO(ByVal this_ As LongInt, ByVal p_ima
     Return l_bufferedImage
     Return 0
 End Function
-Function ImageUtil__m_toString_1__pO(ByVal this_ As LongInt, ByVal p_bufferedImage As LongInt) As LongInt
+Function ImageUtil__m_toString_1__pO__xBufferedImage(ByVal this_ As LongInt, ByVal p_bufferedImage As LongInt) As LongInt
     Dim l_bufferedImage As LongInt = p_bufferedImage
     Dim l_commonLabels As LongInt = CommonLabels__s_getInstance_0()
     If (jexc <> 0) Then

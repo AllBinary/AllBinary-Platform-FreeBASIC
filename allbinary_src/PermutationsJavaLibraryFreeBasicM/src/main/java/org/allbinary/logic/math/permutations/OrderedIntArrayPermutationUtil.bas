@@ -69,7 +69,7 @@ Function OrderedIntArrayPermutationUtil__new_0() As LongInt
     End If
     Return this_
 End Function
-Function OrderedIntArrayPermutationUtil__m_getNext_1__pA(ByVal this_ As LongInt, ByVal p_data As LongInt) As LongInt
+Function OrderedIntArrayPermutationUtil__m_getNext_1__pA__xintA(ByVal this_ As LongInt, ByVal p_data As LongInt) As LongInt
     Dim l_data As LongInt = p_data
     Dim l_length As LongInt = jr_alen(l_data)
     Dim l_i As LongInt = ji((l_length - 1))
@@ -86,14 +86,14 @@ Function OrderedIntArrayPermutationUtil__m_getNext_1__pA(ByVal this_ As LongInt,
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_swap_3__hAII(this_, l_data, ji((l_i - 1)), ji((l_j - 1)))
+    jm_swap_3__hAII__xintA_int_int(this_, l_data, ji((l_i - 1)), ji((l_j - 1)))
     If (jexc <> 0) Then
         Return 0
     End If
     l_i = ji((l_i + 1))
     l_j = l_length
     Do While jt(jb((l_i < l_j)))
-        jm_swap_3__hAII(this_, l_data, ji((l_i - 1)), ji((l_j - 1)))
+        jm_swap_3__hAII__xintA_int_int(this_, l_data, ji((l_i - 1)), ji((l_j - 1)))
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -105,7 +105,7 @@ Function OrderedIntArrayPermutationUtil__m_getNext_1__pA(ByVal this_ As LongInt,
     End If
     Return 0
 End Function
-Function OrderedIntArrayPermutationUtil__m_swap_3__pAII(ByVal this_ As LongInt, ByVal p_data As LongInt, ByVal p_a As LongInt, ByVal p_b As LongInt) As LongInt
+Function OrderedIntArrayPermutationUtil__m_swap_3__pAII__xintA_int_int(ByVal this_ As LongInt, ByVal p_data As LongInt, ByVal p_a As LongInt, ByVal p_b As LongInt) As LongInt
     Dim l_data As LongInt = p_data
     Dim l_a As LongInt = p_a
     Dim l_b As LongInt = p_b
@@ -129,12 +129,12 @@ Function OrderedIntArrayPermutationUtil__m_factorial_1__pI(ByVal this_ As LongIn
     If jt(jb((l_dataLength > 1))) Then
         Scope
             Dim l_i As LongInt = 1
-            Dim jfirst_N67704 As Boolean = True
+            Dim jfirst_N67690 As Boolean = True
             Do
-                If (Not jfirst_N67704) Then
+                If (Not jfirst_N67690) Then
                     l_i = ji((l_i + 1))
                 End If
-                jfirst_N67704 = False
+                jfirst_N67690 = False
                 If (Not jt(jb((l_i <= l_dataLength)))) Then
                     Exit Do
                 End If
@@ -145,7 +145,7 @@ Function OrderedIntArrayPermutationUtil__m_factorial_1__pI(ByVal this_ As LongIn
     Return l_temp
     Return 0
 End Function
-Function OrderedIntArrayPermutationUtil__m_generate_2__pAO(ByVal this_ As LongInt, ByVal p_data As LongInt, ByVal p_visitor As LongInt) As LongInt
+Function OrderedIntArrayPermutationUtil__m_generate_2__pAO__xintA_Visitor(ByVal this_ As LongInt, ByVal p_data As LongInt, ByVal p_visitor As LongInt) As LongInt
     Dim l_data As LongInt = p_data
     Dim l_visitor As LongInt = p_visitor
     Dim l_iterations As LongInt = jm_factorial_1__hI(this_, jr_alen(l_data))
@@ -162,16 +162,16 @@ Function OrderedIntArrayPermutationUtil__m_generate_2__pAO(ByVal this_ As LongIn
     End If
     Scope
         Dim l_count As LongInt = 0
-        Dim jfirst_N67994 As Boolean = True
+        Dim jfirst_N67980 As Boolean = True
         Do
-            If (Not jfirst_N67994) Then
+            If (Not jfirst_N67980) Then
                 l_count = jladd(l_count, 1)
             End If
-            jfirst_N67994 = False
+            jfirst_N67980 = False
             If (Not jt(jb((l_count < jlsub(l_iterations, 1))))) Then
                 Exit Do
             End If
-            jm_getNext_1__hA(this_, l_data)
+            jm_getNext_1__hA__xintA(this_, l_data)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -200,12 +200,12 @@ Function OrderedIntArrayPermutationUtil__s_main_1__pA(ByVal p_args As LongInt) A
     End If
     Scope
         Dim l_i As LongInt = 0
-        Dim jfirst_N68330 As Boolean = True
+        Dim jfirst_N68316 As Boolean = True
         Do
-            If (Not jfirst_N68330) Then
+            If (Not jfirst_N68316) Then
                 l_i = ji((l_i + 1))
             End If
-            jfirst_N68330 = False
+            jfirst_N68316 = False
             If (Not jt(jb((l_i < l_TOTAL)))) Then
                 Exit Do
             End If
@@ -227,11 +227,11 @@ Function OrderedIntArrayPermutationUtil__s_main_1__pA(ByVal p_args As LongInt) A
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_print_2__hAO(l_permutationVisitor, l_data, StringMaker__new_0())
+    jm_print_2__hAO__xintA_StringMaker(l_permutationVisitor, l_data, StringMaker__new_0())
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_generate_2__hAO(OrderedIntArrayPermutationUtil__s_getInstance_0(), l_data, l_permutationVisitor)
+    jm_generate_2__hAO__xintA_IntPermutationVisitor(OrderedIntArrayPermutationUtil__s_getInstance_0(), l_data, l_permutationVisitor)
     If (jexc <> 0) Then
         Return 0
     End If

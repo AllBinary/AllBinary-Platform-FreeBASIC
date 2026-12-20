@@ -68,7 +68,7 @@ Function GravityUtil__s_getInstance_0() As LongInt
     Return GravityUtil__sget_instance()
     Return 0
 End Function
-Function GravityUtil__m_process_2__pOI(ByVal this_ As LongInt, ByVal p_velocityProperties As LongInt, ByVal p_customGravity As LongInt) As LongInt
+Function GravityUtil__m_process_2__pOI__xBasicVelocityProperties_int(ByVal this_ As LongInt, ByVal p_velocityProperties As LongInt, ByVal p_customGravity As LongInt) As LongInt
     Dim l_velocityProperties As LongInt = p_velocityProperties
     Dim l_customGravity As LongInt = p_customGravity
     jm_addint_1__hI(jm_getVelocityYBasicDecimalP_0(l_velocityProperties), l_customGravity)

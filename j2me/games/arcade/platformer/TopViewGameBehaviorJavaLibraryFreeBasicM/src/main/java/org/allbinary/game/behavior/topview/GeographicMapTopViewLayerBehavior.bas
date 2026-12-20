@@ -45,7 +45,7 @@ Function GeographicMapTopViewLayerBehavior__new_1(ByVal p_maxGravityActionIndex 
     End If
     Return this_
 End Function
-Function GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionIfNotSolidBlockOrOffMapLocation_6__pAAOOII(ByVal this_ As LongInt, ByVal p_geographicMapInterfaceArray As LongInt, ByVal p_geographicMapCellTypeArray As LongInt, ByVal p_velocityProperties As LongInt, ByVal p_layer As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
+Function GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionIfNotSolidBlockOrOffMapLocation_6__pAAOOII__xBasicGeographicMapA_GeographicMapCellTypeA_VelocityProperties_AllBinaryLayer_int_int(ByVal this_ As LongInt, ByVal p_geographicMapInterfaceArray As LongInt, ByVal p_geographicMapCellTypeArray As LongInt, ByVal p_velocityProperties As LongInt, ByVal p_layer As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
     Dim l_geographicMapInterfaceArray As LongInt = p_geographicMapInterfaceArray
     Dim l_geographicMapCellTypeArray As LongInt = p_geographicMapCellTypeArray
     Dim l_velocityProperties As LongInt = p_velocityProperties
@@ -55,7 +55,7 @@ Function GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionIfNotS
     Return SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()
     Return 0
 End Function
-Function GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionIfNotSolidBlockOrOffMap_5__pAAOOO(ByVal this_ As LongInt, ByVal p_geographicMapInterfaceArray As LongInt, ByVal p_geographicMapCellTypeArray As LongInt, ByVal p_geographicMapCellPosition As LongInt, ByVal p_velocityProperties As LongInt, ByVal p_layer As LongInt) As LongInt
+Function GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionIfNotSolidBlockOrOffMap_5__pAAOOO__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition_VelocityProperties_AllBinaryLayer(ByVal this_ As LongInt, ByVal p_geographicMapInterfaceArray As LongInt, ByVal p_geographicMapCellTypeArray As LongInt, ByVal p_geographicMapCellPosition As LongInt, ByVal p_velocityProperties As LongInt, ByVal p_layer As LongInt) As LongInt
     Dim l_geographicMapInterfaceArray As LongInt = p_geographicMapInterfaceArray
     Dim l_geographicMapCellTypeArray As LongInt = p_geographicMapCellTypeArray
     Dim l_geographicMapCellPosition As LongInt = p_geographicMapCellPosition
@@ -64,7 +64,7 @@ Function GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionIfNotS
     Return SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()
     Return 0
 End Function
-Function GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionFromListIfNotSolidBlockOrOffMap_5__pAAOOO(ByVal this_ As LongInt, ByVal p_geographicMapInterfaceArray As LongInt, ByVal p_geographicMapCellTypeArray As LongInt, ByVal p_geographicMapCellPositionList As LongInt, ByVal p_velocityProperties As LongInt, ByVal p_layer As LongInt) As LongInt
+Function GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionFromListIfNotSolidBlockOrOffMap_5__pAAOOO__xBasicGeographicMapA_GeographicMapCellTypeA_BasicArrayList_VelocityProperties_AllBinaryLayer(ByVal this_ As LongInt, ByVal p_geographicMapInterfaceArray As LongInt, ByVal p_geographicMapCellTypeArray As LongInt, ByVal p_geographicMapCellPositionList As LongInt, ByVal p_velocityProperties As LongInt, ByVal p_layer As LongInt) As LongInt
     Dim l_geographicMapInterfaceArray As LongInt = p_geographicMapInterfaceArray
     Dim l_geographicMapCellTypeArray As LongInt = p_geographicMapCellTypeArray
     Dim l_geographicMapCellPositionList As LongInt = p_geographicMapCellPositionList
@@ -73,21 +73,21 @@ Function GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionFromLi
     Return SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()
     Return 0
 End Function
-Function GeographicMapTopViewLayerBehavior__m_gravity_4__pOAAO(ByVal this_ As LongInt, ByVal p_velocityProperties As LongInt, ByVal p_geographicMapInterfaceArray As LongInt, ByVal p_geographicMapCellTypeArray As LongInt, ByVal p_geographicMapCellPosition As LongInt) As LongInt
+Function GeographicMapTopViewLayerBehavior__m_gravity_4__pOAAO__xVelocityProperties_BasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition(ByVal this_ As LongInt, ByVal p_velocityProperties As LongInt, ByVal p_geographicMapInterfaceArray As LongInt, ByVal p_geographicMapCellTypeArray As LongInt, ByVal p_geographicMapCellPosition As LongInt) As LongInt
     Dim l_velocityProperties As LongInt = p_velocityProperties
     Dim l_geographicMapInterfaceArray As LongInt = p_geographicMapInterfaceArray
     Dim l_geographicMapCellTypeArray As LongInt = p_geographicMapCellTypeArray
     Dim l_geographicMapCellPosition As LongInt = p_geographicMapCellPosition
     Return 0
 End Function
-Function GeographicMapTopViewLayerBehavior__m_left_4__pAAOO(ByVal this_ As LongInt, ByVal p_geographicMapInterfaceArray As LongInt, ByVal p_geographicMapCellTypeArray As LongInt, ByVal p_velocityProperties As LongInt, ByVal p_layer As LongInt) As LongInt
+Function GeographicMapTopViewLayerBehavior__m_left_4__pAAOO__xBasicGeographicMapA_GeographicMapCellTypeA_VelocityProperties_AllBinaryLayer(ByVal this_ As LongInt, ByVal p_geographicMapInterfaceArray As LongInt, ByVal p_geographicMapCellTypeArray As LongInt, ByVal p_velocityProperties As LongInt, ByVal p_layer As LongInt) As LongInt
     Dim l_geographicMapInterfaceArray As LongInt = p_geographicMapInterfaceArray
     Dim l_geographicMapCellTypeArray As LongInt = p_geographicMapCellTypeArray
     Dim l_velocityProperties As LongInt = p_velocityProperties
     Dim l_layer As LongInt = p_layer
     Return 0
 End Function
-Function GeographicMapTopViewLayerBehavior__m_move_6__pAAOOII(ByVal this_ As LongInt, ByVal p_geographicMapInterfaceArray As LongInt, ByVal p_geographicMapCellTypeArray As LongInt, ByVal p_velocityProperties As LongInt, ByVal p_layer As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
+Function GeographicMapTopViewLayerBehavior__m_move_6__pAAOOII__xBasicGeographicMapA_GeographicMapCellTypeA_VelocityProperties_AllBinaryLayer_int_int(ByVal this_ As LongInt, ByVal p_geographicMapInterfaceArray As LongInt, ByVal p_geographicMapCellTypeArray As LongInt, ByVal p_velocityProperties As LongInt, ByVal p_layer As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
     Dim l_geographicMapInterfaceArray As LongInt = p_geographicMapInterfaceArray
     Dim l_geographicMapCellTypeArray As LongInt = p_geographicMapCellTypeArray
     Dim l_velocityProperties As LongInt = p_velocityProperties
@@ -97,7 +97,7 @@ Function GeographicMapTopViewLayerBehavior__m_move_6__pAAOOII(ByVal this_ As Lon
     Return 0
     Return 0
 End Function
-Function GeographicMapTopViewLayerBehavior__m_moveAndLand_7__pAAOOOII(ByVal this_ As LongInt, ByVal p_geographicMapInterfaceArray As LongInt, ByVal p_geographicMapCellTypeArray As LongInt, ByVal p_geographicMapCellPosition As LongInt, ByVal p_velocityProperties As LongInt, ByVal p_layer As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
+Function GeographicMapTopViewLayerBehavior__m_moveAndLand_7__pAAOOOII__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition_VelocityProperties_AllBinaryLayer_int_int(ByVal this_ As LongInt, ByVal p_geographicMapInterfaceArray As LongInt, ByVal p_geographicMapCellTypeArray As LongInt, ByVal p_geographicMapCellPosition As LongInt, ByVal p_velocityProperties As LongInt, ByVal p_layer As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
     Dim l_geographicMapInterfaceArray As LongInt = p_geographicMapInterfaceArray
     Dim l_geographicMapCellTypeArray As LongInt = p_geographicMapCellTypeArray
     Dim l_geographicMapCellPosition As LongInt = p_geographicMapCellPosition
@@ -107,26 +107,26 @@ Function GeographicMapTopViewLayerBehavior__m_moveAndLand_7__pAAOOOII(ByVal this
     Dim l_y As LongInt = p_y
     Return 0
 End Function
-Function GeographicMapTopViewLayerBehavior__m_right_4__pAAOO(ByVal this_ As LongInt, ByVal p_geographicMapInterfaceArray As LongInt, ByVal p_geographicMapCellTypeArray As LongInt, ByVal p_velocityProperties As LongInt, ByVal p_layer As LongInt) As LongInt
+Function GeographicMapTopViewLayerBehavior__m_right_4__pAAOO__xBasicGeographicMapA_GeographicMapCellTypeA_VelocityProperties_AllBinaryLayer(ByVal this_ As LongInt, ByVal p_geographicMapInterfaceArray As LongInt, ByVal p_geographicMapCellTypeArray As LongInt, ByVal p_velocityProperties As LongInt, ByVal p_layer As LongInt) As LongInt
     Dim l_geographicMapInterfaceArray As LongInt = p_geographicMapInterfaceArray
     Dim l_geographicMapCellTypeArray As LongInt = p_geographicMapCellTypeArray
     Dim l_velocityProperties As LongInt = p_velocityProperties
     Dim l_layer As LongInt = p_layer
     Return 0
 End Function
-Function GeographicMapTopViewLayerBehavior__m_hasSolidBlock_2__pAA(ByVal this_ As LongInt, ByVal p_geographicMapInterfaceArray As LongInt, ByVal p_geographicMapCellTypeArray As LongInt) As LongInt
+Function GeographicMapTopViewLayerBehavior__m_hasSolidBlock_2__pAA__xBasicGeographicMapA_GeographicMapCellTypeA(ByVal this_ As LongInt, ByVal p_geographicMapInterfaceArray As LongInt, ByVal p_geographicMapCellTypeArray As LongInt) As LongInt
     Dim l_geographicMapInterfaceArray As LongInt = p_geographicMapInterfaceArray
     Dim l_geographicMapCellTypeArray As LongInt = p_geographicMapCellTypeArray
     Dim l_size As LongInt = jr_alen(l_geographicMapInterfaceArray)
     Dim l_basicTopViewGeographicMapCellTypeFactory As LongInt = 0
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N72557 As Boolean = True
+        Dim jfirst_N72572 As Boolean = True
         Do
-            If (Not jfirst_N72557) Then
+            If (Not jfirst_N72572) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N72557 = False
+            jfirst_N72572 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -145,19 +145,19 @@ Function GeographicMapTopViewLayerBehavior__m_hasSolidBlock_2__pAA(ByVal this_ A
     Return 0
     Return 0
 End Function
-Function GeographicMapTopViewLayerBehavior__m_isOffMap_2__pAA(ByVal this_ As LongInt, ByVal p_geographicMapInterfaceArray As LongInt, ByVal p_geographicMapCellTypeArray As LongInt) As LongInt
+Function GeographicMapTopViewLayerBehavior__m_isOffMap_2__pAA__xBasicGeographicMapA_GeographicMapCellTypeA(ByVal this_ As LongInt, ByVal p_geographicMapInterfaceArray As LongInt, ByVal p_geographicMapCellTypeArray As LongInt) As LongInt
     Dim l_geographicMapInterfaceArray As LongInt = p_geographicMapInterfaceArray
     Dim l_geographicMapCellTypeArray As LongInt = p_geographicMapCellTypeArray
     Dim l_size As LongInt = jr_alen(l_geographicMapInterfaceArray)
     Dim l_basicTopViewGeographicMapCellTypeFactory As LongInt = 0
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N72922 As Boolean = True
+        Dim jfirst_N72937 As Boolean = True
         Do
-            If (Not jfirst_N72922) Then
+            If (Not jfirst_N72937) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N72922 = False
+            jfirst_N72937 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If

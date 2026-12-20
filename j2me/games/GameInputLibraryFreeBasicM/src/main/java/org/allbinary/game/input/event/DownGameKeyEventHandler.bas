@@ -117,9 +117,9 @@ Function DownGameKeyEventHandler__m_removeAllListeners_0(ByVal this_ As LongInt)
     End If
     Return 0
 End Function
-Function DownGameKeyEventHandler__m_removeListenerSingleThreaded_1__pO(ByVal this_ As LongInt, ByVal p_eventListenerInterface As LongInt) As LongInt
+Function DownGameKeyEventHandler__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface(ByVal this_ As LongInt, ByVal p_eventListenerInterface As LongInt) As LongInt
     Dim l_eventListenerInterface As LongInt = p_eventListenerInterface
-    DownGameKeyEventHandlerBase__m_removeListenerSingleThreaded_1__hO(this_, l_eventListenerInterface)
+    DownGameKeyEventHandlerBase__m_removeListenerSingleThreaded_1__hO__xEventListenerInterface(this_, l_eventListenerInterface)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -134,7 +134,7 @@ Function DownGameKeyEventHandler__m_removeListenerSingleThreaded_1__pO(ByVal thi
             If (Not jt(jb((l_index >= 0)))) Then
                 Exit Do
             End If
-            jm_removeListenerSingleThreaded_1__hO(jr_aget(DownGameKeyEventHandler__sget_instanceArray(), l_index), l_eventListenerInterface)
+            jm_removeListenerSingleThreaded_1__hO__xEventListenerInterface(jr_aget(DownGameKeyEventHandler__sget_instanceArray(), l_index), l_eventListenerInterface)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -145,9 +145,9 @@ Function DownGameKeyEventHandler__m_removeListenerSingleThreaded_1__pO(ByVal thi
     End If
     Return 0
 End Function
-Function DownGameKeyEventHandler__m_removeListener_1__pO(ByVal this_ As LongInt, ByVal p_eventListenerInterface As LongInt) As LongInt
+Function DownGameKeyEventHandler__m_removeListener_1__pO__xEventListenerInterface(ByVal this_ As LongInt, ByVal p_eventListenerInterface As LongInt) As LongInt
     Dim l_eventListenerInterface As LongInt = p_eventListenerInterface
-    DownGameKeyEventHandlerBase__m_removeListener_1__hO(this_, l_eventListenerInterface)
+    DownGameKeyEventHandlerBase__m_removeListener_1__hO__xEventListenerInterface(this_, l_eventListenerInterface)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -162,7 +162,7 @@ Function DownGameKeyEventHandler__m_removeListener_1__pO(ByVal this_ As LongInt,
             If (Not jt(jb((l_index >= 0)))) Then
                 Exit Do
             End If
-            jm_removeListener_1__hO(jr_aget(DownGameKeyEventHandler__sget_instanceArray(), l_index), l_eventListenerInterface)
+            jm_removeListener_1__hO__xEventListenerInterface(jr_aget(DownGameKeyEventHandler__sget_instanceArray(), l_index), l_eventListenerInterface)
             If (jexc <> 0) Then
                 Exit Do
             End If

@@ -98,7 +98,7 @@ Function CustomLoaderHelper__m_setWebappPath_1__pS(ByVal this_ As LongInt, ByVal
         If (jexc <> 0) Then
             Exit Do
         End If
-        URLGLOBALS__s_init_1__hO(l_urlGlobals)
+        URLGLOBALS__s_init_1__hO__xAppUrlGlobals(l_urlGlobals)
         If (jexc <> 0) Then
             Exit Do
         End If

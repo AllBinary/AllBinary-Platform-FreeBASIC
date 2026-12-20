@@ -74,12 +74,12 @@ Function InputRobotFactory__init_0(ByVal this_ As LongInt) As LongInt
         Dim l_inputRobotInterface As LongInt = 0
         Scope
             Dim l_i As LongInt = 0
-            Dim jfirst_N70404 As Boolean = True
+            Dim jfirst_N70473 As Boolean = True
             Do
-                If (Not jfirst_N70404) Then
+                If (Not jfirst_N70473) Then
                     l_i = ji((l_i + 1))
                 End If
-                jfirst_N70404 = False
+                jfirst_N70473 = False
                 If (Not jt(jb((l_i < jr_alen(l_screens))))) Then
                     Exit Do
                 End If
@@ -91,7 +91,7 @@ Function InputRobotFactory__init_0(ByVal this_ As LongInt) As LongInt
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                jm_put_2__hSO(jm_get_0(this_), jm_getName_0(l_inputRobotInterface), l_inputRobotInterface)
+                jm_put_2__hSO__xString_InputRobotInterface(jm_get_0(this_), jm_getName_0(l_inputRobotInterface), l_inputRobotInterface)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -128,18 +128,18 @@ Function InputRobotFactory__new_0() As LongInt
     End If
     Return this_
 End Function
-Function InputRobotFactory__m_addListener_1__pO(ByVal this_ As LongInt, ByVal p_helpSetListenerInterface As LongInt) As LongInt
+Function InputRobotFactory__m_addListener_1__pO__xHelpSetListener(ByVal this_ As LongInt, ByVal p_helpSetListenerInterface As LongInt) As LongInt
     Dim l_helpSetListenerInterface As LongInt = p_helpSetListenerInterface
     InputRobotFactory__uset_helpSetListenerInterface(this_, l_helpSetListenerInterface)
     Return 0
 End Function
-Function InputRobotFactory__m_add_1__pO(ByVal this_ As LongInt, ByVal p_inputRobotInterface As LongInt) As LongInt
+Function InputRobotFactory__m_add_1__pO__xInputRobotInterface(ByVal this_ As LongInt, ByVal p_inputRobotInterface As LongInt) As LongInt
     Dim l_inputRobotInterface As LongInt = p_inputRobotInterface
     jm_putF_3__hSOS(InputRobotFactory__uget_logUtil(this_), jr_concat(jr_str(!"Adding InputRobotInterface: "), jm_getName_0(l_inputRobotInterface)), this_, jr_str(!"add"))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_put_2__hSO(jm_get_0(this_), jm_getName_0(l_inputRobotInterface), l_inputRobotInterface)
+    jm_put_2__hSO__xString_InputRobotInterface(jm_get_0(this_), jm_getName_0(l_inputRobotInterface), l_inputRobotInterface)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -149,12 +149,12 @@ Function InputRobotFactory__m_add_1__pO(ByVal this_ As LongInt, ByVal p_inputRob
     End If
     If jt(jb((InputRobotFactory__uget_helpSetListenerInterface(this_) <> 0))) Then
         If jt(jb((l_helpSet <> 0))) Then
-            If jt(jnot(JavaHelpSetNotifier__s_isNotified_1__hO(l_helpSet))) Then
+            If jt(jnot(JavaHelpSetNotifier__s_isNotified_1__hO__xHelpSet(l_helpSet))) Then
                 Dim l_helpSetEvent As LongInt = HelpSetEvent__new_3(this_, l_helpSet, HelpSetEvent__sget_HELPSET_ADDED())
                 If (jexc <> 0) Then
                     Return 0
                 End If
-                jm_helpSetAdded_1__hO(InputRobotFactory__uget_helpSetListenerInterface(this_), l_helpSetEvent)
+                jm_helpSetAdded_1__hO__xHelpSetEvent(InputRobotFactory__uget_helpSetListenerInterface(this_), l_helpSetEvent)
                 If (jexc <> 0) Then
                     Return 0
                 End If
@@ -189,20 +189,20 @@ Function InputRobotFactory__m_loadLibraries_0(ByVal this_ As LongInt) As LongInt
     Dim l_size As LongInt = jr_alen(l_nameArray)
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N71653 As Boolean = True
+        Dim jfirst_N71722 As Boolean = True
         Do
-            If (Not jfirst_N71653) Then
+            If (Not jfirst_N71722) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N71653 = False
+            jfirst_N71722 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
-            Dim l_inputRobotInterface As LongInt = jm_get_1__hO(InputRobotFactory__s_getInstance_0(), jr_aget(l_nameArray, l_index))
+            Dim l_inputRobotInterface As LongInt = jm_get_1__hO__xString(InputRobotFactory__s_getInstance_0(), jr_aget(l_nameArray, l_index))
             If (jexc <> 0) Then
                 Exit Do
             End If
-            InputRobotFactory__s_loadLibrary_1__hO(l_inputRobotInterface)
+            InputRobotFactory__s_loadLibrary_1__hO__xInputRobotInterface(l_inputRobotInterface)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -229,7 +229,7 @@ Function InputRobotFactory__s_loadLibraries_1__pO(ByVal p_collection As LongInt)
         Return 0
     End If
     Do While jt(jm_hasNext_0(l_iterator))
-        InputRobotFactory__s_loadLibrary_1__hO(jm_next_0(l_iterator))
+        InputRobotFactory__s_loadLibrary_1__hO__xInputRobotInterface(jm_next_0(l_iterator))
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -246,7 +246,7 @@ Function InputRobotFactory__s_loadLibrary_1__pO(ByVal p_inputRobotInterface As L
     If (jexc <> 0) Then
         Return 0
     End If
-    If jt(InterfaceUtil__s_isImplemented_2__hUO(jr_str(!"SecuredNativeLibraryInterface"), l_inputRobotInterface)) Then
+    If jt(InterfaceUtil__s_isImplemented_2__hUO__xClass_InputRobotInterface(jr_str(!"SecuredNativeLibraryInterface"), l_inputRobotInterface)) Then
         jm_putF_3__hSSS(l_logUtil, jr_concat(jr_str(!"Loading Library: "), jm_getName_0(l_inputRobotInterface)), jr_str(!"InputRobotFactory"), jr_str(!"loadLibraries"))
         If (jexc <> 0) Then
             Return 0
@@ -276,20 +276,20 @@ Function InputRobotFactory__m_unloadLibraries_0(ByVal this_ As LongInt) As LongI
     Dim l_size As LongInt = jr_alen(l_inputRobotArray)
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N72668 As Boolean = True
+        Dim jfirst_N72737 As Boolean = True
         Do
-            If (Not jfirst_N72668) Then
+            If (Not jfirst_N72737) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N72668 = False
+            jfirst_N72737 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
-            l_inputRobotInterface = jm_get_1__hO(this_, jr_aget(l_inputRobotArray, l_index))
+            l_inputRobotInterface = jm_get_1__hO__xString(this_, jr_aget(l_inputRobotArray, l_index))
             If (jexc <> 0) Then
                 Exit Do
             End If
-            If jt(InterfaceUtil__s_isImplemented_2__hUO(jr_str(!"SecuredNativeLibraryInterface"), l_inputRobotInterface)) Then
+            If jt(InterfaceUtil__s_isImplemented_2__hUO__xClass_InputRobotInterface(jr_str(!"SecuredNativeLibraryInterface"), l_inputRobotInterface)) Then
                 jm_putF_3__hSOS(InputRobotFactory__uget_logUtil(this_), jr_concat(jr_str(!"Unloading Library: "), jm_getName_0(l_inputRobotInterface)), this_, jr_str(!"unloadLibraries"))
                 If (jexc <> 0) Then
                     Exit Do

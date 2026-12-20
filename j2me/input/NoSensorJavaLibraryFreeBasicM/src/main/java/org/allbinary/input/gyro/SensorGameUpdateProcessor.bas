@@ -48,7 +48,7 @@ Function SensorGameUpdateProcessor__new_0() As LongInt
     End If
     Return this_
 End Function
-Function SensorGameUpdateProcessor__m_setInputSensor_1__pO(ByVal this_ As LongInt, ByVal p_inputSensor As LongInt) As LongInt
+Function SensorGameUpdateProcessor__m_setInputSensor_1__pO__xAllBinarySensor(ByVal this_ As LongInt, ByVal p_inputSensor As LongInt) As LongInt
     Dim l_inputSensor As LongInt = p_inputSensor
     SensorGameUpdateProcessor__uset_inputSensor(this_, l_inputSensor)
     Return 0
@@ -57,11 +57,11 @@ Function SensorGameUpdateProcessor__m_getInputSensor_0(ByVal this_ As LongInt) A
     Return SensorGameUpdateProcessor__uget_inputSensor(this_)
     Return 0
 End Function
-Function SensorGameUpdateProcessor__m_process_1__pO(ByVal this_ As LongInt, ByVal p_anyType As LongInt) As LongInt
+Function SensorGameUpdateProcessor__m_process_1__pO__xAny(ByVal this_ As LongInt, ByVal p_anyType As LongInt) As LongInt
     Dim l_anyType As LongInt = p_anyType
     Return 0
 End Function
-Function SensorGameUpdateProcessor__m_sendNotifications_1__pO(ByVal this_ As LongInt, ByVal p_anyType As LongInt) As LongInt
+Function SensorGameUpdateProcessor__m_sendNotifications_1__pO__xAny(ByVal this_ As LongInt, ByVal p_anyType As LongInt) As LongInt
     Dim l_anyType As LongInt = p_anyType
     Return 0
 End Function

@@ -85,16 +85,16 @@ Function AbeLicenseInterfaceFactory__new_0() As LongInt
     End If
     Return this_
 End Function
-Function AbeLicenseInterfaceFactory__m_getLicenseInstance_1__pO(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt) As LongInt
+Function AbeLicenseInterfaceFactory__m_getLicenseInstance_1__pO__xAbeClientInformationInterface(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt) As LongInt
     Dim l_abeClientInformation As LongInt = p_abeClientInformation
     If jt(AbeLicenseInterfaceFactory__u_isTimeToGetKey_0(this_)) Then
-        Return jm_get_1__hO(this_, l_abeClientInformation)
+        Return jm_get_1__hO__xAbeClientInformationInterface(this_, l_abeClientInformation)
     Else
         Return AbeLicenseInterfaceFactory__uget_abeLicenseInterface(this_)
     End If
     Return 0
 End Function
-Function AbeLicenseInterfaceFactory__m_get_1__pO(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt) As LongInt
+Function AbeLicenseInterfaceFactory__m_get_1__pO__xAbeClientInformationInterface(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt) As LongInt
     Dim l_abeClientInformation As LongInt = p_abeClientInformation
     Do
         jm_putF_3__hSOS(AbeLicenseInterfaceFactory__uget_logUtil(this_), jr_str(!"Getting Keys"), this_, jgetf_GET(AbeLicenseInterfaceFactory__uget_commonStrings(this_)))
@@ -109,7 +109,7 @@ Function AbeLicenseInterfaceFactory__m_get_1__pO(ByVal this_ As LongInt, ByVal p
         If (jexc <> 0) Then
             Exit Do
         End If
-        AbeLicenseInterfaceFactory__uset_abeLicenseInterface(this_, jm_get_1__hO(l_licenseClient, l_abeClientInformation))
+        AbeLicenseInterfaceFactory__uset_abeLicenseInterface(this_, jm_get_1__hO__xAbeClientInformationInterface(l_licenseClient, l_abeClientInformation))
         If (jexc <> 0) Then
             Exit Do
         End If

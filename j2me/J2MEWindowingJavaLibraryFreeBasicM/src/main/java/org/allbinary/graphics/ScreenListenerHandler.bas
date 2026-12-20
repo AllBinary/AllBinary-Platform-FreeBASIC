@@ -64,7 +64,7 @@ Function ScreenListenerHandler__s_getInstance_0() As LongInt
     Return ScreenListenerHandler__sget_instance()
     Return 0
 End Function
-Function ScreenListenerHandler__m_setListener_1__pO(ByVal this_ As LongInt, ByVal p_screenListenerInterface As LongInt) As LongInt
+Function ScreenListenerHandler__m_setListener_1__pO__xScreenListenerInterface(ByVal this_ As LongInt, ByVal p_screenListenerInterface As LongInt) As LongInt
     Dim l_screenListenerInterface As LongInt = p_screenListenerInterface
     ScreenListenerHandler__uset_screenListenerInterface(this_, l_screenListenerInterface)
     Return 0

@@ -69,7 +69,7 @@ Function WaypointPathRunnable__m_run_0(ByVal this_ As LongInt) As LongInt
                 Exit Do
             End If
         End If
-        jm_setWaypointPathsList_1__hU(l_waypointBehavior, jm_getPathsListRunnable_1__hO(jm_getWaypoint_0(jm_getWaypointBehavior_0(WaypointPathRunnable__uget_targetPathFindingLayer(this_))), l_geographicMapCellPosition))
+        jm_setWaypointPathsList_1__hU(l_waypointBehavior, jm_getPathsListRunnable_1__hO__xGeographicMapCellPosition(jm_getWaypoint_0(jm_getWaypointBehavior_0(WaypointPathRunnable__uget_targetPathFindingLayer(this_))), l_geographicMapCellPosition))
         If (jexc <> 0) Then
             Exit Do
         End If

@@ -61,7 +61,7 @@ Function TestInputForMotionRectanglesResultsWorker__m_getMotionRectanglesVector_
     Return TestInputForMotionRectanglesResultsWorker__uget_motionRectanglesVector(this_)
     Return 0
 End Function
-Function TestInputForMotionRectanglesResultsWorker__m_onMotionRectanglesImageComparisonResultsEvent_1__pO(ByVal this_ As LongInt, ByVal p_motionRectanglesImageComparisonResultsEvent As LongInt) As LongInt
+Function TestInputForMotionRectanglesResultsWorker__m_onMotionRectanglesImageComparisonResultsEvent_1__pO__xMotionRectanglesResultsEvent(ByVal this_ As LongInt, ByVal p_motionRectanglesImageComparisonResultsEvent As LongInt) As LongInt
     Dim l_motionRectanglesImageComparisonResultsEvent As LongInt = p_motionRectanglesImageComparisonResultsEvent
     jm_add_1__hU(jm_getMotionRectanglesVector_0(this_), jm_getMotionRectangles_0(l_motionRectanglesImageComparisonResultsEvent))
     If (jexc <> 0) Then
@@ -73,9 +73,9 @@ Function TestInputForMotionRectanglesResultsWorker__m_onMotionRectanglesImageCom
     End If
     Return 0
 End Function
-Function TestInputForMotionRectanglesResultsWorker__m_onEvent_1__pO(ByVal this_ As LongInt, ByVal p_allBinaryEventObject As LongInt) As LongInt
+Function TestInputForMotionRectanglesResultsWorker__m_onEvent_1__pO__xAllBinaryEventObject(ByVal this_ As LongInt, ByVal p_allBinaryEventObject As LongInt) As LongInt
     Dim l_allBinaryEventObject As LongInt = p_allBinaryEventObject
-    jm_onMotionRectanglesImageComparisonResultsEvent_1__hO(this_, l_allBinaryEventObject)
+    jm_onMotionRectanglesImageComparisonResultsEvent_1__hO__xMotionRectanglesResultsEvent(this_, l_allBinaryEventObject)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -132,12 +132,12 @@ Function TestInputForMotionRectanglesResultsWorker__m_run_0(ByVal this_ As LongI
             Dim l_size As LongInt = jr_alen(l_inputTypeNameArray)
             Scope
                 Dim l_index As LongInt = 0
-                Dim jfirst_N72789 As Boolean = True
+                Dim jfirst_N72859 As Boolean = True
                 Do
-                    If (Not jfirst_N72789) Then
+                    If (Not jfirst_N72859) Then
                         l_index = ji((l_index + 1))
                     End If
-                    jfirst_N72789 = False
+                    jfirst_N72859 = False
                     If (Not jt(jb((l_index < l_size)))) Then
                         Exit Do
                     End If
@@ -149,7 +149,7 @@ Function TestInputForMotionRectanglesResultsWorker__m_run_0(ByVal this_ As LongI
                     If (jexc <> 0) Then
                         Exit Do
                     End If
-                    jm_mouseMoveToTarget_1__hO(l_inputRobotInterface, l_rectangle)
+                    jm_mouseMoveToTarget_1__hO__xRectangle(l_inputRobotInterface, l_rectangle)
                     If (jexc <> 0) Then
                         Exit Do
                     End If
@@ -258,7 +258,7 @@ Function TestInputForMotionRectanglesResultsWorker__m_run_0(ByVal this_ As LongI
             End If
         End If
         TestInputForMotionRectanglesResultsWorker__uset_index(this_, jladd(TestInputForMotionRectanglesResultsWorker__uget_index(this_), 1))
-        jm_remove_1__hO(jm_getMotionRectanglesVector_0(this_), l_motionRectangles)
+        jm_remove_1__hO__xMotionRectangles(jm_getMotionRectanglesVector_0(this_), l_motionRectangles)
         If (jexc <> 0) Then
             Exit Do
         End If

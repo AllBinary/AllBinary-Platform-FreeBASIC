@@ -59,7 +59,7 @@ Function SWTRunnableProcessor__s_getInstance_0() As LongInt
     Return SWTRunnableProcessor__sget_instanceR()
     Return 0
 End Function
-Function SWTRunnableProcessor__m_process_1__pO(ByVal this_ As LongInt, ByVal p_display As LongInt) As LongInt
+Function SWTRunnableProcessor__m_process_1__pO__xEclipseDisplay(ByVal this_ As LongInt, ByVal p_display As LongInt) As LongInt
     Dim l_display As LongInt = p_display
     Return 0
 End Function

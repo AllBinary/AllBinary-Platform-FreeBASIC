@@ -111,7 +111,7 @@ Function CancelTouchButtonInputFactory__new_0() As LongInt
     End If
     Return this_
 End Function
-Function CancelTouchButtonInputFactory__m_getCancel_1__pO(ByVal this_ As LongInt, ByVal p_touchButtonInput As LongInt) As LongInt
+Function CancelTouchButtonInputFactory__m_getCancel_1__pO__xTouchButtonInput(ByVal this_ As LongInt, ByVal p_touchButtonInput As LongInt) As LongInt
     Dim l_touchButtonInput As LongInt = p_touchButtonInput
     Return jr_aget(CancelTouchButtonInputFactory__uget_cancelInputArray(this_), jm_getSourceId_0(l_touchButtonInput))
     Return 0

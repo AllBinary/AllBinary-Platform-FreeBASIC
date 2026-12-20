@@ -72,7 +72,7 @@ Function DrawVerticalStringUtil__s_getInstance_0() As LongInt
     Return DrawVerticalStringUtil__sget_instance()
     Return 0
 End Function
-Function DrawVerticalStringUtil__m_updateMeasurement_2__pOS(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_string As LongInt) As LongInt
+Function DrawVerticalStringUtil__m_updateMeasurement_2__pOS__xGraphics_String(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_string As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_string As LongInt = p_string
     Dim l_openGLFeatureUtil As LongInt = OpenGLFeatureUtil__s_getInstance_0()
@@ -135,7 +135,7 @@ Function DrawVerticalStringUtil__m_updateMeasurement_2__pOS(ByVal this_ As LongI
     DrawVerticalStringUtil__uset_offsetXArray(this_, l_offsetXArray)
     Return 0
 End Function
-Function DrawVerticalStringUtil__m_paintVerticle_5__pOSIII(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_string As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt, ByVal p_anchor As LongInt) As LongInt
+Function DrawVerticalStringUtil__m_paintVerticle_5__pOSIII__xGraphics_String_int_int_int(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_string As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt, ByVal p_anchor As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_string As LongInt = p_string
     Dim l_x As LongInt = p_x
@@ -172,7 +172,7 @@ Function DrawVerticalStringUtil__m_paintVerticle_5__pOSIII(ByVal this_ As LongIn
     End If
     Return 0
 End Function
-Function DrawVerticalStringUtil__m_drawCenterString_6__pOSIIII(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_string As LongInt, ByVal p_offset As LongInt, ByVal p_length As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
+Function DrawVerticalStringUtil__m_drawCenterString_6__pOSIIII__xGraphics_String_int_int_int_int(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_string As LongInt, ByVal p_offset As LongInt, ByVal p_length As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_string As LongInt = p_string
     Dim l_offset As LongInt = p_offset
@@ -203,7 +203,7 @@ Function DrawVerticalStringUtil__m_drawCenterString_6__pOSIIII(ByVal this_ As Lo
     End If
     Return 0
 End Function
-Function DrawVerticalStringUtil__m_drawCenterStrings_5__pOAIII(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_stringArray As LongInt, ByVal p_maxWidth As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
+Function DrawVerticalStringUtil__m_drawCenterStrings_5__pOAIII__xGraphics_StringA_int_int_int(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_stringArray As LongInt, ByVal p_maxWidth As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_stringArray As LongInt = p_stringArray
     Dim l_maxWidth As LongInt = p_maxWidth
@@ -259,7 +259,7 @@ Function DrawVerticalStringUtil__m_drawCenterStrings_5__pOAIII(ByVal this_ As Lo
                             l_currentLength = l_linePortion
                         End If
                     End If
-                    jm_drawCenterString_6__hOSIIII(this_, l_graphics, l_string, l_offset, l_currentLength, l_x, ji((l_y + (ji(((ji((l_index + jr_postinc(l_extraLines)))) * DrawVerticalStringUtil__uget_charHeight(this_)))))))
+                    jm_drawCenterString_6__hOSIIII__xGraphics_String_int_int_int_int(this_, l_graphics, l_string, l_offset, l_currentLength, l_x, ji((l_y + (ji(((ji((l_index + jr_postinc(l_extraLines)))) * DrawVerticalStringUtil__uget_charHeight(this_)))))))
                     If (jexc <> 0) Then
                         Exit Do
                     End If

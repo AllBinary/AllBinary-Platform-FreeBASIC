@@ -45,7 +45,7 @@ Function SpecialAnalogRightGameInputProcessor__new_1(ByVal p_collidableDestroyab
     End If
     Return this_
 End Function
-Function SpecialAnalogRightGameInputProcessor__m_processAnalog_3__pOOI(ByVal this_ As LongInt, ByVal p_allbinaryLayerManager As LongInt, ByVal p_gameKeyEvent As LongInt, ByVal p_xAnalogValue As LongInt) As LongInt
+Function SpecialAnalogRightGameInputProcessor__m_processAnalog_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int(ByVal this_ As LongInt, ByVal p_allbinaryLayerManager As LongInt, ByVal p_gameKeyEvent As LongInt, ByVal p_xAnalogValue As LongInt) As LongInt
     Dim l_allbinaryLayerManager As LongInt = p_allbinaryLayerManager
     Dim l_gameKeyEvent As LongInt = p_gameKeyEvent
     Dim l_xAnalogValue As LongInt = p_xAnalogValue

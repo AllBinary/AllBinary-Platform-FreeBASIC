@@ -85,16 +85,16 @@ Function MineCountedPickedUpLayerInterfaceFactory__m_getTotal_0(ByVal this_ As L
     Return 3
     Return 0
 End Function
-Function MineCountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII(ByVal this_ As LongInt, ByVal p_hashtable As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt, ByVal p_z As LongInt) As LongInt
+Function MineCountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII__xABHashtable_int_int_int(ByVal this_ As LongInt, ByVal p_hashtable As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt, ByVal p_z As LongInt) As LongInt
     Dim l_hashtable As LongInt = p_hashtable
     Dim l_x As LongInt = p_x
     Dim l_y As LongInt = p_y
     Dim l_z As LongInt = p_z
-    Dim l_sourceLayerInterface As LongInt = jm_get_1__hO(l_hashtable, jm_getAt_1__hI(MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory(this_), 0))
+    Dim l_sourceLayerInterface As LongInt = jm_get_1__hO__xAny(l_hashtable, jm_getAt_1__hI(MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory(this_), 0))
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_angle As LongInt = jm_get_1__hO(l_hashtable, jm_getAt_1__hI(MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory(this_), 1))
+    Dim l_angle As LongInt = jm_get_1__hO__xAny(l_hashtable, jm_getAt_1__hI(MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory(this_), 1))
     If (jexc <> 0) Then
         Return 0
     End If

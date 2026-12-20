@@ -48,7 +48,7 @@ Function AllBinaryRendererBase3__new_0() As LongInt
     End If
     Return this_
 End Function
-Function AllBinaryRendererBase3__m_update_1__pO(ByVal this_ As LongInt, ByVal p_gl As LongInt) As LongInt
+Function AllBinaryRendererBase3__m_update_1__pO__xGL10(ByVal this_ As LongInt, ByVal p_gl As LongInt) As LongInt
     Dim l_gl As LongInt = p_gl
     Do While jt(jb((jm_size_0(AllBinaryRendererBase3__uget_list(this_)) > 0)))
         Dim l_openGLESImage As LongInt = jm_removeAt_1__hI(AllBinaryRendererBase3__uget_list(this_), 0)
@@ -56,7 +56,7 @@ Function AllBinaryRendererBase3__m_update_1__pO(ByVal this_ As LongInt, ByVal p_
             Exit Do
         End If
         If jt(jb((l_openGLESImage <> 0))) Then
-            jm_set_1__hO(l_openGLESImage, l_gl)
+            jm_set_1__hO__xGL10(l_openGLESImage, l_gl)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -67,9 +67,9 @@ Function AllBinaryRendererBase3__m_update_1__pO(ByVal this_ As LongInt, ByVal p_
     End If
     Return 0
 End Function
-Function AllBinaryRendererBase3__m_add_1__pO(ByVal this_ As LongInt, ByVal p_image As LongInt) As LongInt
+Function AllBinaryRendererBase3__m_add_1__pO__xImage(ByVal this_ As LongInt, ByVal p_image As LongInt) As LongInt
     Dim l_image As LongInt = p_image
-    jm_add_1__hO(AllBinaryRendererBase3__uget_list(this_), l_image)
+    jm_add_1__hO__xImage(AllBinaryRendererBase3__uget_list(this_), l_image)
     If (jexc <> 0) Then
         Return 0
     End If

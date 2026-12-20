@@ -43,7 +43,7 @@ Function CustomMapGeneratorFactory__new_0() As LongInt
     End If
     Return this_
 End Function
-Function CustomMapGeneratorFactory__m_create_1__pO(ByVal this_ As LongInt, ByVal p_raceTrackGeographicMap As LongInt) As LongInt
+Function CustomMapGeneratorFactory__m_create_1__pO__xRaceTrackGeographicMap(ByVal this_ As LongInt, ByVal p_raceTrackGeographicMap As LongInt) As LongInt
     Dim l_raceTrackGeographicMap As LongInt = p_raceTrackGeographicMap
     Return CustomMapGenerator__new_1(l_raceTrackGeographicMap)
     Return 0

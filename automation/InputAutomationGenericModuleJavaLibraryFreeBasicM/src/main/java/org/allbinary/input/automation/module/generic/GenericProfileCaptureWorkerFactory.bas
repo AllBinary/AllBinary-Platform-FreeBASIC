@@ -57,12 +57,12 @@ Function GenericProfileCaptureWorkerFactory__s_getInstance_1__pO(ByVal p_generic
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N68048 As Boolean = True
+        Dim jfirst_N68150 As Boolean = True
         Do
-            If (Not jfirst_N68048) Then
+            If (Not jfirst_N68150) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N68048 = False
+            jfirst_N68150 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If

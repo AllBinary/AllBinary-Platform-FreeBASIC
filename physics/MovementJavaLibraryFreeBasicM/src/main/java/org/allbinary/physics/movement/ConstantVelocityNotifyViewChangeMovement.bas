@@ -54,7 +54,7 @@ Function ConstantVelocityNotifyViewChangeMovement__new_0() As LongInt
     End If
     Return this_
 End Function
-Function ConstantVelocityNotifyViewChangeMovement__m_init_3__pOII(ByVal this_ As LongInt, ByVal p_speedBasicDecimal As LongInt, ByVal p_angle As LongInt, ByVal p_otherAngle As LongInt) As LongInt
+Function ConstantVelocityNotifyViewChangeMovement__m_init_3__pOII__xBasicDecimal_int_int(ByVal this_ As LongInt, ByVal p_speedBasicDecimal As LongInt, ByVal p_angle As LongInt, ByVal p_otherAngle As LongInt) As LongInt
     Dim l_speedBasicDecimal As LongInt = p_speedBasicDecimal
     Dim l_angle As LongInt = p_angle
     Dim l_otherAngle As LongInt = p_otherAngle
@@ -69,7 +69,7 @@ Function ConstantVelocityNotifyViewChangeMovement__m_init_3__pOII(ByVal this_ As
     End If
     Return 0
 End Function
-Function ConstantVelocityNotifyViewChangeMovement__m_moveOutsideRadius_4__pOLII(ByVal this_ As LongInt, ByVal p_layer As LongInt, ByVal p_radius As LongInt, ByVal p_angle As LongInt, ByVal p_otherAngle As LongInt) As LongInt
+Function ConstantVelocityNotifyViewChangeMovement__m_moveOutsideRadius_4__pOLII__xAllBinaryLayer_long_int_int(ByVal this_ As LongInt, ByVal p_layer As LongInt, ByVal p_radius As LongInt, ByVal p_angle As LongInt, ByVal p_otherAngle As LongInt) As LongInt
     Dim l_layer As LongInt = p_layer
     Dim l_radius As LongInt = p_radius
     Dim l_angle As LongInt = p_angle
@@ -96,7 +96,7 @@ Function ConstantVelocityNotifyViewChangeMovement__m_moveOutsideRadius_4__pOLII(
     End If
     Return 0
 End Function
-Function ConstantVelocityNotifyViewChangeMovement__m_process_1__pO(ByVal this_ As LongInt, ByVal p_layer As LongInt) As LongInt
+Function ConstantVelocityNotifyViewChangeMovement__m_process_1__pO__xAllBinaryGameLayer(ByVal this_ As LongInt, ByVal p_layer As LongInt) As LongInt
     Dim l_layer As LongInt = p_layer
     Dim l_x As LongInt = jm_getScaled_0(jm_getVelocityXBasicDecimalP_0(ConstantVelocityNotifyViewChangeMovement__uget_basicVelocityProperties(this_)))
     If (jexc <> 0) Then

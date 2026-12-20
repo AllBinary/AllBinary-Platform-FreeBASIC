@@ -58,7 +58,7 @@ Function GameAdStateFactory__m_getCurrentInstance_0(ByVal this_ As LongInt) As L
     Return GameAdStateFactory__uget_gameAdState(this_)
     Return 0
 End Function
-Function GameAdStateFactory__m_getInstanceForApp_1__pO(ByVal this_ As LongInt, ByVal p_softwareInformation As LongInt) As LongInt
+Function GameAdStateFactory__m_getInstanceForApp_1__pO__xSoftwareInformation(ByVal this_ As LongInt, ByVal p_softwareInformation As LongInt) As LongInt
     Dim l_softwareInformation As LongInt = p_softwareInformation
     GameAdStateFactory__uset_gameAdState(this_, jr_aget(GameAdStateFactory__uget_gameAdStateArray(this_), 0))
     If (jexc <> 0) Then

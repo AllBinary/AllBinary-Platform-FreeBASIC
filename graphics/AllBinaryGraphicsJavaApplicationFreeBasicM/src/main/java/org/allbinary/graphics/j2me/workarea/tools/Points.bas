@@ -60,9 +60,9 @@ Function Points__m_getPoints_0(ByVal this_ As LongInt) As LongInt
     Return Points__uget_pointVector(this_)
     Return 0
 End Function
-Function Points__m_addPoints_1__pO(ByVal this_ As LongInt, ByVal p_vector As LongInt) As LongInt
+Function Points__m_addPoints_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_vector As LongInt) As LongInt
     Dim l_vector As LongInt = p_vector
-    jm_addAll2_1__hO(Points__uget_pointVector(this_), l_vector)
+    jm_addAll2_1__hO__xBasicArrayList(Points__uget_pointVector(this_), l_vector)
     If (jexc <> 0) Then
         Return 0
     End If

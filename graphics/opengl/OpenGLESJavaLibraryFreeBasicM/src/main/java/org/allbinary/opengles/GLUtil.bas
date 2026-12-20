@@ -96,7 +96,7 @@ Function GLUtil__m_makeFloatBuffer3_3__pDDD(ByVal this_ As LongInt, ByVal p_p_a 
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_position_2__hOI(this_, l_buffer, 0)
+    jm_position_2__hOI__xFloatBuffer_int(this_, l_buffer, 0)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -136,14 +136,14 @@ Function GLUtil__m_makeFloatBuffer4_4__pDDDD(ByVal this_ As LongInt, ByVal p_p_a
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_position_2__hOI(this_, l_buffer, 0)
+    jm_position_2__hOI__xFloatBuffer_int(this_, l_buffer, 0)
     If (jexc <> 0) Then
         Return 0
     End If
     Return l_buffer
     Return 0
 End Function
-Function GLUtil__m_makeFloatBuffer_1__pO(ByVal this_ As LongInt, ByVal p_byteBuffer As LongInt) As LongInt
+Function GLUtil__m_makeFloatBuffer_1__pO__xByteBuffer(ByVal this_ As LongInt, ByVal p_byteBuffer As LongInt) As LongInt
     Dim l_byteBuffer As LongInt = p_byteBuffer
     Dim l_b As LongInt = ByteBuffer__s_allocateDirect_1__hU(ji((jm_limit_0(l_byteBuffer) * GLUtil__uget_BYTES_PER_FLOAT(this_))))
     If (jexc <> 0) Then
@@ -173,20 +173,20 @@ Function GLUtil__m_makeFloatBuffer_1__pO(ByVal this_ As LongInt, ByVal p_byteBuf
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_position_2__hOI(this_, l_buffer, 0)
+    jm_position_2__hOI__xFloatBuffer_int(this_, l_buffer, 0)
     If (jexc <> 0) Then
         Return 0
     End If
     Return l_buffer
     Return 0
 End Function
-Function GLUtil__m_position_2__pOI(ByVal this_ As LongInt, ByVal p_buffer As LongInt, ByVal p_newPosition As LongInt) As LongInt
+Function GLUtil__m_position_2__pOI__xBuffer_int(ByVal this_ As LongInt, ByVal p_buffer As LongInt, ByVal p_newPosition As LongInt) As LongInt
     Dim l_buffer As LongInt = p_buffer
     Dim l_newPosition As LongInt = p_newPosition
     Return jm_position_1__hI(l_buffer, l_newPosition)
     Return 0
 End Function
-Function GLUtil__m_rotateUVs_4__pADDD(ByVal this_ As LongInt, ByVal p_uvs As LongInt, ByVal p_angleDegrees As LongInt, ByVal p_pivotU As LongInt, ByVal p_pivotV As LongInt) As LongInt
+Function GLUtil__m_rotateUVs_4__pADDD__xfloatA_float_float_float(ByVal this_ As LongInt, ByVal p_uvs As LongInt, ByVal p_angleDegrees As LongInt, ByVal p_pivotU As LongInt, ByVal p_pivotV As LongInt) As LongInt
     Dim l_uvs As LongInt = p_uvs
     Dim l_angleDegrees As LongInt = p_angleDegrees
     Dim l_pivotU As LongInt = p_pivotU

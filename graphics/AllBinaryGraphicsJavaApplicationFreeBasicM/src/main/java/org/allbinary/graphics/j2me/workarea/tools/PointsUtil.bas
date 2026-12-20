@@ -59,7 +59,7 @@ Function PointsUtil__s_getInstance_0() As LongInt
     Return PointsUtil__sget_instance()
     Return 0
 End Function
-Function PointsUtil__m_doTransforms_3__pOOO(ByVal this_ As LongInt, ByVal p_pointVector As LongInt, ByVal p_angle As LongInt, ByVal p_fulcrumPoint As LongInt) As LongInt
+Function PointsUtil__m_doTransforms_3__pOOO__xBasicArrayList_Double_GPoint(ByVal this_ As LongInt, ByVal p_pointVector As LongInt, ByVal p_angle As LongInt, ByVal p_fulcrumPoint As LongInt) As LongInt
     Dim l_pointVector As LongInt = p_pointVector
     Dim l_angle As LongInt = p_angle
     Dim l_fulcrumPoint As LongInt = p_fulcrumPoint

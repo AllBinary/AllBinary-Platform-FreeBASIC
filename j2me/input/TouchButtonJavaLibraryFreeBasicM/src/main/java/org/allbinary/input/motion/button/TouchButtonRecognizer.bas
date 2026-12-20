@@ -80,10 +80,10 @@ Function TouchButtonRecognizer__new_0() As LongInt
     End If
     Return this_
 End Function
-Function TouchButtonRecognizer__m_processRelease_2__pOI(ByVal this_ As LongInt, ByVal p_touchButtonInput As LongInt, ByVal p_deviceId As LongInt) As LongInt
+Function TouchButtonRecognizer__m_processRelease_2__pOI__xTouchButtonInput_int(ByVal this_ As LongInt, ByVal p_touchButtonInput As LongInt, ByVal p_deviceId As LongInt) As LongInt
     Dim l_touchButtonInput As LongInt = p_touchButtonInput
     Dim l_deviceId As LongInt = p_deviceId
-    jm_release_2__hOI(TouchButtonRecognizer__uget_releaseHelper(this_), l_touchButtonInput, l_deviceId)
+    jm_release_2__hOI__xTouchButtonInput_int(TouchButtonRecognizer__uget_releaseHelper(this_), l_touchButtonInput, l_deviceId)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -91,15 +91,15 @@ Function TouchButtonRecognizer__m_processRelease_2__pOI(ByVal this_ As LongInt, 
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_fireEvent_1__hO(TouchButtonRecognizer__uget_upGameKeyEventHandler(this_), l_gameKeyEvent)
+    jm_fireEvent_1__hO__xGameKeyEvent(TouchButtonRecognizer__uget_upGameKeyEventHandler(this_), l_gameKeyEvent)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_fireEvent_1__hO(jm_getInstanceForDevice_1__hI(TouchButtonRecognizer__uget_upGameKeyEventHandler(this_), l_deviceId), l_gameKeyEvent)
+    jm_fireEvent_1__hO__xGameKeyEvent(jm_getInstanceForDevice_1__hI(TouchButtonRecognizer__uget_upGameKeyEventHandler(this_), l_deviceId), l_gameKeyEvent)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_remove_1__hO(TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton(this_), l_touchButtonInput)
+    jm_remove_1__hO__xTouchButtonInput(TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton(this_), l_touchButtonInput)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -110,12 +110,12 @@ Function TouchButtonRecognizer__m_releaseTouchButtonInput_3__pIII(ByVal this_ As
     Dim l_y As LongInt = p_y
     Dim l_deviceId As LongInt = p_deviceId
     Dim l_touchButtonInput As LongInt = TouchButtonRecognizer__uget_lastPressedTouchButtonInput(this_)
-    If jt(jm_contains_1__hO(TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton(this_), l_touchButtonInput)) Then
+    If jt(jm_contains_1__hO__xTouchButtonInput(TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton(this_), l_touchButtonInput)) Then
         TouchButtonRecognizer__uset_lastPressedTouchButtonInput(this_, jgetf_NONE(BasicTouchInputFactory__s_getInstance_0()))
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_processRelease_2__hOI(this_, l_touchButtonInput, l_deviceId)
+        jm_processRelease_2__hOI__xTouchButtonInput_int(this_, l_touchButtonInput, l_deviceId)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -130,12 +130,12 @@ Function TouchButtonRecognizer__m_releaseTouchButtonInput_3__pIII(ByVal this_ As
         Dim l_touchButton As LongInt = 0
         Scope
             Dim l_index As LongInt = ji((jm_size_0(l_list) - 1))
-            Dim jfirst_N70813 As Boolean = True
+            Dim jfirst_N70825 As Boolean = True
             Do
-                If (Not jfirst_N70813) Then
+                If (Not jfirst_N70825) Then
                     l_index = ji((l_index - 1))
                 End If
-                jfirst_N70813 = False
+                jfirst_N70825 = False
                 If (Not jt(jb((l_index >= 0)))) Then
                     Exit Do
                 End If
@@ -156,7 +156,7 @@ Function TouchButtonRecognizer__m_releaseTouchButtonInput_3__pIII(ByVal this_ As
                     If (jexc <> 0) Then
                         Exit Do
                     End If
-                    jm_processRelease_2__hOI(this_, l_touchButtonInput, l_deviceId)
+                    jm_processRelease_2__hOI__xTouchButtonInput_int(this_, l_touchButtonInput, l_deviceId)
                     If (jexc <> 0) Then
                         Exit Do
                     End If
@@ -186,12 +186,12 @@ Function TouchButtonRecognizer__m_pressTouchButtonInput_3__pIII(ByVal this_ As L
     Dim l_gameKeyEvent As LongInt = 0
     Scope
         Dim l_index As LongInt = ji((jm_size_0(l_list) - 1))
-        Dim jfirst_N71611 As Boolean = True
+        Dim jfirst_N71623 As Boolean = True
         Do
-            If (Not jfirst_N71611) Then
+            If (Not jfirst_N71623) Then
                 l_index = ji((l_index - 1))
             End If
-            jfirst_N71611 = False
+            jfirst_N71623 = False
             If (Not jt(jb((l_index >= 0)))) Then
                 Exit Do
             End If
@@ -212,13 +212,13 @@ Function TouchButtonRecognizer__m_pressTouchButtonInput_3__pIII(ByVal this_ As L
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                If jt(jnot(jm_contains_1__hO(TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton(this_), l_touchButtonInput))) Then
-                    jm_release_2__hOI(TouchButtonRecognizer__uget_releaseHelper(this_), l_touchButtonInput, l_deviceId)
+                If jt(jnot(jm_contains_1__hO__xTouchButtonInput(TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton(this_), l_touchButtonInput))) Then
+                    jm_release_2__hOI__xTouchButtonInput_int(TouchButtonRecognizer__uget_releaseHelper(this_), l_touchButtonInput, l_deviceId)
                     If (jexc <> 0) Then
                         Exit Do
                     End If
                     TouchButtonRecognizer__uset_lastPressedTouchButtonInput(this_, l_touchButtonInput)
-                    jm_add_1__hO(TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton(this_), l_touchButtonInput)
+                    jm_add_1__hO__xTouchButtonInput(TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton(this_), l_touchButtonInput)
                     If (jexc <> 0) Then
                         Exit Do
                     End If
@@ -226,11 +226,11 @@ Function TouchButtonRecognizer__m_pressTouchButtonInput_3__pIII(ByVal this_ As L
                     If (jexc <> 0) Then
                         Exit Do
                     End If
-                    jm_fireEvent_1__hO(TouchButtonRecognizer__uget_downGameKeyEventHandler(this_), l_gameKeyEvent)
+                    jm_fireEvent_1__hO__xGameKeyEvent(TouchButtonRecognizer__uget_downGameKeyEventHandler(this_), l_gameKeyEvent)
                     If (jexc <> 0) Then
                         Exit Do
                     End If
-                    jm_fireEvent_1__hO(jm_getInstanceForDevice_1__hI(TouchButtonRecognizer__uget_downGameKeyEventHandler(this_), l_deviceId), l_gameKeyEvent)
+                    jm_fireEvent_1__hO__xGameKeyEvent(jm_getInstanceForDevice_1__hI(TouchButtonRecognizer__uget_downGameKeyEventHandler(this_), l_deviceId), l_gameKeyEvent)
                     If (jexc <> 0) Then
                         Exit Do
                     End If

@@ -69,7 +69,7 @@ Function OpenGLESImageExclusionUtil__new_0() As LongInt
     End If
     Return this_
 End Function
-Function OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO(ByVal this_ As LongInt, ByVal p_image As LongInt) As LongInt
+Function OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO__xImage(ByVal this_ As LongInt, ByVal p_image As LongInt) As LongInt
     Dim l_image As LongInt = p_image
     Dim l_imageName As LongInt = jm_getName_0(l_image)
     If (jexc <> 0) Then
@@ -89,12 +89,12 @@ Function OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO(ByVal this_ As Long
         Dim l_name As LongInt = 0
         Scope
             Dim l_index As LongInt = 0
-            Dim jfirst_N70735 As Boolean = True
+            Dim jfirst_N70762 As Boolean = True
             Do
-                If (Not jfirst_N70735) Then
+                If (Not jfirst_N70762) Then
                     l_index = ji((l_index + 1))
                 End If
-                jfirst_N70735 = False
+                jfirst_N70762 = False
                 If (Not jt(jb((l_index < l_size)))) Then
                     Exit Do
                 End If

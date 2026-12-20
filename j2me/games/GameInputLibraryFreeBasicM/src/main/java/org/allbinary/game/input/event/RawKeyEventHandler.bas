@@ -98,7 +98,7 @@ Function RawKeyEventHandler__m_removeAllListeners_0(ByVal this_ As LongInt) As L
     End If
     Return 0
 End Function
-Function RawKeyEventHandler__m_addListeners_1__pO(ByVal this_ As LongInt, ByVal p_vector As LongInt) As LongInt
+Function RawKeyEventHandler__m_addListeners_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_vector As LongInt) As LongInt
     Dim l_vector As LongInt = p_vector
     Dim l_eventListenerInterface As LongInt = 0
     Dim l_size As LongInt = jm_size_0(l_vector)
@@ -120,7 +120,7 @@ Function RawKeyEventHandler__m_addListeners_1__pO(ByVal this_ As LongInt, ByVal 
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_addListener_1__hO(this_, l_eventListenerInterface)
+            jm_addListener_1__hO__xRawKeyEventListener(this_, l_eventListenerInterface)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -131,37 +131,37 @@ Function RawKeyEventHandler__m_addListeners_1__pO(ByVal this_ As LongInt, ByVal 
     End If
     Return 0
 End Function
-Function RawKeyEventHandler__m_addListenerSingleThreaded_1__pO(ByVal this_ As LongInt, ByVal p_eventListenerInterface As LongInt) As LongInt
+Function RawKeyEventHandler__m_addListenerSingleThreaded_1__pO__xRawKeyEventListener(ByVal this_ As LongInt, ByVal p_eventListenerInterface As LongInt) As LongInt
     Dim l_eventListenerInterface As LongInt = p_eventListenerInterface
-    If jt(jnot(jm_contains_1__hO(RawKeyEventHandler__uget_eventListenerInterfaceList(this_), l_eventListenerInterface))) Then
-        jm_add_1__hO(RawKeyEventHandler__uget_eventListenerInterfaceList(this_), l_eventListenerInterface)
+    If jt(jnot(jm_contains_1__hO__xRawKeyEventListener(RawKeyEventHandler__uget_eventListenerInterfaceList(this_), l_eventListenerInterface))) Then
+        jm_add_1__hO__xRawKeyEventListener(RawKeyEventHandler__uget_eventListenerInterfaceList(this_), l_eventListenerInterface)
         If (jexc <> 0) Then
             Return 0
         End If
     End If
     Return 0
 End Function
-Function RawKeyEventHandler__m_addListener_1__pO(ByVal this_ As LongInt, ByVal p_eventListenerInterface As LongInt) As LongInt
+Function RawKeyEventHandler__m_addListener_1__pO__xRawKeyEventListener(ByVal this_ As LongInt, ByVal p_eventListenerInterface As LongInt) As LongInt
     Dim l_eventListenerInterface As LongInt = p_eventListenerInterface
-    If jt(jnot(jm_contains_1__hO(RawKeyEventHandler__uget_eventListenerInterfaceList(this_), l_eventListenerInterface))) Then
-        jm_add_1__hO(RawKeyEventHandler__uget_eventListenerInterfaceList(this_), l_eventListenerInterface)
+    If jt(jnot(jm_contains_1__hO__xRawKeyEventListener(RawKeyEventHandler__uget_eventListenerInterfaceList(this_), l_eventListenerInterface))) Then
+        jm_add_1__hO__xRawKeyEventListener(RawKeyEventHandler__uget_eventListenerInterfaceList(this_), l_eventListenerInterface)
         If (jexc <> 0) Then
             Return 0
         End If
     End If
     Return 0
 End Function
-Function RawKeyEventHandler__m_removeListenerSingleThreaded_1__pO(ByVal this_ As LongInt, ByVal p_eventListenerInterface As LongInt) As LongInt
+Function RawKeyEventHandler__m_removeListenerSingleThreaded_1__pO__xRawKeyEventListener(ByVal this_ As LongInt, ByVal p_eventListenerInterface As LongInt) As LongInt
     Dim l_eventListenerInterface As LongInt = p_eventListenerInterface
-    jm_remove_1__hO(RawKeyEventHandler__uget_eventListenerInterfaceList(this_), l_eventListenerInterface)
+    jm_remove_1__hO__xRawKeyEventListener(RawKeyEventHandler__uget_eventListenerInterfaceList(this_), l_eventListenerInterface)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function RawKeyEventHandler__m_removeListener_1__pO(ByVal this_ As LongInt, ByVal p_eventListenerInterface As LongInt) As LongInt
+Function RawKeyEventHandler__m_removeListener_1__pO__xRawKeyEventListener(ByVal this_ As LongInt, ByVal p_eventListenerInterface As LongInt) As LongInt
     Dim l_eventListenerInterface As LongInt = p_eventListenerInterface
-    jm_remove_1__hO(RawKeyEventHandler__uget_eventListenerInterfaceList(this_), l_eventListenerInterface)
+    jm_remove_1__hO__xRawKeyEventListener(RawKeyEventHandler__uget_eventListenerInterfaceList(this_), l_eventListenerInterface)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -179,7 +179,7 @@ Function RawKeyEventHandler__m_fireEvent_3__pIIZ(ByVal this_ As LongInt, ByVal p
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_process_4__hIIZO(this_, l_keyCode, l_deviceId, l_repeated, l_eventListenerInterface)
+            jm_process_4__hIIZO__xint_int_boolean_RawKeyEventListener(this_, l_keyCode, l_deviceId, l_repeated, l_eventListenerInterface)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -207,7 +207,7 @@ Function RawKeyEventHandler__m_fireEvent_3__pIIZ(ByVal this_ As LongInt, ByVal p
     End If
     Return 0
 End Function
-Function RawKeyEventHandler__m_process_4__pIIZO(ByVal this_ As LongInt, ByVal p_keyCode As LongInt, ByVal p_deviceId As LongInt, ByVal p_repeated As LongInt, ByVal p_eventListenerInterface As LongInt) As LongInt
+Function RawKeyEventHandler__m_process_4__pIIZO__xint_int_boolean_RawKeyEventListener(ByVal this_ As LongInt, ByVal p_keyCode As LongInt, ByVal p_deviceId As LongInt, ByVal p_repeated As LongInt, ByVal p_eventListenerInterface As LongInt) As LongInt
     Dim l_keyCode As LongInt = p_keyCode
     Dim l_deviceId As LongInt = p_deviceId
     Dim l_repeated As LongInt = p_repeated

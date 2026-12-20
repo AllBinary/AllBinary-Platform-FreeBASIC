@@ -37,7 +37,7 @@ Function GameScrollMenuPaintable__init_4(ByVal this_ As LongInt, ByVal p_mainDem
         Return 0
     End If
     GameScrollMenuPaintable__initFields(this_)
-    jm_setColor_1__hO(this_, l_basicColor)
+    jm_setColor_1__hO__xBasicColor(this_, l_basicColor)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -64,11 +64,11 @@ Function GameScrollMenuPaintable__m_setState_1__pI(ByVal this_ As LongInt, ByVal
     End If
     Return 0
 End Function
-Function GameScrollMenuPaintable__m_onEvent_1__pO(ByVal this_ As LongInt, ByVal p_eventObject As LongInt) As LongInt
+Function GameScrollMenuPaintable__m_onEvent_1__pO__xAllBinaryEventObject(ByVal this_ As LongInt, ByVal p_eventObject As LongInt) As LongInt
     Dim l_eventObject As LongInt = p_eventObject
     Return 0
 End Function
-Function GameScrollMenuPaintable__m_setColor_1__pO(ByVal this_ As LongInt, ByVal p_basicColor As LongInt) As LongInt
+Function GameScrollMenuPaintable__m_setColor_1__pO__xBasicColor(ByVal this_ As LongInt, ByVal p_basicColor As LongInt) As LongInt
     Dim l_basicColor As LongInt = p_basicColor
     Dim l_mainGameDemoStatePaintable As LongInt = jm_getMainDemoStatePaintable_0(this_)
     If (jexc <> 0) Then
@@ -82,11 +82,11 @@ Function GameScrollMenuPaintable__m_setColor_1__pO(ByVal this_ As LongInt, ByVal
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setBasicColorP_1__hO(jm_getOwnershipPaintableInterface_0(l_mainGameDemoStatePaintable), l_basicColor)
+    jm_setBasicColorP_1__hO__xBasicColor(jm_getOwnershipPaintableInterface_0(l_mainGameDemoStatePaintable), l_basicColor)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setButtonBasicColor_1__hO(l_scrollSelectionForm, l_basicColor)
+    jm_setButtonBasicColor_1__hO__xBasicColor(l_scrollSelectionForm, l_basicColor)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -94,12 +94,12 @@ Function GameScrollMenuPaintable__m_setColor_1__pO(ByVal this_ As LongInt, ByVal
     Dim l_stringComponent As LongInt = 0
     Scope
         Dim l_index As LongInt = ji((jm_size_0(l_scrollSelectionForm) - 1))
-        Dim jfirst_N74560 As Boolean = True
+        Dim jfirst_N74595 As Boolean = True
         Do
-            If (Not jfirst_N74560) Then
+            If (Not jfirst_N74595) Then
                 l_index = ji((l_index - 1))
             End If
-            jfirst_N74560 = False
+            jfirst_N74595 = False
             If (Not jt(jb((l_index >= 0)))) Then
                 Exit Do
             End If
@@ -112,7 +112,7 @@ Function GameScrollMenuPaintable__m_setColor_1__pO(ByVal this_ As LongInt, ByVal
                 Exit Do
             End If
             If jt(jb((l_stringComponent <> 0))) Then
-                jm_setForegroundBasicColor_1__hO(l_stringComponent, l_basicColor)
+                jm_setForegroundBasicColor_1__hO__xBasicColor(l_stringComponent, l_basicColor)
                 If (jexc <> 0) Then
                     Exit Do
                 End If

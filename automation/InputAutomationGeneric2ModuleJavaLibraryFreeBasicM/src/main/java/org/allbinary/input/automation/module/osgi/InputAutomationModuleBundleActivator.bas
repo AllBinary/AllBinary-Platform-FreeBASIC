@@ -64,14 +64,14 @@ Function InputAutomationModuleBundleActivator__m_init_0(ByVal this_ As LongInt) 
     End If
     Return 0
 End Function
-Function InputAutomationModuleBundleActivator__m_getInputAutomationConfigurationModuleChangeListener_1__pO(ByVal this_ As LongInt, ByVal p_context As LongInt) As LongInt
+Function InputAutomationModuleBundleActivator__m_getInputAutomationConfigurationModuleChangeListener_1__pO__xBundleContext(ByVal this_ As LongInt, ByVal p_context As LongInt) As LongInt
     Dim l_context As LongInt = p_context
     Dim l_serviceReference As LongInt = jm_getServiceReference_1__hS(l_context, jm_getName_0(jr_str(!"InputAutomationConfigurationModuleChangeListener")))
     If (jexc <> 0) Then
         Return 0
     End If
     If jt(jb((l_serviceReference <> 0))) Then
-        Dim l_inputAutomationConfigurationModuleChangeListener As LongInt = jm_getService_1__hO(l_context, l_serviceReference)
+        Dim l_inputAutomationConfigurationModuleChangeListener As LongInt = jm_getService_1__hO__xServiceReference(l_context, l_serviceReference)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -91,14 +91,14 @@ Function InputAutomationModuleBundleActivator__m_getInputAutomationConfiguration
     End If
     Return 0
 End Function
-Function InputAutomationModuleBundleActivator__m_addModules_1__pO(ByVal this_ As LongInt, ByVal p_context As LongInt) As LongInt
+Function InputAutomationModuleBundleActivator__m_addModules_1__pO__xBundleContext(ByVal this_ As LongInt, ByVal p_context As LongInt) As LongInt
     Dim l_context As LongInt = p_context
     Do
         jm_putF_3__hSOS(InputAutomationModuleBundleActivator__uget_logUtil(this_), jgetf_START(InputAutomationModuleBundleActivator__uget_commonStrings(this_)), this_, jr_str(!"addModules"))
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_inputAutomationConfigurationModuleChangeListener As LongInt = jm_getInputAutomationConfigurationModuleChangeListener_1__hO(this_, l_context)
+        Dim l_inputAutomationConfigurationModuleChangeListener As LongInt = jm_getInputAutomationConfigurationModuleChangeListener_1__hO__xBundleContext(this_, l_context)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -118,7 +118,7 @@ Function InputAutomationModuleBundleActivator__m_addModules_1__pO(ByVal this_ As
                     If (jexc <> 0) Then
                         Exit Do
                     End If
-                    jm_onAdd_1__hO(l_inputAutomationConfigurationModuleChangeListener, l_inputAutomationConfigurationModuleChangeEvent)
+                    jm_onAdd_1__hO__xInputAutomationConfigurationModuleChangeEvent(l_inputAutomationConfigurationModuleChangeListener, l_inputAutomationConfigurationModuleChangeEvent)
                     If (jexc <> 0) Then
                         Exit Do
                     End If
@@ -143,7 +143,7 @@ Function InputAutomationModuleBundleActivator__m_addModules_1__pO(ByVal this_ As
     End If
     Return 0
 End Function
-Function InputAutomationModuleBundleActivator__m_registerAsService_1__pO(ByVal this_ As LongInt, ByVal p_bundleContext As LongInt) As LongInt
+Function InputAutomationModuleBundleActivator__m_registerAsService_1__pO__xBundleContext(ByVal this_ As LongInt, ByVal p_bundleContext As LongInt) As LongInt
     Dim l_bundleContext As LongInt = p_bundleContext
     OSGIActivatorUtil__s_registerAsService_3__hOOS(l_bundleContext, InputAutomationModuleBundleActivator__u_getServiceFactory_0(this_), jm_getName_0(jr_str(!"InputAutomationModuleServiceInterface")))
     If (jexc <> 0) Then
@@ -151,14 +151,14 @@ Function InputAutomationModuleBundleActivator__m_registerAsService_1__pO(ByVal t
     End If
     Return 0
 End Function
-Function InputAutomationModuleBundleActivator__m_removeModules_1__pO(ByVal this_ As LongInt, ByVal p_context As LongInt) As LongInt
+Function InputAutomationModuleBundleActivator__m_removeModules_1__pO__xBundleContext(ByVal this_ As LongInt, ByVal p_context As LongInt) As LongInt
     Dim l_context As LongInt = p_context
     Do
         jm_putF_3__hSOS(InputAutomationModuleBundleActivator__uget_logUtil(this_), jgetf_START(InputAutomationModuleBundleActivator__uget_commonStrings(this_)), this_, jr_str(!"removeModules"))
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_inputAutomationConfigurationModuleChangeListener As LongInt = jm_getInputAutomationConfigurationModuleChangeListener_1__hO(this_, l_context)
+        Dim l_inputAutomationConfigurationModuleChangeListener As LongInt = jm_getInputAutomationConfigurationModuleChangeListener_1__hO__xBundleContext(this_, l_context)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -178,7 +178,7 @@ Function InputAutomationModuleBundleActivator__m_removeModules_1__pO(ByVal this_
                     If (jexc <> 0) Then
                         Exit Do
                     End If
-                    jm_onRemove_1__hO(l_inputAutomationConfigurationModuleChangeListener, l_inputAutomationConfigurationModuleChangeEvent)
+                    jm_onRemove_1__hO__xInputAutomationConfigurationModuleChangeEvent(l_inputAutomationConfigurationModuleChangeListener, l_inputAutomationConfigurationModuleChangeEvent)
                     If (jexc <> 0) Then
                         Exit Do
                     End If
@@ -203,29 +203,29 @@ Function InputAutomationModuleBundleActivator__m_removeModules_1__pO(ByVal this_
     End If
     Return 0
 End Function
-Function InputAutomationModuleBundleActivator__m_start_1__pO(ByVal this_ As LongInt, ByVal p_context As LongInt) As LongInt
+Function InputAutomationModuleBundleActivator__m_start_1__pO__xBundleContext(ByVal this_ As LongInt, ByVal p_context As LongInt) As LongInt
     Dim l_context As LongInt = p_context
     jm_putF_3__hSOS(InputAutomationModuleBundleActivator__uget_logUtil(this_), jgetf_START(InputAutomationModuleBundleActivator__uget_commonStrings(this_)), this_, jgetf_START(InputAutomationModuleBundleActivator__uget_commonStrings(this_)))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addModules_1__hO(this_, l_context)
+    jm_addModules_1__hO__xBundleContext(this_, l_context)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_registerAsService_1__hO(this_, l_context)
+    jm_registerAsService_1__hO__xBundleContext(this_, l_context)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function InputAutomationModuleBundleActivator__m_stop_1__pO(ByVal this_ As LongInt, ByVal p_context As LongInt) As LongInt
+Function InputAutomationModuleBundleActivator__m_stop_1__pO__xBundleContext(ByVal this_ As LongInt, ByVal p_context As LongInt) As LongInt
     Dim l_context As LongInt = p_context
     jm_putF_3__hSOS(InputAutomationModuleBundleActivator__uget_logUtil(this_), jgetf_START(InputAutomationModuleBundleActivator__uget_commonStrings(this_)), this_, jr_str(!"stop"))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_removeModules_1__hO(this_, l_context)
+    jm_removeModules_1__hO__xBundleContext(this_, l_context)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -235,7 +235,7 @@ Function InputAutomationModuleBundleActivator__m_getInputAutomationModuleInterfa
     Return InputAutomationModuleBundleActivator__uget_inputAutomationModuleInterface(this_)
     Return 0
 End Function
-Function InputAutomationModuleBundleActivator__m_setInputAutomationModuleInterface_1__pA(ByVal this_ As LongInt, ByVal p_inputAutomationModuleInterface As LongInt) As LongInt
+Function InputAutomationModuleBundleActivator__m_setInputAutomationModuleInterface_1__pA__xInputAutomationModuleFactoryInterfaceA(ByVal this_ As LongInt, ByVal p_inputAutomationModuleInterface As LongInt) As LongInt
     Dim l_inputAutomationModuleInterface As LongInt = p_inputAutomationModuleInterface
     InputAutomationModuleBundleActivator__uset_inputAutomationModuleInterface(this_, l_inputAutomationModuleInterface)
     Return 0
@@ -244,7 +244,7 @@ Function InputAutomationModuleBundleActivator__m_getServiceFactory_0(ByVal this_
     Return InputAutomationModuleBundleActivator__uget_serviceFactory(this_)
     Return 0
 End Function
-Function InputAutomationModuleBundleActivator__m_setServiceFactory_1__pO(ByVal this_ As LongInt, ByVal p_serviceObject As LongInt) As LongInt
+Function InputAutomationModuleBundleActivator__m_setServiceFactory_1__pO__xServiceFactory(ByVal this_ As LongInt, ByVal p_serviceObject As LongInt) As LongInt
     Dim l_serviceObject As LongInt = p_serviceObject
     InputAutomationModuleBundleActivator__uset_serviceFactory(this_, l_serviceObject)
     Return 0

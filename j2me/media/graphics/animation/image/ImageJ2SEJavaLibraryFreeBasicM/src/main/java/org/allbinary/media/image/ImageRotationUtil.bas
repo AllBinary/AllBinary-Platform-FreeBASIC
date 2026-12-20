@@ -65,7 +65,7 @@ Function ImageRotationUtil__new_0() As LongInt
     End If
     Return this_
 End Function
-Function ImageRotationUtil__m_rotateImage_3__pOOI(ByVal this_ As LongInt, ByVal p_originalImage As LongInt, ByVal p_image As LongInt, ByVal p_totalAngle As LongInt) As LongInt
+Function ImageRotationUtil__m_rotateImage_3__pOOI__xImage_Image_int(ByVal this_ As LongInt, ByVal p_originalImage As LongInt, ByVal p_image As LongInt, ByVal p_totalAngle As LongInt) As LongInt
     Dim l_originalImage As LongInt = p_originalImage
     Dim l_image As LongInt = p_image
     Dim l_totalAngle As LongInt = p_totalAngle
@@ -89,7 +89,7 @@ Function ImageRotationUtil__m_rotateImage_3__pOOI(ByVal this_ As LongInt, ByVal 
                 Return 0
             End If
         End If
-        jm_rotateImage_3__hOOI(ImageRotationUtil__uget_imageJ2SERotationUtil(this_), l_originalAwtImage, l_newBufferedImage, l_totalAngle)
+        jm_rotateImage_3__hOOI__xImage_BufferedImage_int(ImageRotationUtil__uget_imageJ2SERotationUtil(this_), l_originalAwtImage, l_newBufferedImage, l_totalAngle)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -101,7 +101,7 @@ Function ImageRotationUtil__m_rotateImage_3__pOOI(ByVal this_ As LongInt, ByVal 
     End If
     Return 0
 End Function
-Function ImageRotationUtil__m_createRotatedImage_2__pOI(ByVal this_ As LongInt, ByVal p_originalImage As LongInt, ByVal p_rotationInDegrees As LongInt) As LongInt
+Function ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int(ByVal this_ As LongInt, ByVal p_originalImage As LongInt, ByVal p_rotationInDegrees As LongInt) As LongInt
     Dim l_originalImage As LongInt = p_originalImage
     Dim l_rotationInDegrees As LongInt = p_rotationInDegrees
     Dim l_image As LongInt = jm_createImageWH_2__hII(ImageCreationUtil__s_getInstance_0(), jm_getWidth_0(l_originalImage), jm_getHeight_0(l_originalImage))
@@ -128,7 +128,7 @@ Function ImageRotationUtil__m_createRotatedImage_2__pOI(ByVal this_ As LongInt, 
         If (jexc <> 0) Then
             Return 0
         End If
-        Dim l_bufferedImage As LongInt = jm_createRotatedImage_3__hOOI(ImageRotationUtil__uget_imageJ2SERotationUtil(this_), l_originalAwtImage, l_newBufferedImage, l_rotationInDegrees)
+        Dim l_bufferedImage As LongInt = jm_createRotatedImage_3__hOOI__xImage_BufferedImage_int(ImageRotationUtil__uget_imageJ2SERotationUtil(this_), l_originalAwtImage, l_newBufferedImage, l_rotationInDegrees)
         If (jexc <> 0) Then
             Return 0
         End If

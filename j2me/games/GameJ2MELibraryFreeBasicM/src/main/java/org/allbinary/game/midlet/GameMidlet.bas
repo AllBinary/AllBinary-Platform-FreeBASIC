@@ -434,7 +434,7 @@ Function GameMidlet__m_startApp_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function GameMidlet__m_commandAction_2__pOO(ByVal this_ As LongInt, ByVal p_command As LongInt, ByVal p_displayable As LongInt) As LongInt
+Function GameMidlet__m_commandAction_2__pOO__xCommand_Displayable(ByVal this_ As LongInt, ByVal p_command As LongInt, ByVal p_displayable As LongInt) As LongInt
     Dim l_command As LongInt = p_command
     Dim l_displayable As LongInt = p_displayable
     Do
@@ -464,7 +464,7 @@ Function GameMidlet__m_commandAction_2__pOO(ByVal this_ As LongInt, ByVal p_comm
         Dim l_gameCanvasRunnableInterface As LongInt = l_allbinaryGameCanvasRunnableInterface
         If jt(jb((l_command = jgetf_SHOW_GAME_CANVAS(l_gameCommandsFactory)))) Then
             If jt(jb((jt(jb((jm_getCurrent_0(jm_getDisplay_0(this_)) <> l_gameCanvasRunnableInterface))) AndAlso jt(jb((jm_getType_0(l_allbinaryGameCanvasRunnableInterface) <> jm_getType_0(NullGameCanvasRunnable__sget_NULL_GAME_CANVAS_RUNNABLE()))))))) Then
-                jm_setDisplay_1__hO(this_, l_gameCanvasRunnableInterface)
+                jm_setDisplay_1__hO__xDisplayable(this_, l_gameCanvasRunnableInterface)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -479,7 +479,7 @@ Function GameMidlet__m_commandAction_2__pOO(ByVal this_ As LongInt, ByVal p_comm
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_setDisplay_1__hO(this_, l_gameCanvasRunnableInterface)
+            jm_setDisplay_1__hO__xDisplayable(this_, l_gameCanvasRunnableInterface)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -494,7 +494,7 @@ Function GameMidlet__m_commandAction_2__pOO(ByVal this_ As LongInt, ByVal p_comm
                     Exit Do
                 End If
             End If
-            jm_fireEvent_1__hO(GameMidletEventHandler__s_getInstance_0(), DemoGameMidletEvent__new_2(this_, jgetf_NONE(DemoGameMidletStateFactory__s_getInstance_0())))
+            jm_fireEvent_1__hO__xDemoGameMidletEvent(GameMidletEventHandler__s_getInstance_0(), DemoGameMidletEvent__new_2(this_, jgetf_NONE(DemoGameMidletStateFactory__s_getInstance_0())))
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -547,8 +547,8 @@ Function GameMidlet__m_commandAction_2__pOO(ByVal this_ As LongInt, ByVal p_comm
             If (jexc <> 0) Then
                 Exit Do
             End If
-            If jt(jb((jt(jb((jm_size_0(l_list) > 0))) AndAlso jt(jnot(jm_isPurchased_1__hO(l_inApplicationPurchaseFactory, l_lockableFeature)))))) Then
-                jm_purchase_1__hO(l_inApplicationPurchaseFactory, l_lockableFeature)
+            If jt(jb((jt(jb((jm_size_0(l_list) > 0))) AndAlso jt(jnot(jm_isPurchased_1__hO__xLockableFeature(l_inApplicationPurchaseFactory, l_lockableFeature)))))) Then
+                jm_purchase_1__hO__xLockableFeature(l_inApplicationPurchaseFactory, l_lockableFeature)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -595,7 +595,7 @@ Function GameMidlet__m_commandAction_2__pOO(ByVal this_ As LongInt, ByVal p_comm
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_setDisplay_1__hO(this_, l_displayable)
+            jm_setDisplay_1__hO__xDisplayable(this_, l_displayable)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -609,7 +609,7 @@ Function GameMidlet__m_commandAction_2__pOO(ByVal this_ As LongInt, ByVal p_comm
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_setDisplay_1__hO(this_, l_displayable)
+            jm_setDisplay_1__hO__xDisplayable(this_, l_displayable)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -652,7 +652,7 @@ Function GameMidlet__m_commandAction_2__pOO(ByVal this_ As LongInt, ByVal p_comm
         ElseIf jt(jb((l_command = jgetf_DEFAULT_OPTIONS(l_gameCommandsFactory)))) Then
             Dim l_tempDisplayable As LongInt = l_displayable
             If jt(jb(jisa(jclass(l_tempDisplayable), jcid_GameOptionsForm))) Then
-                jm_setDefault_1__hO(GameFeatureFormUtil__s_getInstance_0(), l_tempDisplayable)
+                jm_setDefault_1__hO__xCommandForm(GameFeatureFormUtil__s_getInstance_0(), l_tempDisplayable)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -670,11 +670,11 @@ Function GameMidlet__m_commandAction_2__pOO(ByVal this_ As LongInt, ByVal p_comm
             If (jexc <> 0) Then
                 Exit Do
             End If
-        ElseIf jt(jm_isHighScoreCommand_1__hO(HighScoreCommandsFactory__s_getInstance_0(), l_command)) Then
+        ElseIf jt(jm_isHighScoreCommand_1__hO__xCommand(HighScoreCommandsFactory__s_getInstance_0(), l_command)) Then
             Dim l_tempDisplayable As LongInt = l_displayable
             If jt(jb(jisa(jclass(l_tempDisplayable), jcid_HighScoresCanvas))) Then
                 Dim l_highScoresCanvas As LongInt = l_tempDisplayable
-                jm_updateCommand_1__hO(l_highScoresCanvas, l_command)
+                jm_updateCommand_1__hO__xCommand(l_highScoresCanvas, l_command)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -743,7 +743,7 @@ Function GameMidlet__m_commandAction_2__pOO(ByVal this_ As LongInt, ByVal p_comm
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_setItemStateListener_1__hO(l_inGameOptionsForm, l_allbinaryGameCanvasRunnableInterface)
+            jm_setItemStateListener_1__hO__xGameCanvasRunnableInterface(l_inGameOptionsForm, l_allbinaryGameCanvasRunnableInterface)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -756,7 +756,7 @@ Function GameMidlet__m_commandAction_2__pOO(ByVal this_ As LongInt, ByVal p_comm
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_setDefault_1__hO(GameFeatureFormUtil__s_getInstance_0(), l_inGameOptionsForm)
+            jm_setDefault_1__hO__xInGameOptionsForm(GameFeatureFormUtil__s_getInstance_0(), l_inGameOptionsForm)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -858,7 +858,7 @@ Function GameMidlet__m_commandAction_2__pOO(ByVal this_ As LongInt, ByVal p_comm
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                jm_setLoadGameForm_1__hO(this_, LoadGameForm__new_4(this_, jr_str(!"Load Game"), jm_getBackgroundBasicColor_0(l_layerManager), jm_getForegroundBasicColor_0(l_layerManager)))
+                jm_setLoadGameForm_1__hO__xLoadGameForm(this_, LoadGameForm__new_4(this_, jr_str(!"Load Game"), jm_getBackgroundBasicColor_0(l_layerManager), jm_getForegroundBasicColor_0(l_layerManager)))
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -1063,7 +1063,7 @@ Function GameMidlet__m_updateFullScreen_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function GameMidlet__m_onEvent_1__pO(ByVal this_ As LongInt, ByVal p_eventObject As LongInt) As LongInt
+Function GameMidlet__m_onEvent_1__pO__xAllBinaryEventObject(ByVal this_ As LongInt, ByVal p_eventObject As LongInt) As LongInt
     Dim l_eventObject As LongInt = p_eventObject
     ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this_)
     If (jexc <> 0) Then
@@ -1182,7 +1182,7 @@ Function GameMidlet__m_getGameCanvasRunnableInterface_0(ByVal this_ As LongInt) 
     Return GameMidlet__uget_allbinaryGameCanvasRunnableInterface(this_)
     Return 0
 End Function
-Function GameMidlet__m_setGameCanvasRunnableInterface_1__pO(ByVal this_ As LongInt, ByVal p_gameCanvasRunnableInterface As LongInt) As LongInt
+Function GameMidlet__m_setGameCanvasRunnableInterface_1__pO__xGameCanvasRunnableInterface(ByVal this_ As LongInt, ByVal p_gameCanvasRunnableInterface As LongInt) As LongInt
     Dim l_gameCanvasRunnableInterface As LongInt = p_gameCanvasRunnableInterface
     GameMidlet__uset_allbinaryGameCanvasRunnableInterface(this_, l_gameCanvasRunnableInterface)
     Return 0
@@ -1237,12 +1237,12 @@ Function GameMidlet__m_getCurrentStateHashtable_0(ByVal this_ As LongInt) As Lon
             Return 0
         End If
         Dim l_key As LongInt = 0
-        Do While jt(jm_hasMoreElements_1__hO(GameMidlet__uget_enumerationUtil(this_), l_enumeration))
-            l_key = jm_nextElement_1__hO(GameMidlet__uget_enumerationUtil(this_), l_enumeration)
+        Do While jt(jm_hasMoreElements_1__hO__xEnumeration(GameMidlet__uget_enumerationUtil(this_), l_enumeration))
+            l_key = jm_nextElement_1__hO__xEnumeration(GameMidlet__uget_enumerationUtil(this_), l_enumeration)
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_put_2__hOU(l_hashtable, l_key, jm_get_1__hO(l_currentHashtable, l_key))
+            jm_put_2__hOU(l_hashtable, l_key, jm_get_1__hO__xAny(l_currentHashtable, l_key))
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -1254,7 +1254,7 @@ Function GameMidlet__m_getCurrentStateHashtable_0(ByVal this_ As LongInt) As Lon
     Return l_hashtable
     Return 0
 End Function
-Function GameMidlet__m_setLoadGameForm_1__pO(ByVal this_ As LongInt, ByVal p_loadGameForm As LongInt) As LongInt
+Function GameMidlet__m_setLoadGameForm_1__pO__xLoadGameForm(ByVal this_ As LongInt, ByVal p_loadGameForm As LongInt) As LongInt
     Dim l_loadGameForm As LongInt = p_loadGameForm
     GameMidlet__uset_loadGameForm(this_, l_loadGameForm)
     Return 0

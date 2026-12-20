@@ -59,7 +59,7 @@ Function TouchButtonsPaintable__new_1(ByVal p_basicColor As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function TouchButtonsPaintable__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function TouchButtonsPaintable__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_list As LongInt = jm_getList_0(TouchButtonsPaintable__uget_touchButtonFactory(this_))
     If (jexc <> 0) Then
@@ -72,9 +72,9 @@ Function TouchButtonsPaintable__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_gr
     Dim l_touchButton As LongInt = 0
     Scope
         Dim l_index As LongInt = jm_size_0(l_list)
-        Dim jfirst_N68955 As Boolean = True
+        Dim jfirst_N68982 As Boolean = True
         Do
-            jfirst_N68955 = False
+            jfirst_N68982 = False
             If (Not jt(jb((jr_predec(l_index) >= 0)))) Then
                 Exit Do
             End If
@@ -82,7 +82,7 @@ Function TouchButtonsPaintable__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_gr
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_paint_1__hO(l_touchButton, l_graphics)
+            jm_paint_1__hO__xGraphics(l_touchButton, l_graphics)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -93,9 +93,9 @@ Function TouchButtonsPaintable__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_gr
     End If
     Scope
         Dim l_index As LongInt = jm_size_0(l_list)
-        Dim jfirst_N69114 As Boolean = True
+        Dim jfirst_N69141 As Boolean = True
         Do
-            jfirst_N69114 = False
+            jfirst_N69141 = False
             If (Not jt(jb((jr_predec(l_index) >= 0)))) Then
                 Exit Do
             End If
@@ -103,7 +103,7 @@ Function TouchButtonsPaintable__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_gr
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_paintHint_1__hO(l_touchButton, l_graphics)
+            jm_paintHint_1__hO__xGraphics(l_touchButton, l_graphics)
             If (jexc <> 0) Then
                 Exit Do
             End If

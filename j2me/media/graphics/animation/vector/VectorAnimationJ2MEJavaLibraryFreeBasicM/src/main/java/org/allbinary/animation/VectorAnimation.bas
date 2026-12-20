@@ -82,11 +82,11 @@ Function VectorAnimation__init_3(ByVal this_ As LongInt, ByVal p_currentPoints A
         Return 0
     End If
     VectorAnimation__initFields(this_)
-    jm_setPoints_1__hA(this_, l_currentPoints)
+    jm_setPoints_1__hA__xintAAA(this_, l_currentPoints)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setBasicColorP_1__hO(this_, l_basicColor)
+    jm_setBasicColorP_1__hO__xBasicColor(this_, l_basicColor)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -101,13 +101,13 @@ Function VectorAnimation__new_3(ByVal p_currentPoints As LongInt, ByVal p_basicC
     End If
     Return this_
 End Function
-Function VectorAnimation__m_setBasicColorP_1__pO(ByVal this_ As LongInt, ByVal p_basicColor As LongInt) As LongInt
+Function VectorAnimation__m_setBasicColorP_1__pO__xBasicColor(ByVal this_ As LongInt, ByVal p_basicColor As LongInt) As LongInt
     Dim l_basicColor As LongInt = p_basicColor
     Dim l_changed As LongInt = 0
     If jt(jb((jt(jb((jm_getBasicColorP_0(this_) = 0))) OrElse jt(jb((jm_intValue_0(jm_getBasicColorP_0(this_)) <> jm_intValue_0(l_basicColor))))))) Then
         l_changed = 1
     End If
-    IndexedAnimation__m_setBasicColorP_1__hO(this_, l_basicColor)
+    IndexedAnimation__m_setBasicColorP_1__hO__xBasicColor(this_, l_basicColor)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -119,13 +119,13 @@ Function VectorAnimation__m_setBasicColorP_1__pO(ByVal this_ As LongInt, ByVal p
     End If
     Return 0
 End Function
-Function VectorAnimation__m_changeBasicColor_1__pO(ByVal this_ As LongInt, ByVal p_basicColor As LongInt) As LongInt
+Function VectorAnimation__m_changeBasicColor_1__pO__xBasicColor(ByVal this_ As LongInt, ByVal p_basicColor As LongInt) As LongInt
     Dim l_basicColor As LongInt = p_basicColor
     Dim l_changed As LongInt = 0
     If jt(jb((jt(jb((jm_getChangeBasicColor_0(this_) = 0))) OrElse jt(jb((jm_intValue_0(jm_getChangeBasicColor_0(this_)) <> jm_intValue_0(l_basicColor))))))) Then
         l_changed = 1
     End If
-    IndexedAnimation__m_changeBasicColor_1__hO(this_, l_basicColor)
+    IndexedAnimation__m_changeBasicColor_1__hO__xBasicColor(this_, l_basicColor)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -176,7 +176,7 @@ Function VectorAnimation__m_getSize_0(ByVal this_ As LongInt) As LongInt
     Return jr_alen(VectorAnimation__uget_currentPoints(this_))
     Return 0
 End Function
-Function VectorAnimation__m_setSequence_1__pA(ByVal this_ As LongInt, ByVal p_sequence As LongInt) As LongInt
+Function VectorAnimation__m_setSequence_1__pA__xintA(ByVal this_ As LongInt, ByVal p_sequence As LongInt) As LongInt
     Dim l_sequence As LongInt = p_sequence
     Return 0
 End Function
@@ -198,7 +198,7 @@ Function VectorAnimation__m_previousFrame_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function VectorAnimation__m_paintVectors_3__pOII(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
+Function VectorAnimation__m_paintVectors_3__pOII__xGraphics_int_int(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_x As LongInt = p_x
     Dim l_y As LongInt = p_y
@@ -257,7 +257,7 @@ Function VectorAnimation__m_paintVectors_3__pOII(ByVal this_ As LongInt, ByVal p
     End If
     Return 0
 End Function
-Function VectorAnimation__m_paintXY_3__pOII(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
+Function VectorAnimation__m_paintXY_3__pOII__xGraphics_int_int(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_x As LongInt = p_x
     Dim l_y As LongInt = p_y
@@ -265,7 +265,7 @@ Function VectorAnimation__m_paintXY_3__pOII(ByVal this_ As LongInt, ByVal p_grap
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_paintVectors_3__hOII(this_, l_graphics, l_x, l_y)
+    jm_paintVectors_3__hOII__xGraphics_int_int(this_, l_graphics, l_x, l_y)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -288,7 +288,7 @@ Function VectorAnimation__m_getPoints_1__pI(ByVal this_ As LongInt, ByVal p_fram
     Return jr_aget(VectorAnimation__uget_currentPoints(this_), l_frame)
     Return 0
 End Function
-Function VectorAnimation__m_setPoints_1__pA(ByVal this_ As LongInt, ByVal p_currentPoints As LongInt) As LongInt
+Function VectorAnimation__m_setPoints_1__pA__xintAAA(ByVal this_ As LongInt, ByVal p_currentPoints As LongInt) As LongInt
     Dim l_currentPoints As LongInt = p_currentPoints
     VectorAnimation__uset_currentPoints(this_, l_currentPoints)
     VectorAnimation__uset_circularIndexUtil(this_, CircularIndexUtil__s_createInstance_1__hI(jr_alen(l_currentPoints)))

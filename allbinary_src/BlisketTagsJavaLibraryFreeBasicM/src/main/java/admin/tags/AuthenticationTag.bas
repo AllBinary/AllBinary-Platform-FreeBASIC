@@ -75,7 +75,7 @@ Function AuthenticationTag__m_setNewPassword_1__pS(ByVal this_ As LongInt, ByVal
     AuthenticationTag__uset_newPassword(this_, l_value)
     Return 0
 End Function
-Function AuthenticationTag__m_setRoles_1__pO(ByVal this_ As LongInt, ByVal p_values As LongInt) As LongInt
+Function AuthenticationTag__m_setRoles_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_values As LongInt) As LongInt
     Dim l_values As LongInt = p_values
     AuthenticationTag__uset_roles(this_, l_values)
     Return 0
@@ -270,12 +270,12 @@ Function AuthenticationTag__m_isRoleValid_0(ByVal this_ As LongInt) As LongInt
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_method As LongInt = jm_getMethod_2__hSA(l_addressHelperClass, jr_str(!"isRoleValid"), l_methodParams)
+        Dim l_method As LongInt = jm_getMethod_2__hSA__xString_ClassA(l_addressHelperClass, jr_str(!"isRoleValid"), l_methodParams)
         If (jexc <> 0) Then
             Exit Do
         End If
         Dim l_methodArgs As LongInt = jr_arrayOfN(3, CLngInt(AuthenticationTag__uget_userName(this_)), CLngInt(AuthenticationTag__uget_password(this_)), CLngInt(AuthenticationTag__uget_roles(this_)))
-        Dim l_resultBoolean As LongInt = jm_invoke_2__hOA(l_method, l_anyType, l_methodArgs)
+        Dim l_resultBoolean As LongInt = jm_invoke_2__hOA__xAny_AnyA(l_method, l_anyType, l_methodArgs)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -409,12 +409,12 @@ Function AuthenticationTag__m_isAuthenticationSessionValid_0(ByVal this_ As Long
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_method As LongInt = jm_getMethod_2__hSA(l_addressHelperClass, jr_str(!"isAuthenticationSessionValid"), l_methodParams)
+        Dim l_method As LongInt = jm_getMethod_2__hSA__xString_ClassA(l_addressHelperClass, jr_str(!"isAuthenticationSessionValid"), l_methodParams)
         If (jexc <> 0) Then
             Exit Do
         End If
         Dim l_methodArgs As LongInt = jr_arrayOfN(1, CLngInt(AuthenticationTag__uget_roles(this_)))
-        Dim l_resultBoolean As LongInt = jm_invoke_2__hOA(l_method, l_anyType, l_methodArgs)
+        Dim l_resultBoolean As LongInt = jm_invoke_2__hOA__xAny_AnyA(l_method, l_anyType, l_methodArgs)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -458,12 +458,12 @@ Function AuthenticationTag__m_processIfNewLogin_0(ByVal this_ As LongInt) As Lon
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_method As LongInt = jm_getMethod_2__hSA(l_helperClass, jr_str(!"processIfNewLogin"), l_methodParams)
+        Dim l_method As LongInt = jm_getMethod_2__hSA__xString_ClassA(l_helperClass, jr_str(!"processIfNewLogin"), l_methodParams)
         If (jexc <> 0) Then
             Exit Do
         End If
         Dim l_methodArgs As LongInt = jr_arrayOfN(2, CLngInt(AuthenticationTag__uget_userName(this_)), CLngInt(AuthenticationTag__uget_password(this_)))
-        Dim l_resultBoolean As LongInt = jm_invoke_2__hOA(l_method, l_anyType, l_methodArgs)
+        Dim l_resultBoolean As LongInt = jm_invoke_2__hOA__xAny_AnyA(l_method, l_anyType, l_methodArgs)
         If (jexc <> 0) Then
             Exit Do
         End If

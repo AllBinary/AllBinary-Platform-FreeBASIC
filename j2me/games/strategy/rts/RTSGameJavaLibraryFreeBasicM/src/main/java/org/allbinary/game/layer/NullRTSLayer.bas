@@ -61,7 +61,7 @@ Function NullRTSLayer__m_getName_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function NullRTSLayer__m_processInput_1__pO(ByVal this_ As LongInt, ByVal p_layerManager As LongInt) As LongInt
+Function NullRTSLayer__m_processInput_1__pO__xAllBinaryLayerManager(ByVal this_ As LongInt, ByVal p_layerManager As LongInt) As LongInt
     Dim l_layerManager As LongInt = p_layerManager
     jthrow(RuntimeException__new_0())
     If (jexc <> 0) Then
@@ -90,7 +90,7 @@ Function NullRTSLayer__m_getCurrentScrollSelectionForm_0(ByVal this_ As LongInt)
     End If
     Return 0
 End Function
-Function NullRTSLayer__m_setCurrentScrollSelectionForm_1__pO(ByVal this_ As LongInt, ByVal p_currentScrollSelectionForm As LongInt) As LongInt
+Function NullRTSLayer__m_setCurrentScrollSelectionForm_1__pO__xScrollSelectionForm(ByVal this_ As LongInt, ByVal p_currentScrollSelectionForm As LongInt) As LongInt
     Dim l_currentScrollSelectionForm As LongInt = p_currentScrollSelectionForm
     jthrow(RuntimeException__new_0())
     If (jexc <> 0) Then
@@ -112,7 +112,7 @@ Function NullRTSLayer__m_getPlayerGameInput_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function NullRTSLayer__m_onEvent_1__pO(ByVal this_ As LongInt, ByVal p_eventObject As LongInt) As LongInt
+Function NullRTSLayer__m_onEvent_1__pO__xAllBinaryEventObject(ByVal this_ As LongInt, ByVal p_eventObject As LongInt) As LongInt
     Dim l_eventObject As LongInt = p_eventObject
     jthrow(RuntimeException__new_0())
     If (jexc <> 0) Then
@@ -120,7 +120,7 @@ Function NullRTSLayer__m_onEvent_1__pO(ByVal this_ As LongInt, ByVal p_eventObje
     End If
     Return 0
 End Function
-Function NullRTSLayer__m_onDestroyed_1__pO(ByVal this_ As LongInt, ByVal p_destroyedEvent As LongInt) As LongInt
+Function NullRTSLayer__m_onDestroyed_1__pO__xDestroyedEvent(ByVal this_ As LongInt, ByVal p_destroyedEvent As LongInt) As LongInt
     Dim l_destroyedEvent As LongInt = p_destroyedEvent
     jthrow(RuntimeException__new_0())
     If (jexc <> 0) Then
@@ -128,7 +128,7 @@ Function NullRTSLayer__m_onDestroyed_1__pO(ByVal this_ As LongInt, ByVal p_destr
     End If
     Return 0
 End Function
-Function NullRTSLayer__m_processTick_1__pO(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt) As LongInt
+Function NullRTSLayer__m_processTick_1__pO__xAllBinaryLayerManager(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt) As LongInt
     Dim l_allBinaryLayerManager As LongInt = p_allBinaryLayerManager
     jthrow(RuntimeException__new_0())
     If (jexc <> 0) Then
@@ -147,7 +147,7 @@ Function NullRTSLayer__m_getRTSFormInput_0(ByVal this_ As LongInt) As LongInt
     Return NullRTSFormInputFactory__s_getInstance_0()
     Return 0
 End Function
-Function NullRTSLayer__m_add_1__pO(ByVal this_ As LongInt, ByVal p_sound As LongInt) As LongInt
+Function NullRTSLayer__m_add_1__pO__xSound(ByVal this_ As LongInt, ByVal p_sound As LongInt) As LongInt
     Dim l_sound As LongInt = p_sound
     jthrow(RuntimeException__new_0())
     If (jexc <> 0) Then

@@ -77,7 +77,7 @@ Function LazyImageRotationAnimationFactory__m_getInstance_1__pI(ByVal this_ As L
     End If
     Return 0
 End Function
-Function LazyImageRotationAnimationFactory__m_setInitialScale_1__pO(ByVal this_ As LongInt, ByVal p_scaleProperties As LongInt) As LongInt
+Function LazyImageRotationAnimationFactory__m_setInitialScale_1__pO__xScaleProperties(ByVal this_ As LongInt, ByVal p_scaleProperties As LongInt) As LongInt
     Dim l_scaleProperties As LongInt = p_scaleProperties
     LazyImageRotationAnimationFactory__uset_scaleProperties(this_, l_scaleProperties)
     Return 0

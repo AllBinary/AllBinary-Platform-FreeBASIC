@@ -107,7 +107,7 @@ Function TransformInfoObjectConfig__init_2(ByVal this_ As LongInt, ByVal p_trans
         Return 0
     End If
     If jt(jb((l_node <> 0))) Then
-        jm_setOutputTypeName_1__hS(this_, DomNodeHelper__s_getTextNodeValue_1__hO(l_node))
+        jm_setOutputTypeName_1__hS(this_, DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_node))
         If (jexc <> 0) Then
             Return 0
         End If
@@ -182,7 +182,7 @@ Function TransformInfoObjectConfig__init_3(ByVal this_ As LongInt, ByVal p_trans
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_appendChild_1__hO(l_objectConfigNode, l_configNameAttr)
+    jm_appendChild_1__hO__xAttr(l_objectConfigNode, l_configNameAttr)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -239,7 +239,7 @@ Function TransformInfoObjectConfig__m_createDocument_0(ByVal this_ As LongInt) A
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_appendChild_1__hO(TransformInfoObjectConfig__uget_document(this_), l_objectConfigNode)
+    jm_appendChild_1__hO__xNode(TransformInfoObjectConfig__uget_document(this_), l_objectConfigNode)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -253,12 +253,12 @@ Function TransformInfoObjectConfig__m_toXmlDoc_0(ByVal this_ As LongInt) As Long
     Return TransformInfoObjectConfig__uget_document(this_)
     Return 0
 End Function
-Function TransformInfoObjectConfig__m_setDocument_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function TransformInfoObjectConfig__m_setDocument_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     TransformInfoObjectConfig__uset_document(this_, l_document)
     Return 0
 End Function
-Function TransformInfoObjectConfig__m_containsView_1__pO(ByVal this_ As LongInt, ByVal p_transformInfoInterface As LongInt) As LongInt
+Function TransformInfoObjectConfig__m_containsView_1__pO__xTransformInfoInterface(ByVal this_ As LongInt, ByVal p_transformInfoInterface As LongInt) As LongInt
     Dim l_transformInfoInterface As LongInt = p_transformInfoInterface
     Dim l_objectConfigNode As LongInt = jm_item_1__hI(jm_getElementsByTagName_1__hS(TransformInfoObjectConfig__uget_document(this_), jgetf_NAME(TransformInfoObjectConfigData__s_getInstance_0())), 0)
     If (jexc <> 0) Then
@@ -274,12 +274,12 @@ Function TransformInfoObjectConfig__m_containsView_1__pO(ByVal this_ As LongInt,
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N73165 As Boolean = True
+        Dim jfirst_N74293 As Boolean = True
         Do
-            If (Not jfirst_N73165) Then
+            If (Not jfirst_N74293) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N73165 = False
+            jfirst_N74293 = False
             If (Not jt(jb((l_index < l_numberOfViews)))) Then
                 Exit Do
             End If
@@ -396,12 +396,12 @@ Function TransformInfoObjectConfig__m_getTransformDomNodes_1__pS(ByVal this_ As 
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N74757 As Boolean = True
+        Dim jfirst_N75885 As Boolean = True
         Do
-            If (Not jfirst_N74757) Then
+            If (Not jfirst_N75885) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N74757 = False
+            jfirst_N75885 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -409,7 +409,7 @@ Function TransformInfoObjectConfig__m_getTransformDomNodes_1__pS(ByVal this_ As 
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_add_1__hO(l_viewVector, TransformInfoDomNode__new_1(l_viewNode))
+            jm_add_1__hO__xTransformInfoDomNode(l_viewVector, TransformInfoDomNode__new_1(l_viewNode))
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -437,12 +437,12 @@ Function TransformInfoObjectConfig__m_getTransforms_1__pS(ByVal this_ As LongInt
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N75154 As Boolean = True
+        Dim jfirst_N76282 As Boolean = True
         Do
-            If (Not jfirst_N75154) Then
+            If (Not jfirst_N76282) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N75154 = False
+            jfirst_N76282 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -493,12 +493,12 @@ Function TransformInfoObjectConfig__m_getTransformsGroup_1__pS(ByVal this_ As Lo
         End If
         Scope
             Dim l_index As LongInt = 0
-            Dim jfirst_N76007 As Boolean = True
+            Dim jfirst_N77135 As Boolean = True
             Do
-                If (Not jfirst_N76007) Then
+                If (Not jfirst_N77135) Then
                     l_index = ji((l_index + 1))
                 End If
-                jfirst_N76007 = False
+                jfirst_N77135 = False
                 If (Not jt(jb((l_index < l_length)))) Then
                     Exit Do
                 End If
@@ -547,12 +547,12 @@ Function TransformInfoObjectConfig__m_getTransformsGroup_1__pS(ByVal this_ As Lo
         End If
         Scope
             Dim l_index As LongInt = 0
-            Dim jfirst_N76645 As Boolean = True
+            Dim jfirst_N77773 As Boolean = True
             Do
-                If (Not jfirst_N76645) Then
+                If (Not jfirst_N77773) Then
                     l_index = ji((l_index + 1))
                 End If
-                jfirst_N76645 = False
+                jfirst_N77773 = False
                 If (Not jt(jb((l_index < l_size)))) Then
                     Exit Do
                 End If
@@ -560,7 +560,7 @@ Function TransformInfoObjectConfig__m_getTransformsGroup_1__pS(ByVal this_ As Lo
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                jm_add_1__hO(l_viewVector, TransformInfoDomNode__new_1(l_viewNode))
+                jm_add_1__hO__xTransformInfoDomNode(l_viewVector, TransformInfoDomNode__new_1(l_viewNode))
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -621,15 +621,15 @@ Function TransformInfoObjectConfig__m_getInputOutputTypeName_0(ByVal this_ As Lo
     If (jexc <> 0) Then
         Return 0
     End If
-    Return DomNodeHelper__s_getTextNodeValue_1__hO(l_node)
+    Return DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_node)
     Return 0
 End Function
 Function TransformInfoObjectConfig__m_getInputOutputTypeFile_0(ByVal this_ As LongInt) As LongInt
-    Dim l_node As LongInt = DomSearchHelper__s_getNode_2__hUU(jgetf_FILE(InputOutputTypeData__s_getInstance_0()), jm_getChildNodes_0(jm_getRootNode_0(this_)))
+    Dim l_node As LongInt = DomSearchHelper__s_getNode_2__hSU(jgetf_FILE(InputOutputTypeData__s_getInstance_0()), jm_getChildNodes_0(jm_getRootNode_0(this_)))
     If (jexc <> 0) Then
         Return 0
     End If
-    Return DomNodeHelper__s_getTextNodeValue_1__hO(l_node)
+    Return DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_node)
     Return 0
 End Function
 Function TransformInfoObjectConfig__m_getImportUriPath_0(ByVal this_ As LongInt) As LongInt
@@ -637,7 +637,7 @@ Function TransformInfoObjectConfig__m_getImportUriPath_0(ByVal this_ As LongInt)
     If (jexc <> 0) Then
         Return 0
     End If
-    Return DomNodeHelper__s_getTextNodeValue_1__hO(l_node)
+    Return DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_node)
     Return 0
 End Function
 Function TransformInfoObjectConfig__m_toString_0(ByVal this_ As LongInt) As LongInt

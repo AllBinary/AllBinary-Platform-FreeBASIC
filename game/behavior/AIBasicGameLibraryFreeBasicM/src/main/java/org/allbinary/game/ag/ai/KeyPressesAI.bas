@@ -45,23 +45,23 @@ Function KeyPressesAI__init_3(ByVal this_ As LongInt, ByVal p_hashtable As LongI
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_objectArray As LongInt = jm_getKeysAsArray_1__hO(HashtableUtil__s_getInstance_0(), l_hashtable)
+    Dim l_objectArray As LongInt = jm_getKeysAsArray_1__hO__xABHashtable(HashtableUtil__s_getInstance_0(), l_hashtable)
     If (jexc <> 0) Then
         Return 0
     End If
     Dim l_size As LongInt = jr_alen(l_objectArray)
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N71134 As Boolean = True
+        Dim jfirst_N71192 As Boolean = True
         Do
-            If (Not jfirst_N71134) Then
+            If (Not jfirst_N71192) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N71134 = False
+            jfirst_N71192 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
-            jr_aset(KeyPressesAI__uget_keys(this_), l_index, jm_get_1__hO(l_hashtable, jr_aget(l_objectArray, l_index)))
+            jr_aset(KeyPressesAI__uget_keys(this_), l_index, jm_get_1__hO__xAny(l_hashtable, jr_aget(l_objectArray, l_index)))
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -81,17 +81,17 @@ Function KeyPressesAI__new_3(ByVal p_hashtable As LongInt, ByVal p_ownerLayerInt
     End If
     Return this_
 End Function
-Function KeyPressesAI__m_processAI_1__pO(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt) As LongInt
+Function KeyPressesAI__m_processAI_1__pO__xAllBinaryLayerManager(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt) As LongInt
     Dim l_allBinaryLayerManager As LongInt = p_allBinaryLayerManager
     If jt(KeyPressesAI__uget_on(this_)) Then
         Scope
             Dim l_index As LongInt = 0
-            Dim jfirst_N71417 As Boolean = True
+            Dim jfirst_N71475 As Boolean = True
             Do
-                If (Not jfirst_N71417) Then
+                If (Not jfirst_N71475) Then
                     l_index = ji((l_index + 1))
                 End If
-                jfirst_N71417 = False
+                jfirst_N71475 = False
                 If (Not jt(jb((l_index < jr_alen(KeyPressesAI__uget_keys(this_)))))) Then
                     Exit Do
                 End If

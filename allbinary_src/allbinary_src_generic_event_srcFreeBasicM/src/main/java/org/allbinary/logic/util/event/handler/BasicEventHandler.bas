@@ -90,7 +90,7 @@ Function BasicEventHandler__m_toString_0(ByVal this_ As LongInt) As LongInt
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), l_eventListenerInterface))
+            jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xEventListenerInterface(StringUtil__s_getInstance_0(), l_eventListenerInterface))
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -126,43 +126,43 @@ Function BasicEventHandler__m_removeAllListeners_0(ByVal this_ As LongInt) As Lo
     End If
     Return 0
 End Function
-Function BasicEventHandler__m_addListenerSingleThreaded_1__pO(ByVal this_ As LongInt, ByVal p_eventListenerInterface As LongInt) As LongInt
+Function BasicEventHandler__m_addListenerSingleThreaded_1__pO__xEventListenerInterface(ByVal this_ As LongInt, ByVal p_eventListenerInterface As LongInt) As LongInt
     Dim l_eventListenerInterface As LongInt = p_eventListenerInterface
-    If jt(jnot(jm_contains_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(this_), l_eventListenerInterface))) Then
-        jm_add_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(this_), l_eventListenerInterface)
+    If jt(jnot(jm_contains_1__hO__xEventListenerInterface(BasicEventHandler__uget_eventListenerInterfaceList(this_), l_eventListenerInterface))) Then
+        jm_add_1__hO__xEventListenerInterface(BasicEventHandler__uget_eventListenerInterfaceList(this_), l_eventListenerInterface)
         If (jexc <> 0) Then
             Return 0
         End If
     End If
     Return 0
 End Function
-Function BasicEventHandler__m_addListenerInterface_1__pO(ByVal this_ As LongInt, ByVal p_eventListenerInterface As LongInt) As LongInt
+Function BasicEventHandler__m_addListenerInterface_1__pO__xEventListenerInterface(ByVal this_ As LongInt, ByVal p_eventListenerInterface As LongInt) As LongInt
     Dim l_eventListenerInterface As LongInt = p_eventListenerInterface
-    If jt(jnot(jm_contains_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(this_), l_eventListenerInterface))) Then
-        jm_add_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(this_), l_eventListenerInterface)
+    If jt(jnot(jm_contains_1__hO__xEventListenerInterface(BasicEventHandler__uget_eventListenerInterfaceList(this_), l_eventListenerInterface))) Then
+        jm_add_1__hO__xEventListenerInterface(BasicEventHandler__uget_eventListenerInterfaceList(this_), l_eventListenerInterface)
         If (jexc <> 0) Then
             Return 0
         End If
     End If
     Return 0
 End Function
-Function BasicEventHandler__m_removeListenerSingleThreaded_1__pO(ByVal this_ As LongInt, ByVal p_eventListenerInterface As LongInt) As LongInt
+Function BasicEventHandler__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface(ByVal this_ As LongInt, ByVal p_eventListenerInterface As LongInt) As LongInt
     Dim l_eventListenerInterface As LongInt = p_eventListenerInterface
-    jm_remove_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(this_), l_eventListenerInterface)
+    jm_remove_1__hO__xEventListenerInterface(BasicEventHandler__uget_eventListenerInterfaceList(this_), l_eventListenerInterface)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function BasicEventHandler__m_removeListener_1__pO(ByVal this_ As LongInt, ByVal p_eventListenerInterface As LongInt) As LongInt
+Function BasicEventHandler__m_removeListener_1__pO__xEventListenerInterface(ByVal this_ As LongInt, ByVal p_eventListenerInterface As LongInt) As LongInt
     Dim l_eventListenerInterface As LongInt = p_eventListenerInterface
-    jm_remove_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(this_), l_eventListenerInterface)
+    jm_remove_1__hO__xEventListenerInterface(BasicEventHandler__uget_eventListenerInterfaceList(this_), l_eventListenerInterface)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function BasicEventHandler__m_fireEvent_1__pO(ByVal this_ As LongInt, ByVal p_eventObject As LongInt) As LongInt
+Function BasicEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject(ByVal this_ As LongInt, ByVal p_eventObject As LongInt) As LongInt
     Dim l_eventObject As LongInt = p_eventObject
     Dim l_index As LongInt = 0
     Dim l_eventListenerInterface As LongInt = 0
@@ -172,7 +172,7 @@ Function BasicEventHandler__m_fireEvent_1__pO(ByVal this_ As LongInt, ByVal p_ev
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_process_2__hOO(this_, l_eventObject, l_eventListenerInterface)
+            jm_process_2__hOO__xAllBinaryEventObject_EventListenerInterface(this_, l_eventObject, l_eventListenerInterface)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -200,10 +200,10 @@ Function BasicEventHandler__m_fireEvent_1__pO(ByVal this_ As LongInt, ByVal p_ev
     End If
     Return 0
 End Function
-Function BasicEventHandler__m_process_2__pOO(ByVal this_ As LongInt, ByVal p_eventObject As LongInt, ByVal p_eventListenerInterface As LongInt) As LongInt
+Function BasicEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface(ByVal this_ As LongInt, ByVal p_eventObject As LongInt, ByVal p_eventListenerInterface As LongInt) As LongInt
     Dim l_eventObject As LongInt = p_eventObject
     Dim l_eventListenerInterface As LongInt = p_eventListenerInterface
-    jm_onEvent_1__hO(l_eventListenerInterface, l_eventObject)
+    jm_onEvent_1__hO__xAllBinaryEventObject(l_eventListenerInterface, l_eventObject)
     If (jexc <> 0) Then
         Return 0
     End If

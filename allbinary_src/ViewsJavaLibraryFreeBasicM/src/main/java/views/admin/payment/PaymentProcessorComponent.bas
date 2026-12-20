@@ -67,7 +67,7 @@ Function PaymentProcessorComponent__m_addDomNodeInterfaces_0(ByVal this_ As Long
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addDomNodeInterface_1__hO(this_, l_paymentProcessorInterface)
+    jm_addDomNodeInterface_1__hO__xDomNodeInterface(this_, l_paymentProcessorInterface)
     If (jexc <> 0) Then
         Return 0
     End If

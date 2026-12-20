@@ -98,7 +98,7 @@ Function EmailInfo__new_3(ByVal p_basicEmailInfo As LongInt, ByVal p_htmlAttachm
     End If
     Return this_
 End Function
-Function EmailInfo__m_init_3__pOSS(ByVal this_ As LongInt, ByVal p_basicEmailInfo As LongInt, ByVal p_htmlAttachment As LongInt, ByVal p_contentBase As LongInt) As LongInt
+Function EmailInfo__m_init_3__pOSS__xBasicEmailInfo_String_String(ByVal this_ As LongInt, ByVal p_basicEmailInfo As LongInt, ByVal p_htmlAttachment As LongInt, ByVal p_contentBase As LongInt) As LongInt
     Dim l_basicEmailInfo As LongInt = p_basicEmailInfo
     Dim l_htmlAttachment As LongInt = p_htmlAttachment
     Dim l_contentBase As LongInt = p_contentBase

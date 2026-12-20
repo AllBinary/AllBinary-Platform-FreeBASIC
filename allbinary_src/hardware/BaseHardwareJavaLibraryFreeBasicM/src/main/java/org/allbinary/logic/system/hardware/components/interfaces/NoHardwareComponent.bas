@@ -59,7 +59,7 @@ Function NoHardwareComponent__s_getInstance_0() As LongInt
     Return NoHardwareComponent__sget_instance()
     Return 0
 End Function
-Function NoHardwareComponent__m_compareTo_1__pO(ByVal this_ As LongInt, ByVal p_componentInterface As LongInt) As LongInt
+Function NoHardwareComponent__m_compareTo_1__pO__xHardwareComponentInterface(ByVal this_ As LongInt, ByVal p_componentInterface As LongInt) As LongInt
     Dim l_componentInterface As LongInt = p_componentInterface
     If jt(jb((this_ = l_componentInterface))) Then
         Return 1

@@ -47,9 +47,9 @@ Function AdvertisementCampaigns__new_1(ByVal p_vector As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function AdvertisementCampaigns__m_add_1__pO(ByVal this_ As LongInt, ByVal p_advertisementInterface As LongInt) As LongInt
+Function AdvertisementCampaigns__m_add_1__pO__xAdvertisementInterface(ByVal this_ As LongInt, ByVal p_advertisementInterface As LongInt) As LongInt
     Dim l_advertisementInterface As LongInt = p_advertisementInterface
-    jm_add_1__hO(AdvertisementCampaigns__uget_advertisementsVector(this_), l_advertisementInterface)
+    jm_add_1__hO__xAdvertisementInterface(AdvertisementCampaigns__uget_advertisementsVector(this_), l_advertisementInterface)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -68,7 +68,7 @@ Function AdvertisementCampaigns__m_isEnabled_0(ByVal this_ As LongInt) As LongIn
     Return 1
     Return 0
 End Function
-Function AdvertisementCampaigns__m_search_1__pO(ByVal this_ As LongInt, ByVal p_advertisementSearchInterface As LongInt) As LongInt
+Function AdvertisementCampaigns__m_search_1__pO__xAdvertisementSearchInterface(ByVal this_ As LongInt, ByVal p_advertisementSearchInterface As LongInt) As LongInt
     Dim l_advertisementSearchInterface As LongInt = p_advertisementSearchInterface
     Return 0
     Return 0

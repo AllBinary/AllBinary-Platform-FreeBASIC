@@ -48,9 +48,9 @@ Function NoCacheWaypoint__new_2(ByVal p_ownerLayer As LongInt, ByVal p_sound As 
     End If
     Return this_
 End Function
-Function NoCacheWaypoint__m_setAllBinaryGameLayerManager_1__pO(ByVal this_ As LongInt, ByVal p_allBinaryGameLayerManager As LongInt) As LongInt
+Function NoCacheWaypoint__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager(ByVal this_ As LongInt, ByVal p_allBinaryGameLayerManager As LongInt) As LongInt
     Dim l_allBinaryGameLayerManager As LongInt = p_allBinaryGameLayerManager
-    WaypointBase__m_setAllBinaryGameLayerManager_1__hO(this_, l_allBinaryGameLayerManager)
+    WaypointBase__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this_, l_allBinaryGameLayerManager)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -59,35 +59,35 @@ End Function
 Function NoCacheWaypoint__m_releaseCachedPaths_0(ByVal this_ As LongInt) As LongInt
     Return 0
 End Function
-Function NoCacheWaypoint__m_getPathsListFromCacheOnly_1__pO(ByVal this_ As LongInt, ByVal p_geographicMapCellPosition As LongInt) As LongInt
+Function NoCacheWaypoint__m_getPathsListFromCacheOnly_1__pO__xGeographicMapCellPosition(ByVal this_ As LongInt, ByVal p_geographicMapCellPosition As LongInt) As LongInt
     Dim l_geographicMapCellPosition As LongInt = p_geographicMapCellPosition
     Return jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0())
     Return 0
 End Function
-Function NoCacheWaypoint__m_getPathsListRunnable_1__pO(ByVal this_ As LongInt, ByVal p_geographicMapCellPosition As LongInt) As LongInt
+Function NoCacheWaypoint__m_getPathsListRunnable_1__pO__xGeographicMapCellPosition(ByVal this_ As LongInt, ByVal p_geographicMapCellPosition As LongInt) As LongInt
     Dim l_geographicMapCellPosition As LongInt = p_geographicMapCellPosition
-    Return jm_createPaths_1__hO(this_, l_geographicMapCellPosition)
+    Return jm_createPaths_1__hO__xGeographicMapCellPosition(this_, l_geographicMapCellPosition)
     Return 0
 End Function
-Function NoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO(ByVal this_ As LongInt, ByVal p_startGeographicMapCellPosition As LongInt) As LongInt
+Function NoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO__xGeographicMapCellPosition(ByVal this_ As LongInt, ByVal p_startGeographicMapCellPosition As LongInt) As LongInt
     Dim l_startGeographicMapCellPosition As LongInt = p_startGeographicMapCellPosition
     Dim l_endList As LongInt = jm_getEndGeographicMapCellPositionList_0(NoCacheWaypoint__uget_ownerLayer(this_))
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_endGeographicMapCellPosition As LongInt = jm_getRandom_1__hO(BasicArrayListUtil__s_getInstance_0(), l_endList)
+    Dim l_endGeographicMapCellPosition As LongInt = jm_getRandom_1__hO__xBasicArrayList(BasicArrayListUtil__s_getInstance_0(), l_endList)
     If (jexc <> 0) Then
         Return 0
     End If
     If jt(jb((l_startGeographicMapCellPosition = l_endGeographicMapCellPosition))) Then
         Scope
             Dim l_index As LongInt = ji((jm_size_0(l_endList) - 1))
-            Dim jfirst_N79718 As Boolean = True
+            Dim jfirst_N79733 As Boolean = True
             Do
-                If (Not jfirst_N79718) Then
+                If (Not jfirst_N79733) Then
                     l_index = ji((l_index - 1))
                 End If
-                jfirst_N79718 = False
+                jfirst_N79733 = False
                 If (Not jt(jb((l_index >= 0)))) Then
                     Exit Do
                 End If
@@ -107,9 +107,9 @@ Function NoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO(ByVal this_ As
     Return l_endGeographicMapCellPosition
     Return 0
 End Function
-Function NoCacheWaypoint__m_createPaths_1__pO(ByVal this_ As LongInt, ByVal p_startGeographicMapCellPosition As LongInt) As LongInt
+Function NoCacheWaypoint__m_createPaths_1__pO__xGeographicMapCellPosition(ByVal this_ As LongInt, ByVal p_startGeographicMapCellPosition As LongInt) As LongInt
     Dim l_startGeographicMapCellPosition As LongInt = p_startGeographicMapCellPosition
-    Dim l_endGeographicMapCellPosition As LongInt = jm_getEndGeographicMapCellPosition_1__hO(this_, l_startGeographicMapCellPosition)
+    Dim l_endGeographicMapCellPosition As LongInt = jm_getEndGeographicMapCellPosition_1__hO__xGeographicMapCellPosition(this_, l_startGeographicMapCellPosition)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -156,11 +156,11 @@ Function NoCacheWaypoint__m_createPaths_1__pO(ByVal this_ As LongInt, ByVal p_st
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_pathFindingInfo As LongInt = jm_getInstancePathFindingInfo_2__hOA(PathFindingInfoFactory__s_getInstance_0(), l_raceTrackGeographicMap, l_customMapArray)
+    Dim l_pathFindingInfo As LongInt = jm_getInstancePathFindingInfo_2__hOA__xRaceTrackGeographicMap_intAA(PathFindingInfoFactory__s_getInstance_0(), l_raceTrackGeographicMap, l_customMapArray)
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_list As LongInt = jm_getInstanceNoCache_3__hOOI(PathGenerator__s_getInstance_0(), l_geographicMapInterface, l_pathFindingInfo, 2)
+    Dim l_list As LongInt = jm_getInstanceNoCache_3__hOOI__xBasicGeographicMap_PathFindingInfo_int(PathGenerator__s_getInstance_0(), l_geographicMapInterface, l_pathFindingInfo, 2)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -173,7 +173,7 @@ Function NoCacheWaypoint__m_createPaths_1__pO(ByVal this_ As LongInt, ByVal p_st
     Return l_list
     Return 0
 End Function
-Function NoCacheWaypoint__m_onEvent_1__pO(ByVal this_ As LongInt, ByVal p_eventObject As LongInt) As LongInt
+Function NoCacheWaypoint__m_onEvent_1__pO__xAllBinaryEventObject(ByVal this_ As LongInt, ByVal p_eventObject As LongInt) As LongInt
     Dim l_eventObject As LongInt = p_eventObject
     ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this_)
     If (jexc <> 0) Then
@@ -181,7 +181,7 @@ Function NoCacheWaypoint__m_onEvent_1__pO(ByVal this_ As LongInt, ByVal p_eventO
     End If
     Return 0
 End Function
-Function NoCacheWaypoint__m_onBuildingEvent_1__pO(ByVal this_ As LongInt, ByVal p_event As LongInt) As LongInt
+Function NoCacheWaypoint__m_onBuildingEvent_1__pO__xRTSLayerEvent(ByVal this_ As LongInt, ByVal p_event As LongInt) As LongInt
     Dim l_event As LongInt = p_event
     Return 0
 End Function
@@ -192,7 +192,7 @@ Function NoCacheWaypoint__m_reset_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function NoCacheWaypoint__m_visit_1__pO(ByVal this_ As LongInt, ByVal p_unitLayer As LongInt) As LongInt
+Function NoCacheWaypoint__m_visit_1__pO__xPathFindingLayerInterface(ByVal this_ As LongInt, ByVal p_unitLayer As LongInt) As LongInt
     Dim l_unitLayer As LongInt = p_unitLayer
     If jt(jb((jr_aget(jm_getGroupInterface_0(l_unitLayer), 0) <> jr_aget(jm_getGroupInterface_0(NoCacheWaypoint__uget_ownerLayer(this_)), 0)))) Then
         Return 0
@@ -212,7 +212,7 @@ Function NoCacheWaypoint__m_visit_1__pO(ByVal this_ As LongInt, ByVal p_unitLaye
                 Exit Do
             End If
             If jt(jm_isDestroyed_0(l_rtsLayer)) Then
-                jm_remove_1__hO(jm_getConnectedWaypointList_0(this_), l_rtsLayer)
+                jm_remove_1__hO__xCollidableDestroyableDamageableLayer(jm_getConnectedWaypointList_0(this_), l_rtsLayer)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -221,7 +221,7 @@ Function NoCacheWaypoint__m_visit_1__pO(ByVal this_ As LongInt, ByVal p_unitLaye
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                jm_insertWaypoint_2__hIO(l_unitWaypointBehavior, 0, l_rtsLayer)
+                jm_insertWaypoint_2__hIO__xint_CollidableDestroyableDamageableLayer(l_unitWaypointBehavior, 0, l_rtsLayer)
                 If (jexc <> 0) Then
                     Exit Do
                 End If

@@ -52,9 +52,9 @@ Function HighScoresHelper__new_0() As LongInt
     End If
     Return this_
 End Function
-Function HighScoresHelper__m_setHighScoresArray_1__pA(ByVal this_ As LongInt, ByVal p_highScoresArrayP As LongInt) As LongInt
+Function HighScoresHelper__m_setHighScoresArray_1__pA__xHighScoresA(ByVal this_ As LongInt, ByVal p_highScoresArrayP As LongInt) As LongInt
     Dim l_highScoresArrayP As LongInt = p_highScoresArrayP
-    HighScoresHelperBase__m_setHighScoresArray_1__hA(this_, l_highScoresArrayP)
+    HighScoresHelperBase__m_setHighScoresArray_1__hA__xHighScoresA(this_, l_highScoresArrayP)
     If (jexc <> 0) Then
         Return 0
     End If

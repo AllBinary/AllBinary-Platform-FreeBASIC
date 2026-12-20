@@ -71,13 +71,13 @@ Function CombatGameCanvas__m_CombatGameCanvas_init_0(ByVal this_ As LongInt) As 
     End If
     Return 0
 End Function
-Function CombatGameCanvas__m_initApp_1__pO(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt) As LongInt
+Function CombatGameCanvas__m_initApp_1__pO__xAbeClientInformationInterface(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt) As LongInt
     Dim l_abeClientInformation As LongInt = p_abeClientInformation
     jm_CombatGameCanvas_init_0(this_)
     If (jexc <> 0) Then
         Return 0
     End If
-    AllBinaryGameCanvas__m_initApp_1__hO(this_, l_abeClientInformation)
+    AllBinaryGameCanvas__m_initApp_1__hO__xAbeClientInformationInterface(this_, l_abeClientInformation)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -133,9 +133,9 @@ Function CombatGameCanvas__m_processPlayingGame_0(ByVal this_ As LongInt) As Lon
     End If
     Scope
         Dim l_index As LongInt = jr_alen(CombatGameCanvas__sget_basicLayerProcessor())
-        Dim jfirst_N84425 As Boolean = True
+        Dim jfirst_N84503 As Boolean = True
         Do
-            jfirst_N84425 = False
+            jfirst_N84503 = False
             If (Not jt(jb((jr_predec(l_index) >= 0)))) Then
                 Exit Do
             End If
@@ -157,9 +157,9 @@ Function CombatGameCanvas__m_cleanupGame_0(ByVal this_ As LongInt) As LongInt
     End If
     Scope
         Dim l_index As LongInt = jr_alen(CombatGameCanvas__sget_basicLayerProcessor())
-        Dim jfirst_N84620 As Boolean = True
+        Dim jfirst_N84698 As Boolean = True
         Do
-            jfirst_N84620 = False
+            jfirst_N84698 = False
             If (Not jt(jb((jr_predec(l_index) >= 0)))) Then
                 Exit Do
             End If

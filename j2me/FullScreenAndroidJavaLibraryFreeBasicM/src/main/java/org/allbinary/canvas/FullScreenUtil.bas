@@ -59,12 +59,12 @@ Function FullScreenUtil__s_getInstance_0() As LongInt
     Return FullScreenUtil__sget_instance()
     Return 0
 End Function
-Function FullScreenUtil__m_initOnRun_2__pOO(ByVal this_ As LongInt, ByVal p_fullScreenInterface As LongInt, ByVal p_commandListener As LongInt) As LongInt
+Function FullScreenUtil__m_initOnRun_2__pOO__xCanvas_CommandListener(ByVal this_ As LongInt, ByVal p_fullScreenInterface As LongInt, ByVal p_commandListener As LongInt) As LongInt
     Dim l_fullScreenInterface As LongInt = p_fullScreenInterface
     Dim l_commandListener As LongInt = p_commandListener
     Return 0
 End Function
-Function FullScreenUtil__m_init_1__pO(ByVal this_ As LongInt, ByVal p_fullScreenInterface As LongInt) As LongInt
+Function FullScreenUtil__m_init_1__pO__xCanvas(ByVal this_ As LongInt, ByVal p_fullScreenInterface As LongInt) As LongInt
     Dim l_fullScreenInterface As LongInt = p_fullScreenInterface
     Return 0
 End Function
@@ -73,7 +73,7 @@ Function FullScreenUtil__m_isScreenChange_1__pZ(ByVal this_ As LongInt, ByVal p_
     Return 0
     Return 0
 End Function
-Function FullScreenUtil__m_isScreenChangeCanvas_1__pO(ByVal this_ As LongInt, ByVal p_fullScreenInterface As LongInt) As LongInt
+Function FullScreenUtil__m_isScreenChangeCanvas_1__pO__xCanvas(ByVal this_ As LongInt, ByVal p_fullScreenInterface As LongInt) As LongInt
     Dim l_fullScreenInterface As LongInt = p_fullScreenInterface
     Return jm_isScreenChange_1__hZ(this_, jm_isFullScreenMode_0(l_fullScreenInterface))
     Return 0

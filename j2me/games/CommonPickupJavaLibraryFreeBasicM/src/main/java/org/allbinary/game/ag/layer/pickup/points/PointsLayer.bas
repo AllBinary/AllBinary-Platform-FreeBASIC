@@ -47,11 +47,11 @@ Function PointsLayer__new_1(ByVal p_points As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function PointsLayer__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function PointsLayer__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Return 0
 End Function
-Function PointsLayer__m_visit_1__pO(ByVal this_ As LongInt, ByVal p_scoreableInterface As LongInt) As LongInt
+Function PointsLayer__m_visit_1__pO__xScoreableInterface(ByVal this_ As LongInt, ByVal p_scoreableInterface As LongInt) As LongInt
     Dim l_scoreableInterface As LongInt = p_scoreableInterface
     jm_addPoints_1__hI(l_scoreableInterface, PointsLayer__uget_points(this_))
     If (jexc <> 0) Then

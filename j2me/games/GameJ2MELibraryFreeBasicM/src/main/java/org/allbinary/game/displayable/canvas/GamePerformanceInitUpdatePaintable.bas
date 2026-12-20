@@ -64,13 +64,13 @@ Function GamePerformanceInitUpdatePaintable__new_0() As LongInt
     End If
     Return this_
 End Function
-Function GamePerformanceInitUpdatePaintable__m_updateMeasurement_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function GamePerformanceInitUpdatePaintable__m_updateMeasurement_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_font As LongInt = jm_getFont_0(l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If
-    GamePerformanceInitUpdatePaintable__uset_defaultStringWidth(this_, MyFontProcessor__s_defaultStringWidth_2__hOI(l_font, 2))
+    GamePerformanceInitUpdatePaintable__uset_defaultStringWidth(this_, MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(l_font, 2))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -90,9 +90,9 @@ Function GamePerformanceInitUpdatePaintable__m_update_0(ByVal this_ As LongInt) 
     End If
     Return 0
 End Function
-Function GamePerformanceInitUpdatePaintable__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function GamePerformanceInitUpdatePaintable__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
-    jm_process_1__hO(GamePerformanceInitUpdatePaintable__uget_myFontProcessor(this_), l_graphics)
+    jm_process_1__hO__xGraphics(GamePerformanceInitUpdatePaintable__uget_myFontProcessor(this_), l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -126,11 +126,11 @@ Function GamePerformanceInitUpdatePaintable__m_paint_1__pO(ByVal this_ As LongIn
             End If
             l_size2 = jr_alen(l_charArray)
             l_size3 = jr_alen(l_charArray2)
-            jm_drawChars_6__hAIIIII(l_graphics, l_charArray, 0, l_size2, 0, jr_aget(GamePerformanceInitUpdatePaintable__uget_yArray(this_), l_index), 0)
+            jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int(l_graphics, l_charArray, 0, l_size2, 0, jr_aget(GamePerformanceInitUpdatePaintable__uget_yArray(this_), l_index), 0)
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_drawChars_6__hAIIIII(l_graphics, l_charArray2, 0, l_size3, ji((l_size2 * GamePerformanceInitUpdatePaintable__uget_defaultStringWidth(this_))), jr_aget(GamePerformanceInitUpdatePaintable__uget_yArray(this_), ji((l_index + 1))), 0)
+            jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int(l_graphics, l_charArray2, 0, l_size3, ji((l_size2 * GamePerformanceInitUpdatePaintable__uget_defaultStringWidth(this_))), jr_aget(GamePerformanceInitUpdatePaintable__uget_yArray(this_), ji((l_index + 1))), 0)
             If (jexc <> 0) Then
                 Exit Do
             End If

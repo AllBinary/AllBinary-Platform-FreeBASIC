@@ -44,13 +44,13 @@ Function JvmStatisticsView__new_0() As LongInt
     End If
     Return this_
 End Function
-Function JvmStatisticsView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function JvmStatisticsView__m_toXmlNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Dim l_hashMap As LongInt = jm_toHashMap_0(this_)
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_node As LongInt = ModDomHelper__s_createNameValueNodes_3__hOSO(l_document, JvmStatisticsData__sget_NAME(), l_hashMap)
+    Dim l_node As LongInt = ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap(l_document, JvmStatisticsData__sget_NAME(), l_hashMap)
     If (jexc <> 0) Then
         Return 0
     End If

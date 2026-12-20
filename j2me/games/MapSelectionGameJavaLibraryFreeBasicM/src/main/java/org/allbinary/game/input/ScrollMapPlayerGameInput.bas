@@ -272,7 +272,7 @@ Function ScrollMapPlayerGameInput__m_processInputKey_1__pI(ByVal this_ As LongIn
     End If
     Return 0
 End Function
-Function ScrollMapPlayerGameInput__m_processInput_1__pO(ByVal this_ As LongInt, ByVal p_layerManager As LongInt) As LongInt
+Function ScrollMapPlayerGameInput__m_processInput_1__pO__xAllBinaryLayerManager(ByVal this_ As LongInt, ByVal p_layerManager As LongInt) As LongInt
     Dim l_layerManager As LongInt = p_layerManager
     Do
         Dim l_size As LongInt = jm_size_0(ScrollMapPlayerGameInput__uget_inputList(this_))
@@ -282,12 +282,12 @@ Function ScrollMapPlayerGameInput__m_processInput_1__pO(ByVal this_ As LongInt, 
         Dim l_key As LongInt = 0
         Scope
             Dim l_index As LongInt = 0
-            Dim jfirst_N81940 As Boolean = True
+            Dim jfirst_N82018 As Boolean = True
             Do
-                If (Not jfirst_N81940) Then
+                If (Not jfirst_N82018) Then
                     l_index = ji((l_index + 1))
                 End If
-                jfirst_N81940 = False
+                jfirst_N82018 = False
                 If (Not jt(jb((l_index < l_size)))) Then
                     Exit Do
                 End If

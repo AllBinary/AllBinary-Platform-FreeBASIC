@@ -35,7 +35,7 @@ Function InputAutomationConfigurationModuleChangeEvent__init_1(ByVal this_ As Lo
         Return 0
     End If
     InputAutomationConfigurationModuleChangeEvent__initFields(this_)
-    jm_setInputAutomationModuleConfiguration_1__hO(this_, l_inputAutomationModuleConfiguration)
+    jm_setInputAutomationModuleConfiguration_1__hO__xInputAutomationModuleConfiguration(this_, l_inputAutomationModuleConfiguration)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -54,7 +54,7 @@ Function InputAutomationConfigurationModuleChangeEvent__m_getInputAutomationModu
     Return InputAutomationConfigurationModuleChangeEvent__uget_inputAutomationModuleConfiguration(this_)
     Return 0
 End Function
-Function InputAutomationConfigurationModuleChangeEvent__m_setInputAutomationModuleConfiguration_1__pO(ByVal this_ As LongInt, ByVal p_inputAutomationModuleConfiguration As LongInt) As LongInt
+Function InputAutomationConfigurationModuleChangeEvent__m_setInputAutomationModuleConfiguration_1__pO__xInputAutomationModuleConfiguration(ByVal this_ As LongInt, ByVal p_inputAutomationModuleConfiguration As LongInt) As LongInt
     Dim l_inputAutomationModuleConfiguration As LongInt = p_inputAutomationModuleConfiguration
     InputAutomationConfigurationModuleChangeEvent__uset_inputAutomationModuleConfiguration(this_, l_inputAutomationModuleConfiguration)
     Return 0

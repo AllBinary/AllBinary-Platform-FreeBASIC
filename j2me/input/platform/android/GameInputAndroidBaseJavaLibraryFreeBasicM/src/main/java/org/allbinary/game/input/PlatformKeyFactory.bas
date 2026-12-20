@@ -61,44 +61,44 @@ Function PlatformKeyFactory__m_getString_1__pI(ByVal this_ As LongInt, ByVal p_k
     Return AndroidGameKey__s_getString_1__hI(l_keyCode)
     Return 0
 End Function
-Function PlatformKeyFactory__m_isSubmission_1__pO(ByVal this_ As LongInt, ByVal p_input As LongInt) As LongInt
+Function PlatformKeyFactory__m_isSubmission_1__pO__xInput(ByVal this_ As LongInt, ByVal p_input As LongInt) As LongInt
     Dim l_input As LongInt = p_input
-    Return jm_isSubmission_1__hO(PlatformKeyFactory__uget_androidKeyFactory(this_), l_input)
+    Return jm_isSubmission_1__hO__xInput(PlatformKeyFactory__uget_androidKeyFactory(this_), l_input)
     Return 0
 End Function
-Function PlatformKeyFactory__m_isDelete_1__pO(ByVal this_ As LongInt, ByVal p_input As LongInt) As LongInt
+Function PlatformKeyFactory__m_isDelete_1__pO__xInput(ByVal this_ As LongInt, ByVal p_input As LongInt) As LongInt
     Dim l_input As LongInt = p_input
-    Return jm_isDelete_1__hO(PlatformKeyFactory__uget_androidKeyFactory(this_), l_input)
+    Return jm_isDelete_1__hO__xInput(PlatformKeyFactory__uget_androidKeyFactory(this_), l_input)
     Return 0
 End Function
-Function PlatformKeyFactory__m_isBackSpace_1__pO(ByVal this_ As LongInt, ByVal p_input As LongInt) As LongInt
+Function PlatformKeyFactory__m_isBackSpace_1__pO__xInput(ByVal this_ As LongInt, ByVal p_input As LongInt) As LongInt
     Dim l_input As LongInt = p_input
-    Return jm_isBackSpace_1__hO(PlatformKeyFactory__uget_androidKeyFactory(this_), l_input)
+    Return jm_isBackSpace_1__hO__xInput(PlatformKeyFactory__uget_androidKeyFactory(this_), l_input)
     Return 0
 End Function
-Function PlatformKeyFactory__m_isLeft_1__pO(ByVal this_ As LongInt, ByVal p_input As LongInt) As LongInt
+Function PlatformKeyFactory__m_isLeft_1__pO__xInput(ByVal this_ As LongInt, ByVal p_input As LongInt) As LongInt
     Dim l_input As LongInt = p_input
-    Return jm_isLeft_1__hO(PlatformKeyFactory__uget_androidKeyFactory(this_), l_input)
+    Return jm_isLeft_1__hO__xInput(PlatformKeyFactory__uget_androidKeyFactory(this_), l_input)
     Return 0
 End Function
-Function PlatformKeyFactory__m_isRight_1__pO(ByVal this_ As LongInt, ByVal p_input As LongInt) As LongInt
+Function PlatformKeyFactory__m_isRight_1__pO__xInput(ByVal this_ As LongInt, ByVal p_input As LongInt) As LongInt
     Dim l_input As LongInt = p_input
-    Return jm_isRight_1__hO(PlatformKeyFactory__uget_androidKeyFactory(this_), l_input)
+    Return jm_isRight_1__hO__xInput(PlatformKeyFactory__uget_androidKeyFactory(this_), l_input)
     Return 0
 End Function
-Function PlatformKeyFactory__m_isUp_1__pO(ByVal this_ As LongInt, ByVal p_input As LongInt) As LongInt
+Function PlatformKeyFactory__m_isUp_1__pO__xInput(ByVal this_ As LongInt, ByVal p_input As LongInt) As LongInt
     Dim l_input As LongInt = p_input
-    Return jm_isUp_1__hO(PlatformKeyFactory__uget_androidKeyFactory(this_), l_input)
+    Return jm_isUp_1__hO__xInput(PlatformKeyFactory__uget_androidKeyFactory(this_), l_input)
     Return 0
 End Function
-Function PlatformKeyFactory__m_isDown_1__pO(ByVal this_ As LongInt, ByVal p_input As LongInt) As LongInt
+Function PlatformKeyFactory__m_isDown_1__pO__xInput(ByVal this_ As LongInt, ByVal p_input As LongInt) As LongInt
     Dim l_input As LongInt = p_input
-    Return jm_isDown_1__hO(PlatformKeyFactory__uget_androidKeyFactory(this_), l_input)
+    Return jm_isDown_1__hO__xInput(PlatformKeyFactory__uget_androidKeyFactory(this_), l_input)
     Return 0
 End Function
-Function PlatformKeyFactory__m_isEnter_1__pO(ByVal this_ As LongInt, ByVal p_input As LongInt) As LongInt
+Function PlatformKeyFactory__m_isEnter_1__pO__xInput(ByVal this_ As LongInt, ByVal p_input As LongInt) As LongInt
     Dim l_input As LongInt = p_input
-    Return jm_isEnter_1__hO(PlatformKeyFactory__uget_androidKeyFactory(this_), l_input)
+    Return jm_isEnter_1__hO__xInput(PlatformKeyFactory__uget_androidKeyFactory(this_), l_input)
     Return 0
 End Function
 

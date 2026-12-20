@@ -77,7 +77,7 @@ Function VectorExplosionGenerator__new_0() As LongInt
     End If
     Return this_
 End Function
-Function VectorExplosionGenerator__m_createList_3__pOIO(ByVal this_ As LongInt, ByVal p_list As LongInt, ByVal p_howMuch As LongInt, ByVal p_type As LongInt) As LongInt
+Function VectorExplosionGenerator__m_createList_3__pOIO__xBasicArrayList_int_VectorExplosionType(ByVal this_ As LongInt, ByVal p_list As LongInt, ByVal p_howMuch As LongInt, ByVal p_type As LongInt) As LongInt
     Dim l_list As LongInt = p_list
     Dim l_howMuch As LongInt = p_howMuch
     Dim l_type As LongInt = p_type
@@ -118,14 +118,14 @@ Function VectorExplosionGenerator__m_createList_3__pOIO(ByVal this_ As LongInt, 
     If (jexc <> 0) Then
         Return 0
     End If
-    Return jm_createListFromPoints_4__hOAIO(this_, l_list, l_points, l_howMuch, l_type)
+    Return jm_createListFromPoints_4__hOAIO__xBasicArrayList_intAA_int_VectorExplosionType(this_, l_list, l_points, l_howMuch, l_type)
     Return 0
 End Function
-Function VectorExplosionGenerator__m_getInstance_3__pAIO(ByVal this_ As LongInt, ByVal p_points As LongInt, ByVal p_howMuch As LongInt, ByVal p_type As LongInt) As LongInt
+Function VectorExplosionGenerator__m_getInstance_3__pAIO__xintAA_int_VectorExplosionType(ByVal this_ As LongInt, ByVal p_points As LongInt, ByVal p_howMuch As LongInt, ByVal p_type As LongInt) As LongInt
     Dim l_points As LongInt = p_points
     Dim l_howMuch As LongInt = p_howMuch
     Dim l_type As LongInt = p_type
-    Dim l_pointsBasicArrayList As LongInt = jm_getInstanceStartFrame_4__hAIOZ(this_, l_points, l_howMuch, l_type, 1)
+    Dim l_pointsBasicArrayList As LongInt = jm_getInstanceStartFrame_4__hAIOZ__xintAA_int_VectorExplosionType_boolean(this_, l_points, l_howMuch, l_type, 1)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -133,14 +133,14 @@ Function VectorExplosionGenerator__m_getInstance_3__pAIO(ByVal this_ As LongInt,
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_newPoints As LongInt = jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI(VectorExplosionGenerator__uget_vectorAnimationUtil(this_), l_pointsBasicArrayList, jm_size_0(l_tempBasicArrayList))
+    Dim l_newPoints As LongInt = jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI__xBasicArrayList_int(VectorExplosionGenerator__uget_vectorAnimationUtil(this_), l_pointsBasicArrayList, jm_size_0(l_tempBasicArrayList))
     If (jexc <> 0) Then
         Return 0
     End If
     Return l_newPoints
     Return 0
 End Function
-Function VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ(ByVal this_ As LongInt, ByVal p_points As LongInt, ByVal p_howMuch As LongInt, ByVal p_type As LongInt, ByVal p_startFrame As LongInt) As LongInt
+Function VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ__xintAA_int_VectorExplosionType_boolean(ByVal this_ As LongInt, ByVal p_points As LongInt, ByVal p_howMuch As LongInt, ByVal p_type As LongInt, ByVal p_startFrame As LongInt) As LongInt
     Dim l_points As LongInt = p_points
     Dim l_howMuch As LongInt = p_howMuch
     Dim l_type As LongInt = p_type
@@ -150,7 +150,7 @@ Function VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ(ByVal this_ 
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_add_1__hO(l_pointsBasicArrayList, jm_createPointsBasicArrayList_1__hA(this_, l_points))
+        jm_add_1__hO(l_pointsBasicArrayList, jm_createPointsBasicArrayList_1__hA__xintAA(this_, l_points))
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -162,11 +162,11 @@ Function VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ(ByVal this_ 
             If (jexc <> 0) Then
                 Exit Do
             End If
-            l_pointBasicArrayList = jm_createListFromPoints_4__hOAIO(this_, l_tempBasicArrayList, l_points, l_howMuch, l_type)
+            l_pointBasicArrayList = jm_createListFromPoints_4__hOAIO__xBasicArrayList_intAA_int_VectorExplosionType(this_, l_tempBasicArrayList, l_points, l_howMuch, l_type)
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_add_1__hO(l_pointsBasicArrayList, l_pointBasicArrayList)
+            jm_add_1__hO__xBasicArrayList(l_pointsBasicArrayList, l_pointBasicArrayList)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -197,7 +197,7 @@ Function VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ(ByVal this_ 
     End If
     Return 0
 End Function
-Function VectorExplosionGenerator__m_createListFromPoints_4__pOAIO(ByVal this_ As LongInt, ByVal p_tempBasicArrayList As LongInt, ByVal p_points As LongInt, ByVal p_howMuch As LongInt, ByVal p_type As LongInt) As LongInt
+Function VectorExplosionGenerator__m_createListFromPoints_4__pOAIO__xBasicArrayList_intAA_int_VectorExplosionType(ByVal this_ As LongInt, ByVal p_tempBasicArrayList As LongInt, ByVal p_points As LongInt, ByVal p_howMuch As LongInt, ByVal p_type As LongInt) As LongInt
     Dim l_tempBasicArrayList As LongInt = p_tempBasicArrayList
     Dim l_points As LongInt = p_points
     Dim l_howMuch As LongInt = p_howMuch
@@ -226,12 +226,12 @@ Function VectorExplosionGenerator__m_createListFromPoints_4__pOAIO(ByVal this_ A
         If (jexc <> 0) Then
             Exit Do
         End If
-        l_sectionBasicArrayList = RandomTranslation__s_getInstance_2__hOI(l_sectionBasicArrayList, l_howMuch)
+        l_sectionBasicArrayList = RandomTranslation__s_getInstance_2__hOI__xBasicArrayList_int(l_sectionBasicArrayList, l_howMuch)
         If (jexc <> 0) Then
             Exit Do
         End If
         If jt(jb((l_type = VectorExplosionGenerator__uget_ROTATION(this_)))) Then
-            l_sectionBasicArrayList = jm_getInstanceList_2__hOI(VectorExplosionGenerator__uget_randomRotationFactory(this_), l_sectionBasicArrayList, l_howMuch)
+            l_sectionBasicArrayList = jm_getInstanceList_2__hOI__xBasicArrayList_int(VectorExplosionGenerator__uget_randomRotationFactory(this_), l_sectionBasicArrayList, l_howMuch)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -276,7 +276,7 @@ Function VectorExplosionGenerator__m_createListFromPoints_4__pOAIO(ByVal this_ A
     Return l_pointBasicArrayList
     Return 0
 End Function
-Function VectorExplosionGenerator__m_createPointsBasicArrayList_1__pA(ByVal this_ As LongInt, ByVal p_points As LongInt) As LongInt
+Function VectorExplosionGenerator__m_createPointsBasicArrayList_1__pA__xintAA(ByVal this_ As LongInt, ByVal p_points As LongInt) As LongInt
     Dim l_points As LongInt = p_points
     If jt(jb((jr_alen(l_points) = 0))) Then
         jthrow(Exception__new_1(jr_str(!"Not Points Provided")))

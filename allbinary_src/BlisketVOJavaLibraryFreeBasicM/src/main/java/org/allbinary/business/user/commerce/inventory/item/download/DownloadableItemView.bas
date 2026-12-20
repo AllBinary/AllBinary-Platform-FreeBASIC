@@ -55,7 +55,7 @@ Function DownloadableItemView__new_1(ByVal p_downloadableItem As LongInt) As Lon
     End If
     Return this_
 End Function
-Function DownloadableItemView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function DownloadableItemView__m_toXmlNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     If jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRODUCTSEARCHLOGGING(LogConfigTypeFactory__s_getInstance_0()))) Then
         jm_putF_3__hSOS(DownloadableItemView__uget_logUtil(this_), jgetf_START(DownloadableItemView__uget_commonStrings(this_)), this_, jr_str(!"toXmlNode"))
@@ -170,12 +170,12 @@ Function DownloadableItemView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p
     Dim l_size As LongInt = jr_alen(l_nameArray)
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N72093 As Boolean = True
+        Dim jfirst_N73221 As Boolean = True
         Do
-            If (Not jfirst_N72093) Then
+            If (Not jfirst_N73221) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N72093 = False
+            jfirst_N73221 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -191,7 +191,7 @@ Function DownloadableItemView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, l_name, l_value))
+            jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, l_name, l_value))
             If (jexc <> 0) Then
                 Exit Do
             End If

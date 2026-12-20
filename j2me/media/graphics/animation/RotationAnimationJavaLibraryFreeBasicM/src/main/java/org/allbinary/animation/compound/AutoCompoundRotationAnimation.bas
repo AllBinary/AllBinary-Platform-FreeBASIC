@@ -108,7 +108,7 @@ Function AutoCompoundRotationAnimation__m_nextRotation_0(ByVal this_ As LongInt)
     End If
     Return 0
 End Function
-Function AutoCompoundRotationAnimation__m_setSequence_1__pA(ByVal this_ As LongInt, ByVal p_sequence As LongInt) As LongInt
+Function AutoCompoundRotationAnimation__m_setSequence_1__pA__xintA(ByVal this_ As LongInt, ByVal p_sequence As LongInt) As LongInt
     Dim l_sequence As LongInt = p_sequence
     Return 0
 End Function
@@ -116,22 +116,22 @@ Function AutoCompoundRotationAnimation__m_getSequence_0(ByVal this_ As LongInt) 
     Return PrimitiveIntUtil__s_getArrayInstance_0()
     Return 0
 End Function
-Function AutoCompoundRotationAnimation__m_paintXY_3__pOII(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
+Function AutoCompoundRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_x As LongInt = p_x
     Dim l_y As LongInt = p_y
-    jm_paintXY_3__hOII(jr_aget(AutoCompoundRotationAnimation__uget_animationInterfaceArray(this_), jm_getIndex_0(AutoCompoundRotationAnimation__uget_circularIndexUtil(this_))), l_graphics, l_x, l_y)
+    jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(AutoCompoundRotationAnimation__uget_animationInterfaceArray(this_), jm_getIndex_0(AutoCompoundRotationAnimation__uget_circularIndexUtil(this_))), l_graphics, l_x, l_y)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function AutoCompoundRotationAnimation__m_paintThreedXYZ_4__pOIII(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt, ByVal p_z As LongInt) As LongInt
+Function AutoCompoundRotationAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt, ByVal p_z As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_x As LongInt = p_x
     Dim l_y As LongInt = p_y
     Dim l_z As LongInt = p_z
-    jm_paintThreedXYZ_4__hOIII(jr_aget(AutoCompoundRotationAnimation__uget_animationInterfaceArray(this_), jm_getIndex_0(AutoCompoundRotationAnimation__uget_circularIndexUtil(this_))), l_graphics, l_x, l_y, l_z)
+    jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(jr_aget(AutoCompoundRotationAnimation__uget_animationInterfaceArray(this_), jm_getIndex_0(AutoCompoundRotationAnimation__uget_circularIndexUtil(this_))), l_graphics, l_x, l_y, l_z)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -187,23 +187,23 @@ Function AutoCompoundRotationAnimation__m_setAnimation_1__pI(ByVal this_ As Long
     End If
     Return 0
 End Function
-Function AutoCompoundRotationAnimation__m_setFrameByDirection_1__pO(ByVal this_ As LongInt, ByVal p_direction As LongInt) As LongInt
+Function AutoCompoundRotationAnimation__m_setFrameByDirection_1__pO__xDirection(ByVal this_ As LongInt, ByVal p_direction As LongInt) As LongInt
     Dim l_direction As LongInt = p_direction
-    jm_setFrameByDirection_1__hO(jr_aget(AutoCompoundRotationAnimation__uget_animationInterfaceArray(this_), jm_getIndex_0(AutoCompoundRotationAnimation__uget_circularIndexUtil(this_))), l_direction)
+    jm_setFrameByDirection_1__hO__xDirection(jr_aget(AutoCompoundRotationAnimation__uget_animationInterfaceArray(this_), jm_getIndex_0(AutoCompoundRotationAnimation__uget_circularIndexUtil(this_))), l_direction)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function AutoCompoundRotationAnimation__m_setFrameToAngle_1__pO(ByVal this_ As LongInt, ByVal p_angle As LongInt) As LongInt
+Function AutoCompoundRotationAnimation__m_setFrameToAngle_1__pO__xAngle(ByVal this_ As LongInt, ByVal p_angle As LongInt) As LongInt
     Dim l_angle As LongInt = p_angle
-    jm_setFrameToAngle_1__hO(jr_aget(AutoCompoundRotationAnimation__uget_animationInterfaceArray(this_), jm_getIndex_0(AutoCompoundRotationAnimation__uget_circularIndexUtil(this_))), l_angle)
+    jm_setFrameToAngle_1__hO__xAngle(jr_aget(AutoCompoundRotationAnimation__uget_animationInterfaceArray(this_), jm_getIndex_0(AutoCompoundRotationAnimation__uget_circularIndexUtil(this_))), l_angle)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function AutoCompoundRotationAnimation__m_adjustFrameToAngle_1__pO(ByVal this_ As LongInt, ByVal p_newAngle As LongInt) As LongInt
+Function AutoCompoundRotationAnimation__m_adjustFrameToAngle_1__pO__xAngle(ByVal this_ As LongInt, ByVal p_newAngle As LongInt) As LongInt
     Dim l_newAngle As LongInt = p_newAngle
     jm_adjustFrame_1__hI(this_, jm_getValue_0(l_newAngle))
     If (jexc <> 0) Then
@@ -227,12 +227,12 @@ Function AutoCompoundRotationAnimation__m_getAnimationInterfaceArray_0(ByVal thi
     Return AutoCompoundRotationAnimation__uget_animationInterfaceArray(this_)
     Return 0
 End Function
-Function AutoCompoundRotationAnimation__m_setAnimationInterfaceArray_1__pA(ByVal this_ As LongInt, ByVal p_animationInterfaceArray As LongInt) As LongInt
+Function AutoCompoundRotationAnimation__m_setAnimationInterfaceArray_1__pA__xRotationAnimationA(ByVal this_ As LongInt, ByVal p_animationInterfaceArray As LongInt) As LongInt
     Dim l_animationInterfaceArray As LongInt = p_animationInterfaceArray
     AutoCompoundRotationAnimation__uset_animationInterfaceArray(this_, l_animationInterfaceArray)
     Return 0
 End Function
-Function AutoCompoundRotationAnimation__m_set_1__pO(ByVal this_ As LongInt, ByVal p_gl As LongInt) As LongInt
+Function AutoCompoundRotationAnimation__m_set_1__pO__xGL(ByVal this_ As LongInt, ByVal p_gl As LongInt) As LongInt
     Dim l_gl As LongInt = p_gl
     Scope
         Dim l_index As LongInt = jr_alen(AutoCompoundRotationAnimation__uget_animationInterfaceArray(this_))
@@ -242,7 +242,7 @@ Function AutoCompoundRotationAnimation__m_set_1__pO(ByVal this_ As LongInt, ByVa
             If (Not jt(jb((jr_predec(l_index) >= 0)))) Then
                 Exit Do
             End If
-            jm_set_1__hO(jr_aget(AutoCompoundRotationAnimation__uget_animationInterfaceArray(this_), l_index), l_gl)
+            jm_set_1__hO__xGL(jr_aget(AutoCompoundRotationAnimation__uget_animationInterfaceArray(this_), l_index), l_gl)
             If (jexc <> 0) Then
                 Exit Do
             End If

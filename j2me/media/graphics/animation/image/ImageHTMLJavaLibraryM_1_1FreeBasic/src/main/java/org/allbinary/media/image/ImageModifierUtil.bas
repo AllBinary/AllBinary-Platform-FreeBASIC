@@ -61,34 +61,34 @@ Function ImageModifierUtil__s_getInstanceOrCreate_0() As LongInt
     Return ImageModifierUtil__new_0()
     Return 0
 End Function
-Function ImageModifierUtil__m_setColor_4__pOOIO(ByVal this_ As LongInt, ByVal p_unusedOriginalImage As LongInt, ByVal p_image As LongInt, ByVal p_imageIndex As LongInt, ByVal p_basicColor As LongInt) As LongInt
+Function ImageModifierUtil__m_setColor_4__pOOIO__xImage_Image_int_BasicColor(ByVal this_ As LongInt, ByVal p_unusedOriginalImage As LongInt, ByVal p_image As LongInt, ByVal p_imageIndex As LongInt, ByVal p_basicColor As LongInt) As LongInt
     Dim l_unusedOriginalImage As LongInt = p_unusedOriginalImage
     Dim l_image As LongInt = p_image
     Dim l_imageIndex As LongInt = p_imageIndex
     Dim l_basicColor As LongInt = p_basicColor
     Return 0
 End Function
-Function ImageModifierUtil__m_changeColor_4__pOOIO(ByVal this_ As LongInt, ByVal p_unusedOriginalImage As LongInt, ByVal p_image As LongInt, ByVal p_imageIndex As LongInt, ByVal p_basicColor As LongInt) As LongInt
+Function ImageModifierUtil__m_changeColor_4__pOOIO__xImage_Image_int_BasicColor(ByVal this_ As LongInt, ByVal p_unusedOriginalImage As LongInt, ByVal p_image As LongInt, ByVal p_imageIndex As LongInt, ByVal p_basicColor As LongInt) As LongInt
     Dim l_unusedOriginalImage As LongInt = p_unusedOriginalImage
     Dim l_image As LongInt = p_image
     Dim l_imageIndex As LongInt = p_imageIndex
     Dim l_basicColor As LongInt = p_basicColor
     Return 0
 End Function
-Function ImageModifierUtil__m_setAlpha_4__pOOII(ByVal this_ As LongInt, ByVal p_originalImage As LongInt, ByVal p_image As LongInt, ByVal p_imageIndex As LongInt, ByVal p_alpha As LongInt) As LongInt
+Function ImageModifierUtil__m_setAlpha_4__pOOII__xImage_Image_int_int(ByVal this_ As LongInt, ByVal p_originalImage As LongInt, ByVal p_image As LongInt, ByVal p_imageIndex As LongInt, ByVal p_alpha As LongInt) As LongInt
     Dim l_originalImage As LongInt = p_originalImage
     Dim l_image As LongInt = p_image
     Dim l_imageIndex As LongInt = p_imageIndex
     Dim l_alpha As LongInt = p_alpha
     Dim l_alphaF As LongInt = jd2f(jl2d(l_alpha))
     Dim l_alphaFloat As LongInt = jd2f(jd((jf(l_alphaF) / jf(jd(255.0)))))
-    jm_setAlphaF_4__hOOID(this_, l_originalImage, l_image, l_imageIndex, l_alphaFloat)
+    jm_setAlphaF_4__hOOID__xImage_Image_int_float(this_, l_originalImage, l_image, l_imageIndex, l_alphaFloat)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function ImageModifierUtil__m_setAlphaF_4__pOOID(ByVal this_ As LongInt, ByVal p_originalImage As LongInt, ByVal p_image As LongInt, ByVal p_imageIndex As LongInt, ByVal p_alpha As LongInt) As LongInt
+Function ImageModifierUtil__m_setAlphaF_4__pOOID__xImage_Image_int_float(ByVal this_ As LongInt, ByVal p_originalImage As LongInt, ByVal p_image As LongInt, ByVal p_imageIndex As LongInt, ByVal p_alpha As LongInt) As LongInt
     Dim l_originalImage As LongInt = p_originalImage
     Dim l_image As LongInt = p_image
     Dim l_imageIndex As LongInt = p_imageIndex
@@ -98,14 +98,14 @@ Function ImageModifierUtil__m_setAlphaF_4__pOOID(ByVal this_ As LongInt, ByVal p
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_setAlpha2_4__hOOID(this_, l_originalImage, l_image, l_imageIndex, l_alpha)
+        jm_setAlpha2_4__hOOID__xImage_Image_int_float(this_, l_originalImage, l_image, l_imageIndex, l_alpha)
         If (jexc <> 0) Then
             Return 0
         End If
     End If
     Return 0
 End Function
-Function ImageModifierUtil__m_setAlpha2_4__pOOID(ByVal this_ As LongInt, ByVal p_originalImage As LongInt, ByVal p_image As LongInt, ByVal p_imageIndex As LongInt, ByVal p_alpha As LongInt) As LongInt
+Function ImageModifierUtil__m_setAlpha2_4__pOOID__xImage_Image_int_float(ByVal this_ As LongInt, ByVal p_originalImage As LongInt, ByVal p_image As LongInt, ByVal p_imageIndex As LongInt, ByVal p_alpha As LongInt) As LongInt
     Dim l_originalImage As LongInt = p_originalImage
     Dim l_image As LongInt = p_image
     Dim l_imageIndex As LongInt = p_imageIndex
@@ -131,13 +131,13 @@ Function ImageModifierUtil__m_setAlpha2_4__pOOID(ByVal this_ As LongInt, ByVal p
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_drawImage_3__hOII(l_canvas, l_originalPlaynImage, 0, 0)
+    jm_drawImage_3__hOII__xImage_int_int(l_canvas, l_originalPlaynImage, 0, 0)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function ImageModifierUtil__m_setAlpha3_2__pOD(ByVal this_ As LongInt, ByVal p_image As LongInt, ByVal p_alpha As LongInt) As LongInt
+Function ImageModifierUtil__m_setAlpha3_2__pOD__xImage_float(ByVal this_ As LongInt, ByVal p_image As LongInt, ByVal p_alpha As LongInt) As LongInt
     Dim l_image As LongInt = p_image
     Dim l_alpha As LongInt = p_alpha
     Dim l_alphaF As LongInt = l_alpha
@@ -157,7 +157,7 @@ Function ImageModifierUtil__m_setAlpha3_2__pOD(ByVal this_ As LongInt, ByVal p_i
     End If
     Return 0
 End Function
-Function ImageModifierUtil__m_getImageArray_1__pA(ByVal this_ As LongInt, ByVal p_originalImageArray As LongInt) As LongInt
+Function ImageModifierUtil__m_getImageArray_1__pA__xImageA(ByVal this_ As LongInt, ByVal p_originalImageArray As LongInt) As LongInt
     Dim l_originalImageArray As LongInt = p_originalImageArray
     Dim l_size As LongInt = jr_alen(l_originalImageArray)
     ImageModifierUtil__uset_alphaArray(this_, jr_newArray(l_size))
@@ -170,12 +170,12 @@ Function ImageModifierUtil__m_getImageArray_1__pA(ByVal this_ As LongInt, ByVal 
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N79743 As Boolean = True
+        Dim jfirst_N79848 As Boolean = True
         Do
-            If (Not jfirst_N79743) Then
+            If (Not jfirst_N79848) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N79743 = False
+            jfirst_N79848 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -195,7 +195,7 @@ Function ImageModifierUtil__m_getImageArray_1__pA(ByVal this_ As LongInt, ByVal 
     Return l_imageArray
     Return 0
 End Function
-Function ImageModifierUtil__m_handleImage_3__pAIO(ByVal this_ As LongInt, ByVal p_imageArray As LongInt, ByVal p_index As LongInt, ByVal p_image As LongInt) As LongInt
+Function ImageModifierUtil__m_handleImage_3__pAIO__xImageA_int_Image(ByVal this_ As LongInt, ByVal p_imageArray As LongInt, ByVal p_index As LongInt, ByVal p_image As LongInt) As LongInt
     Dim l_imageArray As LongInt = p_imageArray
     Dim l_index As LongInt = p_index
     Dim l_image As LongInt = p_image
@@ -205,7 +205,7 @@ Function ImageModifierUtil__m_handleImage_3__pAIO(ByVal this_ As LongInt, ByVal 
     End If
     If jt(jb((l_image3 <> 0))) Then
         If jt(jb((jt(jb((jt(jm_isReady_0(l_image3)) OrElse jt(jb((jladd(jm_width_0(l_image3), jm_height_0(l_image3)) <= 0)))))) OrElse jt(jb((jm_getName_0(l_image) = jgetf_FROM_DATA(ImageModifierUtil__uget_resourceCallbackStrings(this_)))))))) Then
-            jm_copy_4__hAIOO(this_, l_imageArray, l_index, l_image, l_image3)
+            jm_copy_4__hAIOO__xImageA_int_Image_Image(this_, l_imageArray, l_index, l_image, l_image3)
             If (jexc <> 0) Then
                 Return 0
             End If
@@ -214,7 +214,7 @@ Function ImageModifierUtil__m_handleImage_3__pAIO(ByVal this_ As LongInt, ByVal 
             If (jexc <> 0) Then
                 Return 0
             End If
-            jm_addCallback_1__hO(l_image3, l_callback)
+            jm_addCallback_1__hO__xCallback(l_image3, l_callback)
             If (jexc <> 0) Then
                 Return 0
             End If
@@ -227,7 +227,7 @@ Function ImageModifierUtil__m_handleImage_3__pAIO(ByVal this_ As LongInt, ByVal 
     End If
     Return 0
 End Function
-Function ImageModifierUtil__m_copy_4__pAIOO(ByVal this_ As LongInt, ByVal p_imageArray As LongInt, ByVal p_index As LongInt, ByVal p_image As LongInt, ByVal p_image3 As LongInt) As LongInt
+Function ImageModifierUtil__m_copy_4__pAIOO__xImageA_int_Image_playn_core_Image(ByVal this_ As LongInt, ByVal p_imageArray As LongInt, ByVal p_index As LongInt, ByVal p_image As LongInt, ByVal p_image3 As LongInt) As LongInt
     Dim l_imageArray As LongInt = p_imageArray
     Dim l_index As LongInt = p_index
     Dim l_image As LongInt = p_image
@@ -241,7 +241,7 @@ Function ImageModifierUtil__m_copy_4__pAIOO(ByVal this_ As LongInt, ByVal p_imag
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_drawImage_4__hOIII(l_graphics, l_image, 0, 0, Anchor__sget_TOP_LEFT())
+        jm_drawImage_4__hOIII__xImage_int_int_int(l_graphics, l_image, 0, 0, Anchor__sget_TOP_LEFT())
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -268,12 +268,12 @@ Function ImageModifierUtil__m_reset_0(ByVal this_ As LongInt) As LongInt
     Dim l_size As LongInt = jr_alen(ImageModifierUtil__uget_alphaArray(this_))
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N81621 As Boolean = True
+        Dim jfirst_N81726 As Boolean = True
         Do
-            If (Not jfirst_N81621) Then
+            If (Not jfirst_N81726) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N81621 = False
+            jfirst_N81726 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -314,7 +314,7 @@ Function ImageModifierUtil_1__new_5(ByVal p_jouter As LongInt, ByVal p_c_image A
     End If
     Return this_
 End Function
-Function ImageModifierUtil_1__m_onSuccess_1__pO(ByVal this_ As LongInt, ByVal p_resource As LongInt) As LongInt
+Function ImageModifierUtil_1__m_onSuccess_1__pO__xAny(ByVal this_ As LongInt, ByVal p_resource As LongInt) As LongInt
     Dim l_resource As LongInt = p_resource
     Dim l_logUtil As LongInt = LogUtil__s_getInstance_0()
     If (jexc <> 0) Then
@@ -324,13 +324,13 @@ Function ImageModifierUtil_1__m_onSuccess_1__pO(ByVal this_ As LongInt, ByVal p_
     If (jexc <> 0) Then
         Return 0
     End If
-    ImageModifierUtil_1__u_copy_4__hAIOO(this_, ImageModifierUtil_1__uget_c_imageArray(this_), ImageModifierUtil_1__uget_c_index(this_), ImageModifierUtil_1__uget_c_image(this_), ImageModifierUtil_1__uget_c_image3(this_))
+    ImageModifierUtil_1__u_copy_4__hAIOO__xImageA_int_Image_Image(this_, ImageModifierUtil_1__uget_c_imageArray(this_), ImageModifierUtil_1__uget_c_index(this_), ImageModifierUtil_1__uget_c_image(this_), ImageModifierUtil_1__uget_c_image3(this_))
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function ImageModifierUtil_1__m_onFailure_1__pO(ByVal this_ As LongInt, ByVal p_e As LongInt) As LongInt
+Function ImageModifierUtil_1__m_onFailure_1__pO__xThrowable(ByVal this_ As LongInt, ByVal p_e As LongInt) As LongInt
     Dim l_e As LongInt = p_e
     Dim l_logUtil As LongInt = LogUtil__s_getInstance_0()
     If (jexc <> 0) Then

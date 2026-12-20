@@ -44,7 +44,7 @@ Function DamageWeaponLayer__init_11(ByVal this_ As LongInt, ByVal p_name As Long
         Return 0
     End If
     DamageWeaponLayer__initFields(this_)
-    jm_setCollidableInferface_1__hO(this_, CollidableDamageWeaponBehavior__new_1(1))
+    jm_setCollidableInferface_1__hO__xCollidableDamageWeaponBehavior(this_, CollidableDamageWeaponBehavior__new_1(1))
     If (jexc <> 0) Then
         Return 0
     End If

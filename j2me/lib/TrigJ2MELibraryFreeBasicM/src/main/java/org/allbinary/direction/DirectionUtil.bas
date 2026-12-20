@@ -109,12 +109,12 @@ Function DirectionUtil__new_0() As LongInt
     End If
     Return this_
 End Function
-Function DirectionUtil__m_getAngle_1__pO(ByVal this_ As LongInt, ByVal p_direction As LongInt) As LongInt
+Function DirectionUtil__m_getAngle_1__pO__xDirection(ByVal this_ As LongInt, ByVal p_direction As LongInt) As LongInt
     Dim l_direction As LongInt = p_direction
     Return jr_aget(DirectionUtil__uget_directionArray2(this_), jm_getValue_0(l_direction))
     Return 0
 End Function
-Function DirectionUtil__m_getFrameAngle_1__pO(ByVal this_ As LongInt, ByVal p_direction As LongInt) As LongInt
+Function DirectionUtil__m_getFrameAngle_1__pO__xDirection(ByVal this_ As LongInt, ByVal p_direction As LongInt) As LongInt
     Dim l_direction As LongInt = p_direction
     Return jr_aget(DirectionUtil__uget_directionArray(this_), jm_getValue_0(l_direction))
     Return 0

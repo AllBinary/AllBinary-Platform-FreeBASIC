@@ -58,12 +58,12 @@ Function IndexedAnimationToImageArrayUtil__s_getInstance_3__pIIO(ByVal p_width A
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N71234 As Boolean = True
+        Dim jfirst_N71261 As Boolean = True
         Do
-            If (Not jfirst_N71234) Then
+            If (Not jfirst_N71261) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N71234 = False
+            jfirst_N71261 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -71,7 +71,7 @@ Function IndexedAnimationToImageArrayUtil__s_getInstance_3__pIIO(ByVal p_width A
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jr_aset(l_imageArray, l_index, jm_getInstanceWH_3__hIIO(AnimationFrameToImageUtil__s_getInstance_0(), l_width, l_height, l_sequentialAnimationInterface))
+            jr_aset(l_imageArray, l_index, jm_getInstanceWH_3__hIIO__xint_int_IndexedAnimation(AnimationFrameToImageUtil__s_getInstance_0(), l_width, l_height, l_sequentialAnimationInterface))
             If (jexc <> 0) Then
                 Exit Do
             End If

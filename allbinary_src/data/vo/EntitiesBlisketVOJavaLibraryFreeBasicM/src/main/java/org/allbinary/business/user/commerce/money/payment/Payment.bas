@@ -55,7 +55,7 @@ Function Payment__init_1(ByVal this_ As LongInt, ByVal p_payment As LongInt) As 
     If (jexc <> 0) Then
         Return 0
     End If
-    Payment__uset_number(this_, jm_decrypt_1__hO(SuperCrypt__new_1(jm_intValue_0(Integer__new_1(Payment__uget_encryption(this_)))), jm_get_1__hS(l_payment, PaymentData__sget_NUMBER())))
+    Payment__uset_number(this_, jm_decrypt_1__hO__xString(SuperCrypt__new_1(jm_intValue_0(Integer__new_1(Payment__uget_encryption(this_)))), jm_get_1__hS(l_payment, PaymentData__sget_NUMBER())))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -450,13 +450,13 @@ Function Payment__m_toHashMap_0(ByVal this_ As LongInt) As LongInt
     Return l_hashMap
     Return 0
 End Function
-Function Payment__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function Payment__m_toXmlNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Dim l_hashMap As LongInt = jm_toHashMap_0(this_)
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_node As LongInt = ModDomHelper__s_createNameValueNodes_3__hOSO(l_document, PaymentData__sget_PAYMENT(), l_hashMap)
+    Dim l_node As LongInt = ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap(l_document, PaymentData__sget_PAYMENT(), l_hashMap)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -475,7 +475,7 @@ Function Payment__m_toValidationInfoDoc_0(ByVal this_ As LongInt) As LongInt
     Return 0
     Return 0
 End Function
-Function Payment__m_toValidationInfoNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function Payment__m_toValidationInfoNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Return 0
     Return 0

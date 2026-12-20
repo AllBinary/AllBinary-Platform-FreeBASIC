@@ -56,7 +56,7 @@ Function FallingPickupLayer__new_1(ByVal p_remoteInfo As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function FallingPickupLayer__m_processTick_1__pO(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt) As LongInt
+Function FallingPickupLayer__m_processTick_1__pO__xAllBinaryLayerManager(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt) As LongInt
     Dim l_allBinaryLayerManager As LongInt = p_allBinaryLayerManager
     jm_setPosition_3__hUUU(this_, FallingPickupLayer__uget_x(this_), ji((FallingPickupLayer__uget_y(this_) + 1)), FallingPickupLayer__uget_z(this_))
     If (jexc <> 0) Then

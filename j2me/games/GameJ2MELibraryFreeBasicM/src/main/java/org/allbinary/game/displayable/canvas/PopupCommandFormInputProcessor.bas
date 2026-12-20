@@ -54,9 +54,9 @@ Function PopupCommandFormInputProcessor__m_processInput_1__pI(ByVal this_ As Lon
     Return CommandFormInputProcessor__m_processInput_1__hI(this_, l_key)
     Return 0
 End Function
-Function PopupCommandFormInputProcessor__m_processMotionInput_1__pO(ByVal this_ As LongInt, ByVal p_motionGestureEvent As LongInt) As LongInt
+Function PopupCommandFormInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent(ByVal this_ As LongInt, ByVal p_motionGestureEvent As LongInt) As LongInt
     Dim l_motionGestureEvent As LongInt = p_motionGestureEvent
-    CommandFormInputProcessor__m_processMotionInput_1__hO(this_, l_motionGestureEvent)
+    CommandFormInputProcessor__m_processMotionInput_1__hO__xMotionGestureEvent(this_, l_motionGestureEvent)
     If (jexc <> 0) Then
         Return 0
     End If

@@ -38,11 +38,11 @@ Function CategoryTag__init_0(ByVal this_ As LongInt) As LongInt
         Return 0
     End If
     CategoryTag__initFields(this_)
-    jm_setTagHelperFactory_1__hO(this_, CategoryHelperFactory__new_0())
+    jm_setTagHelperFactory_1__hO__xCategoryHelperFactory(this_, CategoryHelperFactory__new_0())
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setTagRequestHelperFactory_1__hO(this_, CategoryRequestHelperFactory__new_0())
+    jm_setTagRequestHelperFactory_1__hO__xCategoryRequestHelperFactory(this_, CategoryRequestHelperFactory__new_0())
     If (jexc <> 0) Then
         Return 0
     End If
@@ -160,7 +160,7 @@ Function CategoryTag__m_doStartTag_0(ByVal this_ As LongInt) As LongInt
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                If jt(jb((jm_compareTo_1__hU(jm_getCommand_0(this_), jgetf_VIEW(CategoryData__s_getInstance_0())) = 0))) Then
+                If jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this_), jgetf_VIEW(CategoryData__s_getInstance_0())) = 0))) Then
                     Dim l_output As LongInt = jm_viewCategory_0(this_)
                     If (jexc <> 0) Then
                         Exit Do
@@ -171,7 +171,7 @@ Function CategoryTag__m_doStartTag_0(ByVal this_ As LongInt) As LongInt
                             Exit Do
                         End If
                     End If
-                ElseIf jt(jb((jm_compareTo_1__hU(jm_getCommand_0(this_), jgetf_VIEW(CategoryData__s_getInstance_0())) = 0))) Then
+                ElseIf jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this_), jgetf_VIEW(CategoryData__s_getInstance_0())) = 0))) Then
                     Dim l_output As LongInt = jm_viewCategories_0(this_)
                     If (jexc <> 0) Then
                         Exit Do

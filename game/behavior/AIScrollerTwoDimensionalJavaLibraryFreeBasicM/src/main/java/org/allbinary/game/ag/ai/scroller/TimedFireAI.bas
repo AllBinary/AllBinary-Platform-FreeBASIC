@@ -64,7 +64,7 @@ Function TimedFireAI__new_3(ByVal p_delay As LongInt, ByVal p_ownerLayerInterfac
     End If
     Return this_
 End Function
-Function TimedFireAI__m_processAI_1__pO(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt) As LongInt
+Function TimedFireAI__m_processAI_1__pO__xAllBinaryLayerManager(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt) As LongInt
     Dim l_allBinaryLayerManager As LongInt = p_allBinaryLayerManager
     Dim l_timeFiredInterface As LongInt = jm_getOwnerLayerInterface_0(this_)
     If (jexc <> 0) Then

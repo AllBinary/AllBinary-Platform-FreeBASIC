@@ -59,7 +59,7 @@ Function OpenGLESImageDraw__s_getInstance_0() As LongInt
     Return OpenGLESImageDraw__sget_instance()
     Return 0
 End Function
-Function OpenGLESImageDraw__m_drawRegion_9__pOIDDDDIII(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_viewHeight As LongInt, ByVal p_x_src As LongInt, ByVal p_y_src As LongInt, ByVal p_width As LongInt, ByVal p_height As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt, ByVal p_z As LongInt) As LongInt
+Function OpenGLESImageDraw__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_viewHeight As LongInt, ByVal p_x_src As LongInt, ByVal p_y_src As LongInt, ByVal p_width As LongInt, ByVal p_height As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt, ByVal p_z As LongInt) As LongInt
     Dim l_gl As LongInt = p_gl
     Dim l_viewHeight As LongInt = p_viewHeight
     Dim l_x_src As LongInt = p_x_src
@@ -71,7 +71,7 @@ Function OpenGLESImageDraw__m_drawRegion_9__pOIDDDDIII(ByVal this_ As LongInt, B
     Dim l_z As LongInt = p_z
     Return 0
 End Function
-Function OpenGLESImageDraw__m_draw_4__pOIII(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt, ByVal p_z As LongInt) As LongInt
+Function OpenGLESImageDraw__m_draw_4__pOIII__xGL10_int_int_int(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt, ByVal p_z As LongInt) As LongInt
     Dim l_gl As LongInt = p_gl
     Dim l_x As LongInt = p_x
     Dim l_y As LongInt = p_y

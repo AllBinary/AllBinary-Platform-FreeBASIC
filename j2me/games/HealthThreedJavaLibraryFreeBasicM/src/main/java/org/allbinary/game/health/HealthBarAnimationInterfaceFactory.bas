@@ -44,7 +44,7 @@ Function HealthBarAnimationInterfaceFactory__new_0() As LongInt
     End If
     Return this_
 End Function
-Function HealthBarAnimationInterfaceFactory__m_getInstanceByLocation_2__pOI(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt, ByVal p_location As LongInt) As LongInt
+Function HealthBarAnimationInterfaceFactory__m_getInstanceByLocation_2__pOI__xAllBinaryLayer_int(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt, ByVal p_location As LongInt) As LongInt
     Dim l_layerInterface As LongInt = p_layerInterface
     Dim l_location As LongInt = p_location
     Return HealthBarThreedAnimation__new_2(l_layerInterface, l_location)
@@ -55,12 +55,12 @@ Function HealthBarAnimationInterfaceFactory__m_getInstance_1__pI(ByVal this_ As 
     Return 0
     Return 0
 End Function
-Function HealthBarAnimationInterfaceFactory__m_getInstanceAnimation_1__pO(ByVal this_ As LongInt, ByVal p_animationInterface As LongInt) As LongInt
+Function HealthBarAnimationInterfaceFactory__m_getInstanceAnimation_1__pO__xAnimation(ByVal this_ As LongInt, ByVal p_animationInterface As LongInt) As LongInt
     Dim l_animationInterface As LongInt = p_animationInterface
     Return 0
     Return 0
 End Function
-Function HealthBarAnimationInterfaceFactory__m_setInitialScale_1__pO(ByVal this_ As LongInt, ByVal p_scaleProperties As LongInt) As LongInt
+Function HealthBarAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties(ByVal this_ As LongInt, ByVal p_scaleProperties As LongInt) As LongInt
     Dim l_scaleProperties As LongInt = p_scaleProperties
     Return 0
 End Function

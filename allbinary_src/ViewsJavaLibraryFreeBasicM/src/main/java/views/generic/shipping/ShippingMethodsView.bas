@@ -58,7 +58,7 @@ Function ShippingMethodsView__new_1(ByVal p_transformInfoInterface As LongInt) A
     End If
     Return this_
 End Function
-Function ShippingMethodsView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function ShippingMethodsView__m_toXmlNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Do
         Dim l_shippingMethodsNode As LongInt = jm_createElement_1__hS(l_document, ShippingMethodsData__sget_SHIPPINGMETHODSORDERSUMMARIES())
@@ -91,12 +91,12 @@ Function ShippingMethodsView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_
         End If
         Scope
             Dim l_index As LongInt = 0
-            Dim jfirst_N73750 As Boolean = True
+            Dim jfirst_N74878 As Boolean = True
             Do
-                If (Not jfirst_N73750) Then
+                If (Not jfirst_N74878) Then
                     l_index = ji((l_index + 1))
                 End If
-                jfirst_N73750 = False
+                jfirst_N74878 = False
                 If (Not jt(jb((l_index < l_size)))) Then
                     Exit Do
                 End If
@@ -109,11 +109,11 @@ Function ShippingMethodsView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_
                     Exit Do
                 End If
                 Dim l_shippingView As LongInt = l_shipping
-                jm_appendChild_1__hU(l_shippingMethodNode, jm_toXmlNode_1__hO(l_shippingView, l_document))
+                jm_appendChild_1__hU(l_shippingMethodNode, jm_toXmlNode_1__hO__xDocument(l_shippingView, l_document))
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                Dim l_shippingCost As LongInt = jm_getCost_1__hO(l_shipping, l_order)
+                Dim l_shippingCost As LongInt = jm_getCost_1__hO__xOrderInterface(l_shipping, l_order)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -121,7 +121,7 @@ Function ShippingMethodsView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                Dim l_taxRate As LongInt = jm_getTaxRate_2__hOO(jm_getInstance_2__hUO(TaxFactory__s_getInstance_0(), ShippingMethodsView__uget_abeClientInformation(this_), ShippingMethodsView__uget_storeFrontInterface(this_)), l_streetAddress, ShippingMethodsView__uget_storeFrontInterface(this_))
+                Dim l_taxRate As LongInt = jm_getTaxRate_2__hOO__xStreetAddress_StoreFrontInterface(jm_getInstance_2__hUO(TaxFactory__s_getInstance_0(), ShippingMethodsView__uget_abeClientInformation(this_), ShippingMethodsView__uget_storeFrontInterface(this_)), l_streetAddress, ShippingMethodsView__uget_storeFrontInterface(this_))
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -145,7 +145,7 @@ Function ShippingMethodsView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                jm_multiply_1__hO(l_tax, l_taxRate)
+                jm_multiply_1__hO__xFloat(l_tax, l_taxRate)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -153,15 +153,15 @@ Function ShippingMethodsView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                jm_appendChild_1__hU(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, ShippingMethodsData__sget_SHIPPINGCOST(), jm_toString_0(l_shippingCost)))
+                jm_appendChild_1__hU(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, ShippingMethodsData__sget_SHIPPINGCOST(), jm_toString_0(l_shippingCost)))
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                jm_appendChild_1__hU(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, ShippingMethodsData__sget_TAXRATE(), jm_toString_0(l_taxRate)))
+                jm_appendChild_1__hU(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, ShippingMethodsData__sget_TAXRATE(), jm_toString_0(l_taxRate)))
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                jm_appendChild_1__hU(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, ShippingMethodsData__sget_SUBTOTAL(), jm_toString_0(l_subTotal)))
+                jm_appendChild_1__hU(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, ShippingMethodsData__sget_SUBTOTAL(), jm_toString_0(l_subTotal)))
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -169,15 +169,15 @@ Function ShippingMethodsView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                jm_appendChild_1__hU(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, ShippingMethodsData__sget_TOTAL(), jm_toString_0(l_total)))
+                jm_appendChild_1__hU(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, ShippingMethodsData__sget_TOTAL(), jm_toString_0(l_total)))
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                jm_appendChild_1__hU(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, jgetf_DEFAULT(EntryData__s_getInstance_0()), jm_getName_0(jm_getDefault_0(ShippingMethodsView__uget_shippingMethods(this_)))))
+                jm_appendChild_1__hU(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, jgetf_DEFAULT(EntryData__s_getInstance_0()), jm_getName_0(jm_getDefault_0(ShippingMethodsView__uget_shippingMethods(this_)))))
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                jm_appendChild_1__hO(l_shippingMethodsNode, l_shippingMethodNode)
+                jm_appendChild_1__hO__xNode(l_shippingMethodsNode, l_shippingMethodNode)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -209,7 +209,7 @@ Function ShippingMethodsView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_
     Return 0
 End Function
 Function ShippingMethodsView__m_addDomNodeInterfaces_0(ByVal this_ As LongInt) As LongInt
-    jm_addDomNodeInterface_1__hO(this_, this_)
+    jm_addDomNodeInterface_1__hO__xDomNodeInterface(this_, this_)
     If (jexc <> 0) Then
         Return 0
     End If

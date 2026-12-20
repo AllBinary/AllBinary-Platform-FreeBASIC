@@ -57,19 +57,19 @@ Function BasicMenuInputProcessor__new_3(ByVal p_gameKeyEventList As LongInt, ByV
     End If
     Return this_
 End Function
-Function BasicMenuInputProcessor__m_onMotionGestureEvent_1__pO(ByVal this_ As LongInt, ByVal p_motionGestureEvent As LongInt) As LongInt
+Function BasicMenuInputProcessor__m_onMotionGestureEvent_1__pO__xMotionGestureEvent(ByVal this_ As LongInt, ByVal p_motionGestureEvent As LongInt) As LongInt
     Dim l_motionGestureEvent As LongInt = p_motionGestureEvent
-    jm_add_1__hO(BasicMenuInputProcessor__uget_motionGestureEventList(this_), l_motionGestureEvent)
+    jm_add_1__hO__xMotionGestureEvent(BasicMenuInputProcessor__uget_motionGestureEventList(this_), l_motionGestureEvent)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function BasicMenuInputProcessor__m_onScrolledMotionGestureEvent_1__pO(ByVal this_ As LongInt, ByVal p_motionGestureEvent As LongInt) As LongInt
+Function BasicMenuInputProcessor__m_onScrolledMotionGestureEvent_1__pO__xMotionGestureEvent(ByVal this_ As LongInt, ByVal p_motionGestureEvent As LongInt) As LongInt
     Dim l_motionGestureEvent As LongInt = p_motionGestureEvent
     Return 0
 End Function
-Function BasicMenuInputProcessor__m_setCanvas_1__pO(ByVal this_ As LongInt, ByVal p_canvas As LongInt) As LongInt
+Function BasicMenuInputProcessor__m_setCanvas_1__pO__xMyCanvas(ByVal this_ As LongInt, ByVal p_canvas As LongInt) As LongInt
     Dim l_canvas As LongInt = p_canvas
     BasicMenuInputProcessor__uset_canvas(this_, l_canvas)
     Return 0

@@ -29,7 +29,7 @@ Function CollisionProcessor__new_0() As LongInt
     End If
     Return this_
 End Function
-Function CollisionProcessor__m_isCollision_2__pOO(ByVal this_ As LongInt, ByVal p_myLayer As LongInt, ByVal p_myLayer2 As LongInt) As LongInt
+Function CollisionProcessor__m_isCollision_2__pOO__xAllBinaryLayer_AllBinaryLayer(ByVal this_ As LongInt, ByVal p_myLayer As LongInt, ByVal p_myLayer2 As LongInt) As LongInt
     Dim l_myLayer As LongInt = p_myLayer
     Dim l_myLayer2 As LongInt = p_myLayer2
     Return 0

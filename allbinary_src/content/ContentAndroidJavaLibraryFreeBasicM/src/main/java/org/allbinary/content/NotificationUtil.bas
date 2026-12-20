@@ -81,7 +81,7 @@ Function NotificationUtil__new_0() As LongInt
     End If
     Return this_
 End Function
-Function NotificationUtil__m_notify_3__pOSS(ByVal this_ As LongInt, ByVal p_command As LongInt, ByVal p_resource As LongInt, ByVal p_message As LongInt) As LongInt
+Function NotificationUtil__m_notify_3__pOSS__xCommand_String_String(ByVal this_ As LongInt, ByVal p_command As LongInt, ByVal p_resource As LongInt, ByVal p_message As LongInt) As LongInt
     Dim l_command As LongInt = p_command
     Dim l_resource As LongInt = p_resource
     Dim l_message As LongInt = p_message
@@ -89,7 +89,7 @@ Function NotificationUtil__m_notify_3__pOSS(ByVal this_ As LongInt, ByVal p_comm
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_intent As LongInt = jm_getIntent_1__hO(CommandUriAction__s_getInstance_0(), l_command)
+    Dim l_intent As LongInt = jm_getIntent_1__hO__xCommand(CommandUriAction__s_getInstance_0(), l_command)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -102,7 +102,7 @@ Function NotificationUtil__m_notify_3__pOSS(ByVal this_ As LongInt, ByVal p_comm
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_pendingIntent As LongInt = PendingIntent__s_getActivity_4__hOIOI(l_context, 0, l_intent, IIf(jt(jb((l_SDK_VERSION > 22))), l_FLAG_IMMUTABLE, 0))
+    Dim l_pendingIntent As LongInt = PendingIntent__s_getActivity_4__hOIOI__xContext_int_Intent_int(l_context, 0, l_intent, IIf(jt(jb((l_SDK_VERSION > 22))), l_FLAG_IMMUTABLE, 0))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -117,7 +117,7 @@ Function NotificationUtil__m_notify_3__pOSS(ByVal this_ As LongInt, ByVal p_comm
         End If
         Return 0
     End If
-    jm_build_5__hOOSOO(NotificationUtil__uget_notificationBuilder(this_), l_context, l_command, l_message, l_integer, l_pendingIntent)
+    jm_build_5__hOOSOO__xContext_Command_String_Integer_PendingIntent(NotificationUtil__uget_notificationBuilder(this_), l_context, l_command, l_message, l_integer, l_pendingIntent)
     If (jexc <> 0) Then
         Return 0
     End If

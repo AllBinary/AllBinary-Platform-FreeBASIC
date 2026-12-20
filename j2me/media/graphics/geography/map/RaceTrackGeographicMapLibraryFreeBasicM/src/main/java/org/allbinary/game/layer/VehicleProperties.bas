@@ -53,7 +53,7 @@ Function VehicleProperties__m_getVehicleFrictionProperties_0(ByVal this_ As Long
     Return VehicleProperties__uget_vehicleFrictionProperties(this_)
     Return 0
 End Function
-Function VehicleProperties__m_setVehicleFrictionProperties_1__pO(ByVal this_ As LongInt, ByVal p_vehicleFrictionProperties As LongInt) As LongInt
+Function VehicleProperties__m_setVehicleFrictionProperties_1__pO__xVehicleFrictionProperties(ByVal this_ As LongInt, ByVal p_vehicleFrictionProperties As LongInt) As LongInt
     Dim l_vehicleFrictionProperties As LongInt = p_vehicleFrictionProperties
     VehicleProperties__uset_vehicleFrictionProperties(this_, l_vehicleFrictionProperties)
     Return 0

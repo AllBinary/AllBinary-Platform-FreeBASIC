@@ -73,19 +73,19 @@ Function ImageCopyUtil__new_0() As LongInt
     End If
     Return this_
 End Function
-Function ImageCopyUtil__m_createImageForRotation_1__pO(ByVal this_ As LongInt, ByVal p_originalImage As LongInt) As LongInt
+Function ImageCopyUtil__m_createImageForRotation_1__pO__xImage(ByVal this_ As LongInt, ByVal p_originalImage As LongInt) As LongInt
     Dim l_originalImage As LongInt = p_originalImage
-    Return jm_createImage_1__hO(this_, l_originalImage)
+    Return jm_createImage_1__hO__xImage(this_, l_originalImage)
     Return 0
 End Function
-Function ImageCopyUtil__m_createImage_1__pO(ByVal this_ As LongInt, ByVal p_originalImage As LongInt) As LongInt
+Function ImageCopyUtil__m_createImage_1__pO__xImage(ByVal this_ As LongInt, ByVal p_originalImage As LongInt) As LongInt
     Dim l_originalImage As LongInt = p_originalImage
     Dim l_image As LongInt = jm_createImageWH_2__hII(ImageCopyUtil__uget_imageCreationUtil(this_), jm_getWidth_0(l_originalImage), jm_getHeight_0(l_originalImage))
     If (jexc <> 0) Then
         Return 0
     End If
     If jt(jm_isMutable_0(l_image)) Then
-        jm_drawImage_4__hOIII(jm_getGraphics_0(l_image), l_originalImage, 0, 0, ImageCopyUtil__uget_anchor(this_))
+        jm_drawImage_4__hOIII__xImage_int_int_int(jm_getGraphics_0(l_image), l_originalImage, 0, 0, ImageCopyUtil__uget_anchor(this_))
         If (jexc <> 0) Then
             Return 0
         End If
@@ -98,7 +98,7 @@ Function ImageCopyUtil__m_createImage_1__pO(ByVal this_ As LongInt, ByVal p_orig
     End If
     Return 0
 End Function
-Function ImageCopyUtil__m_createImageScale_3__pODZ(ByVal this_ As LongInt, ByVal p_originalImage As LongInt, ByVal p_canvasScale As LongInt, ByVal p_resize As LongInt) As LongInt
+Function ImageCopyUtil__m_createImageScale_3__pODZ__xImage_float_boolean(ByVal this_ As LongInt, ByVal p_originalImage As LongInt, ByVal p_canvasScale As LongInt, ByVal p_resize As LongInt) As LongInt
     Dim l_originalImage As LongInt = p_originalImage
     Dim l_canvasScale As LongInt = p_canvasScale
     Dim l_resize As LongInt = p_resize
@@ -135,7 +135,7 @@ Function ImageCopyUtil__m_createImageScale_3__pODZ(ByVal this_ As LongInt, ByVal
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_drawImage_4__hOIII(l_graphics, l_originalImage, l_halfWidthDelta, l_halfHeightDelta, ImageCopyUtil__uget_anchor(this_))
+        jm_drawImage_4__hOIII__xImage_int_int_int(l_graphics, l_originalImage, l_halfWidthDelta, l_halfHeightDelta, ImageCopyUtil__uget_anchor(this_))
         If (jexc <> 0) Then
             Return 0
         End If

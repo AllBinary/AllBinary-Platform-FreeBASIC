@@ -92,7 +92,7 @@ Function JavaHelpUtil__m_getHelpSet_1__pS(ByVal this_ As LongInt, ByVal p_filePa
         If (jexc <> 0) Then
             Exit Do
         End If
-        Return jm_getHelpSet_1__hO(this_, l_helpSetURL)
+        Return jm_getHelpSet_1__hO__xURL(this_, l_helpSetURL)
         Exit Do
     Loop
     If ((jexc <> 0) AndAlso (jr_catch(jcid_Exception))) Then
@@ -109,7 +109,7 @@ Function JavaHelpUtil__m_getHelpSet_1__pS(ByVal this_ As LongInt, ByVal p_filePa
     End If
     Return 0
 End Function
-Function JavaHelpUtil__m_getHelpSet_1__pO(ByVal this_ As LongInt, ByVal p_url As LongInt) As LongInt
+Function JavaHelpUtil__m_getHelpSet_1__pO__xURL(ByVal this_ As LongInt, ByVal p_url As LongInt) As LongInt
     Dim l_url As LongInt = p_url
     Do
         Return HelpSet__new_2(0, l_url)
@@ -129,7 +129,7 @@ Function JavaHelpUtil__m_getHelpSet_1__pO(ByVal this_ As LongInt, ByVal p_url As
     End If
     Return 0
 End Function
-Function JavaHelpUtil__m_show_1__pO(ByVal this_ As LongInt, ByVal p_helpSet As LongInt) As LongInt
+Function JavaHelpUtil__m_show_1__pO__xHelpSet(ByVal this_ As LongInt, ByVal p_helpSet As LongInt) As LongInt
     Dim l_helpSet As LongInt = p_helpSet
     Do
         Dim l_helpBroker As LongInt = jm_createHelpBroker_0(l_helpSet)

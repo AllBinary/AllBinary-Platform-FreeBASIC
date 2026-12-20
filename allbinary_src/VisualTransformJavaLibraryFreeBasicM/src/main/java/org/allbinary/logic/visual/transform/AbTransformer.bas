@@ -59,12 +59,12 @@ Function AbTransformer__m_getTransformInfoInterface_0(ByVal this_ As LongInt) As
     Return AbTransformer__uget_transformInfoInterface(this_)
     Return 0
 End Function
-Function AbTransformer__m_setInputStream_1__pO(ByVal this_ As LongInt, ByVal p_inputStream As LongInt) As LongInt
+Function AbTransformer__m_setInputStream_1__pO__xInputStream(ByVal this_ As LongInt, ByVal p_inputStream As LongInt) As LongInt
     Dim l_inputStream As LongInt = p_inputStream
     AbTransformer__uset_inputStream(this_, l_inputStream)
     Return 0
 End Function
-Function AbTransformer__m_setURIResolver_1__pO(ByVal this_ As LongInt, ByVal p_uriResolver As LongInt) As LongInt
+Function AbTransformer__m_setURIResolver_1__pO__xURIResolver(ByVal this_ As LongInt, ByVal p_uriResolver As LongInt) As LongInt
     Dim l_uriResolver As LongInt = p_uriResolver
     AbTransformer__uset_uriResolver(this_, l_uriResolver)
     Return 0

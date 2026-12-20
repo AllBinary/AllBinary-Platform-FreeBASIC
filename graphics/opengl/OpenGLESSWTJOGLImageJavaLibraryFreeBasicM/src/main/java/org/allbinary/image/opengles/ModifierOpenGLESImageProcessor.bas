@@ -59,7 +59,7 @@ Function ModifierOpenGLESImageProcessor__s_getInstance_0() As LongInt
     Return ModifierOpenGLESImageProcessor__sget_instanceC()
     Return 0
 End Function
-Function ModifierOpenGLESImageProcessor__m_colorMask_5__pODDDD(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_red As LongInt, ByVal p_green As LongInt, ByVal p_blue As LongInt, ByVal p_alpha As LongInt) As LongInt
+Function ModifierOpenGLESImageProcessor__m_colorMask_5__pODDDD__xGL10_float_float_float_float(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_red As LongInt, ByVal p_green As LongInt, ByVal p_blue As LongInt, ByVal p_alpha As LongInt) As LongInt
     Dim l_gl As LongInt = p_gl
     Dim l_red As LongInt = p_red
     Dim l_green As LongInt = p_green

@@ -159,14 +159,14 @@ Function RegistrationConfiguration__m_write_0(ByVal this_ As LongInt) As LongInt
         Exit Do
     Loop
     Scope
-        Dim jsave_N71475 As LongInt = jexc
+        Dim jsave_N71595 As LongInt = jexc
         jexc = 0
-        jm_close_1__hO(StreamUtil__s_getInstance_0(), l_dataOutputStream)
+        jm_close_1__hO__xAbDataOutputStream(StreamUtil__s_getInstance_0(), l_dataOutputStream)
         If (jexc <> 0) Then
             Return 0
         End If
         If (jexc = 0) Then
-            jexc = jsave_N71475
+            jexc = jsave_N71595
         End If
     End Scope
     If (jexc <> 0) Then

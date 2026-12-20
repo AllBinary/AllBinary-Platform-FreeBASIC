@@ -102,43 +102,43 @@ Function TransformTemplateCustomizerUtil__m_getPageNameHack_2__pSS(ByVal this_ A
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_put_2__hAA(l_hashMap, jr_arrayOfN(1, CLngInt(jr_concat(l_viewName, l_SPACE))), l_ONE_EMPTY_STRING_ARRAY)
+    jm_put_2__hAA__xStringA_StringA(l_hashMap, jr_arrayOfN(1, CLngInt(jr_concat(l_viewName, l_SPACE))), l_ONE_EMPTY_STRING_ARRAY)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_put_2__hAA(l_hashMap, jr_arrayOfN(1, CLngInt(jr_concat(l_storeName, l_SPACE))), l_ONE_EMPTY_STRING_ARRAY)
+    jm_put_2__hAA__xStringA_StringA(l_hashMap, jr_arrayOfN(1, CLngInt(jr_concat(l_storeName, l_SPACE))), l_ONE_EMPTY_STRING_ARRAY)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_put_2__hAA(l_hashMap, jr_arrayOfN(1, CLngInt(TransformTemplateCustomizerUtil__uget_CUSTOMIZER_NAME(this_))), l_ONE_EMPTY_STRING_ARRAY)
+    jm_put_2__hAA__xStringA_StringA(l_hashMap, jr_arrayOfN(1, CLngInt(TransformTemplateCustomizerUtil__uget_CUSTOMIZER_NAME(this_))), l_ONE_EMPTY_STRING_ARRAY)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_put_2__hAA(l_hashMap, jr_arrayOfN(1, CLngInt(TransformTemplateCustomizerUtil__uget_BODY_VIEWNAMEKEY(this_))), l_ONE_EMPTY_STRING_ARRAY)
+    jm_put_2__hAA__xStringA_StringA(l_hashMap, jr_arrayOfN(1, CLngInt(TransformTemplateCustomizerUtil__uget_BODY_VIEWNAMEKEY(this_))), l_ONE_EMPTY_STRING_ARRAY)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_put_2__hAA(l_hashMap, jr_arrayOfN(1, CLngInt(TransformTemplateCustomizerUtil__uget_TITLE_VIEWNAMEKEY(this_))), l_ONE_EMPTY_STRING_ARRAY)
+    jm_put_2__hAA__xStringA_StringA(l_hashMap, jr_arrayOfN(1, CLngInt(TransformTemplateCustomizerUtil__uget_TITLE_VIEWNAMEKEY(this_))), l_ONE_EMPTY_STRING_ARRAY)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_put_2__hAA(l_hashMap, jr_arrayOfN(1, CLngInt(TransformTemplateCustomizerUtil__uget_GLOBALS_NEW(this_))), l_ONE_EMPTY_STRING_ARRAY)
+    jm_put_2__hAA__xStringA_StringA(l_hashMap, jr_arrayOfN(1, CLngInt(TransformTemplateCustomizerUtil__uget_GLOBALS_NEW(this_))), l_ONE_EMPTY_STRING_ARRAY)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_put_2__hAA(l_hashMap, jr_arrayOfN(1, CLngInt(TransformTemplateCustomizerUtil__uget_GLOBALS_INSERT(this_))), l_ONE_EMPTY_STRING_ARRAY)
+    jm_put_2__hAA__xStringA_StringA(l_hashMap, jr_arrayOfN(1, CLngInt(TransformTemplateCustomizerUtil__uget_GLOBALS_INSERT(this_))), l_ONE_EMPTY_STRING_ARRAY)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_put_2__hAA(l_hashMap, jr_arrayOfN(1, CLngInt(TransformTemplateCustomizerUtil__uget_GLOBALS_DELETE(this_))), l_ONE_EMPTY_STRING_ARRAY)
+    jm_put_2__hAA__xStringA_StringA(l_hashMap, jr_arrayOfN(1, CLngInt(TransformTemplateCustomizerUtil__uget_GLOBALS_DELETE(this_))), l_ONE_EMPTY_STRING_ARRAY)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_put_2__hAA(l_hashMap, jr_arrayOfN(1, CLngInt(TransformTemplateCustomizerUtil__uget_GLOBALS_EDIT(this_))), l_ONE_EMPTY_STRING_ARRAY)
+    jm_put_2__hAA__xStringA_StringA(l_hashMap, jr_arrayOfN(1, CLngInt(TransformTemplateCustomizerUtil__uget_GLOBALS_EDIT(this_))), l_ONE_EMPTY_STRING_ARRAY)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_put_2__hAA(l_hashMap, jr_arrayOfN(1, CLngInt(TransformTemplateCustomizerUtil__uget_GLOBALS_UPDATE(this_))), l_ONE_EMPTY_STRING_ARRAY)
+    jm_put_2__hAA__xStringA_StringA(l_hashMap, jr_arrayOfN(1, CLngInt(TransformTemplateCustomizerUtil__uget_GLOBALS_UPDATE(this_))), l_ONE_EMPTY_STRING_ARRAY)
     If (jexc <> 0) Then
         Return 0
     End If

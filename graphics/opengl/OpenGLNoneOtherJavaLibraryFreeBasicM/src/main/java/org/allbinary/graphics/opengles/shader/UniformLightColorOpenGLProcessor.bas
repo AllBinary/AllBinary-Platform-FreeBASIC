@@ -46,7 +46,7 @@ Function UniformLightColorOpenGLProcessor__new_2(ByVal p_shaderComposite As Long
     End If
     Return this_
 End Function
-Function UniformLightColorOpenGLProcessor__m_process_2__pOO(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_unused As LongInt) As LongInt
+Function UniformLightColorOpenGLProcessor__m_process_2__pOO__xGL10_Any(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_unused As LongInt) As LongInt
     Dim l_gl As LongInt = p_gl
     Dim l_unused As LongInt = p_unused
     Return 0

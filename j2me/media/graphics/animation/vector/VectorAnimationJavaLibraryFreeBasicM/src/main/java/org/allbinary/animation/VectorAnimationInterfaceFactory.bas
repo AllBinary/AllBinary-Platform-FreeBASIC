@@ -42,7 +42,7 @@ Function VectorAnimationInterfaceFactory__init_3(ByVal this_ As LongInt, ByVal p
     End If
     VectorAnimationInterfaceFactory__initFields(this_)
     VectorAnimationInterfaceFactory__uset_currentPoints(this_, l_currentPoints)
-    jm_setBasicColorP_1__hO(this_, l_basicColor)
+    jm_setBasicColorP_1__hO__xBasicColor(this_, l_basicColor)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -63,7 +63,7 @@ Function VectorAnimationInterfaceFactory__m_getInstance_1__pI(ByVal this_ As Lon
     Return VectorAnimation__new_3(VectorAnimationInterfaceFactory__uget_currentPoints(this_), jm_getBasicColorP_0(this_), jm_getOrCreateInstance_0(VectorAnimationInterfaceFactory__uget_animationBehaviorFactory(this_)))
     Return 0
 End Function
-Function VectorAnimationInterfaceFactory__m_setBasicColorP_1__pO(ByVal this_ As LongInt, ByVal p_basicColor As LongInt) As LongInt
+Function VectorAnimationInterfaceFactory__m_setBasicColorP_1__pO__xBasicColor(ByVal this_ As LongInt, ByVal p_basicColor As LongInt) As LongInt
     Dim l_basicColor As LongInt = p_basicColor
     VectorAnimationInterfaceFactory__uset_basicColor(this_, l_basicColor)
     Return 0
@@ -72,7 +72,7 @@ Function VectorAnimationInterfaceFactory__m_getBasicColorP_0(ByVal this_ As Long
     Return VectorAnimationInterfaceFactory__uget_basicColor(this_)
     Return 0
 End Function
-Function VectorAnimationInterfaceFactory__m_setInitialScale_1__pO(ByVal this_ As LongInt, ByVal p_scaleProperties As LongInt) As LongInt
+Function VectorAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties(ByVal this_ As LongInt, ByVal p_scaleProperties As LongInt) As LongInt
     Dim l_scaleProperties As LongInt = p_scaleProperties
     Return 0
 End Function

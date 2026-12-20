@@ -77,7 +77,7 @@ Function RTSLayerCostAnimation__new_2(ByVal p_image As LongInt, ByVal p_layerInt
     End If
     Return this_
 End Function
-Function RTSLayerCostAnimation__m_updateMeasurement_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function RTSLayerCostAnimation__m_updateMeasurement_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_font As LongInt = jm_getFont_0(l_graphics)
     If (jexc <> 0) Then
@@ -97,7 +97,7 @@ Function RTSLayerCostAnimation__m_updateMeasurement_1__pO(ByVal this_ As LongInt
     End If
     Return 0
 End Function
-Function RTSLayerCostAnimation__m_onEvent_1__pO(ByVal this_ As LongInt, ByVal p_event As LongInt) As LongInt
+Function RTSLayerCostAnimation__m_onEvent_1__pO__xAllBinaryEventObject(ByVal this_ As LongInt, ByVal p_event As LongInt) As LongInt
     Dim l_event As LongInt = p_event
     ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this_)
     If (jexc <> 0) Then
@@ -105,7 +105,7 @@ Function RTSLayerCostAnimation__m_onEvent_1__pO(ByVal this_ As LongInt, ByVal p_
     End If
     Return 0
 End Function
-Function RTSLayerCostAnimation__m_onTechEvent_1__pO(ByVal this_ As LongInt, ByVal p_event As LongInt) As LongInt
+Function RTSLayerCostAnimation__m_onTechEvent_1__pO__xAllBinaryEventObject(ByVal this_ As LongInt, ByVal p_event As LongInt) As LongInt
     Dim l_event As LongInt = p_event
     Do
         jm_update_0(this_)
@@ -143,15 +143,15 @@ Function RTSLayerCostAnimation__m_update_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function RTSLayerCostAnimation__m_paintXY_3__pOII(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
+Function RTSLayerCostAnimation__m_paintXY_3__pOII__xGraphics_int_int(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_x As LongInt = p_x
     Dim l_y As LongInt = p_y
-    jm_process_1__hO(RTSLayerCostAnimation__uget_myFontProcessor(this_), l_graphics)
+    jm_process_1__hO__xGraphics(RTSLayerCostAnimation__uget_myFontProcessor(this_), l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If
-    Animation__m_paintXY_3__hOII(this_, l_graphics, l_x, l_y)
+    Animation__m_paintXY_3__hOII__xGraphics_int_int(this_, l_graphics, l_x, l_y)
     If (jexc <> 0) Then
         Return 0
     End If

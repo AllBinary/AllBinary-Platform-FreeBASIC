@@ -57,7 +57,7 @@ Function NullCompleteMotionGestureReceiver__new_0() As LongInt
     End If
     Return this_
 End Function
-Function NullCompleteMotionGestureReceiver__m_onMotionGestureCompleted_1__pO(ByVal this_ As LongInt, ByVal p_list As LongInt) As LongInt
+Function NullCompleteMotionGestureReceiver__m_onMotionGestureCompleted_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_list As LongInt) As LongInt
     Dim l_list As LongInt = p_list
     Return 0
 End Function

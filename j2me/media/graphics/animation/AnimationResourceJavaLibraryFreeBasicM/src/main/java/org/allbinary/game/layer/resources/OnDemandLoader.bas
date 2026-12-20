@@ -51,7 +51,7 @@ Function OnDemandLoader__new_3(ByVal p_onDemandResourcesFactory As LongInt, ByVa
     End If
     Return this_
 End Function
-Function OnDemandLoader__m_init_3__pOIS(ByVal this_ As LongInt, ByVal p_imageCache As LongInt, ByVal p_level As LongInt, ByVal p_loadingString As LongInt) As LongInt
+Function OnDemandLoader__m_init_3__pOIS__xImageCache_int_String(ByVal this_ As LongInt, ByVal p_imageCache As LongInt, ByVal p_level As LongInt, ByVal p_loadingString As LongInt) As LongInt
     Dim l_imageCache As LongInt = p_imageCache
     Dim l_level As LongInt = p_level
     Dim l_loadingString As LongInt = p_loadingString
@@ -63,7 +63,7 @@ Function OnDemandLoader__m_init_3__pOIS(ByVal this_ As LongInt, ByVal p_imageCac
         If jt(jm_isInitialized_0(OnDemandLoader__uget_resourceAnimationInterfaceFactoryInterfaceFactory(this_))) Then
             Return 0
         End If
-        jm_initAll_2__hOS(this_, l_imageCache, l_loadingString)
+        jm_initAll_2__hOS__xImageCache_String(this_, l_imageCache, l_loadingString)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -72,14 +72,14 @@ Function OnDemandLoader__m_init_3__pOIS(ByVal this_ As LongInt, ByVal p_imageCac
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_initLevel_4__hOOIS(this_, l_layerPlacementInterfaceBasicArrayListFactoryInterface, l_imageCache, l_level, l_loadingString)
+        jm_initLevel_4__hOOIS__xLayerPlacementInterfaceBasicArrayListFactoryInterface_ImageCache_int_String(this_, l_layerPlacementInterfaceBasicArrayListFactoryInterface, l_imageCache, l_level, l_loadingString)
         If (jexc <> 0) Then
             Return 0
         End If
     End If
     Return 0
 End Function
-Function OnDemandLoader__m_initAll_2__pOS(ByVal this_ As LongInt, ByVal p_imageCache As LongInt, ByVal p_loadingString As LongInt) As LongInt
+Function OnDemandLoader__m_initAll_2__pOS__xImageCache_String(ByVal this_ As LongInt, ByVal p_imageCache As LongInt, ByVal p_loadingString As LongInt) As LongInt
     Dim l_imageCache As LongInt = p_imageCache
     Dim l_loadingString As LongInt = p_loadingString
     Dim l_index As LongInt = 0
@@ -87,9 +87,9 @@ Function OnDemandLoader__m_initAll_2__pOS(ByVal this_ As LongInt, ByVal p_imageC
     Dim l_onDemandResources As LongInt = 0
     Scope
         Dim l_onDemandIndex As LongInt = jm_size_0(OnDemandLoader__uget_onDemandResourcesFactory(this_))
-        Dim jfirst_N70714 As Boolean = True
+        Dim jfirst_N70819 As Boolean = True
         Do
-            jfirst_N70714 = False
+            jfirst_N70819 = False
             If (Not jt(jb((jr_predec(l_onDemandIndex) >= 0)))) Then
                 Exit Do
             End If
@@ -110,7 +110,7 @@ Function OnDemandLoader__m_initAll_2__pOS(ByVal this_ As LongInt, ByVal p_imageC
     End If
     Return 0
 End Function
-Function OnDemandLoader__m_initLevel_4__pOOIS(ByVal this_ As LongInt, ByVal p_layerPlacementInterfaceBasicArrayListFactoryInterface As LongInt, ByVal p_imageCache As LongInt, ByVal p_level As LongInt, ByVal p_loadingString As LongInt) As LongInt
+Function OnDemandLoader__m_initLevel_4__pOOIS__xLayerPlacementInterfaceBasicArrayListFactoryInterface_ImageCache_int_String(ByVal this_ As LongInt, ByVal p_layerPlacementInterfaceBasicArrayListFactoryInterface As LongInt, ByVal p_imageCache As LongInt, ByVal p_level As LongInt, ByVal p_loadingString As LongInt) As LongInt
     Dim l_layerPlacementInterfaceBasicArrayListFactoryInterface As LongInt = p_layerPlacementInterfaceBasicArrayListFactoryInterface
     Dim l_imageCache As LongInt = p_imageCache
     Dim l_level As LongInt = p_level
@@ -132,9 +132,9 @@ Function OnDemandLoader__m_initLevel_4__pOOIS(ByVal this_ As LongInt, ByVal p_la
     Dim l_onDemandResources As LongInt = 0
     Scope
         Dim l_onDemandIndex As LongInt = jr_alen(l_onDemandArray)
-        Dim jfirst_N71338 As Boolean = True
+        Dim jfirst_N71443 As Boolean = True
         Do
-            jfirst_N71338 = False
+            jfirst_N71443 = False
             If (Not jt(jb((jr_predec(l_onDemandIndex) >= 0)))) Then
                 Exit Do
             End If

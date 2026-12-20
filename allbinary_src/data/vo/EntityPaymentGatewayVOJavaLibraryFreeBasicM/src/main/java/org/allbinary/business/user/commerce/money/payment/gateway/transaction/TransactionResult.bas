@@ -49,7 +49,7 @@ Function TransactionResult__init_1(ByVal this_ As LongInt, ByVal p_result As Lon
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_tokens As LongInt = jm_getTokensFromString_2__hSO(l_tokenizer, l_result, BasicArrayListD__new_0())
+        Dim l_tokens As LongInt = jm_getTokensFromString_2__hSO__xString_BasicArrayListD(l_tokenizer, l_result, BasicArrayListD__new_0())
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -57,11 +57,11 @@ Function TransactionResult__init_1(ByVal this_ As LongInt, ByVal p_result As Lon
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_hashtable As LongInt = jm_getTokens_1__hO(l_tokenizer2, l_tokens)
+        Dim l_hashtable As LongInt = jm_getTokens_1__hO__xBasicArrayList(l_tokenizer2, l_tokens)
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_putAll_1__hO(TransactionResult__uget_keyValuePairs(this_), l_hashtable)
+        jm_putAll_1__hO__xABHashtable(TransactionResult__uget_keyValuePairs(this_), l_hashtable)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -233,12 +233,12 @@ Function TransactionResult__m_getValues_0(ByVal this_ As LongInt) As LongInt
     End If
     Scope
         Dim l_i As LongInt = 0
-        Dim jfirst_N71551 As Boolean = True
+        Dim jfirst_N72777 As Boolean = True
         Do
-            If (Not jfirst_N71551) Then
+            If (Not jfirst_N72777) Then
                 l_i = ji((l_i + 1))
             End If
-            jfirst_N71551 = False
+            jfirst_N72777 = False
             If (Not jt(jb((l_i < l_size)))) Then
                 Exit Do
             End If

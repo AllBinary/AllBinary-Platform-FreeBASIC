@@ -96,7 +96,7 @@ Function FrameLog__m_addInfo_1__pS(ByVal this_ As LongInt, ByVal p_infoString As
     End If
     Return 0
 End Function
-Function FrameLog__m_addActions_1__pO(ByVal this_ As LongInt, ByVal p_vectorOfStrings As LongInt) As LongInt
+Function FrameLog__m_addActions_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_vectorOfStrings As LongInt) As LongInt
     Dim l_vectorOfStrings As LongInt = p_vectorOfStrings
     Dim l_size As LongInt = jm_size_0(l_vectorOfStrings)
     If (jexc <> 0) Then
@@ -113,7 +113,7 @@ Function FrameLog__m_addActions_1__pO(ByVal this_ As LongInt, ByVal p_vectorOfSt
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
-            jm_addAction_1__hO(this_, jm_get_1__hI(l_vectorOfStrings, l_index))
+            jm_addAction_1__hO__xString(this_, jm_get_1__hI(l_vectorOfStrings, l_index))
             If (jexc <> 0) Then
                 Exit Do
             End If

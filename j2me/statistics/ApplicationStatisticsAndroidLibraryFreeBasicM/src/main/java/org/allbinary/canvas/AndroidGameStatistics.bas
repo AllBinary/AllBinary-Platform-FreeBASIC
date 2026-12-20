@@ -85,7 +85,7 @@ Function AndroidGameStatistics__new_0() As LongInt
     End If
     Return this_
 End Function
-Function AndroidGameStatistics__m_initView_1__pO(ByVal this_ As LongInt, ByVal p_view As LongInt) As LongInt
+Function AndroidGameStatistics__m_initView_1__pO__xView(ByVal this_ As LongInt, ByVal p_view As LongInt) As LongInt
     Dim l_view As LongInt = p_view
     BaseGameStatistics__m_init_0(this_)
     If (jexc <> 0) Then

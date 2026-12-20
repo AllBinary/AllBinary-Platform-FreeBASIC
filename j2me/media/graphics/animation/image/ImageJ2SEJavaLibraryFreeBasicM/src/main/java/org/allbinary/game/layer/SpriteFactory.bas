@@ -64,7 +64,7 @@ Function SpriteFactory__s_getInstance_0() As LongInt
     Return SpriteFactory__sget_instance()
     Return 0
 End Function
-Function SpriteFactory__m_createSprite_3__pOII(ByVal this_ As LongInt, ByVal p_image As LongInt, ByVal p_frameWidth As LongInt, ByVal p_frameHeight As LongInt) As LongInt
+Function SpriteFactory__m_createSprite_3__pOII__xImage_int_int(ByVal this_ As LongInt, ByVal p_image As LongInt, ByVal p_frameWidth As LongInt, ByVal p_frameHeight As LongInt) As LongInt
     Dim l_image As LongInt = p_image
     Dim l_frameWidth As LongInt = p_frameWidth
     Dim l_frameHeight As LongInt = p_frameHeight

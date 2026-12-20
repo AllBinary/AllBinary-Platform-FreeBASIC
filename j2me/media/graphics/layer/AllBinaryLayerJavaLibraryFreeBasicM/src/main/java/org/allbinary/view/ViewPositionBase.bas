@@ -70,7 +70,7 @@ Function ViewPositionBase__m_getZ2_0(ByVal this_ As LongInt) As LongInt
     Return jm_getZ_0(this_)
     Return 0
 End Function
-Function ViewPositionBase__m_setAllbinaryLayer_1__pO(ByVal this_ As LongInt, ByVal p_allbinaryLayer As LongInt) As LongInt
+Function ViewPositionBase__m_setAllbinaryLayer_1__pO__xAny(ByVal this_ As LongInt, ByVal p_allbinaryLayer As LongInt) As LongInt
     Dim l_allbinaryLayer As LongInt = p_allbinaryLayer
     Return 0
 End Function

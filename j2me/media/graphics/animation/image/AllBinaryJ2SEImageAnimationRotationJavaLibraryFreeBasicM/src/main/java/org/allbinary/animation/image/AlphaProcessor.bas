@@ -59,13 +59,13 @@ Function AlphaProcessor__s_getInstance_0() As LongInt
     Return AlphaProcessor__sget_instanceC()
     Return 0
 End Function
-Function AlphaProcessor__m_updateAlpha_5__pOOOII(ByVal this_ As LongInt, ByVal p_imageModifierUtil As LongInt, ByVal p_originalImage As LongInt, ByVal p_imageToShow As LongInt, ByVal p_index As LongInt, ByVal p_alpha As LongInt) As LongInt
+Function AlphaProcessor__m_updateAlpha_5__pOOOII__xImageModifierUtil_Image_Image_int_int(ByVal this_ As LongInt, ByVal p_imageModifierUtil As LongInt, ByVal p_originalImage As LongInt, ByVal p_imageToShow As LongInt, ByVal p_index As LongInt, ByVal p_alpha As LongInt) As LongInt
     Dim l_imageModifierUtil As LongInt = p_imageModifierUtil
     Dim l_originalImage As LongInt = p_originalImage
     Dim l_imageToShow As LongInt = p_imageToShow
     Dim l_index As LongInt = p_index
     Dim l_alpha As LongInt = p_alpha
-    jm_setAlpha_4__hOOII(l_imageModifierUtil, l_originalImage, l_imageToShow, l_index, l_alpha)
+    jm_setAlpha_4__hOOII__xImage_Image_int_int(l_imageModifierUtil, l_originalImage, l_imageToShow, l_index, l_alpha)
     If (jexc <> 0) Then
         Return 0
     End If

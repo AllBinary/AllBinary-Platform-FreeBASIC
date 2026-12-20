@@ -59,7 +59,7 @@ Function HighScores__new_3(ByVal p_name As LongInt, ByVal p_heading As LongInt, 
     End If
     Return this_
 End Function
-Function HighScores__m_setList_1__pO(ByVal this_ As LongInt, ByVal p_orderedHighScoresList As LongInt) As LongInt
+Function HighScores__m_setList_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_orderedHighScoresList As LongInt) As LongInt
     Dim l_orderedHighScoresList As LongInt = p_orderedHighScoresList
     HighScores__uset_orderedHighScoresList(this_, l_orderedHighScoresList)
     Return 0
@@ -76,9 +76,9 @@ Function HighScores__m_getTotal_0(ByVal this_ As LongInt) As LongInt
     Return jm_size_0(jm_getList_0(this_))
     Return 0
 End Function
-Function HighScores__m_addHighScore_1__pO(ByVal this_ As LongInt, ByVal p_newHighScore As LongInt) As LongInt
+Function HighScores__m_addHighScore_1__pO__xHighScore(ByVal this_ As LongInt, ByVal p_newHighScore As LongInt) As LongInt
     Dim l_newHighScore As LongInt = p_newHighScore
-    jm_add_1__hO(HighScores__uget_orderedHighScoresList(this_), l_newHighScore)
+    jm_add_1__hO__xHighScore(HighScores__uget_orderedHighScoresList(this_), l_newHighScore)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -96,7 +96,7 @@ Function HighScores__m_getColumnTwoHeading_0(ByVal this_ As LongInt) As LongInt
     Return HighScores__uget_columnTwoHeading(this_)
     Return 0
 End Function
-Function HighScores__m_isBestScore_1__pO(ByVal this_ As LongInt, ByVal p_newHighScore As LongInt) As LongInt
+Function HighScores__m_isBestScore_1__pO__xHighScore(ByVal this_ As LongInt, ByVal p_newHighScore As LongInt) As LongInt
     Dim l_newHighScore As LongInt = p_newHighScore
     Return 0
     Return 0

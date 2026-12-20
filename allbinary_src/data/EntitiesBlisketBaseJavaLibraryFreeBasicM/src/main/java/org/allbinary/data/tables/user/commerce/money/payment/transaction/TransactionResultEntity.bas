@@ -65,7 +65,7 @@ Function TransactionResultEntity__m_remove_2__pSS(ByVal this_ As LongInt, ByVal 
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_put_2__hSO(l_whereHashMap, OrderData__sget_ID(), l_orderNumber)
+        jm_put_2__hSO__xString_String(l_whereHashMap, OrderData__sget_ID(), l_orderNumber)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -73,7 +73,7 @@ Function TransactionResultEntity__m_remove_2__pSS(ByVal this_ As LongInt, ByVal 
         If (jexc <> 0) Then
             Exit Do
         End If
-        AbSqlBean__m_deleteWhere_1__hO(this_, l_whereHashMap)
+        AbSqlBean__m_deleteWhere_1__hO__xHashMap(this_, l_whereHashMap)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -100,7 +100,7 @@ Function TransactionResultEntity__m_remove_2__pSS(ByVal this_ As LongInt, ByVal 
     End If
     Return 0
 End Function
-Function TransactionResultEntity__m_add_3__pSSO(ByVal this_ As LongInt, ByVal p_userName As LongInt, ByVal p_orderNumber As LongInt, ByVal p_transactionResultInterface As LongInt) As LongInt
+Function TransactionResultEntity__m_add_3__pSSO__xString_String_TransactionResultInterface(ByVal this_ As LongInt, ByVal p_userName As LongInt, ByVal p_orderNumber As LongInt, ByVal p_transactionResultInterface As LongInt) As LongInt
     Dim l_userName As LongInt = p_userName
     Dim l_orderNumber As LongInt = p_orderNumber
     Dim l_transactionResultInterface As LongInt = p_transactionResultInterface
@@ -137,7 +137,7 @@ Function TransactionResultEntity__m_add_3__pSSO(ByVal this_ As LongInt, ByVal p_
         If (jexc <> 0) Then
             Exit Do
         End If
-        AbSqlBean__m_insert_1__hO(this_, l_values)
+        AbSqlBean__m_insert_1__hO__xBasicArrayList(this_, l_values)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -179,7 +179,7 @@ Function TransactionResultEntity__m_getTransactionResultInterface_1__pS(ByVal th
         If (jexc <> 0) Then
             Exit Do
         End If
-        l_resultHashMap = AbSqlBean__m_getRow_1__hO(this_, l_updateKeyAndValue)
+        l_resultHashMap = AbSqlBean__m_getRow_1__hO__xHashMap(this_, l_updateKeyAndValue)
         If (jexc <> 0) Then
             Exit Do
         End If

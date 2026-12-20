@@ -61,9 +61,9 @@ Function SaveMotionRectanglesResultsWorker__m_getMotionRectanglesVector_0(ByVal 
     Return SaveMotionRectanglesResultsWorker__uget_motionRectanglesVector(this_)
     Return 0
 End Function
-Function SaveMotionRectanglesResultsWorker__m_onMotionRectanglesImageComparisonResultsEvent_1__pO(ByVal this_ As LongInt, ByVal p_motionRectanglesResultsEvent As LongInt) As LongInt
+Function SaveMotionRectanglesResultsWorker__m_onMotionRectanglesImageComparisonResultsEvent_1__pO__xMotionRectanglesResultsEvent(ByVal this_ As LongInt, ByVal p_motionRectanglesResultsEvent As LongInt) As LongInt
     Dim l_motionRectanglesResultsEvent As LongInt = p_motionRectanglesResultsEvent
-    jm_add_1__hO(jm_getMotionRectanglesVector_0(this_), l_motionRectanglesResultsEvent)
+    jm_add_1__hO__xMotionRectanglesResultsEvent(jm_getMotionRectanglesVector_0(this_), l_motionRectanglesResultsEvent)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -73,9 +73,9 @@ Function SaveMotionRectanglesResultsWorker__m_onMotionRectanglesImageComparisonR
     End If
     Return 0
 End Function
-Function SaveMotionRectanglesResultsWorker__m_onEvent_1__pO(ByVal this_ As LongInt, ByVal p_allBinaryEventObject As LongInt) As LongInt
+Function SaveMotionRectanglesResultsWorker__m_onEvent_1__pO__xAllBinaryEventObject(ByVal this_ As LongInt, ByVal p_allBinaryEventObject As LongInt) As LongInt
     Dim l_allBinaryEventObject As LongInt = p_allBinaryEventObject
-    jm_onMotionRectanglesImageComparisonResultsEvent_1__hO(this_, l_allBinaryEventObject)
+    jm_onMotionRectanglesImageComparisonResultsEvent_1__hO__xMotionRectanglesResultsEvent(this_, l_allBinaryEventObject)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -120,7 +120,7 @@ Function SaveMotionRectanglesResultsWorker__m_run_0(ByVal this_ As LongInt) As L
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_remove_1__hO(jm_getMotionRectanglesVector_0(this_), l_motionRectangles)
+        jm_remove_1__hO__xMotionRectangles(jm_getMotionRectanglesVector_0(this_), l_motionRectangles)
         If (jexc <> 0) Then
             Exit Do
         End If

@@ -77,9 +77,9 @@ Function LifePickedUpLayerInterfaceFactory__s_getInstance_0() As LongInt
     Return LifePickedUpLayerInterfaceFactory__sget_pickedUpLayerInterfaceFactoryInterface()
     Return 0
 End Function
-Function LifePickedUpLayerInterfaceFactory__m_process_1__pO(ByVal this_ As LongInt, ByVal p_sourceLayerInterface As LongInt) As LongInt
+Function LifePickedUpLayerInterfaceFactory__m_process_1__pO__xAllBinaryLayer(ByVal this_ As LongInt, ByVal p_sourceLayerInterface As LongInt) As LongInt
     Dim l_sourceLayerInterface As LongInt = p_sourceLayerInterface
-    jm_visit_1__hO(LifePickedUpLayerInterfaceFactory__uget_pool(this_), l_sourceLayerInterface)
+    jm_visit_1__hO__xAllBinaryLayer(LifePickedUpLayerInterfaceFactory__uget_pool(this_), l_sourceLayerInterface)
     If (jexc <> 0) Then
         Return 0
     End If

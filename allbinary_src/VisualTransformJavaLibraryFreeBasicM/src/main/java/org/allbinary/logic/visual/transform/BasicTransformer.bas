@@ -60,7 +60,7 @@ Function BasicTransformer__new_2(ByVal p_abeClientInformation As LongInt, ByVal 
     End If
     Return this_
 End Function
-Function BasicTransformer__m_setEncryptedTemplateFileAsInputStream_1__pO(ByVal this_ As LongInt, ByVal p_file As LongInt) As LongInt
+Function BasicTransformer__m_setEncryptedTemplateFileAsInputStream_1__pO__xAbFile(ByVal this_ As LongInt, ByVal p_file As LongInt) As LongInt
     Dim l_file As LongInt = p_file
     Dim l_outputStream As LongInt = 0
     Dim l_inputStream As LongInt = 0
@@ -69,11 +69,11 @@ Function BasicTransformer__m_setEncryptedTemplateFileAsInputStream_1__pO(ByVal t
         If (jexc <> 0) Then
             Exit Do
         End If
-        l_inputStream = AbFileInputStream__s_createFromAbFile_1__hO(l_file)
+        l_inputStream = AbFileInputStream__s_createFromAbFile_1__hO__xAbFile(l_file)
         If (jexc <> 0) Then
             Exit Do
         End If
-        l_outputStream = jm_get_3__hOOA(BasicTransformer__uget_streamUtil(this_), l_inputStream, l_outputStream, jr_newArray(16384))
+        l_outputStream = jm_get_3__hOOA__xAbFileInputStream_ByteArrayOutputStream_byteA(BasicTransformer__uget_streamUtil(this_), l_inputStream, l_outputStream, jr_newArray(16384))
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -91,11 +91,11 @@ Function BasicTransformer__m_setEncryptedTemplateFileAsInputStream_1__pO(ByVal t
                 Exit Do
             End If
         End If
-        jm_setInputStream_1__hO(this_, ByteArrayInputStream__new_1(l_decrypted))
+        jm_setInputStream_1__hO__xInputStream(this_, ByteArrayInputStream__new_1(l_decrypted))
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_setURIResolver_1__hO(this_, BasicUriResolver__new_1(jgetf_ENCRYPTED_EXTENSION(TransformInfoTemplateData__s_getInstance_0())))
+        jm_setURIResolver_1__hO__xURIResolver(this_, BasicUriResolver__new_1(jgetf_ENCRYPTED_EXTENSION(TransformInfoTemplateData__s_getInstance_0())))
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -136,18 +136,18 @@ Function BasicTransformer__m_setEncryptedTemplateFileAsInputStream_1__pO(ByVal t
         End If
     End If
     Scope
-        Dim jsave_N73428 As LongInt = jexc
+        Dim jsave_N73565 As LongInt = jexc
         jexc = 0
-        jm_close_1__hO(BasicTransformer__uget_streamUtil(this_), l_outputStream)
+        jm_close_1__hO__xByteArrayOutputStream(BasicTransformer__uget_streamUtil(this_), l_outputStream)
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_close_1__hO(BasicTransformer__uget_streamUtil(this_), l_inputStream)
+        jm_close_1__hO__xAbFileInputStream(BasicTransformer__uget_streamUtil(this_), l_inputStream)
         If (jexc <> 0) Then
             Return 0
         End If
         If (jexc = 0) Then
-            jexc = jsave_N73428
+            jexc = jsave_N73565
         End If
     End Scope
     If (jexc <> 0) Then
@@ -167,7 +167,7 @@ Function BasicTransformer__m_setEncryptedTemplateAsInputStream_0(ByVal this_ As 
         If (jexc <> 0) Then
             Exit Do
         End If
-        l_outputStream = jm_get_3__hOOA(BasicTransformer__uget_streamUtil(this_), l_inputStream, l_outputStream, jr_newArray(16384))
+        l_outputStream = jm_get_3__hOOA__xByteArrayInputStream_ByteArrayOutputStream_byteA(BasicTransformer__uget_streamUtil(this_), l_inputStream, l_outputStream, jr_newArray(16384))
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -185,11 +185,11 @@ Function BasicTransformer__m_setEncryptedTemplateAsInputStream_0(ByVal this_ As 
                 Exit Do
             End If
         End If
-        jm_setInputStream_1__hO(this_, ByteArrayInputStream__new_1(l_decrypted))
+        jm_setInputStream_1__hO__xInputStream(this_, ByteArrayInputStream__new_1(l_decrypted))
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_setURIResolver_1__hO(this_, BasicUriResolver__new_1(jgetf_ENCRYPTED_EXTENSION(TransformInfoTemplateData__s_getInstance_0())))
+        jm_setURIResolver_1__hO__xURIResolver(this_, BasicUriResolver__new_1(jgetf_ENCRYPTED_EXTENSION(TransformInfoTemplateData__s_getInstance_0())))
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -210,18 +210,18 @@ Function BasicTransformer__m_setEncryptedTemplateAsInputStream_0(ByVal this_ As 
         End If
     End If
     Scope
-        Dim jsave_N74571 As LongInt = jexc
+        Dim jsave_N74708 As LongInt = jexc
         jexc = 0
-        jm_close_1__hO(BasicTransformer__uget_streamUtil(this_), l_outputStream)
+        jm_close_1__hO__xByteArrayOutputStream(BasicTransformer__uget_streamUtil(this_), l_outputStream)
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_close_1__hO(BasicTransformer__uget_streamUtil(this_), l_inputStream)
+        jm_close_1__hO__xByteArrayInputStream(BasicTransformer__uget_streamUtil(this_), l_inputStream)
         If (jexc <> 0) Then
             Return 0
         End If
         If (jexc = 0) Then
-            jexc = jsave_N74571
+            jexc = jsave_N74708
         End If
     End Scope
     If (jexc <> 0) Then
@@ -316,7 +316,7 @@ Function BasicTransformer__m_setTemplateAsInputStream_0(ByVal this_ As LongInt) 
                     End If
                 End If
                 If jt(jm_isFile_0(l_encFile)) Then
-                    jm_setEncryptedTemplateFileAsInputStream_1__hO(this_, l_encFile)
+                    jm_setEncryptedTemplateFileAsInputStream_1__hO__xAbFile(this_, l_encFile)
                     If (jexc <> 0) Then
                         Exit Do
                     End If
@@ -339,7 +339,7 @@ Function BasicTransformer__m_setTemplateAsInputStream_0(ByVal this_ As LongInt) 
                         End If
                     End If
                     If jt(jm_isFile_0(l_file)) Then
-                        l_inputStream = AbFileInputStream__s_createFromAbFile_1__hO(l_file)
+                        l_inputStream = AbFileInputStream__s_createFromAbFile_1__hO__xAbFile(l_file)
                         If (jexc <> 0) Then
                             Exit Do
                         End If
@@ -347,7 +347,7 @@ Function BasicTransformer__m_setTemplateAsInputStream_0(ByVal this_ As LongInt) 
                         If (jexc <> 0) Then
                             Exit Do
                         End If
-                        l_outputStream = jm_get_3__hOOA(BasicTransformer__uget_streamUtil(this_), l_inputStream, l_outputStream, jr_newArray(16384))
+                        l_outputStream = jm_get_3__hOOA__xAbFileInputStream_ByteArrayOutputStream_byteA(BasicTransformer__uget_streamUtil(this_), l_inputStream, l_outputStream, jr_newArray(16384))
                         If (jexc <> 0) Then
                             Exit Do
                         End If
@@ -357,11 +357,11 @@ Function BasicTransformer__m_setTemplateAsInputStream_0(ByVal this_ As LongInt) 
                                 Exit Do
                             End If
                         End If
-                        jm_setInputStream_1__hO(this_, ByteArrayInputStream__new_1(jm_toByteArray_0(l_outputStream)))
+                        jm_setInputStream_1__hO__xInputStream(this_, ByteArrayInputStream__new_1(jm_toByteArray_0(l_outputStream)))
                         If (jexc <> 0) Then
                             Exit Do
                         End If
-                        jm_setURIResolver_1__hO(this_, BasicUriResolver__new_1(jgetf_UNCRYPTED_EXTENSION(l_transformInfoTemplateData)))
+                        jm_setURIResolver_1__hO__xURIResolver(this_, BasicUriResolver__new_1(jgetf_UNCRYPTED_EXTENSION(l_transformInfoTemplateData)))
                         If (jexc <> 0) Then
                             Exit Do
                         End If
@@ -390,7 +390,7 @@ Function BasicTransformer__m_setTemplateAsInputStream_0(ByVal this_ As LongInt) 
                     Exit Do
                 End If
                 If jt(jm_isFile_0(l_file)) Then
-                    jm_setEncryptedTemplateFileAsInputStream_1__hO(this_, l_file)
+                    jm_setEncryptedTemplateFileAsInputStream_1__hO__xAbFile(this_, l_file)
                     If (jexc <> 0) Then
                         Exit Do
                     End If
@@ -424,18 +424,18 @@ Function BasicTransformer__m_setTemplateAsInputStream_0(ByVal this_ As LongInt) 
         End If
     End If
     Scope
-        Dim jsave_N75535 As LongInt = jexc
+        Dim jsave_N75672 As LongInt = jexc
         jexc = 0
-        jm_close_1__hO(BasicTransformer__uget_streamUtil(this_), l_outputStream)
+        jm_close_1__hO__xByteArrayOutputStream(BasicTransformer__uget_streamUtil(this_), l_outputStream)
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_close_1__hO(BasicTransformer__uget_streamUtil(this_), l_inputStream)
+        jm_close_1__hO__xAbFileInputStream(BasicTransformer__uget_streamUtil(this_), l_inputStream)
         If (jexc <> 0) Then
             Return 0
         End If
         If (jexc = 0) Then
-            jexc = jsave_N75535
+            jexc = jsave_N75672
         End If
     End Scope
     If (jexc <> 0) Then

@@ -135,7 +135,7 @@ Function BasicTouchInputFactory__new_0() As LongInt
     End If
     Return this_
 End Function
-Function BasicTouchInputFactory__m_init_1__pO(ByVal this_ As LongInt, ByVal p_inputToGameKeyMapping As LongInt) As LongInt
+Function BasicTouchInputFactory__m_init_1__pO__xInputToGameKeyMapping(ByVal this_ As LongInt, ByVal p_inputToGameKeyMapping As LongInt) As LongInt
     Dim l_inputToGameKeyMapping As LongInt = p_inputToGameKeyMapping
     If jt(jnot(BasicTouchInputFactory__uget_initialized(this_))) Then
         BasicTouchInputFactory__uset_initialized(this_, 1)
@@ -198,7 +198,7 @@ Function BasicTouchInputFactory__m_init_1__pO(ByVal this_ As LongInt, ByVal p_in
     End If
     Return 0
 End Function
-Function BasicTouchInputFactory__m_updateAll_1__pO(ByVal this_ As LongInt, ByVal p_inputToGameKeyMapping As LongInt) As LongInt
+Function BasicTouchInputFactory__m_updateAll_1__pO__xInputToGameKeyMapping(ByVal this_ As LongInt, ByVal p_inputToGameKeyMapping As LongInt) As LongInt
     Dim l_inputToGameKeyMapping As LongInt = p_inputToGameKeyMapping
     jm_updateAllFromList_2__hOO(this_, BasicTouchInputFactory__uget_list(this_), l_inputToGameKeyMapping)
     If (jexc <> 0) Then
@@ -206,7 +206,7 @@ Function BasicTouchInputFactory__m_updateAll_1__pO(ByVal this_ As LongInt, ByVal
     End If
     Return 0
 End Function
-Function BasicTouchInputFactory__m_updateAllFromList_2__pOO(ByVal this_ As LongInt, ByVal p_list As LongInt, ByVal p_inputToGameKeyMapping As LongInt) As LongInt
+Function BasicTouchInputFactory__m_updateAllFromList_2__pOO__xBasicArrayList_InputToGameKeyMapping(ByVal this_ As LongInt, ByVal p_list As LongInt, ByVal p_inputToGameKeyMapping As LongInt) As LongInt
     Dim l_list As LongInt = p_list
     Dim l_inputToGameKeyMapping As LongInt = p_inputToGameKeyMapping
     jm_putF_3__hSOS(BasicTouchInputFactory__uget_logUtil(this_), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_size_0(l_list))), this_, jr_str(!"updateAll"))
@@ -229,7 +229,7 @@ Function BasicTouchInputFactory__m_updateAllFromList_2__pOO(ByVal this_ As LongI
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_update_1__hO(l_touchButtonInput, l_inputToGameKeyMapping)
+            jm_update_1__hO__xInputToGameKeyMapping(l_touchButtonInput, l_inputToGameKeyMapping)
             If (jexc <> 0) Then
                 Exit Do
             End If

@@ -43,15 +43,15 @@ Function MidletActivityBase__new_0() As LongInt
     End If
     Return this_
 End Function
-Function MidletActivityBase__m_onGameFeatureChange_1__pO(ByVal this_ As LongInt, ByVal p_gameFeatureEvent As LongInt) As LongInt
+Function MidletActivityBase__m_onGameFeatureChange_1__pO__xGameFeatureEvent(ByVal this_ As LongInt, ByVal p_gameFeatureEvent As LongInt) As LongInt
     Dim l_gameFeatureEvent As LongInt = p_gameFeatureEvent
     Return 0
 End Function
-Function MidletActivityBase__m_onEvent_1__pO(ByVal this_ As LongInt, ByVal p_eventObject As LongInt) As LongInt
+Function MidletActivityBase__m_onEvent_1__pO__xAllBinaryEventObject(ByVal this_ As LongInt, ByVal p_eventObject As LongInt) As LongInt
     Dim l_eventObject As LongInt = p_eventObject
     Return 0
 End Function
-Function MidletActivityBase__m_onGameInitialized_1__pO(ByVal this_ As LongInt, ByVal p_gameInitializedEvent As LongInt) As LongInt
+Function MidletActivityBase__m_onGameInitialized_1__pO__xGameInitializedEvent(ByVal this_ As LongInt, ByVal p_gameInitializedEvent As LongInt) As LongInt
     Dim l_gameInitializedEvent As LongInt = p_gameInitializedEvent
     Return 0
 End Function
@@ -60,11 +60,11 @@ Function MidletActivityBase__m_onSetProgress_2__pIS(ByVal this_ As LongInt, ByVa
     Dim l_text As LongInt = p_text
     Return 0
 End Function
-Function MidletActivityBase__m_onDismissProgress_1__pA(ByVal this_ As LongInt, ByVal p_animationSequence As LongInt) As LongInt
+Function MidletActivityBase__m_onDismissProgress_1__pA__xintA(ByVal this_ As LongInt, ByVal p_animationSequence As LongInt) As LongInt
     Dim l_animationSequence As LongInt = p_animationSequence
     Return 0
 End Function
-Function MidletActivityBase__m_onShowProgress_2__pZA(ByVal this_ As LongInt, ByVal p_indeterminate As LongInt, ByVal p_animationSequence As LongInt) As LongInt
+Function MidletActivityBase__m_onShowProgress_2__pZA__xboolean_intA(ByVal this_ As LongInt, ByVal p_indeterminate As LongInt, ByVal p_animationSequence As LongInt) As LongInt
     Dim l_indeterminate As LongInt = p_indeterminate
     Dim l_animationSequence As LongInt = p_animationSequence
     Return 0
@@ -83,11 +83,11 @@ Function MidletActivityBase__m_getView_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function MidletActivityBase__m_setKeyInputView_1__pO(ByVal this_ As LongInt, ByVal p_keyInputView As LongInt) As LongInt
+Function MidletActivityBase__m_setKeyInputView_1__pO__xView(ByVal this_ As LongInt, ByVal p_keyInputView As LongInt) As LongInt
     Dim l_keyInputView As LongInt = p_keyInputView
     Return 0
 End Function
-Function MidletActivityBase__m_onGenericMotionEvent_1__pO(ByVal this_ As LongInt, ByVal p_event As LongInt) As LongInt
+Function MidletActivityBase__m_onGenericMotionEvent_1__pO__xMotionEvent(ByVal this_ As LongInt, ByVal p_event As LongInt) As LongInt
     Dim l_event As LongInt = p_event
     jthrow(RuntimeException__new_0())
     If (jexc <> 0) Then

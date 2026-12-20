@@ -53,7 +53,7 @@ Function ImageComparisonSearch__init_3(ByVal this_ As LongInt, ByVal p_bufferedI
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setBufferedImages_1__hA(this_, jr_newArray(2))
+    jm_setBufferedImages_1__hA__xBufferedImageA(this_, jr_newArray(2))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -104,11 +104,11 @@ Function ImageComparisonSearch__init_3(ByVal this_ As LongInt, ByVal p_bufferedI
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_putF_3__hSOS(ImageComparisonSearch__uget_logUtil(this_), jr_concat(jr_str(!"1: "), jm_toString_1__hO(l_imageUtil, l_bufferedImage)), this_, jgetf_CONSTRUCTOR(ImageComparisonSearch__uget_commonStrings(this_)))
+        jm_putF_3__hSOS(ImageComparisonSearch__uget_logUtil(this_), jr_concat(jr_str(!"1: "), jm_toString_1__hO__xBufferedImage(l_imageUtil, l_bufferedImage)), this_, jgetf_CONSTRUCTOR(ImageComparisonSearch__uget_commonStrings(this_)))
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_putF_3__hSOS(ImageComparisonSearch__uget_logUtil(this_), jr_concat(jr_str(!"2: "), jm_toString_1__hO(l_imageUtil, l_bufferedImage2)), this_, jgetf_CONSTRUCTOR(ImageComparisonSearch__uget_commonStrings(this_)))
+        jm_putF_3__hSOS(ImageComparisonSearch__uget_logUtil(this_), jr_concat(jr_str(!"2: "), jm_toString_1__hO__xBufferedImage(l_imageUtil, l_bufferedImage2)), this_, jgetf_CONSTRUCTOR(ImageComparisonSearch__uget_commonStrings(this_)))
         If (jexc <> 0) Then
             Return 0
         End If
@@ -131,9 +131,9 @@ Function ImageComparisonSearch__m_getMatchingPercent_0(ByVal this_ As LongInt) A
     Return ImageComparisonSearch__uget_matchingPercent(this_)
     Return 0
 End Function
-Function ImageComparisonSearch__m_add_1__pO(ByVal this_ As LongInt, ByVal p_pixel As LongInt) As LongInt
+Function ImageComparisonSearch__m_add_1__pO__xPixelDelta(ByVal this_ As LongInt, ByVal p_pixel As LongInt) As LongInt
     Dim l_pixel As LongInt = p_pixel
-    jm_add_1__hO(ImageComparisonSearch__uget_nonMatchingPixelVector(this_), l_pixel)
+    jm_add_1__hO__xPixelDelta(ImageComparisonSearch__uget_nonMatchingPixelVector(this_), l_pixel)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -151,7 +151,7 @@ Function ImageComparisonSearch__m_getBufferedImages_0(ByVal this_ As LongInt) As
     Return ImageComparisonSearch__uget_bufferedImages(this_)
     Return 0
 End Function
-Function ImageComparisonSearch__m_setBufferedImages_1__pA(ByVal this_ As LongInt, ByVal p_bufferedImages As LongInt) As LongInt
+Function ImageComparisonSearch__m_setBufferedImages_1__pA__xBufferedImageA(ByVal this_ As LongInt, ByVal p_bufferedImages As LongInt) As LongInt
     Dim l_bufferedImages As LongInt = p_bufferedImages
     ImageComparisonSearch__uset_bufferedImages(this_, l_bufferedImages)
     Return 0

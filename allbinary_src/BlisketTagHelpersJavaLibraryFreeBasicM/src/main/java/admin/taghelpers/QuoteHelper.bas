@@ -78,7 +78,7 @@ Function QuoteHelper__new_2(ByVal p_hashMap As LongInt, ByVal p_pageContext As L
     End If
     Return this_
 End Function
-Function QuoteHelper__m_emailUser_1__pO(ByVal this_ As LongInt, ByVal p_quoteRequest As LongInt) As LongInt
+Function QuoteHelper__m_emailUser_1__pO__xQuoteRequest(ByVal this_ As LongInt, ByVal p_quoteRequest As LongInt) As LongInt
     Dim l_quoteRequest As LongInt = p_quoteRequest
     Dim l_user As LongInt = jm_getUser_1__hS(UserEntityFactory__s_getInstance_0(), jm_getUserName_0(l_quoteRequest))
     If (jexc <> 0) Then
@@ -123,7 +123,7 @@ Function QuoteHelper__m_emailUser_1__pO(ByVal this_ As LongInt, ByVal p_quoteReq
     End If
     Return 0
 End Function
-Function QuoteHelper__m_emailAdmins_1__pO(ByVal this_ As LongInt, ByVal p_quoteRequest As LongInt) As LongInt
+Function QuoteHelper__m_emailAdmins_1__pO__xQuoteRequest(ByVal this_ As LongInt, ByVal p_quoteRequest As LongInt) As LongInt
     Dim l_quoteRequest As LongInt = p_quoteRequest
     Dim l_adminEmailSubject As LongInt = jr_str(!"Quote Request")
     Dim l_stringBuffer As LongInt = StringMaker__new_0()
@@ -229,12 +229,12 @@ Function QuoteHelper__m_email_0(ByVal this_ As LongInt) As LongInt
         End If
         Scope
             Dim l_index As LongInt = 0
-            Dim jfirst_N79497 As Boolean = True
+            Dim jfirst_N79599 As Boolean = True
             Do
-                If (Not jfirst_N79497) Then
+                If (Not jfirst_N79599) Then
                     l_index = ji((l_index + 1))
                 End If
-                jfirst_N79497 = False
+                jfirst_N79599 = False
                 If (Not jt(jb((l_index < l_size)))) Then
                     Exit Do
                 End If
@@ -255,11 +255,11 @@ Function QuoteHelper__m_email_0(ByVal this_ As LongInt) As LongInt
             Exit Do
         End If
         If jt(jb((l_quoteRequest <> 0))) Then
-            jm_emailUser_1__hO(this_, l_quoteRequest)
+            jm_emailUser_1__hO__xQuoteRequest(this_, l_quoteRequest)
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_emailAdmins_1__hO(this_, l_quoteRequest)
+            jm_emailAdmins_1__hO__xQuoteRequest(this_, l_quoteRequest)
             If (jexc <> 0) Then
                 Exit Do
             End If

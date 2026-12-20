@@ -222,7 +222,7 @@ Function ProfileActionScriptItem__new_1(ByVal p_label As LongInt) As LongInt
     Return this_
 End Function
 Function ProfileActionScriptItem__m_init_0(ByVal this_ As LongInt) As LongInt
-    jm_setJPopupMenu_1__hO(this_, JPopupMenu__new_0())
+    jm_setJPopupMenu_1__hO__xJPopupMenu(this_, JPopupMenu__new_0())
     If (jexc <> 0) Then
         Return 0
     End If
@@ -242,17 +242,17 @@ Function ProfileActionScriptItem__m_init_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_add_1__hO(jm_getJPopupMenu_0(this_), l_jMenuItemEdit)
+    jm_add_1__hO__xJMenuItem(jm_getJPopupMenu_0(this_), l_jMenuItemEdit)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_add_1__hO(jm_getJPopupMenu_0(this_), l_jMenuItemDelete)
+    jm_add_1__hO__xJMenuItem(jm_getJPopupMenu_0(this_), l_jMenuItemDelete)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function ProfileActionScriptItem__m_process_1__pO(ByVal this_ As LongInt, ByVal p_frame As LongInt) As LongInt
+Function ProfileActionScriptItem__m_process_1__pO__xLong(ByVal this_ As LongInt, ByVal p_frame As LongInt) As LongInt
     Dim l_frame As LongInt = p_frame
     jthrow(RuntimeException__new_0())
     If (jexc <> 0) Then
@@ -271,7 +271,7 @@ Function ProfileActionScriptItem__m_showDialog_0(ByVal this_ As LongInt) As Long
     End If
     Return 0
 End Function
-Function ProfileActionScriptItem__m_actionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_actionEvent As LongInt) As LongInt
+Function ProfileActionScriptItem__m_actionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_actionEvent As LongInt) As LongInt
     Dim l_actionEvent As LongInt = p_actionEvent
     If jt(jb((jm_compareTo_1__hS(jm_getActionCommand_0(l_actionEvent), ProfileActionScriptItem__sget_EDIT()) = 0))) Then
         jm_showDialog_0(this_)
@@ -281,7 +281,7 @@ Function ProfileActionScriptItem__m_actionPerformed_1__pO(ByVal this_ As LongInt
     End If
     Return 0
 End Function
-Function ProfileActionScriptItem__m_setJPopupMenu_1__pO(ByVal this_ As LongInt, ByVal p_jPopupMenu As LongInt) As LongInt
+Function ProfileActionScriptItem__m_setJPopupMenu_1__pO__xJPopupMenu(ByVal this_ As LongInt, ByVal p_jPopupMenu As LongInt) As LongInt
     Dim l_jPopupMenu As LongInt = p_jPopupMenu
     ProfileActionScriptItem__uset_jPopupMenu(this_, l_jPopupMenu)
     Return 0

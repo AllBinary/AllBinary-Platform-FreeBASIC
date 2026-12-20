@@ -64,7 +64,7 @@ Function InputAutomationRobotBundleActivator__m_init_0(ByVal this_ As LongInt) A
     End If
     Return 0
 End Function
-Function InputAutomationRobotBundleActivator__m_registerAsService_1__pO(ByVal this_ As LongInt, ByVal p_bundleContext As LongInt) As LongInt
+Function InputAutomationRobotBundleActivator__m_registerAsService_1__pO__xBundleContext(ByVal this_ As LongInt, ByVal p_bundleContext As LongInt) As LongInt
     Dim l_bundleContext As LongInt = p_bundleContext
     OSGIActivatorUtil__s_registerAsService_3__hOOS(l_bundleContext, InputAutomationRobotBundleActivator__u_getServiceFactory_0(this_), jm_getName_0(jr_str(!"InputAutomationRobotServiceInterface")))
     If (jexc <> 0) Then
@@ -72,14 +72,14 @@ Function InputAutomationRobotBundleActivator__m_registerAsService_1__pO(ByVal th
     End If
     Return 0
 End Function
-Function InputAutomationRobotBundleActivator__m_getInputAutomationRobotChangeListener_1__pO(ByVal this_ As LongInt, ByVal p_context As LongInt) As LongInt
+Function InputAutomationRobotBundleActivator__m_getInputAutomationRobotChangeListener_1__pO__xBundleContext(ByVal this_ As LongInt, ByVal p_context As LongInt) As LongInt
     Dim l_context As LongInt = p_context
     Dim l_serviceReference As LongInt = jm_getServiceReference_1__hS(l_context, jm_getName_0(jr_str(!"InputAutomationRobotChangeListener")))
     If (jexc <> 0) Then
         Return 0
     End If
     If jt(jb((l_serviceReference <> 0))) Then
-        Dim l_inputAutomationRobotChangeListener As LongInt = jm_getService_1__hO(l_context, l_serviceReference)
+        Dim l_inputAutomationRobotChangeListener As LongInt = jm_getService_1__hO__xServiceReference(l_context, l_serviceReference)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -99,14 +99,14 @@ Function InputAutomationRobotBundleActivator__m_getInputAutomationRobotChangeLis
     End If
     Return 0
 End Function
-Function InputAutomationRobotBundleActivator__m_addRobots_1__pO(ByVal this_ As LongInt, ByVal p_context As LongInt) As LongInt
+Function InputAutomationRobotBundleActivator__m_addRobots_1__pO__xBundleContext(ByVal this_ As LongInt, ByVal p_context As LongInt) As LongInt
     Dim l_context As LongInt = p_context
     Do
         jm_putF_3__hSOS(InputAutomationRobotBundleActivator__uget_logUtil(this_), jgetf_START(InputAutomationRobotBundleActivator__uget_commonStrings(this_)), this_, jr_str(!"addRobots"))
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_inputAutomationRobotChangeListener As LongInt = jm_getInputAutomationRobotChangeListener_1__hO(this_, l_context)
+        Dim l_inputAutomationRobotChangeListener As LongInt = jm_getInputAutomationRobotChangeListener_1__hO__xBundleContext(this_, l_context)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -126,7 +126,7 @@ Function InputAutomationRobotBundleActivator__m_addRobots_1__pO(ByVal this_ As L
                     If (jexc <> 0) Then
                         Exit Do
                     End If
-                    jm_onAdd_1__hO(l_inputAutomationRobotChangeListener, l_inputAutomationRobotChangeEvent)
+                    jm_onAdd_1__hO__xInputAutomationRobotChangeEvent(l_inputAutomationRobotChangeListener, l_inputAutomationRobotChangeEvent)
                     If (jexc <> 0) Then
                         Exit Do
                     End If
@@ -151,14 +151,14 @@ Function InputAutomationRobotBundleActivator__m_addRobots_1__pO(ByVal this_ As L
     End If
     Return 0
 End Function
-Function InputAutomationRobotBundleActivator__m_removeRobots_1__pO(ByVal this_ As LongInt, ByVal p_context As LongInt) As LongInt
+Function InputAutomationRobotBundleActivator__m_removeRobots_1__pO__xBundleContext(ByVal this_ As LongInt, ByVal p_context As LongInt) As LongInt
     Dim l_context As LongInt = p_context
     Do
         jm_putF_3__hSOS(InputAutomationRobotBundleActivator__uget_logUtil(this_), jgetf_START(InputAutomationRobotBundleActivator__uget_commonStrings(this_)), this_, jr_str(!"removeRobots"))
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_inputAutomationRobotChangeListener As LongInt = jm_getInputAutomationRobotChangeListener_1__hO(this_, l_context)
+        Dim l_inputAutomationRobotChangeListener As LongInt = jm_getInputAutomationRobotChangeListener_1__hO__xBundleContext(this_, l_context)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -178,7 +178,7 @@ Function InputAutomationRobotBundleActivator__m_removeRobots_1__pO(ByVal this_ A
                     If (jexc <> 0) Then
                         Exit Do
                     End If
-                    jm_onRemove_1__hO(l_inputAutomationRobotChangeListener, l_inputAutomationRobotChangeEvent)
+                    jm_onRemove_1__hO__xInputAutomationRobotChangeEvent(l_inputAutomationRobotChangeListener, l_inputAutomationRobotChangeEvent)
                     If (jexc <> 0) Then
                         Exit Do
                     End If
@@ -203,29 +203,29 @@ Function InputAutomationRobotBundleActivator__m_removeRobots_1__pO(ByVal this_ A
     End If
     Return 0
 End Function
-Function InputAutomationRobotBundleActivator__m_start_1__pO(ByVal this_ As LongInt, ByVal p_context As LongInt) As LongInt
+Function InputAutomationRobotBundleActivator__m_start_1__pO__xBundleContext(ByVal this_ As LongInt, ByVal p_context As LongInt) As LongInt
     Dim l_context As LongInt = p_context
     jm_putF_3__hSOS(InputAutomationRobotBundleActivator__uget_logUtil(this_), jgetf_START(InputAutomationRobotBundleActivator__uget_commonStrings(this_)), this_, jgetf_START(InputAutomationRobotBundleActivator__uget_commonStrings(this_)))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addRobots_1__hO(this_, l_context)
+    jm_addRobots_1__hO__xBundleContext(this_, l_context)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_registerAsService_1__hO(this_, l_context)
+    jm_registerAsService_1__hO__xBundleContext(this_, l_context)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function InputAutomationRobotBundleActivator__m_stop_1__pO(ByVal this_ As LongInt, ByVal p_context As LongInt) As LongInt
+Function InputAutomationRobotBundleActivator__m_stop_1__pO__xBundleContext(ByVal this_ As LongInt, ByVal p_context As LongInt) As LongInt
     Dim l_context As LongInt = p_context
     jm_putF_3__hSOS(InputAutomationRobotBundleActivator__uget_logUtil(this_), jr_str(!"Stop"), this_, jgetf_START(InputAutomationRobotBundleActivator__uget_commonStrings(this_)))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_removeRobots_1__hO(this_, l_context)
+    jm_removeRobots_1__hO__xBundleContext(this_, l_context)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -235,7 +235,7 @@ Function InputAutomationRobotBundleActivator__m_getServiceFactory_0(ByVal this_ 
     Return InputAutomationRobotBundleActivator__uget_serviceFactory(this_)
     Return 0
 End Function
-Function InputAutomationRobotBundleActivator__m_setServiceFactory_1__pO(ByVal this_ As LongInt, ByVal p_serviceObject As LongInt) As LongInt
+Function InputAutomationRobotBundleActivator__m_setServiceFactory_1__pO__xServiceFactory(ByVal this_ As LongInt, ByVal p_serviceObject As LongInt) As LongInt
     Dim l_serviceObject As LongInt = p_serviceObject
     InputAutomationRobotBundleActivator__uset_serviceFactory(this_, l_serviceObject)
     Return 0
@@ -244,7 +244,7 @@ Function InputAutomationRobotBundleActivator__m_getInputRobotInterface_0(ByVal t
     Return InputAutomationRobotBundleActivator__uget_inputRobotInterface(this_)
     Return 0
 End Function
-Function InputAutomationRobotBundleActivator__m_setInputRobotInterface_1__pA(ByVal this_ As LongInt, ByVal p_inputRobotInterface As LongInt) As LongInt
+Function InputAutomationRobotBundleActivator__m_setInputRobotInterface_1__pA__xInputRobotInterfaceA(ByVal this_ As LongInt, ByVal p_inputRobotInterface As LongInt) As LongInt
     Dim l_inputRobotInterface As LongInt = p_inputRobotInterface
     InputAutomationRobotBundleActivator__uset_inputRobotInterface(this_, l_inputRobotInterface)
     Return 0

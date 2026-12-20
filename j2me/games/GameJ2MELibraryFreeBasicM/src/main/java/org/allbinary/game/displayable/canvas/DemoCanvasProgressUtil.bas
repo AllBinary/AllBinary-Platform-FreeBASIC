@@ -46,7 +46,7 @@ End Function
 Function DemoCanvasProgressUtil__s_showProgress_1__pO(ByVal p_demoCanvas As LongInt) As LongInt
     DemoCanvasProgressUtil__clinit()
     Dim l_demoCanvas As LongInt = p_demoCanvas
-    DemoCanvasProgressUtil__s_showProgressOptionallyInTheBackground_2__hOZ(l_demoCanvas, 0)
+    DemoCanvasProgressUtil__s_showProgressOptionallyInTheBackground_2__hOZ__xDemoCanvas_boolean(l_demoCanvas, 0)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -76,7 +76,7 @@ Function DemoCanvasProgressUtil__s_showProgressOptionallyInTheBackground_2__pOZ(
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setDefaultPaintableInterface_1__hO(l_demoCanvas, PaintableComposite__new_1(l_paintableArray))
+    jm_setDefaultPaintableInterface_1__hO__xPaintableComposite(l_demoCanvas, PaintableComposite__new_1(l_paintableArray))
     If (jexc <> 0) Then
         Return 0
     End If

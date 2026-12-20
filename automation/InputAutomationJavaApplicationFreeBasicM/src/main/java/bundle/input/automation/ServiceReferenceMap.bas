@@ -55,33 +55,33 @@ Function ServiceReferenceMap__m_isEmpty_0(ByVal this_ As LongInt) As LongInt
     Return 0
     Return 0
 End Function
-Function ServiceReferenceMap__m_containsKey_1__pO(ByVal this_ As LongInt, ByVal p_key As LongInt) As LongInt
+Function ServiceReferenceMap__m_containsKey_1__pO__xAny(ByVal this_ As LongInt, ByVal p_key As LongInt) As LongInt
     Dim l_key As LongInt = p_key
     Return 0
     Return 0
 End Function
-Function ServiceReferenceMap__m_containsValue_1__pO(ByVal this_ As LongInt, ByVal p_value As LongInt) As LongInt
+Function ServiceReferenceMap__m_containsValue_1__pO__xAny(ByVal this_ As LongInt, ByVal p_value As LongInt) As LongInt
     Dim l_value As LongInt = p_value
     Return 0
     Return 0
 End Function
-Function ServiceReferenceMap__m_get_1__pO(ByVal this_ As LongInt, ByVal p_key As LongInt) As LongInt
+Function ServiceReferenceMap__m_get_1__pO__xAny(ByVal this_ As LongInt, ByVal p_key As LongInt) As LongInt
     Dim l_key As LongInt = p_key
-    Return jm_getProperty_1__hO(ServiceReferenceMap__uget_serviceReference(this_), l_key)
+    Return jm_getProperty_1__hO__xString(ServiceReferenceMap__uget_serviceReference(this_), l_key)
     Return 0
 End Function
-Function ServiceReferenceMap__m_put_2__pOO(ByVal this_ As LongInt, ByVal p_key As LongInt, ByVal p_value As LongInt) As LongInt
+Function ServiceReferenceMap__m_put_2__pOO__xAny_Any(ByVal this_ As LongInt, ByVal p_key As LongInt, ByVal p_value As LongInt) As LongInt
     Dim l_key As LongInt = p_key
     Dim l_value As LongInt = p_value
     Return 0
     Return 0
 End Function
-Function ServiceReferenceMap__m_remove_1__pO(ByVal this_ As LongInt, ByVal p_key As LongInt) As LongInt
+Function ServiceReferenceMap__m_remove_1__pO__xAny(ByVal this_ As LongInt, ByVal p_key As LongInt) As LongInt
     Dim l_key As LongInt = p_key
     Return 0
     Return 0
 End Function
-Function ServiceReferenceMap__m_putAll_1__pO(ByVal this_ As LongInt, ByVal p_m As LongInt) As LongInt
+Function ServiceReferenceMap__m_putAll_1__pO__xMap(ByVal this_ As LongInt, ByVal p_m As LongInt) As LongInt
     Dim l_m As LongInt = p_m
     Return 0
 End Function

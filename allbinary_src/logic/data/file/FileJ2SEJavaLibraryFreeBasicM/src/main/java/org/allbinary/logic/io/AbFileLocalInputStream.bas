@@ -29,7 +29,7 @@ Function AbFileLocalInputStream__initFields(ByVal this_ As LongInt) As LongInt
 End Function
 Function AbFileLocalInputStream__init_1(ByVal this_ As LongInt, ByVal p_file As LongInt) As LongInt
     Dim l_file As LongInt = p_file
-    AbFileInputStream__init_1(this_, jm_getPath_0(AbFileNativeUtil__s_get_1__hO(l_file)))
+    AbFileInputStream__init_1(this_, jm_getPath_0(AbFileNativeUtil__s_get_1__hO__xAbFile(l_file)))
     If (jexc <> 0) Then
         Return 0
     End If

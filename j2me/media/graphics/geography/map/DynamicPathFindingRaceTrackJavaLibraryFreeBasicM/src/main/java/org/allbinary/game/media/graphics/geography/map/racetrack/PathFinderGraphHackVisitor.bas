@@ -53,25 +53,25 @@ Function PathFinderGraphHackVisitor__new_4(ByVal p_geographicMapInterface As Lon
     End If
     Return this_
 End Function
-Function PathFinderGraphHackVisitor__m_visit_3__pOOO(ByVal this_ As LongInt, ByVal p_graph As LongInt, ByVal p_startPathFindingNodeList As LongInt, ByVal p_endPathFindingNodeList As LongInt) As LongInt
+Function PathFinderGraphHackVisitor__m_visit_3__pOOO__xSimpleWeightedGraph_BasicArrayList_BasicArrayList(ByVal this_ As LongInt, ByVal p_graph As LongInt, ByVal p_startPathFindingNodeList As LongInt, ByVal p_endPathFindingNodeList As LongInt) As LongInt
     Dim l_graph As LongInt = p_graph
     Dim l_startPathFindingNodeList As LongInt = p_startPathFindingNodeList
     Dim l_endPathFindingNodeList As LongInt = p_endPathFindingNodeList
-    jm_fixStart_2__hOO(this_, l_graph, l_startPathFindingNodeList)
+    jm_fixStart_2__hOO__xSimpleWeightedGraph_BasicArrayList(this_, l_graph, l_startPathFindingNodeList)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_fixEnd_2__hOO(this_, l_graph, l_endPathFindingNodeList)
+    jm_fixEnd_2__hOO__xSimpleWeightedGraph_BasicArrayList(this_, l_graph, l_endPathFindingNodeList)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_fixOverPassEdges_1__hO(this_, l_graph)
+    jm_fixOverPassEdges_1__hO__xSimpleWeightedGraph(this_, l_graph)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function PathFinderGraphHackVisitor__m_fixStart_2__pOO(ByVal this_ As LongInt, ByVal p_graph As LongInt, ByVal p_startPathFindingNodeList As LongInt) As LongInt
+Function PathFinderGraphHackVisitor__m_fixStart_2__pOO__xSimpleWeightedGraph_BasicArrayList(ByVal this_ As LongInt, ByVal p_graph As LongInt, ByVal p_startPathFindingNodeList As LongInt) As LongInt
     Dim l_graph As LongInt = p_graph
     Dim l_startPathFindingNodeList As LongInt = p_startPathFindingNodeList
     Dim l_geographicMapCellPositionFactory As LongInt = jm_getGeographicMapCellPositionFactory_0(PathFinderGraphHackVisitor__uget_geographicMapInterface(this_))
@@ -84,12 +84,12 @@ Function PathFinderGraphHackVisitor__m_fixStart_2__pOO(ByVal this_ As LongInt, B
     End If
     Scope
         Dim l_index As LongInt = ji((jm_size_0(l_startPathFindingNodeList) - 1))
-        Dim jfirst_N71733 As Boolean = True
+        Dim jfirst_N72942 As Boolean = True
         Do
-            If (Not jfirst_N71733) Then
+            If (Not jfirst_N72942) Then
                 l_index = ji((l_index - 1))
             End If
-            jfirst_N71733 = False
+            jfirst_N72942 = False
             If (Not jt(jb((l_index >= 0)))) Then
                 Exit Do
             End If
@@ -112,7 +112,7 @@ Function PathFinderGraphHackVisitor__m_fixStart_2__pOO(ByVal this_ As LongInt, B
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                jm_removeEdge_2__hOO(l_graph, l_geographicMapCellPosition, l_geographicMapCellPositionNeighbor)
+                jm_removeEdge_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition(l_graph, l_geographicMapCellPosition, l_geographicMapCellPositionNeighbor)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -124,7 +124,7 @@ Function PathFinderGraphHackVisitor__m_fixStart_2__pOO(ByVal this_ As LongInt, B
     End If
     Return 0
 End Function
-Function PathFinderGraphHackVisitor__m_fixEnd_2__pOO(ByVal this_ As LongInt, ByVal p_graph As LongInt, ByVal p_endPathFindingNodeList As LongInt) As LongInt
+Function PathFinderGraphHackVisitor__m_fixEnd_2__pOO__xSimpleWeightedGraph_BasicArrayList(ByVal this_ As LongInt, ByVal p_graph As LongInt, ByVal p_endPathFindingNodeList As LongInt) As LongInt
     Dim l_graph As LongInt = p_graph
     Dim l_endPathFindingNodeList As LongInt = p_endPathFindingNodeList
     Dim l_geographicMapCellPositionFactory As LongInt = jm_getGeographicMapCellPositionFactory_0(PathFinderGraphHackVisitor__uget_geographicMapInterface(this_))
@@ -137,12 +137,12 @@ Function PathFinderGraphHackVisitor__m_fixEnd_2__pOO(ByVal this_ As LongInt, ByV
     End If
     Scope
         Dim l_index As LongInt = ji((jm_size_0(l_endPathFindingNodeList) - 1))
-        Dim jfirst_N72390 As Boolean = True
+        Dim jfirst_N73599 As Boolean = True
         Do
-            If (Not jfirst_N72390) Then
+            If (Not jfirst_N73599) Then
                 l_index = ji((l_index - 1))
             End If
-            jfirst_N72390 = False
+            jfirst_N73599 = False
             If (Not jt(jb((l_index >= 0)))) Then
                 Exit Do
             End If
@@ -151,7 +151,7 @@ Function PathFinderGraphHackVisitor__m_fixEnd_2__pOO(ByVal this_ As LongInt, ByV
                 Exit Do
             End If
             Dim l_geographicMapCellPosition As LongInt = jgetf_geographicMapCellPosition(l_endPathFindingNode)
-            jm_addVertex_1__hO(l_graph, l_geographicMapCellPosition)
+            jm_addVertex_1__hO__xGeographicMapCellPosition(l_graph, l_geographicMapCellPosition)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -169,7 +169,7 @@ Function PathFinderGraphHackVisitor__m_fixEnd_2__pOO(ByVal this_ As LongInt, ByV
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                jm_addEdge_2__hOO(l_graph, l_geographicMapCellPosition, l_geographicMapCellPositionNeighbor)
+                jm_addEdge_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition(l_graph, l_geographicMapCellPosition, l_geographicMapCellPositionNeighbor)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -181,7 +181,7 @@ Function PathFinderGraphHackVisitor__m_fixEnd_2__pOO(ByVal this_ As LongInt, ByV
     End If
     Return 0
 End Function
-Function PathFinderGraphHackVisitor__m_fixOverPassEdges_1__pO(ByVal this_ As LongInt, ByVal p_graph As LongInt) As LongInt
+Function PathFinderGraphHackVisitor__m_fixOverPassEdges_1__pO__xSimpleWeightedGraph(ByVal this_ As LongInt, ByVal p_graph As LongInt) As LongInt
     Dim l_graph As LongInt = p_graph
     Dim l_geographicMapCellPositionFactory As LongInt = jm_getGeographicMapCellPositionFactory_0(PathFinderGraphHackVisitor__uget_geographicMapInterface(this_))
     If (jexc <> 0) Then
@@ -194,12 +194,12 @@ Function PathFinderGraphHackVisitor__m_fixOverPassEdges_1__pO(ByVal this_ As Lon
     End If
     Scope
         Dim l_index As LongInt = ji((jr_alen(l_CellPositionArray) - 1))
-        Dim jfirst_N73138 As Boolean = True
+        Dim jfirst_N74347 As Boolean = True
         Do
-            If (Not jfirst_N73138) Then
+            If (Not jfirst_N74347) Then
                 l_index = ji((l_index - 1))
             End If
-            jfirst_N73138 = False
+            jfirst_N74347 = False
             If (Not jt(jb((l_index >= 0)))) Then
                 Exit Do
             End If
@@ -223,23 +223,23 @@ Function PathFinderGraphHackVisitor__m_fixOverPassEdges_1__pO(ByVal this_ As Lon
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_removeEdge_2__hOO(l_graph, l_underPassGeographicMapCellPosition, l_rightUnderPassGeographicMapCellPosition)
+            jm_removeEdge_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition(l_graph, l_underPassGeographicMapCellPosition, l_rightUnderPassGeographicMapCellPosition)
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_removeEdge_2__hOO(l_graph, l_underPassGeographicMapCellPosition, l_leftUnderPassGeographicMapCellPosition)
+            jm_removeEdge_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition(l_graph, l_underPassGeographicMapCellPosition, l_leftUnderPassGeographicMapCellPosition)
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_addVertex_1__hO(l_graph, l_overPassGeographicMapCellPosition)
+            jm_addVertex_1__hO__xCellPosition(l_graph, l_overPassGeographicMapCellPosition)
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_addEdge_2__hOO(l_graph, l_overPassGeographicMapCellPosition, l_rightUnderPassGeographicMapCellPosition)
+            jm_addEdge_2__hOO__xCellPosition_GeographicMapCellPosition(l_graph, l_overPassGeographicMapCellPosition, l_rightUnderPassGeographicMapCellPosition)
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_addEdge_2__hOO(l_graph, l_overPassGeographicMapCellPosition, l_leftUnderPassGeographicMapCellPosition)
+            jm_addEdge_2__hOO__xCellPosition_GeographicMapCellPosition(l_graph, l_overPassGeographicMapCellPosition, l_leftUnderPassGeographicMapCellPosition)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -250,18 +250,18 @@ Function PathFinderGraphHackVisitor__m_fixOverPassEdges_1__pO(ByVal this_ As Lon
     End If
     Return 0
 End Function
-Function PathFinderGraphHackVisitor__m_fixPath_3__pOOO(ByVal this_ As LongInt, ByVal p_startPathFindingNodeList As LongInt, ByVal p_endPathFindingNodeList As LongInt, ByVal p_pathList As LongInt) As LongInt
+Function PathFinderGraphHackVisitor__m_fixPath_3__pOOO__xBasicArrayList_BasicArrayList_BasicArrayList(ByVal this_ As LongInt, ByVal p_startPathFindingNodeList As LongInt, ByVal p_endPathFindingNodeList As LongInt, ByVal p_pathList As LongInt) As LongInt
     Dim l_startPathFindingNodeList As LongInt = p_startPathFindingNodeList
     Dim l_endPathFindingNodeList As LongInt = p_endPathFindingNodeList
     Dim l_pathList As LongInt = p_pathList
     Scope
         Dim l_index As LongInt = ji((jm_size_0(l_startPathFindingNodeList) - 1))
-        Dim jfirst_N73882 As Boolean = True
+        Dim jfirst_N75091 As Boolean = True
         Do
-            If (Not jfirst_N73882) Then
+            If (Not jfirst_N75091) Then
                 l_index = ji((l_index - 1))
             End If
-            jfirst_N73882 = False
+            jfirst_N75091 = False
             If (Not jt(jb((l_index >= 0)))) Then
                 Exit Do
             End If
@@ -290,13 +290,13 @@ Function PathFinderGraphHackVisitor__m_fixPath_3__pOOO(ByVal this_ As LongInt, B
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_removeOverPassEdges_1__hO(this_, l_pathList)
+    jm_removeOverPassEdges_1__hO__xBasicArrayList(this_, l_pathList)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function PathFinderGraphHackVisitor__m_removeOverPassEdges_1__pO(ByVal this_ As LongInt, ByVal p_pathList As LongInt) As LongInt
+Function PathFinderGraphHackVisitor__m_removeOverPassEdges_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_pathList As LongInt) As LongInt
     Dim l_pathList As LongInt = p_pathList
     Dim l_geographicMapCellPositionFactory As LongInt = jm_getGeographicMapCellPositionFactory_0(PathFinderGraphHackVisitor__uget_geographicMapInterface(this_))
     If (jexc <> 0) Then
@@ -309,12 +309,12 @@ Function PathFinderGraphHackVisitor__m_removeOverPassEdges_1__pO(ByVal this_ As 
     End If
     Scope
         Dim l_index As LongInt = ji((jr_alen(l_CellPositionArray) - 1))
-        Dim jfirst_N74583 As Boolean = True
+        Dim jfirst_N75792 As Boolean = True
         Do
-            If (Not jfirst_N74583) Then
+            If (Not jfirst_N75792) Then
                 l_index = ji((l_index - 1))
             End If
-            jfirst_N74583 = False
+            jfirst_N75792 = False
             If (Not jt(jb((l_index >= 0)))) Then
                 Exit Do
             End If
@@ -326,12 +326,12 @@ Function PathFinderGraphHackVisitor__m_removeOverPassEdges_1__pO(ByVal this_ As 
             If (jexc <> 0) Then
                 Exit Do
             End If
-            Dim l_indexOf As LongInt = jm_indexOf_1__hO(l_pathList, l_overPassGeographicMapCellPosition)
+            Dim l_indexOf As LongInt = jm_indexOf_1__hO__xCellPosition(l_pathList, l_overPassGeographicMapCellPosition)
             If (jexc <> 0) Then
                 Exit Do
             End If
             If jt(jb((l_indexOf <> ((-1))))) Then
-                jm_set_2__hIO(l_pathList, l_indexOf, l_underPassGeographicMapCellPosition)
+                jm_set_2__hIO__xint_GeographicMapCellPosition(l_pathList, l_indexOf, l_underPassGeographicMapCellPosition)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -343,7 +343,7 @@ Function PathFinderGraphHackVisitor__m_removeOverPassEdges_1__pO(ByVal this_ As 
     End If
     Return 0
 End Function
-Function PathFinderGraphHackVisitor__m_isValid_1__pO(ByVal this_ As LongInt, ByVal p_graphPath As LongInt) As LongInt
+Function PathFinderGraphHackVisitor__m_isValid_1__pO__xGraphPath(ByVal this_ As LongInt, ByVal p_graphPath As LongInt) As LongInt
     Dim l_graphPath As LongInt = p_graphPath
     If jt(jb((jt(jb((jt(jb((jm_size_0(jm_getEdgeList_0(l_graphPath)) > PathFinderGraphHackVisitor__uget_edgeMinimum(this_)))) AndAlso jt(jb((jm_getWeight_0(l_graphPath) < PathFinderGraphHackVisitor__uget_maxPathWeight(this_))))))) AndAlso jt(jb((jm_getWeight_0(l_graphPath) > PathFinderGraphHackVisitor__uget_minPathWeight(this_))))))) Then
         Return 1

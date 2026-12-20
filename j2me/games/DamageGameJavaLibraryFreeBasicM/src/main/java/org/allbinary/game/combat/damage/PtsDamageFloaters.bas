@@ -81,12 +81,12 @@ Function PtsDamageFloaters__init_1(ByVal this_ As LongInt, ByVal p_layerInterfac
     End If
     Scope
         Dim l_index As LongInt = ji((jr_alen(PtsDamageFloaters__uget_lastDamageString(this_)) - 1))
-        Dim jfirst_N70656 As Boolean = True
+        Dim jfirst_N70671 As Boolean = True
         Do
-            If (Not jfirst_N70656) Then
+            If (Not jfirst_N70671) Then
                 l_index = ji((l_index - 1))
             End If
-            jfirst_N70656 = False
+            jfirst_N70671 = False
             If (Not jt(jb((l_index >= 0)))) Then
                 Exit Do
             End If
@@ -134,7 +134,7 @@ Function PtsDamageFloaters__m_add_1__pI(ByVal this_ As LongInt, ByVal p_damage A
     End If
     Return 0
 End Function
-Function PtsDamageFloaters__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function PtsDamageFloaters__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_viewPosition As LongInt = jm_getViewPosition_0(PtsDamageFloaters__uget_layerInterface(this_))
     If (jexc <> 0) Then
@@ -150,12 +150,12 @@ Function PtsDamageFloaters__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphi
     End If
     Scope
         Dim l_index As LongInt = ji((jr_alen(PtsDamageFloaters__uget_lastDamage(this_)) - 1))
-        Dim jfirst_N71316 As Boolean = True
+        Dim jfirst_N71331 As Boolean = True
         Do
-            If (Not jfirst_N71316) Then
+            If (Not jfirst_N71331) Then
                 l_index = ji((l_index - 1))
             End If
-            jfirst_N71316 = False
+            jfirst_N71331 = False
             If (Not jt(jb((l_index >= 0)))) Then
                 Exit Do
             End If

@@ -68,7 +68,7 @@ Function StoreFileGenerator__init_1(ByVal this_ As LongInt, ByVal p_transformInf
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_fileName As LongInt = jm_get_1__hU(jm_getPropertiesHashMap_0(l_httpTransformInfoInterface), jgetf_FILE(InputOutputTypeData__s_getInstance_0()))
+    Dim l_fileName As LongInt = jm_get_1__hS(jm_getPropertiesHashMap_0(l_httpTransformInfoInterface), jgetf_FILE(InputOutputTypeData__s_getInstance_0()))
     If (jexc <> 0) Then
         Return 0
     End If

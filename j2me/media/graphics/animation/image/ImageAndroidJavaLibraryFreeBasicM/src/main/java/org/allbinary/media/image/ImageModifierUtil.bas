@@ -53,29 +53,29 @@ Function ImageModifierUtil__s_getInstanceOrCreate_0() As LongInt
     Return ImageModifierUtil__new_0()
     Return 0
 End Function
-Function ImageModifierUtil__m_setColor_4__pOOIO(ByVal this_ As LongInt, ByVal p_unusedOriginalImage As LongInt, ByVal p_image As LongInt, ByVal p_imageIndex As LongInt, ByVal p_basicColor As LongInt) As LongInt
+Function ImageModifierUtil__m_setColor_4__pOOIO__xImage_Image_int_BasicColor(ByVal this_ As LongInt, ByVal p_unusedOriginalImage As LongInt, ByVal p_image As LongInt, ByVal p_imageIndex As LongInt, ByVal p_basicColor As LongInt) As LongInt
     Dim l_unusedOriginalImage As LongInt = p_unusedOriginalImage
     Dim l_image As LongInt = p_image
     Dim l_imageIndex As LongInt = p_imageIndex
     Dim l_basicColor As LongInt = p_basicColor
-    jm_setColorFilter_1__hO(ImageModifierUtil__uget_paint(this_), PorterDuffColorFilter__new_2(jm_intValue_0(l_basicColor), jgetf_SRC_IN(PorterDuff__sget_Mode())))
+    jm_setColorFilter_1__hO__xPorterDuffColorFilter(ImageModifierUtil__uget_paint(this_), PorterDuffColorFilter__new_2(jm_intValue_0(l_basicColor), jgetf_SRC_IN(PorterDuff__sget_Mode())))
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function ImageModifierUtil__m_changeColor_4__pOOIO(ByVal this_ As LongInt, ByVal p_unusedOriginalImage As LongInt, ByVal p_image As LongInt, ByVal p_imageIndex As LongInt, ByVal p_basicColor As LongInt) As LongInt
+Function ImageModifierUtil__m_changeColor_4__pOOIO__xImage_Image_int_BasicColor(ByVal this_ As LongInt, ByVal p_unusedOriginalImage As LongInt, ByVal p_image As LongInt, ByVal p_imageIndex As LongInt, ByVal p_basicColor As LongInt) As LongInt
     Dim l_unusedOriginalImage As LongInt = p_unusedOriginalImage
     Dim l_image As LongInt = p_image
     Dim l_imageIndex As LongInt = p_imageIndex
     Dim l_basicColor As LongInt = p_basicColor
-    jm_setColorFilter_1__hO(ImageModifierUtil__uget_paint(this_), PorterDuffColorFilter__new_2(jm_intValue_0(l_basicColor), jgetf_SRC_IN(PorterDuff__sget_Mode())))
+    jm_setColorFilter_1__hO__xPorterDuffColorFilter(ImageModifierUtil__uget_paint(this_), PorterDuffColorFilter__new_2(jm_intValue_0(l_basicColor), jgetf_SRC_IN(PorterDuff__sget_Mode())))
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function ImageModifierUtil__m_setAlpha_4__pOOII(ByVal this_ As LongInt, ByVal p_originalImage As LongInt, ByVal p_image As LongInt, ByVal p_imageIndex As LongInt, ByVal p_alphaInt As LongInt) As LongInt
+Function ImageModifierUtil__m_setAlpha_4__pOOII__xImage_Image_int_int(ByVal this_ As LongInt, ByVal p_originalImage As LongInt, ByVal p_image As LongInt, ByVal p_imageIndex As LongInt, ByVal p_alphaInt As LongInt) As LongInt
     Dim l_originalImage As LongInt = p_originalImage
     Dim l_image As LongInt = p_image
     Dim l_imageIndex As LongInt = p_imageIndex
@@ -88,12 +88,12 @@ Function ImageModifierUtil__m_setAlpha_4__pOOII(ByVal this_ As LongInt, ByVal p_
     End If
     Return 0
 End Function
-Function ImageModifierUtil__m_getImageArray_1__pA(ByVal this_ As LongInt, ByVal p_originalImageArray As LongInt) As LongInt
+Function ImageModifierUtil__m_getImageArray_1__pA__xImageA(ByVal this_ As LongInt, ByVal p_originalImageArray As LongInt) As LongInt
     Dim l_originalImageArray As LongInt = p_originalImageArray
     Return l_originalImageArray
     Return 0
 End Function
-Function ImageModifierUtil__m_handleImage_3__pAIO(ByVal this_ As LongInt, ByVal p_imageArray As LongInt, ByVal p_index As LongInt, ByVal p_image As LongInt) As LongInt
+Function ImageModifierUtil__m_handleImage_3__pAIO__xImageA_int_Image(ByVal this_ As LongInt, ByVal p_imageArray As LongInt, ByVal p_index As LongInt, ByVal p_image As LongInt) As LongInt
     Dim l_imageArray As LongInt = p_imageArray
     Dim l_index As LongInt = p_index
     Dim l_image As LongInt = p_image

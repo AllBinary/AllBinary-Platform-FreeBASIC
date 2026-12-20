@@ -35,7 +35,7 @@ Function BufferedLineReader__init_1(ByVal this_ As LongInt, ByVal p_file As Long
         Return 0
     End If
     BufferedLineReader__initFields(this_)
-    BufferedLineReader__uset_tmpIn(this_, BufferedReader__new_1(FileReader__new_1(AbFileNativeUtil__s_get_1__hO(l_file))))
+    BufferedLineReader__uset_tmpIn(this_, BufferedReader__new_1(FileReader__new_1(AbFileNativeUtil__s_get_1__hO__xAbFile(l_file))))
     If (jexc <> 0) Then
         Return 0
     End If

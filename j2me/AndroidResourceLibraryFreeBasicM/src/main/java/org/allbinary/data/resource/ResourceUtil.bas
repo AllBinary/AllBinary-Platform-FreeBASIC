@@ -90,12 +90,12 @@ Function ResourceUtil__m_getContext_0(ByVal this_ As LongInt) As LongInt
     Return ResourceUtil__uget_context(this_)
     Return 0
 End Function
-Function ResourceUtil__m_setContextFromActivity_1__pO(ByVal this_ As LongInt, ByVal p_activity As LongInt) As LongInt
+Function ResourceUtil__m_setContextFromActivity_1__pO__xActivity(ByVal this_ As LongInt, ByVal p_activity As LongInt) As LongInt
     Dim l_activity As LongInt = p_activity
     ResourceUtil__uset_context(this_, l_activity)
     Return 0
 End Function
-Function ResourceUtil__m_setContext_1__pO(ByVal this_ As LongInt, ByVal p_aContext As LongInt) As LongInt
+Function ResourceUtil__m_setContext_1__pO__xContext(ByVal this_ As LongInt, ByVal p_aContext As LongInt) As LongInt
     Dim l_aContext As LongInt = p_aContext
     ResourceUtil__uset_context(this_, l_aContext)
     Return 0
@@ -115,7 +115,7 @@ Function ResourceUtil__m_getResourceId_1__pS(ByVal this_ As LongInt, ByVal p_res
     Return l_value
     Return 0
 End Function
-Function ResourceUtil__m_addResource_2__pSO(ByVal this_ As LongInt, ByVal p_resource As LongInt, ByVal p_value As LongInt) As LongInt
+Function ResourceUtil__m_addResource_2__pSO__xString_Integer(ByVal this_ As LongInt, ByVal p_resource As LongInt, ByVal p_value As LongInt) As LongInt
     Dim l_resource As LongInt = p_resource
     Dim l_value As LongInt = p_value
     If jt(jb((DebugFactory__s_getInstance_0() <> NoDebug__s_getInstance_0()))) Then
@@ -123,20 +123,20 @@ Function ResourceUtil__m_addResource_2__pSO(ByVal this_ As LongInt, ByVal p_reso
         If (jexc <> 0) Then
             Return 0
         End If
-        If jt(jm_containsDuplicate_2__hSO(this_, l_resource, l_value)) Then
+        If jt(jm_containsDuplicate_2__hSO__xString_Integer(this_, l_resource, l_value)) Then
             ForcedLogUtil__s_log_2__hSO(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(!"Found Duplicate Resource: ")), l_resource)), this_)
             If (jexc <> 0) Then
                 Return 0
             End If
         End If
     End If
-    jm_put_2__hSO(ResourceUtil__uget_hashMap(this_), l_resource, l_value)
+    jm_put_2__hSO__xString_Integer(ResourceUtil__uget_hashMap(this_), l_resource, l_value)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function ResourceUtil__m_containsDuplicate_2__pSO(ByVal this_ As LongInt, ByVal p_resource As LongInt, ByVal p_value As LongInt) As LongInt
+Function ResourceUtil__m_containsDuplicate_2__pSO__xString_Integer(ByVal this_ As LongInt, ByVal p_resource As LongInt, ByVal p_value As LongInt) As LongInt
     Dim l_resource As LongInt = p_resource
     Dim l_value As LongInt = p_value
     Dim l_objectArray As LongInt = jm_getKeysAsArray_1__hO(HashtableUtil__s_getInstance_0(), ResourceUtil__uget_hashMap(this_))
@@ -145,13 +145,13 @@ Function ResourceUtil__m_containsDuplicate_2__pSO(ByVal this_ As LongInt, ByVal 
     End If
     Scope
         Dim l_index As LongInt = jr_alen(l_objectArray)
-        Dim jfirst_N72382 As Boolean = True
+        Dim jfirst_N73928 As Boolean = True
         Do
-            jfirst_N72382 = False
+            jfirst_N73928 = False
             If (Not jt(jb((jr_predec(l_index) >= 0)))) Then
                 Exit Do
             End If
-            Dim l_integer As LongInt = jm_get_1__hO(ResourceUtil__uget_hashMap(this_), jr_aget(l_objectArray, l_index))
+            Dim l_integer As LongInt = jm_get_1__hO__xAny(ResourceUtil__uget_hashMap(this_), jr_aget(l_objectArray, l_index))
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -170,7 +170,7 @@ Function ResourceUtil__m_containsDuplicate_2__pSO(ByVal this_ As LongInt, ByVal 
     Return 0
     Return 0
 End Function
-Function ResourceUtil__m_setResources_1__pO(ByVal this_ As LongInt, ByVal p_resources As LongInt) As LongInt
+Function ResourceUtil__m_setResources_1__pO__xResources(ByVal this_ As LongInt, ByVal p_resources As LongInt) As LongInt
     Dim l_resources As LongInt = p_resources
     jm_putF_3__hSOS(ResourceUtil__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(!"Resource Loader: ")), jr_classNameOf(l_resources))), this_, jr_str(!"setResources"))
     If (jexc <> 0) Then

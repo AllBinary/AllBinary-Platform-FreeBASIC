@@ -48,7 +48,7 @@ Function InventoryRequestHelper__init_2(ByVal this_ As LongInt, ByVal p_properti
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_itemView As LongInt = jm_getInventoryItemView_1__hO(InventoryItemViewParentTagHelper__s_getInstance_0(), l_inventoryTag)
+    Dim l_itemView As LongInt = jm_getInventoryItemView_1__hO__xHelperTag(InventoryItemViewParentTagHelper__s_getInstance_0(), l_inventoryTag)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -77,7 +77,7 @@ Function InventoryRequestHelper__m_insert_0(ByVal this_ As LongInt) As LongInt
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_insert_1__hO(jm_getInventoryEntityInstance_0(InventoryEntityFactory__s_getInstance_0()), l_values)
+        jm_insert_1__hO__xBasicArrayList(jm_getInventoryEntityInstance_0(InventoryEntityFactory__s_getInstance_0()), l_values)
         If (jexc <> 0) Then
             Exit Do
         End If

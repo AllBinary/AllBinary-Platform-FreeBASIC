@@ -50,20 +50,20 @@ Function ThreadObjectUtil__s_getInstance_0() As LongInt
     Return ThreadObjectUtil__sget_instance()
     Return 0
 End Function
-Function ThreadObjectUtil__m_notifyObject_1__pO(ByVal this_ As LongInt, ByVal p_anyType As LongInt) As LongInt
+Function ThreadObjectUtil__m_notifyObject_1__pO__xAny(ByVal this_ As LongInt, ByVal p_anyType As LongInt) As LongInt
     Dim l_anyType As LongInt = p_anyType
     Return 0
 End Function
-Function ThreadObjectUtil__m_waitObject_1__pO(ByVal this_ As LongInt, ByVal p_anyType As LongInt) As LongInt
+Function ThreadObjectUtil__m_waitObject_1__pO__xAny(ByVal this_ As LongInt, ByVal p_anyType As LongInt) As LongInt
     Dim l_anyType As LongInt = p_anyType
     Return 0
 End Function
-Function ThreadObjectUtil__m_waitObjectFor_2__pOL(ByVal this_ As LongInt, ByVal p_anyType As LongInt, ByVal p_delay As LongInt) As LongInt
+Function ThreadObjectUtil__m_waitObjectFor_2__pOL__xAny_long(ByVal this_ As LongInt, ByVal p_anyType As LongInt, ByVal p_delay As LongInt) As LongInt
     Dim l_anyType As LongInt = p_anyType
     Dim l_delay As LongInt = p_delay
     Return 0
 End Function
-Function ThreadObjectUtil__m_processThread_1__pO(ByVal this_ As LongInt, ByVal p_runnable As LongInt) As LongInt
+Function ThreadObjectUtil__m_processThread_1__pO__xRunnable(ByVal this_ As LongInt, ByVal p_runnable As LongInt) As LongInt
     Dim l_runnable As LongInt = p_runnable
     jm_run_0(l_runnable)
     If (jexc <> 0) Then

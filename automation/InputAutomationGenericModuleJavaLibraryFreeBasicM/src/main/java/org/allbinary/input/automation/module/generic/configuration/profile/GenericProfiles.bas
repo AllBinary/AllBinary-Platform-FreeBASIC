@@ -90,7 +90,7 @@ Function GenericProfiles__init_1(ByVal this_ As LongInt, ByVal p_fileName As Lon
         If (jexc <> 0) Then
             Return 0
         End If
-        Dim l_length As LongInt = jm_read_1__hA(l_idFile, l_bytes)
+        Dim l_length As LongInt = jm_read_1__hA__xbyteA(l_idFile, l_bytes)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -150,7 +150,7 @@ Function GenericProfiles__new_1(ByVal p_fileName As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function GenericProfiles__m_initProfiles_1__pO(ByVal this_ As LongInt, ByVal p_node As LongInt) As LongInt
+Function GenericProfiles__m_initProfiles_1__pO__xNode(ByVal this_ As LongInt, ByVal p_node As LongInt) As LongInt
     Dim l_node As LongInt = p_node
     Dim l_nodeList As LongInt = jm_getChildNodes_0(l_node)
     If (jexc <> 0) Then
@@ -158,12 +158,12 @@ Function GenericProfiles__m_initProfiles_1__pO(ByVal this_ As LongInt, ByVal p_n
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N71762 As Boolean = True
+        Dim jfirst_N73060 As Boolean = True
         Do
-            If (Not jfirst_N71762) Then
+            If (Not jfirst_N73060) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N71762 = False
+            jfirst_N73060 = False
             If (Not jt(jb((l_index < jm_getLength_0(l_nodeList))))) Then
                 Exit Do
             End If
@@ -176,7 +176,7 @@ Function GenericProfiles__m_initProfiles_1__pO(ByVal this_ As LongInt, ByVal p_n
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                jm_put_2__hSO(GenericProfiles__uget_hashMap(this_), jm_getName_0(l_genericProfile), l_genericProfile)
+                jm_put_2__hSO__xString_GenericProfile(GenericProfiles__uget_hashMap(this_), jm_getName_0(l_genericProfile), l_genericProfile)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -217,7 +217,7 @@ Function GenericProfiles__m_get_1__pS(ByVal this_ As LongInt, ByVal p_name As Lo
 End Function
 Function GenericProfiles__m_add_1__pS(ByVal this_ As LongInt, ByVal p_name As LongInt) As LongInt
     Dim l_name As LongInt = p_name
-    jm_put_2__hSO(GenericProfiles__uget_hashMap(this_), l_name, GenericProfile__new_1(l_name))
+    jm_put_2__hSO__xString_GenericProfile(GenericProfiles__uget_hashMap(this_), l_name, GenericProfile__new_1(l_name))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -255,7 +255,7 @@ Function GenericProfiles__m_remove_1__pS(ByVal this_ As LongInt, ByVal p_name As
     End If
     Return 0
 End Function
-Function GenericProfiles__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function GenericProfiles__m_toXmlNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Dim l_node As LongInt = jm_createElement_1__hS(l_document, GenericProfilesData__sget_NAME())
     If (jexc <> 0) Then
@@ -272,20 +272,20 @@ Function GenericProfiles__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_docu
     Dim l_size As LongInt = jr_alen(l_nameArray)
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N73066 As Boolean = True
+        Dim jfirst_N74364 As Boolean = True
         Do
-            If (Not jfirst_N73066) Then
+            If (Not jfirst_N74364) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N73066 = False
+            jfirst_N74364 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
-            Dim l_genericProfile As LongInt = jm_get_1__hO(GenericProfiles__uget_hashMap(this_), jr_aget(l_nameArray, l_index))
+            Dim l_genericProfile As LongInt = jm_get_1__hO__xString(GenericProfiles__uget_hashMap(this_), jr_aget(l_nameArray, l_index))
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_genericProfile, l_document))
+            jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_genericProfile, l_document))
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -302,11 +302,11 @@ Function GenericProfiles__m_toXmlDoc_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_node As LongInt = jm_toXmlNode_1__hO(this_, l_document)
+    Dim l_node As LongInt = jm_toXmlNode_1__hO__xDocument(this_, l_document)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_appendChild_1__hO(l_document, l_node)
+    jm_appendChild_1__hO__xNode(l_document, l_node)
     If (jexc <> 0) Then
         Return 0
     End If

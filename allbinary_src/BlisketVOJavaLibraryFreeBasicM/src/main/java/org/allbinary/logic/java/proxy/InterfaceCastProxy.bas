@@ -53,7 +53,7 @@ Function InterfaceCastProxy__s_newInstance_1__pO(ByVal p_anyType As LongInt) As 
     Return Proxy__s_newProxyInstance_3__hUUO(jm_getClassLoader_0(jr_classNameOf(l_anyType)), jm_getInterfaces_0(jr_classNameOf(l_anyType)), InterfaceCastProxy__new_1(l_anyType))
     Return 0
 End Function
-Function InterfaceCastProxy__m_invoke_3__pOOA(ByVal this_ As LongInt, ByVal p_proxyObject As LongInt, ByVal p_proxyMethod As LongInt, ByVal p_proxyArgs As LongInt) As LongInt
+Function InterfaceCastProxy__m_invoke_3__pOOA__xAny_Method_AnyA(ByVal this_ As LongInt, ByVal p_proxyObject As LongInt, ByVal p_proxyMethod As LongInt, ByVal p_proxyArgs As LongInt) As LongInt
     Dim l_proxyObject As LongInt = p_proxyObject
     Dim l_proxyMethod As LongInt = p_proxyMethod
     Dim l_proxyArgs As LongInt = p_proxyArgs

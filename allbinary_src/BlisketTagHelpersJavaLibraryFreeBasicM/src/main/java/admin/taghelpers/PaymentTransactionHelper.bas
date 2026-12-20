@@ -122,7 +122,7 @@ End Function
 Function PaymentTransactionHelper__m_restore_0(ByVal this_ As LongInt) As LongInt
     Do
         Dim l_success As LongInt = jr_str(!"Restore Successful")
-        Dim l_result As LongInt = jm_restoreTable_2__hOO(AbSqlTableUtil__s_getInstance_0(), TransactionEntity__new_0(), PaymentTransactionHelper__uget_portion(this_))
+        Dim l_result As LongInt = jm_restoreTable_2__hOO__xTransactionEntity_Portion(AbSqlTableUtil__s_getInstance_0(), TransactionEntity__new_0(), PaymentTransactionHelper__uget_portion(this_))
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -155,7 +155,7 @@ End Function
 Function PaymentTransactionHelper__m_backup_0(ByVal this_ As LongInt) As LongInt
     Do
         Dim l_success As LongInt = jr_str(!"Restore Successful")
-        Dim l_result As LongInt = jm_backupTable_1__hO(AbSqlTableUtil__s_getInstance_0(), TransactionEntity__new_0())
+        Dim l_result As LongInt = jm_backupTable_1__hO__xTransactionEntity(AbSqlTableUtil__s_getInstance_0(), TransactionEntity__new_0())
         If (jexc <> 0) Then
             Exit Do
         End If

@@ -47,7 +47,7 @@ Function PaintableLayerComposite__new_1(ByVal p_paintableArray As LongInt) As Lo
     End If
     Return this_
 End Function
-Function PaintableLayerComposite__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function PaintableLayerComposite__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Scope
         Dim l_index As LongInt = jr_alen(PaintableLayerComposite__uget_paintableArray(this_))
@@ -57,7 +57,7 @@ Function PaintableLayerComposite__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_
             If (Not jt(jb((jr_predec(l_index) >= 0)))) Then
                 Exit Do
             End If
-            jm_paint_1__hO(jr_aget(PaintableLayerComposite__uget_paintableArray(this_), l_index), l_graphics)
+            jm_paint_1__hO__xGraphics(jr_aget(PaintableLayerComposite__uget_paintableArray(this_), l_index), l_graphics)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -68,7 +68,7 @@ Function PaintableLayerComposite__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_
     End If
     Return 0
 End Function
-Function PaintableLayerComposite__m_paintThreed_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function PaintableLayerComposite__m_paintThreed_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_paintableInterface As LongInt = 0
     Scope
@@ -83,7 +83,7 @@ Function PaintableLayerComposite__m_paintThreed_1__pO(ByVal this_ As LongInt, By
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_paintThreed_1__hO(l_paintableInterface, l_graphics)
+            jm_paintThreed_1__hO__xGraphics(l_paintableInterface, l_graphics)
             If (jexc <> 0) Then
                 Exit Do
             End If

@@ -36,11 +36,11 @@ Function ImageUnifierCell__init_2(ByVal this_ As LongInt, ByVal p_width As LongI
         Return 0
     End If
     ImageUnifierCell__initFields(this_)
-    jm_setWidth_1__hO(this_, l_width)
+    jm_setWidth_1__hO__xInteger(this_, l_width)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setHeight_1__hO(this_, l_height)
+    jm_setHeight_1__hO__xInteger(this_, l_height)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -59,7 +59,7 @@ Function ImageUnifierCell__m_getWidth_0(ByVal this_ As LongInt) As LongInt
     Return ImageUnifierCell__uget_width(this_)
     Return 0
 End Function
-Function ImageUnifierCell__m_setWidth_1__pO(ByVal this_ As LongInt, ByVal p_width As LongInt) As LongInt
+Function ImageUnifierCell__m_setWidth_1__pO__xInteger(ByVal this_ As LongInt, ByVal p_width As LongInt) As LongInt
     Dim l_width As LongInt = p_width
     ImageUnifierCell__uset_width(this_, l_width)
     Return 0
@@ -68,7 +68,7 @@ Function ImageUnifierCell__m_getHeight_0(ByVal this_ As LongInt) As LongInt
     Return ImageUnifierCell__uget_height(this_)
     Return 0
 End Function
-Function ImageUnifierCell__m_setHeight_1__pO(ByVal this_ As LongInt, ByVal p_height As LongInt) As LongInt
+Function ImageUnifierCell__m_setHeight_1__pO__xInteger(ByVal this_ As LongInt, ByVal p_height As LongInt) As LongInt
     Dim l_height As LongInt = p_height
     ImageUnifierCell__uset_height(this_, l_height)
     Return 0

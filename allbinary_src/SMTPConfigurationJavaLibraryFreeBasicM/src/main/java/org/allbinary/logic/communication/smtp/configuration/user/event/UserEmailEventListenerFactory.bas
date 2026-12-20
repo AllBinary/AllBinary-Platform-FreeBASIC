@@ -65,7 +65,7 @@ Function UserEmailEventListenerFactory__s_getInstance_3__pOOO(ByVal p_abeClientI
     If (jexc <> 0) Then
         Return 0
     End If
-    Return jm_getInstance_4__hOSAA(AbeFactory__s_getInstance_0(), l_abeClientInformation, jm_getEventListenerClassPath_0(l_userEmailEventConfigurationInterface), l_classes, l_params)
+    Return jm_getInstance_4__hOSAA__xAbeClientInformationInterface_String_ClassA_AnyA(AbeFactory__s_getInstance_0(), l_abeClientInformation, jm_getEventListenerClassPath_0(l_userEmailEventConfigurationInterface), l_classes, l_params)
     Return 0
 End Function
 

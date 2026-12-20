@@ -51,7 +51,7 @@ Function ConstrainedMotionRectangles__init_2(ByVal this_ As LongInt, ByVal p_mot
         Return 0
     End If
     ConstrainedMotionRectangles__initFields(this_)
-    jm_setMotionRectangleConstraintsInterface_1__hO(this_, l_motionRectangleConstraintsInterface)
+    jm_setMotionRectangleConstraintsInterface_1__hO__xMotionRectangleConstraintsInterface(this_, l_motionRectangleConstraintsInterface)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -66,7 +66,7 @@ Function ConstrainedMotionRectangles__new_2(ByVal p_motionRectangleConstraintsIn
     End If
     Return this_
 End Function
-Function ConstrainedMotionRectangles__m_applyMotionRectangleConstraints_1__pO(ByVal this_ As LongInt, ByVal p_motionRectangles As LongInt) As LongInt
+Function ConstrainedMotionRectangles__m_applyMotionRectangleConstraints_1__pO__xMotionRectangles(ByVal this_ As LongInt, ByVal p_motionRectangles As LongInt) As LongInt
     Dim l_motionRectangles As LongInt = p_motionRectangles
     jm_putF_3__hSOS(ConstrainedMotionRectangles__uget_logUtil(this_), jr_concat(jr_str(!"Start - Size Before: "), jr_strOfLong(jm_size_0(jm_getVector_0(l_motionRectangles)))), this_, jr_str(!"applyMotionRectangleConstraints"))
     If (jexc <> 0) Then
@@ -94,12 +94,12 @@ Function ConstrainedMotionRectangles__m_applyMotionRectangleConstraints_1__pO(By
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N69578 As Boolean = True
+        Dim jfirst_N69605 As Boolean = True
         Do
-            If (Not jfirst_N69578) Then
+            If (Not jfirst_N69605) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N69578 = False
+            jfirst_N69605 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -111,21 +111,21 @@ Function ConstrainedMotionRectangles__m_applyMotionRectangleConstraints_1__pO(By
             If (jexc <> 0) Then
                 Exit Do
             End If
-            Dim l_isTooSmall As LongInt = jm_isTooSmall_1__hO(jm_getMotionRectangleConstraintsInterface_0(this_), l_rectangle)
+            Dim l_isTooSmall As LongInt = jm_isTooSmall_1__hO__xRectangle(jm_getMotionRectangleConstraintsInterface_0(this_), l_rectangle)
             If (jexc <> 0) Then
                 Exit Do
             End If
             If jt(l_isTooSmall) Then
                 Continue Do
             End If
-            Dim l_isAreaTooSmall As LongInt = jm_isAreaTooSmall_1__hO(jm_getMotionRectangleConstraintsInterface_0(this_), l_rectangle)
+            Dim l_isAreaTooSmall As LongInt = jm_isAreaTooSmall_1__hO__xRectangle(jm_getMotionRectangleConstraintsInterface_0(this_), l_rectangle)
             If (jexc <> 0) Then
                 Exit Do
             End If
             If jt(l_isAreaTooSmall) Then
                 Continue Do
             End If
-            Dim l_isTooBig As LongInt = jm_isTooBig_1__hO(jm_getMotionRectangleConstraintsInterface_0(this_), l_rectangle)
+            Dim l_isTooBig As LongInt = jm_isTooBig_1__hO__xRectangle(jm_getMotionRectangleConstraintsInterface_0(this_), l_rectangle)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -140,7 +140,7 @@ Function ConstrainedMotionRectangles__m_applyMotionRectangleConstraints_1__pO(By
                 Continue Do
             End If
             If jt(jb((jt(jb((jt(jb((jt(jnot(l_isTooSmall)) AndAlso jt(jnot(l_isAreaTooSmall))))) AndAlso jt(jnot(l_isTooBig))))) AndAlso jt(l_isValid)))) Then
-                jm_add_1__hO(l_vector, l_motionRectangle)
+                jm_add_1__hO__xMotionRectangle(l_vector, l_motionRectangle)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -150,7 +150,7 @@ Function ConstrainedMotionRectangles__m_applyMotionRectangleConstraints_1__pO(By
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setVector_1__hO(this_, l_vector)
+    jm_setVector_1__hO__xBasicArrayList(this_, l_vector)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -160,7 +160,7 @@ Function ConstrainedMotionRectangles__m_getMotionRectangleConstraintsInterface_0
     Return ConstrainedMotionRectangles__uget_motionRectangleConstraintsInterface(this_)
     Return 0
 End Function
-Function ConstrainedMotionRectangles__m_setMotionRectangleConstraintsInterface_1__pO(ByVal this_ As LongInt, ByVal p_motionRectangleConstraintsInterface As LongInt) As LongInt
+Function ConstrainedMotionRectangles__m_setMotionRectangleConstraintsInterface_1__pO__xMotionRectangleConstraintsInterface(ByVal this_ As LongInt, ByVal p_motionRectangleConstraintsInterface As LongInt) As LongInt
     Dim l_motionRectangleConstraintsInterface As LongInt = p_motionRectangleConstraintsInterface
     ConstrainedMotionRectangles__uset_motionRectangleConstraintsInterface(this_, l_motionRectangleConstraintsInterface)
     Return 0

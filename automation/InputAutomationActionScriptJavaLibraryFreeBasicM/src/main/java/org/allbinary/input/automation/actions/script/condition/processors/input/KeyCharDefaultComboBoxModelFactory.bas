@@ -73,7 +73,7 @@ Function KeyCharDefaultComboBoxModelFactory__s_getInstance_0() As LongInt
             If (jexc <> 0) Then
                 Exit Do
             End If
-            Dim l_keyChar As LongInt = KeyStrokeMap__s_getChar_1__hO(l_keyStroke)
+            Dim l_keyChar As LongInt = KeyStrokeMap__s_getChar_1__hO__xKeyStroke(l_keyStroke)
             If (jexc <> 0) Then
                 Exit Do
             End If

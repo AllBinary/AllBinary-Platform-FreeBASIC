@@ -81,21 +81,21 @@ Function BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_init_1__pI(ByV
     End If
     Return 0
 End Function
-Function BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI(ByVal this_ As LongInt, ByVal p_imageCache As LongInt, ByVal p_level As LongInt) As LongInt
+Function BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI__xImageCache_int(ByVal this_ As LongInt, ByVal p_imageCache As LongInt, ByVal p_level As LongInt) As LongInt
     Dim l_imageCache As LongInt = p_imageCache
     Dim l_level As LongInt = p_level
     Return 0
 End Function
-Function BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_add_2__pSO(ByVal this_ As LongInt, ByVal p_resource As LongInt, ByVal p_animationInterfaceFactoryInterface As LongInt) As LongInt
+Function BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_add_2__pSO__xString_BasicAnimationInterfaceFactoryInterface(ByVal this_ As LongInt, ByVal p_resource As LongInt, ByVal p_animationInterfaceFactoryInterface As LongInt) As LongInt
     Dim l_resource As LongInt = p_resource
     Dim l_animationInterfaceFactoryInterface As LongInt = p_animationInterfaceFactoryInterface
-    If jt(jm_containsKey_1__hO(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(this_), l_resource)) Then
+    If jt(jm_containsKey_1__hO__xAny(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(this_), l_resource)) Then
         jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(!"Resource Already Created: ")), l_resource))))
         If (jexc <> 0) Then
             Return 0
         End If
     End If
-    jm_put_2__hSO(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(this_), l_resource, l_animationInterfaceFactoryInterface)
+    jm_put_2__hSO__xString_BasicAnimationInterfaceFactoryInterface(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(this_), l_resource, l_animationInterfaceFactoryInterface)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -125,10 +125,10 @@ Function BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getRectangle_1
     Return l_rectangleCanBeNull
     Return 0
 End Function
-Function BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangle_2__pSO(ByVal this_ As LongInt, ByVal p_resource As LongInt, ByVal p_rectangle As LongInt) As LongInt
+Function BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangle_2__pSO__xString_Rectangle(ByVal this_ As LongInt, ByVal p_resource As LongInt, ByVal p_rectangle As LongInt) As LongInt
     Dim l_resource As LongInt = p_resource
     Dim l_rectangle As LongInt = p_rectangle
-    jm_put_2__hSO(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleHashtable(this_), l_resource, l_rectangle)
+    jm_put_2__hSO__xString_Rectangle(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleHashtable(this_), l_resource, l_rectangle)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -148,10 +148,10 @@ Function BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getRectangleAr
     End If
     Return 0
 End Function
-Function BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangleArrayOfArrays_2__pSA(ByVal this_ As LongInt, ByVal p_resource As LongInt, ByVal p_rectangleArrayOfArrays As LongInt) As LongInt
+Function BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangleArrayOfArrays_2__pSA__xString_RectangleAA(ByVal this_ As LongInt, ByVal p_resource As LongInt, ByVal p_rectangleArrayOfArrays As LongInt) As LongInt
     Dim l_resource As LongInt = p_resource
     Dim l_rectangleArrayOfArrays As LongInt = p_rectangleArrayOfArrays
-    jm_put_2__hSA(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleArrayOfArraysHashtable(this_), l_resource, l_rectangleArrayOfArrays)
+    jm_put_2__hSA__xString_RectangleAA(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleArrayOfArraysHashtable(this_), l_resource, l_rectangleArrayOfArrays)
     If (jexc <> 0) Then
         Return 0
     End If

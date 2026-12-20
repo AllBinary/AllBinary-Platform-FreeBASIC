@@ -65,11 +65,11 @@ Function CustomTextAnimation__new_3(ByVal p_text As LongInt, ByVal p_fontSize As
     End If
     Return this_
 End Function
-Function CustomTextAnimation__m_paintXY_3__pOII(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
+Function CustomTextAnimation__m_paintXY_3__pOII__xGraphics_int_int(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_x As LongInt = p_x
     Dim l_y As LongInt = p_y
-    jm_process_1__hO(CustomTextAnimation__uget_myFontProcessor(this_), l_graphics)
+    jm_process_1__hO__xGraphics(CustomTextAnimation__uget_myFontProcessor(this_), l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -81,11 +81,11 @@ Function CustomTextAnimation__m_paintXY_3__pOII(ByVal this_ As LongInt, ByVal p_
     If (jexc <> 0) Then
         Return 0
     End If
-    TextAnimation__m_paintXYNoUpdate_3__hOII(this_, l_graphics, l_x, l_y)
+    TextAnimation__m_paintXYNoUpdate_3__hOII__xGraphics_int_int(this_, l_graphics, l_x, l_y)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setFont_2__hOO(CustomTextAnimation__uget_fontDebugFactory(this_), l_existingFont, l_graphics)
+    jm_setFont_2__hOO__xFont_Graphics(CustomTextAnimation__uget_fontDebugFactory(this_), l_existingFont, l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -107,10 +107,10 @@ Function CustomTextAnimation__m_setScale_2__pDD(ByVal this_ As LongInt, ByVal p_
     End If
     Return 0
 End Function
-Function CustomTextAnimation__m_setTextWithOnMeasure_2__pSO(ByVal this_ As LongInt, ByVal p_text As LongInt, ByVal p_textChangeListener As LongInt) As LongInt
+Function CustomTextAnimation__m_setTextWithOnMeasure_2__pSO__xString_TextChangeListener(ByVal this_ As LongInt, ByVal p_text As LongInt, ByVal p_textChangeListener As LongInt) As LongInt
     Dim l_text As LongInt = p_text
     Dim l_textChangeListener As LongInt = p_textChangeListener
-    TextAnimation__m_setTextWithOnMeasure_2__hSO(this_, l_text, l_textChangeListener)
+    TextAnimation__m_setTextWithOnMeasure_2__hSO__xString_TextChangeListener(this_, l_text, l_textChangeListener)
     If (jexc <> 0) Then
         Return 0
     End If

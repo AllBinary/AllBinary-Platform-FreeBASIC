@@ -64,7 +64,7 @@ Function OpenGLESGraphicsCompositeFactory__s_getInstance_0() As LongInt
     Return OpenGLESGraphicsCompositeFactory__sget_instance()
     Return 0
 End Function
-Function OpenGLESGraphicsCompositeFactory__m_set_1__pO(ByVal this_ As LongInt, ByVal p_openGLESGraphicsFactory As LongInt) As LongInt
+Function OpenGLESGraphicsCompositeFactory__m_set_1__pO__xOpenGLESGraphicsFactory(ByVal this_ As LongInt, ByVal p_openGLESGraphicsFactory As LongInt) As LongInt
     Dim l_openGLESGraphicsFactory As LongInt = p_openGLESGraphicsFactory
     OpenGLESGraphicsCompositeFactory__uset_openGLESGraphicsFactory(this_, l_openGLESGraphicsFactory)
     Return 0

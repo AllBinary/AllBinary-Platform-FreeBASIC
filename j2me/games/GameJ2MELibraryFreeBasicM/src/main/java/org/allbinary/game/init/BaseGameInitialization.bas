@@ -80,11 +80,11 @@ Function BaseGameInitialization__m_initKey_1__pI(ByVal this_ As LongInt, ByVal p
     Dim l_portion As LongInt = p_portion
     Return 0
 End Function
-Function BaseGameInitialization__m_initKeyMapping_2__pOI(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_portion As LongInt) As LongInt
+Function BaseGameInitialization__m_initKeyMapping_2__pOI__xAbeClientInformationInterface_int(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_portion As LongInt) As LongInt
     Dim l_abeClientInformation As LongInt = p_abeClientInformation
     Dim l_portion As LongInt = p_portion
     If jt(jm_isChangedFeature_1__hU(ChangedGameFeatureListener__s_getInstance_0(), jgetf_INPUT_MAPPING(InputFeatureFactory__s_getInstance_0()))) Then
-        jm_init_1__hO(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0()), l_abeClientInformation)
+        jm_init_1__hO__xAbeClientInformationInterface(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0()), l_abeClientInformation)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -99,7 +99,7 @@ Function BaseGameInitialization__m_initKeyMapping_2__pOI(ByVal this_ As LongInt,
     End If
     Return 0
 End Function
-Function BaseGameInitialization__m_init_3__pOOI(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_commandListener As LongInt, ByVal p_level As LongInt) As LongInt
+Function BaseGameInitialization__m_init_3__pOOI__xAbeClientInformationInterface_CommandListener_int(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_commandListener As LongInt, ByVal p_level As LongInt) As LongInt
     Dim l_abeClientInformation As LongInt = p_abeClientInformation
     Dim l_commandListener As LongInt = p_commandListener
     Dim l_level As LongInt = p_level
@@ -120,7 +120,7 @@ Function BaseGameInitialization__m_init_3__pOOI(ByVal this_ As LongInt, ByVal p_
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_initKeyMapping_2__hOI(this_, l_abeClientInformation, jm_getPortion_0(this_))
+        jm_initKeyMapping_2__hOI__xAbeClientInformationInterface_int(this_, l_abeClientInformation, jm_getPortion_0(this_))
         If (jexc <> 0) Then
             Return 0
         End If

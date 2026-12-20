@@ -81,7 +81,7 @@ Function ImageUnifierUtil__m_getDefaultConfiguration_0(ByVal this_ As LongInt) A
     Return jm_getDefaultConfiguration_0(l_gd)
     Return 0
 End Function
-Function ImageUnifierUtil__m_getImage_2__pAO(ByVal this_ As LongInt, ByVal p_bufferedImageArray As LongInt, ByVal p_imageUnifierProperties As LongInt) As LongInt
+Function ImageUnifierUtil__m_getImage_2__pAO__xBufferedImageA_ImageUnifierProperties(ByVal this_ As LongInt, ByVal p_bufferedImageArray As LongInt, ByVal p_imageUnifierProperties As LongInt) As LongInt
     Dim l_bufferedImageArray As LongInt = p_bufferedImageArray
     Dim l_imageUnifierProperties As LongInt = p_imageUnifierProperties
     Dim l_newBufferedImage As LongInt = jm_create_2__hII(ImageUnifierUtil__uget_imageUtil(this_), jm_getWidth_0(l_imageUnifierProperties), jm_getHeight_0(l_imageUnifierProperties))

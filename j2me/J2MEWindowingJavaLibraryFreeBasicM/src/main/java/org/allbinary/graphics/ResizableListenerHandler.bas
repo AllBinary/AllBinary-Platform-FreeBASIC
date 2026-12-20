@@ -59,7 +59,7 @@ Function ResizableListenerHandler__s_getInstance_0() As LongInt
     Return ResizableListenerHandler__sget_instance()
     Return 0
 End Function
-Function ResizableListenerHandler__m_setListener_1__pO(ByVal this_ As LongInt, ByVal p_resizableListenerInterface As LongInt) As LongInt
+Function ResizableListenerHandler__m_setListener_1__pO__xResizableListenerInterface(ByVal this_ As LongInt, ByVal p_resizableListenerInterface As LongInt) As LongInt
     Dim l_resizableListenerInterface As LongInt = p_resizableListenerInterface
     Return 0
 End Function

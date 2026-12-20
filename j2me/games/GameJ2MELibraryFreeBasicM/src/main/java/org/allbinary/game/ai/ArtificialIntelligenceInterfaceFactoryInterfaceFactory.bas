@@ -71,9 +71,9 @@ Function ArtificialIntelligenceInterfaceFactoryInterfaceFactory__s_getInstance_0
     Return ArtificialIntelligenceInterfaceFactoryInterfaceFactory__sget_SINGLETON()
     Return 0
 End Function
-Function ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_getInstanceFromCollection_1__pO(ByVal this_ As LongInt, ByVal p_hashtable As LongInt) As LongInt
+Function ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_getInstanceFromCollection_1__pO__xABHashtable(ByVal this_ As LongInt, ByVal p_hashtable As LongInt) As LongInt
     Dim l_hashtable As LongInt = p_hashtable
-    Dim l_typeInteger As LongInt = jm_get_1__hO(l_hashtable, BasicAI__sget_ID())
+    Dim l_typeInteger As LongInt = jm_get_1__hO__xAny(l_hashtable, BasicAI__sget_ID())
     If (jexc <> 0) Then
         Return 0
     End If
@@ -88,9 +88,9 @@ Function ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_getInstanceFr
     Return l_artificialIntelligenceInterfaceFactoryInterface
     Return 0
 End Function
-Function ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_add_1__pO(ByVal this_ As LongInt, ByVal p_artificialIntelligenceInterfaceFactoryInterface As LongInt) As LongInt
+Function ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_add_1__pO__xArtificialIntelligenceInterfaceFactoryInterface(ByVal this_ As LongInt, ByVal p_artificialIntelligenceInterfaceFactoryInterface As LongInt) As LongInt
     Dim l_artificialIntelligenceInterfaceFactoryInterface As LongInt = p_artificialIntelligenceInterfaceFactoryInterface
-    jm_add_1__hO(ArtificialIntelligenceInterfaceFactoryInterfaceFactory__uget_list(this_), l_artificialIntelligenceInterfaceFactoryInterface)
+    jm_add_1__hO__xArtificialIntelligenceInterfaceFactoryInterface(ArtificialIntelligenceInterfaceFactoryInterfaceFactory__uget_list(this_), l_artificialIntelligenceInterfaceFactoryInterface)
     If (jexc <> 0) Then
         Return 0
     End If

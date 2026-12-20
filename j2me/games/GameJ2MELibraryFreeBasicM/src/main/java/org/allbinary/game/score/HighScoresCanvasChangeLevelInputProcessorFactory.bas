@@ -43,7 +43,7 @@ Function HighScoresCanvasChangeLevelInputProcessorFactory__new_0() As LongInt
     End If
     Return this_
 End Function
-Function HighScoresCanvasChangeLevelInputProcessorFactory__m_getInstance_1__pO(ByVal this_ As LongInt, ByVal p_highScoresCanvas As LongInt) As LongInt
+Function HighScoresCanvasChangeLevelInputProcessorFactory__m_getInstance_1__pO__xHighScoresCanvas(ByVal this_ As LongInt, ByVal p_highScoresCanvas As LongInt) As LongInt
     Dim l_highScoresCanvas As LongInt = p_highScoresCanvas
     Return HighScoresCanvasLevelChangeInputProcessor__new_1(l_highScoresCanvas)
     Return 0

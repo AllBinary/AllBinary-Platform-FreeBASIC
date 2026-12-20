@@ -48,9 +48,9 @@ Function RequestHandler__new_0() As LongInt
     End If
     Return this_
 End Function
-Function RequestHandler__m_init_1__pO(ByVal this_ As LongInt, ByVal p_config As LongInt) As LongInt
+Function RequestHandler__m_init_1__pO__xServletConfig(ByVal this_ As LongInt, ByVal p_config As LongInt) As LongInt
     Dim l_config As LongInt = p_config
-    HttpServlet__m_init_1__hO(this_, l_config)
+    HttpServlet__m_init_1__hO__xServletConfig(this_, l_config)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -59,7 +59,7 @@ End Function
 Function RequestHandler__m_destroy_0(ByVal this_ As LongInt) As LongInt
     Return 0
 End Function
-Function RequestHandler__m_processRequest_2__pOO(ByVal this_ As LongInt, ByVal p_request As LongInt, ByVal p_response As LongInt) As LongInt
+Function RequestHandler__m_processRequest_2__pOO__xHttpServletRequest_HttpServletResponse(ByVal this_ As LongInt, ByVal p_request As LongInt, ByVal p_response As LongInt) As LongInt
     Dim l_request As LongInt = p_request
     Dim l_response As LongInt = p_response
     Do
@@ -123,19 +123,19 @@ Function RequestHandler__m_processRequest_2__pOO(ByVal this_ As LongInt, ByVal p
     End If
     Return 0
 End Function
-Function RequestHandler__m_doGet_2__pOO(ByVal this_ As LongInt, ByVal p_request As LongInt, ByVal p_response As LongInt) As LongInt
+Function RequestHandler__m_doGet_2__pOO__xHttpServletRequest_HttpServletResponse(ByVal this_ As LongInt, ByVal p_request As LongInt, ByVal p_response As LongInt) As LongInt
     Dim l_request As LongInt = p_request
     Dim l_response As LongInt = p_response
-    jm_processRequest_2__hOO(this_, l_request, l_response)
+    jm_processRequest_2__hOO__xHttpServletRequest_HttpServletResponse(this_, l_request, l_response)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function RequestHandler__m_doPost_2__pOO(ByVal this_ As LongInt, ByVal p_request As LongInt, ByVal p_response As LongInt) As LongInt
+Function RequestHandler__m_doPost_2__pOO__xHttpServletRequest_HttpServletResponse(ByVal this_ As LongInt, ByVal p_request As LongInt, ByVal p_response As LongInt) As LongInt
     Dim l_request As LongInt = p_request
     Dim l_response As LongInt = p_response
-    jm_processRequest_2__hOO(this_, l_request, l_response)
+    jm_processRequest_2__hOO__xHttpServletRequest_HttpServletResponse(this_, l_request, l_response)
     If (jexc <> 0) Then
         Return 0
     End If

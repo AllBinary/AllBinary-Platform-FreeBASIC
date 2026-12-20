@@ -44,18 +44,18 @@ Function ArtificialIntelligenceLayerProcessor__new_0() As LongInt
     End If
     Return this_
 End Function
-Function ArtificialIntelligenceLayerProcessor__m_processAt_3__pOOI(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt, ByVal p_layerInterface As LongInt, ByVal p_index As LongInt) As LongInt
+Function ArtificialIntelligenceLayerProcessor__m_processAt_3__pOOI__xAllBinaryLayerManager_AllBinaryLayer_int(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt, ByVal p_layerInterface As LongInt, ByVal p_index As LongInt) As LongInt
     Dim l_allBinaryLayerManager As LongInt = p_allBinaryLayerManager
     Dim l_layerInterface As LongInt = p_layerInterface
     Dim l_index As LongInt = p_index
     Dim l_artificialIntelligenceCompositeInterface As LongInt = l_layerInterface
-    jm_processAI_1__hO(jm_getArtificialIntelligenceInterface_0(l_artificialIntelligenceCompositeInterface), l_allBinaryLayerManager)
+    jm_processAI_1__hO__xAllBinaryLayerManager(jm_getArtificialIntelligenceInterface_0(l_artificialIntelligenceCompositeInterface), l_allBinaryLayerManager)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function ArtificialIntelligenceLayerProcessor__m_isProcessorLayer_1__pO(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt) As LongInt
+Function ArtificialIntelligenceLayerProcessor__m_isProcessorLayer_1__pO__xAllBinaryLayer(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt) As LongInt
     Dim l_layerInterface As LongInt = p_layerInterface
     If jt(jm_implmentsArtificialIntelligenceCompositeInterface_0(l_layerInterface)) Then
         Return 1

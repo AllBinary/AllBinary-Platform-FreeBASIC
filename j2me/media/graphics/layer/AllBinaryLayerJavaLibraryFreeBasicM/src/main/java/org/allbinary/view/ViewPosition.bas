@@ -81,7 +81,7 @@ Function ViewPosition__m_getZ2_0(ByVal this_ As LongInt) As LongInt
     Return ji((jladd(jm_getZ_0(this_), jm_getDepth_0(ViewPosition__uget_allbinaryLayer(this_)))))
     Return 0
 End Function
-Function ViewPosition__m_setAllbinaryLayer_1__pO(ByVal this_ As LongInt, ByVal p_allbinaryLayer As LongInt) As LongInt
+Function ViewPosition__m_setAllbinaryLayer_1__pO__xAny(ByVal this_ As LongInt, ByVal p_allbinaryLayer As LongInt) As LongInt
     Dim l_allbinaryLayer As LongInt = p_allbinaryLayer
     ViewPosition__uset_allbinaryLayer(this_, l_allbinaryLayer)
     Return 0

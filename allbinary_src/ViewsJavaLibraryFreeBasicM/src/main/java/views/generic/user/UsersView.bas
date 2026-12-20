@@ -50,7 +50,7 @@ Function UsersView__new_1(ByVal p_transformInfoInterface As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function UsersView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function UsersView__m_toXmlNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Do
         Dim l_usersNode As LongInt = jm_createElement_1__hS(l_document, UsersData__sget_NAME())
@@ -63,12 +63,12 @@ Function UsersView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document A
         End If
         Scope
             Dim l_index As LongInt = 0
-            Dim jfirst_N73523 As Boolean = True
+            Dim jfirst_N73468 As Boolean = True
             Do
-                If (Not jfirst_N73523) Then
+                If (Not jfirst_N73468) Then
                     l_index = ji((l_index + 1))
                 End If
-                jfirst_N73523 = False
+                jfirst_N73468 = False
                 If (Not jt(jb((l_index < l_size)))) Then
                     Exit Do
                 End If
@@ -77,11 +77,11 @@ Function UsersView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document A
                     Exit Do
                 End If
                 If jt(jb((l_userInterface <> 0))) Then
-                    Dim l_node As LongInt = jm_toXmlNode_1__hO(UserDomNode__new_1(l_userInterface), l_document)
+                    Dim l_node As LongInt = jm_toXmlNode_1__hO__xDocument(UserDomNode__new_1(l_userInterface), l_document)
                     If (jexc <> 0) Then
                         Exit Do
                     End If
-                    jm_appendChild_1__hO(l_usersNode, l_node)
+                    jm_appendChild_1__hO__xNode(l_usersNode, l_node)
                     If (jexc <> 0) Then
                         Exit Do
                     End If
@@ -116,7 +116,7 @@ Function UsersView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document A
     Return 0
 End Function
 Function UsersView__m_addDomNodeInterfaces_0(ByVal this_ As LongInt) As LongInt
-    jm_addDomNodeInterface_1__hO(this_, this_)
+    jm_addDomNodeInterface_1__hO__xDomNodeInterface(this_, this_)
     If (jexc <> 0) Then
         Return 0
     End If

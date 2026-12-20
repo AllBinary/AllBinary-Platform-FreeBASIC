@@ -70,7 +70,7 @@ Function InputAutomationTypeDefaultComboBoxModelFactory__s_getInstance_0() As Lo
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
-            jm_addElement_1__hO(l_defaultComboBoxModel, jr_aget(l_nameArray, l_index))
+            jm_addElement_1__hO__xString(l_defaultComboBoxModel, jr_aget(l_nameArray, l_index))
             If (jexc <> 0) Then
                 Exit Do
             End If

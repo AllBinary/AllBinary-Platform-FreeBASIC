@@ -84,9 +84,9 @@ Function RaceTrackAdjacentDropLayerFactory__m_getRandomInstance_0(ByVal this_ As
     Return jm_getRandom_1__hO(RaceTrackAdjacentDropLayerFactory__uget_basicArrayListUtil(this_), RaceTrackAdjacentDropLayerFactory__uget_list(this_))
     Return 0
 End Function
-Function RaceTrackAdjacentDropLayerFactory__m_add_1__pO(ByVal this_ As LongInt, ByVal p_layerInterfaceFactoryInterface As LongInt) As LongInt
+Function RaceTrackAdjacentDropLayerFactory__m_add_1__pO__xLayerInterfaceFactoryInterface(ByVal this_ As LongInt, ByVal p_layerInterfaceFactoryInterface As LongInt) As LongInt
     Dim l_layerInterfaceFactoryInterface As LongInt = p_layerInterfaceFactoryInterface
-    jm_add_1__hO(RaceTrackAdjacentDropLayerFactory__uget_list(this_), l_layerInterfaceFactoryInterface)
+    jm_add_1__hO__xLayerInterfaceFactoryInterface(RaceTrackAdjacentDropLayerFactory__uget_list(this_), l_layerInterfaceFactoryInterface)
     If (jexc <> 0) Then
         Return 0
     End If

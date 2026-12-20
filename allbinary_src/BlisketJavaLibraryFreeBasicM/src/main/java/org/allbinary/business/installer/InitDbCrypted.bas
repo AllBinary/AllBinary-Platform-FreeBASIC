@@ -285,7 +285,7 @@ Function InitDbCrypted__m_addDatabases_0(ByVal this_ As LongInt) As LongInt
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_idOutData As LongInt = jm_getInstanceForAbFile_1__hO(DataOutputStreamFactory__s_getInstance_0(), l_file)
+        Dim l_idOutData As LongInt = jm_getInstanceForAbFile_1__hO__xAbFile(DataOutputStreamFactory__s_getInstance_0(), l_file)
         If (jexc <> 0) Then
             Exit Do
         End If

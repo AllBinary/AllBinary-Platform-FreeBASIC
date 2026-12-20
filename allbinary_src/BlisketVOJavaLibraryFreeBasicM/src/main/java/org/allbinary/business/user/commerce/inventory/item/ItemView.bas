@@ -49,7 +49,7 @@ Function ItemView__new_2(ByVal p_itemInterface As LongInt, ByVal p_vector As Lon
     End If
     Return this_
 End Function
-Function ItemView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function ItemView__m_toXmlNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Dim l_hashMap As LongInt = jm_toHashMap_0(ItemView__uget_itemInterface(this_))
     If (jexc <> 0) Then
@@ -67,7 +67,7 @@ Function ItemView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document As
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_basicItemView, l_document))
+    jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_basicItemView, l_document))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -82,12 +82,12 @@ Function ItemView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document As
     Dim l_size As LongInt = jr_alen(l_nameArray)
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N69586 As Boolean = True
+        Dim jfirst_N70714 As Boolean = True
         Do
-            If (Not jfirst_N69586) Then
+            If (Not jfirst_N70714) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N69586 = False
+            jfirst_N70714 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -103,7 +103,7 @@ Function ItemView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document As
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, l_name, l_value))
+            jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, l_name, l_value))
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -116,7 +116,7 @@ Function ItemView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document As
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_appendChild_1__hU(l_shippingAddressNode, jm_toXmlNode_1__hO(jm_getShippingAddress_0(ItemView__uget_itemInterface(this_)), l_document))
+    jm_appendChild_1__hU(l_shippingAddressNode, jm_toXmlNode_1__hO__xDocument(jm_getShippingAddress_0(ItemView__uget_itemInterface(this_)), l_document))
     If (jexc <> 0) Then
         Return 0
     End If

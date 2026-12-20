@@ -51,7 +51,7 @@ Function UsersValidationView__init_1(ByVal this_ As LongInt, ByVal p_transformIn
     If (jexc <> 0) Then
         Return 0
     End If
-    UsersValidationView__uset_userVector(this_, jm_getUsersWithRole_1__hO(UserEntityFactory__s_getInstance_0(), l_userRole))
+    UsersValidationView__uset_userVector(this_, jm_getUsersWithRole_1__hO__xUserRole(UserEntityFactory__s_getInstance_0(), l_userRole))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -116,7 +116,7 @@ Function UsersValidationView__m_toValidationInfoDoc_0(ByVal this_ As LongInt) As
     Return 0
     Return 0
 End Function
-Function UsersValidationView__m_toValidationInfoNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function UsersValidationView__m_toValidationInfoNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Return 0
     Return 0

@@ -86,7 +86,7 @@ Function OpenGLESImage__init_3(ByVal this_ As LongInt, ByVal p_image As LongInt,
         Return 0
     End If
     OpenGLESImage__initFields(this_)
-    OpenGLESImage__uset_openGLBitmap(this_, jm_createBitmap_1__hO(l_bitmapFactory, l_image))
+    OpenGLESImage__uset_openGLBitmap(this_, jm_createBitmap_1__hO__xImage(l_bitmapFactory, l_image))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -102,7 +102,7 @@ Function OpenGLESImage__new_3(ByVal p_image As LongInt, ByVal p_bitmapFactory As
     End If
     Return this_
 End Function
-Function OpenGLESImage__m_set_1__pO(ByVal this_ As LongInt, ByVal p_gl As LongInt) As LongInt
+Function OpenGLESImage__m_set_1__pO__xGL(ByVal this_ As LongInt, ByVal p_gl As LongInt) As LongInt
     Dim l_gl As LongInt = p_gl
     jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(OpenGLESImage__uget_commonStrings(this_))))
     If (jexc <> 0) Then
@@ -110,12 +110,12 @@ Function OpenGLESImage__m_set_1__pO(ByVal this_ As LongInt, ByVal p_gl As LongIn
     End If
     Return 0
 End Function
-Function OpenGLESImage__m_initTexture_1__pO(ByVal this_ As LongInt, ByVal p_gl As LongInt) As LongInt
+Function OpenGLESImage__m_initTexture_1__pO__xGL10(ByVal this_ As LongInt, ByVal p_gl As LongInt) As LongInt
     Dim l_gl As LongInt = p_gl
     Return 0
     Return 0
 End Function
-Function OpenGLESImage__m_drawRegion_9__pOIDDDDIII(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_viewHeight As LongInt, ByVal p_x_src As LongInt, ByVal p_y_src As LongInt, ByVal p_width As LongInt, ByVal p_height As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt, ByVal p_z As LongInt) As LongInt
+Function OpenGLESImage__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_viewHeight As LongInt, ByVal p_x_src As LongInt, ByVal p_y_src As LongInt, ByVal p_width As LongInt, ByVal p_height As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt, ByVal p_z As LongInt) As LongInt
     Dim l_gl As LongInt = p_gl
     Dim l_viewHeight As LongInt = p_viewHeight
     Dim l_x_src As LongInt = p_x_src
@@ -127,7 +127,7 @@ Function OpenGLESImage__m_drawRegion_9__pOIDDDDIII(ByVal this_ As LongInt, ByVal
     Dim l_z As LongInt = p_z
     Return 0
 End Function
-Function OpenGLESImage__m_draw_4__pOIII(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt, ByVal p_z As LongInt) As LongInt
+Function OpenGLESImage__m_draw_4__pOIII__xGL10_int_int_int(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt, ByVal p_z As LongInt) As LongInt
     Dim l_gl As LongInt = p_gl
     Dim l_x As LongInt = p_x
     Dim l_y As LongInt = p_y

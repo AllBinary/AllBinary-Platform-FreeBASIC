@@ -52,7 +52,7 @@ Function HorizontalManeuverAI__new_2(ByVal p_ownerLayerInterface As LongInt, ByV
     End If
     Return this_
 End Function
-Function HorizontalManeuverAI__m_processAI_1__pO(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt) As LongInt
+Function HorizontalManeuverAI__m_processAI_1__pO__xAllBinaryLayerManager(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt) As LongInt
     Dim l_allBinaryLayerManager As LongInt = p_allBinaryLayerManager
     Dim l_ownerLayerInterface As LongInt = jm_getOwnerLayerInterface_0(this_)
     If (jexc <> 0) Then

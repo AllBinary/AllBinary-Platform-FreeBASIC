@@ -58,7 +58,7 @@ Function NullPlayerGameInputComposite__m_getName_0(ByVal this_ As LongInt) As Lo
     Return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
     Return 0
 End Function
-Function NullPlayerGameInputComposite__m_processInput_1__pO(ByVal this_ As LongInt, ByVal p_layerManager As LongInt) As LongInt
+Function NullPlayerGameInputComposite__m_processInput_1__pO__xAllBinaryLayerManager(ByVal this_ As LongInt, ByVal p_layerManager As LongInt) As LongInt
     Dim l_layerManager As LongInt = p_layerManager
     Return 0
 End Function

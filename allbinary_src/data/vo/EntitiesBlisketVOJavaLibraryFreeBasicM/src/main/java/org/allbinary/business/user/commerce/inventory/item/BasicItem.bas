@@ -149,7 +149,7 @@ Function BasicItem__init_1(ByVal this_ As LongInt, ByVal p_itemHashMap As LongIn
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setDownloads_1__hO(this_, jm_get_1__hS(l_itemHashMap, jgetf_DOWNLOADS(BasicItem__uget_basicItemData(this_))))
+    jm_setDownloads_1__hO__xString(this_, jm_get_1__hS(l_itemHashMap, jgetf_DOWNLOADS(BasicItem__uget_basicItemData(this_))))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -348,7 +348,7 @@ Function BasicItem__m_setLastModified_1__pS(ByVal this_ As LongInt, ByVal p_valu
     BasicItem__uset_lastModified(this_, l_value)
     Return 0
 End Function
-Function BasicItem__m_setPrice_1__pO(ByVal this_ As LongInt, ByVal p_value As LongInt) As LongInt
+Function BasicItem__m_setPrice_1__pO__xMoney(ByVal this_ As LongInt, ByVal p_value As LongInt) As LongInt
     Dim l_value As LongInt = p_value
     BasicItem__uset_price(this_, l_value)
     Return 0

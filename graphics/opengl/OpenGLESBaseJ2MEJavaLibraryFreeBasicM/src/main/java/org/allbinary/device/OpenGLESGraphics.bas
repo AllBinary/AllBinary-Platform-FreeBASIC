@@ -39,11 +39,11 @@ Function OpenGLESGraphics__new_0() As LongInt
     End If
     Return this_
 End Function
-Function OpenGLESGraphics__m_updateGL_1__pO(ByVal this_ As LongInt, ByVal p_gl As LongInt) As LongInt
+Function OpenGLESGraphics__m_updateGL_1__pO__xGL(ByVal this_ As LongInt, ByVal p_gl As LongInt) As LongInt
     Dim l_gl As LongInt = p_gl
     Return 0
 End Function
-Function OpenGLESGraphics__m_set_1__pO(ByVal this_ As LongInt, ByVal p_gl As LongInt) As LongInt
+Function OpenGLESGraphics__m_set_1__pO__xGL(ByVal this_ As LongInt, ByVal p_gl As LongInt) As LongInt
     Dim l_gl As LongInt = p_gl
     Return 0
 End Function
@@ -63,7 +63,7 @@ Function OpenGLESGraphics__m_getGlP_0(ByVal this_ As LongInt) As LongInt
     Return OpenGLESGraphics__uget_gl(this_)
     Return 0
 End Function
-Function OpenGLESGraphics__m_setFontDebug_2__pOO(ByVal this_ As LongInt, ByVal p_font As LongInt, ByVal p_fontDebug As LongInt) As LongInt
+Function OpenGLESGraphics__m_setFontDebug_2__pOO__xFont_FontDebugBase(ByVal this_ As LongInt, ByVal p_font As LongInt, ByVal p_fontDebug As LongInt) As LongInt
     Dim l_font As LongInt = p_font
     Dim l_fontDebug As LongInt = p_fontDebug
     jthrow(RuntimeException__new_0())

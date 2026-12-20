@@ -65,7 +65,7 @@ Function RaceTrackInfo__m_getId_0(ByVal this_ As LongInt) As LongInt
     Return RaceTrackInfo__uget_id(this_)
     Return 0
 End Function
-Function RaceTrackInfo__m_setId_1__pO(ByVal this_ As LongInt, ByVal p_id As LongInt) As LongInt
+Function RaceTrackInfo__m_setId_1__pO__xInteger(ByVal this_ As LongInt, ByVal p_id As LongInt) As LongInt
     Dim l_id As LongInt = p_id
     RaceTrackInfo__uset_id(this_, l_id)
     Return 0
@@ -110,7 +110,7 @@ Function RaceTrackInfo__m_getForegroundBasicColor_0(ByVal this_ As LongInt) As L
     Return RaceTrackInfo__uget_foregroundBasicColor(this_)
     Return 0
 End Function
-Function RaceTrackInfo__m_setForegroundBasicColor_1__pO(ByVal this_ As LongInt, ByVal p_foregroundBasicColor As LongInt) As LongInt
+Function RaceTrackInfo__m_setForegroundBasicColor_1__pO__xBasicColor(ByVal this_ As LongInt, ByVal p_foregroundBasicColor As LongInt) As LongInt
     Dim l_foregroundBasicColor As LongInt = p_foregroundBasicColor
     RaceTrackInfo__uset_foregroundBasicColor(this_, l_foregroundBasicColor)
     Return 0
@@ -119,7 +119,7 @@ Function RaceTrackInfo__m_getBackgroundBasicColor_0(ByVal this_ As LongInt) As L
     Return RaceTrackInfo__uget_backgroundBasicColor(this_)
     Return 0
 End Function
-Function RaceTrackInfo__m_setBackgroundBasicColor_1__pO(ByVal this_ As LongInt, ByVal p_backgroundBasicColor As LongInt) As LongInt
+Function RaceTrackInfo__m_setBackgroundBasicColor_1__pO__xBasicColor(ByVal this_ As LongInt, ByVal p_backgroundBasicColor As LongInt) As LongInt
     Dim l_backgroundBasicColor As LongInt = p_backgroundBasicColor
     RaceTrackInfo__uset_backgroundBasicColor(this_, l_backgroundBasicColor)
     Return 0
@@ -128,7 +128,7 @@ Function RaceTrackInfo__m_getRaceTrackFrictionProperties_0(ByVal this_ As LongIn
     Return RaceTrackInfo__uget_raceTrackFrictionProperties(this_)
     Return 0
 End Function
-Function RaceTrackInfo__m_setRaceTrackFrictionProperties_1__pO(ByVal this_ As LongInt, ByVal p_raceTrackFrictionProperties As LongInt) As LongInt
+Function RaceTrackInfo__m_setRaceTrackFrictionProperties_1__pO__xRaceTrackFrictionProperties(ByVal this_ As LongInt, ByVal p_raceTrackFrictionProperties As LongInt) As LongInt
     Dim l_raceTrackFrictionProperties As LongInt = p_raceTrackFrictionProperties
     RaceTrackInfo__uset_raceTrackFrictionProperties(this_, l_raceTrackFrictionProperties)
     Return 0

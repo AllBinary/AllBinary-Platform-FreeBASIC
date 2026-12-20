@@ -48,13 +48,13 @@ Function CapturedImageInputOutput__new_0() As LongInt
     End If
     Return this_
 End Function
-Function CapturedImageInputOutput__m_save_1__pO(ByVal this_ As LongInt, ByVal p_frame As LongInt) As LongInt
+Function CapturedImageInputOutput__m_save_1__pO__xLong(ByVal this_ As LongInt, ByVal p_frame As LongInt) As LongInt
     Dim l_frame As LongInt = p_frame
     Dim l_commonStrings As LongInt = CommonStrings__s_getInstance_0()
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_capturedBufferedImageCacheable As LongInt = (jm_get_1__hO((CapturedBufferedImagesCacheSingleton__s_getInstance_0()), l_frame))
+    Dim l_capturedBufferedImageCacheable As LongInt = (jm_get_1__hO__xLong((CapturedBufferedImagesCacheSingleton__s_getInstance_0()), l_frame))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -68,7 +68,7 @@ Function CapturedImageInputOutput__m_save_1__pO(ByVal this_ As LongInt, ByVal p_
     End If
     Return 0
 End Function
-Function CapturedImageInputOutput__m_save_2__pOO(ByVal this_ As LongInt, ByVal p_bufferedImage As LongInt, ByVal p_frame As LongInt) As LongInt
+Function CapturedImageInputOutput__m_save_2__pOO__xBufferedImage_Long(ByVal this_ As LongInt, ByVal p_bufferedImage As LongInt, ByVal p_frame As LongInt) As LongInt
     Dim l_bufferedImage As LongInt = p_bufferedImage
     Dim l_frame As LongInt = p_frame
     Dim l_commonStrings As LongInt = CommonStrings__s_getInstance_0()
@@ -99,7 +99,7 @@ Function CapturedImageInputOutput__m_save_2__pOO(ByVal this_ As LongInt, ByVal p
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_putF_3__hSOS(CapturedImageInputOutput__uget_logUtil(this_), (jr_concat(jr_concat(jr_str(!"Image File Path: "), l_filePath), jm_toString_1__hO(l_imageUtil, l_bufferedImage))), this_, jgetf_SAVE(l_commonStrings))
+    jm_putF_3__hSOS(CapturedImageInputOutput__uget_logUtil(this_), (jr_concat(jr_concat(jr_str(!"Image File Path: "), l_filePath), jm_toString_1__hO__xBufferedImage(l_imageUtil, l_bufferedImage))), this_, jgetf_SAVE(l_commonStrings))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -107,7 +107,7 @@ Function CapturedImageInputOutput__m_save_2__pOO(ByVal this_ As LongInt, ByVal p
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_saveWithImageIO_2__hSO(l_imagePersistanceUtil, l_filePath, l_bufferedImage)
+    jm_saveWithImageIO_2__hSO__xString_BufferedImage(l_imagePersistanceUtil, l_filePath, l_bufferedImage)
     If (jexc <> 0) Then
         Return 0
     End If

@@ -66,7 +66,7 @@ Function FullScreenPaintable__new_0() As LongInt
     End If
     Return this_
 End Function
-Function FullScreenPaintable__m_updateMeasurement_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function FullScreenPaintable__m_updateMeasurement_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_font As LongInt = jm_getFont_0(l_graphics)
     If (jexc <> 0) Then
@@ -86,9 +86,9 @@ Function FullScreenPaintable__m_updateMeasurement_1__pO(ByVal this_ As LongInt, 
     End If
     Return 0
 End Function
-Function FullScreenPaintable__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function FullScreenPaintable__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
-    jm_process_1__hO(FullScreenPaintable__uget_myFontProcessor(this_), l_graphics)
+    jm_process_1__hO__xGraphics(FullScreenPaintable__uget_myFontProcessor(this_), l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If

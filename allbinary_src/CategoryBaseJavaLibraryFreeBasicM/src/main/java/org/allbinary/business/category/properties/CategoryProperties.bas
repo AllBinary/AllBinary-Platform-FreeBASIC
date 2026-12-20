@@ -69,7 +69,7 @@ Function CategoryProperties__init_b_1(ByVal this_ As LongInt, ByVal p_node As Lo
         Return 0
     End If
     CategoryProperties__initFields(this_)
-    CategoryProperties__uset_category(this_, CategoryUtil__s_getNameFromNode_1__hO(l_node))
+    CategoryProperties__uset_category(this_, CategoryUtil__s_getNameFromNode_1__hO__xNode(l_node))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -122,7 +122,7 @@ Function CategoryProperties__m_getValue_0(ByVal this_ As LongInt) As LongInt
     Return CategoryProperties__uget_category(this_)
     Return 0
 End Function
-Function CategoryProperties__m_getPath_1__pO(ByVal this_ As LongInt, ByVal p_categoryHierarchyInterface As LongInt) As LongInt
+Function CategoryProperties__m_getPath_1__pO__xCategoryHierarchyInterface(ByVal this_ As LongInt, ByVal p_categoryHierarchyInterface As LongInt) As LongInt
     Dim l_categoryHierarchyInterface As LongInt = p_categoryHierarchyInterface
     Dim l_abPathData As LongInt = AbPathData__s_getInstance_0()
     If (jexc <> 0) Then
@@ -194,12 +194,12 @@ Function CategoryProperties__m_getPath_1__pO(ByVal this_ As LongInt, ByVal p_cat
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N72457 As Boolean = True
+        Dim jfirst_N73755 As Boolean = True
         Do
-            If (Not jfirst_N72457) Then
+            If (Not jfirst_N73755) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N72457 = False
+            jfirst_N73755 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -277,7 +277,7 @@ Function CategoryProperties__m_toValidationInfoDoc_0(ByVal this_ As LongInt) As 
     Return 0
     Return 0
 End Function
-Function CategoryProperties__m_toValidationInfoNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function CategoryProperties__m_toValidationInfoNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Return 0
     Return 0

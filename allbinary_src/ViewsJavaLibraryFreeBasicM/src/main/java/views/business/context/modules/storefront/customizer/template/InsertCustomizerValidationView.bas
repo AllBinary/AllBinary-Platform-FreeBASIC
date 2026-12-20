@@ -112,12 +112,12 @@ Function InsertCustomizerValidationView__m_isValid_0(ByVal this_ As LongInt) As 
             End If
             Scope
                 Dim l_index As LongInt = 0
-                Dim jfirst_N73667 As Boolean = True
+                Dim jfirst_N74795 As Boolean = True
                 Do
-                    If (Not jfirst_N73667) Then
+                    If (Not jfirst_N74795) Then
                         l_index = ji((l_index + 1))
                     End If
-                    jfirst_N73667 = False
+                    jfirst_N74795 = False
                     If (Not jt(jb((l_index < l_size)))) Then
                         Exit Do
                     End If
@@ -272,7 +272,7 @@ Function InsertCustomizerValidationView__m_isValid_0(ByVal this_ As LongInt) As 
                             Exit Do
                         End If
                     End If
-                    jm_setObjectConfigInterface_1__hO(jm_getTransformInfoInterface_0(l_componentInterface), l_templateViewObjectConfig)
+                    jm_setObjectConfigInterface_1__hO__xInsertTemplateCustomizerTransformInfoObjectConfig(jm_getTransformInfoInterface_0(l_componentInterface), l_templateViewObjectConfig)
                     If (jexc <> 0) Then
                         Exit Do
                     End If
@@ -280,7 +280,7 @@ Function InsertCustomizerValidationView__m_isValid_0(ByVal this_ As LongInt) As 
                     If (jexc <> 0) Then
                         Exit Do
                     End If
-                    jm_update_1__hO(TransformInfoEntityBuilder__s_getInstance_0(), l_updatedTransformInfoHashMap)
+                    jm_update_1__hO__xHashMap(TransformInfoEntityBuilder__s_getInstance_0(), l_updatedTransformInfoHashMap)
                     If (jexc <> 0) Then
                         Exit Do
                     End If
@@ -342,7 +342,7 @@ Function InsertCustomizerValidationView__m_toValidationInfoDoc_0(ByVal this_ As 
     Return 0
     Return 0
 End Function
-Function InsertCustomizerValidationView__m_toValidationInfoNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function InsertCustomizerValidationView__m_toValidationInfoNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Return 0
     Return 0

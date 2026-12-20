@@ -35,7 +35,7 @@ Function TimeCreatedView__init_1(ByVal this_ As LongInt, ByVal p_timeCreated As 
         Return 0
     End If
     TimeCreatedView__initFields(this_)
-    jm_setTimeCreated_1__hO(this_, l_timeCreated)
+    jm_setTimeCreated_1__hO__xTimeCreated(this_, l_timeCreated)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -57,7 +57,7 @@ Function TimeCreatedView__init_b_1(ByVal this_ As LongInt, ByVal p_node As LongI
         Return 0
     End If
     TimeCreatedView__initFields(this_)
-    jm_setTimeCreated_1__hO(this_, TimeCreated__new_1(DomNodeHelper__s_getTextNodeValue_1__hO(l_node)))
+    jm_setTimeCreated_1__hO__xTimeCreated(this_, TimeCreated__new_1(DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_node)))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -72,16 +72,16 @@ Function TimeCreatedView__new_b_1(ByVal p_node As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function TimeCreatedView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function TimeCreatedView__m_toXmlNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
-    Return ModDomHelper__s_createTextNode_3__hOSS(l_document, jgetf_TIMECREATED(EntryData__s_getInstance_0()), jm_toString_0(jm_getTimeCreated_0(this_)))
+    Return ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String(l_document, jgetf_TIMECREATED(EntryData__s_getInstance_0()), jm_toString_0(jm_getTimeCreated_0(this_)))
     Return 0
 End Function
 Function TimeCreatedView__m_getTimeCreated_0(ByVal this_ As LongInt) As LongInt
     Return TimeCreatedView__uget_timeCreated(this_)
     Return 0
 End Function
-Function TimeCreatedView__m_setTimeCreated_1__pO(ByVal this_ As LongInt, ByVal p_timeCreated As LongInt) As LongInt
+Function TimeCreatedView__m_setTimeCreated_1__pO__xTimeCreated(ByVal this_ As LongInt, ByVal p_timeCreated As LongInt) As LongInt
     Dim l_timeCreated As LongInt = p_timeCreated
     TimeCreatedView__uset_timeCreated(this_, l_timeCreated)
     Return 0

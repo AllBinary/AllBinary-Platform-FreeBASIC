@@ -55,9 +55,9 @@ Function SecretComposite__new_3(ByVal p_secretKey As LongInt, ByVal p_cipher As 
     End If
     Return this_
 End Function
-Function SecretComposite__m_encrypt_1__pA(ByVal this_ As LongInt, ByVal p_array As LongInt) As LongInt
+Function SecretComposite__m_encrypt_1__pA__xbyteA(ByVal this_ As LongInt, ByVal p_array As LongInt) As LongInt
     Dim l_array As LongInt = p_array
-    l_array = jm_mutilate_1__hA(this_, l_array)
+    l_array = jm_mutilate_1__hA__xbyteA(this_, l_array)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -65,19 +65,19 @@ Function SecretComposite__m_encrypt_1__pA(ByVal this_ As LongInt, ByVal p_array 
     If (jexc <> 0) Then
         Return 0
     End If
-    Return jm_doFinal_1__hA(SecretComposite__uget_cipher(this_), l_array)
+    Return jm_doFinal_1__hA__xbyteA(SecretComposite__uget_cipher(this_), l_array)
     Return 0
 End Function
-Function SecretComposite__m_decrypt_1__pA(ByVal this_ As LongInt, ByVal p_array As LongInt) As LongInt
+Function SecretComposite__m_decrypt_1__pA__xbyteA(ByVal this_ As LongInt, ByVal p_array As LongInt) As LongInt
     Dim l_array As LongInt = p_array
     jm_init_2__hUO(SecretComposite__uget_cipher(this_), Cipher__sget_DECRYPT_MODE(), SecretComposite__uget_secretKey(this_))
     If (jexc <> 0) Then
         Return 0
     End If
-    Return jm_mutilate_1__hU(this_, jm_doFinal_1__hA(SecretComposite__uget_cipher(this_), l_array))
+    Return jm_mutilate_1__hU(this_, jm_doFinal_1__hA__xbyteA(SecretComposite__uget_cipher(this_), l_array))
     Return 0
 End Function
-Function SecretComposite__m_mutilate_1__pA(ByVal this_ As LongInt, ByVal p_array As LongInt) As LongInt
+Function SecretComposite__m_mutilate_1__pA__xbyteA(ByVal this_ As LongInt, ByVal p_array As LongInt) As LongInt
     Dim l_array As LongInt = p_array
     Scope
         Dim l_index As LongInt = 0
@@ -95,7 +95,7 @@ Function SecretComposite__m_mutilate_1__pA(ByVal this_ As LongInt, ByVal p_array
                 Exit Do
             End If
             If jt(jb((jt(jb((l_value < 8))) AndAlso jt(jb((l_value > 0)))))) Then
-                l_array = jm_xorByte_2__hAI(SecretComposite__uget_byteUtil(this_), l_array, l_value)
+                l_array = jm_xorByte_2__hAI__xbyteA_int(SecretComposite__uget_byteUtil(this_), l_array, l_value)
                 If (jexc <> 0) Then
                     Exit Do
                 End If

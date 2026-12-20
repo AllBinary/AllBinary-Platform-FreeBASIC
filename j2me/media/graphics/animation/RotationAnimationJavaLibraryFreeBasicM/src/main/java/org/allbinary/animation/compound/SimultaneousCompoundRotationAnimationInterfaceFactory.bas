@@ -57,7 +57,7 @@ Function SimultaneousCompoundRotationAnimationInterfaceFactory__m_createArray_1_
     Return jr_newArray(l_size)
     Return 0
 End Function
-Function SimultaneousCompoundRotationAnimationInterfaceFactory__m_createAnimation_1__pA(ByVal this_ As LongInt, ByVal p_animationInterfaceArray As LongInt) As LongInt
+Function SimultaneousCompoundRotationAnimationInterfaceFactory__m_createAnimation_1__pA__xAnimationA(ByVal this_ As LongInt, ByVal p_animationInterfaceArray As LongInt) As LongInt
     Dim l_animationInterfaceArray As LongInt = p_animationInterfaceArray
     Return SimultaneousCompoundRotationAnimation__new_2(l_animationInterfaceArray, jm_getOrCreateInstance_0(SimultaneousCompoundRotationAnimationInterfaceFactory__uget_animationBehaviorFactory(this_)))
     Return 0

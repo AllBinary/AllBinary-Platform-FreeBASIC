@@ -46,17 +46,17 @@ Function AbCrypt__new_2(ByVal p_algorithm As LongInt, ByVal p_key As LongInt) As
     End If
     Return this_
 End Function
-Function AbCrypt__m_encrypt_1__pA(ByVal this_ As LongInt, ByVal p_array As LongInt) As LongInt
+Function AbCrypt__m_encrypt_1__pA__xbyteA(ByVal this_ As LongInt, ByVal p_array As LongInt) As LongInt
     Dim l_array As LongInt = p_array
     Return 0
     Return 0
 End Function
-Function AbCrypt__m_decrypt_1__pA(ByVal this_ As LongInt, ByVal p_array As LongInt) As LongInt
+Function AbCrypt__m_decrypt_1__pA__xbyteA(ByVal this_ As LongInt, ByVal p_array As LongInt) As LongInt
     Dim l_array As LongInt = p_array
     Return 0
     Return 0
 End Function
-Function AbCrypt__m_mutilate_1__pA(ByVal this_ As LongInt, ByVal p_array As LongInt) As LongInt
+Function AbCrypt__m_mutilate_1__pA__xbyteA(ByVal this_ As LongInt, ByVal p_array As LongInt) As LongInt
     Dim l_array As LongInt = p_array
     Return 0
     Return 0

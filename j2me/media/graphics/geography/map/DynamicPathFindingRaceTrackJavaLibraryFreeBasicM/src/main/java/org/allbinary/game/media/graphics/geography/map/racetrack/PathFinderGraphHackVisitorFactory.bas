@@ -51,7 +51,7 @@ Function PathFinderGraphHackVisitorFactory__new_3(ByVal p_edgeMinimum As LongInt
     End If
     Return this_
 End Function
-Function PathFinderGraphHackVisitorFactory__m_getInstance_1__pO(ByVal this_ As LongInt, ByVal p_geographicMapInterface As LongInt) As LongInt
+Function PathFinderGraphHackVisitorFactory__m_getInstance_1__pO__xBasicGeographicMap(ByVal this_ As LongInt, ByVal p_geographicMapInterface As LongInt) As LongInt
     Dim l_geographicMapInterface As LongInt = p_geographicMapInterface
     Return PathFinderGraphHackVisitor__new_4(l_geographicMapInterface, PathFinderGraphHackVisitorFactory__uget_edgeMinimum(this_), PathFinderGraphHackVisitorFactory__uget_minPathWeight(this_), PathFinderGraphHackVisitorFactory__uget_maxPathWeight(this_))
     Return 0

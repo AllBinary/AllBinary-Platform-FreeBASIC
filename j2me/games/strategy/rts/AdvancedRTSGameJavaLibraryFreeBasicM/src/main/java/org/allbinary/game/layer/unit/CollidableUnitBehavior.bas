@@ -54,23 +54,23 @@ Function CollidableUnitBehavior__new_1(ByVal p_collidable As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function CollidableUnitBehavior__m_collideNone_2__pOO(ByVal this_ As LongInt, ByVal p_ownerLayer As LongInt, ByVal p_collidableInterfaceCompositeInterface As LongInt) As LongInt
+Function CollidableUnitBehavior__m_collideNone_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(ByVal this_ As LongInt, ByVal p_ownerLayer As LongInt, ByVal p_collidableInterfaceCompositeInterface As LongInt) As LongInt
     Dim l_ownerLayer As LongInt = p_ownerLayer
     Dim l_collidableInterfaceCompositeInterface As LongInt = p_collidableInterfaceCompositeInterface
-    jm_chase_2__hOO(this_, l_ownerLayer, l_collidableInterfaceCompositeInterface)
+    jm_chase_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(this_, l_ownerLayer, l_collidableInterfaceCompositeInterface)
     If (jexc <> 0) Then
         Return 0
     End If
     Dim l_rtsLayer As LongInt = l_collidableInterfaceCompositeInterface
     If jt(jb((jm_getType_0(l_rtsLayer) = UnitLayer__s_getStaticType_0()))) Then
-        jm_collideUnit_2__hOO(this_, l_ownerLayer, l_rtsLayer)
+        jm_collideUnit_2__hOO__xCollidableCompositeLayer_UnitLayer(this_, l_ownerLayer, l_rtsLayer)
         If (jexc <> 0) Then
             Return 0
         End If
     End If
     Return 0
 End Function
-Function CollidableUnitBehavior__m_steer_2__pOO(ByVal this_ As LongInt, ByVal p_ownerLayer As LongInt, ByVal p_collidableInterfaceCompositeInterface As LongInt) As LongInt
+Function CollidableUnitBehavior__m_steer_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(ByVal this_ As LongInt, ByVal p_ownerLayer As LongInt, ByVal p_collidableInterfaceCompositeInterface As LongInt) As LongInt
     Dim l_ownerLayer As LongInt = p_ownerLayer
     Dim l_collidableInterfaceCompositeInterface As LongInt = p_collidableInterfaceCompositeInterface
     Dim l_ownerUnitLayer As LongInt = l_ownerLayer
@@ -102,13 +102,13 @@ Function CollidableUnitBehavior__m_steer_2__pOO(ByVal this_ As LongInt, ByVal p_
     End If
     Return 0
 End Function
-Function CollidableUnitBehavior__m_chase_2__pOO(ByVal this_ As LongInt, ByVal p_ownerLayer As LongInt, ByVal p_collidableInterfaceCompositeInterface As LongInt) As LongInt
+Function CollidableUnitBehavior__m_chase_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(ByVal this_ As LongInt, ByVal p_ownerLayer As LongInt, ByVal p_collidableInterfaceCompositeInterface As LongInt) As LongInt
     Dim l_ownerLayer As LongInt = p_ownerLayer
     Dim l_collidableInterfaceCompositeInterface As LongInt = p_collidableInterfaceCompositeInterface
     Dim l_rtsLayer As LongInt = l_collidableInterfaceCompositeInterface
     If jt(jb((jm_getType_0(l_rtsLayer) = UnitLayer__s_getStaticType_0()))) Then
-        If jt(jnot(jm_contains_1__hO(jm_getList_0(CollidableUnitBehavior__uget_simpleSteeringVisitor(this_)), l_collidableInterfaceCompositeInterface))) Then
-            jm_add_1__hO(jm_getList_0(CollidableUnitBehavior__uget_simpleSteeringVisitor(this_)), l_collidableInterfaceCompositeInterface)
+        If jt(jnot(jm_contains_1__hO__xCollidableCompositeLayer(jm_getList_0(CollidableUnitBehavior__uget_simpleSteeringVisitor(this_)), l_collidableInterfaceCompositeInterface))) Then
+            jm_add_1__hO__xCollidableCompositeLayer(jm_getList_0(CollidableUnitBehavior__uget_simpleSteeringVisitor(this_)), l_collidableInterfaceCompositeInterface)
             If (jexc <> 0) Then
                 Return 0
             End If
@@ -127,7 +127,7 @@ Function CollidableUnitBehavior__m_chase_2__pOO(ByVal this_ As LongInt, ByVal p_
     End If
     Return 0
 End Function
-Function CollidableUnitBehavior__m_collideUnit_2__pOO(ByVal this_ As LongInt, ByVal p_ownerLayer As LongInt, ByVal p_unitLayer As LongInt) As LongInt
+Function CollidableUnitBehavior__m_collideUnit_2__pOO__xCollidableCompositeLayer_UnitLayer(ByVal this_ As LongInt, ByVal p_ownerLayer As LongInt, ByVal p_unitLayer As LongInt) As LongInt
     Dim l_ownerLayer As LongInt = p_ownerLayer
     Dim l_unitLayer As LongInt = p_unitLayer
     Dim l_ownerUnitLayer As LongInt = l_ownerLayer
@@ -158,11 +158,11 @@ Function CollidableUnitBehavior__m_collideUnit_2__pOO(ByVal this_ As LongInt, By
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_getAllDXY_5__hOOIIO(CollidableUnitBehavior__uget_layerPartialCellPositionsUtil(this_), l_basicGeographicMap, l_ownerLayer, ji((0 - l_diff)), 0, l_partialPositionList)
+        jm_getAllDXY_5__hOOIIO__xBasicGeographicMap_CollidableCompositeLayer_int_int_BasicArrayList(CollidableUnitBehavior__uget_layerPartialCellPositionsUtil(this_), l_basicGeographicMap, l_ownerLayer, ji((0 - l_diff)), 0, l_partialPositionList)
         If (jexc <> 0) Then
             Return 0
         End If
-        If jt(jnot(jm_anyCellPositionWithDrop_1__hO(l_dropCellPositionHistory, l_partialPositionList))) Then
+        If jt(jnot(jm_anyCellPositionWithDrop_1__hO__xBasicArrayList(l_dropCellPositionHistory, l_partialPositionList))) Then
             Dim l_x As LongInt = ji((jm_getXP_0(l_unitLayer) - l_diff))
             If (jexc <> 0) Then
                 Return 0
@@ -171,11 +171,11 @@ Function CollidableUnitBehavior__m_collideUnit_2__pOO(ByVal this_ As LongInt, By
             If (jexc <> 0) Then
                 Return 0
             End If
-            l_x = jm_keepOnMapX_3__hOII(l_tiledLayerUtil, l_tiledLayer, l_x, jm_getWidth_0(l_ownerLayer))
+            l_x = jm_keepOnMapX_3__hOII__xAllBinaryTiledLayer_int_int(l_tiledLayerUtil, l_tiledLayer, l_x, jm_getWidth_0(l_ownerLayer))
             If (jexc <> 0) Then
                 Return 0
             End If
-            l_y = jm_keepOnMapY_3__hOII(l_tiledLayerUtil, l_tiledLayer, l_y, jm_getHeight_0(l_ownerLayer))
+            l_y = jm_keepOnMapY_3__hOII__xAllBinaryTiledLayer_int_int(l_tiledLayerUtil, l_tiledLayer, l_y, jm_getHeight_0(l_ownerLayer))
             If (jexc <> 0) Then
                 Return 0
             End If
@@ -184,11 +184,11 @@ Function CollidableUnitBehavior__m_collideUnit_2__pOO(ByVal this_ As LongInt, By
                 Return 0
             End If
         End If
-        jm_getAllDXY_5__hOOIIO(CollidableUnitBehavior__uget_layerPartialCellPositionsUtil(this_), l_basicGeographicMap, l_unitLayer, l_diff, 0, l_partialPositionList)
+        jm_getAllDXY_5__hOOIIO__xBasicGeographicMap_UnitLayer_int_int_BasicArrayList(CollidableUnitBehavior__uget_layerPartialCellPositionsUtil(this_), l_basicGeographicMap, l_unitLayer, l_diff, 0, l_partialPositionList)
         If (jexc <> 0) Then
             Return 0
         End If
-        If jt(jnot(jm_anyCellPositionWithDrop_1__hO(l_dropCellPositionHistory, l_partialPositionList))) Then
+        If jt(jnot(jm_anyCellPositionWithDrop_1__hO__xBasicArrayList(l_dropCellPositionHistory, l_partialPositionList))) Then
             Dim l_x As LongInt = ji((jm_getXP_0(l_unitLayer) + l_diff))
             If (jexc <> 0) Then
                 Return 0
@@ -197,11 +197,11 @@ Function CollidableUnitBehavior__m_collideUnit_2__pOO(ByVal this_ As LongInt, By
             If (jexc <> 0) Then
                 Return 0
             End If
-            l_x = jm_keepOnMapX_3__hOII(l_tiledLayerUtil, l_tiledLayer, l_x, jm_getWidth_0(l_unitLayer))
+            l_x = jm_keepOnMapX_3__hOII__xAllBinaryTiledLayer_int_int(l_tiledLayerUtil, l_tiledLayer, l_x, jm_getWidth_0(l_unitLayer))
             If (jexc <> 0) Then
                 Return 0
             End If
-            l_y = jm_keepOnMapY_3__hOII(l_tiledLayerUtil, l_tiledLayer, l_y, jm_getHeight_0(l_unitLayer))
+            l_y = jm_keepOnMapY_3__hOII__xAllBinaryTiledLayer_int_int(l_tiledLayerUtil, l_tiledLayer, l_y, jm_getHeight_0(l_unitLayer))
             If (jexc <> 0) Then
                 Return 0
             End If
@@ -216,11 +216,11 @@ Function CollidableUnitBehavior__m_collideUnit_2__pOO(ByVal this_ As LongInt, By
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_getAllDXY_5__hOOIIO(CollidableUnitBehavior__uget_layerPartialCellPositionsUtil(this_), l_basicGeographicMap, l_ownerLayer, 0, ji((0 - l_diff)), l_partialPositionList)
+        jm_getAllDXY_5__hOOIIO__xBasicGeographicMap_CollidableCompositeLayer_int_int_BasicArrayList(CollidableUnitBehavior__uget_layerPartialCellPositionsUtil(this_), l_basicGeographicMap, l_ownerLayer, 0, ji((0 - l_diff)), l_partialPositionList)
         If (jexc <> 0) Then
             Return 0
         End If
-        If jt(jnot(jm_anyCellPositionWithDrop_1__hO(l_dropCellPositionHistory, l_partialPositionList))) Then
+        If jt(jnot(jm_anyCellPositionWithDrop_1__hO__xBasicArrayList(l_dropCellPositionHistory, l_partialPositionList))) Then
             Dim l_x As LongInt = jm_getXP_0(l_ownerLayer)
             If (jexc <> 0) Then
                 Return 0
@@ -229,11 +229,11 @@ Function CollidableUnitBehavior__m_collideUnit_2__pOO(ByVal this_ As LongInt, By
             If (jexc <> 0) Then
                 Return 0
             End If
-            l_x = jm_keepOnMapX_3__hOII(l_tiledLayerUtil, l_tiledLayer, l_x, jm_getWidth_0(l_ownerLayer))
+            l_x = jm_keepOnMapX_3__hOII__xAllBinaryTiledLayer_int_int(l_tiledLayerUtil, l_tiledLayer, l_x, jm_getWidth_0(l_ownerLayer))
             If (jexc <> 0) Then
                 Return 0
             End If
-            l_y = jm_keepOnMapY_3__hOII(l_tiledLayerUtil, l_tiledLayer, l_y, jm_getHeight_0(l_ownerLayer))
+            l_y = jm_keepOnMapY_3__hOII__xAllBinaryTiledLayer_int_int(l_tiledLayerUtil, l_tiledLayer, l_y, jm_getHeight_0(l_ownerLayer))
             If (jexc <> 0) Then
                 Return 0
             End If
@@ -242,11 +242,11 @@ Function CollidableUnitBehavior__m_collideUnit_2__pOO(ByVal this_ As LongInt, By
                 Return 0
             End If
         End If
-        jm_getAllDXY_5__hOOIIO(CollidableUnitBehavior__uget_layerPartialCellPositionsUtil(this_), l_basicGeographicMap, l_unitLayer, 0, l_diff, l_partialPositionList)
+        jm_getAllDXY_5__hOOIIO__xBasicGeographicMap_UnitLayer_int_int_BasicArrayList(CollidableUnitBehavior__uget_layerPartialCellPositionsUtil(this_), l_basicGeographicMap, l_unitLayer, 0, l_diff, l_partialPositionList)
         If (jexc <> 0) Then
             Return 0
         End If
-        If jt(jnot(jm_anyCellPositionWithDrop_1__hO(l_dropCellPositionHistory, l_partialPositionList))) Then
+        If jt(jnot(jm_anyCellPositionWithDrop_1__hO__xBasicArrayList(l_dropCellPositionHistory, l_partialPositionList))) Then
             Dim l_x As LongInt = jm_getXP_0(l_unitLayer)
             If (jexc <> 0) Then
                 Return 0
@@ -255,11 +255,11 @@ Function CollidableUnitBehavior__m_collideUnit_2__pOO(ByVal this_ As LongInt, By
             If (jexc <> 0) Then
                 Return 0
             End If
-            l_x = jm_keepOnMapX_3__hOII(l_tiledLayerUtil, l_tiledLayer, l_x, jm_getWidth_0(l_unitLayer))
+            l_x = jm_keepOnMapX_3__hOII__xAllBinaryTiledLayer_int_int(l_tiledLayerUtil, l_tiledLayer, l_x, jm_getWidth_0(l_unitLayer))
             If (jexc <> 0) Then
                 Return 0
             End If
-            l_y = jm_keepOnMapY_3__hOII(l_tiledLayerUtil, l_tiledLayer, l_y, jm_getHeight_0(l_unitLayer))
+            l_y = jm_keepOnMapY_3__hOII__xAllBinaryTiledLayer_int_int(l_tiledLayerUtil, l_tiledLayer, l_y, jm_getHeight_0(l_unitLayer))
             If (jexc <> 0) Then
                 Return 0
             End If
@@ -271,7 +271,7 @@ Function CollidableUnitBehavior__m_collideUnit_2__pOO(ByVal this_ As LongInt, By
     End If
     Return 0
 End Function
-' jclass SimpleSteeringVisitor extends CollidableRTSBehavior
+' jclass SimpleSteeringVisitor extends SteeringVisitor
 ' jfield SimpleSteeringVisitor jouter
 ' jouter SimpleSteeringVisitor CollidableUnitBehavior
 Dim Shared SimpleSteeringVisitor__sinit As LongInt = 0
@@ -280,7 +280,7 @@ Function SimpleSteeringVisitor__clinit() As LongInt
         Return 0
     End If
     SimpleSteeringVisitor__sinit = 1
-    CollidableRTSBehavior__clinit()
+    SteeringVisitor__clinit()
     Return 0
 End Function
 Function SimpleSteeringVisitor__initFields(ByVal this_ As LongInt) As LongInt
@@ -288,7 +288,7 @@ Function SimpleSteeringVisitor__initFields(ByVal this_ As LongInt) As LongInt
 End Function
 Function SimpleSteeringVisitor__init_1(ByVal this_ As LongInt, ByVal p_jouter As LongInt) As LongInt
     SimpleSteeringVisitor__uset_jouter(this_, p_jouter)
-    CollidableRTSBehavior__init_0(this_)
+    SteeringVisitor__init_0(this_)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -303,7 +303,7 @@ Function SimpleSteeringVisitor__new_1(ByVal p_jouter As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function CollidableUnitBehavior__m_visit_1__pO(ByVal this_ As LongInt, ByVal p_anyType As LongInt) As LongInt
+Function SimpleSteeringVisitor__m_visit_1__pO__xAny(ByVal this_ As LongInt, ByVal p_anyType As LongInt) As LongInt
     Dim l_anyType As LongInt = p_anyType
     Dim l_logUtil As LongInt = LogUtil__s_getInstance_0()
     If (jexc <> 0) Then
@@ -316,7 +316,7 @@ Function CollidableUnitBehavior__m_visit_1__pO(ByVal this_ As LongInt, ByVal p_a
             If (jexc <> 0) Then
                 Exit Do
             End If
-            Dim l_clear As LongInt = jm_steer_2__hOO(this_, l_ownerLayer, l_allbinaryLayer)
+            Dim l_clear As LongInt = jm_steer_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(SimpleSteeringVisitor__uget_jouter(this_), l_ownerLayer, l_allbinaryLayer)
             If (jexc <> 0) Then
                 Exit Do
             End If

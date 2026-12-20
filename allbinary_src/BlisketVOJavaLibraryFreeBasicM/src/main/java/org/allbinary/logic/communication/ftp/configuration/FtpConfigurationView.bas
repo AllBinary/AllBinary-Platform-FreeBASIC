@@ -35,7 +35,7 @@ Function FtpConfigurationView__init_1(ByVal this_ As LongInt, ByVal p_node As Lo
         Return 0
     End If
     FtpConfigurationView__initFields(this_)
-    jm_setFtpConfigurationInterface_1__hO(this_, FtpConfiguration__new_0())
+    jm_setFtpConfigurationInterface_1__hO__xFtpConfigurationInterface(this_, FtpConfiguration__new_0())
     If (jexc <> 0) Then
         Return 0
     End If
@@ -43,7 +43,7 @@ Function FtpConfigurationView__init_1(ByVal this_ As LongInt, ByVal p_node As Lo
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_server As LongInt = DomNodeHelper__s_getTextNodeValue_2__hSO(FtpConfigurationData__sget_SERVER(), l_chileNodeList)
+    Dim l_server As LongInt = DomNodeHelper__s_getTextNodeValue_2__hSO__xString_NodeList(FtpConfigurationData__sget_SERVER(), l_chileNodeList)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -51,7 +51,7 @@ Function FtpConfigurationView__init_1(ByVal this_ As LongInt, ByVal p_node As Lo
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_userName As LongInt = DomNodeHelper__s_getTextNodeValue_2__hSO(FtpConfigurationData__sget_USERNAME(), l_chileNodeList)
+    Dim l_userName As LongInt = DomNodeHelper__s_getTextNodeValue_2__hSO__xString_NodeList(FtpConfigurationData__sget_USERNAME(), l_chileNodeList)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -59,7 +59,7 @@ Function FtpConfigurationView__init_1(ByVal this_ As LongInt, ByVal p_node As Lo
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_password As LongInt = DomNodeHelper__s_getTextNodeValue_2__hSO(FtpConfigurationData__sget_PASSWORD(), l_chileNodeList)
+    Dim l_password As LongInt = DomNodeHelper__s_getTextNodeValue_2__hSO__xString_NodeList(FtpConfigurationData__sget_PASSWORD(), l_chileNodeList)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -67,7 +67,7 @@ Function FtpConfigurationView__init_1(ByVal this_ As LongInt, ByVal p_node As Lo
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_path As LongInt = DomNodeHelper__s_getTextNodeValue_2__hSO(FtpConfigurationData__sget_PATH(), l_chileNodeList)
+    Dim l_path As LongInt = DomNodeHelper__s_getTextNodeValue_2__hSO__xString_NodeList(FtpConfigurationData__sget_PATH(), l_chileNodeList)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -93,7 +93,7 @@ Function FtpConfigurationView__init_b_1(ByVal this_ As LongInt, ByVal p_ftpConfi
         Return 0
     End If
     FtpConfigurationView__initFields(this_)
-    jm_setFtpConfigurationInterface_1__hO(this_, l_ftpConfigurationInterface)
+    jm_setFtpConfigurationInterface_1__hO__xFtpConfigurationInterface(this_, l_ftpConfigurationInterface)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -108,7 +108,7 @@ Function FtpConfigurationView__new_b_1(ByVal p_ftpConfigurationInterface As Long
     End If
     Return this_
 End Function
-Function FtpConfigurationView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function FtpConfigurationView__m_toXmlNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Dim l_ftpConfigurationMapping As LongInt = FtpConfigurationMapping__new_1(jm_getFtpConfigurationInterface_0(this_))
     If (jexc <> 0) Then
@@ -118,7 +118,7 @@ Function FtpConfigurationView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_node As LongInt = ModDomHelper__s_createNameValueNodes_3__hOSO(l_document, FtpConfigurationData__sget_NAME(), l_hashMap)
+    Dim l_node As LongInt = ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap(l_document, FtpConfigurationData__sget_NAME(), l_hashMap)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -129,7 +129,7 @@ Function FtpConfigurationView__m_getFtpConfigurationInterface_0(ByVal this_ As L
     Return FtpConfigurationView__uget_ftpConfigurationInterface(this_)
     Return 0
 End Function
-Function FtpConfigurationView__m_setFtpConfigurationInterface_1__pO(ByVal this_ As LongInt, ByVal p_ftpConfigurationInterface As LongInt) As LongInt
+Function FtpConfigurationView__m_setFtpConfigurationInterface_1__pO__xFtpConfigurationInterface(ByVal this_ As LongInt, ByVal p_ftpConfigurationInterface As LongInt) As LongInt
     Dim l_ftpConfigurationInterface As LongInt = p_ftpConfigurationInterface
     FtpConfigurationView__uset_ftpConfigurationInterface(this_, l_ftpConfigurationInterface)
     Return 0

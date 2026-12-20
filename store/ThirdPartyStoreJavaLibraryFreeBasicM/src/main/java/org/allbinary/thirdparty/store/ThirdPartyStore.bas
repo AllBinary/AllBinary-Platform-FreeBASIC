@@ -47,7 +47,7 @@ Function ThirdPartyStore__new_1(ByVal p_name As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function ThirdPartyStore__m_authorize_1__pO(ByVal this_ As LongInt, ByVal p_clientInformationInterface As LongInt) As LongInt
+Function ThirdPartyStore__m_authorize_1__pO__xAbeClientInformationInterface(ByVal this_ As LongInt, ByVal p_clientInformationInterface As LongInt) As LongInt
     Dim l_clientInformationInterface As LongInt = p_clientInformationInterface
     Return 0
 End Function

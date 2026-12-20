@@ -70,7 +70,7 @@ Function InventoryHelperFactory__s_getInstance_2__pOO(ByVal p_hashMap As LongInt
     InventoryHelperFactory__clinit()
     Dim l_hashMap As LongInt = p_hashMap
     Dim l_pageContext As LongInt = p_pageContext
-    Return HelperFactory__s_getInstance_4__hSSOO(InventoryHelperFactory__uget_FACTORYNAME(0), InventoryHelperFactory__uget_CLASSNAME(0), l_hashMap, l_pageContext)
+    Return HelperFactory__s_getInstance_4__hSSOO__xString_String_HashMap_PageContext(InventoryHelperFactory__uget_FACTORYNAME(0), InventoryHelperFactory__uget_CLASSNAME(0), l_hashMap, l_pageContext)
     Return 0
 End Function
 

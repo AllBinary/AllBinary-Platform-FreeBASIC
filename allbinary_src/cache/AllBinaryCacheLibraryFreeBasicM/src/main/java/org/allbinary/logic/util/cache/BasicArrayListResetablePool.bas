@@ -48,7 +48,7 @@ End Function
 Function BasicArrayListResetablePool__m_clear_0(ByVal this_ As LongInt) As LongInt
     Return 0
 End Function
-Function BasicArrayListResetablePool__m_remove_1__pO(ByVal this_ As LongInt, ByVal p_key As LongInt) As LongInt
+Function BasicArrayListResetablePool__m_remove_1__pO__xAny(ByVal this_ As LongInt, ByVal p_key As LongInt) As LongInt
     Dim l_key As LongInt = p_key
     Dim l_size As LongInt = jm_size_0(BasicArrayListResetablePool__uget_buffers(this_))
     If (jexc <> 0) Then
@@ -57,7 +57,7 @@ Function BasicArrayListResetablePool__m_remove_1__pO(ByVal this_ As LongInt, ByV
     If jt(jb((l_size > 0))) Then
         Return jm_removeAt_1__hI(BasicArrayListResetablePool__uget_buffers(this_), ji((l_size - 1)))
     Else
-        Return jm_getInstance_1__hO(BasicArrayListResetablePool__uget_cacheableInterfaceFactoryInterface(this_), l_key)
+        Return jm_getInstance_1__hO__xAny(BasicArrayListResetablePool__uget_cacheableInterfaceFactoryInterface(this_), l_key)
     End If
     Return 0
 End Function

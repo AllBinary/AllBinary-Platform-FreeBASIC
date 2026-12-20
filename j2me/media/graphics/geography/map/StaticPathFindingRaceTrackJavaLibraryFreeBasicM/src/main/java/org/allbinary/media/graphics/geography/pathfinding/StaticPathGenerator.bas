@@ -57,12 +57,12 @@ Function StaticPathGenerator__new_0() As LongInt
     End If
     Return this_
 End Function
-Function StaticPathGenerator__m_init_2__pOI(ByVal this_ As LongInt, ByVal p_geographicMapInterface As LongInt, ByVal p_totalPaths As LongInt) As LongInt
+Function StaticPathGenerator__m_init_2__pOI__xAny_int(ByVal this_ As LongInt, ByVal p_geographicMapInterface As LongInt, ByVal p_totalPaths As LongInt) As LongInt
     Dim l_geographicMapInterface As LongInt = p_geographicMapInterface
     Dim l_totalPaths As LongInt = p_totalPaths
     Return 0
 End Function
-Function StaticPathGenerator__m_getGeographicMapCellPositionListFromBasicGeographicMapCellPositionList_2__pOO(ByVal this_ As LongInt, ByVal p_geographicMapCellPositionFactory As LongInt, ByVal p_pathList As LongInt) As LongInt
+Function StaticPathGenerator__m_getGeographicMapCellPositionListFromBasicGeographicMapCellPositionList_2__pOO__xBasicGeographicMapCellPositionFactory_BasicArrayList(ByVal this_ As LongInt, ByVal p_geographicMapCellPositionFactory As LongInt, ByVal p_pathList As LongInt) As LongInt
     Dim l_geographicMapCellPositionFactory As LongInt = p_geographicMapCellPositionFactory
     Dim l_pathList As LongInt = p_pathList
     Dim l_list As LongInt = BasicArrayListD__new_0()
@@ -94,7 +94,7 @@ Function StaticPathGenerator__m_getGeographicMapCellPositionListFromBasicGeograp
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_add_1__hO(l_list, l_geographicMapCellPosition)
+            jm_add_1__hO__xGeographicMapCellPosition(l_list, l_geographicMapCellPosition)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -106,7 +106,7 @@ Function StaticPathGenerator__m_getGeographicMapCellPositionListFromBasicGeograp
     Return l_list
     Return 0
 End Function
-Function StaticPathGenerator__m_createList_4__pOOOI(ByVal this_ As LongInt, ByVal p_geographicMapInterface As LongInt, ByVal p_geographicMapCellHistory As LongInt, ByVal p_pathFindingInfo As LongInt, ByVal p_totalPaths As LongInt) As LongInt
+Function StaticPathGenerator__m_createList_4__pOOOI__xBasicGeographicMap_GeographicMapCellHistory_PathFindingInfo_int(ByVal this_ As LongInt, ByVal p_geographicMapInterface As LongInt, ByVal p_geographicMapCellHistory As LongInt, ByVal p_pathFindingInfo As LongInt, ByVal p_totalPaths As LongInt) As LongInt
     Dim l_geographicMapInterface As LongInt = p_geographicMapInterface
     Dim l_geographicMapCellHistory As LongInt = p_geographicMapCellHistory
     Dim l_pathFindingInfo As LongInt = p_pathFindingInfo
@@ -124,7 +124,7 @@ Function StaticPathGenerator__m_createList_4__pOOOI(ByVal this_ As LongInt, ByVa
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_list As LongInt = jm_getOrCreate_1__hO(l_pathCacheFactory, l_mapIdInteger)
+        Dim l_list As LongInt = jm_getOrCreate_1__hO__xInteger(l_pathCacheFactory, l_mapIdInteger)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -165,11 +165,11 @@ Function StaticPathGenerator__m_createList_4__pOOOI(ByVal this_ As LongInt, ByVa
                     If (Not jt(jb((l_index < l_size)))) Then
                         Exit Do
                     End If
-                    l_pathList = jm_getGeographicMapCellPositionListFromBasicGeographicMapCellPositionList_2__hOO(this_, l_geographicMapCellPositionFactory, jm_get_1__hI(l_basicList, l_index))
+                    l_pathList = jm_getGeographicMapCellPositionListFromBasicGeographicMapCellPositionList_2__hOO__xBasicGeographicMapCellPositionFactory_BasicArrayList(this_, l_geographicMapCellPositionFactory, jm_get_1__hI(l_basicList, l_index))
                     If (jexc <> 0) Then
                         Exit Do
                     End If
-                    jm_add_1__hO(l_list, l_pathList)
+                    jm_add_1__hO__xBasicArrayList(l_list, l_pathList)
                     If (jexc <> 0) Then
                         Exit Do
                     End If
@@ -178,7 +178,7 @@ Function StaticPathGenerator__m_createList_4__pOOOI(ByVal this_ As LongInt, ByVa
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_add_2__hOO(l_pathCacheFactory, l_mapIdInteger, l_list)
+            jm_add_2__hOO__xInteger_BasicArrayList(l_pathCacheFactory, l_mapIdInteger, l_list)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -187,7 +187,7 @@ Function StaticPathGenerator__m_createList_4__pOOOI(ByVal this_ As LongInt, ByVa
                 Exit Do
             End If
         End If
-        jm_putF_3__hSOS(StaticPathGenerator__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(!"Using Cached Path(s): ")), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_list))), this_, jgetf_GET_INSTANCE(l_commonStrings))
+        jm_putF_3__hSOS(StaticPathGenerator__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(!"Using Cached Path(s): ")), jm_toString_1__hO__xBasicArrayList(StringUtil__s_getInstance_0(), l_list))), this_, jgetf_GET_INSTANCE(l_commonStrings))
         If (jexc <> 0) Then
             Exit Do
         End If

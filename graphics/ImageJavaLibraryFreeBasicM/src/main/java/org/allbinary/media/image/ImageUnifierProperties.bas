@@ -57,7 +57,7 @@ Function ImageUnifierProperties__m_getRows_0(ByVal this_ As LongInt) As LongInt
     Return ImageUnifierProperties__uget_rows(this_)
     Return 0
 End Function
-Function ImageUnifierProperties__m_setRows_1__pO(ByVal this_ As LongInt, ByVal p_rows As LongInt) As LongInt
+Function ImageUnifierProperties__m_setRows_1__pO__xInteger(ByVal this_ As LongInt, ByVal p_rows As LongInt) As LongInt
     Dim l_rows As LongInt = p_rows
     ImageUnifierProperties__uset_rows(this_, l_rows)
     Return 0
@@ -66,7 +66,7 @@ Function ImageUnifierProperties__m_getColumns_0(ByVal this_ As LongInt) As LongI
     Return ImageUnifierProperties__uget_columns(this_)
     Return 0
 End Function
-Function ImageUnifierProperties__m_setColumns_1__pO(ByVal this_ As LongInt, ByVal p_columns As LongInt) As LongInt
+Function ImageUnifierProperties__m_setColumns_1__pO__xInteger(ByVal this_ As LongInt, ByVal p_columns As LongInt) As LongInt
     Dim l_columns As LongInt = p_columns
     ImageUnifierProperties__uset_columns(this_, l_columns)
     Return 0
@@ -75,7 +75,7 @@ Function ImageUnifierProperties__m_getImageUnifierCell_0(ByVal this_ As LongInt)
     Return ImageUnifierProperties__uget_imageUnifierCell(this_)
     Return 0
 End Function
-Function ImageUnifierProperties__m_setImageUnifierCell_1__pO(ByVal this_ As LongInt, ByVal p_imageUnifierCell As LongInt) As LongInt
+Function ImageUnifierProperties__m_setImageUnifierCell_1__pO__xImageUnifierCell(ByVal this_ As LongInt, ByVal p_imageUnifierCell As LongInt) As LongInt
     Dim l_imageUnifierCell As LongInt = p_imageUnifierCell
     ImageUnifierProperties__uset_imageUnifierCell(this_, l_imageUnifierCell)
     Return 0

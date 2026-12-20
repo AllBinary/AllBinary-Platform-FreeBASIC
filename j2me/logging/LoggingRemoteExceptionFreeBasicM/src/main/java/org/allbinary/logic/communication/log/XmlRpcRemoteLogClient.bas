@@ -50,7 +50,7 @@ Function XmlRpcRemoteLogClient__new_1(ByVal p_clientInfo As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function XmlRpcRemoteLogClient__m_get_1__pO(ByVal this_ As LongInt, ByVal p_anyType As LongInt) As LongInt
+Function XmlRpcRemoteLogClient__m_get_1__pO__xAny(ByVal this_ As LongInt, ByVal p_anyType As LongInt) As LongInt
     Dim l_anyType As LongInt = p_anyType
     Do
         Dim l_param As LongInt = BasicArrayListD__new_0()
@@ -73,7 +73,7 @@ Function XmlRpcRemoteLogClient__m_get_1__pO(ByVal this_ As LongInt, ByVal p_anyT
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_setClient_1__hO(this_, l_xmlRpcClient)
+        jm_setClient_1__hO__xXmlRpcClient(this_, l_xmlRpcClient)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -82,7 +82,7 @@ Function XmlRpcRemoteLogClient__m_get_1__pO(ByVal this_ As LongInt, ByVal p_anyT
             Exit Do
         End If
         Dim l_hashtable As LongInt = l_anyType
-        jm_add_1__hO(l_param, l_hashtable)
+        jm_add_1__hO__xABHashtable(l_param, l_hashtable)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -105,7 +105,7 @@ Function XmlRpcRemoteLogClient__m_get_1__pO(ByVal this_ As LongInt, ByVal p_anyT
             Return 0
         End If
         If jt(jnot(jm_startsWith_1__hU(jm_getMessage_0(l_e), XmlRpcRemoteLogClient__uget_HOST_NOT_RESOLVED(this_)))) Then
-            Return jm_tryAnother_1__hO(this_, l_anyType)
+            Return jm_tryAnother_1__hO__xAny(this_, l_anyType)
         Else
             jthrow(Exception__new_1(XmlRpcRemoteLogClient__uget_HOST_NOT_RESOLVED_MSG(this_)))
             If (jexc <> 0) Then
@@ -115,11 +115,11 @@ Function XmlRpcRemoteLogClient__m_get_1__pO(ByVal this_ As LongInt, ByVal p_anyT
     ElseIf ((jexc <> 0) AndAlso (jr_catch(jcid_XmlRpcException))) Then
         Dim l_e As LongInt = jexc
         jexc = 0
-        Return jm_tryAnother_1__hO(this_, l_anyType)
+        Return jm_tryAnother_1__hO__xAny(this_, l_anyType)
     ElseIf ((jexc <> 0) AndAlso (jr_catch(jcid_Exception))) Then
         Dim l_e As LongInt = jexc
         jexc = 0
-        Return jm_tryAnother_1__hO(this_, l_anyType)
+        Return jm_tryAnother_1__hO__xAny(this_, l_anyType)
     End If
     If (jexc <> 0) Then
         Return 0

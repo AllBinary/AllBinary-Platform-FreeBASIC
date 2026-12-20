@@ -44,7 +44,7 @@ Function BasicConstantVelocityMovement__init_2(ByVal this_ As LongInt, ByVal p_b
         Return 0
     End If
     BasicConstantVelocityMovement__initFields(this_)
-    jm_setSpeedBasicDecimal_1__hO(this_, l_basicDecimal)
+    jm_setSpeedBasicDecimal_1__hO__xBasicDecimal(this_, l_basicDecimal)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -60,7 +60,7 @@ Function BasicConstantVelocityMovement__new_2(ByVal p_basicDecimal As LongInt, B
     End If
     Return this_
 End Function
-Function BasicConstantVelocityMovement__m_init_3__pOII(ByVal this_ As LongInt, ByVal p_speedBasicDecimal As LongInt, ByVal p_angle As LongInt, ByVal p_otherAngle As LongInt) As LongInt
+Function BasicConstantVelocityMovement__m_init_3__pOII__xBasicDecimal_int_int(ByVal this_ As LongInt, ByVal p_speedBasicDecimal As LongInt, ByVal p_angle As LongInt, ByVal p_otherAngle As LongInt) As LongInt
     Dim l_speedBasicDecimal As LongInt = p_speedBasicDecimal
     Dim l_angle As LongInt = p_angle
     Dim l_otherAngle As LongInt = p_otherAngle
@@ -75,7 +75,7 @@ Function BasicConstantVelocityMovement__m_init_3__pOII(ByVal this_ As LongInt, B
     End If
     Return 0
 End Function
-Function BasicConstantVelocityMovement__m_moveOutsideRadius_4__pOLII(ByVal this_ As LongInt, ByVal p_layer As LongInt, ByVal p_radius As LongInt, ByVal p_angle As LongInt, ByVal p_otherAngle As LongInt) As LongInt
+Function BasicConstantVelocityMovement__m_moveOutsideRadius_4__pOLII__xAllBinaryLayer_long_int_int(ByVal this_ As LongInt, ByVal p_layer As LongInt, ByVal p_radius As LongInt, ByVal p_angle As LongInt, ByVal p_otherAngle As LongInt) As LongInt
     Dim l_layer As LongInt = p_layer
     Dim l_radius As LongInt = p_radius
     Dim l_angle As LongInt = p_angle
@@ -102,7 +102,7 @@ Function BasicConstantVelocityMovement__m_moveOutsideRadius_4__pOLII(ByVal this_
     End If
     Return 0
 End Function
-Function BasicConstantVelocityMovement__m_process_1__pO(ByVal this_ As LongInt, ByVal p_layer As LongInt) As LongInt
+Function BasicConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer(ByVal this_ As LongInt, ByVal p_layer As LongInt) As LongInt
     Dim l_layer As LongInt = p_layer
     jm_moveDXYZ_3__hIII(l_layer, jm_getScaled_0(jm_getVelocityXBasicDecimalP_0(BasicConstantVelocityMovement__uget_velocityProperties(this_))), jm_getScaled_0(jm_getVelocityYBasicDecimalP_0(BasicConstantVelocityMovement__uget_velocityProperties(this_))), jm_getScaled_0(jm_getVelocityZBasicDecimalP_0(BasicConstantVelocityMovement__uget_velocityProperties(this_))))
     If (jexc <> 0) Then
@@ -125,12 +125,12 @@ Function BasicConstantVelocityMovement__m_getVelocityProperties_0(ByVal this_ As
     Return BasicConstantVelocityMovement__uget_velocityProperties(this_)
     Return 0
 End Function
-Function BasicConstantVelocityMovement__m_setVelocityProperties_1__pO(ByVal this_ As LongInt, ByVal p_velocityProperties As LongInt) As LongInt
+Function BasicConstantVelocityMovement__m_setVelocityProperties_1__pO__xBasicVelocityProperties(ByVal this_ As LongInt, ByVal p_velocityProperties As LongInt) As LongInt
     Dim l_velocityProperties As LongInt = p_velocityProperties
     BasicConstantVelocityMovement__uset_velocityProperties(this_, l_velocityProperties)
     Return 0
 End Function
-Function BasicConstantVelocityMovement__m_setSpeedBasicDecimal_1__pO(ByVal this_ As LongInt, ByVal p_speedBasicDecimal As LongInt) As LongInt
+Function BasicConstantVelocityMovement__m_setSpeedBasicDecimal_1__pO__xBasicDecimal(ByVal this_ As LongInt, ByVal p_speedBasicDecimal As LongInt) As LongInt
     Dim l_speedBasicDecimal As LongInt = p_speedBasicDecimal
     BasicConstantVelocityMovement__uset_speedBasicDecimal(this_, l_speedBasicDecimal)
     Return 0

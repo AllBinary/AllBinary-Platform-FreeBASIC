@@ -92,7 +92,7 @@ Function TransformInfoHttpStore__init_3(ByVal this_ As LongInt, ByVal p_database
             Return 0
         End If
     End If
-    jm_setStoreName_1__hO(this_, jm_get_1__hS(l_databaseHashMap, jgetf_NAME(StoreFrontData__s_getInstance_0())))
+    jm_setStoreName_1__hO__xString(this_, jm_get_1__hS(l_databaseHashMap, jgetf_NAME(StoreFrontData__s_getInstance_0())))
     If (jexc <> 0) Then
         Return 0
     End If

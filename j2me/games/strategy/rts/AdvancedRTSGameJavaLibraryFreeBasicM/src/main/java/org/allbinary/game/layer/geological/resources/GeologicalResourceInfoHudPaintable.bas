@@ -64,9 +64,9 @@ Function GeologicalResourceInfoHudPaintable__new_0() As LongInt
     End If
     Return this_
 End Function
-Function GeologicalResourceInfoHudPaintable__m_updateMeasurement_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function GeologicalResourceInfoHudPaintable__m_updateMeasurement_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
-    WaypointInfoHudPaintable__m_updateMeasurement_1__hO(this_, l_graphics)
+    WaypointInfoHudPaintable__m_updateMeasurement_1__hO__xGraphics(this_, l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -93,9 +93,9 @@ Function GeologicalResourceInfoHudPaintable__m_updateSelectionInfo_0(ByVal this_
     Dim l_total As LongInt = 0
     Scope
         Dim l_index As LongInt = jm_size_0(l_list)
-        Dim jfirst_N77123 As Boolean = True
+        Dim jfirst_N77138 As Boolean = True
         Do
-            jfirst_N77123 = False
+            jfirst_N77138 = False
             If (Not jt(jb((jr_predec(l_index) >= 0)))) Then
                 Exit Do
             End If
@@ -118,9 +118,9 @@ Function GeologicalResourceInfoHudPaintable__m_updateSelectionInfo_0(ByVal this_
     End If
     Return 0
 End Function
-Function GeologicalResourceInfoHudPaintable__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function GeologicalResourceInfoHudPaintable__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
-    WaypointInfoHudPaintable__m_paint_1__hO(this_, l_graphics)
+    WaypointInfoHudPaintable__m_paint_1__hO__xGraphics(this_, l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If

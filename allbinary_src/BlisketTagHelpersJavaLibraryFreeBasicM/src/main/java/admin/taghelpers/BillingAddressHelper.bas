@@ -192,7 +192,7 @@ End Function
 Function BillingAddressHelper__m_backup_0(ByVal this_ As LongInt) As LongInt
     Do
         Dim l_success As LongInt = jr_str(!"Backup Successful")
-        Dim l_result As LongInt = jm_backupTable_1__hO(AbSqlTableUtil__s_getInstance_0(), BillingAddressesEntity__new_1(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())))
+        Dim l_result As LongInt = jm_backupTable_1__hO__xBillingAddressesEntity(AbSqlTableUtil__s_getInstance_0(), BillingAddressesEntity__new_1(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())))
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -299,7 +299,7 @@ Function BillingAddressHelper__m_setToShippingAddress_0(ByVal this_ As LongInt) 
             Exit Do
         End If
         If jt(jb((l_streetAddress <> 0))) Then
-            jm_add_1__hO(jm_getInstance_1__hS(l_shippingAddressesEntityFactory, jm_getUserName_0(BillingAddressHelper__uget_weblisketSession(this_))), l_streetAddress)
+            jm_add_1__hO__xStreetAddress(jm_getInstance_1__hS(l_shippingAddressesEntityFactory, jm_getUserName_0(BillingAddressHelper__uget_weblisketSession(this_))), l_streetAddress)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -329,7 +329,7 @@ End Function
 Function BillingAddressHelper__m_delete_0(ByVal this_ As LongInt) As LongInt
     Do
         Dim l_success As LongInt = jr_str(!"Successfully Removed Billing Address")
-        jm_remove_1__hO(jm_getInstance_1__hS(BillingAddressesEntityFactory__s_getInstance_0(), jm_getUserName_0(BillingAddressHelper__uget_weblisketSession(this_))), Integer__new_1(jm_getId_0(BillingAddressHelper__uget_streetAddress(this_))))
+        jm_remove_1__hO__xInteger(jm_getInstance_1__hS(BillingAddressesEntityFactory__s_getInstance_0(), jm_getUserName_0(BillingAddressHelper__uget_weblisketSession(this_))), Integer__new_1(jm_getId_0(BillingAddressHelper__uget_streetAddress(this_))))
         If (jexc <> 0) Then
             Exit Do
         End If

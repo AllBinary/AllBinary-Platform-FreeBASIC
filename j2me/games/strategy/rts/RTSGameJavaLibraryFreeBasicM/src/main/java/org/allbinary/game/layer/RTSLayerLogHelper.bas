@@ -59,12 +59,12 @@ Function RTSLayerLogHelper__s_getInstance_0() As LongInt
     Return RTSLayerLogHelper__sget_instance()
     Return 0
 End Function
-Function RTSLayerLogHelper__m_setClosestGeographicMapCellHistory_2__pOO(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt, ByVal p_pathsList As LongInt) As LongInt
+Function RTSLayerLogHelper__m_setClosestGeographicMapCellHistory_2__pOO__xPathFindingLayerInterface_BasicArrayList(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt, ByVal p_pathsList As LongInt) As LongInt
     Dim l_associatedAdvancedRTSGameLayer As LongInt = p_associatedAdvancedRTSGameLayer
     Dim l_pathsList As LongInt = p_pathsList
     Return 0
 End Function
-Function RTSLayerLogHelper__m_trackTo_5__pOOIIS(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt, ByVal p_nextUnvisitedPathGeographicMapCellPosition As LongInt, ByVal p_dx As LongInt, ByVal p_dy As LongInt, ByVal p_reason As LongInt) As LongInt
+Function RTSLayerLogHelper__m_trackTo_5__pOOIIS__xPathFindingLayerInterface_GeographicMapCellPosition_int_int_String(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt, ByVal p_nextUnvisitedPathGeographicMapCellPosition As LongInt, ByVal p_dx As LongInt, ByVal p_dy As LongInt, ByVal p_reason As LongInt) As LongInt
     Dim l_associatedAdvancedRTSGameLayer As LongInt = p_associatedAdvancedRTSGameLayer
     Dim l_nextUnvisitedPathGeographicMapCellPosition As LongInt = p_nextUnvisitedPathGeographicMapCellPosition
     Dim l_dx As LongInt = p_dx
@@ -72,7 +72,7 @@ Function RTSLayerLogHelper__m_trackTo_5__pOOIIS(ByVal this_ As LongInt, ByVal p_
     Dim l_reason As LongInt = p_reason
     Return 0
 End Function
-Function RTSLayerLogHelper__m_turnTo_8__pOIIOIOZI(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt, ByVal p_dx As LongInt, ByVal p_dy As LongInt, ByVal p_angleInfo As LongInt, ByVal p_angle As LongInt, ByVal p_movementAngle As LongInt, ByVal p_evading As LongInt, ByVal p_targetAngle As LongInt) As LongInt
+Function RTSLayerLogHelper__m_turnTo_8__pOIIOIOZI__xPathFindingLayerInterface_int_int_AngleInfo_int_NamedAngle_boolean_int(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt, ByVal p_dx As LongInt, ByVal p_dy As LongInt, ByVal p_angleInfo As LongInt, ByVal p_angle As LongInt, ByVal p_movementAngle As LongInt, ByVal p_evading As LongInt, ByVal p_targetAngle As LongInt) As LongInt
     Dim l_associatedAdvancedRTSGameLayer As LongInt = p_associatedAdvancedRTSGameLayer
     Dim l_dx As LongInt = p_dx
     Dim l_dy As LongInt = p_dy
@@ -83,56 +83,56 @@ Function RTSLayerLogHelper__m_turnTo_8__pOIIOIOZI(ByVal this_ As LongInt, ByVal 
     Dim l_targetAngle As LongInt = p_targetAngle
     Return 0
 End Function
-Function RTSLayerLogHelper__m_doneMoving_1__pO(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt) As LongInt
+Function RTSLayerLogHelper__m_doneMoving_1__pO__xPathFindingLayerInterface(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt) As LongInt
     Dim l_associatedAdvancedRTSGameLayer As LongInt = p_associatedAdvancedRTSGameLayer
     Return 0
 End Function
-Function RTSLayerLogHelper__m_closeEnough_1__pO(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt) As LongInt
+Function RTSLayerLogHelper__m_closeEnough_1__pO__xPathFindingLayerInterface(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt) As LongInt
     Dim l_associatedAdvancedRTSGameLayer As LongInt = p_associatedAdvancedRTSGameLayer
     Return 0
 End Function
-Function RTSLayerLogHelper__m_movingLeft_1__pO(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt) As LongInt
+Function RTSLayerLogHelper__m_movingLeft_1__pO__xPathFindingLayerInterface(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt) As LongInt
     Dim l_associatedAdvancedRTSGameLayer As LongInt = p_associatedAdvancedRTSGameLayer
     Return 0
 End Function
-Function RTSLayerLogHelper__m_movingRight_1__pO(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt) As LongInt
+Function RTSLayerLogHelper__m_movingRight_1__pO__xPathFindingLayerInterface(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt) As LongInt
     Dim l_associatedAdvancedRTSGameLayer As LongInt = p_associatedAdvancedRTSGameLayer
     Return 0
 End Function
-Function RTSLayerLogHelper__m_movingUp_1__pO(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt) As LongInt
+Function RTSLayerLogHelper__m_movingUp_1__pO__xPathFindingLayerInterface(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt) As LongInt
     Dim l_associatedAdvancedRTSGameLayer As LongInt = p_associatedAdvancedRTSGameLayer
     Return 0
 End Function
-Function RTSLayerLogHelper__m_movingDown_1__pO(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt) As LongInt
+Function RTSLayerLogHelper__m_movingDown_1__pO__xPathFindingLayerInterface(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt) As LongInt
     Dim l_associatedAdvancedRTSGameLayer As LongInt = p_associatedAdvancedRTSGameLayer
     Return 0
 End Function
-Function RTSLayerLogHelper__m_currentMoveEnded_1__pO(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt) As LongInt
+Function RTSLayerLogHelper__m_currentMoveEnded_1__pO__xPathFindingLayerInterface(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt) As LongInt
     Dim l_associatedAdvancedRTSGameLayer As LongInt = p_associatedAdvancedRTSGameLayer
     Return 0
 End Function
-Function RTSLayerLogHelper__m_evade_1__pO(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt) As LongInt
+Function RTSLayerLogHelper__m_evade_1__pO__xPathFindingLayerInterface(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt) As LongInt
     Dim l_associatedAdvancedRTSGameLayer As LongInt = p_associatedAdvancedRTSGameLayer
     Return 0
 End Function
-Function RTSLayerLogHelper__m_rotateLeft_1__pO(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt) As LongInt
+Function RTSLayerLogHelper__m_rotateLeft_1__pO__xPathFindingLayerInterface(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt) As LongInt
     Dim l_associatedAdvancedRTSGameLayer As LongInt = p_associatedAdvancedRTSGameLayer
     Return 0
 End Function
-Function RTSLayerLogHelper__m_rotateRight_1__pO(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt) As LongInt
+Function RTSLayerLogHelper__m_rotateRight_1__pO__xPathFindingLayerInterface(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt) As LongInt
     Dim l_associatedAdvancedRTSGameLayer As LongInt = p_associatedAdvancedRTSGameLayer
     Return 0
 End Function
-Function RTSLayerLogHelper__m_handle_2__pOO(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt, ByVal p_movementAngle As LongInt) As LongInt
+Function RTSLayerLogHelper__m_handle_2__pOO__xPathFindingLayerInterface_NamedAngle(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt, ByVal p_movementAngle As LongInt) As LongInt
     Dim l_associatedAdvancedRTSGameLayer As LongInt = p_associatedAdvancedRTSGameLayer
     Dim l_movementAngle As LongInt = p_movementAngle
     Return 0
 End Function
-Function RTSLayerLogHelper__m_noRotation_1__pO(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt) As LongInt
+Function RTSLayerLogHelper__m_noRotation_1__pO__xPathFindingLayerInterface(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt) As LongInt
     Dim l_associatedAdvancedRTSGameLayer As LongInt = p_associatedAdvancedRTSGameLayer
     Return 0
 End Function
-Function RTSLayerLogHelper__m_notOnPath_4__pOOOO(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt, ByVal p_geographicMapCellHistory As LongInt, ByVal p_currentGeographicMapCellPosition As LongInt, ByVal p_pathList As LongInt) As LongInt
+Function RTSLayerLogHelper__m_notOnPath_4__pOOOO__xPathFindingLayerInterface_GeographicMapCellHistory_GeographicMapCellPosition_BasicArrayList(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt, ByVal p_geographicMapCellHistory As LongInt, ByVal p_currentGeographicMapCellPosition As LongInt, ByVal p_pathList As LongInt) As LongInt
     Dim l_associatedAdvancedRTSGameLayer As LongInt = p_associatedAdvancedRTSGameLayer
     Dim l_geographicMapCellHistory As LongInt = p_geographicMapCellHistory
     Dim l_currentGeographicMapCellPosition As LongInt = p_currentGeographicMapCellPosition

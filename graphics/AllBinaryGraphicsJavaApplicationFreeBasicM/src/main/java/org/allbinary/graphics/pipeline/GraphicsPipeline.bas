@@ -82,7 +82,7 @@ Function GraphicsPipeline__m_rotateTheta_1__pD(ByVal this_ As LongInt, ByVal p_a
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_add_1__hO(l_newVector, l_point)
+            jm_add_1__hO__xGPoint(l_newVector, l_point)
             If (jexc <> 0) Then
                 Exit Do
             End If

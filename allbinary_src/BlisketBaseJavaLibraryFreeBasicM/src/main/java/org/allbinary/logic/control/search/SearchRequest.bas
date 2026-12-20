@@ -56,12 +56,12 @@ Function SearchRequest__new_6(ByVal p_storeFront As LongInt, ByVal p_searchParam
     End If
     Return this_
 End Function
-Function SearchRequest__m_setStoreFront_1__pO(ByVal this_ As LongInt, ByVal p_storeFront As LongInt) As LongInt
+Function SearchRequest__m_setStoreFront_1__pO__xStoreFrontInterface(ByVal this_ As LongInt, ByVal p_storeFront As LongInt) As LongInt
     Dim l_storeFront As LongInt = p_storeFront
     SearchRequest__uset_storeFront(this_, l_storeFront)
     Return 0
 End Function
-Function SearchRequest__m_setParams_1__pO(ByVal this_ As LongInt, ByVal p_searchParams As LongInt) As LongInt
+Function SearchRequest__m_setParams_1__pO__xSearchParams(ByVal this_ As LongInt, ByVal p_searchParams As LongInt) As LongInt
     Dim l_searchParams As LongInt = p_searchParams
     SearchRequest__uset_searchParams(this_, l_searchParams)
     Return 0
@@ -101,7 +101,7 @@ Function SearchRequest__m_getContentType_0(ByVal this_ As LongInt) As LongInt
     Return SearchRequest__uget_contentType(this_)
     Return 0
 End Function
-Function SearchRequest__m_getFileBaseNameNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function SearchRequest__m_getFileBaseNameNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Return ModDomHelper__s_createNameValueNodes_3__hOSO(l_document, SearchData__sget_FILENAME(), jm_getFileBaseName_0(this_))
     Return 0

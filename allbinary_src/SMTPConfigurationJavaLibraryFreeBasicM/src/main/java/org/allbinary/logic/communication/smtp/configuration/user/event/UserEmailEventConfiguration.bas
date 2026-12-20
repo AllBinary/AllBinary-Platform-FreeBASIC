@@ -70,11 +70,11 @@ Function UserEmailEventConfiguration__init_1(ByVal this_ As LongInt, ByVal p_has
         Return 0
     End If
     UserEmailEventConfiguration__initFields(this_)
-    jm_setName_1__hO(this_, jm_get_1__hS(l_hashMap, UserEmailEventConfigurationData__sget_NAME()))
+    jm_setName_1__hO__xString(this_, jm_get_1__hS(l_hashMap, UserEmailEventConfigurationData__sget_NAME()))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setEventListenerClassPath_1__hO(this_, jm_get_1__hS(l_hashMap, UserEmailEventConfigurationData__sget_LISTENER_CLASSPATH()))
+    jm_setEventListenerClassPath_1__hO__xString(this_, jm_get_1__hS(l_hashMap, UserEmailEventConfigurationData__sget_LISTENER_CLASSPATH()))
     If (jexc <> 0) Then
         Return 0
     End If

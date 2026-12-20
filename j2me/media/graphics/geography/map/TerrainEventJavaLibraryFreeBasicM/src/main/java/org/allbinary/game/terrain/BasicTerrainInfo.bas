@@ -62,7 +62,7 @@ Function BasicTerrainInfo__m_getAngle_0(ByVal this_ As LongInt) As LongInt
     Return BasicTerrainInfo__uget_angle(this_)
     Return 0
 End Function
-Function BasicTerrainInfo__m_setAngle_1__pO(ByVal this_ As LongInt, ByVal p_angle As LongInt) As LongInt
+Function BasicTerrainInfo__m_setAngle_1__pO__xAngle(ByVal this_ As LongInt, ByVal p_angle As LongInt) As LongInt
     Dim l_angle As LongInt = p_angle
     BasicTerrainInfo__uset_angle(this_, l_angle)
     Return 0

@@ -62,7 +62,7 @@ Function CompositeGroup__m_clear_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function CompositeGroup__m_add_1__pO(ByVal this_ As LongInt, ByVal p_groupInterface As LongInt) As LongInt
+Function CompositeGroup__m_add_1__pO__xGroup(ByVal this_ As LongInt, ByVal p_groupInterface As LongInt) As LongInt
     Dim l_groupInterface As LongInt = p_groupInterface
     Dim l_commonStrings As LongInt = CommonStrings__s_getInstance_0()
     If (jexc <> 0) Then
@@ -96,15 +96,15 @@ Function CompositeGroup__m_add_1__pO(ByVal this_ As LongInt, ByVal p_groupInterf
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_add_1__hO(CompositeGroup__uget_list(this_), l_groupInterface)
+    jm_add_1__hO__xGroup(CompositeGroup__uget_list(this_), l_groupInterface)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function CompositeGroup__m_isInGroup_1__pO(ByVal this_ As LongInt, ByVal p_groupInterface As LongInt) As LongInt
+Function CompositeGroup__m_isInGroup_1__pO__xGroup(ByVal this_ As LongInt, ByVal p_groupInterface As LongInt) As LongInt
     Dim l_groupInterface As LongInt = p_groupInterface
-    If jt(jm_contains_1__hO(CompositeGroup__uget_list(this_), l_groupInterface)) Then
+    If jt(jm_contains_1__hO__xGroup(CompositeGroup__uget_list(this_), l_groupInterface)) Then
         Return 1
     Else
         Return 0

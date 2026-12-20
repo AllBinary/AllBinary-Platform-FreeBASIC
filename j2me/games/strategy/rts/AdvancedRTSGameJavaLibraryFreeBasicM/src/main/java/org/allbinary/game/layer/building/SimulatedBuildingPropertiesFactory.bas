@@ -59,12 +59,12 @@ Function SimulatedBuildingPropertiesFactory__s_getInstance_0() As LongInt
     Return SimulatedBuildingPropertiesFactory__sget_instanceC()
     Return 0
 End Function
-Function SimulatedBuildingPropertiesFactory__m_getEfficiencyPerLevel_1__pO(ByVal this_ As LongInt, ByVal p_buildingLayer As LongInt) As LongInt
+Function SimulatedBuildingPropertiesFactory__m_getEfficiencyPerLevel_1__pO__xBuildingLayer(ByVal this_ As LongInt, ByVal p_buildingLayer As LongInt) As LongInt
     Dim l_buildingLayer As LongInt = p_buildingLayer
     Return 0
     Return 0
 End Function
-Function SimulatedBuildingPropertiesFactory__m_getDamageFloaters_1__pO(ByVal this_ As LongInt, ByVal p_buildingLayer As LongInt) As LongInt
+Function SimulatedBuildingPropertiesFactory__m_getDamageFloaters_1__pO__xBuildingLayer(ByVal this_ As LongInt, ByVal p_buildingLayer As LongInt) As LongInt
     Dim l_buildingLayer As LongInt = p_buildingLayer
     Dim l_damageFloaters As LongInt = DamageFloaters__s_getInstance_0()
     If (jexc <> 0) Then
@@ -74,7 +74,7 @@ Function SimulatedBuildingPropertiesFactory__m_getDamageFloaters_1__pO(ByVal thi
     Return l_damageFloaters
     Return 0
 End Function
-Function SimulatedBuildingPropertiesFactory__m_getHealthBar_1__pO(ByVal this_ As LongInt, ByVal p_buildingLayer As LongInt) As LongInt
+Function SimulatedBuildingPropertiesFactory__m_getHealthBar_1__pO__xBuildingLayer(ByVal this_ As LongInt, ByVal p_buildingLayer As LongInt) As LongInt
     Dim l_buildingLayer As LongInt = p_buildingLayer
     Return NullPaintable__s_getInstance_0()
     Return 0
@@ -83,7 +83,7 @@ Function SimulatedBuildingPropertiesFactory__m_getHashtable_0(ByVal this_ As Lon
     Return jgetf_NULL_TABLE(StdUtil__s_getInstance_0())
     Return 0
 End Function
-Function SimulatedBuildingPropertiesFactory__m_getTrackingEvent_1__pO(ByVal this_ As LongInt, ByVal p_buildingLayer As LongInt) As LongInt
+Function SimulatedBuildingPropertiesFactory__m_getTrackingEvent_1__pO__xBuildingLayer(ByVal this_ As LongInt, ByVal p_buildingLayer As LongInt) As LongInt
     Dim l_buildingLayer As LongInt = p_buildingLayer
     Return TrackingEvent__new_1(TrackingEventHandler__s_getInstance_0())
     Return 0

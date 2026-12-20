@@ -103,7 +103,7 @@ Function InitSql__init_1(ByVal this_ As LongInt, ByVal p_databaseConnectionInfoI
         Return 0
     End If
     InitSql__initFields(this_)
-    jm_setDatabaseConnectionInfoInterface_1__hO(this_, l_databaseConnectionInfoInterface)
+    jm_setDatabaseConnectionInfoInterface_1__hO__xDbConnectionInfo(this_, l_databaseConnectionInfoInterface)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -123,7 +123,7 @@ Function InitSql__m_setTable_1__pS(ByVal this_ As LongInt, ByVal p_tableName As 
     InitSql__uset_tableName(this_, l_tableName)
     Return 0
 End Function
-Function InitSql__m_setDatabaseConnectionInfoInterface_1__pO(ByVal this_ As LongInt, ByVal p_databaseConnectionInfoInterface As LongInt) As LongInt
+Function InitSql__m_setDatabaseConnectionInfoInterface_1__pO__xDbConnectionInfo(ByVal this_ As LongInt, ByVal p_databaseConnectionInfoInterface As LongInt) As LongInt
     Dim l_databaseConnectionInfoInterface As LongInt = p_databaseConnectionInfoInterface
     InitSql__uset_databaseConnectionInfoInterface(this_, l_databaseConnectionInfoInterface)
     Return 0
@@ -196,7 +196,7 @@ Function InitSql__m_dropTable_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function InitSql__m_getRow_1__pO(ByVal this_ As LongInt, ByVal p_keysAndValues As LongInt) As LongInt
+Function InitSql__m_getRow_1__pO__xHashMap(ByVal this_ As LongInt, ByVal p_keysAndValues As LongInt) As LongInt
     Dim l_keysAndValues As LongInt = p_keysAndValues
     Dim l_stringBuffer As LongInt = StringMaker__new_0()
     If (jexc <> 0) Then
@@ -227,12 +227,12 @@ Function InitSql__m_getRow_1__pO(ByVal this_ As LongInt, ByVal p_keysAndValues A
         Dim l_size As LongInt = jr_alen(l_keyArray)
         Scope
             Dim l_i As LongInt = 0
-            Dim jfirst_N76551 As Boolean = True
+            Dim jfirst_N76585 As Boolean = True
             Do
-                If (Not jfirst_N76551) Then
+                If (Not jfirst_N76585) Then
                     l_i = ji((l_i + 1))
                 End If
-                jfirst_N76551 = False
+                jfirst_N76585 = False
                 If (Not jt(jb((l_i < l_size)))) Then
                     Exit Do
                 End If
@@ -300,12 +300,12 @@ Function InitSql__m_getRow_1__pO(ByVal this_ As LongInt, ByVal p_keysAndValues A
             End If
             Scope
                 Dim l_index As LongInt = 1
-                Dim jfirst_N77366 As Boolean = True
+                Dim jfirst_N77400 As Boolean = True
                 Do
-                    If (Not jfirst_N77366) Then
+                    If (Not jfirst_N77400) Then
                         l_index = ji((l_index + 1))
                     End If
-                    jfirst_N77366 = False
+                    jfirst_N77400 = False
                     If (Not jt(jb((l_index <= l_columnCount)))) Then
                         Exit Do
                     End If
@@ -362,7 +362,7 @@ Function InitSql__m_getRow_1__pO(ByVal this_ As LongInt, ByVal p_keysAndValues A
     End If
     Return 0
 End Function
-Function InitSql__m_updateWhere_3__pSSO(ByVal this_ As LongInt, ByVal p_key As LongInt, ByVal p_value As LongInt, ByVal p_updatedKeyValuePairs As LongInt) As LongInt
+Function InitSql__m_updateWhere_3__pSSO__xString_String_HashMap(ByVal this_ As LongInt, ByVal p_key As LongInt, ByVal p_value As LongInt, ByVal p_updatedKeyValuePairs As LongInt) As LongInt
     Dim l_key As LongInt = p_key
     Dim l_value As LongInt = p_value
     Dim l_updatedKeyValuePairs As LongInt = p_updatedKeyValuePairs
@@ -390,12 +390,12 @@ Function InitSql__m_updateWhere_3__pSSO(ByVal this_ As LongInt, ByVal p_key As L
         Dim l_size As LongInt = jr_alen(l_columnArray)
         Scope
             Dim l_i As LongInt = 0
-            Dim jfirst_N78372 As Boolean = True
+            Dim jfirst_N78406 As Boolean = True
             Do
-                If (Not jfirst_N78372) Then
+                If (Not jfirst_N78406) Then
                     l_i = ji((l_i + 1))
                 End If
-                jfirst_N78372 = False
+                jfirst_N78406 = False
                 If (Not jt(jb((l_i < l_size)))) Then
                     Exit Do
                 End If
@@ -493,7 +493,7 @@ Function InitSql__m_updateWhere_3__pSSO(ByVal this_ As LongInt, ByVal p_key As L
     End If
     Return 0
 End Function
-Function InitSql__m_insert_1__pO(ByVal this_ As LongInt, ByVal p_values As LongInt) As LongInt
+Function InitSql__m_insert_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_values As LongInt) As LongInt
     Dim l_values As LongInt = p_values
     Dim l_stringBuffer As LongInt = StringMaker__new_0()
     If (jexc <> 0) Then
@@ -518,16 +518,16 @@ Function InitSql__m_insert_1__pO(ByVal this_ As LongInt, ByVal p_values As LongI
         End If
         Scope
             Dim l_i As LongInt = 0
-            Dim jfirst_N79780 As Boolean = True
+            Dim jfirst_N79814 As Boolean = True
             Do
-                If (Not jfirst_N79780) Then
+                If (Not jfirst_N79814) Then
                     l_i = ji((l_i + 1))
                 End If
-                jfirst_N79780 = False
+                jfirst_N79814 = False
                 If (Not jt(jb((l_i < ji((l_size - 1)))))) Then
                     Exit Do
                 End If
-                Dim l_value As LongInt = jm_getValue_1__hO(this_, jm_get_1__hI(l_values, l_i))
+                Dim l_value As LongInt = jm_getValue_1__hO__xString(this_, jm_get_1__hI(l_values, l_i))
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -544,7 +544,7 @@ Function InitSql__m_insert_1__pO(ByVal this_ As LongInt, ByVal p_values As LongI
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_value As LongInt = jm_getValue_1__hO(this_, jm_get_1__hI(l_values, ji((jm_size_0(l_values) - 1))))
+        Dim l_value As LongInt = jm_getValue_1__hO__xString(this_, jm_get_1__hI(l_values, ji((jm_size_0(l_values) - 1))))
         If (jexc <> 0) Then
             Exit Do
         End If

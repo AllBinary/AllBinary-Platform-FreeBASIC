@@ -167,7 +167,7 @@ Function AbSqlBean__m_getField_3__pSSS(ByVal this_ As LongInt, ByVal p_key As Lo
     End If
     Return 0
 End Function
-Function AbSqlBean__m_getField_2__pOS(ByVal this_ As LongInt, ByVal p_keysAndValues As LongInt, ByVal p_requestedField As LongInt) As LongInt
+Function AbSqlBean__m_getField_2__pOS__xHashMap_String(ByVal this_ As LongInt, ByVal p_keysAndValues As LongInt, ByVal p_requestedField As LongInt) As LongInt
     Dim l_keysAndValues As LongInt = p_keysAndValues
     Dim l_requestedField As LongInt = p_requestedField
     Dim l_stringBuffer As LongInt = StringMaker__new_0()
@@ -320,7 +320,7 @@ Function AbSqlBean__m_getField_2__pOS(ByVal this_ As LongInt, ByVal p_keysAndVal
     End If
     Return 0
 End Function
-Function AbSqlBean__m_isSubsetOfEntry_3__pSSO(ByVal this_ As LongInt, ByVal p_key As LongInt, ByVal p_value As LongInt, ByVal p_columnsAndValues As LongInt) As LongInt
+Function AbSqlBean__m_isSubsetOfEntry_3__pSSO__xString_String_HashMap(ByVal this_ As LongInt, ByVal p_key As LongInt, ByVal p_value As LongInt, ByVal p_columnsAndValues As LongInt) As LongInt
     Dim l_key As LongInt = p_key
     Dim l_value As LongInt = p_value
     Dim l_columnsAndValues As LongInt = p_columnsAndValues
@@ -433,7 +433,7 @@ Function AbSqlBean__m_isSubsetOfEntry_3__pSSO(ByVal this_ As LongInt, ByVal p_ke
                     If (jexc <> 0) Then
                         Exit Do
                     End If
-                    If jt(jb((jm_compareTo_1__hO(l_field, jm_get_1__hS(l_columnsAndValues, l_columnName)) <> 0))) Then
+                    If jt(jb((jm_compareTo_1__hO__xString(l_field, jm_get_1__hS(l_columnsAndValues, l_columnName)) <> 0))) Then
                         Return GLOBALS2__sget_NOTASUBSET()
                     End If
                 Loop

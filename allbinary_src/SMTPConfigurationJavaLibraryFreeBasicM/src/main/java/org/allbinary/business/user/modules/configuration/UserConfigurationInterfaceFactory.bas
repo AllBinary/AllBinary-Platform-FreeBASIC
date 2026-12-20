@@ -55,7 +55,7 @@ Function UserConfigurationInterfaceFactory__new_0() As LongInt
     End If
     Return this_
 End Function
-Function UserConfigurationInterfaceFactory__s_getInstance_1__pO(ByVal p_document As LongInt) As LongInt
+Function UserConfigurationInterfaceFactory__s_getInstance_1__pO__xDocument(ByVal p_document As LongInt) As LongInt
     UserConfigurationInterfaceFactory__clinit()
     Dim l_document As LongInt = p_document
     Dim l_configurationNode As LongInt = DomSearchHelper__s_getNode_2__hSU(UserConfigurationData__sget_NAME(), jm_getChildNodes_0(l_document))
@@ -65,14 +65,14 @@ Function UserConfigurationInterfaceFactory__s_getInstance_1__pO(ByVal p_document
     Return jm_getUserConfigurationInterface_0(UserConfigurationView__new_1(l_configurationNode))
     Return 0
 End Function
-Function UserConfigurationInterfaceFactory__s_getInstance_1__pO(ByVal p_userRole As LongInt) As LongInt
+Function UserConfigurationInterfaceFactory__s_getInstance_1__pO__xUserRole(ByVal p_userRole As LongInt) As LongInt
     UserConfigurationInterfaceFactory__clinit()
     Dim l_userRole As LongInt = p_userRole
     Dim l_abPath As LongInt = AbPath__new_2(jr_concat(URLGLOBALS__s_getMainPath_0(), jgetf_USERCONFIGURATIONPATH(FREEBLISKET_PATH_GLOBALS__s_getInstance_0())), jr_concat(jr_concat(jr_concat(UserConfigurationInterfaceFactory__sget_configurationName(), jm_toString_0(l_userRole)), jgetf_EXTENSION_SEP(AbPathData__s_getInstance_0())), UserConfigurationData__sget_UNCRYPTED_EXTENSION()))
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_documentString As LongInt = jm_get_1__hO(CryptFileReader__new_2(UserConfigurationData__sget_UNCRYPTED_EXTENSION(), UserConfigurationData__sget_ENCRYPTED_EXTENSION()), l_abPath)
+    Dim l_documentString As LongInt = jm_get_1__hO__xAbPath(CryptFileReader__new_2(UserConfigurationData__sget_UNCRYPTED_EXTENSION(), UserConfigurationData__sget_ENCRYPTED_EXTENSION()), l_abPath)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -80,7 +80,7 @@ Function UserConfigurationInterfaceFactory__s_getInstance_1__pO(ByVal p_userRole
     If (jexc <> 0) Then
         Return 0
     End If
-    Return UserConfigurationInterfaceFactory__s_getInstance_1__hO(l_document)
+    Return UserConfigurationInterfaceFactory__s_getInstance_1__hO__xDocument(l_document)
     Return 0
 End Function
 Function UserConfigurationInterfaceFactory__s_getInstance_0() As LongInt

@@ -45,10 +45,10 @@ Function MultitouchReleaseHelper__new_1(ByVal p_touchButtonRecognizer As LongInt
     End If
     Return this_
 End Function
-Function MultitouchReleaseHelper__m_release_2__pOI(ByVal this_ As LongInt, ByVal p_touchButtonInput As LongInt, ByVal p_deviceId As LongInt) As LongInt
+Function MultitouchReleaseHelper__m_release_2__pOI__xTouchButtonInput_int(ByVal this_ As LongInt, ByVal p_touchButtonInput As LongInt, ByVal p_deviceId As LongInt) As LongInt
     Dim l_touchButtonInput As LongInt = p_touchButtonInput
     Dim l_deviceId As LongInt = p_deviceId
-    Dim l_cancelTouchButtonInput As LongInt = jm_getCancel_1__hO(CancelTouchButtonInputFactory__s_getInstance_0(), l_touchButtonInput)
+    Dim l_cancelTouchButtonInput As LongInt = jm_getCancel_1__hO__xTouchButtonInput(CancelTouchButtonInputFactory__s_getInstance_0(), l_touchButtonInput)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -74,11 +74,11 @@ Function MultitouchReleaseHelper__m_release_2__pOI(ByVal this_ As LongInt, ByVal
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                jm_fireEvent_1__hO(jgetf_upGameKeyEventHandler(MultitouchReleaseHelper__uget_touchButtonRecognizer(this_)), l_gameKeyEvent)
+                jm_fireEvent_1__hO__xGameKeyEvent(jgetf_upGameKeyEventHandler(MultitouchReleaseHelper__uget_touchButtonRecognizer(this_)), l_gameKeyEvent)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                jm_fireEvent_1__hO(jm_getInstanceForDevice_1__hI(jgetf_upGameKeyEventHandler(MultitouchReleaseHelper__uget_touchButtonRecognizer(this_)), l_deviceId), l_gameKeyEvent)
+                jm_fireEvent_1__hO__xGameKeyEvent(jm_getInstanceForDevice_1__hI(jgetf_upGameKeyEventHandler(MultitouchReleaseHelper__uget_touchButtonRecognizer(this_)), l_deviceId), l_gameKeyEvent)
                 If (jexc <> 0) Then
                     Exit Do
                 End If

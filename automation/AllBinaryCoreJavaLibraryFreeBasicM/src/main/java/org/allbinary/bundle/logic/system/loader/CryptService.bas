@@ -65,16 +65,16 @@ Function CryptService__new_0() As LongInt
     End If
     Return this_
 End Function
-Function CryptService__m_getDecryptedInputStream_3__pOSO(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_name As LongInt, ByVal p_inputStream As LongInt) As LongInt
+Function CryptService__m_getDecryptedInputStream_3__pOSO__xAbeClientInformationInterface_String_InputStream(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_name As LongInt, ByVal p_inputStream As LongInt) As LongInt
     Dim l_abeClientInformation As LongInt = p_abeClientInformation
     Dim l_name As LongInt = p_name
     Dim l_inputStream As LongInt = p_inputStream
     Do
-        Dim l_key As LongInt = jm_getKey_2__hOS(AbKeys__s_getInstance_0(), l_abeClientInformation, l_name)
+        Dim l_key As LongInt = jm_getKey_2__hOS__xAbeClientInformationInterface_String(AbKeys__s_getInstance_0(), l_abeClientInformation, l_name)
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_decrypted As LongInt = jm_decrypt_2__hOS(CryptService__uget_abCryptUtil(this_), l_inputStream, l_key)
+        Dim l_decrypted As LongInt = jm_decrypt_2__hOS__xInputStream_String(CryptService__uget_abCryptUtil(this_), l_inputStream, l_key)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -84,14 +84,14 @@ Function CryptService__m_getDecryptedInputStream_3__pOSO(ByVal this_ As LongInt,
     If ((jexc <> 0) AndAlso (jr_catch(jcid_LicensingException))) Then
         Dim l_e As LongInt = jexc
         jexc = 0
-        jm_showLicenseDialog_2__hOU(this_, l_abeClientInformation, l_e)
+        jm_showLicenseDialog_2__hOU__xAbeClientInformationInterface_Exception(this_, l_abeClientInformation, l_e)
         If (jexc <> 0) Then
             Return 0
         End If
     ElseIf ((jexc <> 0) AndAlso (jr_catch(jcid_Exception))) Then
         Dim l_e As LongInt = jexc
         jexc = 0
-        jm_showLicenseDialog_2__hOU(this_, l_abeClientInformation, l_e)
+        jm_showLicenseDialog_2__hOU__xAbeClientInformationInterface_Exception(this_, l_abeClientInformation, l_e)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -102,7 +102,7 @@ Function CryptService__m_getDecryptedInputStream_3__pOSO(ByVal this_ As LongInt,
     Return 0
     Return 0
 End Function
-Function CryptService__m_showLicenseDialog_2__pOO(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_e As LongInt) As LongInt
+Function CryptService__m_showLicenseDialog_2__pOO__xAbeClientInformationInterface_Exception(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_e As LongInt) As LongInt
     Dim l_abeClientInformation As LongInt = p_abeClientInformation
     Dim l_e As LongInt = p_e
     Do
@@ -115,7 +115,7 @@ Function CryptService__m_showLicenseDialog_2__pOO(ByVal this_ As LongInt, ByVal 
             Exit Do
         End If
         Do
-            Dim l_abeLicenseInterface As LongInt = jm_getLicenseInstance_1__hO(AbeLicenseInterfaceFactory__s_getInstance_0(), l_abeClientInformation)
+            Dim l_abeLicenseInterface As LongInt = jm_getLicenseInstance_1__hO__xAbeClientInformationInterface(AbeLicenseInterfaceFactory__s_getInstance_0(), l_abeClientInformation)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -140,7 +140,7 @@ Function CryptService__m_showLicenseDialog_2__pOO(ByVal this_ As LongInt, ByVal 
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_addCloseListener_1__hO(l_basicTextJDialog, ExitCloseListener__new_0())
+        jm_addCloseListener_1__hO__xExitCloseListener(l_basicTextJDialog, ExitCloseListener__new_0())
         If (jexc <> 0) Then
             Exit Do
         End If

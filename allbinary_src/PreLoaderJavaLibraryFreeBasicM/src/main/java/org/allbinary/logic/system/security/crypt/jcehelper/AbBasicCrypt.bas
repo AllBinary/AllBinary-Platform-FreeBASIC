@@ -80,7 +80,7 @@ Function AbBasicCrypt__m_init_0(ByVal this_ As LongInt) As LongInt
         If (jexc <> 0) Then
             Exit Do
         End If
-        Security__s_addProvider_1__hO(l_sunJce)
+        Security__s_addProvider_1__hO__xProvider(l_sunJce)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -92,7 +92,7 @@ Function AbBasicCrypt__m_init_0(ByVal this_ As LongInt) As LongInt
         If (jexc <> 0) Then
             Exit Do
         End If
-        AbBasicCrypt__uset_secretKey(this_, jm_generateSecret_1__hO(l_keyFactory, l_keySpec))
+        AbBasicCrypt__uset_secretKey(this_, jm_generateSecret_1__hO__xKeySpec(l_keyFactory, l_keySpec))
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -119,7 +119,7 @@ Function AbBasicCrypt__m_init_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function AbBasicCrypt__m_encrypt_1__pA(ByVal this_ As LongInt, ByVal p_array As LongInt) As LongInt
+Function AbBasicCrypt__m_encrypt_1__pA__xbyteA(ByVal this_ As LongInt, ByVal p_array As LongInt) As LongInt
     Dim l_array As LongInt = p_array
     Do
         jm_init_2__hUO(AbBasicCrypt__uget_cipher(this_), Cipher__sget_ENCRYPT_MODE(), AbBasicCrypt__uget_secretKey(this_))
@@ -130,7 +130,7 @@ Function AbBasicCrypt__m_encrypt_1__pA(ByVal this_ As LongInt, ByVal p_array As 
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_encrypted As LongInt = jm_doFinal_1__hA(AbBasicCrypt__uget_cipher(this_), l_array)
+        Dim l_encrypted As LongInt = jm_doFinal_1__hA__xbyteA(AbBasicCrypt__uget_cipher(this_), l_array)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -199,7 +199,7 @@ Function AbBasicCrypt__m_encrypt_1__pA(ByVal this_ As LongInt, ByVal p_array As 
     End If
     Return 0
 End Function
-Function AbBasicCrypt__m_decrypt_1__pA(ByVal this_ As LongInt, ByVal p_array As LongInt) As LongInt
+Function AbBasicCrypt__m_decrypt_1__pA__xbyteA(ByVal this_ As LongInt, ByVal p_array As LongInt) As LongInt
     Dim l_array As LongInt = p_array
     Do
         jm_init_2__hUO(AbBasicCrypt__uget_cipher(this_), Cipher__sget_DECRYPT_MODE(), AbBasicCrypt__uget_secretKey(this_))
@@ -258,7 +258,7 @@ Function AbBasicCrypt__m_decrypt_1__pA(ByVal this_ As LongInt, ByVal p_array As 
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_decrypted As LongInt = jm_doFinal_1__hA(AbBasicCrypt__uget_cipher(this_), l_result)
+        Dim l_decrypted As LongInt = jm_doFinal_1__hA__xbyteA(AbBasicCrypt__uget_cipher(this_), l_result)
         If (jexc <> 0) Then
             Exit Do
         End If

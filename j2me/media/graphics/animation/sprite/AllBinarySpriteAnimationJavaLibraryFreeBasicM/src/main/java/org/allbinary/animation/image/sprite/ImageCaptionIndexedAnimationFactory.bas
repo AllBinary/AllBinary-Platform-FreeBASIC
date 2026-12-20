@@ -116,7 +116,7 @@ Function ImageCaptionIndexedAnimationFactory__m_getInstance_1__pI(ByVal this_ As
     Return CaptionIndexedAnimation__new_9(l_animationInterface, l_movieIndexedAnimationInterface, l_player, ImageCaptionIndexedAnimationFactory__uget_captionDx(this_), ImageCaptionIndexedAnimationFactory__uget_captionDy(this_), ImageCaptionIndexedAnimationFactory__uget_dx(this_), ImageCaptionIndexedAnimationFactory__uget_dy(this_), ImageCaptionIndexedAnimationFactory__uget_time(this_), jm_getOrCreateInstance_0(ImageCaptionIndexedAnimationFactory__uget_animationBehaviorFactory(this_)))
     Return 0
 End Function
-Function ImageCaptionIndexedAnimationFactory__m_setInitialScale_1__pO(ByVal this_ As LongInt, ByVal p_scaleProperties As LongInt) As LongInt
+Function ImageCaptionIndexedAnimationFactory__m_setInitialScale_1__pO__xScaleProperties(ByVal this_ As LongInt, ByVal p_scaleProperties As LongInt) As LongInt
     Dim l_scaleProperties As LongInt = p_scaleProperties
     ImageCaptionIndexedAnimationFactory__uset_scaleProperties(this_, l_scaleProperties)
     Return 0

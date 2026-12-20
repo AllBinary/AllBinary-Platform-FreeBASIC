@@ -85,13 +85,13 @@ Function CompositeShaderUpdater__new_4(ByVal p_uniformBlockArray As LongInt, ByV
     End If
     Return this_
 End Function
-Function CompositeShaderUpdater__m_onSurfaceCreated_3__pOOI(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_eglConfig As LongInt, ByVal p_programHandle As LongInt) As LongInt
+Function CompositeShaderUpdater__m_onSurfaceCreated_3__pOOI__xGL10_EGLConfig_int(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_eglConfig As LongInt, ByVal p_programHandle As LongInt) As LongInt
     Dim l_gl As LongInt = p_gl
     Dim l_eglConfig As LongInt = p_eglConfig
     Dim l_programHandle As LongInt = p_programHandle
     Return 0
 End Function
-Function CompositeShaderUpdater__m_onSurfaceDestroyed_1__pO(ByVal this_ As LongInt, ByVal p_gl As LongInt) As LongInt
+Function CompositeShaderUpdater__m_onSurfaceDestroyed_1__pO__xGL10(ByVal this_ As LongInt, ByVal p_gl As LongInt) As LongInt
     Dim l_gl As LongInt = p_gl
     Return 0
 End Function

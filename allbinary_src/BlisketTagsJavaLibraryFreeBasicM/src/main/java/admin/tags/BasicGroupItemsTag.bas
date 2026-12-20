@@ -34,11 +34,11 @@ Function BasicGroupItemsTag__init_0(ByVal this_ As LongInt) As LongInt
         Return 0
     End If
     BasicGroupItemsTag__initFields(this_)
-    jm_setTagHelperFactory_1__hO(this_, BasicGroupItemsHelperFactory__new_0())
+    jm_setTagHelperFactory_1__hO__xBasicGroupItemsHelperFactory(this_, BasicGroupItemsHelperFactory__new_0())
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setTagRequestHelperFactory_1__hO(this_, BasicGroupItemsRequestHelperFactory__new_0())
+    jm_setTagRequestHelperFactory_1__hO__xBasicGroupItemsRequestHelperFactory(this_, BasicGroupItemsRequestHelperFactory__new_0())
     If (jexc <> 0) Then
         Return 0
     End If

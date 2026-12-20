@@ -59,10 +59,10 @@ Function FontDebugFactory__s_getInstance_0() As LongInt
     Return FontDebugFactory__sget_instance()
     Return 0
 End Function
-Function FontDebugFactory__m_setFont_2__pOO(ByVal this_ As LongInt, ByVal p_font As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function FontDebugFactory__m_setFont_2__pOO__xFont_Graphics(ByVal this_ As LongInt, ByVal p_font As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_font As LongInt = p_font
     Dim l_graphics As LongInt = p_graphics
-    jm_setFont_1__hO(l_graphics, l_font)
+    jm_setFont_1__hO__xFont(l_graphics, l_font)
     If (jexc <> 0) Then
         Return 0
     End If

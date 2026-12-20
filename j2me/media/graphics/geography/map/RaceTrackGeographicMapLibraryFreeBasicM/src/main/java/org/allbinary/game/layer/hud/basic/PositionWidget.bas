@@ -68,9 +68,9 @@ Function PositionWidget__m_set_1__pI(ByVal this_ As LongInt, ByVal p_position As
     End If
     Return 0
 End Function
-Function PositionWidget__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function PositionWidget__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
-    BasicHud__m_paintString_2__hOS(this_, l_graphics, PositionWidget__uget_positionString(this_))
+    BasicHud__m_paintString_2__hOS__xGraphics_String(this_, l_graphics, PositionWidget__uget_positionString(this_))
     If (jexc <> 0) Then
         Return 0
     End If

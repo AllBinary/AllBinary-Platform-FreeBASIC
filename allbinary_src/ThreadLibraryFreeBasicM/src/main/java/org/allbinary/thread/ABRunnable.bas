@@ -48,7 +48,7 @@ Function ABRunnable__new_0() As LongInt
     End If
     Return this_
 End Function
-Function ABRunnable__m_setThread_1__pO(ByVal this_ As LongInt, ByVal p_thread As LongInt) As LongInt
+Function ABRunnable__m_setThread_1__pO__xThread(ByVal this_ As LongInt, ByVal p_thread As LongInt) As LongInt
     Dim l_thread As LongInt = p_thread
     Return 0
 End Function

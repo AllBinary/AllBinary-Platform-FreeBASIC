@@ -100,7 +100,7 @@ Function GeographicMapCellHistory__new_0() As LongInt
     End If
     Return this_
 End Function
-Function GeographicMapCellHistory__m_updateMeasurement_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function GeographicMapCellHistory__m_updateMeasurement_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_font As LongInt = jm_getFont_0(l_graphics)
     If (jexc <> 0) Then
@@ -128,7 +128,7 @@ Function GeographicMapCellHistory__m_getSize_0(ByVal this_ As LongInt) As LongIn
     Return jm_size_0(GeographicMapCellHistory__uget_list(this_))
     Return 0
 End Function
-Function GeographicMapCellHistory__m_trackAll_1__pO(ByVal this_ As LongInt, ByVal p_list As LongInt) As LongInt
+Function GeographicMapCellHistory__m_trackAll_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_list As LongInt) As LongInt
     Dim l_list As LongInt = p_list
     Dim l_size As LongInt = jm_size_0(l_list)
     If (jexc <> 0) Then
@@ -158,7 +158,7 @@ Function GeographicMapCellHistory__m_trackAll_1__pO(ByVal this_ As LongInt, ByVa
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_track_1__hO(this_, l_geographicMapCellPosition)
+            jm_track_1__hO__xGeographicMapCellPosition(this_, l_geographicMapCellPosition)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -169,10 +169,10 @@ Function GeographicMapCellHistory__m_trackAll_1__pO(ByVal this_ As LongInt, ByVa
     End If
     Return 0
 End Function
-Function GeographicMapCellHistory__m_track_1__pO(ByVal this_ As LongInt, ByVal p_geographicMapCellPosition As LongInt) As LongInt
+Function GeographicMapCellHistory__m_track_1__pO__xGeographicMapCellPosition(ByVal this_ As LongInt, ByVal p_geographicMapCellPosition As LongInt) As LongInt
     Dim l_geographicMapCellPosition As LongInt = p_geographicMapCellPosition
-    If jt(jnot(jm_contains_1__hO(GeographicMapCellHistory__uget_list(this_), l_geographicMapCellPosition))) Then
-        jm_add_1__hO(GeographicMapCellHistory__uget_list(this_), l_geographicMapCellPosition)
+    If jt(jnot(jm_contains_1__hO__xGeographicMapCellPosition(GeographicMapCellHistory__uget_list(this_), l_geographicMapCellPosition))) Then
+        jm_add_1__hO__xGeographicMapCellPosition(GeographicMapCellHistory__uget_list(this_), l_geographicMapCellPosition)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -191,10 +191,10 @@ Function GeographicMapCellHistory__m_getVisited_0(ByVal this_ As LongInt) As Lon
     Return GeographicMapCellHistory__uget_visitedList(this_)
     Return 0
 End Function
-Function GeographicMapCellHistory__m_getAfterIfNotLast_1__pO(ByVal this_ As LongInt, ByVal p_geographicMapCellPosition As LongInt) As LongInt
+Function GeographicMapCellHistory__m_getAfterIfNotLast_1__pO__xGeographicMapCellPosition(ByVal this_ As LongInt, ByVal p_geographicMapCellPosition As LongInt) As LongInt
     Dim l_geographicMapCellPosition As LongInt = p_geographicMapCellPosition
     Dim l_localList As LongInt = GeographicMapCellHistory__uget_list(this_)
-    Dim l_index As LongInt = jm_indexOf_1__hO(l_localList, l_geographicMapCellPosition)
+    Dim l_index As LongInt = jm_indexOf_1__hO__xGeographicMapCellPosition(l_localList, l_geographicMapCellPosition)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -271,7 +271,7 @@ Function GeographicMapCellHistory__m_getFirstUnvisitedIndex_0(ByVal this_ As Lon
     Return 0
     Return 0
 End Function
-Function GeographicMapCellHistory__m_getInPathButNotTracked_1__pO(ByVal this_ As LongInt, ByVal p_pathList As LongInt) As LongInt
+Function GeographicMapCellHistory__m_getInPathButNotTracked_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_pathList As LongInt) As LongInt
     Dim l_pathList As LongInt = p_pathList
     Dim l_inPathButNotTrackedList As LongInt = BasicArrayListD__new_0()
     If (jexc <> 0) Then
@@ -298,8 +298,8 @@ Function GeographicMapCellHistory__m_getInPathButNotTracked_1__pO(ByVal this_ As
             If (jexc <> 0) Then
                 Exit Do
             End If
-            If jt(jnot(jm_contains_1__hO(l_localList, l_geographicMapCellPosition))) Then
-                jm_add_1__hO(l_inPathButNotTrackedList, l_geographicMapCellPosition)
+            If jt(jnot(jm_contains_1__hO__xGeographicMapCellPosition(l_localList, l_geographicMapCellPosition))) Then
+                jm_add_1__hO__xGeographicMapCellPosition(l_inPathButNotTrackedList, l_geographicMapCellPosition)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -312,9 +312,9 @@ Function GeographicMapCellHistory__m_getInPathButNotTracked_1__pO(ByVal this_ As
     Return l_inPathButNotTrackedList
     Return 0
 End Function
-Function GeographicMapCellHistory__m_isVisited_1__pO(ByVal this_ As LongInt, ByVal p_geographicMapCellPosition As LongInt) As LongInt
+Function GeographicMapCellHistory__m_isVisited_1__pO__xGeographicMapCellPosition(ByVal this_ As LongInt, ByVal p_geographicMapCellPosition As LongInt) As LongInt
     Dim l_geographicMapCellPosition As LongInt = p_geographicMapCellPosition
-    Dim l_index As LongInt = jm_indexOf_1__hO(GeographicMapCellHistory__uget_list(this_), l_geographicMapCellPosition)
+    Dim l_index As LongInt = jm_indexOf_1__hO__xGeographicMapCellPosition(GeographicMapCellHistory__uget_list(this_), l_geographicMapCellPosition)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -331,9 +331,9 @@ Function GeographicMapCellHistory__m_isVisited_1__pO(ByVal this_ As LongInt, ByV
     Return 0
     Return 0
 End Function
-Function GeographicMapCellHistory__m_visit_1__pO(ByVal this_ As LongInt, ByVal p_geographicMapCellPosition As LongInt) As LongInt
+Function GeographicMapCellHistory__m_visit_1__pO__xGeographicMapCellPosition(ByVal this_ As LongInt, ByVal p_geographicMapCellPosition As LongInt) As LongInt
     Dim l_geographicMapCellPosition As LongInt = p_geographicMapCellPosition
-    Dim l_index As LongInt = jm_indexOf_1__hO(GeographicMapCellHistory__uget_list(this_), l_geographicMapCellPosition)
+    Dim l_index As LongInt = jm_indexOf_1__hO__xGeographicMapCellPosition(GeographicMapCellHistory__uget_list(this_), l_geographicMapCellPosition)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -345,7 +345,7 @@ Function GeographicMapCellHistory__m_visit_1__pO(ByVal this_ As LongInt, ByVal p
         End If
         Dim l_TRUE As LongInt = jgetf_TRUE(GeographicMapCellHistory__uget_booleanFactory(this_))
         If jt(jb((l_value <> l_TRUE))) Then
-            jm_set_2__hIO(GeographicMapCellHistory__uget_visitedList(this_), l_index, l_TRUE)
+            jm_set_2__hIO__xint_Boolean(GeographicMapCellHistory__uget_visitedList(this_), l_index, l_TRUE)
             If (jexc <> 0) Then
                 Return 0
             End If
@@ -373,7 +373,7 @@ Function GeographicMapCellHistory__m_isAllVisited2_0(ByVal this_ As LongInt) As 
     End If
     Return 0
 End Function
-Function GeographicMapCellHistory__m_isPortionVisited_1__pO(ByVal this_ As LongInt, ByVal p_basicDecimal As LongInt) As LongInt
+Function GeographicMapCellHistory__m_isPortionVisited_1__pO__xBasicDecimal(ByVal this_ As LongInt, ByVal p_basicDecimal As LongInt) As LongInt
     Dim l_basicDecimal As LongInt = p_basicDecimal
     Dim l_size As LongInt = jm_getSize_0(this_)
     If (jexc <> 0) Then
@@ -412,7 +412,7 @@ Function GeographicMapCellHistory__m_reset_0(ByVal this_ As LongInt) As LongInt
             If (Not jt(jb((l_index >= 0)))) Then
                 Exit Do
             End If
-            jm_set_2__hIO(l_localVisitedList, l_index, l_localFalseBoolean)
+            jm_set_2__hIO__xint_Boolean(l_localVisitedList, l_index, l_localFalseBoolean)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -424,7 +424,7 @@ Function GeographicMapCellHistory__m_reset_0(ByVal this_ As LongInt) As LongInt
     GeographicMapCellHistory__uset_totalVisited(this_, 0)
     Return 0
 End Function
-Function GeographicMapCellHistory__m_paintNotVisitedRelativeToPoint_3__pOOO(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_tiledLayer As LongInt, ByVal p_point As LongInt) As LongInt
+Function GeographicMapCellHistory__m_paintNotVisitedRelativeToPoint_3__pOOO__xGraphics_AllBinaryTiledLayer_GPoint(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_tiledLayer As LongInt, ByVal p_point As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_tiledLayer As LongInt = p_tiledLayer
     Dim l_point As LongInt = p_point
@@ -443,17 +443,17 @@ Function GeographicMapCellHistory__m_paintNotVisitedRelativeToPoint_3__pOOO(ByVa
         End If
     End If
     Dim l_height As LongInt = ji((2 * GeographicMapCellHistory__uget_fontHeight(this_)))
-    jm_paintXY_3__hOII(GeographicMapCellHistory__uget_animation(this_), l_graphics, ji((l_x + GeographicMapCellHistory__uget_halfWidth(this_))), ji((l_y + (l_height))))
+    jm_paintXY_3__hOII__xGraphics_int_int(GeographicMapCellHistory__uget_animation(this_), l_graphics, ji((l_x + GeographicMapCellHistory__uget_halfWidth(this_))), ji((l_y + (l_height))))
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function GeographicMapCellHistory__m_paintNotVisited_2__pOO(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_geographicMapInterface As LongInt) As LongInt
+Function GeographicMapCellHistory__m_paintNotVisited_2__pOO__xGraphics_BasicGeographicMap(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_geographicMapInterface As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_geographicMapInterface As LongInt = p_geographicMapInterface
     Do
-        jm_process_1__hO(GeographicMapCellHistory__uget_myFontProcessor(this_), l_graphics)
+        jm_process_1__hO__xGraphics(GeographicMapCellHistory__uget_myFontProcessor(this_), l_graphics)
         If (jexc <> 0) Then
             Exit Do
         End If

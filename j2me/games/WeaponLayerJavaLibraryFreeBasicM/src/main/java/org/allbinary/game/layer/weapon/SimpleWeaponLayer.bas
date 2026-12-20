@@ -46,7 +46,7 @@ Function SimpleWeaponLayer__init_8(ByVal this_ As LongInt, ByVal p_name As LongI
         Return 0
     End If
     SimpleWeaponLayer__initFields(this_)
-    jm_setCollidableInferface_1__hO(this_, CollidableWeaponBehavior__new_1(1))
+    jm_setCollidableInferface_1__hO__xCollidableWeaponBehavior(this_, CollidableWeaponBehavior__new_1(1))
     If (jexc <> 0) Then
         Return 0
     End If

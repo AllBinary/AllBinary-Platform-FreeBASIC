@@ -60,28 +60,28 @@ Function GameInputProcessor__new_0() As LongInt
     End If
     Return this_
 End Function
-Function GameInputProcessor__m_processEvent_2__pOO(ByVal this_ As LongInt, ByVal p_allbinaryLayerManager As LongInt, ByVal p_gameKeyEvent As LongInt) As LongInt
+Function GameInputProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(ByVal this_ As LongInt, ByVal p_allbinaryLayerManager As LongInt, ByVal p_gameKeyEvent As LongInt) As LongInt
     Dim l_allbinaryLayerManager As LongInt = p_allbinaryLayerManager
     Dim l_gameKeyEvent As LongInt = p_gameKeyEvent
     Return 0
 End Function
-Function GameInputProcessor__m_processReleasedEvent_2__pOO(ByVal this_ As LongInt, ByVal p_allbinaryLayerManager As LongInt, ByVal p_gameKeyEvent As LongInt) As LongInt
+Function GameInputProcessor__m_processReleasedEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(ByVal this_ As LongInt, ByVal p_allbinaryLayerManager As LongInt, ByVal p_gameKeyEvent As LongInt) As LongInt
     Dim l_allbinaryLayerManager As LongInt = p_allbinaryLayerManager
     Dim l_gameKeyEvent As LongInt = p_gameKeyEvent
     Return 0
 End Function
-Function GameInputProcessor__m_processAnalog_3__pOOI(ByVal this_ As LongInt, ByVal p_allbinaryLayerManager As LongInt, ByVal p_gameKeyEvent As LongInt, ByVal p_analogValue As LongInt) As LongInt
+Function GameInputProcessor__m_processAnalog_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int(ByVal this_ As LongInt, ByVal p_allbinaryLayerManager As LongInt, ByVal p_gameKeyEvent As LongInt, ByVal p_analogValue As LongInt) As LongInt
     Dim l_allbinaryLayerManager As LongInt = p_allbinaryLayerManager
     Dim l_gameKeyEvent As LongInt = p_gameKeyEvent
     Dim l_analogValue As LongInt = p_analogValue
     Return 0
 End Function
-Function GameInputProcessor__m_process_2__pOO(ByVal this_ As LongInt, ByVal p_allbinaryLayerManager As LongInt, ByVal p_keyAsInteger As LongInt) As LongInt
+Function GameInputProcessor__m_process_2__pOO__xAllBinaryLayerManager_Integer(ByVal this_ As LongInt, ByVal p_allbinaryLayerManager As LongInt, ByVal p_keyAsInteger As LongInt) As LongInt
     Dim l_allbinaryLayerManager As LongInt = p_allbinaryLayerManager
     Dim l_keyAsInteger As LongInt = p_keyAsInteger
     Return 0
 End Function
-Function GameInputProcessor__m_processReleased_2__pOO(ByVal this_ As LongInt, ByVal p_allbinaryLayerManager As LongInt, ByVal p_keyAsInteger As LongInt) As LongInt
+Function GameInputProcessor__m_processReleased_2__pOO__xAllBinaryLayerManager_Integer(ByVal this_ As LongInt, ByVal p_allbinaryLayerManager As LongInt, ByVal p_keyAsInteger As LongInt) As LongInt
     Dim l_allbinaryLayerManager As LongInt = p_allbinaryLayerManager
     Dim l_keyAsInteger As LongInt = p_keyAsInteger
     Return 0

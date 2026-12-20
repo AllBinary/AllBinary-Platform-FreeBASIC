@@ -62,7 +62,7 @@ Function LapWidget__new_3(ByVal p_location As LongInt, ByVal p_direction As Long
     End If
     Return this_
 End Function
-Function LapWidget__m_update_1__pO(ByVal this_ As LongInt, ByVal p_lapInfo As LongInt) As LongInt
+Function LapWidget__m_update_1__pO__xLapInfo(ByVal this_ As LongInt, ByVal p_lapInfo As LongInt) As LongInt
     Dim l_lapInfo As LongInt = p_lapInfo
     Dim l_stringBuffer As LongInt = StringMaker__new_0()
     If (jexc <> 0) Then
@@ -94,9 +94,9 @@ Function LapWidget__m_update_1__pO(ByVal this_ As LongInt, ByVal p_lapInfo As Lo
     End If
     Return 0
 End Function
-Function LapWidget__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function LapWidget__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
-    BasicHud__m_paintString_2__hOS(this_, l_graphics, LapWidget__uget_string(this_))
+    BasicHud__m_paintString_2__hOS__xGraphics_String(this_, l_graphics, LapWidget__uget_string(this_))
     If (jexc <> 0) Then
         Return 0
     End If

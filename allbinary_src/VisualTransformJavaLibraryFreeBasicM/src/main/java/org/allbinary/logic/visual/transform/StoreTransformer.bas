@@ -35,7 +35,7 @@ Function StoreTransformer__init_2(ByVal this_ As LongInt, ByVal p_abeClientInfor
         Return 0
     End If
     StoreTransformer__initFields(this_)
-    jm_setURIResolver_1__hO(this_, StoreUriResolver__new_2(jm_getTransformInfoInterface_0(this_), jm_getURIResolver_0(this_)))
+    jm_setURIResolver_1__hO__xURIResolver(this_, StoreUriResolver__new_2(jm_getTransformInfoInterface_0(this_), jm_getURIResolver_0(this_)))
     If (jexc <> 0) Then
         Return 0
     End If

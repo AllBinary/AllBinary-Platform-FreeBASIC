@@ -85,7 +85,7 @@ Function TouchButtonFactory__m_defaultList_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function TouchButtonFactory__m_toggle_2__pZO(ByVal this_ As LongInt, ByVal p_save As LongInt, ByVal p_list As LongInt) As LongInt
+Function TouchButtonFactory__m_toggle_2__pZO__xboolean_BasicArrayList(ByVal this_ As LongInt, ByVal p_save As LongInt, ByVal p_list As LongInt) As LongInt
     Dim l_save As LongInt = p_save
     Dim l_list As LongInt = p_list
     If jt(jb((l_list <> jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0())))) Then
@@ -108,7 +108,7 @@ Function TouchButtonFactory__m_toggle_2__pZO(ByVal this_ As LongInt, ByVal p_sav
     End If
     Return 0
 End Function
-Function TouchButtonFactory__m_setList_1__pO(ByVal this_ As LongInt, ByVal p_list As LongInt) As LongInt
+Function TouchButtonFactory__m_setList_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_list As LongInt) As LongInt
     Dim l_list As LongInt = p_list
     If jt(jb((l_list = 0))) Then
         jthrow(Exception__new_1(jr_str(!"Null List")))

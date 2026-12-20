@@ -66,19 +66,19 @@ Function CustomLoaderHelperFactory__new_0() As LongInt
     End If
     Return this_
 End Function
-Function CustomLoaderHelperFactory__m_getInstance_2__pOO(ByVal this_ As LongInt, ByVal p_hashMap As LongInt, ByVal p_pageContext As LongInt) As LongInt
+Function CustomLoaderHelperFactory__m_getInstance_2__pOO__xHashMap_PageContext(ByVal this_ As LongInt, ByVal p_hashMap As LongInt, ByVal p_pageContext As LongInt) As LongInt
     Dim l_hashMap As LongInt = p_hashMap
     Dim l_pageContext As LongInt = p_pageContext
     Dim l_abeClientInformation As LongInt = ServiceClientInformationInterfaceFactory__s_getInstance_0()
     If (jexc <> 0) Then
         Return 0
     End If
-    Return HelperFactory__s_getInstance_5__hOSSOO(l_abeClientInformation, CustomLoaderHelperFactory__uget_FACTORYNAME(this_), CustomLoaderHelperFactory__uget_CLASSNAME(this_), l_hashMap, l_pageContext)
+    Return HelperFactory__s_getInstance_5__hOSSOO__xAbeClientInformationInterface_String_String_HashMap_PageContext(l_abeClientInformation, CustomLoaderHelperFactory__uget_FACTORYNAME(this_), CustomLoaderHelperFactory__uget_CLASSNAME(this_), l_hashMap, l_pageContext)
     Return 0
 End Function
-Function CustomLoaderHelperFactory__m_getInstance_1__pO(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt) As LongInt
+Function CustomLoaderHelperFactory__m_getInstance_1__pO__xAbeClientInformationInterface(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt) As LongInt
     Dim l_abeClientInformation As LongInt = p_abeClientInformation
-    Return HelperFactory__s_getInstance_3__hOSS(l_abeClientInformation, CustomLoaderHelperFactory__uget_FACTORYNAME(this_), CustomLoaderHelperFactory__sget_CLASSNAME())
+    Return HelperFactory__s_getInstance_3__hOSS__xAbeClientInformationInterface_String_String(l_abeClientInformation, CustomLoaderHelperFactory__uget_FACTORYNAME(this_), CustomLoaderHelperFactory__sget_CLASSNAME())
     Return 0
 End Function
 

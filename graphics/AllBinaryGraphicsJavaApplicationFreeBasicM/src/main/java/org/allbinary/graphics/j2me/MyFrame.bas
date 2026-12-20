@@ -131,15 +131,15 @@ Function MyFrame__init_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setSize_1__hO(this_, Dimension__new_2(550, 400))
+    jm_setSize_1__hO__xDimension(this_, Dimension__new_2(550, 400))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setSize_1__hO(MyFrame__uget_mainJPanel(this_), Dimension__new_2(550, 400))
+    jm_setSize_1__hO__xDimension(MyFrame__uget_mainJPanel(this_), Dimension__new_2(550, 400))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setSize_1__hO(MyFrame__uget_jTabbedPane(this_), Dimension__new_2(550, 400))
+    jm_setSize_1__hO__xDimension(MyFrame__uget_jTabbedPane(this_), Dimension__new_2(550, 400))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -355,7 +355,7 @@ Function MyFrame__m_initComponents_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    MyFrame__u_addWindowListener_1__hO(this_, MyFrame_1__new_1(this_))
+    MyFrame__u_addWindowListener_1__hO__xWindowAdapter(this_, MyFrame_1__new_1(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -363,7 +363,7 @@ Function MyFrame__m_initComponents_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addActionListener_1__hO(MyFrame__uget_jButton2(this_), MyFrame_2__new_1(this_))
+    jm_addActionListener_1__hO__xActionListener(MyFrame__uget_jButton2(this_), MyFrame_2__new_1(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -375,7 +375,7 @@ Function MyFrame__m_initComponents_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addActionListener_1__hO(MyFrame__uget_saveJButton(this_), MyFrame_3__new_1(this_))
+    jm_addActionListener_1__hO__xActionListener(MyFrame__uget_saveJButton(this_), MyFrame_3__new_1(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -387,7 +387,7 @@ Function MyFrame__m_initComponents_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addActionListener_1__hO(MyFrame__uget_jButton1(this_), MyFrame_4__new_1(this_))
+    jm_addActionListener_1__hO__xActionListener(MyFrame__uget_jButton1(this_), MyFrame_4__new_1(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -399,7 +399,7 @@ Function MyFrame__m_initComponents_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addActionListener_1__hO(MyFrame__uget_openJButton(this_), MyFrame_5__new_1(this_))
+    jm_addActionListener_1__hO__xActionListener(MyFrame__uget_openJButton(this_), MyFrame_5__new_1(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -451,7 +451,7 @@ Function MyFrame__m_initComponents_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addMouseListener_1__hO(MyFrame__uget_playJButton(this_), MyFrame_6__new_1(this_))
+    jm_addMouseListener_1__hO__xMouseAdapter(MyFrame__uget_playJButton(this_), MyFrame_6__new_1(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -463,7 +463,7 @@ Function MyFrame__m_initComponents_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addMouseListener_1__hO(MyFrame__uget_stopJjButton(this_), MyFrame_7__new_1(this_))
+    jm_addMouseListener_1__hO__xMouseAdapter(MyFrame__uget_stopJjButton(this_), MyFrame_7__new_1(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -475,19 +475,19 @@ Function MyFrame__m_initComponents_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setLayout_1__hO(MyFrame__uget_jPanel1(this_), GridLayout__new_2(1, 0))
+    jm_setLayout_1__hO__xGridLayout(MyFrame__uget_jPanel1(this_), GridLayout__new_2(1, 0))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setLayout_1__hO(MyFrame__uget_mainJPanel(this_), GridLayout__new_2(1, 0))
+    jm_setLayout_1__hO__xGridLayout(MyFrame__uget_mainJPanel(this_), GridLayout__new_2(1, 0))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setMinimumSize_1__hO(MyFrame__uget_jTabbedPane(this_), Dimension__new_2(550, 400))
+    jm_setMinimumSize_1__hO__xDimension(MyFrame__uget_jTabbedPane(this_), Dimension__new_2(550, 400))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addChangeListener_1__hO(MyFrame__uget_jTabbedPane(this_), MyFrame_8__new_1(this_))
+    jm_addChangeListener_1__hO__xChangeListener(MyFrame__uget_jTabbedPane(this_), MyFrame_8__new_1(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -503,7 +503,7 @@ Function MyFrame__m_initComponents_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setLayout_1__hO(MyFrame__uget_statusJPanel(this_), GridLayout__new_2(1, 0))
+    jm_setLayout_1__hO__xGridLayout(MyFrame__uget_statusJPanel(this_), GridLayout__new_2(1, 0))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -523,7 +523,7 @@ Function MyFrame__m_initComponents_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addActionListener_1__hO(MyFrame__uget_fileJMenu(this_), MyFrame_9__new_1(this_))
+    jm_addActionListener_1__hO__xActionListener(MyFrame__uget_fileJMenu(this_), MyFrame_9__new_1(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -531,7 +531,7 @@ Function MyFrame__m_initComponents_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addActionListener_1__hO(MyFrame__uget_newJMenuItem(this_), MyFrame_10__new_1(this_))
+    jm_addActionListener_1__hO__xActionListener(MyFrame__uget_newJMenuItem(this_), MyFrame_10__new_1(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -543,7 +543,7 @@ Function MyFrame__m_initComponents_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addActionListener_1__hO(MyFrame__uget_openJMenuItem(this_), MyFrame_11__new_1(this_))
+    jm_addActionListener_1__hO__xActionListener(MyFrame__uget_openJMenuItem(this_), MyFrame_11__new_1(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -555,7 +555,7 @@ Function MyFrame__m_initComponents_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addMouseListener_1__hO(MyFrame__uget_saveJMenuItem(this_), MyFrame_12__new_1(this_))
+    jm_addMouseListener_1__hO__xMouseAdapter(MyFrame__uget_saveJMenuItem(this_), MyFrame_12__new_1(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -575,7 +575,7 @@ Function MyFrame__m_initComponents_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addActionListener_1__hO(MyFrame__uget_exportJMenuItem1(this_), MyFrame_13__new_1(this_))
+    jm_addActionListener_1__hO__xActionListener(MyFrame__uget_exportJMenuItem1(this_), MyFrame_13__new_1(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -587,7 +587,7 @@ Function MyFrame__m_initComponents_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addActionListener_1__hO(MyFrame__uget_exitJMenuItem(this_), MyFrame_14__new_1(this_))
+    jm_addActionListener_1__hO__xActionListener(MyFrame__uget_exitJMenuItem(this_), MyFrame_14__new_1(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -607,7 +607,7 @@ Function MyFrame__m_initComponents_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addMouseListener_1__hO(MyFrame__uget_zoomInJMenuItem(this_), MyFrame_15__new_1(this_))
+    jm_addMouseListener_1__hO__xMouseAdapter(MyFrame__uget_zoomInJMenuItem(this_), MyFrame_15__new_1(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -619,7 +619,7 @@ Function MyFrame__m_initComponents_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addMouseListener_1__hO(MyFrame__uget_zoomOutJMenuItem(this_), MyFrame_16__new_1(this_))
+    jm_addMouseListener_1__hO__xMouseAdapter(MyFrame__uget_zoomOutJMenuItem(this_), MyFrame_16__new_1(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -639,7 +639,7 @@ Function MyFrame__m_initComponents_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addMouseListener_1__hO(MyFrame__uget_explodeAllJMenuItem(this_), MyFrame_17__new_1(this_))
+    jm_addMouseListener_1__hO__xMouseAdapter(MyFrame__uget_explodeAllJMenuItem(this_), MyFrame_17__new_1(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -655,7 +655,7 @@ Function MyFrame__m_initComponents_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addActionListener_1__hO(MyFrame__uget_frameJMenu(this_), MyFrame_18__new_1(this_))
+    jm_addActionListener_1__hO__xActionListener(MyFrame__uget_frameJMenu(this_), MyFrame_18__new_1(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -719,7 +719,7 @@ Function MyFrame__m_initComponents_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addActionListener_1__hO(MyFrame__uget_centerJMenuItem(this_), MyFrame_19__new_1(this_))
+    jm_addActionListener_1__hO__xActionListener(MyFrame__uget_centerJMenuItem(this_), MyFrame_19__new_1(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -739,7 +739,7 @@ Function MyFrame__m_initComponents_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addMouseListener_1__hO(MyFrame__uget_autoExplodeJMenuItem(this_), MyFrame_20__new_1(this_))
+    jm_addMouseListener_1__hO__xMouseAdapter(MyFrame__uget_autoExplodeJMenuItem(this_), MyFrame_20__new_1(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -759,7 +759,7 @@ Function MyFrame__m_initComponents_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addActionListener_1__hO(MyFrame__uget_jMenuItem1(this_), MyFrame_21__new_1(this_))
+    jm_addActionListener_1__hO__xActionListener(MyFrame__uget_jMenuItem1(this_), MyFrame_21__new_1(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -771,7 +771,7 @@ Function MyFrame__m_initComponents_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addMouseListener_1__hO(MyFrame__uget_autoRotateGenerationJMenuItem(this_), MyFrame_22__new_1(this_))
+    jm_addMouseListener_1__hO__xMouseAdapter(MyFrame__uget_autoRotateGenerationJMenuItem(this_), MyFrame_22__new_1(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -817,10 +817,10 @@ Function MyFrame__m_initComponents_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function MyFrame__m_explodeAllJMenuItemMousePressed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function MyFrame__m_explodeAllJMenuItemMousePressed_1__pO__xMouseEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     Do
-        MyCanvasEventService__s_fire_1__hO(MyCanvasEvent__new_1(MyCanvasEventSource__new_2(MyCanvasEventService__sget_EXPLODE(), 0)))
+        MyCanvasEventService__s_fire_1__hO__xMyCanvasEvent(MyCanvasEvent__new_1(MyCanvasEventSource__new_2(MyCanvasEventService__sget_EXPLODE(), 0)))
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -839,10 +839,10 @@ Function MyFrame__m_explodeAllJMenuItemMousePressed_1__pO(ByVal this_ As LongInt
     End If
     Return 0
 End Function
-Function MyFrame__m_autoExplodeJMenuItemMousePressed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function MyFrame__m_autoExplodeJMenuItemMousePressed_1__pO__xMouseEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     Do
-        MyCanvasEventService__s_fire_1__hO(MyCanvasEvent__new_1(MyCanvasEventSource__new_2(MyCanvasEventService__sget_AUTOEXPLODE(), 0)))
+        MyCanvasEventService__s_fire_1__hO__xMyCanvasEvent(MyCanvasEvent__new_1(MyCanvasEventSource__new_2(MyCanvasEventService__sget_AUTOEXPLODE(), 0)))
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -861,7 +861,7 @@ Function MyFrame__m_autoExplodeJMenuItemMousePressed_1__pO(ByVal this_ As LongIn
     End If
     Return 0
 End Function
-Function MyFrame__m_stopJjButtonMousePressed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function MyFrame__m_stopJjButtonMousePressed_1__pO__xMouseEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     jm_stop_0(jm_getSelectedWorkArea_0(this_))
     If (jexc <> 0) Then
@@ -869,7 +869,7 @@ Function MyFrame__m_stopJjButtonMousePressed_1__pO(ByVal this_ As LongInt, ByVal
     End If
     Return 0
 End Function
-Function MyFrame__m_playJButtonMousePressed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function MyFrame__m_playJButtonMousePressed_1__pO__xMouseEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     jm_play_0(jm_getSelectedWorkArea_0(this_))
     If (jexc <> 0) Then
@@ -877,7 +877,7 @@ Function MyFrame__m_playJButtonMousePressed_1__pO(ByVal this_ As LongInt, ByVal 
     End If
     Return 0
 End Function
-Function MyFrame__m_autoRotateGenerationJMenuItemMousePressed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function MyFrame__m_autoRotateGenerationJMenuItemMousePressed_1__pO__xMouseEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     jm_setVisible_1__hZ(MyFrame__uget_rotateJDialog(this_), 1)
     If (jexc <> 0) Then
@@ -885,7 +885,7 @@ Function MyFrame__m_autoRotateGenerationJMenuItemMousePressed_1__pO(ByVal this_ 
     End If
     Return 0
 End Function
-Function MyFrame__m_zoomOutJMenuItemMousePressed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function MyFrame__m_zoomOutJMenuItemMousePressed_1__pO__xMouseEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     jm_changeZoom_1__hI(jm_getSelectedWorkArea_0(this_), ((-1)))
     If (jexc <> 0) Then
@@ -893,7 +893,7 @@ Function MyFrame__m_zoomOutJMenuItemMousePressed_1__pO(ByVal this_ As LongInt, B
     End If
     Return 0
 End Function
-Function MyFrame__m_zoomInJMenuItemMousePressed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function MyFrame__m_zoomInJMenuItemMousePressed_1__pO__xMouseEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     jm_changeZoom_1__hI(jm_getSelectedWorkArea_0(this_), 1)
     If (jexc <> 0) Then
@@ -901,7 +901,7 @@ Function MyFrame__m_zoomInJMenuItemMousePressed_1__pO(ByVal this_ As LongInt, By
     End If
     Return 0
 End Function
-Function MyFrame__m_openJMenuItemActionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function MyFrame__m_openJMenuItemActionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     jm_openGraphics_0(this_)
     If (jexc <> 0) Then
@@ -909,7 +909,7 @@ Function MyFrame__m_openJMenuItemActionPerformed_1__pO(ByVal this_ As LongInt, B
     End If
     Return 0
 End Function
-Function MyFrame__m_exportJMenuItem1ActionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function MyFrame__m_exportJMenuItem1ActionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     jm_export_0(this_)
     If (jexc <> 0) Then
@@ -917,7 +917,7 @@ Function MyFrame__m_exportJMenuItem1ActionPerformed_1__pO(ByVal this_ As LongInt
     End If
     Return 0
 End Function
-Function MyFrame__m_saveJMenuItemMousePressed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function MyFrame__m_saveJMenuItemMousePressed_1__pO__xMouseEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     jm_save_0(this_)
     If (jexc <> 0) Then
@@ -925,7 +925,7 @@ Function MyFrame__m_saveJMenuItemMousePressed_1__pO(ByVal this_ As LongInt, ByVa
     End If
     Return 0
 End Function
-Function MyFrame__m_jTabbedPaneStateChanged_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function MyFrame__m_jTabbedPaneStateChanged_1__pO__xChangeEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     jm_updateSelectedWorkArea_0(this_)
     If (jexc <> 0) Then
@@ -933,11 +933,11 @@ Function MyFrame__m_jTabbedPaneStateChanged_1__pO(ByVal this_ As LongInt, ByVal 
     End If
     Return 0
 End Function
-Function MyFrame__m_frameJMenuActionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function MyFrame__m_frameJMenuActionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     Return 0
 End Function
-Function MyFrame__m_exitJMenuItemActionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function MyFrame__m_exitJMenuItemActionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     System__s_exit_1__hI(0)
     If (jexc <> 0) Then
@@ -945,7 +945,7 @@ Function MyFrame__m_exitJMenuItemActionPerformed_1__pO(ByVal this_ As LongInt, B
     End If
     Return 0
 End Function
-Function MyFrame__m_newJMenuItemActionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function MyFrame__m_newJMenuItemActionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     jm_newGraphics_0(this_)
     If (jexc <> 0) Then
@@ -953,11 +953,11 @@ Function MyFrame__m_newJMenuItemActionPerformed_1__pO(ByVal this_ As LongInt, By
     End If
     Return 0
 End Function
-Function MyFrame__m_fileJMenuActionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function MyFrame__m_fileJMenuActionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     Return 0
 End Function
-Function MyFrame__m_exitForm_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function MyFrame__m_exitForm_1__pO__xAwtWindowEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     System__s_exit_1__hI(0)
     If (jexc <> 0) Then
@@ -965,7 +965,7 @@ Function MyFrame__m_exitForm_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongIn
     End If
     Return 0
 End Function
-Function MyFrame__m_openJButtonActionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function MyFrame__m_openJButtonActionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     jm_openGraphics_0(this_)
     If (jexc <> 0) Then
@@ -973,7 +973,7 @@ Function MyFrame__m_openJButtonActionPerformed_1__pO(ByVal this_ As LongInt, ByV
     End If
     Return 0
 End Function
-Function MyFrame__m_jButton2ActionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function MyFrame__m_jButton2ActionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     jm_newGraphics_0(this_)
     If (jexc <> 0) Then
@@ -981,10 +981,10 @@ Function MyFrame__m_jButton2ActionPerformed_1__pO(ByVal this_ As LongInt, ByVal 
     End If
     Return 0
 End Function
-Function MyFrame__m_centerJMenuItemActionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function MyFrame__m_centerJMenuItemActionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     Do
-        MyCanvasEventService__s_fire_1__hO(MyCanvasEvent__new_1(MyCanvasEventSource__new_2(MyCanvasEventService__sget_CENTER(), 0)))
+        MyCanvasEventService__s_fire_1__hO__xMyCanvasEvent(MyCanvasEvent__new_1(MyCanvasEventSource__new_2(MyCanvasEventService__sget_CENTER(), 0)))
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -1003,7 +1003,7 @@ Function MyFrame__m_centerJMenuItemActionPerformed_1__pO(ByVal this_ As LongInt,
     End If
     Return 0
 End Function
-Function MyFrame__m_saveJButtonActionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function MyFrame__m_saveJButtonActionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     jm_save_0(this_)
     If (jexc <> 0) Then
@@ -1011,7 +1011,7 @@ Function MyFrame__m_saveJButtonActionPerformed_1__pO(ByVal this_ As LongInt, ByV
     End If
     Return 0
 End Function
-Function MyFrame__m_jButton1ActionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function MyFrame__m_jButton1ActionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     jm_export_0(this_)
     If (jexc <> 0) Then
@@ -1019,7 +1019,7 @@ Function MyFrame__m_jButton1ActionPerformed_1__pO(ByVal this_ As LongInt, ByVal 
     End If
     Return 0
 End Function
-Function MyFrame__m_jMenuItem1ActionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function MyFrame__m_jMenuItem1ActionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     Do
         jm_autoMirror_0(jm_getSelectedWorkArea_0(this_))
@@ -1041,7 +1041,7 @@ Function MyFrame__m_jMenuItem1ActionPerformed_1__pO(ByVal this_ As LongInt, ByVa
     End If
     Return 0
 End Function
-Function MyFrame__m_onFiles_1__pA(ByVal this_ As LongInt, ByVal p_files As LongInt) As LongInt
+Function MyFrame__m_onFiles_1__pA__xFileA(ByVal this_ As LongInt, ByVal p_files As LongInt) As LongInt
     Dim l_files As LongInt = p_files
     Do
         jm_putF_3__hSOS(MyFrame__uget_logUtil(this_), jr_concat(jr_str(!"Reading: "), jr_strOf(l_files)), this_, jr_str(!"onFiles"))
@@ -1050,12 +1050,12 @@ Function MyFrame__m_onFiles_1__pA(ByVal this_ As LongInt, ByVal p_files As LongI
         End If
         Scope
             Dim l_index As LongInt = 0
-            Dim jfirst_N92153 As Boolean = True
+            Dim jfirst_N89371 As Boolean = True
             Do
-                If (Not jfirst_N92153) Then
+                If (Not jfirst_N89371) Then
                     l_index = ji((l_index + 1))
                 End If
-                jfirst_N92153 = False
+                jfirst_N89371 = False
                 If (Not jt(jb((l_index < jr_alen(l_files))))) Then
                     Exit Do
                 End If
@@ -1067,11 +1067,11 @@ Function MyFrame__m_onFiles_1__pA(ByVal this_ As LongInt, ByVal p_files As LongI
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                jm_setLayout_1__hO(l_workAreaJPanel, GridLayout__new_2(1, 1))
+                jm_setLayout_1__hO__xGridLayout(l_workAreaJPanel, GridLayout__new_2(1, 1))
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                jm_add_1__hO(this_, l_workAreaJPanel)
+                jm_add_1__hO__xWorkAreaJPanelInterface(this_, l_workAreaJPanel)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -1168,11 +1168,11 @@ Function MyFrame__m_export_0(ByVal this_ As LongInt) As LongInt
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_putF_3__hSOS(MyFrame__uget_logUtil(this_), jr_concat(jr_str(!"Export: "), jm_toString_1__hO(DomHelper__s_getInstance_0(), l_document)), this_, jr_str(!"exportJMenuItem1ActionPerformed"))
+        jm_putF_3__hSOS(MyFrame__uget_logUtil(this_), jr_concat(jr_str(!"Export: "), jm_toString_1__hO__xDocument(DomHelper__s_getInstance_0(), l_document)), this_, jr_str(!"exportJMenuItem1ActionPerformed"))
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_export_3__hOSO(MyFrame__uget_xslHelper(this_), l_file, jr_concat(jr_concat(MyFrame__sget_TEMPLATE_EXPORT_PATH(), jr_str(!"/")), MyFrame__uget_JAVA_TEMPLATE(this_)), l_document)
+        jm_export_3__hOSO__xFile_String_Document(MyFrame__uget_xslHelper(this_), l_file, jr_concat(jr_concat(MyFrame__sget_TEMPLATE_EXPORT_PATH(), jr_str(!"/")), MyFrame__uget_JAVA_TEMPLATE(this_)), l_document)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -1220,7 +1220,7 @@ Function MyFrame__m_save_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function MyFrame__m_onHashMap_1__pO(ByVal this_ As LongInt, ByVal p_hashMap As LongInt) As LongInt
+Function MyFrame__m_onHashMap_1__pO__xHashMap(ByVal this_ As LongInt, ByVal p_hashMap As LongInt) As LongInt
     Dim l_hashMap As LongInt = p_hashMap
     Dim l_angleIncrementInteger As LongInt = jm_get_1__hU(l_hashMap, Integer__s_valueOf_1__hI(0))
     If (jexc <> 0) Then
@@ -1247,12 +1247,12 @@ Function MyFrame__m_updateSelectedWorkArea_0(ByVal this_ As LongInt) As LongInt
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N94496 As Boolean = True
+        Dim jfirst_N91714 As Boolean = True
         Do
-            If (Not jfirst_N94496) Then
+            If (Not jfirst_N91714) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N94496 = False
+            jfirst_N91714 = False
             If (Not jt(jb((l_index < l_numberOfTabs)))) Then
                 Exit Do
             End If
@@ -1281,7 +1281,7 @@ Function MyFrame__m_updateSelectedWorkArea_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function MyFrame__m_add_1__pO(ByVal this_ As LongInt, ByVal p_newCanvasInterface As LongInt) As LongInt
+Function MyFrame__m_add_1__pO__xWorkAreaJPanelInterface(ByVal this_ As LongInt, ByVal p_newCanvasInterface As LongInt) As LongInt
     Dim l_newCanvasInterface As LongInt = p_newCanvasInterface
     Do
         MyFrame__uset_numberOfWorkAreas(this_, ji((MyFrame__uget_numberOfWorkAreas(this_) + 1)))
@@ -1291,11 +1291,11 @@ Function MyFrame__m_add_1__pO(ByVal this_ As LongInt, ByVal p_newCanvasInterface
                 Exit Do
             End If
         End If
-        jm_addTab_2__hSO(MyFrame__uget_jTabbedPane(this_), jm_getName_0(l_newCanvasInterface), l_newCanvasInterface)
+        jm_addTab_2__hSO__xString_JPanel(MyFrame__uget_jTabbedPane(this_), jm_getName_0(l_newCanvasInterface), l_newCanvasInterface)
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_setSelectedComponent_1__hO(MyFrame__uget_jTabbedPane(this_), l_newCanvasInterface)
+        jm_setSelectedComponent_1__hO__xJPanel(MyFrame__uget_jTabbedPane(this_), l_newCanvasInterface)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -1328,19 +1328,19 @@ Function MyFrame__m_add_1__pO(ByVal this_ As LongInt, ByVal p_newCanvasInterface
     End If
     Return 0
 End Function
-Function MyFrame__m_keyPressed_1__pO(ByVal this_ As LongInt, ByVal p_keyEvent As LongInt) As LongInt
+Function MyFrame__m_keyPressed_1__pO__xAwtKeyEvent(ByVal this_ As LongInt, ByVal p_keyEvent As LongInt) As LongInt
     Dim l_keyEvent As LongInt = p_keyEvent
-    jm_keyPressed_1__hO(jm_getSelectedWorkArea_0(this_), l_keyEvent)
+    jm_keyPressed_1__hO__xAwtKeyEvent(jm_getSelectedWorkArea_0(this_), l_keyEvent)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function MyFrame__m_keyReleased_1__pO(ByVal this_ As LongInt, ByVal p_keyEvent As LongInt) As LongInt
+Function MyFrame__m_keyReleased_1__pO__xAwtKeyEvent(ByVal this_ As LongInt, ByVal p_keyEvent As LongInt) As LongInt
     Dim l_keyEvent As LongInt = p_keyEvent
     Return 0
 End Function
-Function MyFrame__m_keyTyped_1__pO(ByVal this_ As LongInt, ByVal p_keyEvent As LongInt) As LongInt
+Function MyFrame__m_keyTyped_1__pO__xAwtKeyEvent(ByVal this_ As LongInt, ByVal p_keyEvent As LongInt) As LongInt
     Dim l_keyEvent As LongInt = p_keyEvent
     Return 0
 End Function
@@ -1401,9 +1401,9 @@ Function MyFrame_1__new_1(ByVal p_jouter As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function MyFrame_1__m_windowClosing_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function MyFrame_1__m_windowClosing_1__pO__xAwtWindowEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
-    MyFrame_1__u_exitForm_1__hU(this_, l_evt)
+    MyFrame_1__u_exitForm_1__hU__xAwtWindowEvent(this_, l_evt)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -1431,9 +1431,9 @@ Function MyFrame_2__new_1(ByVal p_jouter As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function MyFrame_2__m_actionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function MyFrame_2__m_actionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
-    MyFrame_2__u_jButton2ActionPerformed_1__hU(this_, l_evt)
+    MyFrame_2__u_jButton2ActionPerformed_1__hU__xAwtWindowEvent(this_, l_evt)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -1461,9 +1461,9 @@ Function MyFrame_3__new_1(ByVal p_jouter As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function MyFrame_3__m_actionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function MyFrame_3__m_actionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
-    MyFrame_3__u_saveJButtonActionPerformed_1__hU(this_, l_evt)
+    MyFrame_3__u_saveJButtonActionPerformed_1__hU__xAwtWindowEvent(this_, l_evt)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -1491,9 +1491,9 @@ Function MyFrame_4__new_1(ByVal p_jouter As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function MyFrame_4__m_actionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function MyFrame_4__m_actionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
-    MyFrame_4__u_jButton1ActionPerformed_1__hU(this_, l_evt)
+    MyFrame_4__u_jButton1ActionPerformed_1__hU__xAwtWindowEvent(this_, l_evt)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -1521,9 +1521,9 @@ Function MyFrame_5__new_1(ByVal p_jouter As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function MyFrame_5__m_actionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function MyFrame_5__m_actionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
-    MyFrame_5__u_openJButtonActionPerformed_1__hU(this_, l_evt)
+    MyFrame_5__u_openJButtonActionPerformed_1__hU__xAwtWindowEvent(this_, l_evt)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -1551,9 +1551,9 @@ Function MyFrame_6__new_1(ByVal p_jouter As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function MyFrame_6__m_mousePressed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function MyFrame_6__m_mousePressed_1__pO__xMouseEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
-    MyFrame_6__u_playJButtonMousePressed_1__hU(this_, l_evt)
+    MyFrame_6__u_playJButtonMousePressed_1__hU__xAwtWindowEvent(this_, l_evt)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -1581,9 +1581,9 @@ Function MyFrame_7__new_1(ByVal p_jouter As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function MyFrame_7__m_mousePressed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function MyFrame_7__m_mousePressed_1__pO__xMouseEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
-    MyFrame_7__u_stopJjButtonMousePressed_1__hU(this_, l_evt)
+    MyFrame_7__u_stopJjButtonMousePressed_1__hU__xAwtWindowEvent(this_, l_evt)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -1611,9 +1611,9 @@ Function MyFrame_8__new_1(ByVal p_jouter As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function MyFrame_8__m_stateChanged_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function MyFrame_8__m_stateChanged_1__pO__xChangeEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
-    MyFrame_8__u_jTabbedPaneStateChanged_1__hU(this_, l_evt)
+    MyFrame_8__u_jTabbedPaneStateChanged_1__hU__xAwtWindowEvent(this_, l_evt)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -1641,9 +1641,9 @@ Function MyFrame_9__new_1(ByVal p_jouter As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function MyFrame_9__m_actionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function MyFrame_9__m_actionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
-    MyFrame_9__u_fileJMenuActionPerformed_1__hU(this_, l_evt)
+    MyFrame_9__u_fileJMenuActionPerformed_1__hU__xAwtWindowEvent(this_, l_evt)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -1671,9 +1671,9 @@ Function MyFrame_10__new_1(ByVal p_jouter As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function MyFrame_10__m_actionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function MyFrame_10__m_actionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
-    MyFrame_10__u_newJMenuItemActionPerformed_1__hU(this_, l_evt)
+    MyFrame_10__u_newJMenuItemActionPerformed_1__hU__xAwtWindowEvent(this_, l_evt)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -1701,9 +1701,9 @@ Function MyFrame_11__new_1(ByVal p_jouter As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function MyFrame_11__m_actionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function MyFrame_11__m_actionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
-    MyFrame_11__u_openJMenuItemActionPerformed_1__hU(this_, l_evt)
+    MyFrame_11__u_openJMenuItemActionPerformed_1__hU__xAwtWindowEvent(this_, l_evt)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -1731,9 +1731,9 @@ Function MyFrame_12__new_1(ByVal p_jouter As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function MyFrame_12__m_mousePressed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function MyFrame_12__m_mousePressed_1__pO__xMouseEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
-    MyFrame_12__u_saveJMenuItemMousePressed_1__hU(this_, l_evt)
+    MyFrame_12__u_saveJMenuItemMousePressed_1__hU__xAwtWindowEvent(this_, l_evt)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -1761,9 +1761,9 @@ Function MyFrame_13__new_1(ByVal p_jouter As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function MyFrame_13__m_actionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function MyFrame_13__m_actionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
-    MyFrame_13__u_exportJMenuItem1ActionPerformed_1__hU(this_, l_evt)
+    MyFrame_13__u_exportJMenuItem1ActionPerformed_1__hU__xAwtWindowEvent(this_, l_evt)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -1791,9 +1791,9 @@ Function MyFrame_14__new_1(ByVal p_jouter As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function MyFrame_14__m_actionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function MyFrame_14__m_actionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
-    MyFrame_14__u_exitJMenuItemActionPerformed_1__hU(this_, l_evt)
+    MyFrame_14__u_exitJMenuItemActionPerformed_1__hU__xAwtWindowEvent(this_, l_evt)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -1821,9 +1821,9 @@ Function MyFrame_15__new_1(ByVal p_jouter As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function MyFrame_15__m_mousePressed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function MyFrame_15__m_mousePressed_1__pO__xMouseEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
-    MyFrame_15__u_zoomInJMenuItemMousePressed_1__hU(this_, l_evt)
+    MyFrame_15__u_zoomInJMenuItemMousePressed_1__hU__xAwtWindowEvent(this_, l_evt)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -1851,9 +1851,9 @@ Function MyFrame_16__new_1(ByVal p_jouter As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function MyFrame_16__m_mousePressed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function MyFrame_16__m_mousePressed_1__pO__xMouseEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
-    MyFrame_16__u_zoomOutJMenuItemMousePressed_1__hU(this_, l_evt)
+    MyFrame_16__u_zoomOutJMenuItemMousePressed_1__hU__xAwtWindowEvent(this_, l_evt)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -1881,9 +1881,9 @@ Function MyFrame_17__new_1(ByVal p_jouter As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function MyFrame_17__m_mousePressed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function MyFrame_17__m_mousePressed_1__pO__xMouseEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
-    MyFrame_17__u_explodeAllJMenuItemMousePressed_1__hU(this_, l_evt)
+    MyFrame_17__u_explodeAllJMenuItemMousePressed_1__hU__xAwtWindowEvent(this_, l_evt)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -1911,9 +1911,9 @@ Function MyFrame_18__new_1(ByVal p_jouter As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function MyFrame_18__m_actionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function MyFrame_18__m_actionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
-    MyFrame_18__u_frameJMenuActionPerformed_1__hU(this_, l_evt)
+    MyFrame_18__u_frameJMenuActionPerformed_1__hU__xAwtWindowEvent(this_, l_evt)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -1941,9 +1941,9 @@ Function MyFrame_19__new_1(ByVal p_jouter As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function MyFrame_19__m_actionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function MyFrame_19__m_actionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
-    MyFrame_19__u_centerJMenuItemActionPerformed_1__hU(this_, l_evt)
+    MyFrame_19__u_centerJMenuItemActionPerformed_1__hU__xAwtWindowEvent(this_, l_evt)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -1971,9 +1971,9 @@ Function MyFrame_20__new_1(ByVal p_jouter As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function MyFrame_20__m_mousePressed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function MyFrame_20__m_mousePressed_1__pO__xMouseEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
-    MyFrame_20__u_autoExplodeJMenuItemMousePressed_1__hU(this_, l_evt)
+    MyFrame_20__u_autoExplodeJMenuItemMousePressed_1__hU__xAwtWindowEvent(this_, l_evt)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -2001,9 +2001,9 @@ Function MyFrame_21__new_1(ByVal p_jouter As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function MyFrame_21__m_actionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function MyFrame_21__m_actionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
-    MyFrame_21__u_jMenuItem1ActionPerformed_1__hU(this_, l_evt)
+    MyFrame_21__u_jMenuItem1ActionPerformed_1__hU__xAwtWindowEvent(this_, l_evt)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -2031,9 +2031,9 @@ Function MyFrame_22__new_1(ByVal p_jouter As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function MyFrame_22__m_mousePressed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function MyFrame_22__m_mousePressed_1__pO__xMouseEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
-    MyFrame_22__u_autoRotateGenerationJMenuItemMousePressed_1__hU(this_, l_evt)
+    MyFrame_22__u_autoRotateGenerationJMenuItemMousePressed_1__hU__xAwtWindowEvent(this_, l_evt)
     If (jexc <> 0) Then
         Return 0
     End If

@@ -35,7 +35,7 @@ Function InputAutomationModuleService__init_1(ByVal this_ As LongInt, ByVal p_in
         Return 0
     End If
     InputAutomationModuleService__initFields(this_)
-    jm_setInputAutomationModuleInterfaceArray_1__hA(this_, l_inputAutomationModuleInterfaceArray)
+    jm_setInputAutomationModuleInterfaceArray_1__hA__xInputAutomationModuleFactoryInterfaceA(this_, l_inputAutomationModuleInterfaceArray)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -54,7 +54,7 @@ Function InputAutomationModuleService__m_getInputAutomationModuleInterfaceArray_
     Return InputAutomationModuleService__uget_inputAutomationModuleInterfaceArray(this_)
     Return 0
 End Function
-Function InputAutomationModuleService__m_setInputAutomationModuleInterfaceArray_1__pA(ByVal this_ As LongInt, ByVal p_inputAutomationModuleInterfaceArray As LongInt) As LongInt
+Function InputAutomationModuleService__m_setInputAutomationModuleInterfaceArray_1__pA__xInputAutomationModuleFactoryInterfaceA(ByVal this_ As LongInt, ByVal p_inputAutomationModuleInterfaceArray As LongInt) As LongInt
     Dim l_inputAutomationModuleInterfaceArray As LongInt = p_inputAutomationModuleInterfaceArray
     InputAutomationModuleService__uset_inputAutomationModuleInterfaceArray(this_, l_inputAutomationModuleInterfaceArray)
     Return 0

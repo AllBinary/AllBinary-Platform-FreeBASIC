@@ -44,7 +44,7 @@ Function OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__new_0() As
     End If
     Return this_
 End Function
-Function OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3__pOOI(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt, ByVal p_layerInterface As LongInt, ByVal p_startIndex As LongInt) As LongInt
+Function OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3__pOOI__xAllBinaryLayerManager_AllBinaryLayer_int(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt, ByVal p_layerInterface As LongInt, ByVal p_startIndex As LongInt) As LongInt
     Dim l_allBinaryLayerManager As LongInt = p_allBinaryLayerManager
     Dim l_layerInterface As LongInt = p_layerInterface
     Dim l_startIndex As LongInt = p_startIndex
@@ -53,7 +53,7 @@ Function OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processA
     If (jexc <> 0) Then
         Return 0
     End If
-    If jt(jm_isCollidable_1__hO(l_collidableBase, l_collidableInterfaceCompositeInterface)) Then
+    If jt(jm_isCollidable_1__hO__xCollidableCompositeLayer(l_collidableBase, l_collidableInterfaceCompositeInterface)) Then
         Dim l_layerManager As LongInt = jm_getLayerManager_0(this_)
         If (jexc <> 0) Then
             Return 0
@@ -66,12 +66,12 @@ Function OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processA
         Dim l_collidableBase2 As LongInt = 0
         Scope
             Dim l_index As LongInt = ji((l_startIndex + 1))
-            Dim jfirst_N70569 As Boolean = True
+            Dim jfirst_N70584 As Boolean = True
             Do
-                If (Not jfirst_N70569) Then
+                If (Not jfirst_N70584) Then
                     l_index = ji((l_index + 1))
                 End If
-                jfirst_N70569 = False
+                jfirst_N70584 = False
                 If (Not jt(jb((l_index < l_size)))) Then
                     Exit Do
                 End If
@@ -83,12 +83,12 @@ Function OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processA
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                If jt(jb((jt(jm_isCollidable_1__hO(l_collidableBase2, l_collidableInterfaceCompositeInterface)) AndAlso jt(jm_isCollision_2__hOO(l_collidableBase, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2))))) Then
-                    jm_collide_2__hOO(l_collidableBase, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2)
+                If jt(jb((jt(jm_isCollidable_1__hO__xCollidableCompositeLayer(l_collidableBase2, l_collidableInterfaceCompositeInterface)) AndAlso jt(jm_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(l_collidableBase, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2))))) Then
+                    jm_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(l_collidableBase, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2)
                     If (jexc <> 0) Then
                         Exit Do
                     End If
-                    jm_collide_2__hOO(l_collidableBase2, l_collidableInterfaceCompositeInterface2, l_collidableInterfaceCompositeInterface)
+                    jm_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(l_collidableBase2, l_collidableInterfaceCompositeInterface2, l_collidableInterfaceCompositeInterface)
                     If (jexc <> 0) Then
                         Exit Do
                     End If
@@ -101,7 +101,7 @@ Function OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processA
     End If
     Return 0
 End Function
-Function OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_isProcessorLayer_1__pO(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt) As LongInt
+Function OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_isProcessorLayer_1__pO__xAllBinaryLayer(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt) As LongInt
     Dim l_layerInterface As LongInt = p_layerInterface
     If jt(jm_implmentsCollidableInterface_0(l_layerInterface)) Then
         Return 1

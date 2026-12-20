@@ -60,7 +60,7 @@ Function ImageToRotationImageArrayUtil__new_0() As LongInt
     End If
     Return this_
 End Function
-Function ImageToRotationImageArrayUtil__m_generate_3__pOII(ByVal this_ As LongInt, ByVal p_image As LongInt, ByVal p_angleIncrement As LongInt, ByVal p_totalAngle As LongInt) As LongInt
+Function ImageToRotationImageArrayUtil__m_generate_3__pOII__xImage_int_int(ByVal this_ As LongInt, ByVal p_image As LongInt, ByVal p_angleIncrement As LongInt, ByVal p_totalAngle As LongInt) As LongInt
     Dim l_image As LongInt = p_image
     Dim l_angleIncrement As LongInt = p_angleIncrement
     Dim l_totalAngle As LongInt = p_totalAngle
@@ -79,16 +79,16 @@ Function ImageToRotationImageArrayUtil__m_generate_3__pOII(ByVal this_ As LongIn
     End If
     Scope
         Dim l_index As LongInt = 1
-        Dim jfirst_N70815 As Boolean = True
+        Dim jfirst_N70842 As Boolean = True
         Do
-            If (Not jfirst_N70815) Then
+            If (Not jfirst_N70842) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N70815 = False
+            jfirst_N70842 = False
             If (Not jt(jb((l_index < l_totalFrames)))) Then
                 Exit Do
             End If
-            jr_aset(l_imageArray, l_index, jm_createRotatedImage_2__hOI(l_imageRotationUtil, l_image, ji((l_index * l_angleIncrement))))
+            jr_aset(l_imageArray, l_index, jm_createRotatedImage_2__hOI__xImage_int(l_imageRotationUtil, l_image, ji((l_index * l_angleIncrement))))
             If (jexc <> 0) Then
                 Exit Do
             End If

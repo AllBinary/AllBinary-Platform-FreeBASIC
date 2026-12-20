@@ -70,7 +70,7 @@ Function GenericProfileActionScriptJPanel__m_updateJTree_0(ByVal this_ As LongIn
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setModel_1__hO(jm_getActionScriptJTree_0(this_), l_defaultTreeModel)
+    jm_setModel_1__hO__xDefaultTreeModel(jm_getActionScriptJTree_0(this_), l_defaultTreeModel)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -88,7 +88,7 @@ Function GenericProfileActionScriptJPanel__m_getGenericProfileActionScript_0(ByV
     Return GenericProfileActionScriptJPanel__uget_genericProfileActionScript(this_)
     Return 0
 End Function
-Function GenericProfileActionScriptJPanel__m_setGenericProfileActionScript_1__pO(ByVal this_ As LongInt, ByVal p_genericProfileActionScript As LongInt) As LongInt
+Function GenericProfileActionScriptJPanel__m_setGenericProfileActionScript_1__pO__xGenericProfileActionScript(ByVal this_ As LongInt, ByVal p_genericProfileActionScript As LongInt) As LongInt
     Dim l_genericProfileActionScript As LongInt = p_genericProfileActionScript
     GenericProfileActionScriptJPanel__uset_genericProfileActionScript(this_, l_genericProfileActionScript)
     Return 0
@@ -97,7 +97,7 @@ Function GenericProfileActionScriptJPanel__m_getActionScriptJTree_0(ByVal this_ 
     Return GenericProfileActionScriptJPanel__uget_actionScriptJTree(this_)
     Return 0
 End Function
-Function GenericProfileActionScriptJPanel__m_setActionScriptJTree_1__pO(ByVal this_ As LongInt, ByVal p_actionScriptJTree As LongInt) As LongInt
+Function GenericProfileActionScriptJPanel__m_setActionScriptJTree_1__pO__xJTree(ByVal this_ As LongInt, ByVal p_actionScriptJTree As LongInt) As LongInt
     Dim l_actionScriptJTree As LongInt = p_actionScriptJTree
     GenericProfileActionScriptJPanel__uset_actionScriptJTree(this_, l_actionScriptJTree)
     Return 0
@@ -111,15 +111,15 @@ Function GenericProfileActionScriptJPanel__m_initComponents_0(ByVal this_ As Lon
     If (jexc <> 0) Then
         Return 0
     End If
-    GenericProfileActionScriptJPanel__u_setLayout_1__hO(this_, GridLayout__new_2(1, 0))
+    GenericProfileActionScriptJPanel__u_setLayout_1__hO__xGridLayout(this_, GridLayout__new_2(1, 0))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setPreferredSize_1__hO(GenericProfileActionScriptJPanel__uget_actionScriptJTree(this_), Dimension__new_2(500, 500))
+    jm_setPreferredSize_1__hO__xDimension(GenericProfileActionScriptJPanel__uget_actionScriptJTree(this_), Dimension__new_2(500, 500))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addMouseListener_1__hO(GenericProfileActionScriptJPanel__uget_actionScriptJTree(this_), GenericProfileActionScriptJPanel_1__new_1(this_))
+    jm_addMouseListener_1__hO__xMouseAdapter(GenericProfileActionScriptJPanel__uget_actionScriptJTree(this_), GenericProfileActionScriptJPanel_1__new_1(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -133,7 +133,7 @@ Function GenericProfileActionScriptJPanel__m_initComponents_0(ByVal this_ As Lon
     End If
     Return 0
 End Function
-Function GenericProfileActionScriptJPanel__m_actionScriptJTreeMouseReleased_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function GenericProfileActionScriptJPanel__m_actionScriptJTreeMouseReleased_1__pO__xMouseEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     Dim l_button As LongInt = jm_getButton_0(l_evt)
     If (jexc <> 0) Then
@@ -164,7 +164,7 @@ Function GenericProfileActionScriptJPanel__m_actionScriptJTreeMouseReleased_1__p
     End If
     Return 0
 End Function
-Function GenericProfileActionScriptJPanel__m_actionScriptJTreeMouseClicked_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function GenericProfileActionScriptJPanel__m_actionScriptJTreeMouseClicked_1__pO__xMouseEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     Return 0
 End Function
@@ -190,17 +190,17 @@ Function GenericProfileActionScriptJPanel_1__new_1(ByVal p_jouter As LongInt) As
     End If
     Return this_
 End Function
-Function GenericProfileActionScriptJPanel_1__m_mouseClicked_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function GenericProfileActionScriptJPanel_1__m_mouseClicked_1__pO__xMouseEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
-    GenericProfileActionScriptJPanel_1__u_actionScriptJTreeMouseClicked_1__hU(this_, l_evt)
+    GenericProfileActionScriptJPanel_1__u_actionScriptJTreeMouseClicked_1__hU__xMouseEvent(this_, l_evt)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function GenericProfileActionScriptJPanel_1__m_mouseReleased_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function GenericProfileActionScriptJPanel_1__m_mouseReleased_1__pO__xMouseEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
-    GenericProfileActionScriptJPanel_1__u_actionScriptJTreeMouseReleased_1__hU(this_, l_evt)
+    GenericProfileActionScriptJPanel_1__u_actionScriptJTreeMouseReleased_1__hU__xMouseEvent(this_, l_evt)
     If (jexc <> 0) Then
         Return 0
     End If

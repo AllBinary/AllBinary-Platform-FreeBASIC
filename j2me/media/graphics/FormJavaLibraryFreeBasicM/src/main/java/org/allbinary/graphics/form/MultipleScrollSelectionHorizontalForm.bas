@@ -51,7 +51,7 @@ Function MultipleScrollSelectionHorizontalForm__s_createForm_7__pSAOOIOO(ByVal p
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_init_2__hOO(l_scrollSelectionForm, l_rectangle, l_formType)
+    jm_init_2__hOO__xRectangle_FormType(l_scrollSelectionForm, l_rectangle, l_formType)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -88,7 +88,7 @@ Function MultipleScrollSelectionHorizontalForm__new_6(ByVal p_title As LongInt, 
     End If
     Return this_
 End Function
-Function MultipleScrollSelectionHorizontalForm__m_fillRect_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function MultipleScrollSelectionHorizontalForm__m_fillRect_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     jm_setColor_1__hI(l_graphics, MultipleScrollSelectionHorizontalForm__uget_backgroundColor(this_))
     If (jexc <> 0) Then
@@ -100,10 +100,10 @@ Function MultipleScrollSelectionHorizontalForm__m_fillRect_1__pO(ByVal this_ As 
     End If
     Return 0
 End Function
-Function MultipleScrollSelectionHorizontalForm__m_init_2__pOO(ByVal this_ As LongInt, ByVal p_rectangle As LongInt, ByVal p_formType As LongInt) As LongInt
+Function MultipleScrollSelectionHorizontalForm__m_init_2__pOO__xRectangle_FormType(ByVal this_ As LongInt, ByVal p_rectangle As LongInt, ByVal p_formType As LongInt) As LongInt
     Dim l_rectangle As LongInt = p_rectangle
     Dim l_formType As LongInt = p_formType
-    ScrollSelectionForm__m_init_2__hOO(this_, l_rectangle, l_formType)
+    ScrollSelectionForm__m_init_2__hOO__xRectangle_FormType(this_, l_rectangle, l_formType)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -130,7 +130,7 @@ Function MultipleScrollSelectionHorizontalForm__m_init_2__pOO(ByVal this_ As Lon
     End If
     Return 0
 End Function
-Function MultipleScrollSelectionHorizontalForm__m_updateMeasurement_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function MultipleScrollSelectionHorizontalForm__m_updateMeasurement_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_font As LongInt = jm_getFont_0(l_graphics)
     If (jexc <> 0) Then
@@ -146,17 +146,17 @@ Function MultipleScrollSelectionHorizontalForm__m_updateMeasurement_1__pO(ByVal 
     End If
     Return 0
 End Function
-Function MultipleScrollSelectionHorizontalForm__m_paintHorizontal_5__pOIOII(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_index As LongInt, ByVal p_item As LongInt, ByVal p_dx As LongInt, ByVal p_dy As LongInt) As LongInt
+Function MultipleScrollSelectionHorizontalForm__m_paintHorizontal_5__pOIOII__xGraphics_int_ABCustomItem_int_int(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_index As LongInt, ByVal p_item As LongInt, ByVal p_dx As LongInt, ByVal p_dy As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_index As LongInt = p_index
     Dim l_item As LongInt = p_item
     Dim l_dx As LongInt = p_dx
     Dim l_dy As LongInt = p_dy
-    Dim l_dx2 As LongInt = ji((jm_paintItem_5__hOIOII(this_, l_graphics, l_index, l_item, l_dx, l_dy) + MultipleScrollSelectionHorizontalForm__uget_border(this_)))
+    Dim l_dx2 As LongInt = ji((jm_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int(this_, l_graphics, l_index, l_item, l_dx, l_dy) + MultipleScrollSelectionHorizontalForm__uget_border(this_)))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_paint_4__hOIII(MultipleScrollSelectionHorizontalForm__uget_paintable(this_), l_graphics, l_index, l_dx, l_dy)
+    jm_paint_4__hOIII__xGraphics_int_int_int(MultipleScrollSelectionHorizontalForm__uget_paintable(this_), l_graphics, l_index, l_dx, l_dy)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -164,17 +164,17 @@ Function MultipleScrollSelectionHorizontalForm__m_paintHorizontal_5__pOIOII(ByVa
     Return l_dx
     Return 0
 End Function
-Function MultipleScrollSelectionHorizontalForm__m_paintVertical_5__pOIOII(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_index As LongInt, ByVal p_item As LongInt, ByVal p_dx As LongInt, ByVal p_dy As LongInt) As LongInt
+Function MultipleScrollSelectionHorizontalForm__m_paintVertical_5__pOIOII__xGraphics_int_ABCustomItem_int_int(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_index As LongInt, ByVal p_item As LongInt, ByVal p_dx As LongInt, ByVal p_dy As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_index As LongInt = p_index
     Dim l_item As LongInt = p_item
     Dim l_dx As LongInt = p_dx
     Dim l_dy As LongInt = p_dy
-    jm_paintItem_5__hOIOII(this_, l_graphics, l_index, l_item, l_dx, l_dy)
+    jm_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int(this_, l_graphics, l_index, l_item, l_dx, l_dy)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_paint_4__hOIII(MultipleScrollSelectionHorizontalForm__uget_paintable(this_), l_graphics, l_index, l_dx, l_dy)
+    jm_paint_4__hOIII__xGraphics_int_int_int(MultipleScrollSelectionHorizontalForm__uget_paintable(this_), l_graphics, l_index, l_dx, l_dy)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -185,10 +185,10 @@ Function MultipleScrollSelectionHorizontalForm__m_getStartIndex_0(ByVal this_ As
     Return jm_getSelectedIndex_0(this_)
     Return 0
 End Function
-Function MultipleScrollSelectionHorizontalForm__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function MultipleScrollSelectionHorizontalForm__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Do
-        jm_process_1__hO(MultipleScrollSelectionHorizontalForm__uget_myFontProcessor(this_), l_graphics)
+        jm_process_1__hO__xGraphics(MultipleScrollSelectionHorizontalForm__uget_myFontProcessor(this_), l_graphics)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -202,7 +202,7 @@ Function MultipleScrollSelectionHorizontalForm__m_paint_1__pO(ByVal this_ As Lon
         End If
         Dim l_dx As LongInt = MultipleScrollSelectionHorizontalForm__uget_x(this_)
         Dim l_dy As LongInt = MultipleScrollSelectionHorizontalForm__uget_y(this_)
-        jm_paint_1__hO(MultipleScrollSelectionHorizontalForm__uget_rectPaintable(this_), l_graphics)
+        jm_paint_1__hO__xGraphics(MultipleScrollSelectionHorizontalForm__uget_rectPaintable(this_), l_graphics)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -213,12 +213,12 @@ Function MultipleScrollSelectionHorizontalForm__m_paint_1__pO(ByVal this_ As Lon
         Dim l_item As LongInt = 0
         Scope
             Dim l_index As LongInt = l_start
-            Dim jfirst_N77537 As Boolean = True
+            Dim jfirst_N77557 As Boolean = True
             Do
-                If (Not jfirst_N77537) Then
+                If (Not jfirst_N77557) Then
                     l_index = ji((l_index + 1))
                 End If
-                jfirst_N77537 = False
+                jfirst_N77557 = False
                 If (Not jt(jb((l_index < l_size)))) Then
                     Exit Do
                 End If
@@ -236,7 +236,7 @@ Function MultipleScrollSelectionHorizontalForm__m_paint_1__pO(ByVal this_ As Lon
                         End If
                     End If
                 End If
-                l_dx = jm_paint_5__hOIOII(MultipleScrollSelectionHorizontalForm__uget_multipleScrollSelectionHorizontalFormTypeItemIndexPaintable(this_), l_graphics, l_index, l_item, l_dx, l_dy)
+                l_dx = jm_paint_5__hOIOII__xGraphics_int_ABCustomItem_int_int(MultipleScrollSelectionHorizontalForm__uget_multipleScrollSelectionHorizontalFormTypeItemIndexPaintable(this_), l_graphics, l_index, l_item, l_dx, l_dy)
                 If (jexc <> 0) Then
                     Exit Do
                 End If

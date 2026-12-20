@@ -59,7 +59,7 @@ Function ItemPaintableFactory__s_getInstance_0() As LongInt
     Return ItemPaintableFactory__sget_instance()
     Return 0
 End Function
-Function ItemPaintableFactory__m_getInstanceItemPaintable_1__pO(ByVal this_ As LongInt, ByVal p_paintableForm As LongInt) As LongInt
+Function ItemPaintableFactory__m_getInstanceItemPaintable_1__pO__xPaintableForm(ByVal this_ As LongInt, ByVal p_paintableForm As LongInt) As LongInt
     Dim l_paintableForm As LongInt = p_paintableForm
     Return ItemPaintableFactory__sget_instance()
     Return 0

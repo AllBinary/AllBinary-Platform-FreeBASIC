@@ -47,7 +47,7 @@ Function ComboSequenceAI__new_3(ByVal p_artificialIntelligenceInterface As LongI
     End If
     Return this_
 End Function
-Function ComboSequenceAI__m_processAI_1__pO(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt) As LongInt
+Function ComboSequenceAI__m_processAI_1__pO__xAllBinaryLayerManager(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt) As LongInt
     Dim l_allBinaryLayerManager As LongInt = p_allBinaryLayerManager
     Dim l_artificialIntelligenceInterfaceArray As LongInt = jm_getArtificialIntelligenceInterface_0(this_)
     If (jexc <> 0) Then
@@ -56,12 +56,12 @@ Function ComboSequenceAI__m_processAI_1__pO(ByVal this_ As LongInt, ByVal p_allB
     Dim l_size As LongInt = jr_alen(l_artificialIntelligenceInterfaceArray)
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N70244 As Boolean = True
+        Dim jfirst_N70259 As Boolean = True
         Do
-            If (Not jfirst_N70244) Then
+            If (Not jfirst_N70259) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N70244 = False
+            jfirst_N70259 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -69,7 +69,7 @@ Function ComboSequenceAI__m_processAI_1__pO(ByVal this_ As LongInt, ByVal p_allB
             If (jexc <> 0) Then
                 Exit Do
             End If
-            SequenceAI__m_processAI_1__hO(this_, l_allBinaryLayerManager)
+            SequenceAI__m_processAI_1__hO__xAllBinaryLayerManager(this_, l_allBinaryLayerManager)
             If (jexc <> 0) Then
                 Exit Do
             End If

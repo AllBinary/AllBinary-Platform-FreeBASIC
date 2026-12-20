@@ -35,7 +35,7 @@ Function InputAutomationRobotService__init_1(ByVal this_ As LongInt, ByVal p_inp
         Return 0
     End If
     InputAutomationRobotService__initFields(this_)
-    jm_setInputRobotInterfaceArray_1__hA(this_, l_inputRobotInterfaceArray)
+    jm_setInputRobotInterfaceArray_1__hA__xInputRobotInterfaceA(this_, l_inputRobotInterfaceArray)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -54,7 +54,7 @@ Function InputAutomationRobotService__m_getInputRobotInterfaceArray_0(ByVal this
     Return InputAutomationRobotService__uget_inputRobotInterfaceArray(this_)
     Return 0
 End Function
-Function InputAutomationRobotService__m_setInputRobotInterfaceArray_1__pA(ByVal this_ As LongInt, ByVal p_inputRobotInterfaceArray As LongInt) As LongInt
+Function InputAutomationRobotService__m_setInputRobotInterfaceArray_1__pA__xInputRobotInterfaceA(ByVal this_ As LongInt, ByVal p_inputRobotInterfaceArray As LongInt) As LongInt
     Dim l_inputRobotInterfaceArray As LongInt = p_inputRobotInterfaceArray
     InputAutomationRobotService__uset_inputRobotInterfaceArray(this_, l_inputRobotInterfaceArray)
     Return 0

@@ -58,12 +58,12 @@ Function ViewSwapper__new_2(ByVal p_activity As LongInt, ByVal p_rootViewId As L
     End If
     Return this_
 End Function
-Function ViewSwapper__m_setMainViews_1__pA(ByVal this_ As LongInt, ByVal p_viewArray As LongInt) As LongInt
+Function ViewSwapper__m_setMainViews_1__pA__xViewA(ByVal this_ As LongInt, ByVal p_viewArray As LongInt) As LongInt
     Dim l_viewArray As LongInt = p_viewArray
     ViewSwapper__uset_mainViewArray(this_, l_viewArray)
     Return 0
 End Function
-Function ViewSwapper__m_setTopViewArray_1__pA(ByVal this_ As LongInt, ByVal p_topViewArray As LongInt) As LongInt
+Function ViewSwapper__m_setTopViewArray_1__pA__xViewA(ByVal this_ As LongInt, ByVal p_topViewArray As LongInt) As LongInt
     Dim l_topViewArray As LongInt = p_topViewArray
     ViewSwapper__uset_topViewArray(this_, l_topViewArray)
     Return 0

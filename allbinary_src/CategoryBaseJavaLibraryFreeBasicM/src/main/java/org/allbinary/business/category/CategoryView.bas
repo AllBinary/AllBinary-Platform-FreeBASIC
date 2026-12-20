@@ -55,7 +55,7 @@ Function CategoryView__m_getCategoryInterface_0(ByVal this_ As LongInt) As LongI
     Return CategoryView__uget_categoryInterface(this_)
     Return 0
 End Function
-Function CategoryView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function CategoryView__m_toXmlNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Dim l_node As LongInt = jm_createElement_1__hS(l_document, jgetf_NAME(CategoryData__s_getInstance_0()))
     If (jexc <> 0) Then
@@ -77,12 +77,12 @@ Function CategoryView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_documen
     End If
     Scope
         Dim l_i As LongInt = 0
-        Dim jfirst_N69977 As Boolean = True
+        Dim jfirst_N71105 As Boolean = True
         Do
-            If (Not jfirst_N69977) Then
+            If (Not jfirst_N71105) Then
                 l_i = ji((l_i + 1))
             End If
-            jfirst_N69977 = False
+            jfirst_N71105 = False
             If (Not jt(jb((l_i < l_size)))) Then
                 Exit Do
             End If
@@ -91,9 +91,9 @@ Function CategoryView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_documen
                 Exit Do
             End If
             Dim l_categoryPropertiesInterface As LongInt = 0
-            If jt(InterfaceUtil__s_isImplemented_2__hSO(jr_str(!"CategoryPropertiesInterface"), l_anyType)) Then
+            If jt(InterfaceUtil__s_isImplemented_2__hSO__xString_Any(jr_str(!"CategoryPropertiesInterface"), l_anyType)) Then
                 l_categoryPropertiesInterface = l_anyType
-            ElseIf jt(InterfaceUtil__s_isImplemented_2__hSO(jr_str(!"CategoryInterface"), l_anyType)) Then
+            ElseIf jt(InterfaceUtil__s_isImplemented_2__hSO__xString_Any(jr_str(!"CategoryInterface"), l_anyType)) Then
                 Dim l_categoryInterface As LongInt = l_anyType
                 l_categoryPropertiesInterface = jm_getProperties_0(l_categoryInterface)
                 If (jexc <> 0) Then
@@ -109,11 +109,11 @@ Function CategoryView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_documen
                     Exit Do
                 End If
             End If
-            Dim l_childCategoryNode As LongInt = jm_toXmlNode_1__hO(CategoryPropertiesView__new_1(l_categoryPropertiesInterface), l_document)
+            Dim l_childCategoryNode As LongInt = jm_toXmlNode_1__hO__xDocument(CategoryPropertiesView__new_1(l_categoryPropertiesInterface), l_document)
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_appendChild_1__hO(l_node, l_childCategoryNode)
+            jm_appendChild_1__hO__xNode(l_node, l_childCategoryNode)
             If (jexc <> 0) Then
                 Exit Do
             End If

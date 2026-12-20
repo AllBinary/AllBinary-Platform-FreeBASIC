@@ -58,7 +58,7 @@ Function ImageBaseRotationAnimation__m_getAnimationSize_0(ByVal this_ As LongInt
     Return jm_getSize_0(this_)
     Return 0
 End Function
-Function ImageBaseRotationAnimation__m_setSequence_1__pA(ByVal this_ As LongInt, ByVal p_sequence As LongInt) As LongInt
+Function ImageBaseRotationAnimation__m_setSequence_1__pA__xintA(ByVal this_ As LongInt, ByVal p_sequence As LongInt) As LongInt
     Dim l_sequence As LongInt = p_sequence
     Return 0
 End Function
@@ -66,7 +66,7 @@ Function ImageBaseRotationAnimation__m_getSequence_0(ByVal this_ As LongInt) As 
     Return PrimitiveIntUtil__s_getArrayInstance_0()
     Return 0
 End Function
-Function ImageBaseRotationAnimation__m_paintXY_3__pOII(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
+Function ImageBaseRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_x As LongInt = p_x
     Dim l_y As LongInt = p_y

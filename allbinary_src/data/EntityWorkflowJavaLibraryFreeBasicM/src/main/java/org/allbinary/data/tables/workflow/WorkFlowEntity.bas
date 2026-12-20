@@ -69,10 +69,10 @@ Function WorkFlowEntity__new_0() As LongInt
     End If
     Return this_
 End Function
-Function WorkFlowEntity__m_insert_1__pO(ByVal this_ As LongInt, ByVal p_values As LongInt) As LongInt
+Function WorkFlowEntity__m_insert_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_values As LongInt) As LongInt
     Dim l_values As LongInt = p_values
     Do
-        AbSqlBean__m_insert_1__hO(this_, l_values)
+        AbSqlBean__m_insert_1__hO__xBasicArrayList(this_, l_values)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -115,7 +115,7 @@ Function WorkFlowEntity__m_delete_2__pSS(ByVal this_ As LongInt, ByVal p_name As
         If (jexc <> 0) Then
             Exit Do
         End If
-        AbSqlBean__m_deleteWhere_1__hO(this_, l_keysAndValues)
+        AbSqlBean__m_deleteWhere_1__hO__xHashMap(this_, l_keysAndValues)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -158,7 +158,7 @@ Function WorkFlowEntity__m_get_2__pSS(ByVal this_ As LongInt, ByVal p_name As Lo
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_hashMap As LongInt = AbSqlBean__m_getRow_1__hO(this_, l_keysAndValues)
+        Dim l_hashMap As LongInt = AbSqlBean__m_getRow_1__hO__xHashMap(this_, l_keysAndValues)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -212,7 +212,7 @@ Function WorkFlowEntity__m_get_1__pS(ByVal this_ As LongInt, ByVal p_storeName A
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_hashMapVector As LongInt = AbSqlBean__m_getRows_1__hO(this_, l_keysAndValues)
+        Dim l_hashMapVector As LongInt = AbSqlBean__m_getRows_1__hO__xHashMap(this_, l_keysAndValues)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -236,7 +236,7 @@ Function WorkFlowEntity__m_get_1__pS(ByVal this_ As LongInt, ByVal p_storeName A
                     Exit Do
                 End If
                 If jt(jb((l_workFlowHashMap <> 0))) Then
-                    jm_add_1__hU(l_workFlowsVector, jm_getInstance_2__hOO(DbWorkFlowFactory__s_getInstance_0(), WorkFlowEntity__uget_abeClientInformation(this_), l_workFlowHashMap))
+                    jm_add_1__hU(l_workFlowsVector, jm_getInstance_2__hOO__xAbeClientInformationInterface_HashMap(DbWorkFlowFactory__s_getInstance_0(), WorkFlowEntity__uget_abeClientInformation(this_), l_workFlowHashMap))
                     If (jexc <> 0) Then
                         Exit Do
                     End If
@@ -265,22 +265,22 @@ Function WorkFlowEntity__m_get_1__pS(ByVal this_ As LongInt, ByVal p_storeName A
     End If
     Return 0
 End Function
-Function WorkFlowEntity__m_update_1__pO(ByVal this_ As LongInt, ByVal p_updatedValues As LongInt) As LongInt
+Function WorkFlowEntity__m_update_1__pO__xHashMap(ByVal this_ As LongInt, ByVal p_updatedValues As LongInt) As LongInt
     Dim l_updatedValues As LongInt = p_updatedValues
     Do
         Dim l_wherekeysAndValues As LongInt = jm_createHashMap_0(StdUtil__s_getInstance_0())
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_put_2__hSO(l_wherekeysAndValues, jgetf_NAME(WorkFlowData__s_getInstance_0()), jm_get_1__hS(l_updatedValues, jgetf_NAME(WorkFlowData__s_getInstance_0())))
+        jm_put_2__hSO__xString_String(l_wherekeysAndValues, jgetf_NAME(WorkFlowData__s_getInstance_0()), jm_get_1__hS(l_updatedValues, jgetf_NAME(WorkFlowData__s_getInstance_0())))
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_put_2__hSO(l_wherekeysAndValues, jgetf_NAME(StoreFrontData__s_getInstance_0()), jm_get_1__hS(l_updatedValues, jgetf_NAME(StoreFrontData__s_getInstance_0())))
+        jm_put_2__hSO__xString_String(l_wherekeysAndValues, jgetf_NAME(StoreFrontData__s_getInstance_0()), jm_get_1__hS(l_updatedValues, jgetf_NAME(StoreFrontData__s_getInstance_0())))
         If (jexc <> 0) Then
             Exit Do
         End If
-        AbSqlBean__m_updateWhere_2__hOO(this_, l_wherekeysAndValues, l_updatedValues)
+        AbSqlBean__m_updateWhere_2__hOO__xHashMap_HashMap(this_, l_wherekeysAndValues, l_updatedValues)
         If (jexc <> 0) Then
             Exit Do
         End If

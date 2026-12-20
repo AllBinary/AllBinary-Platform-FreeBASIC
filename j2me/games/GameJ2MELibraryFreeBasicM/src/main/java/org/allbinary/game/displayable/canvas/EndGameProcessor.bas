@@ -69,7 +69,7 @@ Function EndGameProcessor__m_process_0(ByVal this_ As LongInt) As LongInt
                     If (jexc <> 0) Then
                         Return 0
                     End If
-                    jm_setHighScores_1__hO(jm_getRealHighScoresPaintable_0(EndGameProcessor__uget_gameCanvas(this_)), l_highScores)
+                    jm_setHighScores_1__hO__xHighScores(jm_getRealHighScoresPaintable_0(EndGameProcessor__uget_gameCanvas(this_)), l_highScores)
                     If (jexc <> 0) Then
                         Return 0
                     End If

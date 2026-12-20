@@ -79,7 +79,7 @@ Function IdGeneratorEntity__m_get_1__pS(ByVal this_ As LongInt, ByVal p_name As 
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_hashMap As LongInt = AbSqlBean__m_getRow_1__hO(this_, l_keysAndValues)
+    Dim l_hashMap As LongInt = AbSqlBean__m_getRow_1__hO__xHashMap(this_, l_keysAndValues)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -96,10 +96,10 @@ Function IdGeneratorEntity__m_get_1__pS(ByVal this_ As LongInt, ByVal p_name As 
     Return Long__s_parseLong_1__hS(l_value)
     Return 0
 End Function
-Function IdGeneratorEntity__m_insert_1__pO(ByVal this_ As LongInt, ByVal p_values As LongInt) As LongInt
+Function IdGeneratorEntity__m_insert_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_values As LongInt) As LongInt
     Dim l_values As LongInt = p_values
     Do
-        AbSqlBean__m_insert_1__hO(this_, l_values)
+        AbSqlBean__m_insert_1__hO__xBasicArrayList(this_, l_values)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -148,7 +148,7 @@ Function IdGeneratorEntity__m_delete_1__pS(ByVal this_ As LongInt, ByVal p_value
     End If
     Return 0
 End Function
-Function IdGeneratorEntity__m_update_2__pSO(ByVal this_ As LongInt, ByVal p_name As LongInt, ByVal p_value As LongInt) As LongInt
+Function IdGeneratorEntity__m_update_2__pSO__xString_Long(ByVal this_ As LongInt, ByVal p_name As LongInt, ByVal p_value As LongInt) As LongInt
     Dim l_name As LongInt = p_name
     Dim l_value As LongInt = p_value
     Dim l_map As LongInt = jm_createHashMap_0(StdUtil__s_getInstance_0())
@@ -163,15 +163,15 @@ Function IdGeneratorEntity__m_update_2__pSO(ByVal this_ As LongInt, ByVal p_name
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_update_1__hO(this_, l_map)
+    jm_update_1__hO__xHashMap(this_, l_map)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function IdGeneratorEntity__m_update_1__pO(ByVal this_ As LongInt, ByVal p_hashMap As LongInt) As LongInt
+Function IdGeneratorEntity__m_update_1__pO__xHashMap(ByVal this_ As LongInt, ByVal p_hashMap As LongInt) As LongInt
     Dim l_hashMap As LongInt = p_hashMap
-    AbSqlBean__m_updateWhere_3__hSOO(this_, IdGeneratorEntity__uget_NAME(this_), jm_get_1__hS(l_hashMap, IdGeneratorEntity__uget_NAME(this_)), l_hashMap)
+    AbSqlBean__m_updateWhere_3__hSOO__xString_String_HashMap(this_, IdGeneratorEntity__uget_NAME(this_), jm_get_1__hS(l_hashMap, IdGeneratorEntity__uget_NAME(this_)), l_hashMap)
     If (jexc <> 0) Then
         Return 0
     End If

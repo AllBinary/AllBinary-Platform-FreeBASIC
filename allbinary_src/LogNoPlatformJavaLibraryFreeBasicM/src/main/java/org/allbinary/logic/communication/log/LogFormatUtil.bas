@@ -60,7 +60,7 @@ Function LogFormatUtil__new_0() As LongInt
     End If
     Return this_
 End Function
-Function LogFormatUtil__m_get_4__pSSSO(ByVal this_ As LongInt, ByVal p_className As LongInt, ByVal p_functionName As LongInt, ByVal p_specialMessage As LongInt, ByVal p_exception As LongInt) As LongInt
+Function LogFormatUtil__m_get_4__pSSSO__xString_String_String_Any(ByVal this_ As LongInt, ByVal p_className As LongInt, ByVal p_functionName As LongInt, ByVal p_specialMessage As LongInt, ByVal p_exception As LongInt) As LongInt
     Dim l_className As LongInt = p_className
     Dim l_functionName As LongInt = p_functionName
     Dim l_specialMessage As LongInt = p_specialMessage
@@ -81,7 +81,7 @@ Function LogFormatUtil__m_getS_3__pSSS(ByVal this_ As LongInt, ByVal p_className
     End If
     Return 0
 End Function
-Function LogFormatUtil__m_getO_1__pO(ByVal this_ As LongInt, ByVal p_exception As LongInt) As LongInt
+Function LogFormatUtil__m_getO_1__pO__xAny(ByVal this_ As LongInt, ByVal p_exception As LongInt) As LongInt
     Dim l_exception As LongInt = p_exception
     jthrow(RuntimeException__new_0())
     If (jexc <> 0) Then

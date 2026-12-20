@@ -109,7 +109,7 @@ Function CompoundContextTransformInfoObjectConfig__m_get_0(ByVal this_ As LongIn
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_templateNameOverride As LongInt = jm_getNonNull_1__hO(StringUtil__s_getInstance_0(), jm_get_1__hS(jm_getPropertiesHashMap_0(l_httpTransformInfoInterface), jgetf_PARTIAL(TransformInfoData__s_getInstance_0())))
+    Dim l_templateNameOverride As LongInt = jm_getNonNull_1__hO__xString(StringUtil__s_getInstance_0(), jm_get_1__hS(jm_getPropertiesHashMap_0(l_httpTransformInfoInterface), jgetf_PARTIAL(TransformInfoData__s_getInstance_0())))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -159,12 +159,12 @@ Function CompoundContextTransformInfoObjectConfig__m_get_0(ByVal this_ As LongIn
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N73973 As Boolean = True
+        Dim jfirst_N75101 As Boolean = True
         Do
-            If (Not jfirst_N73973) Then
+            If (Not jfirst_N75101) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N73973 = False
+            jfirst_N75101 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If

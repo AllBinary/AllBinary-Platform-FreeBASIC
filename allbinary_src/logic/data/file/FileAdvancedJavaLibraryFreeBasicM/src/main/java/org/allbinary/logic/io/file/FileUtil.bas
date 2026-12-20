@@ -93,24 +93,24 @@ Function FileUtil__new_0() As LongInt
     End If
     Return this_
 End Function
-Function FileUtil__m_write_2__pOO(ByVal this_ As LongInt, ByVal p_inputStream As LongInt, ByVal p_file As LongInt) As LongInt
+Function FileUtil__m_write_2__pOO__xInputStream_AbFile(ByVal this_ As LongInt, ByVal p_inputStream As LongInt, ByVal p_file As LongInt) As LongInt
     Dim l_inputStream As LongInt = p_inputStream
     Dim l_file As LongInt = p_file
-    Dim l_dataOutputStream As LongInt = jm_getInstanceForAbFile_1__hO(DataOutputStreamFactory__s_getInstance_0(), l_file)
+    Dim l_dataOutputStream As LongInt = jm_getInstanceForAbFile_1__hO__xAbFile(DataOutputStreamFactory__s_getInstance_0(), l_file)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_write_2__hOO(this_, l_inputStream, l_dataOutputStream)
+    jm_write_2__hOO__xInputStream_AbDataOutputStream(this_, l_inputStream, l_dataOutputStream)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function FileUtil__m_write_2__pOO(ByVal this_ As LongInt, ByVal p_inputStream As LongInt, ByVal p_dataOutputStream As LongInt) As LongInt
+Function FileUtil__m_write_2__pOO__xInputStream_AbDataOutputStream(ByVal this_ As LongInt, ByVal p_inputStream As LongInt, ByVal p_dataOutputStream As LongInt) As LongInt
     Dim l_inputStream As LongInt = p_inputStream
     Dim l_dataOutputStream As LongInt = p_dataOutputStream
     Do
-        l_dataOutputStream = jm_get_3__hOOA(StreamUtil__s_getInstance_0(), l_inputStream, l_dataOutputStream, jr_newArray(16384))
+        l_dataOutputStream = jm_get_3__hOOA__xInputStream_AbDataOutputStream_byteA(StreamUtil__s_getInstance_0(), l_inputStream, l_dataOutputStream, jr_newArray(16384))
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -121,14 +121,14 @@ Function FileUtil__m_write_2__pOO(ByVal this_ As LongInt, ByVal p_inputStream As
         Exit Do
     Loop
     Scope
-        Dim jsave_N73292 As LongInt = jexc
+        Dim jsave_N73412 As LongInt = jexc
         jexc = 0
-        jm_close_1__hO(StreamUtil__s_getInstance_0(), l_dataOutputStream)
+        jm_close_1__hO__xAbDataOutputStream(StreamUtil__s_getInstance_0(), l_dataOutputStream)
         If (jexc <> 0) Then
             Return 0
         End If
         If (jexc = 0) Then
-            jexc = jsave_N73292
+            jexc = jsave_N73412
         End If
     End Scope
     If (jexc <> 0) Then
@@ -136,12 +136,12 @@ Function FileUtil__m_write_2__pOO(ByVal this_ As LongInt, ByVal p_inputStream As
     End If
     Return 0
 End Function
-Function FileUtil__m_write_3__pOOA(ByVal this_ As LongInt, ByVal p_inputStream As LongInt, ByVal p_dataOutputStream As LongInt, ByVal p_buffer As LongInt) As LongInt
+Function FileUtil__m_write_3__pOOA__xInputStream_AbDataOutputStream_byteA(ByVal this_ As LongInt, ByVal p_inputStream As LongInt, ByVal p_dataOutputStream As LongInt, ByVal p_buffer As LongInt) As LongInt
     Dim l_inputStream As LongInt = p_inputStream
     Dim l_dataOutputStream As LongInt = p_dataOutputStream
     Dim l_buffer As LongInt = p_buffer
     Do
-        l_dataOutputStream = jm_get_3__hOOA(StreamUtil__s_getInstance_0(), l_inputStream, l_dataOutputStream, l_buffer)
+        l_dataOutputStream = jm_get_3__hOOA__xInputStream_AbDataOutputStream_byteA(StreamUtil__s_getInstance_0(), l_inputStream, l_dataOutputStream, l_buffer)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -152,14 +152,14 @@ Function FileUtil__m_write_3__pOOA(ByVal this_ As LongInt, ByVal p_inputStream A
         Exit Do
     Loop
     Scope
-        Dim jsave_N73533 As LongInt = jexc
+        Dim jsave_N73653 As LongInt = jexc
         jexc = 0
-        jm_close_1__hO(StreamUtil__s_getInstance_0(), l_dataOutputStream)
+        jm_close_1__hO__xAbDataOutputStream(StreamUtil__s_getInstance_0(), l_dataOutputStream)
         If (jexc <> 0) Then
             Return 0
         End If
         If (jexc = 0) Then
-            jexc = jsave_N73533
+            jexc = jsave_N73653
         End If
     End Scope
     If (jexc <> 0) Then
@@ -167,11 +167,11 @@ Function FileUtil__m_write_3__pOOA(ByVal this_ As LongInt, ByVal p_inputStream A
     End If
     Return 0
 End Function
-Function FileUtil__m_copy_2__pOO(ByVal this_ As LongInt, ByVal p_dataInputStream As LongInt, ByVal p_dataOutputStream As LongInt) As LongInt
+Function FileUtil__m_copy_2__pOO__xAbFileInputStream_AbDataOutputStream(ByVal this_ As LongInt, ByVal p_dataInputStream As LongInt, ByVal p_dataOutputStream As LongInt) As LongInt
     Dim l_dataInputStream As LongInt = p_dataInputStream
     Dim l_dataOutputStream As LongInt = p_dataOutputStream
     Do
-        l_dataOutputStream = jm_get_3__hOOA(StreamUtil__s_getInstance_0(), l_dataInputStream, l_dataOutputStream, jr_newArray(16384))
+        l_dataOutputStream = jm_get_3__hOOA__xAbFileInputStream_AbDataOutputStream_byteA(StreamUtil__s_getInstance_0(), l_dataInputStream, l_dataOutputStream, jr_newArray(16384))
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -182,18 +182,18 @@ Function FileUtil__m_copy_2__pOO(ByVal this_ As LongInt, ByVal p_dataInputStream
         Exit Do
     Loop
     Scope
-        Dim jsave_N73781 As LongInt = jexc
+        Dim jsave_N73901 As LongInt = jexc
         jexc = 0
-        jm_close_1__hO(StreamUtil__s_getInstance_0(), l_dataOutputStream)
+        jm_close_1__hO__xAbDataOutputStream(StreamUtil__s_getInstance_0(), l_dataOutputStream)
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_close_1__hO(StreamUtil__s_getInstance_0(), l_dataInputStream)
+        jm_close_1__hO__xAbFileInputStream(StreamUtil__s_getInstance_0(), l_dataInputStream)
         If (jexc <> 0) Then
             Return 0
         End If
         If (jexc = 0) Then
-            jexc = jsave_N73781
+            jexc = jsave_N73901
         End If
     End Scope
     If (jexc <> 0) Then
@@ -201,7 +201,7 @@ Function FileUtil__m_copy_2__pOO(ByVal this_ As LongInt, ByVal p_dataInputStream
     End If
     Return 0
 End Function
-Function FileUtil__m_fixPath_4__pOOOS(ByVal this_ As LongInt, ByVal p_file As LongInt, ByVal p_path As LongInt, ByVal p_realPath As LongInt, ByVal p_cloud As LongInt) As LongInt
+Function FileUtil__m_fixPath_4__pOOOS__xAbFile_AbPath_AbPath_String(ByVal this_ As LongInt, ByVal p_file As LongInt, ByVal p_path As LongInt, ByVal p_realPath As LongInt, ByVal p_cloud As LongInt) As LongInt
     Dim l_file As LongInt = p_file
     Dim l_path As LongInt = p_path
     Dim l_realPath As LongInt = p_realPath
@@ -222,7 +222,7 @@ Function FileUtil__m_fixPath_4__pOOOS(ByVal this_ As LongInt, ByVal p_file As Lo
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_create_1__hO(FileUtil__uget_directory(this_), l_fixedPath)
+    jm_create_1__hO__xAbPath(FileUtil__uget_directory(this_), l_fixedPath)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -243,18 +243,18 @@ Function FileUtil__m_fixPath_4__pOOOS(ByVal this_ As LongInt, ByVal p_file As Lo
     Return l_outPath
     Return 0
 End Function
-Function FileUtil__m_copyToCloud_4__pOOOS(ByVal this_ As LongInt, ByVal p_file As LongInt, ByVal p_path As LongInt, ByVal p_realPath As LongInt, ByVal p_cloud As LongInt) As LongInt
+Function FileUtil__m_copyToCloud_4__pOOOS__xAbFile_AbPath_AbPath_String(ByVal this_ As LongInt, ByVal p_file As LongInt, ByVal p_path As LongInt, ByVal p_realPath As LongInt, ByVal p_cloud As LongInt) As LongInt
     Dim l_file As LongInt = p_file
     Dim l_path As LongInt = p_path
     Dim l_realPath As LongInt = p_realPath
     Dim l_cloud As LongInt = p_cloud
-    jm_copyToCloud_6__hOOOSZZ(this_, l_file, l_path, l_realPath, l_cloud, 0, 0)
+    jm_copyToCloud_6__hOOOSZZ__xAbFile_AbPath_AbPath_String_boolean_boolean(this_, l_file, l_path, l_realPath, l_cloud, 0, 0)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function FileUtil__m_copyToCloud_6__pOOOSZZ(ByVal this_ As LongInt, ByVal p_file As LongInt, ByVal p_path As LongInt, ByVal p_realPath As LongInt, ByVal p_cloud As LongInt, ByVal p_overwriteNewer As LongInt, ByVal p_overwriteAll As LongInt) As LongInt
+Function FileUtil__m_copyToCloud_6__pOOOSZZ__xAbFile_AbPath_AbPath_String_boolean_boolean(ByVal this_ As LongInt, ByVal p_file As LongInt, ByVal p_path As LongInt, ByVal p_realPath As LongInt, ByVal p_cloud As LongInt, ByVal p_overwriteNewer As LongInt, ByVal p_overwriteAll As LongInt) As LongInt
     Dim l_file As LongInt = p_file
     Dim l_path As LongInt = p_path
     Dim l_realPath As LongInt = p_realPath
@@ -262,15 +262,15 @@ Function FileUtil__m_copyToCloud_6__pOOOSZZ(ByVal this_ As LongInt, ByVal p_file
     Dim l_overwriteNewer As LongInt = p_overwriteNewer
     Dim l_overwriteAll As LongInt = p_overwriteAll
     Do
-        Dim l_outPath As LongInt = jm_fixPath_4__hOOOS(this_, l_file, l_path, l_realPath, l_cloud)
+        Dim l_outPath As LongInt = jm_fixPath_4__hOOOS__xAbFile_AbPath_AbPath_String(this_, l_file, l_path, l_realPath, l_cloud)
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_outFile As LongInt = AbFile__s_createAbFileFromAbPath_1__hO(l_outPath)
+        Dim l_outFile As LongInt = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_outPath)
         If (jexc <> 0) Then
             Exit Do
         End If
-        If jt(jnot(jm_copyPrepare_4__hOOZZ(this_, l_file, l_outFile, l_overwriteNewer, l_overwriteAll))) Then
+        If jt(jnot(jm_copyPrepare_4__hOOZZ__xAbFile_AbFile_boolean_boolean(this_, l_file, l_outFile, l_overwriteNewer, l_overwriteAll))) Then
             Return 0
         Else
             If jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this_)))) Then
@@ -304,7 +304,7 @@ Function FileUtil__m_copyToCloud_6__pOOOSZZ(ByVal this_ As LongInt, ByVal p_file
                 End If
             End If
         End If
-        Dim l_dataOutputStream As LongInt = jm_getInstanceForAbFile_1__hO(DataOutputStreamFactory__s_getInstance_0(), l_outFile)
+        Dim l_dataOutputStream As LongInt = jm_getInstanceForAbFile_1__hO__xAbFile(DataOutputStreamFactory__s_getInstance_0(), l_outFile)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -312,7 +312,7 @@ Function FileUtil__m_copyToCloud_6__pOOOSZZ(ByVal this_ As LongInt, ByVal p_file
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_copy_2__hOO(this_, l_fileInputStream, l_dataOutputStream)
+        jm_copy_2__hOO__xAbFileInputStream_AbDataOutputStream(this_, l_fileInputStream, l_dataOutputStream)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -353,16 +353,16 @@ Function FileUtil__m_copyToCloud_6__pOOOSZZ(ByVal this_ As LongInt, ByVal p_file
     End If
     Return 0
 End Function
-Function FileUtil__m_copyToCloud_2__pOO(ByVal this_ As LongInt, ByVal p_file As LongInt, ByVal p_outFile As LongInt) As LongInt
+Function FileUtil__m_copyToCloud_2__pOO__xAbFile_AbFile(ByVal this_ As LongInt, ByVal p_file As LongInt, ByVal p_outFile As LongInt) As LongInt
     Dim l_file As LongInt = p_file
     Dim l_outFile As LongInt = p_outFile
-    jm_copyToCloud_4__hOOZZ(this_, l_file, l_outFile, 0, 0)
+    jm_copyToCloud_4__hOOZZ__xAbFile_AbFile_boolean_boolean(this_, l_file, l_outFile, 0, 0)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function FileUtil__m_copyToCloud_4__pOOZZ(ByVal this_ As LongInt, ByVal p_file As LongInt, ByVal p_outFile As LongInt, ByVal p_overwriteNewer As LongInt, ByVal p_overwriteAll As LongInt) As LongInt
+Function FileUtil__m_copyToCloud_4__pOOZZ__xAbFile_AbFile_boolean_boolean(ByVal this_ As LongInt, ByVal p_file As LongInt, ByVal p_outFile As LongInt, ByVal p_overwriteNewer As LongInt, ByVal p_overwriteAll As LongInt) As LongInt
     Dim l_file As LongInt = p_file
     Dim l_outFile As LongInt = p_outFile
     Dim l_overwriteNewer As LongInt = p_overwriteNewer
@@ -372,7 +372,7 @@ Function FileUtil__m_copyToCloud_4__pOOZZ(ByVal this_ As LongInt, ByVal p_file A
         If (jexc <> 0) Then
             Exit Do
         End If
-        If jt(jnot(jm_copyPrepare_4__hOOZZ(this_, l_file, l_outFile, l_overwriteNewer, l_overwriteAll))) Then
+        If jt(jnot(jm_copyPrepare_4__hOOZZ__xAbFile_AbFile_boolean_boolean(this_, l_file, l_outFile, l_overwriteNewer, l_overwriteAll))) Then
             Return 0
         Else
             If jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this_)))) Then
@@ -406,7 +406,7 @@ Function FileUtil__m_copyToCloud_4__pOOZZ(ByVal this_ As LongInt, ByVal p_file A
                 End If
             End If
         End If
-        Dim l_dataOutputStream As LongInt = jm_getInstanceForAbFile_1__hO(DataOutputStreamFactory__s_getInstance_0(), l_outFile)
+        Dim l_dataOutputStream As LongInt = jm_getInstanceForAbFile_1__hO__xAbFile(DataOutputStreamFactory__s_getInstance_0(), l_outFile)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -414,7 +414,7 @@ Function FileUtil__m_copyToCloud_4__pOOZZ(ByVal this_ As LongInt, ByVal p_file A
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_copy_2__hOO(this_, l_fileInputStream, l_dataOutputStream)
+        jm_copy_2__hOO__xAbFileInputStream_AbDataOutputStream(this_, l_fileInputStream, l_dataOutputStream)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -455,7 +455,7 @@ Function FileUtil__m_copyToCloud_4__pOOZZ(ByVal this_ As LongInt, ByVal p_file A
     End If
     Return 0
 End Function
-Function FileUtil__m_copyPrepare_4__pOOZZ(ByVal this_ As LongInt, ByVal p_fromFile As LongInt, ByVal p_toFile As LongInt, ByVal p_overwriteNewer As LongInt, ByVal p_overwriteAll As LongInt) As LongInt
+Function FileUtil__m_copyPrepare_4__pOOZZ__xAbFile_AbFile_boolean_boolean(ByVal this_ As LongInt, ByVal p_fromFile As LongInt, ByVal p_toFile As LongInt, ByVal p_overwriteNewer As LongInt, ByVal p_overwriteAll As LongInt) As LongInt
     Dim l_fromFile As LongInt = p_fromFile
     Dim l_toFile As LongInt = p_toFile
     Dim l_overwriteNewer As LongInt = p_overwriteNewer
@@ -576,16 +576,16 @@ Function FileUtil__m_copyPrepare_4__pOOZZ(ByVal this_ As LongInt, ByVal p_fromFi
     Return 1
     Return 0
 End Function
-Function FileUtil__m_copyFile_2__pOO(ByVal this_ As LongInt, ByVal p_fromFile As LongInt, ByVal p_toFile As LongInt) As LongInt
+Function FileUtil__m_copyFile_2__pOO__xAbFile_AbFile(ByVal this_ As LongInt, ByVal p_fromFile As LongInt, ByVal p_toFile As LongInt) As LongInt
     Dim l_fromFile As LongInt = p_fromFile
     Dim l_toFile As LongInt = p_toFile
-    jm_copyFile_4__hOOZZ(this_, l_fromFile, l_toFile, 0, 0)
+    jm_copyFile_4__hOOZZ__xAbFile_AbFile_boolean_boolean(this_, l_fromFile, l_toFile, 0, 0)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function FileUtil__m_copyFile_4__pOOZZ(ByVal this_ As LongInt, ByVal p_fromFile As LongInt, ByVal p_toFile As LongInt, ByVal p_overwriteNewer As LongInt, ByVal p_overwriteAll As LongInt) As LongInt
+Function FileUtil__m_copyFile_4__pOOZZ__xAbFile_AbFile_boolean_boolean(ByVal this_ As LongInt, ByVal p_fromFile As LongInt, ByVal p_toFile As LongInt, ByVal p_overwriteNewer As LongInt, ByVal p_overwriteAll As LongInt) As LongInt
     Dim l_fromFile As LongInt = p_fromFile
     Dim l_toFile As LongInt = p_toFile
     Dim l_overwriteNewer As LongInt = p_overwriteNewer
@@ -625,18 +625,18 @@ Function FileUtil__m_copyFile_4__pOOZZ(ByVal this_ As LongInt, ByVal p_fromFile 
                 Exit Do
             End If
         End If
-        If jt(jnot(jm_copyPrepare_4__hOOZZ(this_, l_fromFile, l_toFile, l_overwriteNewer, l_overwriteAll))) Then
+        If jt(jnot(jm_copyPrepare_4__hOOZZ__xAbFile_AbFile_boolean_boolean(this_, l_fromFile, l_toFile, l_overwriteNewer, l_overwriteAll))) Then
             Return 0
         End If
-        Dim l_dataOutputStream As LongInt = jm_getInstanceForAbFile_1__hO(DataOutputStreamFactory__s_getInstance_0(), l_toFile)
+        Dim l_dataOutputStream As LongInt = jm_getInstanceForAbFile_1__hO__xAbFile(DataOutputStreamFactory__s_getInstance_0(), l_toFile)
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_fileInputStream As LongInt = AbFileInputStream__s_createFromAbFile_1__hO(l_fromFile)
+        Dim l_fileInputStream As LongInt = AbFileInputStream__s_createFromAbFile_1__hO__xAbFile(l_fromFile)
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_copy_2__hOO(this_, l_fileInputStream, l_dataOutputStream)
+        jm_copy_2__hOO__xAbFileInputStream_AbDataOutputStream(this_, l_fileInputStream, l_dataOutputStream)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -715,14 +715,14 @@ Function FileUtil__s_getNewDirectory_1__pO(ByVal p_fromFile As LongInt) As LongI
     Return jm_substring_2__hII(l_newDirectory, l_lastIndex, jm_length_0(l_newDirectory))
     Return 0
 End Function
-Function FileUtil__m_copyDirectoryPortion_6__pOOZZII(ByVal this_ As LongInt, ByVal p_fromDirectoryAbPath As LongInt, ByVal p_toDirectoryAbPath As LongInt, ByVal p_overwriteNewer As LongInt, ByVal p_overwriteAll As LongInt, ByVal p_current As LongInt, ByVal p_total As LongInt) As LongInt
+Function FileUtil__m_copyDirectoryPortion_6__pOOZZII__xAbPath_AbPath_boolean_boolean_int_int(ByVal this_ As LongInt, ByVal p_fromDirectoryAbPath As LongInt, ByVal p_toDirectoryAbPath As LongInt, ByVal p_overwriteNewer As LongInt, ByVal p_overwriteAll As LongInt, ByVal p_current As LongInt, ByVal p_total As LongInt) As LongInt
     Dim l_fromDirectoryAbPath As LongInt = p_fromDirectoryAbPath
     Dim l_toDirectoryAbPath As LongInt = p_toDirectoryAbPath
     Dim l_overwriteNewer As LongInt = p_overwriteNewer
     Dim l_overwriteAll As LongInt = p_overwriteAll
     Dim l_current As LongInt = p_current
     Dim l_total As LongInt = p_total
-    Dim l_file As LongInt = AbFile__s_createAbFileFromAbPath_1__hO(l_fromDirectoryAbPath)
+    Dim l_file As LongInt = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_fromDirectoryAbPath)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -732,7 +732,7 @@ Function FileUtil__m_copyDirectoryPortion_6__pOOZZII(ByVal this_ As LongInt, ByV
             Return 0
         End If
     End If
-    Dim l_fileList As LongInt = jm_search_2__hOZ(FileUtil__uget_directory(this_), l_file, 1)
+    Dim l_fileList As LongInt = jm_search_2__hOZ__xAbFile_boolean(FileUtil__uget_directory(this_), l_file, 1)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -791,12 +791,12 @@ Function FileUtil__m_copyDirectoryPortion_6__pOOZZII(ByVal this_ As LongInt, ByV
     Dim l_nextFile As LongInt = 0
     Scope
         Dim l_index As LongInt = l_start
-        Dim jfirst_N80906 As Boolean = True
+        Dim jfirst_N81026 As Boolean = True
         Do
-            If (Not jfirst_N80906) Then
+            If (Not jfirst_N81026) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N80906 = False
+            jfirst_N81026 = False
             If (Not jt(jb((l_index < l_end)))) Then
                 Exit Do
             End If
@@ -824,11 +824,11 @@ Function FileUtil__m_copyDirectoryPortion_6__pOOZZII(ByVal this_ As LongInt, ByV
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                Dim l_toFile As LongInt = AbFile__s_createAbFileFromAbPath_1__hO(AbPath__new_2(l_newPath, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())))
+                Dim l_toFile As LongInt = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(AbPath__new_2(l_newPath, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())))
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                jm_copyFile_4__hOOZZ(this_, l_nextFile, l_toFile, l_overwriteNewer, l_overwriteAll)
+                jm_copyFile_4__hOOZZ__xAbFile_AbFile_boolean_boolean(this_, l_nextFile, l_toFile, l_overwriteNewer, l_overwriteAll)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -840,7 +840,7 @@ Function FileUtil__m_copyDirectoryPortion_6__pOOZZII(ByVal this_ As LongInt, ByV
     End If
     Return 0
 End Function
-Function FileUtil__m_copyDirectory_2__pOO(ByVal this_ As LongInt, ByVal p_fromFile As LongInt, ByVal p_to As LongInt) As LongInt
+Function FileUtil__m_copyDirectory_2__pOO__xAbFile_AbFile(ByVal this_ As LongInt, ByVal p_fromFile As LongInt, ByVal p_to As LongInt) As LongInt
     Dim l_fromFile As LongInt = p_fromFile
     Dim l_to As LongInt = p_to
     Do
@@ -870,7 +870,7 @@ Function FileUtil__m_copyDirectory_2__pOO(ByVal this_ As LongInt, ByVal p_fromFi
                 Exit Do
             End If
         End If
-        Dim l_newDirectory As LongInt = FileUtil__s_getNewDirectory_1__hO(l_fromFile)
+        Dim l_newDirectory As LongInt = FileUtil__s_getNewDirectory_1__hO__xAbFile(l_fromFile)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -878,7 +878,7 @@ Function FileUtil__m_copyDirectory_2__pOO(ByVal this_ As LongInt, ByVal p_fromFi
         If (jexc <> 0) Then
             Exit Do
         End If
-        If jt(jnot(jm_create_1__hO(FileUtil__uget_directory(this_), l_newDirectoryAbPath))) Then
+        If jt(jnot(jm_create_1__hO__xAbPath(FileUtil__uget_directory(this_), l_newDirectoryAbPath))) Then
             jthrow(Exception__new_1(jr_concat(jr_str(!"Failed to create directory: "), jr_strOf(l_newDirectoryAbPath))))
             If (jexc <> 0) Then
                 Exit Do
@@ -926,12 +926,12 @@ Function FileUtil__m_copyDirectory_2__pOO(ByVal this_ As LongInt, ByVal p_fromFi
         Dim l_file As LongInt = 0
         Scope
             Dim l_index As LongInt = 0
-            Dim jfirst_N82824 As Boolean = True
+            Dim jfirst_N82944 As Boolean = True
             Do
-                If (Not jfirst_N82824) Then
+                If (Not jfirst_N82944) Then
                     l_index = ji((l_index + 1))
                 End If
-                jfirst_N82824 = False
+                jfirst_N82944 = False
                 If (Not jt(jb((l_index < l_size)))) Then
                     Exit Do
                 End If
@@ -945,7 +945,7 @@ Function FileUtil__m_copyDirectory_2__pOO(ByVal this_ As LongInt, ByVal p_fromFi
                         Exit Do
                     End If
                 ElseIf jt(jm_isDirectory_0(l_file)) Then
-                    jm_copyDirectory_2__hOU(this_, l_file, AbFile__s_createAbFileFromAbPath_1__hO(l_newDirectoryAbPath))
+                    jm_copyDirectory_2__hOU(this_, l_file, AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_newDirectoryAbPath))
                     If (jexc <> 0) Then
                         Exit Do
                     End If
@@ -1001,7 +1001,7 @@ Function FileUtil__m_copyDirectory_2__pOO(ByVal this_ As LongInt, ByVal p_fromFi
     End If
     Return 0
 End Function
-Function FileUtil__m_copy_2__pOO(ByVal this_ As LongInt, ByVal p_fromAbPath As LongInt, ByVal p_to As LongInt) As LongInt
+Function FileUtil__m_copy_2__pOO__xAbPath_AbPath(ByVal this_ As LongInt, ByVal p_fromAbPath As LongInt, ByVal p_to As LongInt) As LongInt
     Dim l_fromAbPath As LongInt = p_fromAbPath
     Dim l_to As LongInt = p_to
     Dim l_COPY As LongInt = jr_str(!"copy")
@@ -1044,21 +1044,21 @@ Function FileUtil__m_copy_2__pOO(ByVal this_ As LongInt, ByVal p_fromAbPath As L
                 Exit Do
             End If
         End If
-        Dim l_fromLocationFile As LongInt = AbFile__s_createAbFileFromAbPath_1__hO(l_fromAbPath)
+        Dim l_fromLocationFile As LongInt = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_fromAbPath)
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_toLocationFile As LongInt = AbFile__s_createAbFileFromAbPath_1__hO(l_to)
+        Dim l_toLocationFile As LongInt = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_to)
         If (jexc <> 0) Then
             Exit Do
         End If
         If jt(jm_isFile_0(l_fromLocationFile)) Then
             If jt(jm_isDirectory_0(l_toLocationFile)) Then
-                Dim l_file As LongInt = AbFile__s_createAbFileWithChild_2__hOS(l_toLocationFile, jm_getName_0(l_fromLocationFile))
+                Dim l_file As LongInt = AbFile__s_createAbFileWithChild_2__hOS__xAbFile_String(l_toLocationFile, jm_getName_0(l_fromLocationFile))
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                jm_copyFile_2__hOO(this_, l_fromLocationFile, l_file)
+                jm_copyFile_2__hOO__xAbFile_AbFile(this_, l_fromLocationFile, l_file)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -1097,7 +1097,7 @@ Function FileUtil__m_copy_2__pOO(ByVal this_ As LongInt, ByVal p_fromAbPath As L
                     End If
                 End If
             Else
-                jm_copyFile_2__hOO(this_, l_fromLocationFile, l_toLocationFile)
+                jm_copyFile_2__hOO__xAbFile_AbFile(this_, l_fromLocationFile, l_toLocationFile)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -1146,12 +1146,12 @@ Function FileUtil__m_copy_2__pOO(ByVal this_ As LongInt, ByVal p_fromAbPath As L
                 End If
                 Scope
                     Dim l_index As LongInt = 0
-                    Dim jfirst_N84714 As Boolean = True
+                    Dim jfirst_N84834 As Boolean = True
                     Do
-                        If (Not jfirst_N84714) Then
+                        If (Not jfirst_N84834) Then
                             l_index = ji((l_index + 1))
                         End If
-                        jfirst_N84714 = False
+                        jfirst_N84834 = False
                         If (Not jt(jb((l_index < jr_alen(l_fileArray))))) Then
                             Exit Do
                         End If
@@ -1160,16 +1160,16 @@ Function FileUtil__m_copy_2__pOO(ByVal this_ As LongInt, ByVal p_fromAbPath As L
                             Exit Do
                         End If
                         If jt(jm_isFile_0(l_file)) Then
-                            Dim l_aFile As LongInt = AbFile__s_createAbFileWithChild_2__hOS(l_toLocationFile, jm_getName_0(l_file))
+                            Dim l_aFile As LongInt = AbFile__s_createAbFileWithChild_2__hOS__xAbFile_String(l_toLocationFile, jm_getName_0(l_file))
                             If (jexc <> 0) Then
                                 Exit Do
                             End If
-                            jm_copyFile_2__hOO(this_, l_file, l_aFile)
+                            jm_copyFile_2__hOO__xAbFile_AbFile(this_, l_file, l_aFile)
                             If (jexc <> 0) Then
                                 Exit Do
                             End If
                         ElseIf jt(jm_isDirectory_0(l_file)) Then
-                            jm_copyDirectory_2__hOO(this_, l_file, l_toLocationFile)
+                            jm_copyDirectory_2__hOO__xAbFile_AbFile(this_, l_file, l_toLocationFile)
                             If (jexc <> 0) Then
                                 Exit Do
                             End If
@@ -1197,7 +1197,7 @@ Function FileUtil__m_copy_2__pOO(ByVal this_ As LongInt, ByVal p_fromAbPath As L
                         Exit Do
                     End If
                 End If
-                jm_copyDirectory_2__hOO(this_, l_fromLocationFile, l_toLocationFile)
+                jm_copyDirectory_2__hOO__xAbFile_AbFile(this_, l_fromLocationFile, l_toLocationFile)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -1251,19 +1251,19 @@ Function FileUtil__m_copy_2__pOO(ByVal this_ As LongInt, ByVal p_fromAbPath As L
     End If
     Return 0
 End Function
-Function FileUtil__m_shouldSkip_2__pOA(ByVal this_ As LongInt, ByVal p_file As LongInt, ByVal p_skipFiles As LongInt) As LongInt
+Function FileUtil__m_shouldSkip_2__pOA__xAbFile_StringA(ByVal this_ As LongInt, ByVal p_file As LongInt, ByVal p_skipFiles As LongInt) As LongInt
     Dim l_file As LongInt = p_file
     Dim l_skipFiles As LongInt = p_skipFiles
     Dim l_size As LongInt = jr_alen(l_skipFiles)
     Dim l_skipFile As LongInt = 0
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N86563 As Boolean = True
+        Dim jfirst_N86683 As Boolean = True
         Do
-            If (Not jfirst_N86563) Then
+            If (Not jfirst_N86683) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N86563 = False
+            jfirst_N86683 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -1314,14 +1314,14 @@ Function FileUtil__m_write_2__pSS(ByVal this_ As LongInt, ByVal p_filePath As Lo
         Exit Do
     Loop
     Scope
-        Dim jsave_N86975 As LongInt = jexc
+        Dim jsave_N87095 As LongInt = jexc
         jexc = 0
-        jm_close_1__hO(StreamUtil__s_getInstance_0(), l_dataOutputStream)
+        jm_close_1__hO__xAbDataOutputStream(StreamUtil__s_getInstance_0(), l_dataOutputStream)
         If (jexc <> 0) Then
             Return 0
         End If
         If (jexc = 0) Then
-            jexc = jsave_N86975
+            jexc = jsave_N87095
         End If
     End Scope
     If (jexc <> 0) Then
@@ -1329,11 +1329,11 @@ Function FileUtil__m_write_2__pSS(ByVal this_ As LongInt, ByVal p_filePath As Lo
     End If
     Return 0
 End Function
-Function FileUtil__m_loadFileAsList_3__pOIA(ByVal this_ As LongInt, ByVal p_file As LongInt, ByVal p_max As LongInt, ByVal p_byteArray1 As LongInt) As LongInt
+Function FileUtil__m_loadFileAsList_3__pOIA__xAbFile_int_byteA(ByVal this_ As LongInt, ByVal p_file As LongInt, ByVal p_max As LongInt, ByVal p_byteArray1 As LongInt) As LongInt
     Dim l_file As LongInt = p_file
     Dim l_max As LongInt = p_max
     Dim l_byteArray1 As LongInt = p_byteArray1
-    Return jm_loadFileAsList_3__hOIA(FileUtil2__s_getInstance_0(), l_file, l_max, l_byteArray1)
+    Return jm_loadFileAsList_3__hOIA__xAbFile_int_byteA(FileUtil2__s_getInstance_0(), l_file, l_max, l_byteArray1)
     Return 0
 End Function
 

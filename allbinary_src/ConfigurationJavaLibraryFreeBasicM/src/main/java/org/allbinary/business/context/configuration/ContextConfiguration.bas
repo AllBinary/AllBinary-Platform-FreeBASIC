@@ -46,7 +46,7 @@ Function ContextConfiguration__init_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setEmailServerConfigurationInterface_1__hO(this_, EmailServerConfiguration__new_0())
+    jm_setEmailServerConfigurationInterface_1__hO__xEmailServerConfigurationInterface(this_, EmailServerConfiguration__new_0())
     If (jexc <> 0) Then
         Return 0
     End If
@@ -72,7 +72,7 @@ Function ContextConfiguration__init_1(ByVal this_ As LongInt, ByVal p_hashMap As
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setEmailServerConfigurationInterface_1__hO(this_, EmailServerConfiguration__new_1(l_hashMap))
+    jm_setEmailServerConfigurationInterface_1__hO__xEmailServerConfigurationInterface(this_, EmailServerConfiguration__new_1(l_hashMap))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -91,7 +91,7 @@ Function ContextConfiguration__m_getEmailServerConfigurationInterface_0(ByVal th
     Return ContextConfiguration__uget_emailServerConfigurationInterface(this_)
     Return 0
 End Function
-Function ContextConfiguration__m_setEmailServerConfigurationInterface_1__pO(ByVal this_ As LongInt, ByVal p_emailServerConfigurationInterface As LongInt) As LongInt
+Function ContextConfiguration__m_setEmailServerConfigurationInterface_1__pO__xEmailServerConfigurationInterface(ByVal this_ As LongInt, ByVal p_emailServerConfigurationInterface As LongInt) As LongInt
     Dim l_emailServerConfigurationInterface As LongInt = p_emailServerConfigurationInterface
     ContextConfiguration__uset_emailServerConfigurationInterface(this_, l_emailServerConfigurationInterface)
     Return 0

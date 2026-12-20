@@ -75,7 +75,7 @@ Function LazyImageRotationAnimation__init_5(ByVal this_ As LongInt, ByVal p_layo
         Return 0
     End If
     ' local class ActualRotationAnimation
-    LazyImageRotationAnimation__uset_animation(this_, ActualRotationAnimation__new_1(this_))
+    LazyImageRotationAnimation__uset_animation(this_, ActualRotationAnimation__initCaptured(ActualRotationAnimation__new_1(this_), l_animationBehavior))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -101,7 +101,7 @@ Function LazyImageRotationAnimation__m_setRealAnimation_0(ByVal this_ As LongInt
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_setState_1__hO(LazyImageRotationAnimation__uget_animation(this_), l_animation)
+        jm_setState_1__hO__xIndexedAnimation(LazyImageRotationAnimation__uget_animation(this_), l_animation)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -133,9 +133,9 @@ Function LazyImageRotationAnimation__m_getAnimationBehavior_0(ByVal this_ As Lon
     Return jm_getAnimationBehavior_0(LazyImageRotationAnimation__uget_animation(this_))
     Return 0
 End Function
-Function LazyImageRotationAnimation__m_set_1__pO(ByVal this_ As LongInt, ByVal p_gl As LongInt) As LongInt
+Function LazyImageRotationAnimation__m_set_1__pO__xGL(ByVal this_ As LongInt, ByVal p_gl As LongInt) As LongInt
     Dim l_gl As LongInt = p_gl
-    jm_set_1__hO(LazyImageRotationAnimation__uget_animation(this_), l_gl)
+    jm_set_1__hO__xGL(LazyImageRotationAnimation__uget_animation(this_), l_gl)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -222,9 +222,9 @@ Function LazyImageRotationAnimation__m_previousRotationZ_0(ByVal this_ As LongIn
     End If
     Return 0
 End Function
-Function LazyImageRotationAnimation__m_changeBasicColor_1__pO(ByVal this_ As LongInt, ByVal p_basicColor As LongInt) As LongInt
+Function LazyImageRotationAnimation__m_changeBasicColor_1__pO__xBasicColor(ByVal this_ As LongInt, ByVal p_basicColor As LongInt) As LongInt
     Dim l_basicColor As LongInt = p_basicColor
-    jm_changeBasicColor_1__hO(LazyImageRotationAnimation__uget_animation(this_), l_basicColor)
+    jm_changeBasicColor_1__hO__xBasicColor(LazyImageRotationAnimation__uget_animation(this_), l_basicColor)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -303,9 +303,9 @@ Function LazyImageRotationAnimation__m_isLastFrame_0(ByVal this_ As LongInt) As 
     Return jm_isLastFrame_0(LazyImageRotationAnimation__uget_animation(this_))
     Return 0
 End Function
-Function LazyImageRotationAnimation__m_setSequence_1__pA(ByVal this_ As LongInt, ByVal p_sequence As LongInt) As LongInt
+Function LazyImageRotationAnimation__m_setSequence_1__pA__xintA(ByVal this_ As LongInt, ByVal p_sequence As LongInt) As LongInt
     Dim l_sequence As LongInt = p_sequence
-    jm_setSequence_1__hA(LazyImageRotationAnimation__uget_animation(this_), l_sequence)
+    jm_setSequence_1__hA__xintA(LazyImageRotationAnimation__uget_animation(this_), l_sequence)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -319,12 +319,12 @@ Function LazyImageRotationAnimation__m_getWidth_0(ByVal this_ As LongInt) As Lon
     Return jm_getWidth_0(LazyImageRotationAnimation__uget_animation(this_))
     Return 0
 End Function
-Function LazyImageRotationAnimation__m_paintXY_3__pOII(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
+Function LazyImageRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_x As LongInt = p_x
     Dim l_y As LongInt = p_y
     Do
-        jm_paintXY_3__hOII(LazyImageRotationAnimation__uget_animation(this_), l_graphics, l_x, l_y)
+        jm_paintXY_3__hOII__xGraphics_int_int(LazyImageRotationAnimation__uget_animation(this_), l_graphics, l_x, l_y)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -343,13 +343,13 @@ Function LazyImageRotationAnimation__m_paintXY_3__pOII(ByVal this_ As LongInt, B
     End If
     Return 0
 End Function
-Function LazyImageRotationAnimation__m_paintThreedXYZ_4__pOIII(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt, ByVal p_z As LongInt) As LongInt
+Function LazyImageRotationAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt, ByVal p_z As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_x As LongInt = p_x
     Dim l_y As LongInt = p_y
     Dim l_z As LongInt = p_z
     Do
-        jm_paintThreedXYZ_4__hOIII(LazyImageRotationAnimation__uget_animation(this_), l_graphics, l_x, l_y, l_z)
+        jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(LazyImageRotationAnimation__uget_animation(this_), l_graphics, l_x, l_y, l_z)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -381,7 +381,14 @@ Function LazyImageRotationAnimation__m_toString_0(ByVal this_ As LongInt) As Lon
     Return 0
 End Function
 ' jclass ActualRotationAnimation extends RotationAnimation
-' jfield ActualRotationAnimation lazyImageRotationAnimation index
+' jfield ActualRotationAnimation c_animationBehavior lazyImageRotationAnimation index
+Function ActualRotationAnimation__initCaptured(ByVal this_ As LongInt, ByVal p_c_animationBehavior As LongInt) As LongInt
+    If (this_ = 0) Then
+        Return 0
+    End If
+    ActualRotationAnimation__uset_c_animationBehavior(this_, p_c_animationBehavior)
+    Return this_
+End Function
 ' jouter ActualRotationAnimation LazyImageRotationAnimation
 Dim Shared ActualRotationAnimation__sinit As LongInt = 0
 Function ActualRotationAnimation__clinit() As LongInt
@@ -395,44 +402,44 @@ End Function
 Function ActualRotationAnimation__initFields(ByVal this_ As LongInt) As LongInt
     Return 0
 End Function
-Function LazyImageRotationAnimation__init_1(ByVal this_ As LongInt, ByVal p_lazyImageRotationAnimation As LongInt) As LongInt
+Function ActualRotationAnimation__init_1(ByVal this_ As LongInt, ByVal p_lazyImageRotationAnimation As LongInt) As LongInt
     Dim l_lazyImageRotationAnimation As LongInt = p_lazyImageRotationAnimation
-    RotationAnimation__init_3(this_, AngleInfo__s_getInstance_1__hI(jgetf_QUARTER_TOTAL_ANGLE(AngleFactory__s_getInstance_0())), CircularIndexUtil__s_createInstance_1__hI(4), LazyImageRotationAnimation__uget_animationBehavior(this_))
+    RotationAnimation__init_3(this_, AngleInfo__s_getInstance_1__hI(jgetf_QUARTER_TOTAL_ANGLE(AngleFactory__s_getInstance_0())), CircularIndexUtil__s_createInstance_1__hI(4), ActualRotationAnimation__uget_c_animationBehavior(this_))
     If (jexc <> 0) Then
         Return 0
     End If
-    LazyImageRotationAnimation__initFields(this_)
-    LazyImageRotationAnimation__uset_lazyImageRotationAnimation(this_, l_lazyImageRotationAnimation)
+    ActualRotationAnimation__initFields(this_)
+    ActualRotationAnimation__uset_lazyImageRotationAnimation(this_, l_lazyImageRotationAnimation)
     Return 0
 End Function
-Function LazyImageRotationAnimation__new_1(ByVal p_lazyImageRotationAnimation As LongInt) As LongInt
-    LazyImageRotationAnimation__clinit()
-    Dim this_ As LongInt = jnew(jcid_LazyImageRotationAnimation, jsize_LazyImageRotationAnimation)
-    LazyImageRotationAnimation__init_1(this_, p_lazyImageRotationAnimation)
+Function ActualRotationAnimation__new_1(ByVal p_lazyImageRotationAnimation As LongInt) As LongInt
+    ActualRotationAnimation__clinit()
+    Dim this_ As LongInt = jnew(jcid_ActualRotationAnimation, jsize_ActualRotationAnimation)
+    ActualRotationAnimation__init_1(this_, p_lazyImageRotationAnimation)
     If (jexc <> 0) Then
         Return 0
     End If
     Return this_
 End Function
-Function LazyImageRotationAnimation__m_setFrame_1__pI(ByVal this_ As LongInt, ByVal p_index As LongInt) As LongInt
+Function ActualRotationAnimation__m_setFrame_1__pI(ByVal this_ As LongInt, ByVal p_index As LongInt) As LongInt
     Dim l_index As LongInt = p_index
-    LazyImageRotationAnimation__uset_index(this_, l_index)
+    ActualRotationAnimation__uset_index(this_, l_index)
     Return 0
 End Function
-Function LazyImageRotationAnimation__m_getFrame_0(ByVal this_ As LongInt) As LongInt
-    Return LazyImageRotationAnimation__uget_index(this_)
+Function ActualRotationAnimation__m_getFrame_0(ByVal this_ As LongInt) As LongInt
+    Return ActualRotationAnimation__uget_index(this_)
     Return 0
 End Function
-Function LazyImageRotationAnimation__m_paintXY_3__pOII(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
+Function ActualRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_x As LongInt = p_x
     Dim l_y As LongInt = p_y
     Do
-        jm_insertFirst_1__hO(ImageCacheFactory__s_getInstance_0(), this_)
+        jm_insertFirst_1__hO(ImageCacheFactory__s_getInstance_0(), ActualRotationAnimation__uget_jouter(this_))
         If (jexc <> 0) Then
             Exit Do
         End If
-        jsetf_animation(LazyImageRotationAnimation__uget_lazyImageRotationAnimation(this_), jgetf_NULL_INDEX_ANIMATION(LazyImageRotationAnimation__uget_lazyImageRotationAnimation(this_)))
+        jsetf_animation(ActualRotationAnimation__uget_lazyImageRotationAnimation(this_), jgetf_NULL_INDEX_ANIMATION(ActualRotationAnimation__uget_lazyImageRotationAnimation(this_)))
         Exit Do
     Loop
     If ((jexc <> 0) AndAlso (jr_catch(jcid_Exception))) Then
@@ -442,7 +449,7 @@ Function LazyImageRotationAnimation__m_paintXY_3__pOII(ByVal this_ As LongInt, B
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_put_4__hSOSU(l_logUtil, jgetf_EXCEPTION(LazyImageRotationAnimation__uget_commonStrings(this_)), this_, jgetf_PROCESS(LazyImageRotationAnimation__uget_commonStrings(this_)), l_e)
+        jm_put_4__hSOSU(l_logUtil, jgetf_EXCEPTION(ActualRotationAnimation__uget_commonStrings(this_)), this_, jgetf_PROCESS(ActualRotationAnimation__uget_commonStrings(this_)), l_e)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -452,17 +459,17 @@ Function LazyImageRotationAnimation__m_paintXY_3__pOII(ByVal this_ As LongInt, B
     End If
     Return 0
 End Function
-Function LazyImageRotationAnimation__m_paintThreedXYZ_4__pOIII(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt, ByVal p_z As LongInt) As LongInt
+Function ActualRotationAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt, ByVal p_z As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_x As LongInt = p_x
     Dim l_y As LongInt = p_y
     Dim l_z As LongInt = p_z
     Do
-        jm_insertFirst_1__hO(ImageCacheFactory__s_getInstance_0(), this_)
+        jm_insertFirst_1__hO(ImageCacheFactory__s_getInstance_0(), ActualRotationAnimation__uget_jouter(this_))
         If (jexc <> 0) Then
             Exit Do
         End If
-        jsetf_animation(LazyImageRotationAnimation__uget_lazyImageRotationAnimation(this_), jgetf_NULL_INDEX_ANIMATION(LazyImageRotationAnimation__uget_lazyImageRotationAnimation(this_)))
+        jsetf_animation(ActualRotationAnimation__uget_lazyImageRotationAnimation(this_), jgetf_NULL_INDEX_ANIMATION(ActualRotationAnimation__uget_lazyImageRotationAnimation(this_)))
         Exit Do
     Loop
     If ((jexc <> 0) AndAlso (jr_catch(jcid_Exception))) Then
@@ -472,7 +479,7 @@ Function LazyImageRotationAnimation__m_paintThreedXYZ_4__pOIII(ByVal this_ As Lo
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_put_4__hSOSU(l_logUtil, jgetf_EXCEPTION(LazyImageRotationAnimation__uget_commonStrings(this_)), this_, jgetf_PROCESS(LazyImageRotationAnimation__uget_commonStrings(this_)), l_e)
+        jm_put_4__hSOSU(l_logUtil, jgetf_EXCEPTION(ActualRotationAnimation__uget_commonStrings(this_)), this_, jgetf_PROCESS(ActualRotationAnimation__uget_commonStrings(this_)), l_e)
         If (jexc <> 0) Then
             Return 0
         End If

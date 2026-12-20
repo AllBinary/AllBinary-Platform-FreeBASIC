@@ -52,7 +52,7 @@ Function SingleSensorGameUpdateProcessor__new_0() As LongInt
     End If
     Return this_
 End Function
-Function SingleSensorGameUpdateProcessor__m_process_1__pO(ByVal this_ As LongInt, ByVal p_anyType As LongInt) As LongInt
+Function SingleSensorGameUpdateProcessor__m_process_1__pO__xAny(ByVal this_ As LongInt, ByVal p_anyType As LongInt) As LongInt
     Dim l_anyType As LongInt = p_anyType
     jm_setNoSensors_0(this_)
     If (jexc <> 0) Then
@@ -60,7 +60,7 @@ Function SingleSensorGameUpdateProcessor__m_process_1__pO(ByVal this_ As LongInt
     End If
     Return 0
 End Function
-Function SingleSensorGameUpdateProcessor__m_sendNotifications_1__pO(ByVal this_ As LongInt, ByVal p_anyType As LongInt) As LongInt
+Function SingleSensorGameUpdateProcessor__m_sendNotifications_1__pO__xAny(ByVal this_ As LongInt, ByVal p_anyType As LongInt) As LongInt
     Dim l_anyType As LongInt = p_anyType
     Return 0
 End Function

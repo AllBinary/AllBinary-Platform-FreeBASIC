@@ -124,7 +124,7 @@ Function StringUtil__m_count_2__pSC(ByVal this_ As LongInt, ByVal p_string As Lo
     Return l_count
     Return 0
 End Function
-Function StringUtil__m_toString_1__pO(ByVal this_ As LongInt, ByVal p_anyType As LongInt) As LongInt
+Function StringUtil__m_toString_1__pO__xAny(ByVal this_ As LongInt, ByVal p_anyType As LongInt) As LongInt
     Dim l_anyType As LongInt = p_anyType
     If jt(jb((l_anyType <> 0))) Then
         Return jm_toString_0(l_anyType)

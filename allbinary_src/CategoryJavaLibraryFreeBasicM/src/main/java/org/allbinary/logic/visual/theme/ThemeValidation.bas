@@ -180,7 +180,7 @@ Function ThemeValidation__init_b_2(ByVal this_ As LongInt, ByVal p_storeThemeCat
     If (jexc <> 0) Then
         Return 0
     End If
-    ThemeValidation__uset_themeName(this_, DomNodeHelper__s_getTextNodeValue_1__hO(l_valueNode))
+    ThemeValidation__uset_themeName(this_, DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_valueNode))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -192,7 +192,7 @@ Function ThemeValidation__init_b_2(ByVal this_ As LongInt, ByVal p_storeThemeCat
     If (jexc <> 0) Then
         Return 0
     End If
-    ThemeValidation__uset_themePreviewImageName(this_, DomNodeHelper__s_getTextNodeValue_1__hO(l_previewImageNameValueNode))
+    ThemeValidation__uset_themePreviewImageName(this_, DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_previewImageNameValueNode))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -200,7 +200,7 @@ Function ThemeValidation__init_b_2(ByVal this_ As LongInt, ByVal p_storeThemeCat
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_init_1__hO(this_, l_storeThemeCategoryInterface)
+    jm_init_1__hO__xStoreThemeCategoryInterface(this_, l_storeThemeCategoryInterface)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -220,7 +220,7 @@ Function ThemeValidation__m_init_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_categoryLoaderInterface As LongInt = CategoryLoaderFactory__s_getInstance_1__hO(l_categoryFactoryInterface)
+    Dim l_categoryLoaderInterface As LongInt = CategoryLoaderFactory__s_getInstance_1__hO__xCategoryFactoryInterface(l_categoryFactoryInterface)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -228,13 +228,13 @@ Function ThemeValidation__m_init_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_init_1__hO(this_, l_rootStoreThemeCategoryInterface)
+    jm_init_1__hO__xStoreThemeCategoryInterface(this_, l_rootStoreThemeCategoryInterface)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function ThemeValidation__m_init_1__pO(ByVal this_ As LongInt, ByVal p_storeThemeCategoryInterface As LongInt) As LongInt
+Function ThemeValidation__m_init_1__pO__xStoreThemeCategoryInterface(ByVal this_ As LongInt, ByVal p_storeThemeCategoryInterface As LongInt) As LongInt
     Dim l_storeThemeCategoryInterface As LongInt = p_storeThemeCategoryInterface
     ThemeValidation__uset_fileAbPath(this_, AbPath__new_2(jr_concat(jm_toString_0(jm_getRootFilePath_0(l_storeThemeCategoryInterface)), jm_toString_0(ThemeValidation__uget_categoryAbPath(this_))), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())))
     If (jexc <> 0) Then
@@ -276,7 +276,7 @@ Function ThemeValidation__m_getCssStyleValidation_0(ByVal this_ As LongInt) As L
         If (jexc <> 0) Then
             Return 0
         End If
-        Dim l_document As LongInt = DomDocumentHelper__s_create_1__hU(jm_get_1__hO(l_cryptFileReader, l_cssStyleFileAbPath))
+        Dim l_document As LongInt = DomDocumentHelper__s_create_1__hU(jm_get_1__hO__xAbPath(l_cryptFileReader, l_cssStyleFileAbPath))
         If (jexc <> 0) Then
             Return 0
         End If
@@ -364,7 +364,7 @@ Function ThemeValidation__m_toValidationInfoDoc_0(ByVal this_ As LongInt) As Lon
     Return 0
     Return 0
 End Function
-Function ThemeValidation__m_toValidationInfoNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function ThemeValidation__m_toValidationInfoNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Return 0
     Return 0
@@ -425,7 +425,7 @@ Function ThemeValidation__m_toHashMap_0(ByVal this_ As LongInt) As LongInt
     Return l_hashMap
     Return 0
 End Function
-Function ThemeValidation__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function ThemeValidation__m_toXmlNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Dim l_node As LongInt = ModDomHelper__s_createNameValueNodes_3__hOSO(l_document, jgetf_NAME(ThemeData__s_getInstance_0()), jm_toHashMap_0(this_))
     If (jexc <> 0) Then
@@ -435,7 +435,7 @@ Function ThemeValidation__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_docu
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_domNodeInterface, l_document))
+    jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_domNodeInterface, l_document))
     If (jexc <> 0) Then
         Return 0
     End If

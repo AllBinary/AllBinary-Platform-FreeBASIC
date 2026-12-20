@@ -51,7 +51,7 @@ Function ABStringComponent__m_getForegroundBasicColor_0(ByVal this_ As LongInt) 
     Return jgetf_WHITE(BasicColorFactory__s_getInstance_0())
     Return 0
 End Function
-Function ABStringComponent__m_setForegroundBasicColor_1__pO(ByVal this_ As LongInt, ByVal p_foregroundBasicColor As LongInt) As LongInt
+Function ABStringComponent__m_setForegroundBasicColor_1__pO__xBasicColor(ByVal this_ As LongInt, ByVal p_foregroundBasicColor As LongInt) As LongInt
     Dim l_foregroundBasicColor As LongInt = p_foregroundBasicColor
     Return 0
 End Function

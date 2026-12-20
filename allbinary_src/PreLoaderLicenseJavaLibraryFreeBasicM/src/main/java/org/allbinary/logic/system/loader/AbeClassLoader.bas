@@ -159,7 +159,7 @@ Function AbeClassLoader__m_loadClass_2__pSZ(ByVal this_ As LongInt, ByVal p_name
                     Exit Do
                 End If
             End If
-            l_myClass = AbeClassLoader__u_defineClass_4__hSAII(this_, l_name, l_classBytes, 0, jr_alen(l_classBytes))
+            l_myClass = AbeClassLoader__u_defineClass_4__hSAII__xString_byteA_int_int(this_, l_name, l_classBytes, 0, jr_alen(l_classBytes))
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -169,7 +169,7 @@ Function AbeClassLoader__m_loadClass_2__pSZ(ByVal this_ As LongInt, ByVal p_name
                     Exit Do
                 End If
             End If
-            jm_put_2__hSO(AbeClassLoader__sget_classes(), l_name, l_myClass)
+            jm_put_2__hSO__xString_Class(AbeClassLoader__sget_classes(), l_name, l_myClass)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -179,7 +179,7 @@ Function AbeClassLoader__m_loadClass_2__pSZ(ByVal this_ As LongInt, ByVal p_name
                 Exit Do
             End If
         End If
-        AbeClassLoader__u_resolveClass_1__hO(this_, l_myClass)
+        AbeClassLoader__u_resolveClass_1__hO__xClass(this_, l_myClass)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -222,7 +222,7 @@ Function AbeClassLoader__m_loadClassBytesFromFile_1__pS(ByVal this_ As LongInt, 
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_decrypted As LongInt = jm_decrypt_2__hOS(AbeClassLoader__uget_abCryptUtil(this_), l_in, AbeClassLoader__uget_key(this_))
+        Dim l_decrypted As LongInt = jm_decrypt_2__hOS__xFileInputStream_String(AbeClassLoader__uget_abCryptUtil(this_), l_in, AbeClassLoader__uget_key(this_))
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -238,7 +238,7 @@ Function AbeClassLoader__m_loadClassBytesFromFile_1__pS(ByVal this_ As LongInt, 
                 Return 0
             End If
         End If
-        jm_close_1__hO(StreamUtil__s_getInstance_0(), l_in)
+        jm_close_1__hO__xFileInputStream(StreamUtil__s_getInstance_0(), l_in)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -332,7 +332,7 @@ Function AbeClassLoader__m_oldLoadClass_2__pSZ(ByVal this_ As LongInt, ByVal p_n
                     Exit Do
                 End If
             End If
-            l_myClass = AbeClassLoader__u_defineClass_4__hSAII(this_, l_name, l_classBytes, 0, jr_alen(l_classBytes))
+            l_myClass = AbeClassLoader__u_defineClass_4__hSAII__xString_byteA_int_int(this_, l_name, l_classBytes, 0, jr_alen(l_classBytes))
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -342,7 +342,7 @@ Function AbeClassLoader__m_oldLoadClass_2__pSZ(ByVal this_ As LongInt, ByVal p_n
                     Exit Do
                 End If
             End If
-            jm_put_2__hSO(AbeClassLoader__sget_classes(), l_name, l_myClass)
+            jm_put_2__hSO__xString_Class(AbeClassLoader__sget_classes(), l_name, l_myClass)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -354,7 +354,7 @@ Function AbeClassLoader__m_oldLoadClass_2__pSZ(ByVal this_ As LongInt, ByVal p_n
                 End If
             End If
         End If
-        AbeClassLoader__u_resolveClass_1__hO(this_, l_myClass)
+        AbeClassLoader__u_resolveClass_1__hO__xClass(this_, l_myClass)
         If (jexc <> 0) Then
             Exit Do
         End If

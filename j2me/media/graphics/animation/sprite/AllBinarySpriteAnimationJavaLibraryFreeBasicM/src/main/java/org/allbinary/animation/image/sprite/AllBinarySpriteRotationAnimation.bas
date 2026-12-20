@@ -73,21 +73,21 @@ Function AllBinarySpriteRotationAnimation__m_previousRotation_0(ByVal this_ As L
     End If
     Return 0
 End Function
-Function AllBinarySpriteRotationAnimation__m_setFrameByDirection_1__pO(ByVal this_ As LongInt, ByVal p_direction As LongInt) As LongInt
+Function AllBinarySpriteRotationAnimation__m_setFrameByDirection_1__pO__xDirection(ByVal this_ As LongInt, ByVal p_direction As LongInt) As LongInt
     Dim l_direction As LongInt = p_direction
-    Dim l_angle As LongInt = jm_getFrameAngle_1__hO(AllBinarySpriteRotationAnimation__uget_directionUtil(this_), l_direction)
+    Dim l_angle As LongInt = jm_getFrameAngle_1__hO__xDirection(AllBinarySpriteRotationAnimation__uget_directionUtil(this_), l_direction)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_adjustFrameToAngle_1__hO(this_, l_angle)
+    jm_adjustFrameToAngle_1__hO__xAngle(this_, l_angle)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function AllBinarySpriteRotationAnimation__m_setFrameToAngle_1__pO(ByVal this_ As LongInt, ByVal p_angle As LongInt) As LongInt
+Function AllBinarySpriteRotationAnimation__m_setFrameToAngle_1__pO__xAngle(ByVal this_ As LongInt, ByVal p_angle As LongInt) As LongInt
     Dim l_angle As LongInt = p_angle
-    jm_adjustFrameToAngle_1__hO(this_, l_angle)
+    jm_adjustFrameToAngle_1__hO__xAngle(this_, l_angle)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -105,7 +105,7 @@ Function AllBinarySpriteRotationAnimation__m_setFrame_1__pI(ByVal this_ As LongI
     End If
     Return 0
 End Function
-Function AllBinarySpriteRotationAnimation__m_adjustFrameToAngle_1__pO(ByVal this_ As LongInt, ByVal p_angle As LongInt) As LongInt
+Function AllBinarySpriteRotationAnimation__m_adjustFrameToAngle_1__pO__xAngle(ByVal this_ As LongInt, ByVal p_angle As LongInt) As LongInt
     Dim l_angle As LongInt = p_angle
     jm_adjustFrame_1__hI(this_, jm_getValue_0(l_angle))
     If (jexc <> 0) Then

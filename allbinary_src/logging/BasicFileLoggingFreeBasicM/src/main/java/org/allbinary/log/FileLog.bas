@@ -363,7 +363,7 @@ Function FileLog__s_put_4__pSOSO(ByVal p_specialMessage As LongInt, ByVal p_anyT
                 Exit Do
             End If
         End If
-        Dim l_message As LongInt = jm_get_4__hSSSO(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception)
+        Dim l_message As LongInt = jm_get_4__hSSSO__xString_String_String_Throwable(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -437,7 +437,7 @@ Function FileLog__s_put_4__pSSSO(ByVal p_specialMessage As LongInt, ByVal p_clas
                 Exit Do
             End If
         End If
-        Dim l_message As LongInt = jm_get_4__hSSSO(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception)
+        Dim l_message As LongInt = jm_get_4__hSSSO__xString_String_String_Exception(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception)
         If (jexc <> 0) Then
             Exit Do
         End If

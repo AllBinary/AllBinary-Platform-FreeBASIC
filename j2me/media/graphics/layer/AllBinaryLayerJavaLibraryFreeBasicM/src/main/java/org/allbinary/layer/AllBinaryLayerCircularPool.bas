@@ -44,7 +44,7 @@ Function AllBinaryLayerCircularPool__new_0() As LongInt
     End If
     Return this_
 End Function
-Function AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__pOI(ByVal this_ As LongInt, ByVal p_allbinaryLayerFactoryInterface As LongInt, ByVal p_total As LongInt) As LongInt
+Function AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__pOI__xAllBinaryLayerFactoryInterface_int(ByVal this_ As LongInt, ByVal p_allbinaryLayerFactoryInterface As LongInt, ByVal p_total As LongInt) As LongInt
     Dim l_allbinaryLayerFactoryInterface As LongInt = p_allbinaryLayerFactoryInterface
     Dim l_total As LongInt = p_total
     AllBinaryLayerCircularPool__uset_circularIndexUtil(this_, CircularIndexUtil__s_createInstance_1__hI(l_total))

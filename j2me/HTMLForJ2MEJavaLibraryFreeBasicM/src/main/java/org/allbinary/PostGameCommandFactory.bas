@@ -59,9 +59,9 @@ Function PostGameCommandFactory__s_getInstance_0() As LongInt
     Return PostGameCommandFactory__sget_instance()
     Return 0
 End Function
-Function PostGameCommandFactory__m_addCommands_1__pO(ByVal this_ As LongInt, ByVal p_canvas As LongInt) As LongInt
+Function PostGameCommandFactory__m_addCommands_1__pO__xMyCanvas(ByVal this_ As LongInt, ByVal p_canvas As LongInt) As LongInt
     Dim l_canvas As LongInt = p_canvas
-    jm_addCommands_1__hO(MultiPlayerGameFeatureFactory__s_getInstance_0(), l_canvas)
+    jm_addCommands_1__hO__xMyCanvas(MultiPlayerGameFeatureFactory__s_getInstance_0(), l_canvas)
     If (jexc <> 0) Then
         Return 0
     End If

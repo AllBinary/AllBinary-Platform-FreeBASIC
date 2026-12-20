@@ -67,7 +67,7 @@ Function GameMotionGestureListener__new_1(ByVal p_signed As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function GameMotionGestureListener__m_onEvent_1__pO(ByVal this_ As LongInt, ByVal p_eventObject As LongInt) As LongInt
+Function GameMotionGestureListener__m_onEvent_1__pO__xAllBinaryEventObject(ByVal this_ As LongInt, ByVal p_eventObject As LongInt) As LongInt
     Dim l_eventObject As LongInt = p_eventObject
     ForcedLogUtil__s_log_2__hSO(jgetf_NOT_IMPLEMENTED(GameMotionGestureListener__uget_commonStrings(this_)), this_)
     If (jexc <> 0) Then
@@ -75,71 +75,71 @@ Function GameMotionGestureListener__m_onEvent_1__pO(ByVal this_ As LongInt, ByVa
     End If
     Return 0
 End Function
-Function GameMotionGestureListener__m_onUpMotionGestureEvent_1__pO(ByVal this_ As LongInt, ByVal p_ev As LongInt) As LongInt
+Function GameMotionGestureListener__m_onUpMotionGestureEvent_1__pO__xMotionGestureEvent(ByVal this_ As LongInt, ByVal p_ev As LongInt) As LongInt
     Dim l_ev As LongInt = p_ev
-    jm_onMotionGestureEvent_1__hO(this_, l_ev)
+    jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this_, l_ev)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function GameMotionGestureListener__m_onDownMotionGestureEvent_1__pO(ByVal this_ As LongInt, ByVal p_ev As LongInt) As LongInt
+Function GameMotionGestureListener__m_onDownMotionGestureEvent_1__pO__xMotionGestureEvent(ByVal this_ As LongInt, ByVal p_ev As LongInt) As LongInt
     Dim l_ev As LongInt = p_ev
-    jm_onMotionGestureEvent_1__hO(this_, l_ev)
+    jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this_, l_ev)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function GameMotionGestureListener__m_onLeftMotionGestureEvent_1__pO(ByVal this_ As LongInt, ByVal p_ev As LongInt) As LongInt
+Function GameMotionGestureListener__m_onLeftMotionGestureEvent_1__pO__xMotionGestureEvent(ByVal this_ As LongInt, ByVal p_ev As LongInt) As LongInt
     Dim l_ev As LongInt = p_ev
-    jm_onMotionGestureEvent_1__hO(this_, l_ev)
+    jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this_, l_ev)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function GameMotionGestureListener__m_onRightMotionGestureEvent_1__pO(ByVal this_ As LongInt, ByVal p_ev As LongInt) As LongInt
+Function GameMotionGestureListener__m_onRightMotionGestureEvent_1__pO__xMotionGestureEvent(ByVal this_ As LongInt, ByVal p_ev As LongInt) As LongInt
     Dim l_ev As LongInt = p_ev
-    jm_onMotionGestureEvent_1__hO(this_, l_ev)
+    jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this_, l_ev)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function GameMotionGestureListener__m_onDiagonalDownRightMotionGestureEvent_1__pO(ByVal this_ As LongInt, ByVal p_ev As LongInt) As LongInt
+Function GameMotionGestureListener__m_onDiagonalDownRightMotionGestureEvent_1__pO__xMotionGestureEvent(ByVal this_ As LongInt, ByVal p_ev As LongInt) As LongInt
     Dim l_ev As LongInt = p_ev
-    jm_onMotionGestureEvent_1__hO(this_, l_ev)
+    jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this_, l_ev)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function GameMotionGestureListener__m_onDiagonalDownLeftMotionGestureEvent_1__pO(ByVal this_ As LongInt, ByVal p_ev As LongInt) As LongInt
+Function GameMotionGestureListener__m_onDiagonalDownLeftMotionGestureEvent_1__pO__xMotionGestureEvent(ByVal this_ As LongInt, ByVal p_ev As LongInt) As LongInt
     Dim l_ev As LongInt = p_ev
-    jm_onMotionGestureEvent_1__hO(this_, l_ev)
+    jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this_, l_ev)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function GameMotionGestureListener__m_onDiagonalUpRightMotionGestureEvent_1__pO(ByVal this_ As LongInt, ByVal p_ev As LongInt) As LongInt
+Function GameMotionGestureListener__m_onDiagonalUpRightMotionGestureEvent_1__pO__xMotionGestureEvent(ByVal this_ As LongInt, ByVal p_ev As LongInt) As LongInt
     Dim l_ev As LongInt = p_ev
-    jm_onMotionGestureEvent_1__hO(this_, l_ev)
+    jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this_, l_ev)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function GameMotionGestureListener__m_onDiagonalUpLeftMotionGestureEvent_1__pO(ByVal this_ As LongInt, ByVal p_ev As LongInt) As LongInt
+Function GameMotionGestureListener__m_onDiagonalUpLeftMotionGestureEvent_1__pO__xMotionGestureEvent(ByVal this_ As LongInt, ByVal p_ev As LongInt) As LongInt
     Dim l_ev As LongInt = p_ev
-    jm_onMotionGestureEvent_1__hO(this_, l_ev)
+    jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this_, l_ev)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function GameMotionGestureListener__m_onPressedMotionGestureEvent_1__pO(ByVal this_ As LongInt, ByVal p_ev As LongInt) As LongInt
+Function GameMotionGestureListener__m_onPressedMotionGestureEvent_1__pO__xMotionGestureEvent(ByVal this_ As LongInt, ByVal p_ev As LongInt) As LongInt
     Dim l_ev As LongInt = p_ev
     jm_add_1__hU(GameMotionGestureListener__uget_touchGestureCollection(this_), jm_getMotionGesture_0(l_ev))
     If (jexc <> 0) Then
@@ -147,7 +147,7 @@ Function GameMotionGestureListener__m_onPressedMotionGestureEvent_1__pO(ByVal th
     End If
     Return 0
 End Function
-Function GameMotionGestureListener__m_released_1__pO(ByVal this_ As LongInt, ByVal p_ev As LongInt) As LongInt
+Function GameMotionGestureListener__m_released_1__pO__xMotionGestureEvent(ByVal this_ As LongInt, ByVal p_ev As LongInt) As LongInt
     Dim l_ev As LongInt = p_ev
     Do
         jm_add_1__hU(GameMotionGestureListener__uget_touchGestureCollection(this_), jm_getMotionGesture_0(l_ev))
@@ -189,11 +189,11 @@ Function GameMotionGestureListener__m_released_1__pO(ByVal this_ As LongInt, ByV
     End If
     Return 0
 End Function
-Function GameMotionGestureListener__m_onScrolledMotionGestureEvent_1__pO(ByVal this_ As LongInt, ByVal p_motionGestureEvent As LongInt) As LongInt
+Function GameMotionGestureListener__m_onScrolledMotionGestureEvent_1__pO__xMotionGestureEvent(ByVal this_ As LongInt, ByVal p_motionGestureEvent As LongInt) As LongInt
     Dim l_motionGestureEvent As LongInt = p_motionGestureEvent
     Return 0
 End Function
-Function GameMotionGestureListener__m_onMotionGestureEvent_1__pO(ByVal this_ As LongInt, ByVal p_ev As LongInt) As LongInt
+Function GameMotionGestureListener__m_onMotionGestureEvent_1__pO__xMotionGestureEvent(ByVal this_ As LongInt, ByVal p_ev As LongInt) As LongInt
     Dim l_ev As LongInt = p_ev
     Do
         Dim l_motionGestureInput As LongInt = jm_getMotionGesture_0(l_ev)
@@ -201,17 +201,17 @@ Function GameMotionGestureListener__m_onMotionGestureEvent_1__pO(ByVal this_ As 
             Exit Do
         End If
         If jt(jb((l_motionGestureInput = jgetf_PRESSED(TouchMotionGestureFactory__s_getInstance_0())))) Then
-            jm_onPressedMotionGestureEvent_1__hO(this_, l_ev)
+            jm_onPressedMotionGestureEvent_1__hO__xMotionGestureEvent(this_, l_ev)
             If (jexc <> 0) Then
                 Exit Do
             End If
         ElseIf jt(jb((l_motionGestureInput = jgetf_RELEASED(TouchMotionGestureFactory__s_getInstance_0())))) Then
-            jm_released_1__hO(this_, l_ev)
+            jm_released_1__hO__xMotionGestureEvent(this_, l_ev)
             If (jexc <> 0) Then
                 Exit Do
             End If
         Else
-            jm_add_1__hO(GameMotionGestureListener__uget_motionGestureCollection(this_), l_motionGestureInput)
+            jm_add_1__hO__xMotionGestureInput(GameMotionGestureListener__uget_motionGestureCollection(this_), l_motionGestureInput)
             If (jexc <> 0) Then
                 Exit Do
             End If

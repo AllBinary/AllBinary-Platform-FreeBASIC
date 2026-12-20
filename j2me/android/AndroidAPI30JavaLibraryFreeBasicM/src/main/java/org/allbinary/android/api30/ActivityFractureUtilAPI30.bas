@@ -59,7 +59,7 @@ Function ActivityFractureUtilAPI30__s_getInstance_0() As LongInt
     Return ActivityFractureUtilAPI30__sget_instance30()
     Return 0
 End Function
-Function ActivityFractureUtilAPI30__m_setFullScreen_1__pO(ByVal this_ As LongInt, ByVal p_activity As LongInt) As LongInt
+Function ActivityFractureUtilAPI30__m_setFullScreen_1__pO__xActivity(ByVal this_ As LongInt, ByVal p_activity As LongInt) As LongInt
     Dim l_activity As LongInt = p_activity
     Dim l_window As LongInt = jm_getWindow_0(l_activity)
     If (jexc <> 0) Then

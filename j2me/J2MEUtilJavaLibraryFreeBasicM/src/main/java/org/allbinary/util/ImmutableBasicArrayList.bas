@@ -48,7 +48,7 @@ Function ImmutableBasicArrayList__new_2(ByVal p_name As LongInt, ByVal p_size As
     End If
     Return this_
 End Function
-Function ImmutableBasicArrayList__m_add_1__pO(ByVal this_ As LongInt, ByVal p_e As LongInt) As LongInt
+Function ImmutableBasicArrayList__m_add_1__pO__xAny(ByVal this_ As LongInt, ByVal p_e As LongInt) As LongInt
     Dim l_e As LongInt = p_e
     ForcedLogUtil__s_log_2__hSO(ImmutableBasicArrayList__uget_name(this_), this_)
     If (jexc <> 0) Then
@@ -57,7 +57,7 @@ Function ImmutableBasicArrayList__m_add_1__pO(ByVal this_ As LongInt, ByVal p_e 
     Return 1
     Return 0
 End Function
-Function ImmutableBasicArrayList__m_addAt_2__pIO(ByVal this_ As LongInt, ByVal p_index As LongInt, ByVal p_element As LongInt) As LongInt
+Function ImmutableBasicArrayList__m_addAt_2__pIO__xint_Any(ByVal this_ As LongInt, ByVal p_index As LongInt, ByVal p_element As LongInt) As LongInt
     Dim l_index As LongInt = p_index
     Dim l_element As LongInt = p_element
     ForcedLogUtil__s_log_2__hSO(ImmutableBasicArrayList__uget_name(this_), this_)

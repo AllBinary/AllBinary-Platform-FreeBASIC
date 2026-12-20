@@ -60,7 +60,7 @@ Function AllBinaryCollisionManager__s_getInstance_0() As LongInt
     Return AllBinaryCollisionManager__sget_allBinaryCollisionManager()
     Return 0
 End Function
-Function AllBinaryCollisionManager__m_process_3__pOOI(ByVal this_ As LongInt, ByVal p_layerManager As LongInt, ByVal p_collidableInterfaceCompositeInterface As LongInt, ByVal p_startIndex As LongInt) As LongInt
+Function AllBinaryCollisionManager__m_process_3__pOOI__xLayerManager_CollidableInterfaceCompositeInterface_int(ByVal this_ As LongInt, ByVal p_layerManager As LongInt, ByVal p_collidableInterfaceCompositeInterface As LongInt, ByVal p_startIndex As LongInt) As LongInt
     Dim l_layerManager As LongInt = p_layerManager
     Dim l_collidableInterfaceCompositeInterface As LongInt = p_collidableInterfaceCompositeInterface
     Dim l_startIndex As LongInt = p_startIndex
@@ -70,12 +70,12 @@ Function AllBinaryCollisionManager__m_process_3__pOOI(ByVal this_ As LongInt, By
     End If
     Scope
         Dim l_index As LongInt = ji((l_startIndex + 1))
-        Dim jfirst_N69963 As Boolean = True
+        Dim jfirst_N69978 As Boolean = True
         Do
-            If (Not jfirst_N69963) Then
+            If (Not jfirst_N69978) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N69963 = False
+            jfirst_N69978 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -83,7 +83,7 @@ Function AllBinaryCollisionManager__m_process_3__pOOI(ByVal this_ As LongInt, By
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_collide_3__hOOO(this_, l_layerManager, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2)
+            jm_collide_3__hOOO__xLayerManager_CollidableInterfaceCompositeInterface_CollidableInterfaceCompositeInterface(this_, l_layerManager, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -94,7 +94,7 @@ Function AllBinaryCollisionManager__m_process_3__pOOI(ByVal this_ As LongInt, By
     End If
     Return 0
 End Function
-Function AllBinaryCollisionManager__m_collide_3__pOOO(ByVal this_ As LongInt, ByVal p_layerManager As LongInt, ByVal p_collidableInterfaceCompositeInterface As LongInt, ByVal p_collidableInterfaceCompositeInterface2 As LongInt) As LongInt
+Function AllBinaryCollisionManager__m_collide_3__pOOO__xLayerManager_CollidableInterfaceCompositeInterface_CollidableInterfaceCompositeInterface(ByVal this_ As LongInt, ByVal p_layerManager As LongInt, ByVal p_collidableInterfaceCompositeInterface As LongInt, ByVal p_collidableInterfaceCompositeInterface2 As LongInt) As LongInt
     Dim l_layerManager As LongInt = p_layerManager
     Dim l_collidableInterfaceCompositeInterface As LongInt = p_collidableInterfaceCompositeInterface
     Dim l_collidableInterfaceCompositeInterface2 As LongInt = p_collidableInterfaceCompositeInterface2
@@ -106,13 +106,13 @@ Function AllBinaryCollisionManager__m_collide_3__pOOO(ByVal this_ As LongInt, By
     If (jexc <> 0) Then
         Return 0
     End If
-    If jt(jm_isCollidable_1__hO(l_collidableBase2, l_collidableInterfaceCompositeInterface)) Then
-        If jt(jm_isCollisionInterface_2__hOO(l_collidableBase, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2)) Then
-            jm_collideInterface_2__hOO(l_collidableBase, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2)
+    If jt(jm_isCollidable_1__hO__xCollidableCompositeLayer(l_collidableBase2, l_collidableInterfaceCompositeInterface)) Then
+        If jt(jm_isCollisionInterface_2__hOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(l_collidableBase, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2)) Then
+            jm_collideInterface_2__hOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(l_collidableBase, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2)
             If (jexc <> 0) Then
                 Return 0
             End If
-            jm_collideInterface_2__hOO(l_collidableBase2, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface)
+            jm_collideInterface_2__hOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(l_collidableBase2, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface)
             If (jexc <> 0) Then
                 Return 0
             End If

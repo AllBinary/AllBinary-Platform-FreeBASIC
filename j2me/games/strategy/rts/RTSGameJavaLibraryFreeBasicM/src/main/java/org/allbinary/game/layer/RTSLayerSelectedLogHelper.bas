@@ -76,7 +76,7 @@ Function RTSLayerSelectedLogHelper__s_getInstance_0() As LongInt
     Return RTSLayerSelectedLogHelper__sget_instanceC()
     Return 0
 End Function
-Function RTSLayerSelectedLogHelper__m_setClosestGeographicMapCellHistory_2__pOO(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt, ByVal p_pathsList As LongInt) As LongInt
+Function RTSLayerSelectedLogHelper__m_setClosestGeographicMapCellHistory_2__pOO__xPathFindingLayerInterface_BasicArrayList(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt, ByVal p_pathsList As LongInt) As LongInt
     Dim l_associatedAdvancedRTSGameLayer As LongInt = p_associatedAdvancedRTSGameLayer
     Dim l_pathsList As LongInt = p_pathsList
     Dim l_stringBuffer As LongInt = StringMaker__new_0()
@@ -103,7 +103,7 @@ Function RTSLayerSelectedLogHelper__m_setClosestGeographicMapCellHistory_2__pOO(
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), l_pathsList))
+    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xBasicArrayList(StringUtil__s_getInstance_0(), l_pathsList))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -113,7 +113,7 @@ Function RTSLayerSelectedLogHelper__m_setClosestGeographicMapCellHistory_2__pOO(
     End If
     Return 0
 End Function
-Function RTSLayerSelectedLogHelper__m_trackTo_5__pOOIIS(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt, ByVal p_nextUnvisitedPathGeographicMapCellPosition As LongInt, ByVal p_dx As LongInt, ByVal p_dy As LongInt, ByVal p_reason As LongInt) As LongInt
+Function RTSLayerSelectedLogHelper__m_trackTo_5__pOOIIS__xPathFindingLayerInterface_GeographicMapCellPosition_int_int_String(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt, ByVal p_nextUnvisitedPathGeographicMapCellPosition As LongInt, ByVal p_dx As LongInt, ByVal p_dy As LongInt, ByVal p_reason As LongInt) As LongInt
     Dim l_associatedAdvancedRTSGameLayer As LongInt = p_associatedAdvancedRTSGameLayer
     Dim l_nextUnvisitedPathGeographicMapCellPosition As LongInt = p_nextUnvisitedPathGeographicMapCellPosition
     Dim l_dx As LongInt = p_dx
@@ -131,7 +131,7 @@ Function RTSLayerSelectedLogHelper__m_trackTo_5__pOOIIS(ByVal this_ As LongInt, 
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), l_nextUnvisitedPathGeographicMapCellPosition))
+    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xGeographicMapCellPosition(StringUtil__s_getInstance_0(), l_nextUnvisitedPathGeographicMapCellPosition))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -169,7 +169,7 @@ Function RTSLayerSelectedLogHelper__m_trackTo_5__pOOIIS(ByVal this_ As LongInt, 
     End If
     Return 0
 End Function
-Function RTSLayerSelectedLogHelper__m_turnTo_8__pOIIOIOZI(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt, ByVal p_dx As LongInt, ByVal p_dy As LongInt, ByVal p_angleInfo As LongInt, ByVal p_angle As LongInt, ByVal p_movementAngle As LongInt, ByVal p_evading As LongInt, ByVal p_targetAngle As LongInt) As LongInt
+Function RTSLayerSelectedLogHelper__m_turnTo_8__pOIIOIOZI__xPathFindingLayerInterface_int_int_AngleInfo_int_NamedAngle_boolean_int(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt, ByVal p_dx As LongInt, ByVal p_dy As LongInt, ByVal p_angleInfo As LongInt, ByVal p_angle As LongInt, ByVal p_movementAngle As LongInt, ByVal p_evading As LongInt, ByVal p_targetAngle As LongInt) As LongInt
     Dim l_associatedAdvancedRTSGameLayer As LongInt = p_associatedAdvancedRTSGameLayer
     Dim l_dx As LongInt = p_dx
     Dim l_dy As LongInt = p_dy
@@ -262,7 +262,7 @@ Function RTSLayerSelectedLogHelper__m_turnTo_8__pOIIOIOZI(ByVal this_ As LongInt
     End If
     Return 0
 End Function
-Function RTSLayerSelectedLogHelper__m_doneMoving_1__pO(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt) As LongInt
+Function RTSLayerSelectedLogHelper__m_doneMoving_1__pO__xPathFindingLayerInterface(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt) As LongInt
     Dim l_associatedAdvancedRTSGameLayer As LongInt = p_associatedAdvancedRTSGameLayer
     jm_putF_3__hSOS(RTSLayerSelectedLogHelper__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jr_str(!" steering - done moving 0,0"))), this_, RTSLayerSelectedLogHelper__uget_TRACKTO_TURNTO(this_))
     If (jexc <> 0) Then
@@ -270,7 +270,7 @@ Function RTSLayerSelectedLogHelper__m_doneMoving_1__pO(ByVal this_ As LongInt, B
     End If
     Return 0
 End Function
-Function RTSLayerSelectedLogHelper__m_closeEnough_1__pO(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt) As LongInt
+Function RTSLayerSelectedLogHelper__m_closeEnough_1__pO__xPathFindingLayerInterface(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt) As LongInt
     Dim l_associatedAdvancedRTSGameLayer As LongInt = p_associatedAdvancedRTSGameLayer
     jm_putF_3__hSOS(RTSLayerSelectedLogHelper__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jr_str(!" steering - close enough"))), this_, RTSLayerSelectedLogHelper__uget_TRACKTO_TURNTO(this_))
     If (jexc <> 0) Then
@@ -278,7 +278,7 @@ Function RTSLayerSelectedLogHelper__m_closeEnough_1__pO(ByVal this_ As LongInt, 
     End If
     Return 0
 End Function
-Function RTSLayerSelectedLogHelper__m_movingLeft_1__pO(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt) As LongInt
+Function RTSLayerSelectedLogHelper__m_movingLeft_1__pO__xPathFindingLayerInterface(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt) As LongInt
     Dim l_associatedAdvancedRTSGameLayer As LongInt = p_associatedAdvancedRTSGameLayer
     jm_putF_3__hSOS(RTSLayerSelectedLogHelper__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jr_str(!" steering - allow movingLeft"))), this_, RTSLayerSelectedLogHelper__uget_TRACKTO_TURNTO(this_))
     If (jexc <> 0) Then
@@ -286,7 +286,7 @@ Function RTSLayerSelectedLogHelper__m_movingLeft_1__pO(ByVal this_ As LongInt, B
     End If
     Return 0
 End Function
-Function RTSLayerSelectedLogHelper__m_movingRight_1__pO(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt) As LongInt
+Function RTSLayerSelectedLogHelper__m_movingRight_1__pO__xPathFindingLayerInterface(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt) As LongInt
     Dim l_associatedAdvancedRTSGameLayer As LongInt = p_associatedAdvancedRTSGameLayer
     jm_putF_3__hSOS(RTSLayerSelectedLogHelper__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jr_str(!" steering - allow movingRight"))), this_, RTSLayerSelectedLogHelper__uget_TRACKTO_TURNTO(this_))
     If (jexc <> 0) Then
@@ -294,7 +294,7 @@ Function RTSLayerSelectedLogHelper__m_movingRight_1__pO(ByVal this_ As LongInt, 
     End If
     Return 0
 End Function
-Function RTSLayerSelectedLogHelper__m_movingUp_1__pO(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt) As LongInt
+Function RTSLayerSelectedLogHelper__m_movingUp_1__pO__xPathFindingLayerInterface(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt) As LongInt
     Dim l_associatedAdvancedRTSGameLayer As LongInt = p_associatedAdvancedRTSGameLayer
     jm_putF_3__hSOS(RTSLayerSelectedLogHelper__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jr_str(!" steering - allow movingUp"))), this_, RTSLayerSelectedLogHelper__uget_TRACKTO_TURNTO(this_))
     If (jexc <> 0) Then
@@ -302,7 +302,7 @@ Function RTSLayerSelectedLogHelper__m_movingUp_1__pO(ByVal this_ As LongInt, ByV
     End If
     Return 0
 End Function
-Function RTSLayerSelectedLogHelper__m_movingDown_1__pO(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt) As LongInt
+Function RTSLayerSelectedLogHelper__m_movingDown_1__pO__xPathFindingLayerInterface(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt) As LongInt
     Dim l_associatedAdvancedRTSGameLayer As LongInt = p_associatedAdvancedRTSGameLayer
     jm_putF_3__hSOS(RTSLayerSelectedLogHelper__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jr_str(!" steering - allow movingDown"))), this_, RTSLayerSelectedLogHelper__uget_TRACKTO_TURNTO(this_))
     If (jexc <> 0) Then
@@ -310,7 +310,7 @@ Function RTSLayerSelectedLogHelper__m_movingDown_1__pO(ByVal this_ As LongInt, B
     End If
     Return 0
 End Function
-Function RTSLayerSelectedLogHelper__m_currentMoveEnded_1__pO(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt) As LongInt
+Function RTSLayerSelectedLogHelper__m_currentMoveEnded_1__pO__xPathFindingLayerInterface(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt) As LongInt
     Dim l_associatedAdvancedRTSGameLayer As LongInt = p_associatedAdvancedRTSGameLayer
     jm_putF_3__hSOS(RTSLayerSelectedLogHelper__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jr_str(!" steering - correct angle, but movement not needed for current deltas so reseting movement angle"))), this_, RTSLayerSelectedLogHelper__uget_TRACKTO_TURNTO(this_))
     If (jexc <> 0) Then
@@ -318,7 +318,7 @@ Function RTSLayerSelectedLogHelper__m_currentMoveEnded_1__pO(ByVal this_ As Long
     End If
     Return 0
 End Function
-Function RTSLayerSelectedLogHelper__m_evade_1__pO(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt) As LongInt
+Function RTSLayerSelectedLogHelper__m_evade_1__pO__xPathFindingLayerInterface(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt) As LongInt
     Dim l_associatedAdvancedRTSGameLayer As LongInt = p_associatedAdvancedRTSGameLayer
     jm_putF_3__hSOS(RTSLayerSelectedLogHelper__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jr_str(!" steering - evade"))), this_, RTSLayerSelectedLogHelper__uget_TRACKTO_TURNTO(this_))
     If (jexc <> 0) Then
@@ -326,7 +326,7 @@ Function RTSLayerSelectedLogHelper__m_evade_1__pO(ByVal this_ As LongInt, ByVal 
     End If
     Return 0
 End Function
-Function RTSLayerSelectedLogHelper__m_rotateLeft_1__pO(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt) As LongInt
+Function RTSLayerSelectedLogHelper__m_rotateLeft_1__pO__xPathFindingLayerInterface(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt) As LongInt
     Dim l_associatedAdvancedRTSGameLayer As LongInt = p_associatedAdvancedRTSGameLayer
     jm_putF_3__hSOS(RTSLayerSelectedLogHelper__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jr_str(!" steering - rotating left"))), this_, RTSLayerSelectedLogHelper__uget_TRACKTO_TURNTO(this_))
     If (jexc <> 0) Then
@@ -334,7 +334,7 @@ Function RTSLayerSelectedLogHelper__m_rotateLeft_1__pO(ByVal this_ As LongInt, B
     End If
     Return 0
 End Function
-Function RTSLayerSelectedLogHelper__m_rotateRight_1__pO(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt) As LongInt
+Function RTSLayerSelectedLogHelper__m_rotateRight_1__pO__xPathFindingLayerInterface(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt) As LongInt
     Dim l_associatedAdvancedRTSGameLayer As LongInt = p_associatedAdvancedRTSGameLayer
     jm_putF_3__hSOS(RTSLayerSelectedLogHelper__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jr_str(!" steering - rotating right"))), this_, RTSLayerSelectedLogHelper__uget_TRACKTO_TURNTO(this_))
     If (jexc <> 0) Then
@@ -342,7 +342,7 @@ Function RTSLayerSelectedLogHelper__m_rotateRight_1__pO(ByVal this_ As LongInt, 
     End If
     Return 0
 End Function
-Function RTSLayerSelectedLogHelper__m_handle_2__pOO(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt, ByVal p_movementAngle As LongInt) As LongInt
+Function RTSLayerSelectedLogHelper__m_handle_2__pOO__xPathFindingLayerInterface_NamedAngle(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt, ByVal p_movementAngle As LongInt) As LongInt
     Dim l_associatedAdvancedRTSGameLayer As LongInt = p_associatedAdvancedRTSGameLayer
     Dim l_movementAngle As LongInt = p_movementAngle
     jm_putF_3__hSOS(RTSLayerSelectedLogHelper__uget_logUtil(this_), jm_toString_0(jm_appendshort_1__hI(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jr_str(!" steering - movementAngle: ")), jgetf_name(l_movementAngle)), jgetf_FORWARD_SLASH(RTSLayerSelectedLogHelper__uget_commonSeps(this_))), jm_getValue_0(l_movementAngle))), this_, RTSLayerSelectedLogHelper__uget_TRACKTO_TURNTO(this_))
@@ -351,7 +351,7 @@ Function RTSLayerSelectedLogHelper__m_handle_2__pOO(ByVal this_ As LongInt, ByVa
     End If
     Return 0
 End Function
-Function RTSLayerSelectedLogHelper__m_noRotation_1__pO(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt) As LongInt
+Function RTSLayerSelectedLogHelper__m_noRotation_1__pO__xPathFindingLayerInterface(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt) As LongInt
     Dim l_associatedAdvancedRTSGameLayer As LongInt = p_associatedAdvancedRTSGameLayer
     jm_putF_3__hSOS(RTSLayerSelectedLogHelper__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jr_str(!" steering - Do not rotate"))), this_, RTSLayerSelectedLogHelper__uget_TRACKTO_TURNTO(this_))
     If (jexc <> 0) Then
@@ -359,7 +359,7 @@ Function RTSLayerSelectedLogHelper__m_noRotation_1__pO(ByVal this_ As LongInt, B
     End If
     Return 0
 End Function
-Function RTSLayerSelectedLogHelper__m_notOnPath_4__pOOOO(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt, ByVal p_geographicMapCellHistory As LongInt, ByVal p_currentGeographicMapCellPosition As LongInt, ByVal p_pathList As LongInt) As LongInt
+Function RTSLayerSelectedLogHelper__m_notOnPath_4__pOOOO__xPathFindingLayerInterface_GeographicMapCellHistory_GeographicMapCellPosition_BasicArrayList(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt, ByVal p_geographicMapCellHistory As LongInt, ByVal p_currentGeographicMapCellPosition As LongInt, ByVal p_pathList As LongInt) As LongInt
     Dim l_associatedAdvancedRTSGameLayer As LongInt = p_associatedAdvancedRTSGameLayer
     Dim l_geographicMapCellHistory As LongInt = p_geographicMapCellHistory
     Dim l_currentGeographicMapCellPosition As LongInt = p_currentGeographicMapCellPosition
@@ -368,7 +368,7 @@ Function RTSLayerSelectedLogHelper__m_notOnPath_4__pOOOO(ByVal this_ As LongInt,
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_putF_3__hSOS(RTSLayerSelectedLogHelper__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jgetf_SPACE(CommonSeps__s_getInstance_0())), jm_getTotalVisited_0(l_geographicMapCellHistory)), jgetf_SPACE(CommonSeps__s_getInstance_0())), jm_toString_1__hO(l_stringUtil, l_currentGeographicMapCellPosition)), jr_str(!" - trying to move but not on path: ")), jm_toString_1__hO(l_stringUtil, l_pathList))), this_, jr_str(!"turnTo"))
+    jm_putF_3__hSOS(RTSLayerSelectedLogHelper__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jgetf_SPACE(CommonSeps__s_getInstance_0())), jm_getTotalVisited_0(l_geographicMapCellHistory)), jgetf_SPACE(CommonSeps__s_getInstance_0())), jm_toString_1__hO__xGeographicMapCellPosition(l_stringUtil, l_currentGeographicMapCellPosition)), jr_str(!" - trying to move but not on path: ")), jm_toString_1__hO__xBasicArrayList(l_stringUtil, l_pathList))), this_, jr_str(!"turnTo"))
     If (jexc <> 0) Then
         Return 0
     End If

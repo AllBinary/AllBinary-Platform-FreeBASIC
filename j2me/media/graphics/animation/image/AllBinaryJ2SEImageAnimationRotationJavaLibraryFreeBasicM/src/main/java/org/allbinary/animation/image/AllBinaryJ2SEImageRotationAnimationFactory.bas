@@ -96,7 +96,7 @@ Function AllBinaryJ2SEImageRotationAnimationFactory__m_getInstance_1__pI(ByVal t
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_scaledImage As LongInt = jm_createImage_5__hOIIII(AllBinaryJ2SEImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil(this_), l_canvasImage, jgetf_width(AllBinaryJ2SEImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this_)), jgetf_height(AllBinaryJ2SEImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this_)), jgetf_scaleWidth(AllBinaryJ2SEImageRotationAnimationFactory__uget_scaleProperties(this_)), jgetf_scaleHeight(AllBinaryJ2SEImageRotationAnimationFactory__uget_scaleProperties(this_)))
+    Dim l_scaledImage As LongInt = jm_createImage_5__hOIIII__xImage_int_int_int_int(AllBinaryJ2SEImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil(this_), l_canvasImage, jgetf_width(AllBinaryJ2SEImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this_)), jgetf_height(AllBinaryJ2SEImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this_)), jgetf_scaleWidth(AllBinaryJ2SEImageRotationAnimationFactory__uget_scaleProperties(this_)), jgetf_scaleHeight(AllBinaryJ2SEImageRotationAnimationFactory__uget_scaleProperties(this_)))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -104,11 +104,11 @@ Function AllBinaryJ2SEImageRotationAnimationFactory__m_getInstance_1__pI(ByVal t
     If (jexc <> 0) Then
         Return 0
     End If
-    l_scaledImage = jm_addImage_1__hO(l_openGLUtil, l_scaledImage)
+    l_scaledImage = jm_addImage_1__hO__xImage(l_openGLUtil, l_scaledImage)
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_copyOfScaledImage As LongInt = jm_createImageForRotation_1__hO(l_imageCopyUtil, l_scaledImage)
+    Dim l_copyOfScaledImage As LongInt = jm_createImageForRotation_1__hO__xImage(l_imageCopyUtil, l_scaledImage)
     If (jexc <> 0) Then
         Return 0
     End If

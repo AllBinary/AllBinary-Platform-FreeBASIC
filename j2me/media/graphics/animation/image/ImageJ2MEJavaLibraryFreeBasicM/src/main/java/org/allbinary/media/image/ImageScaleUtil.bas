@@ -60,7 +60,7 @@ Function ImageScaleUtil__new_0() As LongInt
     End If
     Return this_
 End Function
-Function ImageScaleUtil__m_createImage2_7__pOODDDDZ(ByVal this_ As LongInt, ByVal p_imageCache As LongInt, ByVal p_originalImage As LongInt, ByVal p_scaleNominatorX As LongInt, ByVal p_scaleDenominatorX As LongInt, ByVal p_scaleNominatorY As LongInt, ByVal p_scaleDenominatorY As LongInt, ByVal p_cached As LongInt) As LongInt
+Function ImageScaleUtil__m_createImage2_7__pOODDDDZ__xImageCache_Image_float_float_float_float_boolean(ByVal this_ As LongInt, ByVal p_imageCache As LongInt, ByVal p_originalImage As LongInt, ByVal p_scaleNominatorX As LongInt, ByVal p_scaleDenominatorX As LongInt, ByVal p_scaleNominatorY As LongInt, ByVal p_scaleDenominatorY As LongInt, ByVal p_cached As LongInt) As LongInt
     Dim l_imageCache As LongInt = p_imageCache
     Dim l_originalImage As LongInt = p_originalImage
     Dim l_scaleNominatorX As LongInt = p_scaleNominatorX
@@ -68,10 +68,10 @@ Function ImageScaleUtil__m_createImage2_7__pOODDDDZ(ByVal this_ As LongInt, ByVa
     Dim l_scaleNominatorY As LongInt = p_scaleNominatorY
     Dim l_scaleDenominatorY As LongInt = p_scaleDenominatorY
     Dim l_cached As LongInt = p_cached
-    Return jm_createImage3_8__hOODDDDZZ(this_, l_imageCache, l_originalImage, l_scaleNominatorX, l_scaleDenominatorX, l_scaleNominatorY, l_scaleDenominatorY, l_cached, 1)
+    Return jm_createImage3_8__hOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean(this_, l_imageCache, l_originalImage, l_scaleNominatorX, l_scaleDenominatorX, l_scaleNominatorY, l_scaleDenominatorY, l_cached, 1)
     Return 0
 End Function
-Function ImageScaleUtil__m_createImage3_8__pOODDDDZZ(ByVal this_ As LongInt, ByVal p_imageCache As LongInt, ByVal p_originalImage As LongInt, ByVal p_scaleNominatorX As LongInt, ByVal p_scaleDenominatorX As LongInt, ByVal p_scaleNominatorY As LongInt, ByVal p_scaleDenominatorY As LongInt, ByVal p_cached As LongInt, ByVal p_mutable As LongInt) As LongInt
+Function ImageScaleUtil__m_createImage3_8__pOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean(ByVal this_ As LongInt, ByVal p_imageCache As LongInt, ByVal p_originalImage As LongInt, ByVal p_scaleNominatorX As LongInt, ByVal p_scaleDenominatorX As LongInt, ByVal p_scaleNominatorY As LongInt, ByVal p_scaleDenominatorY As LongInt, ByVal p_cached As LongInt, ByVal p_mutable As LongInt) As LongInt
     Dim l_imageCache As LongInt = p_imageCache
     Dim l_originalImage As LongInt = p_originalImage
     Dim l_scaleNominatorX As LongInt = p_scaleNominatorX

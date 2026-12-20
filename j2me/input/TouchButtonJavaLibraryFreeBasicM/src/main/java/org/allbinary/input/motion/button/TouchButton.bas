@@ -90,17 +90,17 @@ Function TouchButton__new_7(ByVal p_touchButtonInput As LongInt, ByVal p_animati
     End If
     Return this_
 End Function
-Function TouchButton__m_paintHint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function TouchButton__m_paintHint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
-    jm_paintXY_3__hOII(TouchButton__uget_hintAnimationInterface(this_), l_graphics, TouchButton__uget_animationX(this_), TouchButton__uget_hintAnimationY(this_))
+    jm_paintXY_3__hOII__xGraphics_int_int(TouchButton__uget_hintAnimationInterface(this_), l_graphics, TouchButton__uget_animationX(this_), TouchButton__uget_hintAnimationY(this_))
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function TouchButton__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function TouchButton__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
-    jm_paintXY_3__hOII(TouchButton__uget_animationInterface(this_), l_graphics, TouchButton__uget_animationX(this_), TouchButton__uget_animationY(this_))
+    jm_paintXY_3__hOII__xGraphics_int_int(TouchButton__uget_animationInterface(this_), l_graphics, TouchButton__uget_animationX(this_), TouchButton__uget_animationY(this_))
     If (jexc <> 0) Then
         Return 0
     End If

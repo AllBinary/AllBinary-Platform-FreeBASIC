@@ -43,7 +43,7 @@ Function PathFinderGraphVisitorBase__new_0() As LongInt
     End If
     Return this_
 End Function
-Function PathFinderGraphVisitorBase__m_visit_3__pOOO(ByVal this_ As LongInt, ByVal p_graph As LongInt, ByVal p_startPathFindingNodeList As LongInt, ByVal p_endPathFindingNodeList As LongInt) As LongInt
+Function PathFinderGraphVisitorBase__m_visit_3__pOOO__xAny_BasicArrayList_BasicArrayList(ByVal this_ As LongInt, ByVal p_graph As LongInt, ByVal p_startPathFindingNodeList As LongInt, ByVal p_endPathFindingNodeList As LongInt) As LongInt
     Dim l_graph As LongInt = p_graph
     Dim l_startPathFindingNodeList As LongInt = p_startPathFindingNodeList
     Dim l_endPathFindingNodeList As LongInt = p_endPathFindingNodeList
@@ -53,7 +53,7 @@ Function PathFinderGraphVisitorBase__m_visit_3__pOOO(ByVal this_ As LongInt, ByV
     End If
     Return 0
 End Function
-Function PathFinderGraphVisitorBase__m_fixPath_3__pOOO(ByVal this_ As LongInt, ByVal p_startPathFindingNodeList As LongInt, ByVal p_endPathFindingNodeList As LongInt, ByVal p_pathList As LongInt) As LongInt
+Function PathFinderGraphVisitorBase__m_fixPath_3__pOOO__xBasicArrayList_BasicArrayList_BasicArrayList(ByVal this_ As LongInt, ByVal p_startPathFindingNodeList As LongInt, ByVal p_endPathFindingNodeList As LongInt, ByVal p_pathList As LongInt) As LongInt
     Dim l_startPathFindingNodeList As LongInt = p_startPathFindingNodeList
     Dim l_endPathFindingNodeList As LongInt = p_endPathFindingNodeList
     Dim l_pathList As LongInt = p_pathList
@@ -63,7 +63,7 @@ Function PathFinderGraphVisitorBase__m_fixPath_3__pOOO(ByVal this_ As LongInt, B
     End If
     Return 0
 End Function
-Function PathFinderGraphVisitorBase__m_isValid_1__pO(ByVal this_ As LongInt, ByVal p_graphPath As LongInt) As LongInt
+Function PathFinderGraphVisitorBase__m_isValid_1__pO__xAny(ByVal this_ As LongInt, ByVal p_graphPath As LongInt) As LongInt
     Dim l_graphPath As LongInt = p_graphPath
     jthrow(RuntimeException__new_0())
     If (jexc <> 0) Then
@@ -71,7 +71,7 @@ Function PathFinderGraphVisitorBase__m_isValid_1__pO(ByVal this_ As LongInt, ByV
     End If
     Return 0
 End Function
-Function PathFinderGraphVisitorBase__m_getInvalidReason_1__pO(ByVal this_ As LongInt, ByVal p_graphPath As LongInt) As LongInt
+Function PathFinderGraphVisitorBase__m_getInvalidReason_1__pO__xAny(ByVal this_ As LongInt, ByVal p_graphPath As LongInt) As LongInt
     Dim l_graphPath As LongInt = p_graphPath
     jthrow(RuntimeException__new_0())
     If (jexc <> 0) Then

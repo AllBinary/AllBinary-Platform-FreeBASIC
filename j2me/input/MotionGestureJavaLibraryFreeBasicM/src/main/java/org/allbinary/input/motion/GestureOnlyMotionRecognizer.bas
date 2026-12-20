@@ -89,7 +89,7 @@ Function GestureOnlyMotionRecognizer__m_processStartMotionEvent_4__pIIII(ByVal t
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_processPressedMotionEvent_3__hOII(GestureOnlyMotionRecognizer__uget_motionGestureRecognizer(this_), l_point, l_deviceId, l_modifiers)
+    jm_processPressedMotionEvent_3__hOII__xCustomGPoint_int_int(GestureOnlyMotionRecognizer__uget_motionGestureRecognizer(this_), l_point, l_deviceId, l_modifiers)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -112,7 +112,7 @@ Function GestureOnlyMotionRecognizer__m_processEndMotionEvent_4__pIIII(ByVal thi
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_processReleasedMotionEvent_3__hOII(GestureOnlyMotionRecognizer__uget_motionGestureRecognizer(this_), l_point, l_deviceId, l_modifiers)
+    jm_processReleasedMotionEvent_3__hOII__xCustomGPoint_int_int(GestureOnlyMotionRecognizer__uget_motionGestureRecognizer(this_), l_point, l_deviceId, l_modifiers)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -135,7 +135,7 @@ Function GestureOnlyMotionRecognizer__m_processDraggedMotionEvent_4__pIIII(ByVal
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_processDraggedMotionEvent_3__hOII(GestureOnlyMotionRecognizer__uget_motionGestureRecognizer(this_), l_point, l_deviceId, l_modifiers)
+    jm_processDraggedMotionEvent_3__hOII__xCustomGPoint_int_int(GestureOnlyMotionRecognizer__uget_motionGestureRecognizer(this_), l_point, l_deviceId, l_modifiers)
     If (jexc <> 0) Then
         Return 0
     End If

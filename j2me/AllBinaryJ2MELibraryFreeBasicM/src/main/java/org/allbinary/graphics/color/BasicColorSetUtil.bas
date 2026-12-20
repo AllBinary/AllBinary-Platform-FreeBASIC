@@ -60,7 +60,7 @@ Function BasicColorSetUtil__new_0() As LongInt
     End If
     Return this_
 End Function
-Function BasicColorSetUtil__m_setBasicColorP_2__pOO(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_basicColor As LongInt) As LongInt
+Function BasicColorSetUtil__m_setBasicColorP_2__pOO__xGraphics_BasicColor(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_basicColor As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_basicColor As LongInt = p_basicColor
     jm_setColor_1__hI(l_graphics, jm_intValue_0(l_basicColor))
@@ -69,7 +69,7 @@ Function BasicColorSetUtil__m_setBasicColorP_2__pOO(ByVal this_ As LongInt, ByVa
     End If
     Return 0
 End Function
-Function BasicColorSetUtil__m_setBasicColorP3_3__pOOI(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_basicColor As LongInt, ByVal p_value As LongInt) As LongInt
+Function BasicColorSetUtil__m_setBasicColorP3_3__pOOI__xGraphics_BasicColor_int(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_basicColor As LongInt, ByVal p_value As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_basicColor As LongInt = p_basicColor
     Dim l_value As LongInt = p_value

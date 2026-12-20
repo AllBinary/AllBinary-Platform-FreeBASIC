@@ -64,7 +64,7 @@ Function OrderProcessorUtil__s_getInstance_0() As LongInt
     Return OrderProcessorUtil__sget_instance()
     Return 0
 End Function
-Function OrderProcessorUtil__m_process_2__pSO(ByVal this_ As LongInt, ByVal p_userName As LongInt, ByVal p_order As LongInt) As LongInt
+Function OrderProcessorUtil__m_process_2__pSO__xString_Order(ByVal this_ As LongInt, ByVal p_userName As LongInt, ByVal p_order As LongInt) As LongInt
     Dim l_userName As LongInt = p_userName
     Dim l_order As LongInt = p_order
     Dim l_orderItems As LongInt = OrderItemsEntity__new_0()

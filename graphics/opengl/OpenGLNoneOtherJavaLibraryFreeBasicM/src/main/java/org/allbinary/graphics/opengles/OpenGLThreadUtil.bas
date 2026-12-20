@@ -45,7 +45,7 @@ Function OpenGLThreadUtil__s_getInstance_0() As LongInt
     Return OpenGLThreadUtil__sget_instance()
     Return 0
 End Function
-Function OpenGLThreadUtil__m_set_1__pO(ByVal this_ As LongInt, ByVal p_glSurfaceView As LongInt) As LongInt
+Function OpenGLThreadUtil__m_set_1__pO__xAny(ByVal this_ As LongInt, ByVal p_glSurfaceView As LongInt) As LongInt
     Dim l_glSurfaceView As LongInt = p_glSurfaceView
     Return 0
 End Function

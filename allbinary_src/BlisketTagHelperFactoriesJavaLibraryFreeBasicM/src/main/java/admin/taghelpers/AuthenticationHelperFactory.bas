@@ -49,7 +49,7 @@ Function AuthenticationHelperFactory__new_0() As LongInt
     End If
     Return this_
 End Function
-Function AuthenticationHelperFactory__m_getInstance_2__pOO(ByVal this_ As LongInt, ByVal p_hashMap As LongInt, ByVal p_pageContext As LongInt) As LongInt
+Function AuthenticationHelperFactory__m_getInstance_2__pOO__xHashMap_PageContext(ByVal this_ As LongInt, ByVal p_hashMap As LongInt, ByVal p_pageContext As LongInt) As LongInt
     Dim l_hashMap As LongInt = p_hashMap
     Dim l_pageContext As LongInt = p_pageContext
     Do
@@ -72,7 +72,7 @@ Function AuthenticationHelperFactory__m_getInstance_2__pOO(ByVal this_ As LongIn
     End If
     Return 0
 End Function
-Function AuthenticationHelperFactory__m_getInstance_2__pOO(ByVal this_ As LongInt, ByVal p_hashMap As LongInt, ByVal p_httpServletRequest As LongInt) As LongInt
+Function AuthenticationHelperFactory__m_getInstance_2__pOO__xHashMap_HttpServletRequest(ByVal this_ As LongInt, ByVal p_hashMap As LongInt, ByVal p_httpServletRequest As LongInt) As LongInt
     Dim l_hashMap As LongInt = p_hashMap
     Dim l_httpServletRequest As LongInt = p_httpServletRequest
     Do

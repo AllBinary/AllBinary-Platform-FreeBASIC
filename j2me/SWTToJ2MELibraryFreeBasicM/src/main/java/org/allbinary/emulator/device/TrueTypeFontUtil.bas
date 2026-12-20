@@ -81,7 +81,7 @@ Function TrueTypeFontUtil__new_0() As LongInt
     End If
     Return this_
 End Function
-Function TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_filename As LongInt, ByVal p_cellSize As LongInt, ByVal p_basicColor As LongInt) As LongInt
+Function TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO__xGL10_String_int_BasicColor(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_filename As LongInt, ByVal p_cellSize As LongInt, ByVal p_basicColor As LongInt) As LongInt
     Dim l_gl As LongInt = p_gl
     Dim l_filename As LongInt = p_filename
     Dim l_cellSize As LongInt = p_cellSize
@@ -106,7 +106,7 @@ Function TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO(ByVal this_ As LongInt, By
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                TrueTypeFontUtil__uset_fontImage(this_, jm_encapsulate_1__hO(TrueTypeFontUtil__uget_preResourceImageUtil(this_), l_image))
+                TrueTypeFontUtil__uset_fontImage(this_, jm_encapsulate_1__hO__xImage(TrueTypeFontUtil__uget_preResourceImageUtil(this_), l_image))
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -120,7 +120,7 @@ Function TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO(ByVal this_ As LongInt, By
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                TrueTypeFontUtil__uset_fontImage(this_, jm_encapsulate_1__hO(TrueTypeFontUtil__uget_preResourceImageUtil(this_), l_image))
+                TrueTypeFontUtil__uset_fontImage(this_, jm_encapsulate_1__hO__xImage(TrueTypeFontUtil__uget_preResourceImageUtil(this_), l_image))
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -134,7 +134,7 @@ Function TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO(ByVal this_ As LongInt, By
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                TrueTypeFontUtil__uset_fontImage(this_, jm_encapsulate_1__hO(TrueTypeFontUtil__uget_preResourceImageUtil(this_), l_image))
+                TrueTypeFontUtil__uset_fontImage(this_, jm_encapsulate_1__hO__xImage(TrueTypeFontUtil__uget_preResourceImageUtil(this_), l_image))
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -187,7 +187,7 @@ Function TrueTypeFontUtil__m_saveFontAtlasAsFile_0(ByVal this_ As LongInt) As Lo
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_getRGB_7__hAIIIIII(l_image, l_pixels, 0, l_width, 0, 0, l_width, l_height)
+    jm_getRGB_7__hAIIIIII__xintA_int_int_int_int_int_int(l_image, l_pixels, 0, l_width, 0, 0, l_width, l_height)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -197,12 +197,12 @@ Function TrueTypeFontUtil__m_saveFontAtlasAsFile_0(ByVal this_ As LongInt) As Lo
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N81788 As Boolean = True
+        Dim jfirst_N81920 As Boolean = True
         Do
-            If (Not jfirst_N81788) Then
+            If (Not jfirst_N81920) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N81788 = False
+            jfirst_N81920 = False
             If (Not jt(jb((l_index < jr_alen(l_pixels))))) Then
                 Exit Do
             End If
@@ -217,16 +217,16 @@ Function TrueTypeFontUtil__m_saveFontAtlasAsFile_0(ByVal this_ As LongInt) As Lo
     End If
     Scope
         Dim l_row As LongInt = 0
-        Dim jfirst_N81903 As Boolean = True
+        Dim jfirst_N82035 As Boolean = True
         Do
-            If (Not jfirst_N81903) Then
+            If (Not jfirst_N82035) Then
                 l_row = ji((l_row + 1))
             End If
-            jfirst_N81903 = False
+            jfirst_N82035 = False
             If (Not jt(jb((l_row < l_height)))) Then
                 Exit Do
             End If
-            jm_setPixels_5__hIIIAI(l_imageData, 0, l_row, l_width, l_pixels, ji((l_row * l_width)))
+            jm_setPixels_5__hIIIAI__xint_int_int_intA_int(l_imageData, 0, l_row, l_width, l_pixels, ji((l_row * l_width)))
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -249,7 +249,7 @@ Function TrueTypeFontUtil__m_saveFontAtlasAsFile_0(ByVal this_ As LongInt) As Lo
     End If
     Return 0
 End Function
-Function TrueTypeFontUtil__m_getFontBitmap_3__pSIO(ByVal this_ As LongInt, ByVal p_filename As LongInt, ByVal p_cellSize As LongInt, ByVal p_basicColor As LongInt) As LongInt
+Function TrueTypeFontUtil__m_getFontBitmap_3__pSIO__xString_int_BasicColor(ByVal this_ As LongInt, ByVal p_filename As LongInt, ByVal p_cellSize As LongInt, ByVal p_basicColor As LongInt) As LongInt
     Dim l_filename As LongInt = p_filename
     Dim l_cellSize As LongInt = p_cellSize
     Dim l_basicColor As LongInt = p_basicColor
@@ -280,12 +280,12 @@ Function TrueTypeFontUtil__m_getFontBitmap_3__pSIO(ByVal this_ As LongInt, ByVal
     Dim l_y As LongInt = 0
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N82923 As Boolean = True
+        Dim jfirst_N83055 As Boolean = True
         Do
-            If (Not jfirst_N82923) Then
+            If (Not jfirst_N83055) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N82923 = False
+            jfirst_N83055 = False
             If (Not jt(jb((l_index < TrueTypeFontUtil__uget_size(this_))))) Then
                 Exit Do
             End If
@@ -354,12 +354,12 @@ Function TrueTypeFontUtil__m_getFontWidths_2__pSI(ByVal this_ As LongInt, ByVal 
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N84071 As Boolean = True
+        Dim jfirst_N84203 As Boolean = True
         Do
-            If (Not jfirst_N84071) Then
+            If (Not jfirst_N84203) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N84071 = False
+            jfirst_N84203 = False
             If (Not jt(jb((l_index < TrueTypeFontUtil__uget_size(this_))))) Then
                 Exit Do
             End If

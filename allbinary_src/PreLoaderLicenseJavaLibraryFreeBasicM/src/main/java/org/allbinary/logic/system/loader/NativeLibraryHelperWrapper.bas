@@ -75,11 +75,11 @@ Function NativeLibraryHelperWrapper__m_load_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_constructor As LongInt = jm_getConstructor_1__hA(l_myClass, l_classes)
+    Dim l_constructor As LongInt = jm_getConstructor_1__hA__xClassA(l_myClass, l_classes)
     If (jexc <> 0) Then
         Return 0
     End If
-    NativeLibraryHelperWrapper__uset_anyType(this_, jm_newInstance_1__hA(l_constructor, l_params))
+    NativeLibraryHelperWrapper__uset_anyType(this_, jm_newInstance_1__hA__xAnyA(l_constructor, l_params))
     If (jexc <> 0) Then
         Return 0
     End If

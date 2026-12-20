@@ -53,13 +53,13 @@ Function MotionRectanglesImageInputOutput__new_0() As LongInt
     End If
     Return this_
 End Function
-Function MotionRectanglesImageInputOutput__m_save_1__pO(ByVal this_ As LongInt, ByVal p_frame As LongInt) As LongInt
+Function MotionRectanglesImageInputOutput__m_save_1__pO__xLong(ByVal this_ As LongInt, ByVal p_frame As LongInt) As LongInt
     Dim l_frame As LongInt = p_frame
     Dim l_commonStrings As LongInt = CommonStrings__s_getInstance_0()
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_motionRectanglesResultsFrameCacheable As LongInt = jm_get_1__hO((AllMotionRectanglesResultsCacheSingleton__s_getInstance_0()), l_frame)
+    Dim l_motionRectanglesResultsFrameCacheable As LongInt = jm_get_1__hO__xLong((AllMotionRectanglesResultsCacheSingleton__s_getInstance_0()), l_frame)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -68,23 +68,11 @@ Function MotionRectanglesImageInputOutput__m_save_1__pO(ByVal this_ As LongInt, 
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_save_2__hOO(this_, l_motionRectangles, l_frame)
+        jm_save_2__hOO__xMotionRectangles_Long(this_, l_motionRectangles, l_frame)
         If (jexc <> 0) Then
             Return 0
         End If
-        l_motionRectanglesResultsFrameCacheable = jm_get_1__hO((ConsolidatedMotionRectanglesResultsCacheSingleton__s_getInstance_0()), l_frame)
-        If (jexc <> 0) Then
-            Return 0
-        End If
-        l_motionRectangles = jm_getMotionRectangles_0(l_motionRectanglesResultsFrameCacheable)
-        If (jexc <> 0) Then
-            Return 0
-        End If
-        jm_save_2__hOO(this_, l_motionRectangles, l_frame)
-        If (jexc <> 0) Then
-            Return 0
-        End If
-        l_motionRectanglesResultsFrameCacheable = jm_get_1__hO((ConstrainedMotionRectanglesResultsCacheSingleton__s_getInstance_0()), l_frame)
+        l_motionRectanglesResultsFrameCacheable = jm_get_1__hO__xLong((ConsolidatedMotionRectanglesResultsCacheSingleton__s_getInstance_0()), l_frame)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -92,7 +80,19 @@ Function MotionRectanglesImageInputOutput__m_save_1__pO(ByVal this_ As LongInt, 
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_save_2__hOO(this_, l_motionRectangles, l_frame)
+        jm_save_2__hOO__xMotionRectangles_Long(this_, l_motionRectangles, l_frame)
+        If (jexc <> 0) Then
+            Return 0
+        End If
+        l_motionRectanglesResultsFrameCacheable = jm_get_1__hO__xLong((ConstrainedMotionRectanglesResultsCacheSingleton__s_getInstance_0()), l_frame)
+        If (jexc <> 0) Then
+            Return 0
+        End If
+        l_motionRectangles = jm_getMotionRectangles_0(l_motionRectanglesResultsFrameCacheable)
+        If (jexc <> 0) Then
+            Return 0
+        End If
+        jm_save_2__hOO__xMotionRectangles_Long(this_, l_motionRectangles, l_frame)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -104,7 +104,7 @@ Function MotionRectanglesImageInputOutput__m_save_1__pO(ByVal this_ As LongInt, 
     End If
     Return 0
 End Function
-Function MotionRectanglesImageInputOutput__m_save_2__pOO(ByVal this_ As LongInt, ByVal p_motionRectangles As LongInt, ByVal p_frame As LongInt) As LongInt
+Function MotionRectanglesImageInputOutput__m_save_2__pOO__xMotionRectangles_Long(ByVal this_ As LongInt, ByVal p_motionRectangles As LongInt, ByVal p_frame As LongInt) As LongInt
     Dim l_motionRectangles As LongInt = p_motionRectangles
     Dim l_frame As LongInt = p_frame
     Dim l_commonStrings As LongInt = CommonStrings__s_getInstance_0()
@@ -209,16 +209,16 @@ Function MotionRectanglesImageInputOutput__m_save_2__pOO(ByVal this_ As LongInt,
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N72815 As Boolean = True
+        Dim jfirst_N72842 As Boolean = True
         Do
-            If (Not jfirst_N72815) Then
+            If (Not jfirst_N72842) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N72815 = False
+            jfirst_N72842 = False
             If (Not jt(jb((l_index < MotionRectanglesImageInputOutput__uget_NUMBER_OF_IMAGES(this_))))) Then
                 Exit Do
             End If
-            jr_aset(l_bufferedImageCacheables, l_index, jm_remove_1__hO(l_poolInterface, l_bufferedImageInfo))
+            jr_aset(l_bufferedImageCacheables, l_index, jm_remove_1__hO__xBufferedImageInfo(l_poolInterface, l_bufferedImageInfo))
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -244,12 +244,12 @@ Function MotionRectanglesImageInputOutput__m_save_2__pOO(ByVal this_ As LongInt,
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N73216 As Boolean = True
+        Dim jfirst_N73243 As Boolean = True
         Do
-            If (Not jfirst_N73216) Then
+            If (Not jfirst_N73243) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N73216 = False
+            jfirst_N73243 = False
             If (Not jt(jb((l_index < MotionRectanglesImageInputOutput__uget_NUMBER_OF_IMAGES(this_))))) Then
                 Exit Do
             End If
@@ -272,12 +272,12 @@ Function MotionRectanglesImageInputOutput__m_save_2__pOO(ByVal this_ As LongInt,
     End If
     Scope
         Dim l_index2 As LongInt = 0
-        Dim jfirst_N73454 As Boolean = True
+        Dim jfirst_N73481 As Boolean = True
         Do
-            If (Not jfirst_N73454) Then
+            If (Not jfirst_N73481) Then
                 l_index2 = ji((l_index2 + 1))
             End If
-            jfirst_N73454 = False
+            jfirst_N73481 = False
             If (Not jt(jb((l_index2 < l_size)))) Then
                 Exit Do
             End If
@@ -291,12 +291,12 @@ Function MotionRectanglesImageInputOutput__m_save_2__pOO(ByVal this_ As LongInt,
             End If
             Scope
                 Dim l_index As LongInt = 0
-                Dim jfirst_N73571 As Boolean = True
+                Dim jfirst_N73598 As Boolean = True
                 Do
-                    If (Not jfirst_N73571) Then
+                    If (Not jfirst_N73598) Then
                         l_index = ji((l_index + 1))
                     End If
-                    jfirst_N73571 = False
+                    jfirst_N73598 = False
                     If (Not jt(jb((l_index < MotionRectanglesImageInputOutput__uget_NUMBER_OF_IMAGES(this_))))) Then
                         Exit Do
                     End If

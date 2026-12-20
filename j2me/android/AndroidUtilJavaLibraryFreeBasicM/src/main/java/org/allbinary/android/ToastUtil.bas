@@ -50,12 +50,12 @@ Function ToastUtil__s_getInstance_0() As LongInt
     Return ToastUtil__sget_instance()
     Return 0
 End Function
-Function ToastUtil__m_makeToast_4__pOOSI(ByVal this_ As LongInt, ByVal p_view As LongInt, ByVal p_context As LongInt, ByVal p_message As LongInt, ByVal p_time As LongInt) As LongInt
+Function ToastUtil__m_makeToast_4__pOOSI__xView_Context_String_int(ByVal this_ As LongInt, ByVal p_view As LongInt, ByVal p_context As LongInt, ByVal p_message As LongInt, ByVal p_time As LongInt) As LongInt
     Dim l_view As LongInt = p_view
     Dim l_context As LongInt = p_context
     Dim l_message As LongInt = p_message
     Dim l_time As LongInt = p_time
-    jm_post_1__hO(l_view, MakeToast__new_3(l_context, l_message, l_time))
+    jm_post_1__hO__xMakeToast(l_view, MakeToast__new_3(l_context, l_message, l_time))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -76,7 +76,7 @@ End Function
 Function MakeToast__initFields(ByVal this_ As LongInt) As LongInt
     Return 0
 End Function
-Function ToastUtil__init_3(ByVal this_ As LongInt, ByVal p_context As LongInt, ByVal p_string As LongInt, ByVal p_time As LongInt) As LongInt
+Function MakeToast__init_3(ByVal this_ As LongInt, ByVal p_context As LongInt, ByVal p_string As LongInt, ByVal p_time As LongInt) As LongInt
     Dim l_context As LongInt = p_context
     Dim l_string As LongInt = p_string
     Dim l_time As LongInt = p_time
@@ -84,28 +84,28 @@ Function ToastUtil__init_3(ByVal this_ As LongInt, ByVal p_context As LongInt, B
     If (jexc <> 0) Then
         Return 0
     End If
-    ToastUtil__initFields(this_)
-    ToastUtil__uset_context(this_, l_context)
-    ToastUtil__uset_string(this_, l_string)
-    ToastUtil__uset_time(this_, l_time)
+    MakeToast__initFields(this_)
+    MakeToast__uset_context(this_, l_context)
+    MakeToast__uset_string(this_, l_string)
+    MakeToast__uset_time(this_, l_time)
     Return 0
 End Function
-Function ToastUtil__new_3(ByVal p_context As LongInt, ByVal p_string As LongInt, ByVal p_time As LongInt) As LongInt
-    ToastUtil__clinit()
-    Dim this_ As LongInt = jnew(jcid_ToastUtil, jsize_ToastUtil)
-    ToastUtil__init_3(this_, p_context, p_string, p_time)
+Function MakeToast__new_3(ByVal p_context As LongInt, ByVal p_string As LongInt, ByVal p_time As LongInt) As LongInt
+    MakeToast__clinit()
+    Dim this_ As LongInt = jnew(jcid_MakeToast, jsize_MakeToast)
+    MakeToast__init_3(this_, p_context, p_string, p_time)
     If (jexc <> 0) Then
         Return 0
     End If
     Return this_
 End Function
-Function ToastUtil__m_run_0(ByVal this_ As LongInt) As LongInt
+Function MakeToast__m_run_0(ByVal this_ As LongInt) As LongInt
     Dim l_logUtil As LongInt = LogUtil__s_getInstance_0()
     If (jexc <> 0) Then
         Return 0
     End If
     Do
-        jm_show_0(Toast__s_makeText_3__hOSI(ToastUtil__uget_context(this_), ToastUtil__uget_string(this_), ToastUtil__uget_time(this_)))
+        jm_show_0(Toast__s_makeText_3__hOSI(MakeToast__uget_context(this_), MakeToast__uget_string(this_), MakeToast__uget_time(this_)))
         If (jexc <> 0) Then
             Exit Do
         End If

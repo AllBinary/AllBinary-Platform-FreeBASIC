@@ -43,7 +43,7 @@ Function DemoSetup__new_0() As LongInt
     End If
     Return this_
 End Function
-Function DemoSetup__m_init_1__pO(ByVal this_ As LongInt, ByVal p_gameMidlet As LongInt) As LongInt
+Function DemoSetup__m_init_1__pO__xGameMidlet(ByVal this_ As LongInt, ByVal p_gameMidlet As LongInt) As LongInt
     Dim l_gameMidlet As LongInt = p_gameMidlet
     Return 0
 End Function

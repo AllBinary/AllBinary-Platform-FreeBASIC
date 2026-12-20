@@ -65,19 +65,19 @@ Function TerrainEventCircularStaticPool__s_getInstance_0() As LongInt
     Return 0
 End Function
 Function TerrainEventCircularStaticPool__m_init_0(ByVal this_ As LongInt) As LongInt
-    jm_initAllBinaryEventCircularPool_1__hO(TerrainEventCircularStaticPool__uget_EVENT_POOL(this_), TerrainEventFactory__new_0())
+    jm_initAllBinaryEventCircularPool_1__hO__xTerrainEventFactory(TerrainEventCircularStaticPool__uget_EVENT_POOL(this_), TerrainEventFactory__new_0())
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function TerrainEventCircularStaticPool__m_getNext_1__pO(ByVal this_ As LongInt, ByVal p_basicTerrainInfo As LongInt) As LongInt
+Function TerrainEventCircularStaticPool__m_getNext_1__pO__xBasicTerrainInfo(ByVal this_ As LongInt, ByVal p_basicTerrainInfo As LongInt) As LongInt
     Dim l_basicTerrainInfo As LongInt = p_basicTerrainInfo
     Dim l_trackingEvent As LongInt = jm_getNextInstance_0(TerrainEventCircularStaticPool__uget_EVENT_POOL(this_))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setBasicTerrainInfoForCircularStaticPool_1__hO(l_trackingEvent, l_basicTerrainInfo)
+    jm_setBasicTerrainInfoForCircularStaticPool_1__hO__xBasicTerrainInfo(l_trackingEvent, l_basicTerrainInfo)
     If (jexc <> 0) Then
         Return 0
     End If

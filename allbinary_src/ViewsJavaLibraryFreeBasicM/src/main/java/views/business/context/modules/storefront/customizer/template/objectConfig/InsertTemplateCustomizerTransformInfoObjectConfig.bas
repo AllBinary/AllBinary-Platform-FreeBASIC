@@ -125,12 +125,12 @@ Function InsertTemplateCustomizerTransformInfoObjectConfig__m_set_1__pS(ByVal th
             Return 0
         End If
         If jt(jb((l_componentNode <> 0))) Then
-            jm_removeChild_1__hO(l_document, l_componentNode)
+            jm_removeChild_1__hO__xNode(l_document, l_componentNode)
             If (jexc <> 0) Then
                 Return 0
             End If
         End If
-        jm_appendChild_1__hU(jm_item_1__hI(l_parentComponentsNodeList, 0), jm_toXmlNode_1__hO(TransformInfoDomNodeView__new_1(l_aParentViewName), l_document))
+        jm_appendChild_1__hU(jm_item_1__hI(l_parentComponentsNodeList, 0), jm_toXmlNode_1__hO__xDocument(TransformInfoDomNodeView__new_1(l_aParentViewName), l_document))
         If (jexc <> 0) Then
             Return 0
         End If
@@ -149,7 +149,7 @@ Function InsertTemplateCustomizerTransformInfoObjectConfig__m_set_1__pS(ByVal th
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_appendChild_1__hO(l_objectConfigNode, l_parentComponentsNode)
+        jm_appendChild_1__hO__xNode(l_objectConfigNode, l_parentComponentsNode)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -157,7 +157,7 @@ Function InsertTemplateCustomizerTransformInfoObjectConfig__m_set_1__pS(ByVal th
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_appendChild_1__hU(l_parentComponentsNode, jm_toXmlNode_1__hO(l_transformInfoDomNodeView, l_document))
+        jm_appendChild_1__hU(l_parentComponentsNode, jm_toXmlNode_1__hO__xDocument(l_transformInfoDomNodeView, l_document))
         If (jexc <> 0) Then
             Return 0
         End If

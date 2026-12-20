@@ -62,7 +62,7 @@ Function BasicGeographicMapExtractedPathCacheFactory__m_init_2__pII(ByVal this_ 
                 If (Not jt(jb((l_index >= BasicGeographicMapExtractedPathCacheFactory__uget_maxConcurrentPaths(this_))))) Then
                     Exit Do
                 End If
-                jm_add_1__hO(BasicGeographicMapExtractedPathCacheFactory__uget_list(this_), BasicArrayListS__new_1(l_maxPaths))
+                jm_add_1__hO__xBasicArrayListS(BasicGeographicMapExtractedPathCacheFactory__uget_list(this_), BasicArrayListS__new_1(l_maxPaths))
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -84,13 +84,13 @@ Function BasicGeographicMapExtractedPathCacheFactory__m_getPath_0(ByVal this_ As
     End If
     Return 0
 End Function
-Function BasicGeographicMapExtractedPathCacheFactory__m_release_1__pO(ByVal this_ As LongInt, ByVal p_list As LongInt) As LongInt
+Function BasicGeographicMapExtractedPathCacheFactory__m_release_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_list As LongInt) As LongInt
     Dim l_list As LongInt = p_list
     jm_clear_0(l_list)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_add_1__hO(BasicGeographicMapExtractedPathCacheFactory__uget_list(this_), l_list)
+    jm_add_1__hO__xBasicArrayList(BasicGeographicMapExtractedPathCacheFactory__uget_list(this_), l_list)
     If (jexc <> 0) Then
         Return 0
     End If

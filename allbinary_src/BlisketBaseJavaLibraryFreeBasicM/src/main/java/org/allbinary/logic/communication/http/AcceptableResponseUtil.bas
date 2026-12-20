@@ -34,10 +34,12 @@ Function AcceptableResponseUtil__clinit() As LongInt
     AcceptableResponseUtil__sinit = 1
     Object__clinit()
     AcceptableResponseUtil__sv_instance = AcceptableResponseUtil__new_0()
+    Scope
     jm_hashCode_1__hU(TsUtil__s_getInstance_0(), jgetf_HTML(AcceptableResponseFactory__s_getInstance_0()))
     If (jexc <> 0) Then
         Return 0
     End If
+    End Scope
     Return 0
 End Function
 Function AcceptableResponseUtil__initFields(ByVal this_ As LongInt) As LongInt

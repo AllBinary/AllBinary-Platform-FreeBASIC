@@ -64,11 +64,11 @@ Function ImageCache__new_0() As LongInt
     End If
     Return this_
 End Function
-Function ImageCache__m_addListener_1__pO(ByVal this_ As LongInt, ByVal p_renderer As LongInt) As LongInt
+Function ImageCache__m_addListener_1__pO__xAny(ByVal this_ As LongInt, ByVal p_renderer As LongInt) As LongInt
     Dim l_renderer As LongInt = p_renderer
     Return 0
 End Function
-Function ImageCache__m_getIndex_1__pO(ByVal this_ As LongInt, ByVal p_key As LongInt) As LongInt
+Function ImageCache__m_getIndex_1__pO__xAny(ByVal this_ As LongInt, ByVal p_key As LongInt) As LongInt
     Dim l_key As LongInt = p_key
     Dim l_gdResources As LongInt = GDResources__s_getInstance_0()
     If (jexc <> 0) Then
@@ -78,12 +78,12 @@ Function ImageCache__m_getIndex_1__pO(ByVal this_ As LongInt, ByVal p_key As Lon
     Dim l_size As LongInt = jr_alen(l_resourceStringArray)
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N75331 As Boolean = True
+        Dim jfirst_N75556 As Boolean = True
         Do
-            If (Not jfirst_N75331) Then
+            If (Not jfirst_N75556) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N75331 = False
+            jfirst_N75556 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -95,7 +95,7 @@ Function ImageCache__m_getIndex_1__pO(ByVal this_ As LongInt, ByVal p_key As Lon
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_putF_3__hSOS(ImageCache__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(!"unable to find key: ")), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_key))), this_, jgetf_RUN(ImageCache__uget_commonStrings(this_)))
+    jm_putF_3__hSOS(ImageCache__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(!"unable to find key: ")), jm_toString_1__hO__xAny(StringUtil__s_getInstance_0(), l_key))), this_, jgetf_RUN(ImageCache__uget_commonStrings(this_)))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -144,7 +144,7 @@ Function ImageCache__m_get_3__pSII(ByVal this_ As LongInt, ByVal p_caller As Lon
                 End If
                 ImageCache__uset_nextIndex(this_, ji((ImageCache__uget_nextIndex(this_) + 1)))
             End If
-            jm_add_1__hO(jr_aget(ImageCache__uget_listOfList(this_), l_foundIndex), l_image)
+            jm_add_1__hO__xImage(jr_aget(ImageCache__uget_listOfList(this_), l_foundIndex), l_image)
             If (jexc <> 0) Then
                 Return 0
             End If
@@ -153,9 +153,9 @@ Function ImageCache__m_get_3__pSII(ByVal this_ As LongInt, ByVal p_caller As Lon
     Return l_image
     Return 0
 End Function
-Function ImageCache__m_getWithKey_1__pO(ByVal this_ As LongInt, ByVal p_key As LongInt) As LongInt
+Function ImageCache__m_getWithKey_1__pO__xAny(ByVal this_ As LongInt, ByVal p_key As LongInt) As LongInt
     Dim l_key As LongInt = p_key
-    Dim l_image As LongInt = jm_getImage_1__hO(this_, l_key)
+    Dim l_image As LongInt = jm_getImage_1__hO__xAny(this_, l_key)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -164,18 +164,18 @@ Function ImageCache__m_getWithKey_1__pO(ByVal this_ As LongInt, ByVal p_key As L
         If (jexc <> 0) Then
             Return 0
         End If
-        Dim l_resourceInputStream As LongInt = jm_getResourceAsStream_1__hO(l_resourceUtil, l_key)
+        Dim l_resourceInputStream As LongInt = jm_getResourceAsStream_1__hO__xString(l_resourceUtil, l_key)
         If (jexc <> 0) Then
             Return 0
         End If
         If jt(jb((l_resourceInputStream = 0))) Then
-            jthrow(RuntimeException__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(!"Image resource is not available for key: ")), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_key)))))
+            jthrow(RuntimeException__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(!"Image resource is not available for key: ")), jm_toString_1__hO__xAny(StringUtil__s_getInstance_0(), l_key)))))
             If (jexc <> 0) Then
                 Return 0
             End If
         End If
         Do
-            l_image = jm_createImageFromInputStream_2__hOO(this_, l_key, l_resourceInputStream)
+            l_image = jm_createImageFromInputStream_2__hOO__xAny_InputStream(this_, l_key, l_resourceInputStream)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -188,7 +188,7 @@ Function ImageCache__m_getWithKey_1__pO(ByVal this_ As LongInt, ByVal p_key As L
             If (jexc <> 0) Then
                 Return 0
             End If
-            jm_putF_3__hSOS(ImageCache__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(!"InputStream: ")), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_resourceInputStream))), this_, jgetf_GET(ImageCache__uget_commonStrings(this_)))
+            jm_putF_3__hSOS(ImageCache__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(!"InputStream: ")), jm_toString_1__hO__xInputStream(StringUtil__s_getInstance_0(), l_resourceInputStream))), this_, jgetf_GET(ImageCache__uget_commonStrings(this_)))
             If (jexc <> 0) Then
                 Return 0
             End If
@@ -208,7 +208,7 @@ Function ImageCache__m_getWithKey_1__pO(ByVal this_ As LongInt, ByVal p_key As L
             If (jexc <> 0) Then
                 Return 0
             End If
-            l_image = jm_createImageFromInputStream_2__hOO(this_, l_key, l_resourceInputStream)
+            l_image = jm_createImageFromInputStream_2__hOO__xAny_InputStream(this_, l_key, l_resourceInputStream)
             If (jexc <> 0) Then
                 Return 0
             End If
@@ -223,7 +223,7 @@ Function ImageCache__m_getWithKey_1__pO(ByVal this_ As LongInt, ByVal p_key As L
                 Return 0
             End If
         End If
-        jm_put_2__hOO(ImageCache__uget_hashtable(this_), l_key, l_image)
+        jm_put_2__hOO__xAny_Image(ImageCache__uget_hashtable(this_), l_key, l_image)
         If (jexc <> 0) Then
             Return 0
         End If

@@ -43,7 +43,7 @@ Function RaceTracksPathPrinter__new_0() As LongInt
     End If
     Return this_
 End Function
-Function RaceTracksPathPrinter__m_printPath_1__pO(ByVal this_ As LongInt, ByVal p_list As LongInt) As LongInt
+Function RaceTracksPathPrinter__m_printPath_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_list As LongInt) As LongInt
     Dim l_list As LongInt = p_list
     Dim l_size As LongInt = jm_size_0(l_list)
     If (jexc <> 0) Then
@@ -75,7 +75,7 @@ Function RaceTracksPathPrinter__m_printPath_1__pO(ByVal this_ As LongInt, ByVal 
     End If
     Return 0
 End Function
-Function RaceTracksPathPrinter__m_printPaths_1__pO(ByVal this_ As LongInt, ByVal p_list As LongInt) As LongInt
+Function RaceTracksPathPrinter__m_printPaths_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_list As LongInt) As LongInt
     Dim l_list As LongInt = p_list
     Dim l_size As LongInt = jm_size_0(l_list)
     If (jexc <> 0) Then
@@ -96,7 +96,7 @@ Function RaceTracksPathPrinter__m_printPaths_1__pO(ByVal this_ As LongInt, ByVal
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_printPath_1__hO(this_, jm_get_1__hI(l_list, l_index))
+            jm_printPath_1__hO__xBasicArrayList(this_, jm_get_1__hI(l_list, l_index))
             If (jexc <> 0) Then
                 Exit Do
             End If

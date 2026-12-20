@@ -55,7 +55,7 @@ Function ImageArrayRotationAnimationInfo__new_5(ByVal p_imageArray As LongInt, B
     End If
     Return this_
 End Function
-Function ImageArrayRotationAnimationInfo__m_setImageArray_1__pA(ByVal this_ As LongInt, ByVal p_imageArray As LongInt) As LongInt
+Function ImageArrayRotationAnimationInfo__m_setImageArray_1__pA__xImageA(ByVal this_ As LongInt, ByVal p_imageArray As LongInt) As LongInt
     Dim l_imageArray As LongInt = p_imageArray
     ImageArrayRotationAnimationInfo__uset_imageArray(this_, l_imageArray)
     Return 0

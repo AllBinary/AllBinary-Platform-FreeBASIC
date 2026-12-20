@@ -95,9 +95,9 @@ Function OverrideStoreTransformInfoObjectConfig__new_4(ByVal p_abeClientInformat
     End If
     Return this_
 End Function
-Function OverrideStoreTransformInfoObjectConfig__m_generate_1__pO(ByVal this_ As LongInt, ByVal p_objectConfigDocument As LongInt) As LongInt
+Function OverrideStoreTransformInfoObjectConfig__m_generate_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_objectConfigDocument As LongInt) As LongInt
     Dim l_objectConfigDocument As LongInt = p_objectConfigDocument
-    Dim l_newObjectConfigDocument As LongInt = GenericStoreTransformInfoObjectConfig__m_generate_1__hO(this_, l_objectConfigDocument)
+    Dim l_newObjectConfigDocument As LongInt = GenericStoreTransformInfoObjectConfig__m_generate_1__hO__xDocument(this_, l_objectConfigDocument)
     If (jexc <> 0) Then
         Return 0
     End If

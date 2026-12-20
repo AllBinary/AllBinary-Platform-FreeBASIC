@@ -79,7 +79,7 @@ Function UniqueIdGenerator__m_initialize_1__pI(ByVal this_ As LongInt, ByVal p_v
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_insert_1__hO(UniqueIdGenerator__uget_idGeneratorEntity(this_), l_vector)
+        jm_insert_1__hO__xBasicArrayList(UniqueIdGenerator__uget_idGeneratorEntity(this_), l_vector)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -120,7 +120,7 @@ Function UniqueIdGenerator__m_getNext_0(ByVal this_ As LongInt) As LongInt
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_update_2__hSO(UniqueIdGenerator__uget_idGeneratorEntity(this_), UniqueIdGenerator__uget_name(this_), l_newValue)
+        jm_update_2__hSO__xString_Long(UniqueIdGenerator__uget_idGeneratorEntity(this_), UniqueIdGenerator__uget_name(this_), l_newValue)
         If (jexc <> 0) Then
             Exit Do
         End If

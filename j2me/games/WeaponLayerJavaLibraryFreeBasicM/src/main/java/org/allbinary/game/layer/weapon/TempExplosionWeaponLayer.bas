@@ -46,7 +46,7 @@ Function TempExplosionWeaponLayer__new_6(ByVal p_name As LongInt, ByVal p_moveme
     End If
     Return this_
 End Function
-Function TempExplosionWeaponLayer__m_processTick_1__pO(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt) As LongInt
+Function TempExplosionWeaponLayer__m_processTick_1__pO__xAllBinaryLayerManager(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt) As LongInt
     Dim l_allBinaryLayerManager As LongInt = p_allBinaryLayerManager
     If jt(jm_isTime_1__hL(TempExplosionWeaponLayer__uget_timeDelayHelper(this_), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0()))) Then
         jm_collide_2__hOO(jm_getCollidableInferface_0(this_), this_, this_)
@@ -58,7 +58,7 @@ Function TempExplosionWeaponLayer__m_processTick_1__pO(ByVal this_ As LongInt, B
             Return 0
         End If
     End If
-    SimpleWeaponLayer__m_processTick_1__hO(this_, l_allBinaryLayerManager)
+    SimpleWeaponLayer__m_processTick_1__hO__xAllBinaryLayerManager(this_, l_allBinaryLayerManager)
     If (jexc <> 0) Then
         Return 0
     End If

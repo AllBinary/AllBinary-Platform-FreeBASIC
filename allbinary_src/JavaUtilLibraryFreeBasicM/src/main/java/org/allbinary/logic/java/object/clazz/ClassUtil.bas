@@ -44,7 +44,7 @@ Function ClassUtil__new_0() As LongInt
     End If
     Return this_
 End Function
-Function ClassUtil__s_viewAll_2__pOS(ByVal p_anyType As LongInt, ByVal p_lineBreak As LongInt) As LongInt
+Function ClassUtil__s_viewAll_2__pOS__xAny_String(ByVal p_anyType As LongInt, ByVal p_lineBreak As LongInt) As LongInt
     ClassUtil__clinit()
     Dim l_anyType As LongInt = p_anyType
     Dim l_lineBreak As LongInt = p_lineBreak
@@ -55,7 +55,7 @@ Function ClassUtil__s_viewAll_2__pOS(ByVal p_anyType As LongInt, ByVal p_lineBre
     End If
     Return 0
 End Function
-Function ClassUtil__s_viewAll_2__pOS(ByVal p_myClass As LongInt, ByVal p_lineBreak As LongInt) As LongInt
+Function ClassUtil__s_viewAll_2__pOS__xClass_String(ByVal p_myClass As LongInt, ByVal p_lineBreak As LongInt) As LongInt
     ClassUtil__clinit()
     Dim l_myClass As LongInt = p_myClass
     Dim l_lineBreak As LongInt = p_lineBreak
@@ -136,7 +136,7 @@ Function ClassUtil__s_viewAll_2__pOS(ByVal p_myClass As LongInt, ByVal p_lineBre
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_append_1__hU(l_stringBuffer, InterfaceUtil__s_viewAll_2__hOS(l_myClass, l_lineBreak))
+        jm_append_1__hU(l_stringBuffer, InterfaceUtil__s_viewAll_2__hOS__xClass_String(l_myClass, l_lineBreak))
         If (jexc <> 0) Then
             Return 0
         End If
@@ -144,7 +144,7 @@ Function ClassUtil__s_viewAll_2__pOS(ByVal p_myClass As LongInt, ByVal p_lineBre
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_append_1__hU(l_stringBuffer, ConstructorUtil__s_viewAll_2__hOS(l_myClass, l_lineBreak))
+        jm_append_1__hU(l_stringBuffer, ConstructorUtil__s_viewAll_2__hOS__xClass_String(l_myClass, l_lineBreak))
         If (jexc <> 0) Then
             Return 0
         End If
@@ -152,7 +152,7 @@ Function ClassUtil__s_viewAll_2__pOS(ByVal p_myClass As LongInt, ByVal p_lineBre
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_append_1__hU(l_stringBuffer, MethodUtil__s_viewAll_2__hOS(l_myClass, l_lineBreak))
+        jm_append_1__hU(l_stringBuffer, MethodUtil__s_viewAll_2__hOS__xClass_String(l_myClass, l_lineBreak))
         If (jexc <> 0) Then
             Return 0
         End If

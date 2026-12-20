@@ -88,19 +88,19 @@ End Function
 Function BasicPlayer__m_close_0(ByVal this_ As LongInt) As LongInt
     Return 0
 End Function
-Function BasicPlayer__m_addPlayerListener_1__pO(ByVal this_ As LongInt, ByVal p_playerListener As LongInt) As LongInt
+Function BasicPlayer__m_addPlayerListener_1__pO__xPlayerListener(ByVal this_ As LongInt, ByVal p_playerListener As LongInt) As LongInt
     Dim l_playerListener As LongInt = p_playerListener
-    If jt(jnot(jm_contains_1__hO(BasicPlayer__uget_listenersList(this_), l_playerListener))) Then
-        jm_add_1__hO(BasicPlayer__uget_listenersList(this_), l_playerListener)
+    If jt(jnot(jm_contains_1__hO__xPlayerListener(BasicPlayer__uget_listenersList(this_), l_playerListener))) Then
+        jm_add_1__hO__xPlayerListener(BasicPlayer__uget_listenersList(this_), l_playerListener)
         If (jexc <> 0) Then
             Return 0
         End If
     End If
     Return 0
 End Function
-Function BasicPlayer__m_removePlayerListener_1__pO(ByVal this_ As LongInt, ByVal p_playerListener As LongInt) As LongInt
+Function BasicPlayer__m_removePlayerListener_1__pO__xPlayerListener(ByVal this_ As LongInt, ByVal p_playerListener As LongInt) As LongInt
     Dim l_playerListener As LongInt = p_playerListener
-    jm_remove_1__hO(BasicPlayer__uget_listenersList(this_), l_playerListener)
+    jm_remove_1__hO__xPlayerListener(BasicPlayer__uget_listenersList(this_), l_playerListener)
     If (jexc <> 0) Then
         Return 0
     End If

@@ -76,11 +76,11 @@ Function BasicWeaponPart__init_5(ByVal this_ As LongInt, ByVal p_animationInterf
         Return 0
     End If
     BasicWeaponPart__initFields(this_)
-    jm_init_4__hOOOO(this_, l_sourceLayerInterface, l_weaponProperties, l_scoreableInterface, l_relativeRelationship)
+    jm_init_4__hOOOO__xAllBinaryLayer_WeaponProperties_ScoreableInterface_RelativeRelationship(this_, l_sourceLayerInterface, l_weaponProperties, l_scoreableInterface, l_relativeRelationship)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setAnimationInterface_1__hO(this_, l_animationInterface)
+    jm_setAnimationInterface_1__hO__xAnimation(this_, l_animationInterface)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -95,16 +95,16 @@ Function BasicWeaponPart__new_5(ByVal p_animationInterface As LongInt, ByVal p_s
     End If
     Return this_
 End Function
-Function BasicWeaponPart__m_init_4__pOOOO(ByVal this_ As LongInt, ByVal p_sourceLayerInterface As LongInt, ByVal p_weaponProperties As LongInt, ByVal p_scoreableInterface As LongInt, ByVal p_relativeRelationship As LongInt) As LongInt
+Function BasicWeaponPart__m_init_4__pOOOO__xAllBinaryLayer_WeaponProperties_ScoreableInterface_RelativeRelationship(ByVal this_ As LongInt, ByVal p_sourceLayerInterface As LongInt, ByVal p_weaponProperties As LongInt, ByVal p_scoreableInterface As LongInt, ByVal p_relativeRelationship As LongInt) As LongInt
     Dim l_sourceLayerInterface As LongInt = p_sourceLayerInterface
     Dim l_weaponProperties As LongInt = p_weaponProperties
     Dim l_scoreableInterface As LongInt = p_scoreableInterface
     Dim l_relativeRelationship As LongInt = p_relativeRelationship
-    jm_setOwnerLayerInterface_1__hO(this_, l_sourceLayerInterface)
+    jm_setOwnerLayerInterface_1__hO__xAllBinaryLayer(this_, l_sourceLayerInterface)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setWeaponProperties_1__hO(this_, l_weaponProperties)
+    jm_setWeaponProperties_1__hO__xWeaponProperties(this_, l_weaponProperties)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -112,7 +112,7 @@ Function BasicWeaponPart__m_init_4__pOOOO(ByVal this_ As LongInt, ByVal p_source
     BasicWeaponPart__uset_relativeRelationship(this_, l_relativeRelationship)
     Return 0
 End Function
-Function BasicWeaponPart__m_process_3__pOII(ByVal this_ As LongInt, ByVal p_allbinaryLayerManager As LongInt, ByVal p_angle As LongInt, ByVal p_otherAngle As LongInt) As LongInt
+Function BasicWeaponPart__m_process_3__pOII__xAllBinaryLayerManager_short_short(ByVal this_ As LongInt, ByVal p_allbinaryLayerManager As LongInt, ByVal p_angle As LongInt, ByVal p_otherAngle As LongInt) As LongInt
     Dim l_allbinaryLayerManager As LongInt = p_allbinaryLayerManager
     Dim l_angle As LongInt = p_angle
     Dim l_otherAngle As LongInt = p_otherAngle
@@ -122,7 +122,7 @@ Function BasicWeaponPart__m_process_3__pOII(ByVal this_ As LongInt, ByVal p_allb
     End If
     Return 0
 End Function
-Function BasicWeaponPart__m_processScore_5__pOIIOO(ByVal this_ As LongInt, ByVal p_allbinaryLayerManager As LongInt, ByVal p_angle As LongInt, ByVal p_otherAngle As LongInt, ByVal p_weaponProperties As LongInt, ByVal p_scoreableInterface As LongInt) As LongInt
+Function BasicWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface(ByVal this_ As LongInt, ByVal p_allbinaryLayerManager As LongInt, ByVal p_angle As LongInt, ByVal p_otherAngle As LongInt, ByVal p_weaponProperties As LongInt, ByVal p_scoreableInterface As LongInt) As LongInt
     Dim l_allbinaryLayerManager As LongInt = p_allbinaryLayerManager
     Dim l_angle As LongInt = p_angle
     Dim l_otherAngle As LongInt = p_otherAngle
@@ -138,7 +138,7 @@ Function BasicWeaponPart__m_getOwnerLayerInterface_0(ByVal this_ As LongInt) As 
     Return BasicWeaponPart__uget_ownerLayerInterface(this_)
     Return 0
 End Function
-Function BasicWeaponPart__m_setOwnerLayerInterface_1__pO(ByVal this_ As LongInt, ByVal p_ownerLayerInterface As LongInt) As LongInt
+Function BasicWeaponPart__m_setOwnerLayerInterface_1__pO__xAllBinaryLayer(ByVal this_ As LongInt, ByVal p_ownerLayerInterface As LongInt) As LongInt
     Dim l_ownerLayerInterface As LongInt = p_ownerLayerInterface
     BasicWeaponPart__uset_ownerLayerInterface(this_, l_ownerLayerInterface)
     Return 0
@@ -147,12 +147,12 @@ Function BasicWeaponPart__m_getAnimationInterface_0(ByVal this_ As LongInt) As L
     Return BasicWeaponPart__uget_animationInterface(this_)
     Return 0
 End Function
-Function BasicWeaponPart__m_setAnimationInterface_1__pO(ByVal this_ As LongInt, ByVal p_animationInterface As LongInt) As LongInt
+Function BasicWeaponPart__m_setAnimationInterface_1__pO__xAnimation(ByVal this_ As LongInt, ByVal p_animationInterface As LongInt) As LongInt
     Dim l_animationInterface As LongInt = p_animationInterface
     BasicWeaponPart__uset_animationInterface(this_, l_animationInterface)
     Return 0
 End Function
-Function BasicWeaponPart__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function BasicWeaponPart__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_viewPosition As LongInt = jm_getViewPosition_0(jm_getOwnerLayerInterface_0(this_))
     If (jexc <> 0) Then
@@ -166,13 +166,13 @@ Function BasicWeaponPart__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_paintXY_3__hOII(BasicWeaponPart__uget_animationInterface(this_), l_graphics, l_viewX, l_viewY)
+    jm_paintXY_3__hOII__xGraphics_int_int(BasicWeaponPart__uget_animationInterface(this_), l_graphics, l_viewX, l_viewY)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function BasicWeaponPart__m_paintThreed_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function BasicWeaponPart__m_paintThreed_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Return 0
 End Function
@@ -180,7 +180,7 @@ Function BasicWeaponPart__m_getWeaponProperties_0(ByVal this_ As LongInt) As Lon
     Return BasicWeaponPart__uget_weaponProperties(this_)
     Return 0
 End Function
-Function BasicWeaponPart__m_setWeaponProperties_1__pO(ByVal this_ As LongInt, ByVal p_weaponProperties As LongInt) As LongInt
+Function BasicWeaponPart__m_setWeaponProperties_1__pO__xWeaponProperties(ByVal this_ As LongInt, ByVal p_weaponProperties As LongInt) As LongInt
     Dim l_weaponProperties As LongInt = p_weaponProperties
     BasicWeaponPart__uset_weaponProperties(this_, l_weaponProperties)
     Return 0

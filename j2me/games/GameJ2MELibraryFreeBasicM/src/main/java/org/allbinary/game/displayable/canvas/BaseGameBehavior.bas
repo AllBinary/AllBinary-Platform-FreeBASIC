@@ -70,7 +70,7 @@ Function BaseGameBehavior__m_init_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function BaseGameBehavior__m_pause_1__pO(ByVal this_ As LongInt, ByVal p_allBinaryGameCanvas As LongInt) As LongInt
+Function BaseGameBehavior__m_pause_1__pO__xAllBinaryGameCanvas(ByVal this_ As LongInt, ByVal p_allBinaryGameCanvas As LongInt) As LongInt
     Dim l_allBinaryGameCanvas As LongInt = p_allBinaryGameCanvas
     Dim l_features As LongInt = Features__s_getInstance_0()
     If (jexc <> 0) Then
@@ -88,7 +88,7 @@ Function BaseGameBehavior__m_pause_1__pO(ByVal this_ As LongInt, ByVal p_allBina
     End If
     Return 0
 End Function
-Function BaseGameBehavior__m_unPause_1__pO(ByVal this_ As LongInt, ByVal p_allBinaryGameCanvas As LongInt) As LongInt
+Function BaseGameBehavior__m_unPause_1__pO__xAllBinaryGameCanvas(ByVal this_ As LongInt, ByVal p_allBinaryGameCanvas As LongInt) As LongInt
     Dim l_allBinaryGameCanvas As LongInt = p_allBinaryGameCanvas
     If jt(jm_isDefault_1__hU(Features__s_getInstance_0(), jgetf_OPENGL_AS_GAME_THREAD(OpenGLFeatureFactory__s_getInstance_0()))) Then
         Dim l_currentDisplayableFactory As LongInt = CurrentDisplayableFactory__s_getInstance_0()
@@ -99,14 +99,14 @@ Function BaseGameBehavior__m_unPause_1__pO(ByVal this_ As LongInt, ByVal p_allBi
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_setDisplayable_1__hO(l_currentDisplayableFactory, l_allBinaryGameCanvas)
+        jm_setDisplayable_1__hO__xAllBinaryGameCanvas(l_currentDisplayableFactory, l_allBinaryGameCanvas)
         If (jexc <> 0) Then
             Return 0
         End If
     End If
     Return 0
 End Function
-Function BaseGameBehavior__m_updateTouch_1__pO(ByVal this_ As LongInt, ByVal p_allBinaryGameCanvas As LongInt) As LongInt
+Function BaseGameBehavior__m_updateTouch_1__pO__xAllBinaryGameCanvas(ByVal this_ As LongInt, ByVal p_allBinaryGameCanvas As LongInt) As LongInt
     Dim l_allBinaryGameCanvas As LongInt = p_allBinaryGameCanvas
     jm_updateTouch2_0(l_allBinaryGameCanvas)
     If (jexc <> 0) Then
@@ -114,7 +114,7 @@ Function BaseGameBehavior__m_updateTouch_1__pO(ByVal this_ As LongInt, ByVal p_a
     End If
     Return 0
 End Function
-Function BaseGameBehavior__m_updateScreenButtonPaintable_1__pO(ByVal this_ As LongInt, ByVal p_allBinaryGameCanvas As LongInt) As LongInt
+Function BaseGameBehavior__m_updateScreenButtonPaintable_1__pO__xAllBinaryGameCanvas(ByVal this_ As LongInt, ByVal p_allBinaryGameCanvas As LongInt) As LongInt
     Dim l_allBinaryGameCanvas As LongInt = p_allBinaryGameCanvas
     jm_updateScreenButtonPaintable2_0(l_allBinaryGameCanvas)
     If (jexc <> 0) Then
@@ -122,7 +122,7 @@ Function BaseGameBehavior__m_updateScreenButtonPaintable_1__pO(ByVal this_ As Lo
     End If
     Return 0
 End Function
-Function BaseGameBehavior__m_setGameState_1__pO(ByVal this_ As LongInt, ByVal p_allBinaryGameCanvas As LongInt) As LongInt
+Function BaseGameBehavior__m_setGameState_1__pO__xAllBinaryGameCanvas(ByVal this_ As LongInt, ByVal p_allBinaryGameCanvas As LongInt) As LongInt
     Dim l_allBinaryGameCanvas As LongInt = p_allBinaryGameCanvas
     jm_updateGameState_0(l_allBinaryGameCanvas)
     If (jexc <> 0) Then
@@ -130,7 +130,7 @@ Function BaseGameBehavior__m_setGameState_1__pO(ByVal this_ As LongInt, ByVal p_
     End If
     Return 0
 End Function
-Function BaseGameBehavior__m_removeAllGameKeyInputListeners_1__pO(ByVal this_ As LongInt, ByVal p_allBinaryGameCanvas As LongInt) As LongInt
+Function BaseGameBehavior__m_removeAllGameKeyInputListeners_1__pO__xAllBinaryGameCanvas(ByVal this_ As LongInt, ByVal p_allBinaryGameCanvas As LongInt) As LongInt
     Dim l_allBinaryGameCanvas As LongInt = p_allBinaryGameCanvas
     jm_removeAllGameKeyInputListeners2_0(l_allBinaryGameCanvas)
     If (jexc <> 0) Then
@@ -138,7 +138,7 @@ Function BaseGameBehavior__m_removeAllGameKeyInputListeners_1__pO(ByVal this_ As
     End If
     Return 0
 End Function
-Function BaseGameBehavior__m_updateEndGameProcessor_1__pO(ByVal this_ As LongInt, ByVal p_allBinaryGameCanvas As LongInt) As LongInt
+Function BaseGameBehavior__m_updateEndGameProcessor_1__pO__xAllBinaryGameCanvas(ByVal this_ As LongInt, ByVal p_allBinaryGameCanvas As LongInt) As LongInt
     Dim l_allBinaryGameCanvas As LongInt = p_allBinaryGameCanvas
     jm_updateEndGameProcessor2_0(l_allBinaryGameCanvas)
     If (jexc <> 0) Then
@@ -146,7 +146,7 @@ Function BaseGameBehavior__m_updateEndGameProcessor_1__pO(ByVal this_ As LongInt
     End If
     Return 0
 End Function
-Function BaseGameBehavior__m_buildGame_1__pO(ByVal this_ As LongInt, ByVal p_allBinaryGameCanvas As LongInt) As LongInt
+Function BaseGameBehavior__m_buildGame_1__pO__xAllBinaryGameCanvas(ByVal this_ As LongInt, ByVal p_allBinaryGameCanvas As LongInt) As LongInt
     Dim l_allBinaryGameCanvas As LongInt = p_allBinaryGameCanvas
     jm_buildGame2_0(l_allBinaryGameCanvas)
     If (jexc <> 0) Then
@@ -154,7 +154,7 @@ Function BaseGameBehavior__m_buildGame_1__pO(ByVal this_ As LongInt, ByVal p_all
     End If
     Return 0
 End Function
-Function BaseGameBehavior__m_run_1__pO(ByVal this_ As LongInt, ByVal p_allBinaryGameCanvas As LongInt) As LongInt
+Function BaseGameBehavior__m_run_1__pO__xAllBinaryGameCanvas(ByVal this_ As LongInt, ByVal p_allBinaryGameCanvas As LongInt) As LongInt
     Dim l_allBinaryGameCanvas As LongInt = p_allBinaryGameCanvas
     jm_run2_0(l_allBinaryGameCanvas)
     If (jexc <> 0) Then
@@ -162,14 +162,14 @@ Function BaseGameBehavior__m_run_1__pO(ByVal this_ As LongInt, ByVal p_allBinary
     End If
     Return 0
 End Function
-Function BaseGameBehavior__m_setHighScore_6__pOOSLZZ(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_allBinaryGameCanvas As LongInt, ByVal p_name As LongInt, ByVal p_score As LongInt, ByVal p_autoSubmit As LongInt, ByVal p_isLast As LongInt) As LongInt
+Function BaseGameBehavior__m_setHighScore_6__pOOSLZZ__xAbeClientInformationInterface_AllBinaryGameCanvas_String_long_boolean_boolean(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_allBinaryGameCanvas As LongInt, ByVal p_name As LongInt, ByVal p_score As LongInt, ByVal p_autoSubmit As LongInt, ByVal p_isLast As LongInt) As LongInt
     Dim l_abeClientInformation As LongInt = p_abeClientInformation
     Dim l_allBinaryGameCanvas As LongInt = p_allBinaryGameCanvas
     Dim l_name As LongInt = p_name
     Dim l_score As LongInt = p_score
     Dim l_autoSubmit As LongInt = p_autoSubmit
     Dim l_isLast As LongInt = p_isLast
-    jm_setHighScore2_5__hOSLZZ(l_allBinaryGameCanvas, l_abeClientInformation, l_name, l_score, l_autoSubmit, l_isLast)
+    jm_setHighScore2_5__hOSLZZ__xAbeClientInformationInterface_String_long_boolean_boolean(l_allBinaryGameCanvas, l_abeClientInformation, l_name, l_score, l_autoSubmit, l_isLast)
     If (jexc <> 0) Then
         Return 0
     End If

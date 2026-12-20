@@ -83,7 +83,7 @@ Function GuiLog__m_showDialog_1__pS(ByVal this_ As LongInt, ByVal p_msg As LongI
     If jt(jb((l_x > 550))) Then
         l_x = 550
     End If
-    jm_setLayout_1__hO(jm_getContentPane_0(l_error), GridLayout__new_2(1, 1))
+    jm_setLayout_1__hO__xGridLayout(jm_getContentPane_0(l_error), GridLayout__new_2(1, 1))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -93,7 +93,7 @@ Function GuiLog__m_showDialog_1__pS(ByVal this_ As LongInt, ByVal p_msg As LongI
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_add_1__hO(jm_getContentPane_0(l_error), JScrollPane__new_1(JTextArea__new_1(l_msg)))
+        jm_add_1__hO__xJScrollPane(jm_getContentPane_0(l_error), JScrollPane__new_1(JTextArea__new_1(l_msg)))
         If (jexc <> 0) Then
             Return 0
         End If
@@ -103,7 +103,7 @@ Function GuiLog__m_showDialog_1__pS(ByVal this_ As LongInt, ByVal p_msg As LongI
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_add_1__hO(jm_getContentPane_0(l_error), JScrollPane__new_1(JLabel__new_1(l_msg)))
+        jm_add_1__hO__xJScrollPane(jm_getContentPane_0(l_error), JScrollPane__new_1(JLabel__new_1(l_msg)))
         If (jexc <> 0) Then
             Return 0
         End If
@@ -114,20 +114,20 @@ Function GuiLog__m_showDialog_1__pS(ByVal this_ As LongInt, ByVal p_msg As LongI
     End If
     Return 0
 End Function
-Function GuiLog__m_put_3__pSOS(ByVal this_ As LongInt, ByVal p_specialMessage As LongInt, ByVal p_anyType As LongInt, ByVal p_functionName As LongInt) As LongInt
+Function GuiLog__m_put_3__pSOS__xString_Any_String(ByVal this_ As LongInt, ByVal p_specialMessage As LongInt, ByVal p_anyType As LongInt, ByVal p_functionName As LongInt) As LongInt
     Dim l_specialMessage As LongInt = p_specialMessage
     Dim l_anyType As LongInt = p_anyType
     Dim l_functionName As LongInt = p_functionName
     Return jm_put_4__hSOSN(this_, l_specialMessage, l_anyType, l_functionName, 0)
     Return 0
 End Function
-Function GuiLog__m_put_4__pSOSO(ByVal this_ As LongInt, ByVal p_specialMessage As LongInt, ByVal p_anyType As LongInt, ByVal p_functionName As LongInt, ByVal p_exception As LongInt) As LongInt
+Function GuiLog__m_put_4__pSOSO__xString_Any_String_Exception(ByVal this_ As LongInt, ByVal p_specialMessage As LongInt, ByVal p_anyType As LongInt, ByVal p_functionName As LongInt, ByVal p_exception As LongInt) As LongInt
     Dim l_specialMessage As LongInt = p_specialMessage
     Dim l_anyType As LongInt = p_anyType
     Dim l_functionName As LongInt = p_functionName
     Dim l_exception As LongInt = p_exception
     Do
-        Dim l_data As LongInt = jm_get_4__hSSSO(GuiLog__uget_logFormatUtil(this_), l_specialMessage, jr_classNameOf(l_anyType), l_functionName, l_exception)
+        Dim l_data As LongInt = jm_get_4__hSSSO__xString_String_String_Exception(GuiLog__uget_logFormatUtil(this_), l_specialMessage, jr_classNameOf(l_anyType), l_functionName, l_exception)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -163,13 +163,13 @@ Function GuiLog__m_put_3__pSSS(ByVal this_ As LongInt, ByVal p_specialMessage As
     Return jm_put_4__hSSSN(this_, l_specialMessage, l_className, l_functionName, 0)
     Return 0
 End Function
-Function GuiLog__m_put_4__pSSSO(ByVal this_ As LongInt, ByVal p_specialMessage As LongInt, ByVal p_className As LongInt, ByVal p_functionName As LongInt, ByVal p_exception As LongInt) As LongInt
+Function GuiLog__m_put_4__pSSSO__xString_String_String_Exception(ByVal this_ As LongInt, ByVal p_specialMessage As LongInt, ByVal p_className As LongInt, ByVal p_functionName As LongInt, ByVal p_exception As LongInt) As LongInt
     Dim l_specialMessage As LongInt = p_specialMessage
     Dim l_className As LongInt = p_className
     Dim l_functionName As LongInt = p_functionName
     Dim l_exception As LongInt = p_exception
     Do
-        Dim l_data As LongInt = jm_get_4__hSSSO(GuiLog__uget_logFormatUtil(this_), l_specialMessage, l_className, l_functionName, l_exception)
+        Dim l_data As LongInt = jm_get_4__hSSSO__xString_String_String_Exception(GuiLog__uget_logFormatUtil(this_), l_specialMessage, l_className, l_functionName, l_exception)
         If (jexc <> 0) Then
             Exit Do
         End If

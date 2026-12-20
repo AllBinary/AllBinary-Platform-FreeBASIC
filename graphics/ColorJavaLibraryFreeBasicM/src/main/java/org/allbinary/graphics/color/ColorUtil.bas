@@ -59,7 +59,7 @@ Function ColorUtil__s_getInstance_0() As LongInt
     Return ColorUtil__sget_instance()
     Return 0
 End Function
-Function ColorUtil__m_isGreyishOrWhiteLike_1__pO(ByVal this_ As LongInt, ByVal p_color As LongInt) As LongInt
+Function ColorUtil__m_isGreyishOrWhiteLike_1__pO__xColor(ByVal this_ As LongInt, ByVal p_color As LongInt) As LongInt
     Dim l_color As LongInt = p_color
     If jt(jb((jt(jb((jt(jb((jr_iabs(ji((jm_getRed_0(l_color) - jm_getGreen_0(l_color)))) > 20))) OrElse jt(jb((jr_iabs(ji((jm_getRed_0(l_color) - jm_getBlue_0(l_color)))) > 20)))))) OrElse jt(jb((jr_iabs(ji((jm_getGreen_0(l_color) - jm_getBlue_0(l_color)))) > 20)))))) Then
         Return 0
@@ -67,7 +67,7 @@ Function ColorUtil__m_isGreyishOrWhiteLike_1__pO(ByVal this_ As LongInt, ByVal p
     Return 1
     Return 0
 End Function
-Function ColorUtil__m_isDark_1__pO(ByVal this_ As LongInt, ByVal p_color As LongInt) As LongInt
+Function ColorUtil__m_isDark_1__pO__xColor(ByVal this_ As LongInt, ByVal p_color As LongInt) As LongInt
     Dim l_color As LongInt = p_color
     If jt(jb((jt(jb((jt(jb((jm_getRed_0(l_color) < &h77))) AndAlso jt(jb((jm_getRed_0(l_color) < &h77)))))) AndAlso jt(jb((jm_getRed_0(l_color) < &h77)))))) Then
         Return 1

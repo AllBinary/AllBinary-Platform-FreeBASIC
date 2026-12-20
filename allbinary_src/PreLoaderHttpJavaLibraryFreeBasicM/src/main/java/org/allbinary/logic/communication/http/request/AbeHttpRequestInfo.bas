@@ -51,27 +51,27 @@ Function AbeHttpRequestInfo__init_1(ByVal this_ As LongInt, ByVal p_hashMap As L
     If (jexc <> 0) Then
         Return 0
     End If
-    AbeHttpRequestInfo__uset_httpUserAgent(this_, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_hashMap, jgetf_HTTP_USER_AGENT(AbeHttpRequestInfo__uget_abeHttpRequestInfoData(this_)))))
+    AbeHttpRequestInfo__uset_httpUserAgent(this_, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_hashMap, jgetf_HTTP_USER_AGENT(AbeHttpRequestInfo__uget_abeHttpRequestInfoData(this_)))))
     If (jexc <> 0) Then
         Return 0
     End If
-    AbeHttpRequestInfo__uset_remoteAddress(this_, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_hashMap, jgetf_REMOTE_ADDRESS(AbeHttpRequestInfo__uget_abeHttpRequestInfoData(this_)))))
+    AbeHttpRequestInfo__uset_remoteAddress(this_, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_hashMap, jgetf_REMOTE_ADDRESS(AbeHttpRequestInfo__uget_abeHttpRequestInfoData(this_)))))
     If (jexc <> 0) Then
         Return 0
     End If
-    AbeHttpRequestInfo__uset_remoteHost(this_, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_hashMap, jgetf_REMOTE_HOST(AbeHttpRequestInfo__uget_abeHttpRequestInfoData(this_)))))
+    AbeHttpRequestInfo__uset_remoteHost(this_, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_hashMap, jgetf_REMOTE_HOST(AbeHttpRequestInfo__uget_abeHttpRequestInfoData(this_)))))
     If (jexc <> 0) Then
         Return 0
     End If
-    AbeHttpRequestInfo__uset_remoteHostByAddr(this_, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_hashMap, jgetf_REMOTE_HOST_BY_ADDRESS(AbeHttpRequestInfo__uget_abeHttpRequestInfoData(this_)))))
+    AbeHttpRequestInfo__uset_remoteHostByAddr(this_, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_hashMap, jgetf_REMOTE_HOST_BY_ADDRESS(AbeHttpRequestInfo__uget_abeHttpRequestInfoData(this_)))))
     If (jexc <> 0) Then
         Return 0
     End If
-    AbeHttpRequestInfo__uset_remotePort(this_, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_hashMap, jgetf_REMOTE_PORT(AbeHttpRequestInfo__uget_abeHttpRequestInfoData(this_)))))
+    AbeHttpRequestInfo__uset_remotePort(this_, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_hashMap, jgetf_REMOTE_PORT(AbeHttpRequestInfo__uget_abeHttpRequestInfoData(this_)))))
     If (jexc <> 0) Then
         Return 0
     End If
-    AbeHttpRequestInfo__uset_requestedFilePath(this_, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_hashMap, jgetf_REQUEST_FILE_PATH(AbeHttpRequestInfo__uget_abeHttpRequestInfoData(this_)))))
+    AbeHttpRequestInfo__uset_requestedFilePath(this_, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_hashMap, jgetf_REQUEST_FILE_PATH(AbeHttpRequestInfo__uget_abeHttpRequestInfoData(this_)))))
     If (jexc <> 0) Then
         Return 0
     End If

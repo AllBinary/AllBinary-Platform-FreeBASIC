@@ -57,7 +57,7 @@ Function ModDomHelper__s_createTextNode_3__pOSS(ByVal p_document As LongInt, ByV
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_appendChild_1__hO(l_newValueNode, l_newValueTextNode)
+    jm_appendChild_1__hO__xNode(l_newValueNode, l_newValueTextNode)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -68,21 +68,21 @@ Function ModDomHelper__s_createValueNode_2__pOS(ByVal p_document As LongInt, ByV
     ModDomHelper__clinit()
     Dim l_document As LongInt = p_document
     Dim l_text As LongInt = p_text
-    Return ModDomHelper__s_createTextNode_3__hOSS(l_document, DomData__sget_VALUE(), l_text)
+    Return ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String(l_document, DomData__sget_VALUE(), l_text)
     Return 0
 End Function
 Function ModDomHelper__s_createNameNode_2__pOS(ByVal p_document As LongInt, ByVal p_text As LongInt) As LongInt
     ModDomHelper__clinit()
     Dim l_document As LongInt = p_document
     Dim l_text As LongInt = p_text
-    Return ModDomHelper__s_createTextNode_3__hOSS(l_document, DomData__sget_NAME(), l_text)
+    Return ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String(l_document, DomData__sget_NAME(), l_text)
     Return 0
 End Function
 Function ModDomHelper__s_createIndexNode_2__pOI(ByVal p_document As LongInt, ByVal p_index As LongInt) As LongInt
     ModDomHelper__clinit()
     Dim l_document As LongInt = p_document
     Dim l_index As LongInt = p_index
-    Return ModDomHelper__s_createTextNode_3__hOSS(l_document, DomData__sget_INDEX(), jm_toString_0(Integer__new_1(l_index)))
+    Return ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String(l_document, DomData__sget_INDEX(), jm_toString_0(Integer__new_1(l_index)))
     Return 0
 End Function
 Function ModDomHelper__s_createNameValueNodes_4__pOSSS(ByVal p_document As LongInt, ByVal p_elementName As LongInt, ByVal p_nameText As LongInt, ByVal p_valueText As LongInt) As LongInt
@@ -95,11 +95,11 @@ Function ModDomHelper__s_createNameValueNodes_4__pOSSS(ByVal p_document As LongI
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_appendChild_1__hU(l_newNode, ModDomHelper__s_createNameNode_2__hOS(l_document, l_nameText))
+    jm_appendChild_1__hU(l_newNode, ModDomHelper__s_createNameNode_2__hOS__xDocument_String(l_document, l_nameText))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_appendChild_1__hU(l_newNode, ModDomHelper__s_createValueNode_2__hOS(l_document, l_valueText))
+    jm_appendChild_1__hU(l_newNode, ModDomHelper__s_createValueNode_2__hOS__xDocument_String(l_document, l_valueText))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -111,7 +111,7 @@ Function ModDomHelper__s_createNameValueNodes_3__pOSS(ByVal p_document As LongIn
     Dim l_document As LongInt = p_document
     Dim l_elementNameAndNameText As LongInt = p_elementNameAndNameText
     Dim l_valueText As LongInt = p_valueText
-    Dim l_newNode As LongInt = ModDomHelper__s_createNameValueNodes_4__hOSSS(l_document, l_elementNameAndNameText, l_elementNameAndNameText, l_valueText)
+    Dim l_newNode As LongInt = ModDomHelper__s_createNameValueNodes_4__hOSSS__xDocument_String_String_String(l_document, l_elementNameAndNameText, l_elementNameAndNameText, l_valueText)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -124,11 +124,11 @@ Function ModDomHelper__s_createNameValueIndexNodes_4__pOSIS(ByVal p_document As 
     Dim l_elementNameAndNameText As LongInt = p_elementNameAndNameText
     Dim l_index As LongInt = p_index
     Dim l_valueText As LongInt = p_valueText
-    Dim l_newNode As LongInt = ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, l_elementNameAndNameText, l_valueText)
+    Dim l_newNode As LongInt = ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, l_elementNameAndNameText, l_valueText)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_appendChild_1__hU(l_newNode, ModDomHelper__s_createIndexNode_2__hOI(l_document, l_index))
+    jm_appendChild_1__hU(l_newNode, ModDomHelper__s_createIndexNode_2__hOI__xDocument_int(l_document, l_index))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -144,7 +144,7 @@ Function ModDomHelper__s_createNameValueNodes_3__pOSO(ByVal p_document As LongIn
     If (jexc <> 0) Then
         Return 0
     End If
-    Return ModDomHelper__s_createNameValueNodes_3__hOOO(l_document, l_node, l_hashMap)
+    Return ModDomHelper__s_createNameValueNodes_3__hOOO__xDocument_Node_HashMap(l_document, l_node, l_hashMap)
     Return 0
 End Function
 Function ModDomHelper__s_createNameValueNodes_3__pOOO(ByVal p_document As LongInt, ByVal p_node As LongInt, ByVal p_hashMap As LongInt) As LongInt
@@ -167,12 +167,12 @@ Function ModDomHelper__s_createNameValueNodes_3__pOOO(ByVal p_document As LongIn
     Dim l_size As LongInt = jr_alen(l_keyArray)
     Scope
         Dim l_i As LongInt = 0
-        Dim jfirst_N69600 As Boolean = True
+        Dim jfirst_N70728 As Boolean = True
         Do
-            If (Not jfirst_N69600) Then
+            If (Not jfirst_N70728) Then
                 l_i = ji((l_i + 1))
             End If
-            jfirst_N69600 = False
+            jfirst_N70728 = False
             If (Not jt(jb((l_i < l_size)))) Then
                 Exit Do
             End If
@@ -181,32 +181,32 @@ Function ModDomHelper__s_createNameValueNodes_3__pOOO(ByVal p_document As LongIn
                 Exit Do
             End If
             Dim l_name As LongInt = l_objectKey
-            Dim l_anyType As LongInt = jm_get_1__hO(l_hashMap, l_objectKey)
+            Dim l_anyType As LongInt = jm_get_1__hO__xAny(l_hashMap, l_objectKey)
             If (jexc <> 0) Then
                 Exit Do
             End If
             If jt(jb((l_anyType = 0))) Then
                 Dim l_value As LongInt = jgetf_EMPTY_STRING(l_stringUtil)
-                jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, l_name, l_value))
+                jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, l_name, l_value))
                 If (jexc <> 0) Then
                     Exit Do
                 End If
             ElseIf jt(jb(jisa(jclass(l_anyType), jcid_String))) Then
-                Dim l_value As LongInt = jm_getNonNull_1__hO(l_stringUtil, l_anyType)
+                Dim l_value As LongInt = jm_getNonNull_1__hO__xString(l_stringUtil, l_anyType)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, l_name, l_value))
+                jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, l_name, l_value))
                 If (jexc <> 0) Then
                     Exit Do
                 End If
             ElseIf jt(jb(jisa(jclass(l_anyType), jcid_HashMap))) Then
-                jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSO(l_document, l_name, l_hashMap))
+                jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap(l_document, l_name, l_hashMap))
                 If (jexc <> 0) Then
                     Exit Do
                 End If
             Else
-                jthrow(Exception__new_1(jr_concat(jr_str(!"HashMap value is the wrong instance and is: "), ClassUtil__s_viewAll_2__hOS(l_anyType, jgetf_NEW_LINE(CommonSeps__s_getInstance_0())))))
+                jthrow(Exception__new_1(jr_concat(jr_str(!"HashMap value is the wrong instance and is: "), ClassUtil__s_viewAll_2__hOS__xAny_String(l_anyType, jgetf_NEW_LINE(CommonSeps__s_getInstance_0())))))
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -239,20 +239,20 @@ Function ModDomHelper__s_createNameValueNodes_4__pOSSO(ByVal p_document As LongI
     End If
     Scope
         Dim l_i As LongInt = 0
-        Dim jfirst_N70579 As Boolean = True
+        Dim jfirst_N71707 As Boolean = True
         Do
-            If (Not jfirst_N70579) Then
+            If (Not jfirst_N71707) Then
                 l_i = ji((l_i + 1))
             End If
-            jfirst_N70579 = False
+            jfirst_N71707 = False
             If (Not jt(jb((l_i < l_size)))) Then
                 Exit Do
             End If
-            Dim l_value As LongInt = jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hI(l_valueVector, l_i))
+            Dim l_value As LongInt = jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hI(l_valueVector, l_i))
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, l_duplicateNodeName, l_value))
+            jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, l_duplicateNodeName, l_value))
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -284,20 +284,20 @@ Function ModDomHelper__s_createNameValueIndexNodes_4__pOSSO(ByVal p_document As 
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N71072 As Boolean = True
+        Dim jfirst_N72200 As Boolean = True
         Do
-            If (Not jfirst_N71072) Then
+            If (Not jfirst_N72200) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N71072 = False
+            jfirst_N72200 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
-            Dim l_value As LongInt = jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hI(l_valueVector, l_index))
+            Dim l_value As LongInt = jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hI(l_valueVector, l_index))
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueIndexNodes_4__hOSIS(l_document, l_duplicateNodeName, l_index, l_value))
+            jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueIndexNodes_4__hOSIS__xDocument_String_int_String(l_document, l_duplicateNodeName, l_index, l_value))
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -318,7 +318,7 @@ Function ModDomHelper__s_createNodeWithValueNodes_3__pOSO(ByVal p_document As Lo
     If (jexc <> 0) Then
         Return 0
     End If
-    Return ModDomHelper__s_createNodeWithValueNodes_3__hOOO(l_document, l_node, l_hashMap)
+    Return ModDomHelper__s_createNodeWithValueNodes_3__hOOO__xDocument_Node_HashMap(l_document, l_node, l_hashMap)
     Return 0
 End Function
 Function ModDomHelper__s_createNodeWithValueNodes_3__pOOO(ByVal p_document As LongInt, ByVal p_node As LongInt, ByVal p_hashMap As LongInt) As LongInt
@@ -341,12 +341,12 @@ Function ModDomHelper__s_createNodeWithValueNodes_3__pOOO(ByVal p_document As Lo
     Dim l_size As LongInt = jr_alen(l_keyArray)
     Scope
         Dim l_i As LongInt = 0
-        Dim jfirst_N71810 As Boolean = True
+        Dim jfirst_N72938 As Boolean = True
         Do
-            If (Not jfirst_N71810) Then
+            If (Not jfirst_N72938) Then
                 l_i = ji((l_i + 1))
             End If
-            jfirst_N71810 = False
+            jfirst_N72938 = False
             If (Not jt(jb((l_i < l_size)))) Then
                 Exit Do
             End If
@@ -358,11 +358,11 @@ Function ModDomHelper__s_createNodeWithValueNodes_3__pOOO(ByVal p_document As Lo
             If (jexc <> 0) Then
                 Exit Do
             End If
-            Dim l_value As LongInt = jm_getNonNull_1__hO(l_stringUtil, l_anyType)
+            Dim l_value As LongInt = jm_getNonNull_1__hO__xString(l_stringUtil, l_anyType)
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_appendChild_1__hU(l_node, ModDomHelper__s_createTextNode_3__hOSS(l_document, l_name, l_value))
+            jm_appendChild_1__hU(l_node, ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String(l_document, l_name, l_value))
             If (jexc <> 0) Then
                 Exit Do
             End If

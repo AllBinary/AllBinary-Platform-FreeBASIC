@@ -78,9 +78,9 @@ Function GameConfigurationSingleton__m_getOptionsBasicArrayList_0(ByVal this_ As
     Return GameConfigurationSingleton__uget_list(this_)
     Return 0
 End Function
-Function GameConfigurationSingleton__m_add_1__pO(ByVal this_ As LongInt, ByVal p_gameConfiguration As LongInt) As LongInt
+Function GameConfigurationSingleton__m_add_1__pO__xGameConfiguration(ByVal this_ As LongInt, ByVal p_gameConfiguration As LongInt) As LongInt
     Dim l_gameConfiguration As LongInt = p_gameConfiguration
-    jm_add_1__hO(GameConfigurationSingleton__uget_list(this_), l_gameConfiguration)
+    jm_add_1__hO__xGameConfiguration(GameConfigurationSingleton__uget_list(this_), l_gameConfiguration)
     If (jexc <> 0) Then
         Return 0
     End If

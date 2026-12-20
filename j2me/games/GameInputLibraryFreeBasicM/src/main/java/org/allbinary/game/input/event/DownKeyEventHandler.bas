@@ -117,9 +117,9 @@ Function DownKeyEventHandler__m_removeAllListeners_0(ByVal this_ As LongInt) As 
     End If
     Return 0
 End Function
-Function DownKeyEventHandler__m_removeListenerSingleThreaded_1__pO(ByVal this_ As LongInt, ByVal p_eventListenerInterface As LongInt) As LongInt
+Function DownKeyEventHandler__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface(ByVal this_ As LongInt, ByVal p_eventListenerInterface As LongInt) As LongInt
     Dim l_eventListenerInterface As LongInt = p_eventListenerInterface
-    DownKeyEventHandlerBase__m_removeListenerSingleThreaded_1__hO(this_, l_eventListenerInterface)
+    DownKeyEventHandlerBase__m_removeListenerSingleThreaded_1__hO__xEventListenerInterface(this_, l_eventListenerInterface)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -134,7 +134,7 @@ Function DownKeyEventHandler__m_removeListenerSingleThreaded_1__pO(ByVal this_ A
             If (Not jt(jb((l_index >= 0)))) Then
                 Exit Do
             End If
-            jm_removeListenerSingleThreaded_1__hO(jr_aget(DownKeyEventHandler__sget_instanceArray(), l_index), l_eventListenerInterface)
+            jm_removeListenerSingleThreaded_1__hO__xEventListenerInterface(jr_aget(DownKeyEventHandler__sget_instanceArray(), l_index), l_eventListenerInterface)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -145,9 +145,9 @@ Function DownKeyEventHandler__m_removeListenerSingleThreaded_1__pO(ByVal this_ A
     End If
     Return 0
 End Function
-Function DownKeyEventHandler__m_removeListener_1__pO(ByVal this_ As LongInt, ByVal p_eventListenerInterface As LongInt) As LongInt
+Function DownKeyEventHandler__m_removeListener_1__pO__xEventListenerInterface(ByVal this_ As LongInt, ByVal p_eventListenerInterface As LongInt) As LongInt
     Dim l_eventListenerInterface As LongInt = p_eventListenerInterface
-    DownKeyEventHandlerBase__m_removeListener_1__hO(this_, l_eventListenerInterface)
+    DownKeyEventHandlerBase__m_removeListener_1__hO__xEventListenerInterface(this_, l_eventListenerInterface)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -162,7 +162,7 @@ Function DownKeyEventHandler__m_removeListener_1__pO(ByVal this_ As LongInt, ByV
             If (Not jt(jb((l_index >= 0)))) Then
                 Exit Do
             End If
-            jm_removeListener_1__hO(jr_aget(DownKeyEventHandler__sget_instanceArray(), l_index), l_eventListenerInterface)
+            jm_removeListener_1__hO__xEventListenerInterface(jr_aget(DownKeyEventHandler__sget_instanceArray(), l_index), l_eventListenerInterface)
             If (jexc <> 0) Then
                 Exit Do
             End If

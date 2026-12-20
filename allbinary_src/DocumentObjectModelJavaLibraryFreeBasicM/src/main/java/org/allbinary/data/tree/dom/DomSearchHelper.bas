@@ -54,12 +54,12 @@ Function DomSearchHelper__s_getNodeNoThrow_2__pSO(ByVal p_nodeName As LongInt, B
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N67134 As Boolean = True
+        Dim jfirst_N68262 As Boolean = True
         Do
-            If (Not jfirst_N67134) Then
+            If (Not jfirst_N68262) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N67134 = False
+            jfirst_N68262 = False
             If (Not jt(jb((l_index < l_numberOfNodes)))) Then
                 Exit Do
             End If
@@ -82,7 +82,7 @@ Function DomSearchHelper__s_getNode_2__pSO(ByVal p_nodeName As LongInt, ByVal p_
     DomSearchHelper__clinit()
     Dim l_nodeName As LongInt = p_nodeName
     Dim l_nodeList As LongInt = p_nodeList
-    Dim l_node As LongInt = DomSearchHelper__s_getNodeNoThrow_2__hSO(l_nodeName, l_nodeList)
+    Dim l_node As LongInt = DomSearchHelper__s_getNodeNoThrow_2__hSO__xString_NodeList(l_nodeName, l_nodeList)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -100,7 +100,7 @@ Function DomSearchHelper__s_getChildNodeList_2__pSO(ByVal p_nodeName As LongInt,
     DomSearchHelper__clinit()
     Dim l_nodeName As LongInt = p_nodeName
     Dim l_nodeList As LongInt = p_nodeList
-    Dim l_node As LongInt = DomSearchHelper__s_getNode_2__hSO(l_nodeName, l_nodeList)
+    Dim l_node As LongInt = DomSearchHelper__s_getNode_2__hSO__xString_NodeList(l_nodeName, l_nodeList)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -111,7 +111,7 @@ Function DomSearchHelper__s_getAllNodes_2__pSO(ByVal p_nodeName As LongInt, ByVa
     DomSearchHelper__clinit()
     Dim l_nodeName As LongInt = p_nodeName
     Dim l_nodeList As LongInt = p_nodeList
-    Dim l_vector As LongInt = DomSearchHelper__s_getAllNodesNoThrow_2__hSO(l_nodeName, l_nodeList)
+    Dim l_vector As LongInt = DomSearchHelper__s_getAllNodesNoThrow_2__hSO__xString_NodeList(l_nodeName, l_nodeList)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -139,12 +139,12 @@ Function DomSearchHelper__s_getAllNodesNoThrow_2__pSO(ByVal p_nodeName As LongIn
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N68120 As Boolean = True
+        Dim jfirst_N69248 As Boolean = True
         Do
-            If (Not jfirst_N68120) Then
+            If (Not jfirst_N69248) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N68120 = False
+            jfirst_N69248 = False
             If (Not jt(jb((l_index < l_numberOfNodes)))) Then
                 Exit Do
             End If
@@ -153,7 +153,7 @@ Function DomSearchHelper__s_getAllNodesNoThrow_2__pSO(ByVal p_nodeName As LongIn
                 Exit Do
             End If
             If jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_node), l_nodeName) = 0))) Then
-                jm_add_1__hO(l_nodeVector, l_node)
+                jm_add_1__hO__xNode(l_nodeVector, l_node)
                 If (jexc <> 0) Then
                     Exit Do
                 End If

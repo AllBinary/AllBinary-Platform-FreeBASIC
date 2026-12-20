@@ -48,7 +48,7 @@ Function UserEmailConfiguration__init_0(ByVal this_ As LongInt) As LongInt
             Return 0
         End If
     End If
-    jm_setUserEmailEventsConfigurationInterface_1__hO(this_, UserEmailEventsConfiguration__new_0())
+    jm_setUserEmailEventsConfigurationInterface_1__hO__xUserEmailEventsConfiguration(this_, UserEmailEventsConfiguration__new_0())
     If (jexc <> 0) Then
         Return 0
     End If
@@ -76,7 +76,7 @@ Function UserEmailConfiguration__init_1(ByVal this_ As LongInt, ByVal p_hashMap 
             Return 0
         End If
     End If
-    jm_setUserEmailEventsConfigurationInterface_1__hO(this_, UserEmailEventsConfiguration__new_1(l_hashMap))
+    jm_setUserEmailEventsConfigurationInterface_1__hO__xUserEmailEventsConfiguration(this_, UserEmailEventsConfiguration__new_1(l_hashMap))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -95,7 +95,7 @@ Function UserEmailConfiguration__m_getUserEmailEventsConfigurationInterface_0(By
     Return UserEmailConfiguration__uget_userEmailEventsConfigurationInterface(this_)
     Return 0
 End Function
-Function UserEmailConfiguration__m_setUserEmailEventsConfigurationInterface_1__pO(ByVal this_ As LongInt, ByVal p_userEmailEventsConfigurationInterface As LongInt) As LongInt
+Function UserEmailConfiguration__m_setUserEmailEventsConfigurationInterface_1__pO__xUserEmailEventsConfigurationInterface(ByVal this_ As LongInt, ByVal p_userEmailEventsConfigurationInterface As LongInt) As LongInt
     Dim l_userEmailEventsConfigurationInterface As LongInt = p_userEmailEventsConfigurationInterface
     UserEmailConfiguration__uset_userEmailEventsConfigurationInterface(this_, l_userEmailEventsConfigurationInterface)
     Return 0

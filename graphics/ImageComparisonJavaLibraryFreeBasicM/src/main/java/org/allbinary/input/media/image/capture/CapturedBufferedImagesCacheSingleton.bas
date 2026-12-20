@@ -34,6 +34,7 @@ Function CapturedBufferedImagesCacheSingleton__clinit() As LongInt
     CapturedBufferedImagesCacheSingleton__sinit = 1
     Object__clinit()
     CapturedBufferedImagesCacheSingleton__sv_cacheInterface = 0
+    Scope
     Dim l_logUtil As LongInt = LogUtil__s_getInstance_0()
     If (jexc <> 0) Then
         Return 0
@@ -70,6 +71,7 @@ Function CapturedBufferedImagesCacheSingleton__clinit() As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
+    End Scope
     Return 0
 End Function
 Function CapturedBufferedImagesCacheSingleton__initFields(ByVal this_ As LongInt) As LongInt

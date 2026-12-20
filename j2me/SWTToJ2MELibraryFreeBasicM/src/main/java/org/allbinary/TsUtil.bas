@@ -69,12 +69,12 @@ Function TsUtil__m_intBitsToFloat_1__pI(ByVal this_ As LongInt, ByVal p_bits As 
     Return Float__s_intBitsToFloat_1__hI(l_bits)
     Return 0
 End Function
-Function TsUtil__m_hashCode_1__pO(ByVal this_ As LongInt, ByVal p_anyType As LongInt) As LongInt
+Function TsUtil__m_hashCode_1__pO__xAny(ByVal this_ As LongInt, ByVal p_anyType As LongInt) As LongInt
     Dim l_anyType As LongInt = p_anyType
     Return jm_hashCode_0(l_anyType)
     Return 0
 End Function
-Function TsUtil__m_waitFor_2__pOL(ByVal this_ As LongInt, ByVal p_any As LongInt, ByVal p_timeoutMillis As LongInt) As LongInt
+Function TsUtil__m_waitFor_2__pOL__xAny_long(ByVal this_ As LongInt, ByVal p_any As LongInt, ByVal p_timeoutMillis As LongInt) As LongInt
     Dim l_any As LongInt = p_any
     Dim l_timeoutMillis As LongInt = p_timeoutMillis
     Dim l_anyType As LongInt = l_any
@@ -84,7 +84,7 @@ Function TsUtil__m_waitFor_2__pOL(ByVal this_ As LongInt, ByVal p_any As LongInt
     End If
     Return 0
 End Function
-Function TsUtil__m_getRecord_2__pOI(ByVal this_ As LongInt, ByVal p_anyType As LongInt, ByVal p_recordId As LongInt) As LongInt
+Function TsUtil__m_getRecord_2__pOI__xAny_int(ByVal this_ As LongInt, ByVal p_anyType As LongInt, ByVal p_recordId As LongInt) As LongInt
     Dim l_anyType As LongInt = p_anyType
     Dim l_recordId As LongInt = p_recordId
     Dim l_recordStore As LongInt = l_anyType
@@ -94,7 +94,7 @@ Function TsUtil__m_getRecord_2__pOI(ByVal this_ As LongInt, ByVal p_anyType As L
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_getRecord_3__hIAI(l_recordStore, l_recordId, l_data, 0)
+        jm_getRecord_3__hIAI__xint_byteA_int(l_recordStore, l_recordId, l_data, 0)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -114,13 +114,13 @@ Function TsUtil__m_equalIgnoreCase_2__pSS(ByVal this_ As LongInt, ByVal p_a As L
     Return jm_equalsIgnoreCase_1__hS(l_a, l_b)
     Return 0
 End Function
-Function TsUtil__m_equalsNotstring_2__pOO(ByVal this_ As LongInt, ByVal p_anyType As LongInt, ByVal p_object2 As LongInt) As LongInt
+Function TsUtil__m_equalsNotstring_2__pOO__xAny_Any(ByVal this_ As LongInt, ByVal p_anyType As LongInt, ByVal p_object2 As LongInt) As LongInt
     Dim l_anyType As LongInt = p_anyType
     Dim l_object2 As LongInt = p_object2
-    Return jm_equals_1__hO(l_anyType, l_object2)
+    Return jm_equals_1__hO__xAny(l_anyType, l_object2)
     Return 0
 End Function
-Function TsUtil__m_getClassClassLoader_1__pO(ByVal this_ As LongInt, ByVal p_anyType As LongInt) As LongInt
+Function TsUtil__m_getClassClassLoader_1__pO__xAny(ByVal this_ As LongInt, ByVal p_anyType As LongInt) As LongInt
     Dim l_anyType As LongInt = p_anyType
     Return jm_getClassLoader_0(jr_classNameOf(l_anyType))
     Return 0
@@ -140,7 +140,7 @@ Function TsUtil__m_getByteArray_1__pS(ByVal this_ As LongInt, ByVal p_string As 
     Return jm_getBytes_0(l_string)
     Return 0
 End Function
-Function TsUtil__m_isItemListener_1__pO(ByVal this_ As LongInt, ByVal p_owner As LongInt) As LongInt
+Function TsUtil__m_isItemListener_1__pO__xDisplayable(ByVal this_ As LongInt, ByVal p_owner As LongInt) As LongInt
     Dim l_owner As LongInt = p_owner
     If jt(jb(jisa(jclass(l_owner), jcid_Form))) Then
         Return 1

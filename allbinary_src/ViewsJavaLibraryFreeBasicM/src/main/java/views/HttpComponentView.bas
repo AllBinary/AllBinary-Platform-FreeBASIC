@@ -80,14 +80,14 @@ Function HttpComponentView__m_getTransformDocumentInterface_0(ByVal this_ As Lon
     Return HttpComponentView__uget_transformDocumentInterface(this_)
     Return 0
 End Function
-Function HttpComponentView__m_setTransformDocumentInterface_1__pO(ByVal this_ As LongInt, ByVal p_transformDocumentInterface As LongInt) As LongInt
+Function HttpComponentView__m_setTransformDocumentInterface_1__pO__xTransformDocumentInterface(ByVal this_ As LongInt, ByVal p_transformDocumentInterface As LongInt) As LongInt
     Dim l_transformDocumentInterface As LongInt = p_transformDocumentInterface
     HttpComponentView__uset_transformDocumentInterface(this_, l_transformDocumentInterface)
     Return 0
 End Function
-Function HttpComponentView__m_addDomNodeInterface_1__pO(ByVal this_ As LongInt, ByVal p_domNodeInterface As LongInt) As LongInt
+Function HttpComponentView__m_addDomNodeInterface_1__pO__xDomNodeInterface(ByVal this_ As LongInt, ByVal p_domNodeInterface As LongInt) As LongInt
     Dim l_domNodeInterface As LongInt = p_domNodeInterface
-    jm_add_1__hO(HttpComponentView__uget_domNodeInterfaceVector(this_), l_domNodeInterface)
+    jm_add_1__hO__xDomNodeInterface(HttpComponentView__uget_domNodeInterfaceVector(this_), l_domNodeInterface)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -101,12 +101,12 @@ Function HttpComponentView__m_toXmlDoc_0(ByVal this_ As LongInt) As LongInt
         End If
         Scope
             Dim l_index As LongInt = 0
-            Dim jfirst_N72441 As Boolean = True
+            Dim jfirst_N73569 As Boolean = True
             Do
-                If (Not jfirst_N72441) Then
+                If (Not jfirst_N73569) Then
                     l_index = ji((l_index + 1))
                 End If
-                jfirst_N72441 = False
+                jfirst_N73569 = False
                 If (Not jt(jb((l_index < l_size)))) Then
                     Exit Do
                 End If
@@ -150,17 +150,17 @@ Function HttpComponentView__m_getDoc_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_node As LongInt = DomNodeHelper__s_getFirstChildElement_1__hO(l_document)
+    Dim l_node As LongInt = DomNodeHelper__s_getFirstChildElement_1__hO__xDocument(l_document)
     If (jexc <> 0) Then
         Return 0
     End If
     If jt(jb((l_node <> 0))) Then
-        Dim l_dataNode As LongInt = jm_importNode_2__hOZ(jm_getDoc_0(jm_getTransformDocumentInterface_0(this_)), l_node, 1)
+        Dim l_dataNode As LongInt = jm_importNode_2__hOZ__xNode_boolean(jm_getDoc_0(jm_getTransformDocumentInterface_0(this_)), l_node, 1)
         If (jexc <> 0) Then
             Return 0
         End If
         If jt(jb((l_dataNode <> 0))) Then
-            jm_appendChild_1__hO(jm_getBaseNode_0(jm_getTransformDocumentInterface_0(this_)), l_dataNode)
+            jm_appendChild_1__hO__xNode(jm_getBaseNode_0(jm_getTransformDocumentInterface_0(this_)), l_dataNode)
             If (jexc <> 0) Then
                 Return 0
             End If

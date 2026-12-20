@@ -65,7 +65,7 @@ Function PaymentTransactionInterfaceFactory__new_0() As LongInt
     End If
     Return this_
 End Function
-Function PaymentTransactionInterfaceFactory__m_getInstance_1__pO(ByVal this_ As LongInt, ByVal p_orderReview As LongInt) As LongInt
+Function PaymentTransactionInterfaceFactory__m_getInstance_1__pO__xOrderHistory(ByVal this_ As LongInt, ByVal p_orderReview As LongInt) As LongInt
     Dim l_orderReview As LongInt = p_orderReview
     Do
         Dim l_gatewayName As LongInt = jm_getPaymentMethod_0(l_orderReview)
@@ -81,7 +81,7 @@ Function PaymentTransactionInterfaceFactory__m_getInstance_1__pO(ByVal this_ As 
             If (jexc <> 0) Then
                 Exit Do
             End If
-            Dim l_paymentTransactionInterface As LongInt = jm_getInstance_1__hO(l_paymentTransactionInterfaceFactoryInterface, l_orderReview)
+            Dim l_paymentTransactionInterface As LongInt = jm_getInstance_1__hO__xOrderHistory(l_paymentTransactionInterfaceFactoryInterface, l_orderReview)
             If (jexc <> 0) Then
                 Exit Do
             End If

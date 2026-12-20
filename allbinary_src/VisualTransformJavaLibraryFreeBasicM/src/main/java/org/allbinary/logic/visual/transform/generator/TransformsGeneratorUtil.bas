@@ -65,7 +65,7 @@ Function TransformsGeneratorUtil__new_0() As LongInt
     End If
     Return this_
 End Function
-Function TransformsGeneratorUtil__m_generateComponentsFromObjectConfig_3__pOOS(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_transformInfoInterface As LongInt, ByVal p_group As LongInt) As LongInt
+Function TransformsGeneratorUtil__m_generateComponentsFromObjectConfig_3__pOOS__xAbeClientInformationInterface_TransformInfoInterface_String(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_transformInfoInterface As LongInt, ByVal p_group As LongInt) As LongInt
     Dim l_abeClientInformation As LongInt = p_abeClientInformation
     Dim l_transformInfoInterface As LongInt = p_transformInfoInterface
     Dim l_group As LongInt = p_group
@@ -79,7 +79,7 @@ Function TransformsGeneratorUtil__m_generateComponentsFromObjectConfig_3__pOOS(B
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_result As LongInt = jm_generateComponentsFromObjectConfig_4__hOOOS(this_, l_abeClientInformation, l_transformInfoObjectConfigInterface, l_transformInfoInterface, l_group)
+    Dim l_result As LongInt = jm_generateComponentsFromObjectConfig_4__hOOOS__xAbeClientInformationInterface_TransformInfoObjectConfigInterface_TransformInfoInterface_String(this_, l_abeClientInformation, l_transformInfoObjectConfigInterface, l_transformInfoInterface, l_group)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -92,7 +92,7 @@ Function TransformsGeneratorUtil__m_generateComponentsFromObjectConfig_3__pOOS(B
     Return l_result
     Return 0
 End Function
-Function TransformsGeneratorUtil__m_generateComponentsFromObjectConfig_4__pOOOS(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_transformInfoObjectConfigInterface As LongInt, ByVal p_transformInfoInterface As LongInt, ByVal p_group As LongInt) As LongInt
+Function TransformsGeneratorUtil__m_generateComponentsFromObjectConfig_4__pOOOS__xAbeClientInformationInterface_TransformInfoObjectConfigInterface_TransformInfoInterface_String(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_transformInfoObjectConfigInterface As LongInt, ByVal p_transformInfoInterface As LongInt, ByVal p_group As LongInt) As LongInt
     Dim l_abeClientInformation As LongInt = p_abeClientInformation
     Dim l_transformInfoObjectConfigInterface As LongInt = p_transformInfoObjectConfigInterface
     Dim l_transformInfoInterface As LongInt = p_transformInfoInterface
@@ -145,12 +145,12 @@ Function TransformsGeneratorUtil__m_generateComponentsFromObjectConfig_4__pOOOS(
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N70642 As Boolean = True
+        Dim jfirst_N70744 As Boolean = True
         Do
-            If (Not jfirst_N70642) Then
+            If (Not jfirst_N70744) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N70642 = False
+            jfirst_N70744 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -158,7 +158,7 @@ Function TransformsGeneratorUtil__m_generateComponentsFromObjectConfig_4__pOOOS(
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_generate_3__hOOO(TransformGeneratorUtil__s_getInstance_0(), l_abeClientInformation, l_transformInfoObjectConfigComponent, l_transformInfoInterface)
+            jm_generate_3__hOOO__xAbeClientInformationInterface_TransformInfoDomNode_TransformInfoInterface(TransformGeneratorUtil__s_getInstance_0(), l_abeClientInformation, l_transformInfoObjectConfigComponent, l_transformInfoInterface)
             If (jexc <> 0) Then
                 Exit Do
             End If

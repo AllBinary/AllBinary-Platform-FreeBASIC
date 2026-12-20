@@ -62,7 +62,7 @@ Function AllBinaryEventObject__m_getSource_0(ByVal this_ As LongInt) As LongInt
     Return AllBinaryEventObject__uget_source(this_)
     Return 0
 End Function
-Function AllBinaryEventObject__m_setSource_1__pO(ByVal this_ As LongInt, ByVal p_source As LongInt) As LongInt
+Function AllBinaryEventObject__m_setSource_1__pO__xAny(ByVal this_ As LongInt, ByVal p_source As LongInt) As LongInt
     Dim l_source As LongInt = p_source
     AllBinaryEventObject__uset_source(this_, l_source)
     Return 0

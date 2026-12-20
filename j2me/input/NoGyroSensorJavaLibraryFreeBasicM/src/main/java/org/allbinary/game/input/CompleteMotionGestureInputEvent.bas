@@ -53,7 +53,7 @@ Function CompleteMotionGestureInputEvent__init_2(ByVal this_ As LongInt, ByVal p
         Return 0
     End If
     Do
-        jm_setMotionGestureInput_1__hO(this_, l_motionGestureInput)
+        jm_setMotionGestureInput_1__hO__xMotionGestureInput(this_, l_motionGestureInput)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -94,7 +94,7 @@ Function CompleteMotionGestureInputEvent__m_getName_0(ByVal this_ As LongInt) As
     Return CompleteMotionGestureInputEvent__uget_name(this_)
     Return 0
 End Function
-Function CompleteMotionGestureInputEvent__m_setMotionGestureInput_1__pO(ByVal this_ As LongInt, ByVal p_motionGestureInput As LongInt) As LongInt
+Function CompleteMotionGestureInputEvent__m_setMotionGestureInput_1__pO__xMotionGestureInput(ByVal this_ As LongInt, ByVal p_motionGestureInput As LongInt) As LongInt
     Dim l_motionGestureInput As LongInt = p_motionGestureInput
     CompleteMotionGestureInputEvent__uset_motionGestureInput(this_, l_motionGestureInput)
     Return 0

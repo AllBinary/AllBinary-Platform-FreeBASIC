@@ -72,7 +72,7 @@ Function PathFinder__new_0() As LongInt
     End If
     Return this_
 End Function
-Function PathFinder__m_init_1__pO(ByVal this_ As LongInt, ByVal p_geographicMapInterface As LongInt) As LongInt
+Function PathFinder__m_init_1__pO__xBasicGeographicMap(ByVal this_ As LongInt, ByVal p_geographicMapInterface As LongInt) As LongInt
     Dim l_geographicMapInterface As LongInt = p_geographicMapInterface
     PathFinder__uset_geographicMapInterface(this_, l_geographicMapInterface)
     Dim l_tiledLayer As LongInt = jm_getAllBinaryTiledLayer_0(l_geographicMapInterface)
@@ -140,12 +140,12 @@ Function PathFinder__m_init_1__pO(ByVal this_ As LongInt, ByVal p_geographicMapI
     End If
     Return 0
 End Function
-Function PathFinder__m_searchTotalPath_3__pOOI(ByVal this_ As LongInt, ByVal p_startPathFindingNodeList As LongInt, ByVal p_endPathFindingNodeList As LongInt, ByVal p_totalPaths As LongInt) As LongInt
+Function PathFinder__m_searchTotalPath_3__pOOI__xBasicArrayList_BasicArrayList_int(ByVal this_ As LongInt, ByVal p_startPathFindingNodeList As LongInt, ByVal p_endPathFindingNodeList As LongInt, ByVal p_totalPaths As LongInt) As LongInt
     Dim l_startPathFindingNodeList As LongInt = p_startPathFindingNodeList
     Dim l_endPathFindingNodeList As LongInt = p_endPathFindingNodeList
     Dim l_totalPaths As LongInt = p_totalPaths
     Do
-        Return jm_search_2__hOO(this_, jm_get_1__hI(l_startPathFindingNodeList, 0), jm_get_1__hI(l_endPathFindingNodeList, 0))
+        Return jm_search_2__hOO__xPathFindingNode_PathFindingNode(this_, jm_get_1__hI(l_startPathFindingNodeList, 0), jm_get_1__hI(l_endPathFindingNodeList, 0))
         Exit Do
     Loop
     If ((jexc <> 0) AndAlso (jr_catch(jcid_Exception))) Then
@@ -166,7 +166,7 @@ Function PathFinder__m_searchTotalPath_3__pOOI(ByVal this_ As LongInt, ByVal p_s
     End If
     Return 0
 End Function
-Function PathFinder__m_searchTotalPathN_4__pOOIO(ByVal this_ As LongInt, ByVal p_startPathFindingNodeList As LongInt, ByVal p_endPathFindingNodeList As LongInt, ByVal p_totalPaths As LongInt, ByVal p_multipassState As LongInt) As LongInt
+Function PathFinder__m_searchTotalPathN_4__pOOIO__xBasicArrayList_BasicArrayList_int_MultipassState(ByVal this_ As LongInt, ByVal p_startPathFindingNodeList As LongInt, ByVal p_endPathFindingNodeList As LongInt, ByVal p_totalPaths As LongInt, ByVal p_multipassState As LongInt) As LongInt
     Dim l_startPathFindingNodeList As LongInt = p_startPathFindingNodeList
     Dim l_endPathFindingNodeList As LongInt = p_endPathFindingNodeList
     Dim l_totalPaths As LongInt = p_totalPaths
@@ -174,17 +174,17 @@ Function PathFinder__m_searchTotalPathN_4__pOOIO(ByVal this_ As LongInt, ByVal p
     If jt(jb((jgetf_step(l_multipassState) = 0))) Then
         jsetf_step(l_multipassState, ji((jgetf_step(l_multipassState) + 1)))
     ElseIf jt(jb((jgetf_step(l_multipassState) = 1))) Then
-        jm_searchStart_3__hOOO(this_, jm_get_1__hI(l_startPathFindingNodeList, 0), jm_get_1__hI(l_endPathFindingNodeList, 0), l_multipassState)
+        jm_searchStart_3__hOOO__xPathFindingNode_PathFindingNode_MultipassState(this_, jm_get_1__hI(l_startPathFindingNodeList, 0), jm_get_1__hI(l_endPathFindingNodeList, 0), l_multipassState)
         If (jexc <> 0) Then
             Return 0
         End If
     ElseIf jt(jb((jgetf_step(l_multipassState) = 2))) Then
-        Return jm_searchN_3__hOOO(this_, jm_get_1__hI(l_startPathFindingNodeList, 0), jm_get_1__hI(l_endPathFindingNodeList, 0), l_multipassState)
+        Return jm_searchN_3__hOOO__xPathFindingNode_PathFindingNode_MultipassState(this_, jm_get_1__hI(l_startPathFindingNodeList, 0), jm_get_1__hI(l_endPathFindingNodeList, 0), l_multipassState)
     End If
     Return jm_getImmutableInstance_0(PathFinder__uget_basicArrayListUtil(this_))
     Return 0
 End Function
-Function PathFinder__m_search_2__pOO(ByVal this_ As LongInt, ByVal p_startPathFindingNode As LongInt, ByVal p_endPathFindingNode As LongInt) As LongInt
+Function PathFinder__m_search_2__pOO__xPathFindingNode_PathFindingNode(ByVal this_ As LongInt, ByVal p_startPathFindingNode As LongInt, ByVal p_endPathFindingNode As LongInt) As LongInt
     Dim l_startPathFindingNode As LongInt = p_startPathFindingNode
     Dim l_endPathFindingNode As LongInt = p_endPathFindingNode
     Dim l_list As LongInt = jm_findPath_2__hUU(this_, jgetf_geographicMapCellPosition(l_startPathFindingNode), jgetf_geographicMapCellPosition(l_endPathFindingNode))
@@ -195,14 +195,14 @@ Function PathFinder__m_search_2__pOO(ByVal this_ As LongInt, ByVal p_startPathFi
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_add_1__hO(l_pathList, l_list)
+    jm_add_1__hO__xBasicArrayList(l_pathList, l_list)
     If (jexc <> 0) Then
         Return 0
     End If
     Return l_pathList
     Return 0
 End Function
-Function PathFinder__m_searchStart_3__pOOO(ByVal this_ As LongInt, ByVal p_startPathFindingNode As LongInt, ByVal p_endPathFindingNode As LongInt, ByVal p_multipassState As LongInt) As LongInt
+Function PathFinder__m_searchStart_3__pOOO__xPathFindingNode_PathFindingNode_MultipassState(ByVal this_ As LongInt, ByVal p_startPathFindingNode As LongInt, ByVal p_endPathFindingNode As LongInt, ByVal p_multipassState As LongInt) As LongInt
     Dim l_startPathFindingNode As LongInt = p_startPathFindingNode
     Dim l_endPathFindingNode As LongInt = p_endPathFindingNode
     Dim l_multipassState As LongInt = p_multipassState
@@ -212,7 +212,7 @@ Function PathFinder__m_searchStart_3__pOOO(ByVal this_ As LongInt, ByVal p_start
     End If
     Return 0
 End Function
-Function PathFinder__m_searchN_3__pOOO(ByVal this_ As LongInt, ByVal p_startPathFindingNode As LongInt, ByVal p_endPathFindingNode As LongInt, ByVal p_multipassState As LongInt) As LongInt
+Function PathFinder__m_searchN_3__pOOO__xPathFindingNode_PathFindingNode_MultipassState(ByVal this_ As LongInt, ByVal p_startPathFindingNode As LongInt, ByVal p_endPathFindingNode As LongInt, ByVal p_multipassState As LongInt) As LongInt
     Dim l_startPathFindingNode As LongInt = p_startPathFindingNode
     Dim l_endPathFindingNode As LongInt = p_endPathFindingNode
     Dim l_multipassState As LongInt = p_multipassState
@@ -227,7 +227,7 @@ Function PathFinder__m_searchN_3__pOOO(ByVal this_ As LongInt, ByVal p_startPath
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_add_1__hO(l_pathList, l_list)
+    jm_add_1__hO__xBasicArrayList(l_pathList, l_list)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -236,7 +236,7 @@ Function PathFinder__m_searchN_3__pOOO(ByVal this_ As LongInt, ByVal p_startPath
     Return l_pathList
     Return 0
 End Function
-Function PathFinder__m_findPath_2__pOO(ByVal this_ As LongInt, ByVal p_start As LongInt, ByVal p_target As LongInt) As LongInt
+Function PathFinder__m_findPath_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition(ByVal this_ As LongInt, ByVal p_start As LongInt, ByVal p_target As LongInt) As LongInt
     Dim l_start As LongInt = p_start
     Dim l_target As LongInt = p_target
     jm_clear_0(PathFinder__uget_openPriorityQueue(this_))
@@ -308,7 +308,7 @@ Function PathFinder__m_findPath_2__pOO(ByVal this_ As LongInt, ByVal p_start As 
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_add_1__hO(PathFinder__uget_openPriorityQueue(this_), l_startNode)
+    jm_add_1__hO__xPathFindingNodeCost(PathFinder__uget_openPriorityQueue(this_), l_startNode)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -336,12 +336,12 @@ Function PathFinder__m_findPath_2__pOO(ByVal this_ As LongInt, ByVal p_start As 
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_add_1__hO(PathFinder__uget_closedSet(this_), l_current)
+        jm_add_1__hO__xPathFindingNodeCost(PathFinder__uget_closedSet(this_), l_current)
         If (jexc <> 0) Then
             Exit Do
         End If
-        If jt(jm_equals_1__hO(l_current, l_targetNode)) Then
-            Return jm_extractPath_2__hOO(this_, l_start, l_current)
+        If jt(jm_equals_1__hO__xPathFindingNodeCost(l_current, l_targetNode)) Then
+            Return jm_extractPath_2__hOO__xGeographicMapCellPosition_PathFindingNodeCost(this_, l_start, l_current)
         End If
         Dim l_neighbor As LongInt = 0
         Dim l_neighborInfo As LongInt = 0
@@ -373,17 +373,17 @@ Function PathFinder__m_findPath_2__pOO(ByVal this_ As LongInt, ByVal p_start As 
                             If (jexc <> 0) Then
                                 Exit Do
                             End If
-                            If jt(jm_contains_1__hO(PathFinder__uget_closedSet(this_), l_neighbor)) Then
+                            If jt(jm_contains_1__hO__xPathFindingNodeCost(PathFinder__uget_closedSet(this_), l_neighbor)) Then
                                 Continue Do
                             End If
                             l_neighborInfo = jgetf_pathFindingNodeCostInfoP(l_neighbor)
                             l_calculatedCost = jladd(jladd(jgetf_costToEndP(l_neighborInfo), jgetf_costFromStartP(l_neighborInfo)), jgetf_totalCostP(jgetf_pathFindingNodeCostInfoP(l_current)))
-                            If jt(jb((jt(jb((l_calculatedCost < jgetf_totalCostP(l_neighborInfo)))) OrElse jt(jnot(jm_contains_1__hO(PathFinder__uget_openPriorityQueue(this_), l_neighbor)))))) Then
+                            If jt(jb((jt(jb((l_calculatedCost < jgetf_totalCostP(l_neighborInfo)))) OrElse jt(jnot(jm_contains_1__hO__xPathFindingNodeCost(PathFinder__uget_openPriorityQueue(this_), l_neighbor)))))) Then
                                 jsetf_totalCostP(l_neighborInfo, l_calculatedCost)
                                 jsetf_parent(l_neighbor, l_current)
-                                If jt(jnot(jm_contains_1__hO(PathFinder__uget_openPriorityQueue(this_), l_neighbor))) Then
+                                If jt(jnot(jm_contains_1__hO__xPathFindingNodeCost(PathFinder__uget_openPriorityQueue(this_), l_neighbor))) Then
                                     If jt(jm_isOfFourDirections_2__hUU(l_geographicMapInterface, jgetf_geographicMapCellPosition(l_current), jgetf_geographicMapCellPosition(l_neighbor))) Then
-                                        jm_add_1__hO(PathFinder__uget_openPriorityQueue(this_), l_neighbor)
+                                        jm_add_1__hO__xPathFindingNodeCost(PathFinder__uget_openPriorityQueue(this_), l_neighbor)
                                         If (jexc <> 0) Then
                                             Exit Do
                                         End If
@@ -411,7 +411,7 @@ Function PathFinder__m_findPath_2__pOO(ByVal this_ As LongInt, ByVal p_start As 
     End If
     Return 0
 End Function
-Function PathFinder__m_findPathStart_3__pOOO(ByVal this_ As LongInt, ByVal p_start As LongInt, ByVal p_target As LongInt, ByVal p_multipassState As LongInt) As LongInt
+Function PathFinder__m_findPathStart_3__pOOO__xGeographicMapCellPosition_GeographicMapCellPosition_MultipassState(ByVal this_ As LongInt, ByVal p_start As LongInt, ByVal p_target As LongInt, ByVal p_multipassState As LongInt) As LongInt
     Dim l_start As LongInt = p_start
     Dim l_target As LongInt = p_target
     Dim l_multipassState As LongInt = p_multipassState
@@ -484,14 +484,14 @@ Function PathFinder__m_findPathStart_3__pOOO(ByVal this_ As LongInt, ByVal p_sta
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_add_1__hO(PathFinder__uget_openPriorityQueue(this_), l_startNode)
+    jm_add_1__hO__xPathFindingNodeCost(PathFinder__uget_openPriorityQueue(this_), l_startNode)
     If (jexc <> 0) Then
         Return 0
     End If
     jsetf_step(l_multipassState, ji((jgetf_step(l_multipassState) + 1)))
     Return 0
 End Function
-Function PathFinder__m_findPathEnd_3__pOOO(ByVal this_ As LongInt, ByVal p_start As LongInt, ByVal p_target As LongInt, ByVal p_multipassState As LongInt) As LongInt
+Function PathFinder__m_findPathEnd_3__pOOO__xGeographicMapCellPosition_GeographicMapCellPosition_MultipassState(ByVal this_ As LongInt, ByVal p_start As LongInt, ByVal p_target As LongInt, ByVal p_multipassState As LongInt) As LongInt
     Dim l_start As LongInt = p_start
     Dim l_target As LongInt = p_target
     Dim l_multipassState As LongInt = p_multipassState
@@ -520,12 +520,12 @@ Function PathFinder__m_findPathEnd_3__pOOO(ByVal this_ As LongInt, ByVal p_start
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_add_1__hO(PathFinder__uget_closedSet(this_), l_current)
+        jm_add_1__hO__xPathFindingNodeCost(PathFinder__uget_closedSet(this_), l_current)
         If (jexc <> 0) Then
             Exit Do
         End If
-        If jt(jm_equals_1__hO(l_current, l_targetNode)) Then
-            Return jm_extractPath_2__hOO(this_, l_start, l_current)
+        If jt(jm_equals_1__hO__xPathFindingNodeCost(l_current, l_targetNode)) Then
+            Return jm_extractPath_2__hOO__xGeographicMapCellPosition_PathFindingNodeCost(this_, l_start, l_current)
         End If
         Dim l_neighbor As LongInt = 0
         Dim l_neighborInfo As LongInt = 0
@@ -557,17 +557,17 @@ Function PathFinder__m_findPathEnd_3__pOOO(ByVal this_ As LongInt, ByVal p_start
                             If (jexc <> 0) Then
                                 Exit Do
                             End If
-                            If jt(jm_contains_1__hO(PathFinder__uget_closedSet(this_), l_neighbor)) Then
+                            If jt(jm_contains_1__hO__xPathFindingNodeCost(PathFinder__uget_closedSet(this_), l_neighbor)) Then
                                 Continue Do
                             End If
                             l_neighborInfo = jgetf_pathFindingNodeCostInfoP(l_neighbor)
                             l_calculatedCost = jladd(jladd(jgetf_costToEndP(l_neighborInfo), jgetf_costFromStartP(l_neighborInfo)), jgetf_totalCostP(jgetf_pathFindingNodeCostInfoP(l_current)))
-                            If jt(jb((jt(jb((l_calculatedCost < jgetf_totalCostP(l_neighborInfo)))) OrElse jt(jnot(jm_contains_1__hO(PathFinder__uget_openPriorityQueue(this_), l_neighbor)))))) Then
+                            If jt(jb((jt(jb((l_calculatedCost < jgetf_totalCostP(l_neighborInfo)))) OrElse jt(jnot(jm_contains_1__hO__xPathFindingNodeCost(PathFinder__uget_openPriorityQueue(this_), l_neighbor)))))) Then
                                 jsetf_totalCostP(l_neighborInfo, l_calculatedCost)
                                 jsetf_parent(l_neighbor, l_current)
-                                If jt(jnot(jm_contains_1__hO(PathFinder__uget_openPriorityQueue(this_), l_neighbor))) Then
+                                If jt(jnot(jm_contains_1__hO__xPathFindingNodeCost(PathFinder__uget_openPriorityQueue(this_), l_neighbor))) Then
                                     If jt(jm_isOfFourDirections_2__hUU(l_geographicMapInterface, jgetf_geographicMapCellPosition(l_current), jgetf_geographicMapCellPosition(l_neighbor))) Then
-                                        jm_add_1__hO(PathFinder__uget_openPriorityQueue(this_), l_neighbor)
+                                        jm_add_1__hO__xPathFindingNodeCost(PathFinder__uget_openPriorityQueue(this_), l_neighbor)
                                         If (jexc <> 0) Then
                                             Exit Do
                                         End If
@@ -599,7 +599,7 @@ Function PathFinder__m_findPathEnd_3__pOOO(ByVal this_ As LongInt, ByVal p_start
     End If
     Return 0
 End Function
-Function PathFinder__m_extractPath_2__pOO(ByVal this_ As LongInt, ByVal p_start As LongInt, ByVal p_current As LongInt) As LongInt
+Function PathFinder__m_extractPath_2__pOO__xGeographicMapCellPosition_PathFindingNodeCost(ByVal this_ As LongInt, ByVal p_start As LongInt, ByVal p_current As LongInt) As LongInt
     Dim l_start As LongInt = p_start
     Dim l_current As LongInt = p_current
     Dim l_path As LongInt = BasicArrayListD__new_0()
@@ -616,11 +616,11 @@ Function PathFinder__m_extractPath_2__pOO(ByVal this_ As LongInt, ByVal p_start 
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_add_1__hO(l_path, l_start)
+    jm_add_1__hO__xGeographicMapCellPosition(l_path, l_start)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_reverse_1__hO(PathFinder__uget_basicArrayListUtil(this_), l_path)
+    jm_reverse_1__hO__xBasicArrayList(PathFinder__uget_basicArrayListUtil(this_), l_path)
     If (jexc <> 0) Then
         Return 0
     End If

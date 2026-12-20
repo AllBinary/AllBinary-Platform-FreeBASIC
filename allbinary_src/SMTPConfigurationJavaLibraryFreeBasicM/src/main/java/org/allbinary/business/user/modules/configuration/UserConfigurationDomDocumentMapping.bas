@@ -52,11 +52,11 @@ Function UserConfigurationDomDocumentMapping__m_toXmlDoc_0(ByVal this_ As LongIn
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_node As LongInt = jm_toXmlNode_1__hO(UserConfigurationView__new_1(UserConfigurationDomDocumentMapping__uget_userConfigurationInterface(this_)), l_document)
+    Dim l_node As LongInt = jm_toXmlNode_1__hO__xDocument(UserConfigurationView__new_1(UserConfigurationDomDocumentMapping__uget_userConfigurationInterface(this_)), l_document)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_appendChild_1__hO(l_document, l_node)
+    jm_appendChild_1__hO__xNode(l_document, l_node)
     If (jexc <> 0) Then
         Return 0
     End If

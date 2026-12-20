@@ -58,9 +58,9 @@ Function BuildingAdvancedRTSFormInput__new_2(ByVal p_groupInterface As LongInt, 
     End If
     Return this_
 End Function
-Function BuildingAdvancedRTSFormInput__m_setAllBinaryGameLayerManager_1__pO(ByVal this_ As LongInt, ByVal p_allBinaryGameLayerManager As LongInt) As LongInt
+Function BuildingAdvancedRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager(ByVal this_ As LongInt, ByVal p_allBinaryGameLayerManager As LongInt) As LongInt
     Dim l_allBinaryGameLayerManager As LongInt = p_allBinaryGameLayerManager
-    BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__hO(this_, l_allBinaryGameLayerManager)
+    BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this_, l_allBinaryGameLayerManager)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -83,7 +83,7 @@ Function BuildingAdvancedRTSFormInput__m_isPositionBlocked_0(ByVal this_ As Long
     End If
     Return 0
 End Function
-Function BuildingAdvancedRTSFormInput__m_isBuildAttemptValid_2__pOO(ByVal this_ As LongInt, ByVal p_rtsPlayerLayerInterface As LongInt, ByVal p_layerInterface As LongInt) As LongInt
+Function BuildingAdvancedRTSFormInput__m_isBuildAttemptValid_2__pOO__xRTSPlayerLayerInterface_RTSLayer(ByVal this_ As LongInt, ByVal p_rtsPlayerLayerInterface As LongInt, ByVal p_layerInterface As LongInt) As LongInt
     Dim l_rtsPlayerLayerInterface As LongInt = p_rtsPlayerLayerInterface
     Dim l_layerInterface As LongInt = p_layerInterface
     Dim l_advancedRTSPlayerLayerInterface As LongInt = l_rtsPlayerLayerInterface
@@ -108,14 +108,14 @@ Function BuildingAdvancedRTSFormInput__m_isBuildAttemptValid_2__pOO(ByVal this_ 
         End If
         Return 0
     End If
-    Return BuildingRTSFormInput__m_isBuildAttemptValid_2__hOO(this_, l_rtsPlayerLayerInterface, l_layerInterface)
+    Return BuildingRTSFormInput__m_isBuildAttemptValid_2__hOO__xRTSPlayerLayerInterface_RTSLayer(this_, l_rtsPlayerLayerInterface, l_layerInterface)
     Return 0
 End Function
-Function BuildingAdvancedRTSFormInput__m_add_3__pOOO(ByVal this_ As LongInt, ByVal p_rtsPlayerLayerInterface As LongInt, ByVal p_layerManager As LongInt, ByVal p_layerInterface As LongInt) As LongInt
+Function BuildingAdvancedRTSFormInput__m_add_3__pOOO__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer(ByVal this_ As LongInt, ByVal p_rtsPlayerLayerInterface As LongInt, ByVal p_layerManager As LongInt, ByVal p_layerInterface As LongInt) As LongInt
     Dim l_rtsPlayerLayerInterface As LongInt = p_rtsPlayerLayerInterface
     Dim l_layerManager As LongInt = p_layerManager
     Dim l_layerInterface As LongInt = p_layerInterface
-    jm_setRtsLayer_1__hO(BuildingAdvancedRTSFormInput__uget_BUILD_BUILDING_RTS_LAYER_EVENT(this_), l_layerInterface)
+    jm_setRtsLayer_1__hO__xRTSLayer(BuildingAdvancedRTSFormInput__uget_BUILD_BUILDING_RTS_LAYER_EVENT(this_), l_layerInterface)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -129,7 +129,7 @@ Function BuildingAdvancedRTSFormInput__m_add_3__pOOO(ByVal this_ As LongInt, ByV
             Return 0
         End If
     End If
-    BuildingRTSFormInput__m_add_3__hOOO(this_, l_rtsPlayerLayerInterface, l_layerManager, l_layerInterface)
+    BuildingRTSFormInput__m_add_3__hOOO__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer(this_, l_rtsPlayerLayerInterface, l_layerManager, l_layerInterface)
     If (jexc <> 0) Then
         Return 0
     End If

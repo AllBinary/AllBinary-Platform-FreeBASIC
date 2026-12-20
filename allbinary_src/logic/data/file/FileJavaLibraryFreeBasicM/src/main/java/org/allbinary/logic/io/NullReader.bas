@@ -58,7 +58,7 @@ Function NullReader__m_read_0(ByVal this_ As LongInt) As LongInt
     Return ((-1))
     Return 0
 End Function
-Function NullReader__m_read_3__pAII(ByVal this_ As LongInt, ByVal p_cbuf As LongInt, ByVal p_off As LongInt, ByVal p_len As LongInt) As LongInt
+Function NullReader__m_read_3__pAII__xcharA_int_int(ByVal this_ As LongInt, ByVal p_cbuf As LongInt, ByVal p_off As LongInt, ByVal p_len As LongInt) As LongInt
     Dim l_cbuf As LongInt = p_cbuf
     Dim l_off As LongInt = p_off
     Dim l_len As LongInt = p_len

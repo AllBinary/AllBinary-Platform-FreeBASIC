@@ -76,7 +76,7 @@ Function ExceptionUtil__new_0() As LongInt
     End If
     Return this_
 End Function
-Function ExceptionUtil__m_getStackTrace_1__pO(ByVal this_ As LongInt, ByVal p_e As LongInt) As LongInt
+Function ExceptionUtil__m_getStackTrace_1__pO__xThrowable(ByVal this_ As LongInt, ByVal p_e As LongInt) As LongInt
     Dim l_e As LongInt = p_e
     If jt(jb((l_e <> 0))) Then
         Dim l_byteArrayOutputStream As LongInt = ByteArrayOutputStream__new_0()
@@ -87,7 +87,7 @@ Function ExceptionUtil__m_getStackTrace_1__pO(ByVal this_ As LongInt, ByVal p_e 
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_printStackTrace_1__hO(l_e, l_printStream)
+        jm_printStackTrace_1__hO__xPrintStream(l_e, l_printStream)
         If (jexc <> 0) Then
             Return 0
         End If

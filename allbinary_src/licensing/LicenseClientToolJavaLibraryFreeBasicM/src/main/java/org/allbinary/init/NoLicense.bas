@@ -48,7 +48,7 @@ Function NoLicense__s_init_2__pOS(ByVal p_classLoader As LongInt, ByVal p_pathSt
     NoLicense__clinit()
     Dim l_classLoader As LongInt = p_classLoader
     Dim l_pathString As LongInt = p_pathString
-    Globals__s_init_2__hOS(l_classLoader, l_pathString)
+    Globals__s_init_2__hOS__xClassLoader_String(l_classLoader, l_pathString)
     If (jexc <> 0) Then
         Return 0
     End If

@@ -121,7 +121,7 @@ Function DirectionalAnalogLocationInputProcessor__new_1(ByVal p_inputProcessorAr
     End If
     Return this_
 End Function
-Function DirectionalAnalogLocationInputProcessor__m_process_2__pOO(ByVal this_ As LongInt, ByVal p_allbinaryLayerManager As LongInt, ByVal p_analogLocationInput As LongInt) As LongInt
+Function DirectionalAnalogLocationInputProcessor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInput(ByVal this_ As LongInt, ByVal p_allbinaryLayerManager As LongInt, ByVal p_analogLocationInput As LongInt) As LongInt
     Dim l_allbinaryLayerManager As LongInt = p_allbinaryLayerManager
     Dim l_analogLocationInput As LongInt = p_analogLocationInput
     Do

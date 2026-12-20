@@ -43,7 +43,7 @@ Function NumberLayersSequenceAIFactory__new_0() As LongInt
     End If
     Return this_
 End Function
-Function NumberLayersSequenceAIFactory__m_getInstance_4__pIAOO(ByVal this_ As LongInt, ByVal p_numberOfEnemiesLeft As LongInt, ByVal p_artificialIntelligenceInterface As LongInt, ByVal p_ownerLayerInterface As LongInt, ByVal p_gameInput As LongInt) As LongInt
+Function NumberLayersSequenceAIFactory__m_getInstance_4__pIAOO__xint_ArtificialIntelligenceInterfaceA_AllBinaryLayer_GameInput(ByVal this_ As LongInt, ByVal p_numberOfEnemiesLeft As LongInt, ByVal p_artificialIntelligenceInterface As LongInt, ByVal p_ownerLayerInterface As LongInt, ByVal p_gameInput As LongInt) As LongInt
     Dim l_numberOfEnemiesLeft As LongInt = p_numberOfEnemiesLeft
     Dim l_artificialIntelligenceInterface As LongInt = p_artificialIntelligenceInterface
     Dim l_ownerLayerInterface As LongInt = p_ownerLayerInterface

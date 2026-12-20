@@ -50,37 +50,37 @@ Function CollidableVehicleBehavior__new_1(ByVal p_collidable As LongInt) As Long
     End If
     Return this_
 End Function
-Function CollidableVehicleBehavior__m_collide_2__pOO(ByVal this_ As LongInt, ByVal p_ownerLayer As LongInt, ByVal p_collidableInterfaceCompositeInterface As LongInt) As LongInt
+Function CollidableVehicleBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(ByVal this_ As LongInt, ByVal p_ownerLayer As LongInt, ByVal p_collidableInterfaceCompositeInterface As LongInt) As LongInt
     Dim l_ownerLayer As LongInt = p_ownerLayer
     Dim l_collidableInterfaceCompositeInterface As LongInt = p_collidableInterfaceCompositeInterface
     Dim l_collisionTypeFactory As LongInt = CollisionTypeFactory__s_getInstance_0()
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_collisionType As LongInt = jm_getCollisionTypeWith_1__hO(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface), l_ownerLayer)
+    Dim l_collisionType As LongInt = jm_getCollisionTypeWith_1__hO__xCollidableCompositeLayer(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface), l_ownerLayer)
     If (jexc <> 0) Then
         Return 0
     End If
     If jt(jb((l_collisionType = jgetf_PICKUP(l_collisionTypeFactory)))) Then
         Dim l_collidableDestroyableDamageableLayer As LongInt = (l_ownerLayer)
-        jm_doPickupLayer_1__hO(jm_getPickupBehavior_0(l_collidableDestroyableDamageableLayer), l_collidableInterfaceCompositeInterface)
+        jm_doPickupLayer_1__hO__xPickedUpLayerInterface(jm_getPickupBehavior_0(l_collidableDestroyableDamageableLayer), l_collidableInterfaceCompositeInterface)
         If (jexc <> 0) Then
             Return 0
         End If
     ElseIf jt(jb((l_collisionType = jgetf_COLLISION(l_collisionTypeFactory)))) Then
-        CollidableDestroyableDamageableBehavior__m_collide_2__hOO(this_, l_ownerLayer, l_collidableInterfaceCompositeInterface)
+        CollidableDestroyableDamageableBehavior__m_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(this_, l_ownerLayer, l_collidableInterfaceCompositeInterface)
         If (jexc <> 0) Then
             Return 0
         End If
     Else
-        jm_collideVehicle_2__hOO(this_, l_ownerLayer, l_collidableInterfaceCompositeInterface)
+        jm_collideVehicle_2__hOO__xCollidableCompositeLayer_VehiclePropertiesCompositeInterface(this_, l_ownerLayer, l_collidableInterfaceCompositeInterface)
         If (jexc <> 0) Then
             Return 0
         End If
     End If
     Return 0
 End Function
-Function CollidableVehicleBehavior__m_collideInterface_2__pOO(ByVal this_ As LongInt, ByVal p_ownerLayer As LongInt, ByVal p_collidableInterfaceCompositeInterface As LongInt) As LongInt
+Function CollidableVehicleBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(ByVal this_ As LongInt, ByVal p_ownerLayer As LongInt, ByVal p_collidableInterfaceCompositeInterface As LongInt) As LongInt
     Dim l_ownerLayer As LongInt = p_ownerLayer
     Dim l_collidableInterfaceCompositeInterface As LongInt = p_collidableInterfaceCompositeInterface
     ForcedLogUtil__s_log_2__hSO(jr_str(!"Don't Use Interface Version It Is Slower"), this_)
@@ -89,7 +89,7 @@ Function CollidableVehicleBehavior__m_collideInterface_2__pOO(ByVal this_ As Lon
     End If
     Return 0
 End Function
-Function CollidableVehicleBehavior__m_collideVehicle_2__pOO(ByVal this_ As LongInt, ByVal p_ownerLayer As LongInt, ByVal p_vehiclePropertiesCompositeInterface As LongInt) As LongInt
+Function CollidableVehicleBehavior__m_collideVehicle_2__pOO__xCollidableCompositeLayer_VehiclePropertiesCompositeInterface(ByVal this_ As LongInt, ByVal p_ownerLayer As LongInt, ByVal p_vehiclePropertiesCompositeInterface As LongInt) As LongInt
     Dim l_ownerLayer As LongInt = p_ownerLayer
     Dim l_vehiclePropertiesCompositeInterface As LongInt = p_vehiclePropertiesCompositeInterface
     Dim l_ownerVehicleLayerInterface As LongInt = (l_ownerLayer)
@@ -133,18 +133,18 @@ Function CollidableVehicleBehavior__m_collideVehicle_2__pOO(ByVal this_ As LongI
         End If
     Else
     End If
-    jm_collideFriction_1__hO(this_, l_ownerVehicleLayerInterface)
+    jm_collideFriction_1__hO__xVehiclePropertiesCompositeInterface(this_, l_ownerVehicleLayerInterface)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_collideFriction_1__hO(this_, l_vehiclePropertiesCompositeInterface)
+    jm_collideFriction_1__hO__xVehiclePropertiesCompositeInterface(this_, l_vehiclePropertiesCompositeInterface)
     If (jexc <> 0) Then
         Return 0
     End If
     CollidableVehicleBehavior__uset_totalImpactVelocity(this_, jladd(l_impactVelocityX, l_impactVelocityY))
     Return 0
 End Function
-Function CollidableVehicleBehavior__m_collideFriction_1__pO(ByVal this_ As LongInt, ByVal p_vehiclePropertiesCompositeInterface As LongInt) As LongInt
+Function CollidableVehicleBehavior__m_collideFriction_1__pO__xVehiclePropertiesCompositeInterface(ByVal this_ As LongInt, ByVal p_vehiclePropertiesCompositeInterface As LongInt) As LongInt
     Dim l_vehiclePropertiesCompositeInterface As LongInt = p_vehiclePropertiesCompositeInterface
     Dim l_vehicleFrictionProperties As LongInt = jm_getVehicleFrictionProperties_0(jm_getVehicleProperties_0(l_vehiclePropertiesCompositeInterface))
     If (jexc <> 0) Then

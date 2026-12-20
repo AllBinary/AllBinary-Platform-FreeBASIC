@@ -57,12 +57,12 @@ Function StoreFrontUsersStatistics__init_1(ByVal this_ As LongInt, ByVal p_store
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N70029 As Boolean = True
+        Dim jfirst_N70131 As Boolean = True
         Do
-            If (Not jfirst_N70029) Then
+            If (Not jfirst_N70131) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N70029 = False
+            jfirst_N70131 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -74,11 +74,11 @@ Function StoreFrontUsersStatistics__init_1(ByVal this_ As LongInt, ByVal p_store
             If (jexc <> 0) Then
                 Exit Do
             End If
-            Dim l_currentNumberOfUsersForRole As LongInt = jm_getNewTotal_1__hO(this_, l_nextUserRole)
+            Dim l_currentNumberOfUsersForRole As LongInt = jm_getNewTotal_1__hO__xUserRole(this_, l_nextUserRole)
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_put_2__hOO(StoreFrontUsersStatistics__uget_totalUsersByRoleHashMap(this_), l_nextUserRole, l_currentNumberOfUsersForRole)
+            jm_put_2__hOO__xUserRole_Long(StoreFrontUsersStatistics__uget_totalUsersByRoleHashMap(this_), l_nextUserRole, l_currentNumberOfUsersForRole)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -98,9 +98,9 @@ Function StoreFrontUsersStatistics__new_1(ByVal p_storeFrontInterface As LongInt
     End If
     Return this_
 End Function
-Function StoreFrontUsersStatistics__m_getNewTotal_1__pO(ByVal this_ As LongInt, ByVal p_userRole As LongInt) As LongInt
+Function StoreFrontUsersStatistics__m_getNewTotal_1__pO__xUserRole(ByVal this_ As LongInt, ByVal p_userRole As LongInt) As LongInt
     Dim l_userRole As LongInt = p_userRole
-    Dim l_numberOfUsersForRoleLong As LongInt = jm_get_1__hO(StoreFrontUsersStatistics__uget_totalUsersByRoleHashMap(this_), l_userRole)
+    Dim l_numberOfUsersForRoleLong As LongInt = jm_get_1__hO__xUserRole(StoreFrontUsersStatistics__uget_totalUsersByRoleHashMap(this_), l_userRole)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -147,12 +147,12 @@ Function StoreFrontUsersStatistics__m_toHashMap_0(ByVal this_ As LongInt) As Lon
     Dim l_size As LongInt = jr_alen(l_userRoleArray)
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N71049 As Boolean = True
+        Dim jfirst_N71151 As Boolean = True
         Do
-            If (Not jfirst_N71049) Then
+            If (Not jfirst_N71151) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N71049 = False
+            jfirst_N71151 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -160,7 +160,7 @@ Function StoreFrontUsersStatistics__m_toHashMap_0(ByVal this_ As LongInt) As Lon
             If (jexc <> 0) Then
                 Exit Do
             End If
-            Dim l_totalForRole As LongInt = jm_get_1__hO(StoreFrontUsersStatistics__uget_totalUsersByRoleHashMap(this_), l_nextUserRole)
+            Dim l_totalForRole As LongInt = jm_get_1__hO__xUserRole(StoreFrontUsersStatistics__uget_totalUsersByRoleHashMap(this_), l_nextUserRole)
             If (jexc <> 0) Then
                 Exit Do
             End If

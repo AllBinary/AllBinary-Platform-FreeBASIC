@@ -87,7 +87,7 @@ Function LogoValidation__init_b_1(ByVal this_ As LongInt, ByVal p_hashMap As Lon
     End If
     LogoValidation__initFields(this_)
     LogoValidation__uset_isFile(this_, 1)
-    jm_getFormData_1__hO(this_, l_hashMap)
+    jm_getFormData_1__hO__xHashMap(this_, l_hashMap)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -102,7 +102,7 @@ Function LogoValidation__new_b_1(ByVal p_hashMap As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function LogoValidation__m_getFormData_1__pO(ByVal this_ As LongInt, ByVal p_hashMap As LongInt) As LongInt
+Function LogoValidation__m_getFormData_1__pO__xHashMap(ByVal this_ As LongInt, ByVal p_hashMap As LongInt) As LongInt
     Dim l_hashMap As LongInt = p_hashMap
     LogoValidation__uset_logoFileItem(this_, jm_get_1__hS(l_hashMap, jgetf_IMAGE(LogoData__s_getInstance_0())))
     If (jexc <> 0) Then
@@ -249,7 +249,7 @@ Function LogoValidation__m_toValidationInfoDoc_0(ByVal this_ As LongInt) As Long
     Return 0
     Return 0
 End Function
-Function LogoValidation__m_toValidationInfoNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function LogoValidation__m_toValidationInfoNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Return 0
     Return 0
@@ -289,13 +289,13 @@ Function LogoValidation__m_toHashMap_0(ByVal this_ As LongInt) As LongInt
     Return l_hashMap
     Return 0
 End Function
-Function LogoValidation__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function LogoValidation__m_toXmlNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Dim l_hashMap As LongInt = jm_toHashMap_0(this_)
     If (jexc <> 0) Then
         Return 0
     End If
-    Return ModDomHelper__s_createNameValueNodes_3__hOSO(l_document, jgetf_NAME(LogoData__s_getInstance_0()), l_hashMap)
+    Return ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap(l_document, jgetf_NAME(LogoData__s_getInstance_0()), l_hashMap)
     Return 0
 End Function
 Function LogoValidation__m_processLogoFile_0(ByVal this_ As LongInt) As LongInt

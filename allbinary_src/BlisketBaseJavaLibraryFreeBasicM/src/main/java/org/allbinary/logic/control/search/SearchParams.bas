@@ -183,34 +183,34 @@ Function SearchParams__m_getEndPageInt_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function SearchParams__m_getParamsNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function SearchParams__m_getParamsNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
-    Dim l_paramsNode As LongInt = ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, SearchData__sget_PARAMS(), SearchData__sget_PARAMS())
+    Dim l_paramsNode As LongInt = ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, SearchData__sget_PARAMS(), SearchData__sget_PARAMS())
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_appendChild_1__hO(l_paramsNode, jm_getFieldsNode_1__hO(this_, l_document))
+    jm_appendChild_1__hO(l_paramsNode, jm_getFieldsNode_1__hO__xDocument(this_, l_document))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_appendChild_1__hO(l_paramsNode, jm_getOrderNode_1__hO(this_, l_document))
+    jm_appendChild_1__hO(l_paramsNode, jm_getOrderNode_1__hO__xDocument(this_, l_document))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_appendChild_1__hO(l_paramsNode, jm_getSortByNode_1__hO(this_, l_document))
+    jm_appendChild_1__hO(l_paramsNode, jm_getSortByNode_1__hO__xDocument(this_, l_document))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_appendChild_1__hO(l_paramsNode, jm_getLengthNode_1__hO(this_, l_document))
+    jm_appendChild_1__hO(l_paramsNode, jm_getLengthNode_1__hO__xDocument(this_, l_document))
     If (jexc <> 0) Then
         Return 0
     End If
     Return l_paramsNode
     Return 0
 End Function
-Function SearchParams__m_getFieldsNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function SearchParams__m_getFieldsNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
-    Dim l_fieldsNode As LongInt = ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, SearchData__sget_FIELDS(), jm_toString_0(Integer__new_1(jm_size_0(SearchParams__uget_columnsAndSearchValues(this_)))))
+    Dim l_fieldsNode As LongInt = ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, SearchData__sget_FIELDS(), jm_toString_0(Integer__new_1(jm_size_0(SearchParams__uget_columnsAndSearchValues(this_)))))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -225,12 +225,12 @@ Function SearchParams__m_getFieldsNode_1__pO(ByVal this_ As LongInt, ByVal p_doc
     Dim l_size As LongInt = jr_alen(l_searchValueArray)
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N70871 As Boolean = True
+        Dim jfirst_N72169 As Boolean = True
         Do
-            If (Not jfirst_N70871) Then
+            If (Not jfirst_N72169) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N70871 = False
+            jfirst_N72169 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -242,7 +242,7 @@ Function SearchParams__m_getFieldsNode_1__pO(ByVal this_ As LongInt, ByVal p_doc
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_appendChild_1__hU(l_fieldsNode, ModDomHelper__s_createNameValueNodes_4__hOSSS(l_document, SearchData__sget_FIELD(), l_key, ToDomHelper__s_convertNull_1__hS(l_searchValue)))
+            jm_appendChild_1__hU(l_fieldsNode, ModDomHelper__s_createNameValueNodes_4__hOSSS__xDocument_String_String_String(l_document, SearchData__sget_FIELD(), l_key, ToDomHelper__s_convertNull_1__hS(l_searchValue)))
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -254,19 +254,19 @@ Function SearchParams__m_getFieldsNode_1__pO(ByVal this_ As LongInt, ByVal p_doc
     Return l_fieldsNode
     Return 0
 End Function
-Function SearchParams__m_getOrderNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function SearchParams__m_getOrderNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
-    Return ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, SearchData__sget_ORDER(), ToDomHelper__s_convertNull_1__hO(jm_getOrder_0(this_)))
+    Return ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, SearchData__sget_ORDER(), ToDomHelper__s_convertNull_1__hO(jm_getOrder_0(this_)))
     Return 0
 End Function
-Function SearchParams__m_getSortByNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function SearchParams__m_getSortByNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
-    Return ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, SearchData__sget_SORTBY(), ToDomHelper__s_convertNull_1__hO(jm_getSortBy_0(this_)))
+    Return ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, SearchData__sget_SORTBY(), ToDomHelper__s_convertNull_1__hO(jm_getSortBy_0(this_)))
     Return 0
 End Function
-Function SearchParams__m_getLengthNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function SearchParams__m_getLengthNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
-    Return ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, SearchData__sget_LENGTH(), ToDomHelper__s_convertNull_1__hO(jm_getLength_0(this_)))
+    Return ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, SearchData__sget_LENGTH(), ToDomHelper__s_convertNull_1__hO(jm_getLength_0(this_)))
     Return 0
 End Function
 

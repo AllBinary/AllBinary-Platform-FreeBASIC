@@ -73,12 +73,12 @@ Function KeyboardActionScriptInput__init_1(ByVal this_ As LongInt, ByVal p_node 
         End If
         Scope
             Dim l_index As LongInt = 0
-            Dim jfirst_N71479 As Boolean = True
+            Dim jfirst_N72777 As Boolean = True
             Do
-                If (Not jfirst_N71479) Then
+                If (Not jfirst_N72777) Then
                     l_index = ji((l_index + 1))
                 End If
-                jfirst_N71479 = False
+                jfirst_N72777 = False
                 If (Not jt(jb((l_index < jm_getLength_0(l_nodeList))))) Then
                     Exit Do
                 End If
@@ -87,7 +87,7 @@ Function KeyboardActionScriptInput__init_1(ByVal this_ As LongInt, ByVal p_node 
                     Exit Do
                 End If
                 If jt(jm_startsWith_1__hS(jm_getNodeName_0(l_childNode), KeyboardActionScriptInputData__sget_KEY())) Then
-                    Dim l_keyString As LongInt = DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode)
+                    Dim l_keyString As LongInt = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode)
                     If (jexc <> 0) Then
                         Exit Do
                     End If
@@ -96,7 +96,7 @@ Function KeyboardActionScriptInput__init_1(ByVal this_ As LongInt, ByVal p_node 
                         Exit Do
                     End If
                 ElseIf jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), KeyboardActionScriptInputData__sget_DELAY_BETWEEN_KEYS()) = 0))) Then
-                    Dim l_time As LongInt = DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode)
+                    Dim l_time As LongInt = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode)
                     If (jexc <> 0) Then
                         Exit Do
                     End If
@@ -105,7 +105,7 @@ Function KeyboardActionScriptInput__init_1(ByVal this_ As LongInt, ByVal p_node 
                         Exit Do
                     End If
                 ElseIf jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), KeyboardActionScriptInputData__sget_PRESS()) = 0))) Then
-                    Dim l_value As LongInt = DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode)
+                    Dim l_value As LongInt = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode)
                     If (jexc <> 0) Then
                         Exit Do
                     End If
@@ -114,7 +114,7 @@ Function KeyboardActionScriptInput__init_1(ByVal this_ As LongInt, ByVal p_node 
                         Exit Do
                     End If
                 ElseIf jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), KeyboardActionScriptInputData__sget_RELEASE()) = 0))) Then
-                    Dim l_value As LongInt = DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode)
+                    Dim l_value As LongInt = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode)
                     If (jexc <> 0) Then
                         Exit Do
                     End If
@@ -133,7 +133,7 @@ Function KeyboardActionScriptInput__init_1(ByVal this_ As LongInt, ByVal p_node 
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_setKeyArray_1__hA(this_, jm_toArrayType_1__hA(l_vector, jr_newArray(jm_size_0(l_vector))))
+        jm_setKeyArray_1__hA(this_, jm_toArrayType_1__hA__xIntegerA(l_vector, jr_newArray(jm_size_0(l_vector))))
         If (jexc <> 0) Then
             Return 0
         End If
@@ -249,7 +249,7 @@ Function KeyboardActionScriptInput__m_getKeyArray_0(ByVal this_ As LongInt) As L
     Return KeyboardActionScriptInput__uget_keyArray(this_)
     Return 0
 End Function
-Function KeyboardActionScriptInput__m_setKeyArray_1__pA(ByVal this_ As LongInt, ByVal p_keyArray As LongInt) As LongInt
+Function KeyboardActionScriptInput__m_setKeyArray_1__pA__xIntegerA(ByVal this_ As LongInt, ByVal p_keyArray As LongInt) As LongInt
     Dim l_keyArray As LongInt = p_keyArray
     If jt(jb((l_keyArray <> 0))) Then
         jm_putF_3__hSOS(KeyboardActionScriptInput__uget_logUtil(this_), jr_concat(jgetf_START(CommonLabels__s_getInstance_0()), jr_strOfLong(jr_alen(l_keyArray))), this_, jr_str(!"setKeyArray"))
@@ -281,7 +281,7 @@ Function KeyboardActionScriptInput__m_setText_1__pS(ByVal this_ As LongInt, ByVa
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setKeyArray_1__hA(this_, l_integerArray)
+    jm_setKeyArray_1__hA__xIntegerA(this_, l_integerArray)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -300,8 +300,8 @@ Function KeyboardActionScriptInput__s_getText_1__pA(ByVal p_integerArray As Long
         If (jexc <> 0) Then
             Exit Do
         End If
-        If jt(KeyUtil__s_isNormallyDisplayed_1__hO(l_nextInteger)) Then
-            jm_append_1__hU(l_stringBuffer, AwtKeyEvent__s_getKeyText_1__hO(l_nextInteger))
+        If jt(KeyUtil__s_isNormallyDisplayed_1__hO__xInteger(l_nextInteger)) Then
+            jm_append_1__hU(l_stringBuffer, AwtKeyEvent__s_getKeyText_1__hO__xInteger(l_nextInteger))
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -371,7 +371,7 @@ Function KeyboardActionScriptInput__m_integerArrayValue_1__pS(ByVal this_ As Lon
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_integerArray As LongInt = jm_toArrayType_1__hA(l_vector, jr_newArray(jm_size_0(l_vector)))
+    Dim l_integerArray As LongInt = jm_toArrayType_1__hA__xIntegerA(l_vector, jr_newArray(jm_size_0(l_vector)))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -385,12 +385,12 @@ Function KeyboardActionScriptInput__m_toHashMap_0(ByVal this_ As LongInt) As Lon
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N75165 As Boolean = True
+        Dim jfirst_N76463 As Boolean = True
         Do
-            If (Not jfirst_N75165) Then
+            If (Not jfirst_N76463) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N75165 = False
+            jfirst_N76463 = False
             If (Not jt(jb((l_index < jr_alen(jm_getKeyArray_0(this_)))))) Then
                 Exit Do
             End If
@@ -422,9 +422,9 @@ Function KeyboardActionScriptInput__m_toHashMap_0(ByVal this_ As LongInt) As Lon
     Return l_hashMap
     Return 0
 End Function
-Function KeyboardActionScriptInput__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function KeyboardActionScriptInput__m_toXmlNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
-    Dim l_node As LongInt = BasicProfileActionScriptInput__m_toXmlNode_1__hO(this_, l_document)
+    Dim l_node As LongInt = BasicProfileActionScriptInput__m_toXmlNode_1__hO__xDocument(this_, l_document)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -435,7 +435,7 @@ Function KeyboardActionScriptInput__m_toXmlNode_1__pO(ByVal this_ As LongInt, By
     Return l_node
     Return 0
 End Function
-Function KeyboardActionScriptInput__m_process_1__pO(ByVal this_ As LongInt, ByVal p_frame As LongInt) As LongInt
+Function KeyboardActionScriptInput__m_process_1__pO__xLong(ByVal this_ As LongInt, ByVal p_frame As LongInt) As LongInt
     Dim l_frame As LongInt = p_frame
     KeyboardInputAutomationProcessor__s_process_1__hO(this_)
     If (jexc <> 0) Then

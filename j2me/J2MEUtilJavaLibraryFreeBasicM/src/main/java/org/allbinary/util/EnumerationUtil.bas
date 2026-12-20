@@ -59,24 +59,24 @@ Function EnumerationUtil__s_getInstance_0() As LongInt
     Return EnumerationUtil__sget_instance()
     Return 0
 End Function
-Function EnumerationUtil__m_hasMoreElements_1__pO(ByVal this_ As LongInt, ByVal p_enumeration As LongInt) As LongInt
+Function EnumerationUtil__m_hasMoreElements_1__pO__xEnumeration(ByVal this_ As LongInt, ByVal p_enumeration As LongInt) As LongInt
     Dim l_enumeration As LongInt = p_enumeration
     Return jm_hasMoreElements_0(l_enumeration)
     Return 0
 End Function
-Function EnumerationUtil__m_nextElement_1__pO(ByVal this_ As LongInt, ByVal p_enumeration As LongInt) As LongInt
+Function EnumerationUtil__m_nextElement_1__pO__xEnumeration(ByVal this_ As LongInt, ByVal p_enumeration As LongInt) As LongInt
     Dim l_enumeration As LongInt = p_enumeration
     Return jm_nextElement_0(l_enumeration)
     Return 0
 End Function
-Function EnumerationUtil__m_getAsArray_1__pO(ByVal this_ As LongInt, ByVal p_enumeration As LongInt) As LongInt
+Function EnumerationUtil__m_getAsArray_1__pO__xEnumeration(ByVal this_ As LongInt, ByVal p_enumeration As LongInt) As LongInt
     Dim l_enumeration As LongInt = p_enumeration
     Dim l_basicArrayList As LongInt = BasicArrayListD__new_0()
     If (jexc <> 0) Then
         Return 0
     End If
-    Do While jt(jm_hasMoreElements_1__hO(this_, l_enumeration))
-        jm_add_1__hO(l_basicArrayList, jm_nextElement_1__hO(this_, l_enumeration))
+    Do While jt(jm_hasMoreElements_1__hO__xEnumeration(this_, l_enumeration))
+        jm_add_1__hO(l_basicArrayList, jm_nextElement_1__hO__xEnumeration(this_, l_enumeration))
         If (jexc <> 0) Then
             Exit Do
         End If

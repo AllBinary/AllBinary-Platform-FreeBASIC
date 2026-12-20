@@ -54,12 +54,12 @@ Function BaseSecretComposite__new_0() As LongInt
     End If
     Return this_
 End Function
-Function BaseSecretComposite__m_encrypt_1__pA(ByVal this_ As LongInt, ByVal p_array As LongInt) As LongInt
+Function BaseSecretComposite__m_encrypt_1__pA__xbyteA(ByVal this_ As LongInt, ByVal p_array As LongInt) As LongInt
     Dim l_array As LongInt = p_array
     Return jgetf_NULL_BYTE_ARRAY(NullUtil__s_getInstance_0())
     Return 0
 End Function
-Function BaseSecretComposite__m_decrypt_1__pA(ByVal this_ As LongInt, ByVal p_array As LongInt) As LongInt
+Function BaseSecretComposite__m_decrypt_1__pA__xbyteA(ByVal this_ As LongInt, ByVal p_array As LongInt) As LongInt
     Dim l_array As LongInt = p_array
     Return jgetf_NULL_BYTE_ARRAY(NullUtil__s_getInstance_0())
     Return 0

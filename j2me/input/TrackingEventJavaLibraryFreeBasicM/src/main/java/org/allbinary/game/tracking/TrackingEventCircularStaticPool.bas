@@ -65,19 +65,19 @@ Function TrackingEventCircularStaticPool__s_getInstance_0() As LongInt
     Return 0
 End Function
 Function TrackingEventCircularStaticPool__m_init_0(ByVal this_ As LongInt) As LongInt
-    jm_initAllBinaryEventCircularPool_1__hO(TrackingEventCircularStaticPool__uget_EVENT_POOL(this_), TrackingEventFactory__new_0())
+    jm_initAllBinaryEventCircularPool_1__hO__xTrackingEventFactory(TrackingEventCircularStaticPool__uget_EVENT_POOL(this_), TrackingEventFactory__new_0())
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function TrackingEventCircularStaticPool__m_getNextInstance_1__pO(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt) As LongInt
+Function TrackingEventCircularStaticPool__m_getNextInstance_1__pO__xAllBinaryLayer(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt) As LongInt
     Dim l_layerInterface As LongInt = p_layerInterface
     Dim l_trackingEvent As LongInt = jm_getNextInstance_0(TrackingEventCircularStaticPool__uget_EVENT_POOL(this_))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setLayerInterfaceForCircularStaticPool_1__hO(l_trackingEvent, l_layerInterface)
+    jm_setLayerInterfaceForCircularStaticPool_1__hO__xAllBinaryLayer(l_trackingEvent, l_layerInterface)
     If (jexc <> 0) Then
         Return 0
     End If

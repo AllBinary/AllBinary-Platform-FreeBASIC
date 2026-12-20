@@ -57,7 +57,7 @@ Function EditThemeValidationView__m_isValid_0(ByVal this_ As LongInt) As LongInt
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_categoryLoaderInterface As LongInt = CategoryLoaderFactory__s_getInstance_1__hO(l_categoryFactoryInterface)
+        Dim l_categoryLoaderInterface As LongInt = CategoryLoaderFactory__s_getInstance_1__hO__xCategoryFactoryInterface(l_categoryFactoryInterface)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -65,7 +65,7 @@ Function EditThemeValidationView__m_isValid_0(ByVal this_ As LongInt) As LongInt
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_storeThemeCategoryInterface As LongInt = jm_getAll_1__hO(l_categoryLoaderInterface, l_rootStoreThemeCategoryInterface)
+        Dim l_storeThemeCategoryInterface As LongInt = jm_getAll_1__hO__xCategoryInterface(l_categoryLoaderInterface, l_rootStoreThemeCategoryInterface)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -82,11 +82,11 @@ Function EditThemeValidationView__m_isValid_0(ByVal this_ As LongInt) As LongInt
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_appendChild_1__hU(l_document, jm_toXmlNode_1__hO(l_domNodeInterface, l_document))
+        jm_appendChild_1__hU(l_document, jm_toXmlNode_1__hO__xDocument(l_domNodeInterface, l_document))
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_documentString As LongInt = XmlDocumentHelper__s_toString_1__hO(l_document)
+        Dim l_documentString As LongInt = XmlDocumentHelper__s_toString_1__hO__xDocument(l_document)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -152,7 +152,7 @@ Function EditThemeValidationView__m_toValidationInfoDoc_0(ByVal this_ As LongInt
     Return 0
     Return 0
 End Function
-Function EditThemeValidationView__m_toValidationInfoNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function EditThemeValidationView__m_toValidationInfoNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Return 0
     Return 0

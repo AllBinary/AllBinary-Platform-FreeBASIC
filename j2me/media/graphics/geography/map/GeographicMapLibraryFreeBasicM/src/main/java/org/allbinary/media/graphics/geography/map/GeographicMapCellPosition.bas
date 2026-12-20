@@ -79,7 +79,7 @@ Function GeographicMapCellPosition__m_getMidPoint_0(ByVal this_ As LongInt) As L
     Return GeographicMapCellPosition__uget_midPoint(this_)
     Return 0
 End Function
-Function GeographicMapCellPosition__m_setMidPoint_1__pO(ByVal this_ As LongInt, ByVal p_midPoint As LongInt) As LongInt
+Function GeographicMapCellPosition__m_setMidPoint_1__pO__xGPoint(ByVal this_ As LongInt, ByVal p_midPoint As LongInt) As LongInt
     Dim l_midPoint As LongInt = p_midPoint
     GeographicMapCellPosition__uset_midPoint(this_, l_midPoint)
     Return 0

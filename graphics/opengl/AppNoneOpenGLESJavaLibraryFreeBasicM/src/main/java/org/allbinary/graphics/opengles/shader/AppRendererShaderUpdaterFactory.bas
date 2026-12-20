@@ -76,7 +76,7 @@ Function AppRendererShaderUpdaterFactory__m_getTestShaders_0(ByVal this_ As Long
     Return AppRendererShaderUpdaterFactory__uget_shaderOpenGLProcessorArray(this_)
     Return 0
 End Function
-Function AppRendererShaderUpdaterFactory__m_setShaderComposite_1__pO(ByVal this_ As LongInt, ByVal p_object3d As LongInt) As LongInt
+Function AppRendererShaderUpdaterFactory__m_setShaderComposite_1__pO__xAny(ByVal this_ As LongInt, ByVal p_object3d As LongInt) As LongInt
     Dim l_object3d As LongInt = p_object3d
     Return 0
 End Function

@@ -72,7 +72,7 @@ Function BasicCryptUtil__s_getInstance_0() As LongInt
     Return BasicCryptUtil__sget_instance()
     Return 0
 End Function
-Function BasicCryptUtil__m_getDecryptedInputStream_2__pOO(ByVal this_ As LongInt, ByVal p_inputStream As LongInt, ByVal p_cryptInterface As LongInt) As LongInt
+Function BasicCryptUtil__m_getDecryptedInputStream_2__pOO__xInputStream_CryptInterface(ByVal this_ As LongInt, ByVal p_inputStream As LongInt, ByVal p_cryptInterface As LongInt) As LongInt
     Dim l_inputStream As LongInt = p_inputStream
     Dim l_cryptInterface As LongInt = p_cryptInterface
     Dim l_buffer As LongInt = ByteArrayOutputStream__new_0()

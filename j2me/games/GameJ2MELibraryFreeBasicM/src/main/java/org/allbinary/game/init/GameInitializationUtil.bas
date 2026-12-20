@@ -59,7 +59,7 @@ Function GameInitializationUtil__new_0() As LongInt
     End If
     Return this_
 End Function
-Function GameInitializationUtil__m_initDemo_3__pOOO(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_canvas As LongInt, ByVal p_gameInitializationInterfaceFactoryInterface As LongInt) As LongInt
+Function GameInitializationUtil__m_initDemo_3__pOOO__xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_canvas As LongInt, ByVal p_gameInitializationInterfaceFactoryInterface As LongInt) As LongInt
     Dim l_abeClientInformation As LongInt = p_abeClientInformation
     Dim l_canvas As LongInt = p_canvas
     Dim l_gameInitializationInterfaceFactoryInterface As LongInt = p_gameInitializationInterfaceFactoryInterface
@@ -77,7 +77,7 @@ Function GameInitializationUtil__m_initDemo_3__pOOO(ByVal this_ As LongInt, ByVa
             Return 0
         End If
         If jt(jm_isFeature_1__hU(l_features, jgetf_LOAD_ALL(l_mainFeatureFactory))) Then
-            jm_initGame_3__hOOO(this_, l_abeClientInformation, l_canvas, l_gameInitializationInterfaceFactoryInterface)
+            jm_initGame_3__hOOO__xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory(this_, l_abeClientInformation, l_canvas, l_gameInitializationInterfaceFactoryInterface)
             If (jexc <> 0) Then
                 Return 0
             End If
@@ -107,7 +107,7 @@ Function GameInitializationUtil__m_initDemo_3__pOOO(ByVal this_ As LongInt, ByVa
     End If
     Return 0
 End Function
-Function GameInitializationUtil__m_initGame_3__pOOO(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_canvas As LongInt, ByVal p_gameInitializationInterfaceFactoryInterface As LongInt) As LongInt
+Function GameInitializationUtil__m_initGame_3__pOOO__xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_canvas As LongInt, ByVal p_gameInitializationInterfaceFactoryInterface As LongInt) As LongInt
     Dim l_abeClientInformation As LongInt = p_abeClientInformation
     Dim l_canvas As LongInt = p_canvas
     Dim l_gameInitializationInterfaceFactoryInterface As LongInt = p_gameInitializationInterfaceFactoryInterface

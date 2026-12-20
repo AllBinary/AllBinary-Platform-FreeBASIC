@@ -59,7 +59,7 @@ Function StoreFrontStatisticsComponent__new_1(ByVal p_transformInfoInterface As 
     Return this_
 End Function
 Function StoreFrontStatisticsComponent__m_addDomNodeInterfaces_0(ByVal this_ As LongInt) As LongInt
-    jm_addDomNodeInterface_1__hO(this_, StoreFrontStatisticsComponent__uget_domNodeInterface(this_))
+    jm_addDomNodeInterface_1__hO__xDomNodeInterface(this_, StoreFrontStatisticsComponent__uget_domNodeInterface(this_))
     If (jexc <> 0) Then
         Return 0
     End If

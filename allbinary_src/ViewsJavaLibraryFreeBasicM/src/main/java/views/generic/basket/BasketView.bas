@@ -54,7 +54,7 @@ Function BasketView__new_1(ByVal p_transformInfoInterface As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function BasketView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function BasketView__m_toXmlNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Do
         Dim l_inventoryEntity As LongInt = jm_getInventoryEntityInstance_0(InventoryEntityFactory__s_getInstance_0())
@@ -85,12 +85,12 @@ Function BasketView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document 
         Dim l_size As LongInt = jr_alen(l_productArray)
         Scope
             Dim l_index As LongInt = 0
-            Dim jfirst_N75319 As Boolean = True
+            Dim jfirst_N76447 As Boolean = True
             Do
-                If (Not jfirst_N75319) Then
+                If (Not jfirst_N76447) Then
                     l_index = ji((l_index + 1))
                 End If
-                jfirst_N75319 = False
+                jfirst_N76447 = False
                 If (Not jt(jb((l_index < l_size)))) Then
                     Exit Do
                 End If
@@ -107,7 +107,7 @@ Function BasketView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document 
                     If (jexc <> 0) Then
                         Exit Do
                     End If
-                    Dim l_node As LongInt = jm_toXmlNode_1__hO(l_basicItemView, l_document)
+                    Dim l_node As LongInt = jm_toXmlNode_1__hO__xDocument(l_basicItemView, l_document)
                     If (jexc <> 0) Then
                         Exit Do
                     End If
@@ -115,7 +115,7 @@ Function BasketView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document 
                     If (jexc <> 0) Then
                         Exit Do
                     End If
-                    jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, BasketData__sget_ITEMTOTALINBASKET(), l_numberInBasket))
+                    jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, BasketData__sget_ITEMTOTALINBASKET(), l_numberInBasket))
                     If (jexc <> 0) Then
                         Exit Do
                     End If
@@ -131,11 +131,11 @@ Function BasketView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document 
                     If (jexc <> 0) Then
                         Exit Do
                     End If
-                    jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, BasketData__sget_ITEMTOTAL(), jm_toString_0(l_itemTotal)))
+                    jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, BasketData__sget_ITEMTOTAL(), jm_toString_0(l_itemTotal)))
                     If (jexc <> 0) Then
                         Exit Do
                     End If
-                    jm_appendChild_1__hO(l_basketNode, l_node)
+                    jm_appendChild_1__hO__xNode(l_basketNode, l_node)
                     If (jexc <> 0) Then
                         Exit Do
                     End If
@@ -159,7 +159,7 @@ Function BasketView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document 
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_appendChild_1__hO(l_totalNumberNode, l_totalNumberTextNode)
+        jm_appendChild_1__hO__xNode(l_totalNumberNode, l_totalNumberTextNode)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -171,7 +171,7 @@ Function BasketView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document 
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_appendChild_1__hO(l_totalWeightNode, l_totalWeightTextNode)
+        jm_appendChild_1__hO__xNode(l_totalWeightNode, l_totalWeightTextNode)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -183,19 +183,19 @@ Function BasketView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document 
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_appendChild_1__hO(l_subTotalNode, l_subTotalTextNode)
+        jm_appendChild_1__hO__xNode(l_subTotalNode, l_subTotalTextNode)
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_appendChild_1__hO(l_basketNode, l_totalNumberNode)
+        jm_appendChild_1__hO__xNode(l_basketNode, l_totalNumberNode)
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_appendChild_1__hO(l_basketNode, l_totalWeightNode)
+        jm_appendChild_1__hO__xNode(l_basketNode, l_totalWeightNode)
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_appendChild_1__hO(l_basketNode, l_subTotalNode)
+        jm_appendChild_1__hO__xNode(l_basketNode, l_subTotalNode)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -222,7 +222,7 @@ Function BasketView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document 
     Return 0
 End Function
 Function BasketView__m_addDomNodeInterfaces_0(ByVal this_ As LongInt) As LongInt
-    jm_addDomNodeInterface_1__hO(this_, this_)
+    jm_addDomNodeInterface_1__hO__xDomNodeInterface(this_, this_)
     If (jexc <> 0) Then
         Return 0
     End If

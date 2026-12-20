@@ -48,7 +48,7 @@ End Function
 Function AbFileInputStream__s_createFromAbFile_1__pO(ByVal p_file As LongInt) As LongInt
     AbFileInputStream__clinit()
     Dim l_file As LongInt = p_file
-    Return AbFileInputStream__new_1(jm_getPath_0(AbFileNativeUtil__s_get_1__hO(l_file)))
+    Return AbFileInputStream__new_1(jm_getPath_0(AbFileNativeUtil__s_get_1__hO__xAbFile(l_file)))
     Return 0
 End Function
 Function AbFileInputStream__s_createFromFile_1__pO(ByVal p_file As LongInt) As LongInt

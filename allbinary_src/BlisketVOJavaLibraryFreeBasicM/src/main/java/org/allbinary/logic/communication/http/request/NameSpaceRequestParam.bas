@@ -67,7 +67,7 @@ Function NameSpaceRequestParam__init_2(ByVal this_ As LongInt, ByVal p_nameSpace
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_nameSpaceWithPropertiesVector As LongInt = jm_getTokensFromString_2__hSO(l_sepTokenizer, l_packages, BasicArrayListD__new_0())
+    Dim l_nameSpaceWithPropertiesVector As LongInt = jm_getTokensFromString_2__hSO__xString_BasicArrayListD(l_sepTokenizer, l_packages, BasicArrayListD__new_0())
     If (jexc <> 0) Then
         Return 0
     End If
@@ -100,7 +100,7 @@ Function NameSpaceRequestParam__init_2(ByVal this_ As LongInt, ByVal p_nameSpace
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_nameSpaceAndPropertiesVector As LongInt = jm_getTokensFromString_2__hSO(l_nameSpaceAndPropertiesTokenizer, l_nameSpaceWithProperties, l_list)
+        Dim l_nameSpaceAndPropertiesVector As LongInt = jm_getTokensFromString_2__hSO__xString_BasicArrayList(l_nameSpaceAndPropertiesTokenizer, l_nameSpaceWithProperties, l_list)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -134,7 +134,7 @@ Function NameSpaceRequestParam__init_2(ByVal this_ As LongInt, ByVal p_nameSpace
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                jm_put_2__hSO(NameSpaceRequestParam__uget_nameSpacePropertiesHashMap(this_), jr_strOfLong(l_packageIndex), l_packagePropertiesHashMap)
+                jm_put_2__hSO__xString_HashMap(NameSpaceRequestParam__uget_nameSpacePropertiesHashMap(this_), jr_strOfLong(l_packageIndex), l_packagePropertiesHashMap)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -213,7 +213,7 @@ Function NameSpaceRequestParam__m_generatePackagePropertiesHashMap_1__pS(ByVal t
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_propertyVector As LongInt = jm_getTokensFromString_2__hSO(l_propertiesTokenizer, l_properties, BasicArrayListD__new_0())
+    Dim l_propertyVector As LongInt = jm_getTokensFromString_2__hSO__xString_BasicArrayListD(l_propertiesTokenizer, l_properties, BasicArrayListD__new_0())
     If (jexc <> 0) Then
         Return 0
     End If
@@ -239,7 +239,7 @@ Function NameSpaceRequestParam__m_generatePackagePropertiesHashMap_1__pS(ByVal t
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_propertyNameValueVector As LongInt = jm_getTokensFromString_2__hSO(l_propertyTokenizer, l_property, l_list)
+        Dim l_propertyNameValueVector As LongInt = jm_getTokensFromString_2__hSO__xString_BasicArrayList(l_propertyTokenizer, l_property, l_list)
         If (jexc <> 0) Then
             Exit Do
         End If

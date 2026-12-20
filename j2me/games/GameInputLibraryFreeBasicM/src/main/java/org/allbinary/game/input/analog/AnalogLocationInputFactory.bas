@@ -65,7 +65,7 @@ Function AnalogLocationInputFactory__m_addPlayer_1__pI(ByVal this_ As LongInt, B
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_add_1__hO(AnalogLocationInputFactory__uget_list(this_), l_analogLocationInput)
+        jm_add_1__hO__xAnalogLocationInput(AnalogLocationInputFactory__uget_list(this_), l_analogLocationInput)
         If (jexc <> 0) Then
             Return 0
         End If

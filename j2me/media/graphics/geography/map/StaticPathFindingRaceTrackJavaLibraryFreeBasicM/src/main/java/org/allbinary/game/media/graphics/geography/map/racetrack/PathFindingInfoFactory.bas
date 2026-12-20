@@ -60,7 +60,7 @@ Function PathFindingInfoFactory__new_0() As LongInt
     End If
     Return this_
 End Function
-Function PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA(ByVal this_ As LongInt, ByVal p_geographicMapInterface As LongInt, ByVal p_graphArray As LongInt) As LongInt
+Function PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA__xBasicGeographicMap_intAA(ByVal this_ As LongInt, ByVal p_geographicMapInterface As LongInt, ByVal p_graphArray As LongInt) As LongInt
     Dim l_geographicMapInterface As LongInt = p_geographicMapInterface
     Dim l_graphArray As LongInt = p_graphArray
     Dim l_commonStrings As LongInt = CommonStrings__s_getInstance_0()
@@ -79,7 +79,7 @@ Function PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA(ByVal this_
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_init_3__hOOA(this_, l_geographicMapInterface, l_pathFindingInfo, l_graphArray)
+    jm_init_3__hOOA__xBasicGeographicMap_PathFindingInfo_intAA(this_, l_geographicMapInterface, l_pathFindingInfo, l_graphArray)
     If (jexc <> 0) Then
         Return 0
     End If

@@ -49,7 +49,7 @@ Function MotionEventCircularPool__init_1(ByVal this_ As LongInt, ByVal p_id As L
         Return 0
     End If
     MotionEventCircularPool__initFields(this_)
-    jm_initAllBinaryEventCircularPool_1__hO(MotionEventCircularPool__uget_eventPool(this_), MotionEventFactory__new_2(MotionEventCircularPool__uget_eventPool(this_), l_id))
+    jm_initAllBinaryEventCircularPool_1__hO__xMotionEventFactory(MotionEventCircularPool__uget_eventPool(this_), MotionEventFactory__new_2(MotionEventCircularPool__uget_eventPool(this_), l_id))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -64,7 +64,7 @@ Function MotionEventCircularPool__new_1(ByVal p_id As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function MotionEventCircularPool__m_getInstance_1__pO(ByVal this_ As LongInt, ByVal p_motionGestureInput As LongInt) As LongInt
+Function MotionEventCircularPool__m_getInstance_1__pO__xMotionGestureInput(ByVal this_ As LongInt, ByVal p_motionGestureInput As LongInt) As LongInt
     Dim l_motionGestureInput As LongInt = p_motionGestureInput
     Return jm_getInstance_1__hI(MotionEventCircularPool__uget_eventPool(this_), ji((jm_getId_0(l_motionGestureInput) - MotionEventCircularPool__uget_MIN(this_))))
     Return 0

@@ -48,7 +48,7 @@ Function GameInputMapping__init_2(ByVal this_ As LongInt, ByVal p_name As LongIn
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setGameKey_1__hO(this_, l_gameKey)
+    jm_setGameKey_1__hO__xGameKey(this_, l_gameKey)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -63,7 +63,7 @@ Function GameInputMapping__new_2(ByVal p_name As LongInt, ByVal p_gameKey As Lon
     End If
     Return this_
 End Function
-Function GameInputMapping__m_setGameKey_1__pO(ByVal this_ As LongInt, ByVal p_gameKey As LongInt) As LongInt
+Function GameInputMapping__m_setGameKey_1__pO__xGameKey(ByVal this_ As LongInt, ByVal p_gameKey As LongInt) As LongInt
     Dim l_gameKey As LongInt = p_gameKey
     GameInputMapping__uset_gameKey(this_, l_gameKey)
     Return 0

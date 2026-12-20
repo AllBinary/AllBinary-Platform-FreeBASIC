@@ -509,7 +509,7 @@ Function AndroidKeyFactory__m_init_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function AndroidKeyFactory__m_isSubmission_1__pO(ByVal this_ As LongInt, ByVal p_input As LongInt) As LongInt
+Function AndroidKeyFactory__m_isSubmission_1__pO__xInput(ByVal this_ As LongInt, ByVal p_input As LongInt) As LongInt
     Dim l_input As LongInt = p_input
     If jt(jb((l_input = AndroidKeyFactory__uget_ENTER(this_)))) Then
         Return 1
@@ -519,12 +519,12 @@ Function AndroidKeyFactory__m_isSubmission_1__pO(ByVal this_ As LongInt, ByVal p
     Return 0
     Return 0
 End Function
-Function AndroidKeyFactory__m_isDelete_1__pO(ByVal this_ As LongInt, ByVal p_input As LongInt) As LongInt
+Function AndroidKeyFactory__m_isDelete_1__pO__xInput(ByVal this_ As LongInt, ByVal p_input As LongInt) As LongInt
     Dim l_input As LongInt = p_input
     Return 0
     Return 0
 End Function
-Function AndroidKeyFactory__m_isBackSpace_1__pO(ByVal this_ As LongInt, ByVal p_input As LongInt) As LongInt
+Function AndroidKeyFactory__m_isBackSpace_1__pO__xInput(ByVal this_ As LongInt, ByVal p_input As LongInt) As LongInt
     Dim l_input As LongInt = p_input
     If jt(jb((l_input = AndroidKeyFactory__uget_DEL(this_)))) Then
         Return 1
@@ -532,7 +532,7 @@ Function AndroidKeyFactory__m_isBackSpace_1__pO(ByVal this_ As LongInt, ByVal p_
     Return 0
     Return 0
 End Function
-Function AndroidKeyFactory__m_isLeft_1__pO(ByVal this_ As LongInt, ByVal p_input As LongInt) As LongInt
+Function AndroidKeyFactory__m_isLeft_1__pO__xInput(ByVal this_ As LongInt, ByVal p_input As LongInt) As LongInt
     Dim l_input As LongInt = p_input
     If jt(jb((l_input = AndroidKeyFactory__uget_DPAD_LEFT(this_)))) Then
         Return 1
@@ -540,7 +540,7 @@ Function AndroidKeyFactory__m_isLeft_1__pO(ByVal this_ As LongInt, ByVal p_input
     Return 0
     Return 0
 End Function
-Function AndroidKeyFactory__m_isRight_1__pO(ByVal this_ As LongInt, ByVal p_input As LongInt) As LongInt
+Function AndroidKeyFactory__m_isRight_1__pO__xInput(ByVal this_ As LongInt, ByVal p_input As LongInt) As LongInt
     Dim l_input As LongInt = p_input
     If jt(jb((l_input = AndroidKeyFactory__uget_DPAD_RIGHT(this_)))) Then
         Return 1
@@ -548,7 +548,7 @@ Function AndroidKeyFactory__m_isRight_1__pO(ByVal this_ As LongInt, ByVal p_inpu
     Return 0
     Return 0
 End Function
-Function AndroidKeyFactory__m_isUp_1__pO(ByVal this_ As LongInt, ByVal p_input As LongInt) As LongInt
+Function AndroidKeyFactory__m_isUp_1__pO__xInput(ByVal this_ As LongInt, ByVal p_input As LongInt) As LongInt
     Dim l_input As LongInt = p_input
     If jt(jb((l_input = AndroidKeyFactory__uget_DPAD_UP(this_)))) Then
         Return 1
@@ -556,7 +556,7 @@ Function AndroidKeyFactory__m_isUp_1__pO(ByVal this_ As LongInt, ByVal p_input A
     Return 0
     Return 0
 End Function
-Function AndroidKeyFactory__m_isDown_1__pO(ByVal this_ As LongInt, ByVal p_input As LongInt) As LongInt
+Function AndroidKeyFactory__m_isDown_1__pO__xInput(ByVal this_ As LongInt, ByVal p_input As LongInt) As LongInt
     Dim l_input As LongInt = p_input
     If jt(jb((l_input = AndroidKeyFactory__uget_DPAD_DOWN(this_)))) Then
         Return 1
@@ -564,7 +564,7 @@ Function AndroidKeyFactory__m_isDown_1__pO(ByVal this_ As LongInt, ByVal p_input
     Return 0
     Return 0
 End Function
-Function AndroidKeyFactory__m_isEnter_1__pO(ByVal this_ As LongInt, ByVal p_input As LongInt) As LongInt
+Function AndroidKeyFactory__m_isEnter_1__pO__xInput(ByVal this_ As LongInt, ByVal p_input As LongInt) As LongInt
     Dim l_input As LongInt = p_input
     If jt(jb((l_input = AndroidKeyFactory__uget_DPAD_CENTER(this_)))) Then
         Return 1

@@ -33,11 +33,11 @@ Function XmlOptionItemsTag__init_0(ByVal this_ As LongInt) As LongInt
         Return 0
     End If
     XmlOptionItemsTag__initFields(this_)
-    jm_setTagHelperFactory_1__hO(this_, XmlOptionItemsHelperFactory__new_0())
+    jm_setTagHelperFactory_1__hO__xXmlOptionItemsHelperFactory(this_, XmlOptionItemsHelperFactory__new_0())
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setTagRequestHelperFactory_1__hO(this_, XmlOptionItemsRequestHelperFactory__new_0())
+    jm_setTagRequestHelperFactory_1__hO__xXmlOptionItemsRequestHelperFactory(this_, XmlOptionItemsRequestHelperFactory__new_0())
     If (jexc <> 0) Then
         Return 0
     End If

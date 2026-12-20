@@ -43,7 +43,7 @@ Function AnalogLocationInputProcessor__new_0() As LongInt
     End If
     Return this_
 End Function
-Function AnalogLocationInputProcessor__m_process_2__pOO(ByVal this_ As LongInt, ByVal p_allbinaryLayerManager As LongInt, ByVal p_analogLocationInput As LongInt) As LongInt
+Function AnalogLocationInputProcessor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInput(ByVal this_ As LongInt, ByVal p_allbinaryLayerManager As LongInt, ByVal p_analogLocationInput As LongInt) As LongInt
     Dim l_allbinaryLayerManager As LongInt = p_allbinaryLayerManager
     Dim l_analogLocationInput As LongInt = p_analogLocationInput
     Return 0

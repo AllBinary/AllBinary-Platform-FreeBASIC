@@ -62,7 +62,7 @@ Function RemoveActionScriptItemJPanel__m_initComponents_0(ByVal this_ As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    RemoveActionScriptItemJPanel__u_setLayout_1__hO(this_, GridLayout__new_0())
+    RemoveActionScriptItemJPanel__u_setLayout_1__hO__xGridLayout(this_, GridLayout__new_0())
     If (jexc <> 0) Then
         Return 0
     End If
@@ -70,7 +70,7 @@ Function RemoveActionScriptItemJPanel__m_initComponents_0(ByVal this_ As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addActionListener_1__hO(RemoveActionScriptItemJPanel__uget_removeJButton(this_), RemoveActionScriptItemJPanel_1__new_1(this_))
+    jm_addActionListener_1__hO__xActionListener(RemoveActionScriptItemJPanel__uget_removeJButton(this_), RemoveActionScriptItemJPanel_1__new_1(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -80,7 +80,7 @@ Function RemoveActionScriptItemJPanel__m_initComponents_0(ByVal this_ As LongInt
     End If
     Return 0
 End Function
-Function RemoveActionScriptItemJPanel__m_removeJButtonActionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function RemoveActionScriptItemJPanel__m_removeJButtonActionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     Dim l_genericProfileAction As LongInt = jm_getGenericProfileAction_0(RemoveActionScriptItemJPanel__uget_genericProfileActionJPanel(this_))
     If (jexc <> 0) Then
@@ -125,9 +125,9 @@ Function RemoveActionScriptItemJPanel_1__new_1(ByVal p_jouter As LongInt) As Lon
     End If
     Return this_
 End Function
-Function RemoveActionScriptItemJPanel_1__m_actionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function RemoveActionScriptItemJPanel_1__m_actionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
-    RemoveActionScriptItemJPanel_1__u_removeJButtonActionPerformed_1__hU(this_, l_evt)
+    RemoveActionScriptItemJPanel_1__u_removeJButtonActionPerformed_1__hU__xActionEvent(this_, l_evt)
     If (jexc <> 0) Then
         Return 0
     End If

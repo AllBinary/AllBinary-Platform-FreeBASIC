@@ -65,27 +65,27 @@ Function SubDirectory__new_0() As LongInt
     End If
     Return this_
 End Function
-Function SubDirectory__m_search_2__pOO(ByVal this_ As LongInt, ByVal p_fileFilter As LongInt, ByVal p_file As LongInt) As LongInt
+Function SubDirectory__m_search_2__pOO__xFileFilter_AbFile(ByVal this_ As LongInt, ByVal p_fileFilter As LongInt, ByVal p_file As LongInt) As LongInt
     Dim l_fileFilter As LongInt = p_fileFilter
     Dim l_file As LongInt = p_file
-    Return jm_search_3__hOOZ(SubDirectory__uget_directory(this_), l_fileFilter, l_file, 1)
+    Return jm_search_3__hOOZ__xFileFilter_AbFile_boolean(SubDirectory__uget_directory(this_), l_fileFilter, l_file, 1)
     Return 0
 End Function
-Function SubDirectory__m_search_1__pO(ByVal this_ As LongInt, ByVal p_file As LongInt) As LongInt
+Function SubDirectory__m_search_1__pO__xAbFile(ByVal this_ As LongInt, ByVal p_file As LongInt) As LongInt
     Dim l_file As LongInt = p_file
-    Return jm_search_2__hOZ(SubDirectory__uget_directory(this_), l_file, 1)
+    Return jm_search_2__hOZ__xAbFile_boolean(SubDirectory__uget_directory(this_), l_file, 1)
     Return 0
 End Function
-Function SubDirectory__m_search_2__pSO(ByVal this_ As LongInt, ByVal p_searchValue As LongInt, ByVal p_file As LongInt) As LongInt
+Function SubDirectory__m_search_2__pSO__xString_AbFile(ByVal this_ As LongInt, ByVal p_searchValue As LongInt, ByVal p_file As LongInt) As LongInt
     Dim l_searchValue As LongInt = p_searchValue
     Dim l_file As LongInt = p_file
-    Return jm_search_3__hSOZ(SubDirectory__uget_directory(this_), l_searchValue, l_file, 1)
+    Return jm_search_3__hSOZ__xString_AbFile_boolean(SubDirectory__uget_directory(this_), l_searchValue, l_file, 1)
     Return 0
 End Function
-Function SubDirectory__m_search_2__pIO(ByVal this_ As LongInt, ByVal p_level As LongInt, ByVal p_file As LongInt) As LongInt
+Function SubDirectory__m_search_2__pIO__xint_AbFile(ByVal this_ As LongInt, ByVal p_level As LongInt, ByVal p_file As LongInt) As LongInt
     Dim l_level As LongInt = p_level
     Dim l_file As LongInt = p_file
-    Return jm_search_3__hIOZ(SubDirectory__uget_directory(this_), l_level, l_file, 1)
+    Return jm_search_3__hIOZ__xint_AbFile_boolean(SubDirectory__uget_directory(this_), l_level, l_file, 1)
     Return 0
 End Function
 Function SubDirectory__s_toString_1__pO(ByVal p_files As LongInt) As LongInt

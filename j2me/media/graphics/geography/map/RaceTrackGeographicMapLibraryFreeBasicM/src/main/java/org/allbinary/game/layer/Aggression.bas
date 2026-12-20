@@ -49,15 +49,15 @@ Function Aggression__init_3(ByVal this_ As LongInt, ByVal p_ram As LongInt, ByVa
         Return 0
     End If
     Aggression__initFields(this_)
-    jm_setRam_1__hO(this_, l_ram)
+    jm_setRam_1__hO__xInteger(this_, l_ram)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setProjectile_1__hO(this_, l_projectile)
+    jm_setProjectile_1__hO__xInteger(this_, l_projectile)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setDrops_1__hO(this_, l_drops)
+    jm_setDrops_1__hO__xInteger(this_, l_drops)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -76,7 +76,7 @@ Function Aggression__m_getRam_0(ByVal this_ As LongInt) As LongInt
     Return Aggression__uget_ram(this_)
     Return 0
 End Function
-Function Aggression__m_setRam_1__pO(ByVal this_ As LongInt, ByVal p_ram As LongInt) As LongInt
+Function Aggression__m_setRam_1__pO__xInteger(ByVal this_ As LongInt, ByVal p_ram As LongInt) As LongInt
     Dim l_ram As LongInt = p_ram
     Aggression__uset_ram(this_, l_ram)
     Return 0
@@ -85,7 +85,7 @@ Function Aggression__m_getProjectile_0(ByVal this_ As LongInt) As LongInt
     Return Aggression__uget_projectile(this_)
     Return 0
 End Function
-Function Aggression__m_setProjectile_1__pO(ByVal this_ As LongInt, ByVal p_projectile As LongInt) As LongInt
+Function Aggression__m_setProjectile_1__pO__xInteger(ByVal this_ As LongInt, ByVal p_projectile As LongInt) As LongInt
     Dim l_projectile As LongInt = p_projectile
     Aggression__uset_projectile(this_, l_projectile)
     Return 0
@@ -94,7 +94,7 @@ Function Aggression__m_getDrops_0(ByVal this_ As LongInt) As LongInt
     Return Aggression__uget_drops(this_)
     Return 0
 End Function
-Function Aggression__m_setDrops_1__pO(ByVal this_ As LongInt, ByVal p_drops As LongInt) As LongInt
+Function Aggression__m_setDrops_1__pO__xInteger(ByVal this_ As LongInt, ByVal p_drops As LongInt) As LongInt
     Dim l_drops As LongInt = p_drops
     Aggression__uset_drops(this_, l_drops)
     Return 0

@@ -156,7 +156,7 @@ Function OrderTag__m_doStartTag_0(ByVal this_ As LongInt) As LongInt
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_put_2__hUS(OrderTag__uget_propertiesHashMap(this_), jgetf_NAME(StoreFrontData__s_getInstance_0()), OrderTag__uget_storeName(this_))
+            jm_put_2__hSS(OrderTag__uget_propertiesHashMap(this_), jgetf_NAME(StoreFrontData__s_getInstance_0()), OrderTag__uget_storeName(this_))
             If (jexc <> 0) Then
                 Exit Do
             End If

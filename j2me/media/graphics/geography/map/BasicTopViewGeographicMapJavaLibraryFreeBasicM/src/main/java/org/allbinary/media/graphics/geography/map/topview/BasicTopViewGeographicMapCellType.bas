@@ -116,7 +116,7 @@ Function BasicTopViewGeographicMapCellType__new_3(ByVal p_name As LongInt, ByVal
     End If
     Return this_
 End Function
-Function BasicTopViewGeographicMapCellType__m_isType_1__pO(ByVal this_ As LongInt, ByVal p_type As LongInt) As LongInt
+Function BasicTopViewGeographicMapCellType__m_isType_1__pO__xGeographicMapCellType(ByVal this_ As LongInt, ByVal p_type As LongInt) As LongInt
     Dim l_type As LongInt = p_type
     Return jm_hasType_1__hI(this_, jm_getType_0(l_type))
     Return 0

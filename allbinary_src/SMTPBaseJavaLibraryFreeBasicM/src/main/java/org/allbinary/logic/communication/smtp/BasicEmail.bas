@@ -75,9 +75,9 @@ Function BasicEmail__m_toHashMap_0(ByVal this_ As LongInt) As LongInt
     Return jm_toHashMap_0(BasicEmail__uget_email(this_))
     Return 0
 End Function
-Function BasicEmail__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function BasicEmail__m_toXmlNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
-    Return jm_toXmlNode_1__hO(BasicEmail__uget_email(this_), l_document)
+    Return jm_toXmlNode_1__hO__xDocument(BasicEmail__uget_email(this_), l_document)
     Return 0
 End Function
 Function BasicEmail__m_toXmlDoc_0(ByVal this_ As LongInt) As LongInt

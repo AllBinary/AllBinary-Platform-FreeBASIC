@@ -111,7 +111,7 @@ Function AllBinaryGameLayerManager__m_getBackgroundBasicColor_0(ByVal this_ As L
     Return AllBinaryGameLayerManager__uget_backgroundBasicColor(this_)
     Return 0
 End Function
-Function AllBinaryGameLayerManager__m_setBackgroundBasicColor_1__pO(ByVal this_ As LongInt, ByVal p_backgroundBasicColor As LongInt) As LongInt
+Function AllBinaryGameLayerManager__m_setBackgroundBasicColor_1__pO__xBasicColor(ByVal this_ As LongInt, ByVal p_backgroundBasicColor As LongInt) As LongInt
     Dim l_backgroundBasicColor As LongInt = p_backgroundBasicColor
     AllBinaryGameLayerManager__uset_backgroundBasicColor(this_, l_backgroundBasicColor)
     jsetf_INVERT_PAINT(ItemColorFactory__s_getInstance_0(), jm_intValue_0(AllBinaryGameLayerManager__uget_backgroundBasicColor(this_)))
@@ -124,7 +124,7 @@ Function AllBinaryGameLayerManager__m_getForegroundBasicColor_0(ByVal this_ As L
     Return AllBinaryGameLayerManager__uget_foregroundBasicColor(this_)
     Return 0
 End Function
-Function AllBinaryGameLayerManager__m_setForegroundBasicColor_1__pO(ByVal this_ As LongInt, ByVal p_foregroundBasicColor As LongInt) As LongInt
+Function AllBinaryGameLayerManager__m_setForegroundBasicColor_1__pO__xBasicColor(ByVal this_ As LongInt, ByVal p_foregroundBasicColor As LongInt) As LongInt
     Dim l_foregroundBasicColor As LongInt = p_foregroundBasicColor
     AllBinaryGameLayerManager__uset_foregroundBasicColor(this_, l_foregroundBasicColor)
     jsetf_PAINT(ItemColorFactory__s_getInstance_0(), jm_intValue_0(AllBinaryGameLayerManager__uget_foregroundBasicColor(this_)))
@@ -137,12 +137,12 @@ Function AllBinaryGameLayerManager__m_getGameInfo_0(ByVal this_ As LongInt) As L
     Return AllBinaryGameLayerManager__uget_gameInfo(this_)
     Return 0
 End Function
-Function AllBinaryGameLayerManager__m_setGameInfo_1__pO(ByVal this_ As LongInt, ByVal p_gameInfo As LongInt) As LongInt
+Function AllBinaryGameLayerManager__m_setGameInfo_1__pO__xGameInfo(ByVal this_ As LongInt, ByVal p_gameInfo As LongInt) As LongInt
     Dim l_gameInfo As LongInt = p_gameInfo
     AllBinaryGameLayerManager__uset_gameInfo(this_, l_gameInfo)
     Return 0
 End Function
-Function AllBinaryGameLayerManager__m_setLayerProcessorList_1__pO(ByVal this_ As LongInt, ByVal p_list As LongInt) As LongInt
+Function AllBinaryGameLayerManager__m_setLayerProcessorList_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_list As LongInt) As LongInt
     Dim l_list As LongInt = p_list
     Dim l_layerProcessorInterfaceArray As LongInt = jr_newArray(jm_size_0(l_list))
     If (jexc <> 0) Then
@@ -169,13 +169,13 @@ Function AllBinaryGameLayerManager__m_setLayerProcessorList_1__pO(ByVal this_ As
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setLayerProcessorArray_1__hA(this_, l_layerProcessorInterfaceArray)
+    jm_setLayerProcessorArray_1__hA__xLayerProcessorA(this_, l_layerProcessorInterfaceArray)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function AllBinaryGameLayerManager__m_setPlayerGameInputCompositeInterface_1__pO(ByVal this_ As LongInt, ByVal p_playerGameInputCompositeInterface As LongInt) As LongInt
+Function AllBinaryGameLayerManager__m_setPlayerGameInputCompositeInterface_1__pO__xPlayerGameInputCompositeInterface(ByVal this_ As LongInt, ByVal p_playerGameInputCompositeInterface As LongInt) As LongInt
     Dim l_playerGameInputCompositeInterface As LongInt = p_playerGameInputCompositeInterface
     AllBinaryGameLayerManager__uset_playerGameInputCompositeInterface(this_, l_playerGameInputCompositeInterface)
     Return 0

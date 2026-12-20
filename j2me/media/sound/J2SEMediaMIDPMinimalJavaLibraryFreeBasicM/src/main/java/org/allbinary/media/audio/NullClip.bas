@@ -54,14 +54,14 @@ Function NullClip__new_0() As LongInt
     End If
     Return this_
 End Function
-Function NullClip__m_open_4__pOAII(ByVal this_ As LongInt, ByVal p_format As LongInt, ByVal p_data As LongInt, ByVal p_offset As LongInt, ByVal p_bufferSize As LongInt) As LongInt
+Function NullClip__m_open_4__pOAII__xAudioFormat_byteA_int_int(ByVal this_ As LongInt, ByVal p_format As LongInt, ByVal p_data As LongInt, ByVal p_offset As LongInt, ByVal p_bufferSize As LongInt) As LongInt
     Dim l_format As LongInt = p_format
     Dim l_data As LongInt = p_data
     Dim l_offset As LongInt = p_offset
     Dim l_bufferSize As LongInt = p_bufferSize
     Return 0
 End Function
-Function NullClip__m_open_1__pO(ByVal this_ As LongInt, ByVal p_stream As LongInt) As LongInt
+Function NullClip__m_open_1__pO__xAudioInputStream(ByVal this_ As LongInt, ByVal p_stream As LongInt) As LongInt
     Dim l_stream As LongInt = p_stream
     Return 0
 End Function
@@ -156,21 +156,21 @@ Function NullClip__m_getControls_0(ByVal this_ As LongInt) As LongInt
     Return jr_newArray(0)
     Return 0
 End Function
-Function NullClip__m_isControlSupported_1__pO(ByVal this_ As LongInt, ByVal p_control As LongInt) As LongInt
+Function NullClip__m_isControlSupported_1__pO__xType(ByVal this_ As LongInt, ByVal p_control As LongInt) As LongInt
     Dim l_control As LongInt = p_control
     Return 0
     Return 0
 End Function
-Function NullClip__m_getControl_1__pO(ByVal this_ As LongInt, ByVal p_control As LongInt) As LongInt
+Function NullClip__m_getControl_1__pO__xType(ByVal this_ As LongInt, ByVal p_control As LongInt) As LongInt
     Dim l_control As LongInt = p_control
     Return NullClip__sget_NULL_CONTROL()
     Return 0
 End Function
-Function NullClip__m_addLineListener_1__pO(ByVal this_ As LongInt, ByVal p_listener As LongInt) As LongInt
+Function NullClip__m_addLineListener_1__pO__xLineListener(ByVal this_ As LongInt, ByVal p_listener As LongInt) As LongInt
     Dim l_listener As LongInt = p_listener
     Return 0
 End Function
-Function NullClip__m_removeLineListener_1__pO(ByVal this_ As LongInt, ByVal p_listener As LongInt) As LongInt
+Function NullClip__m_removeLineListener_1__pO__xLineListener(ByVal this_ As LongInt, ByVal p_listener As LongInt) As LongInt
     Dim l_listener As LongInt = p_listener
     Return 0
 End Function

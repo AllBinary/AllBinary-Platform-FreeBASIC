@@ -86,7 +86,7 @@ Function InGameOptionsForm__init_4(ByVal this_ As LongInt, ByVal p_commandListen
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_initCommands_1__hO(this_, l_commandListener)
+    jm_initCommands_1__hO__xCommandListener(this_, l_commandListener)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -101,7 +101,7 @@ Function InGameOptionsForm__new_4(ByVal p_commandListener As LongInt, ByVal p_ti
     End If
     Return this_
 End Function
-Function InGameOptionsForm__m_initCommands_1__pO(ByVal this_ As LongInt, ByVal p_cmdListener As LongInt) As LongInt
+Function InGameOptionsForm__m_initCommands_1__pO__xCommandListener(ByVal this_ As LongInt, ByVal p_cmdListener As LongInt) As LongInt
     Dim l_cmdListener As LongInt = p_cmdListener
     jm_removeAllCommands_0(this_)
     If (jexc <> 0) Then
@@ -115,7 +115,7 @@ Function InGameOptionsForm__m_initCommands_1__pO(ByVal this_ As LongInt, ByVal p
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setCommandListener_1__hO(this_, l_cmdListener)
+    jm_setCommandListener_1__hO__xCommandListener(this_, l_cmdListener)
     If (jexc <> 0) Then
         Return 0
     End If

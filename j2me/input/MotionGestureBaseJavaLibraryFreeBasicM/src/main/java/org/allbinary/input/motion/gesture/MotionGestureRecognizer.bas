@@ -113,7 +113,7 @@ Function MotionGestureRecognizer__new_1(ByVal p_id As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function MotionGestureRecognizer__m_processPressedMotionEvent_3__pOII(ByVal this_ As LongInt, ByVal p_current As LongInt, ByVal p_deviceId As LongInt, ByVal p_button As LongInt) As LongInt
+Function MotionGestureRecognizer__m_processPressedMotionEvent_3__pOII__xGPoint_int_int(ByVal this_ As LongInt, ByVal p_current As LongInt, ByVal p_deviceId As LongInt, ByVal p_button As LongInt) As LongInt
     Dim l_current As LongInt = p_current
     Dim l_deviceId As LongInt = p_deviceId
     Dim l_button As LongInt = p_button
@@ -127,18 +127,18 @@ Function MotionGestureRecognizer__m_processPressedMotionEvent_3__pOII(ByVal this
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setCurrentPoint_1__hO(l_event, l_current)
+    jm_setCurrentPoint_1__hO__xGPoint(l_event, l_current)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_fireEvent_1__hO(MotionGestureRecognizer__uget_motionGesturesHandler(this_), l_event)
+    jm_fireEvent_1__hO__xMotionGestureEvent(MotionGestureRecognizer__uget_motionGesturesHandler(this_), l_event)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 1
     Return 0
 End Function
-Function MotionGestureRecognizer__m_processReleasedMotionEvent_3__pOII(ByVal this_ As LongInt, ByVal p_current As LongInt, ByVal p_deviceId As LongInt, ByVal p_button As LongInt) As LongInt
+Function MotionGestureRecognizer__m_processReleasedMotionEvent_3__pOII__xGPoint_int_int(ByVal this_ As LongInt, ByVal p_current As LongInt, ByVal p_deviceId As LongInt, ByVal p_button As LongInt) As LongInt
     Dim l_current As LongInt = p_current
     Dim l_deviceId As LongInt = p_deviceId
     Dim l_button As LongInt = p_button
@@ -150,18 +150,18 @@ Function MotionGestureRecognizer__m_processReleasedMotionEvent_3__pOII(ByVal thi
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setCurrentPoint_1__hO(l_event, l_current)
+    jm_setCurrentPoint_1__hO__xGPoint(l_event, l_current)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_fireEvent_1__hO(MotionGestureRecognizer__uget_motionGesturesHandler(this_), l_event)
+    jm_fireEvent_1__hO__xMotionGestureEvent(MotionGestureRecognizer__uget_motionGesturesHandler(this_), l_event)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 1
     Return 0
 End Function
-Function MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII(ByVal this_ As LongInt, ByVal p_current As LongInt, ByVal p_deviceId As LongInt, ByVal p_buttonMask As LongInt) As LongInt
+Function MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII__xGPoint_int_int(ByVal this_ As LongInt, ByVal p_current As LongInt, ByVal p_deviceId As LongInt, ByVal p_buttonMask As LongInt) As LongInt
     Dim l_current As LongInt = p_current
     Dim l_deviceId As LongInt = p_deviceId
     Dim l_buttonMask As LongInt = p_buttonMask
@@ -174,7 +174,7 @@ Function MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII(ByVal this
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setP2_1__hO(MotionGestureRecognizer__uget_line(this_), l_current)
+    jm_setP2_1__hO__xGPoint(MotionGestureRecognizer__uget_line(this_), l_current)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -246,7 +246,7 @@ Function MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII(ByVal this
     End If
     MotionGestureRecognizer__uset_previous(this_, l_current)
     MotionGestureRecognizer__uset_intermediate(this_, l_current)
-    Dim l_event As LongInt = jm_getInstance_1__hO(MotionGestureRecognizer__uget_motionEventCircularPool(this_), l_newMotionGesture)
+    Dim l_event As LongInt = jm_getInstance_1__hO__xMotionGestureInput(MotionGestureRecognizer__uget_motionEventCircularPool(this_), l_newMotionGesture)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -254,18 +254,18 @@ Function MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII(ByVal this
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setCurrentPoint_1__hO(l_event, l_current)
+    jm_setCurrentPoint_1__hO__xGPoint(l_event, l_current)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_fireEvent_1__hO(MotionGestureRecognizer__uget_motionGesturesHandler(this_), l_event)
+    jm_fireEvent_1__hO__xMotionGestureEvent(MotionGestureRecognizer__uget_motionGesturesHandler(this_), l_event)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
     Return 0
 End Function
-Function MotionGestureRecognizer__m_processMovedMotionEvent_3__pOII(ByVal this_ As LongInt, ByVal p_current As LongInt, ByVal p_deviceId As LongInt, ByVal p_button As LongInt) As LongInt
+Function MotionGestureRecognizer__m_processMovedMotionEvent_3__pOII__xGPoint_int_int(ByVal this_ As LongInt, ByVal p_current As LongInt, ByVal p_deviceId As LongInt, ByVal p_button As LongInt) As LongInt
     Dim l_current As LongInt = p_current
     Dim l_deviceId As LongInt = p_deviceId
     Dim l_button As LongInt = p_button
@@ -277,18 +277,18 @@ Function MotionGestureRecognizer__m_processMovedMotionEvent_3__pOII(ByVal this_ 
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setCurrentPoint_1__hO(l_event, l_current)
+    jm_setCurrentPoint_1__hO__xGPoint(l_event, l_current)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_fireEvent_1__hO(MotionGestureRecognizer__uget_movedMotionGesturesHandler(this_), l_event)
+    jm_fireEvent_1__hO__xMotionGestureEvent(MotionGestureRecognizer__uget_movedMotionGesturesHandler(this_), l_event)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 1
     Return 0
 End Function
-Function MotionGestureRecognizer__m_processScrolledMotionEvent_3__pOII(ByVal this_ As LongInt, ByVal p_current As LongInt, ByVal p_deviceId As LongInt, ByVal p_button As LongInt) As LongInt
+Function MotionGestureRecognizer__m_processScrolledMotionEvent_3__pOII__xGPoint_int_int(ByVal this_ As LongInt, ByVal p_current As LongInt, ByVal p_deviceId As LongInt, ByVal p_button As LongInt) As LongInt
     Dim l_current As LongInt = p_current
     Dim l_deviceId As LongInt = p_deviceId
     Dim l_button As LongInt = p_button
@@ -302,7 +302,7 @@ Function MotionGestureRecognizer__m_processScrolledMotionEvent_3__pOII(ByVal thi
     ElseIf jt(jb((l_button < 0))) Then
         l_newMotionGesture = jgetf_SCROLL_DOWN(l_touchMotionGestureFactory)
     End If
-    Dim l_event As LongInt = jm_getInstance_1__hO(MotionGestureRecognizer__uget_motionEventCircularPool(this_), l_newMotionGesture)
+    Dim l_event As LongInt = jm_getInstance_1__hO__xMotionGestureInput(MotionGestureRecognizer__uget_motionEventCircularPool(this_), l_newMotionGesture)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -310,11 +310,11 @@ Function MotionGestureRecognizer__m_processScrolledMotionEvent_3__pOII(ByVal thi
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setCurrentPoint_1__hO(l_event, l_current)
+    jm_setCurrentPoint_1__hO__xGPoint(l_event, l_current)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_fireEvent_1__hO(MotionGestureRecognizer__uget_scrolledMotionGesturesHandler(this_), l_event)
+    jm_fireEvent_1__hO__xMotionGestureEvent(MotionGestureRecognizer__uget_scrolledMotionGesturesHandler(this_), l_event)
     If (jexc <> 0) Then
         Return 0
     End If

@@ -34,6 +34,8 @@ Function BasicPaymentTypeUtil__clinit() As LongInt
     BasicPaymentTypeUtil__sinit = 1
     Object__clinit()
     BasicPaymentTypeUtil__sv_instance = BasicPaymentTypeUtil__new_0()
+    Scope
+    End Scope
     Return 0
 End Function
 Function BasicPaymentTypeUtil__initFields(ByVal this_ As LongInt) As LongInt
@@ -65,9 +67,9 @@ Function BasicPaymentTypeUtil__new_0() As LongInt
     End If
     Return this_
 End Function
-Function BasicPaymentTypeUtil__m_add_1__pO(ByVal this_ As LongInt, ByVal p_paymentType As LongInt) As LongInt
+Function BasicPaymentTypeUtil__m_add_1__pO__xBasicPaymentType(ByVal this_ As LongInt, ByVal p_paymentType As LongInt) As LongInt
     Dim l_paymentType As LongInt = p_paymentType
-    jm_add_1__hO(BasicPaymentTypeUtil__uget_paymentTypeVector(this_), l_paymentType)
+    jm_add_1__hO__xBasicPaymentType(BasicPaymentTypeUtil__uget_paymentTypeVector(this_), l_paymentType)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -108,12 +110,12 @@ Function BasicPaymentTypeUtil__m_get_1__pS(ByVal this_ As LongInt, ByVal p_payme
     End If
     Return 0
 End Function
-Function BasicPaymentTypeUtil__m_isContain_1__pO(ByVal this_ As LongInt, ByVal p_paymentType As LongInt) As LongInt
+Function BasicPaymentTypeUtil__m_isContain_1__pO__xBasicPaymentType(ByVal this_ As LongInt, ByVal p_paymentType As LongInt) As LongInt
     Dim l_paymentType As LongInt = p_paymentType
-    Return jm_contains_1__hO(BasicPaymentTypeUtil__uget_paymentTypeVector(this_), l_paymentType)
+    Return jm_contains_1__hO__xBasicPaymentType(BasicPaymentTypeUtil__uget_paymentTypeVector(this_), l_paymentType)
     Return 0
 End Function
-Function BasicPaymentTypeUtil__m_difference_1__pO(ByVal this_ As LongInt, ByVal p_a_PaymentTypeVector As LongInt) As LongInt
+Function BasicPaymentTypeUtil__m_difference_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_a_PaymentTypeVector As LongInt) As LongInt
     Dim l_a_PaymentTypeVector As LongInt = p_a_PaymentTypeVector
     Dim l_diff As LongInt = BasicArrayListD__new_0()
     If (jexc <> 0) Then
@@ -138,8 +140,8 @@ Function BasicPaymentTypeUtil__m_difference_1__pO(ByVal this_ As LongInt, ByVal 
             If (jexc <> 0) Then
                 Exit Do
             End If
-            If jt(jnot(jm_contains_1__hO(l_a_PaymentTypeVector, l_paymentType))) Then
-                jm_add_1__hO(l_diff, l_paymentType)
+            If jt(jnot(jm_contains_1__hO__xBasicPaymentType(l_a_PaymentTypeVector, l_paymentType))) Then
+                jm_add_1__hO__xBasicPaymentType(l_diff, l_paymentType)
                 If (jexc <> 0) Then
                     Exit Do
                 End If

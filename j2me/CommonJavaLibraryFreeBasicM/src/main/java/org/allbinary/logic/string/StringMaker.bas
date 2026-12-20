@@ -66,7 +66,7 @@ Function StringMaker__m_appendchar_1__pC(ByVal this_ As LongInt, ByVal p_c As Lo
     Return this_
     Return 0
 End Function
-Function StringMaker__m_appendCharArray_3__pAII(ByVal this_ As LongInt, ByVal p_charArray As LongInt, ByVal p_start As LongInt, ByVal p_end As LongInt) As LongInt
+Function StringMaker__m_appendCharArray_3__pAII__xcharA_int_int(ByVal this_ As LongInt, ByVal p_charArray As LongInt, ByVal p_start As LongInt, ByVal p_end As LongInt) As LongInt
     Dim l_charArray As LongInt = p_charArray
     Dim l_start As LongInt = p_start
     Dim l_end As LongInt = p_end

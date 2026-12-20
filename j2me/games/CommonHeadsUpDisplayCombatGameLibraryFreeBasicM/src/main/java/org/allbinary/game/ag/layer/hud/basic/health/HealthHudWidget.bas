@@ -151,9 +151,9 @@ Function HealthHudWidget__m_onHealthChange_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function HealthHudWidget__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function HealthHudWidget__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
-    jm_process_1__hO(HealthHudWidget__uget_myFontProcessor(this_), l_graphics)
+    jm_process_1__hO__xGraphics(HealthHudWidget__uget_myFontProcessor(this_), l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -169,7 +169,7 @@ Function HealthHudWidget__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics
                 Exit Do
             End If
             If jt(jm_isTime_1__hL(HealthHudWidget__uget_timeDelayHelper(this_), jgetf_startTime(HealthHudWidget__uget_gameTickTimeDelayHelper(this_)))) Then
-                jm_paintXY_3__hOII(HealthHudWidget__uget_animationInterface(this_), l_graphics, jr_aget(HealthHudWidget__uget_xArray(this_), l_index), jm_getY_0(this_))
+                jm_paintXY_3__hOII__xGraphics_int_int(HealthHudWidget__uget_animationInterface(this_), l_graphics, jr_aget(HealthHudWidget__uget_xArray(this_), l_index), jm_getY_0(this_))
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -181,7 +181,7 @@ Function HealthHudWidget__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics
     End If
     Return 0
 End Function
-Function HealthHudWidget__m_paintThreed_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function HealthHudWidget__m_paintThreed_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Return 0
 End Function

@@ -60,7 +60,7 @@ Function DropLayerProcessor__s_getInstance_0() As LongInt
     Return DropLayerProcessor__sget_LAYER_PROCESSOR()
     Return 0
 End Function
-Function DropLayerProcessor__m_process_1__pO(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt) As LongInt
+Function DropLayerProcessor__m_process_1__pO__xAllBinaryLayerManager(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt) As LongInt
     Dim l_allBinaryLayerManager As LongInt = p_allBinaryLayerManager
     Dim l_list As LongInt = jm_getList_0(this_)
     If (jexc <> 0) Then
@@ -74,12 +74,12 @@ Function DropLayerProcessor__m_process_1__pO(ByVal this_ As LongInt, ByVal p_all
     Dim l_dropLayerInterface As LongInt = 0
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N70131 As Boolean = True
+        Dim jfirst_N70146 As Boolean = True
         Do
-            If (Not jfirst_N70131) Then
+            If (Not jfirst_N70146) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N70131 = False
+            jfirst_N70146 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If

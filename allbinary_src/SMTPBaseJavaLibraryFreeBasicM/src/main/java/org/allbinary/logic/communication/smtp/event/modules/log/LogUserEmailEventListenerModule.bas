@@ -49,7 +49,7 @@ Function LogUserEmailEventListenerModule__new_0() As LongInt
     End If
     Return this_
 End Function
-Function LogUserEmailEventListenerModule__m_onEmailSendRequest_1__pO(ByVal this_ As LongInt, ByVal p_userEmailInfoEvent As LongInt) As LongInt
+Function LogUserEmailEventListenerModule__m_onEmailSendRequest_1__pO__xEmailEvent(ByVal this_ As LongInt, ByVal p_userEmailInfoEvent As LongInt) As LongInt
     Dim l_userEmailInfoEvent As LongInt = p_userEmailInfoEvent
     If jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()))) Then
         Dim l_message As LongInt = jr_concat(jr_str(!"Logging EmailEvent - Temporary Listener for debugging.\n\n"), jm_toString_0(l_userEmailInfoEvent))

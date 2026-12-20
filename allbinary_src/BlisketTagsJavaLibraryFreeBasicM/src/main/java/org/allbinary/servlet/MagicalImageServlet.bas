@@ -52,12 +52,12 @@ Function MagicalImageServlet__new_0() As LongInt
     End If
     Return this_
 End Function
-Function MagicalImageServlet__m_processRequest_2__pOO(ByVal this_ As LongInt, ByVal p_request As LongInt, ByVal p_response As LongInt) As LongInt
+Function MagicalImageServlet__m_processRequest_2__pOO__xHttpServletRequest_HttpServletResponse(ByVal this_ As LongInt, ByVal p_request As LongInt, ByVal p_response As LongInt) As LongInt
     Dim l_request As LongInt = p_request
     Dim l_response As LongInt = p_response
     Dim l_inputStream As LongInt = 0
     Do
-        jm_init_1__hO(BlisketServletUtil__s_getInstance_0(), l_request)
+        jm_init_1__hO__xHttpServletRequest(BlisketServletUtil__s_getInstance_0(), l_request)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -69,7 +69,7 @@ Function MagicalImageServlet__m_processRequest_2__pOO(ByVal this_ As LongInt, By
         If (jexc <> 0) Then
             Exit Do
         End If
-        l_inputStream = jm_getFileAnyWhere_1__hO(CloudStreamUtil__s_getInstance_0(), l_file)
+        l_inputStream = jm_getFileAnyWhere_1__hO__xAbFile(CloudStreamUtil__s_getInstance_0(), l_file)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -77,7 +77,7 @@ Function MagicalImageServlet__m_processRequest_2__pOO(ByVal this_ As LongInt, By
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_byteArray As LongInt = jm_getByteArray_3__hOOA(StreamUtil__s_getInstance_0(), l_inputStream, l_outputStream, jr_newArray(16384))
+        Dim l_byteArray As LongInt = jm_getByteArray_3__hOOA__xInputStream_ByteArrayOutputStream_byteA(StreamUtil__s_getInstance_0(), l_inputStream, l_outputStream, jr_newArray(16384))
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -85,7 +85,7 @@ Function MagicalImageServlet__m_processRequest_2__pOO(ByVal this_ As LongInt, By
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_write_1__hA(jm_getOutputStream_0(l_response), l_byteArray)
+        jm_write_1__hA__xbyteA(jm_getOutputStream_0(l_response), l_byteArray)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -108,7 +108,7 @@ Function MagicalImageServlet__m_processRequest_2__pOO(ByVal this_ As LongInt, By
         If (jexc <> 0) Then
             Return 0
         End If
-        If jt(jnot(jm_close_1__hO(StreamUtil__s_getInstance_0(), l_inputStream))) Then
+        If jt(jnot(jm_close_1__hO__xInputStream(StreamUtil__s_getInstance_0(), l_inputStream))) Then
             jm_sendError_1__hU(l_response, HttpServletResponse__sget_SC_NOT_FOUND())
             If (jexc <> 0) Then
                 Return 0
@@ -123,19 +123,19 @@ Function MagicalImageServlet__m_processRequest_2__pOO(ByVal this_ As LongInt, By
     End If
     Return 0
 End Function
-Function MagicalImageServlet__m_doGet_2__pOO(ByVal this_ As LongInt, ByVal p_request As LongInt, ByVal p_response As LongInt) As LongInt
+Function MagicalImageServlet__m_doGet_2__pOO__xHttpServletRequest_HttpServletResponse(ByVal this_ As LongInt, ByVal p_request As LongInt, ByVal p_response As LongInt) As LongInt
     Dim l_request As LongInt = p_request
     Dim l_response As LongInt = p_response
-    jm_processRequest_2__hOO(this_, l_request, l_response)
+    jm_processRequest_2__hOO__xHttpServletRequest_HttpServletResponse(this_, l_request, l_response)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function MagicalImageServlet__m_doPost_2__pOO(ByVal this_ As LongInt, ByVal p_request As LongInt, ByVal p_response As LongInt) As LongInt
+Function MagicalImageServlet__m_doPost_2__pOO__xHttpServletRequest_HttpServletResponse(ByVal this_ As LongInt, ByVal p_request As LongInt, ByVal p_response As LongInt) As LongInt
     Dim l_request As LongInt = p_request
     Dim l_response As LongInt = p_response
-    jm_processRequest_2__hOO(this_, l_request, l_response)
+    jm_processRequest_2__hOO__xHttpServletRequest_HttpServletResponse(this_, l_request, l_response)
     If (jexc <> 0) Then
         Return 0
     End If

@@ -51,7 +51,7 @@ Function TransformInfoHttp__init_3(ByVal this_ As LongInt, ByVal p_propertiesHas
             Return 0
         End If
     End If
-    jm_override_1__hO(this_, l_propertiesHashMap)
+    jm_override_1__hO__xHashMap(this_, l_propertiesHashMap)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -89,7 +89,7 @@ Function TransformInfoHttp__init_b_3(ByVal this_ As LongInt, ByVal p_request As 
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_override_1__hO(this_, l_propertiesHashMap)
+    jm_override_1__hO__xHashMap(this_, l_propertiesHashMap)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -123,7 +123,7 @@ Function TransformInfoHttp__init_c_3(ByVal this_ As LongInt, ByVal p_databaseHas
             Return 0
         End If
     End If
-    jm_set_1__hO(this_, l_databaseHashMap)
+    jm_set_1__hO__xHashMap(this_, l_databaseHashMap)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -156,7 +156,7 @@ Function TransformInfoHttp__init_2(ByVal this_ As LongInt, ByVal p_propertiesHas
             Return 0
         End If
     End If
-    jm_set_1__hO(this_, l_propertiesHashMap)
+    jm_set_1__hO__xHashMap(this_, l_propertiesHashMap)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -193,7 +193,7 @@ Function TransformInfoHttp__new_1(ByVal p_parentViewOfThisTransformInfoInterface
     End If
     Return this_
 End Function
-Function TransformInfoHttp__m_set_1__pO(ByVal this_ As LongInt, ByVal p_hashMap As LongInt) As LongInt
+Function TransformInfoHttp__m_set_1__pO__xHashMap(ByVal this_ As LongInt, ByVal p_hashMap As LongInt) As LongInt
     Dim l_hashMap As LongInt = p_hashMap
     If jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) Then
         jm_putF_3__hSOS(TransformInfoHttp__uget_logUtil(this_), jr_concat(jr_str(!"Properties HashMap: "), jm_toString_0(l_hashMap)), this_, jr_str(!"set()"))
@@ -205,19 +205,19 @@ Function TransformInfoHttp__m_set_1__pO(ByVal this_ As LongInt, ByVal p_hashMap 
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setName_1__hO(this_, jm_get_1__hS(l_hashMap, jgetf_NAME(l_transformInfoData)))
+    jm_setName_1__hO__xString(this_, jm_get_1__hS(l_hashMap, jgetf_NAME(l_transformInfoData)))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setStoreName_1__hO(this_, jm_get_1__hS(l_hashMap, jgetf_NAME(StoreFrontData__s_getInstance_0())))
+    jm_setStoreName_1__hO__xString(this_, jm_get_1__hS(l_hashMap, jgetf_NAME(StoreFrontData__s_getInstance_0())))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setObjectFile_1__hO(this_, jm_get_1__hS(l_hashMap, jgetf_OBJECTFILENAME(l_transformInfoData)))
+    jm_setObjectFile_1__hO__xString(this_, jm_get_1__hS(l_hashMap, jgetf_OBJECTFILENAME(l_transformInfoData)))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setObject_1__hO(this_, jm_get_1__hS(l_hashMap, jgetf_OBJECT(l_transformInfoData)))
+    jm_setObject_1__hO__xString(this_, jm_get_1__hS(l_hashMap, jgetf_OBJECT(l_transformInfoData)))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -240,25 +240,25 @@ Function TransformInfoHttp__m_set_1__pO(ByVal this_ As LongInt, ByVal p_hashMap 
             Return 0
         End If
     End If
-    If jt(jnot(jm_isEmpty_1__hO(l_stringValidationUtil, jm_get_1__hS(l_hashMap, jgetf_OBJECTCONFIGFILENAME(l_transformInfoData))))) Then
-        jm_setObjectConfigFile_1__hO(this_, jm_get_1__hS(l_hashMap, jgetf_OBJECTCONFIGFILENAME(l_transformInfoData)))
+    If jt(jnot(jm_isEmpty_1__hO__xString(l_stringValidationUtil, jm_get_1__hS(l_hashMap, jgetf_OBJECTCONFIGFILENAME(l_transformInfoData))))) Then
+        jm_setObjectConfigFile_1__hO__xString(this_, jm_get_1__hS(l_hashMap, jgetf_OBJECTCONFIGFILENAME(l_transformInfoData)))
         If (jexc <> 0) Then
             Return 0
         End If
     End If
-    jm_setTemplateFile_1__hO(this_, jm_get_1__hS(l_hashMap, jgetf_TEMPLATEFILENAME(l_transformInfoData)))
+    jm_setTemplateFile_1__hO__xString(this_, jm_get_1__hS(l_hashMap, jgetf_TEMPLATEFILENAME(l_transformInfoData)))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setTemplate_1__hO(this_, jm_get_1__hS(l_hashMap, jgetf_TEMPLATE(l_transformInfoData)))
+    jm_setTemplate_1__hO__xString(this_, jm_get_1__hS(l_hashMap, jgetf_TEMPLATE(l_transformInfoData)))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setDataFile_1__hO(this_, jm_get_1__hS(l_hashMap, jgetf_DATAFILENAME(l_transformInfoData)))
+    jm_setDataFile_1__hO__xString(this_, jm_get_1__hS(l_hashMap, jgetf_DATAFILENAME(l_transformInfoData)))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setData_1__hO(this_, jm_get_1__hS(l_hashMap, jgetf_DATA(l_transformInfoData)))
+    jm_setData_1__hO__xString(this_, jm_get_1__hS(l_hashMap, jgetf_DATA(l_transformInfoData)))
     If (jexc <> 0) Then
         Return 0
     End If

@@ -159,12 +159,12 @@ Function InitInfoEntity__m_get_0(ByVal this_ As LongInt) As LongInt
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_hashMap As LongInt = InitInfoEntity__u_getRow_1__hO(this_, l_keyAndValue)
+        Dim l_hashMap As LongInt = InitInfoEntity__u_getRow_1__hO__xHashMap(this_, l_keyAndValue)
         If (jexc <> 0) Then
             Exit Do
         End If
         If jt(jb((l_hashMap <> 0))) Then
-            jm_set_1__hO(InitInfo__s_getInstance_0(), l_hashMap)
+            jm_set_1__hO__xHashMap(InitInfo__s_getInstance_0(), l_hashMap)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -206,7 +206,7 @@ Function InitInfoEntity__m_is_0(ByVal this_ As LongInt) As LongInt
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_hashMap As LongInt = InitInfoEntity__u_getRow_1__hO(this_, l_keyAndValue)
+        Dim l_hashMap As LongInt = InitInfoEntity__u_getRow_1__hO__xHashMap(this_, l_keyAndValue)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -268,7 +268,7 @@ Function InitInfoEntity__m_add_0(ByVal this_ As LongInt) As LongInt
         If (jexc <> 0) Then
             Exit Do
         End If
-        InitInfoEntity__u_insert_1__hO(this_, l_values)
+        InitInfoEntity__u_insert_1__hO__xBasicArrayList(this_, l_values)
         If (jexc <> 0) Then
             Exit Do
         End If

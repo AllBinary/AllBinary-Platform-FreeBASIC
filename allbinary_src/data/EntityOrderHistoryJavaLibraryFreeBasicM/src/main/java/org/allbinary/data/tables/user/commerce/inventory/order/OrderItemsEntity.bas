@@ -61,7 +61,7 @@ Function OrderItemsEntity__new_0() As LongInt
     End If
     Return this_
 End Function
-Function OrderItemsEntity__m_insert_2__pSO(ByVal this_ As LongInt, ByVal p_userName As LongInt, ByVal p_order As LongInt) As LongInt
+Function OrderItemsEntity__m_insert_2__pSO__xString_OrderInterface(ByVal this_ As LongInt, ByVal p_userName As LongInt, ByVal p_order As LongInt) As LongInt
     Dim l_userName As LongInt = p_userName
     Dim l_order As LongInt = p_order
     Dim l_vector As LongInt = BasicArrayListD__new_0()
@@ -96,12 +96,12 @@ Function OrderItemsEntity__m_insert_2__pSO(ByVal this_ As LongInt, ByVal p_userN
         Dim l_itemsSize As LongInt = jr_alen(l_itemsArray)
         Scope
             Dim l_i As LongInt = 0
-            Dim jfirst_N79454 As Boolean = True
+            Dim jfirst_N79556 As Boolean = True
             Do
-                If (Not jfirst_N79454) Then
+                If (Not jfirst_N79556) Then
                     l_i = ji((l_i + 1))
                 End If
-                jfirst_N79454 = False
+                jfirst_N79556 = False
                 If (Not jt(jb((l_i < l_itemsSize)))) Then
                     Exit Do
                 End If
@@ -289,7 +289,7 @@ Function OrderItemsEntity__m_insert_2__pSO(ByVal this_ As LongInt, ByVal p_userN
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                jm_insert_1__hO(this_, l_vector)
+                jm_insert_1__hO__xBasicArrayList(this_, l_vector)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -346,7 +346,7 @@ Function OrderItemsEntity__m_setStatus_3__pSSS(ByVal this_ As LongInt, ByVal p_o
         If (jexc <> 0) Then
             Exit Do
         End If
-        AbSqlBean__m_updateWhere_2__hOO(this_, l_whereHashMap, l_updateHashMap)
+        AbSqlBean__m_updateWhere_2__hOO__xHashMap_HashMap(this_, l_whereHashMap, l_updateHashMap)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -380,12 +380,12 @@ Function OrderItemsEntity__m_isEverythingShipped_1__pS(ByVal this_ As LongInt, B
         End If
         Scope
             Dim l_index As LongInt = 0
-            Dim jfirst_N82294 As Boolean = True
+            Dim jfirst_N82396 As Boolean = True
             Do
-                If (Not jfirst_N82294) Then
+                If (Not jfirst_N82396) Then
                     l_index = ji((l_index + 1))
                 End If
-                jfirst_N82294 = False
+                jfirst_N82396 = False
                 If (Not jt(jb((l_index < l_size)))) Then
                     Exit Do
                 End If
@@ -435,7 +435,7 @@ Function OrderItemsEntity__m_getBasketReview_1__pS(ByVal this_ As LongInt, ByVal
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_items As LongInt = AbSqlBean__m_getRows_1__hO(this_, l_keyValues)
+        Dim l_items As LongInt = AbSqlBean__m_getRows_1__hO__xHashMap(this_, l_keyValues)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -455,12 +455,12 @@ Function OrderItemsEntity__m_getBasketReview_1__pS(ByVal this_ As LongInt, ByVal
             Dim l_itemsSize As LongInt = jr_alen(l_itemsArray)
             Scope
                 Dim l_i As LongInt = 0
-                Dim jfirst_N83165 As Boolean = True
+                Dim jfirst_N83267 As Boolean = True
                 Do
-                    If (Not jfirst_N83165) Then
+                    If (Not jfirst_N83267) Then
                         l_i = ji((l_i + 1))
                     End If
-                    jfirst_N83165 = False
+                    jfirst_N83267 = False
                     If (Not jt(jb((l_i < l_itemsSize)))) Then
                         Exit Do
                     End If
@@ -504,7 +504,7 @@ Function OrderItemsEntity__m_getBasketReview_1__pS(ByVal this_ As LongInt, ByVal
                     If (jexc <> 0) Then
                         Exit Do
                     End If
-                    jm_addItem_1__hO(l_basketReview, l_item)
+                    jm_addItem_1__hO__xItem(l_basketReview, l_item)
                     If (jexc <> 0) Then
                         Exit Do
                     End If
@@ -923,9 +923,9 @@ Function OrderItemsEntity__m_dropTable_0(ByVal this_ As LongInt) As LongInt
     Return AbSqlBean__m_dropTable_0(this_)
     Return 0
 End Function
-Function OrderItemsEntity__m_insert_1__pO(ByVal this_ As LongInt, ByVal p_values As LongInt) As LongInt
+Function OrderItemsEntity__m_insert_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_values As LongInt) As LongInt
     Dim l_values As LongInt = p_values
-    AbSqlBean__m_insert_1__hO(this_, l_values)
+    AbSqlBean__m_insert_1__hO__xBasicArrayList(this_, l_values)
     If (jexc <> 0) Then
         Return 0
     End If

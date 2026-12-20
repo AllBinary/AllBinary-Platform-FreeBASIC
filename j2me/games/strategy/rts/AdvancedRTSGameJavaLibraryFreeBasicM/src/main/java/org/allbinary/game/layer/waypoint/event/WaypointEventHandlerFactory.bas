@@ -68,12 +68,12 @@ Function WaypointEventHandlerFactory__s_removeAll_0() As LongInt
     WaypointEventHandlerFactory__clinit()
     Scope
         Dim l_index As LongInt = ji((jr_alen(WaypointEventHandlerFactory__sget_eventHandlerArray()) - 1))
-        Dim jfirst_N67895 As Boolean = True
+        Dim jfirst_N69105 As Boolean = True
         Do
-            If (Not jfirst_N67895) Then
+            If (Not jfirst_N69105) Then
                 l_index = ji((l_index - 1))
             End If
-            jfirst_N67895 = False
+            jfirst_N69105 = False
             If (Not jt(jb((l_index >= 0)))) Then
                 Exit Do
             End If

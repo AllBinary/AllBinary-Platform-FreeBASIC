@@ -54,7 +54,7 @@ Function DragVelocityBehavior__new_0() As LongInt
     End If
     Return this_
 End Function
-Function DragVelocityBehavior__m_reduce_3__pOII(ByVal this_ As LongInt, ByVal p_velocityProperties As LongInt, ByVal p_nominator As LongInt, ByVal p_denominator As LongInt) As LongInt
+Function DragVelocityBehavior__m_reduce_3__pOII__xBasicVelocityProperties_int_int(ByVal this_ As LongInt, ByVal p_velocityProperties As LongInt, ByVal p_nominator As LongInt, ByVal p_denominator As LongInt) As LongInt
     Dim l_velocityProperties As LongInt = p_velocityProperties
     Dim l_nominator As LongInt = p_nominator
     Dim l_denominator As LongInt = p_denominator
@@ -88,7 +88,7 @@ Function DragVelocityBehavior__m_reduce_3__pOII(ByVal this_ As LongInt, ByVal p_
     End If
     Return 0
 End Function
-Function DragVelocityBehavior__m_reduceX_3__pOII(ByVal this_ As LongInt, ByVal p_velocityProperties As LongInt, ByVal p_nominator As LongInt, ByVal p_denominator As LongInt) As LongInt
+Function DragVelocityBehavior__m_reduceX_3__pOII__xBasicVelocityProperties_int_int(ByVal this_ As LongInt, ByVal p_velocityProperties As LongInt, ByVal p_nominator As LongInt, ByVal p_denominator As LongInt) As LongInt
     Dim l_velocityProperties As LongInt = p_velocityProperties
     Dim l_nominator As LongInt = p_nominator
     Dim l_denominator As LongInt = p_denominator
@@ -108,7 +108,7 @@ Function DragVelocityBehavior__m_reduceX_3__pOII(ByVal this_ As LongInt, ByVal p
     End If
     Return 0
 End Function
-Function DragVelocityBehavior__m_reduceY_3__pOII(ByVal this_ As LongInt, ByVal p_velocityProperties As LongInt, ByVal p_nominator As LongInt, ByVal p_denominator As LongInt) As LongInt
+Function DragVelocityBehavior__m_reduceY_3__pOII__xBasicVelocityProperties_int_int(ByVal this_ As LongInt, ByVal p_velocityProperties As LongInt, ByVal p_nominator As LongInt, ByVal p_denominator As LongInt) As LongInt
     Dim l_velocityProperties As LongInt = p_velocityProperties
     Dim l_nominator As LongInt = p_nominator
     Dim l_denominator As LongInt = p_denominator

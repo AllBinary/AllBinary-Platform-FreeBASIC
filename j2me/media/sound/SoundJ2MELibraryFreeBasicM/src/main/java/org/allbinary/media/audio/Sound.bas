@@ -59,7 +59,7 @@ Function Sound__m_getPlayerP_0(ByVal this_ As LongInt) As LongInt
     Return Sound__uget_player(this_)
     Return 0
 End Function
-Function Sound__m_setPlayerP_1__pO(ByVal this_ As LongInt, ByVal p_player As LongInt) As LongInt
+Function Sound__m_setPlayerP_1__pO__xPlayer(ByVal this_ As LongInt, ByVal p_player As LongInt) As LongInt
     Dim l_player As LongInt = p_player
     Sound__uset_player(this_, l_player)
     Return 0

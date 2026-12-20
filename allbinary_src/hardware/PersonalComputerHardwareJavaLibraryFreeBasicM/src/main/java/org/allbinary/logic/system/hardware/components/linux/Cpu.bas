@@ -87,7 +87,7 @@ Function Cpu__m_init_1__pS(ByVal this_ As LongInt, ByVal p_filePath As LongInt) 
     Dim l_filePath As LongInt = p_filePath
     Dim l_lineNumberReader As LongInt = 0
     Do
-        jm_init_2__hOS(this_, l_lineNumberReader, l_filePath)
+        jm_init_2__hOS__xLineNumberReader_String(this_, l_lineNumberReader, l_filePath)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -112,7 +112,7 @@ Function Cpu__m_init_1__pS(ByVal this_ As LongInt, ByVal p_filePath As LongInt) 
     End If
     Return 0
 End Function
-Function Cpu__m_init_2__pOS(ByVal this_ As LongInt, ByVal p_lineNumberReader As LongInt, ByVal p_filePath As LongInt) As LongInt
+Function Cpu__m_init_2__pOS__xLineNumberReader_String(ByVal this_ As LongInt, ByVal p_lineNumberReader As LongInt, ByVal p_filePath As LongInt) As LongInt
     Dim l_lineNumberReader As LongInt = p_lineNumberReader
     Dim l_filePath As LongInt = p_filePath
     Do
@@ -231,7 +231,7 @@ Function Cpu__m_init_2__pOS(ByVal this_ As LongInt, ByVal p_lineNumberReader As 
         Exit Do
     Loop
     Scope
-        Dim jsave_N89439 As LongInt = jexc
+        Dim jsave_N89445 As LongInt = jexc
         jexc = 0
         If jt(jb((l_lineNumberReader <> 0))) Then
             jm_close_0(l_lineNumberReader)
@@ -240,7 +240,7 @@ Function Cpu__m_init_2__pOS(ByVal this_ As LongInt, ByVal p_lineNumberReader As 
             End If
         End If
         If (jexc = 0) Then
-            jexc = jsave_N89439
+            jexc = jsave_N89445
         End If
     End Scope
     If (jexc <> 0) Then
@@ -280,12 +280,12 @@ Function Cpu__m_getCacheSize_0(ByVal this_ As LongInt) As LongInt
     Return jm_get_1__hU(Cpu__uget_cpuHashMap(this_), CpuInfo__sget_CACHESIZE())
     Return 0
 End Function
-Function Cpu__m_compareTo_1__pO(ByVal this_ As LongInt, ByVal p_cpuInterface As LongInt) As LongInt
+Function Cpu__m_compareTo_1__pO__xCpuInterface(ByVal this_ As LongInt, ByVal p_cpuInterface As LongInt) As LongInt
     Dim l_cpuInterface As LongInt = p_cpuInterface
     Return 1
     Return 0
 End Function
-Function Cpu__m_compareTo_1__pO(ByVal this_ As LongInt, ByVal p_componentInterface As LongInt) As LongInt
+Function Cpu__m_compareTo_1__pO__xHardwareComponentInterface(ByVal this_ As LongInt, ByVal p_componentInterface As LongInt) As LongInt
     Dim l_componentInterface As LongInt = p_componentInterface
     Return 1
     Return 0

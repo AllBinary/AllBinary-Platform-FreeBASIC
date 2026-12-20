@@ -56,7 +56,7 @@ Function BasicInputMappingHelpPaintable__new_2(ByVal p_gameInputMappingArray As 
     End If
     Return this_
 End Function
-Function BasicInputMappingHelpPaintable__m_update_2__pOO(ByVal this_ As LongInt, ByVal p_selectedGameKey As LongInt, ByVal p_selectedInput As LongInt) As LongInt
+Function BasicInputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input(ByVal this_ As LongInt, ByVal p_selectedGameKey As LongInt, ByVal p_selectedInput As LongInt) As LongInt
     Dim l_selectedGameKey As LongInt = p_selectedGameKey
     Dim l_selectedInput As LongInt = p_selectedInput
     Dim l_gameKeyMapping As LongInt = jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0())
@@ -95,7 +95,7 @@ Function BasicInputMappingHelpPaintable__m_update_2__pOO(ByVal this_ As LongInt,
             If (jexc <> 0) Then
                 Exit Do
             End If
-            l_list = jm_getMappedInput_1__hO(jm_getInputMapping_0(l_gameKeyMapping), l_gameKey)
+            l_list = jm_getMappedInput_1__hO__xGameKey(jm_getInputMapping_0(l_gameKeyMapping), l_gameKey)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -103,7 +103,7 @@ Function BasicInputMappingHelpPaintable__m_update_2__pOO(ByVal this_ As LongInt,
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jr_aset(l_keyInfo, l_index, jm_toString_0(jm_append_1(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jm_getName_0(l_gameInputMapping)), l_EQUAL), jr_strOf(jm_get_1__hO(this_, l_list)))))
+            jr_aset(l_keyInfo, l_index, jm_toString_0(jm_append_1(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jm_getName_0(l_gameInputMapping)), l_EQUAL), jr_strOf(jm_get_1__hO__xBasicArrayList(this_, l_list)))))
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -112,13 +112,13 @@ Function BasicInputMappingHelpPaintable__m_update_2__pOO(ByVal this_ As LongInt,
     If (jexc <> 0) Then
         Return 0
     End If
-    HelpPaintable__m_setInputInfoP_1__hA(this_, l_keyInfo)
+    HelpPaintable__m_setInputInfoP_1__hA__xStringA(this_, l_keyInfo)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function BasicInputMappingHelpPaintable__m_get_1__pO(ByVal this_ As LongInt, ByVal p_keyList As LongInt) As LongInt
+Function BasicInputMappingHelpPaintable__m_get_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_keyList As LongInt) As LongInt
     Dim l_keyList As LongInt = p_keyList
     Dim l_commonSeps As LongInt = CommonSeps__s_getInstance_0()
     If (jexc <> 0) Then

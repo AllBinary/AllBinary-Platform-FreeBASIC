@@ -49,17 +49,17 @@ Function GLHolder__new_0() As LongInt
     End If
     Return this_
 End Function
-Function GLHolder__m_runOnSurfaceCreated_1__pO(ByVal this_ As LongInt, ByVal p_renderer As LongInt) As LongInt
+Function GLHolder__m_runOnSurfaceCreated_1__pO__xAny(ByVal this_ As LongInt, ByVal p_renderer As LongInt) As LongInt
     Dim l_renderer As LongInt = p_renderer
     Return 0
 End Function
-Function GLHolder__m_runOnSurfaceChanged_3__pOII(ByVal this_ As LongInt, ByVal p_renderer As LongInt, ByVal p_width As LongInt, ByVal p_height As LongInt) As LongInt
+Function GLHolder__m_runOnSurfaceChanged_3__pOII__xAny_int_int(ByVal this_ As LongInt, ByVal p_renderer As LongInt, ByVal p_width As LongInt, ByVal p_height As LongInt) As LongInt
     Dim l_renderer As LongInt = p_renderer
     Dim l_width As LongInt = p_width
     Dim l_height As LongInt = p_height
     Return 0
 End Function
-Function GLHolder__m_run_1__pO(ByVal this_ As LongInt, ByVal p_renderer As LongInt) As LongInt
+Function GLHolder__m_run_1__pO__xAny(ByVal this_ As LongInt, ByVal p_renderer As LongInt) As LongInt
     Dim l_renderer As LongInt = p_renderer
     Return 0
 End Function

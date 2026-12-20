@@ -45,13 +45,13 @@ Function XmlRpcClient__m_setBasicAuthentication_2__pSS(ByVal this_ As LongInt, B
     Dim l_password As LongInt = p_password
     Return 0
 End Function
-Function XmlRpcClient__m_execute_2__pSO(ByVal this_ As LongInt, ByVal p_method As LongInt, ByVal p_params As LongInt) As LongInt
+Function XmlRpcClient__m_execute_2__pSO__xString_BasicArrayList(ByVal this_ As LongInt, ByVal p_method As LongInt, ByVal p_params As LongInt) As LongInt
     Dim l_method As LongInt = p_method
     Dim l_params As LongInt = p_params
     Return jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())
     Return 0
 End Function
-Function XmlRpcClient__m_executeWithCrypt_3__pSOO(ByVal this_ As LongInt, ByVal p_method As LongInt, ByVal p_params As LongInt, ByVal p_cryptInterface As LongInt) As LongInt
+Function XmlRpcClient__m_executeWithCrypt_3__pSOO__xString_BasicArrayList_CryptInterface(ByVal this_ As LongInt, ByVal p_method As LongInt, ByVal p_params As LongInt, ByVal p_cryptInterface As LongInt) As LongInt
     Dim l_method As LongInt = p_method
     Dim l_params As LongInt = p_params
     Dim l_cryptInterface As LongInt = p_cryptInterface

@@ -64,7 +64,7 @@ Function LayerCoveringCellPositionsUtil__s_getInstance_0() As LongInt
     Return LayerCoveringCellPositionsUtil__sget_instance()
     Return 0
 End Function
-Function LayerCoveringCellPositionsUtil__m_getAllXY_5__pOOIIO(ByVal this_ As LongInt, ByVal p_geographicMapInterface As LongInt, ByVal p_layerInterface As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt, ByVal p_reusableList As LongInt) As LongInt
+Function LayerCoveringCellPositionsUtil__m_getAllXY_5__pOOIIO__xBasicGeographicMap_AllBinaryLayer_int_int_BasicArrayList(ByVal this_ As LongInt, ByVal p_geographicMapInterface As LongInt, ByVal p_layerInterface As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt, ByVal p_reusableList As LongInt) As LongInt
     Dim l_geographicMapInterface As LongInt = p_geographicMapInterface
     Dim l_layerInterface As LongInt = p_layerInterface
     Dim l_x As LongInt = p_x
@@ -74,10 +74,10 @@ Function LayerCoveringCellPositionsUtil__m_getAllXY_5__pOOIIO(ByVal this_ As Lon
     If (jexc <> 0) Then
         Return 0
     End If
-    Return jm_getAll_4__hOOOO(this_, l_geographicMapInterface, l_topLeftGeographicMapCellPosition, l_layerInterface, l_reusableList)
+    Return jm_getAll_4__hOOOO__xBasicGeographicMap_GeographicMapCellPosition_AllBinaryLayer_BasicArrayList(this_, l_geographicMapInterface, l_topLeftGeographicMapCellPosition, l_layerInterface, l_reusableList)
     Return 0
 End Function
-Function LayerCoveringCellPositionsUtil__m_getAll_4__pOOOO(ByVal this_ As LongInt, ByVal p_geographicMapInterface As LongInt, ByVal p_topLeftGeographicMapCellPosition As LongInt, ByVal p_layerInterface As LongInt, ByVal p_reusableList As LongInt) As LongInt
+Function LayerCoveringCellPositionsUtil__m_getAll_4__pOOOO__xBasicGeographicMap_GeographicMapCellPosition_AllBinaryLayer_BasicArrayList(ByVal this_ As LongInt, ByVal p_geographicMapInterface As LongInt, ByVal p_topLeftGeographicMapCellPosition As LongInt, ByVal p_layerInterface As LongInt, ByVal p_reusableList As LongInt) As LongInt
     Dim l_geographicMapInterface As LongInt = p_geographicMapInterface
     Dim l_topLeftGeographicMapCellPosition As LongInt = p_topLeftGeographicMapCellPosition
     Dim l_layerInterface As LongInt = p_layerInterface
@@ -100,7 +100,7 @@ Function LayerCoveringCellPositionsUtil__m_getAll_4__pOOOO(ByVal this_ As LongIn
     If jt(jb((l_rows = 0))) Then
         l_rows = 1
     End If
-    Return jm_getAll_5__hOOIIO(LayerCoveringCellPositionsUtil__uget_cellPositionsUtil(this_), l_geographicMapInterface, l_topLeftGeographicMapCellPosition, l_columns, l_rows, l_reusableList)
+    Return jm_getAll_5__hOOIIO__xBasicGeographicMap_GeographicMapCellPosition_int_int_BasicArrayList(LayerCoveringCellPositionsUtil__uget_cellPositionsUtil(this_), l_geographicMapInterface, l_topLeftGeographicMapCellPosition, l_columns, l_rows, l_reusableList)
     Return 0
 End Function
 

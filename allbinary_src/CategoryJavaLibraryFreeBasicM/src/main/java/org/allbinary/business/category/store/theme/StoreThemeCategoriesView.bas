@@ -47,9 +47,9 @@ Function StoreThemeCategoriesView__new_1(ByVal p_categoryInterface As LongInt) A
     End If
     Return this_
 End Function
-Function StoreThemeCategoriesView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function StoreThemeCategoriesView__m_toXmlNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
-    Dim l_node As LongInt = jm_toXmlNode_1__hO(StoreThemeCategoryView__new_1(StoreThemeCategoriesView__uget_categoryInterface(this_)), l_document)
+    Dim l_node As LongInt = jm_toXmlNode_1__hO__xDocument(StoreThemeCategoryView__new_1(StoreThemeCategoriesView__uget_categoryInterface(this_)), l_document)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -60,12 +60,12 @@ Function StoreThemeCategoriesView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByV
     Dim l_size As LongInt = jr_alen(l_childArray)
     Scope
         Dim l_i As LongInt = 0
-        Dim jfirst_N68108 As Boolean = True
+        Dim jfirst_N69236 As Boolean = True
         Do
-            If (Not jfirst_N68108) Then
+            If (Not jfirst_N69236) Then
                 l_i = ji((l_i + 1))
             End If
-            jfirst_N68108 = False
+            jfirst_N69236 = False
             If (Not jt(jb((l_i < l_size)))) Then
                 Exit Do
             End If
@@ -73,11 +73,11 @@ Function StoreThemeCategoriesView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByV
             If (jexc <> 0) Then
                 Exit Do
             End If
-            Dim l_childCategoryNode As LongInt = jm_toXmlNode_1__hO(StoreThemeCategoriesView__new_1(l_childCategoryInterface), l_document)
+            Dim l_childCategoryNode As LongInt = jm_toXmlNode_1__hO__xDocument(StoreThemeCategoriesView__new_1(l_childCategoryInterface), l_document)
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_appendChild_1__hO(l_node, l_childCategoryNode)
+            jm_appendChild_1__hO__xNode(l_node, l_childCategoryNode)
             If (jexc <> 0) Then
                 Exit Do
             End If

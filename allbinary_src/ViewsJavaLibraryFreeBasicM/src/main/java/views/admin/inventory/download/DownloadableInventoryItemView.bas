@@ -117,12 +117,12 @@ Function DownloadableInventoryItemView__m_addDomNodeInterfaces_0(ByVal this_ As 
         Return 0
     End If
     If jt(jb((DownloadableInventoryItemView__uget_downloadableItem(this_) <> 0))) Then
-        jm_add_1__hO(l_vector, DownloadableItemView__new_1(DownloadableInventoryItemView__uget_downloadableItem(this_)))
+        jm_add_1__hO__xDownloadableItemView(l_vector, DownloadableItemView__new_1(DownloadableInventoryItemView__uget_downloadableItem(this_)))
         If (jexc <> 0) Then
             Return 0
         End If
     End If
-    jm_addDomNodeInterface_1__hO(this_, BasicItemView__new_2(DownloadableInventoryItemView__uget_itemInterface(this_), l_vector))
+    jm_addDomNodeInterface_1__hO__xBasicItemView(this_, BasicItemView__new_2(DownloadableInventoryItemView__uget_itemInterface(this_), l_vector))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -156,7 +156,7 @@ Function DownloadableInventoryItemView__m_view_0(ByVal this_ As LongInt) As Long
     End If
     Return 0
 End Function
-Function DownloadableInventoryItemView__m_processFile_1__pO(ByVal this_ As LongInt, ByVal p_fileItem As LongInt) As LongInt
+Function DownloadableInventoryItemView__m_processFile_1__pO__xFileItem(ByVal this_ As LongInt, ByVal p_fileItem As LongInt) As LongInt
     Dim l_fileItem As LongInt = p_fileItem
     Dim l_fileName As LongInt = jm_getName_0(l_fileItem)
     If (jexc <> 0) Then
@@ -206,13 +206,13 @@ Function DownloadableInventoryItemView__m_processFile_1__pO(ByVal this_ As LongI
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_write_2__hOO(FileUtil__s_getInstance_0(), ByteArrayInputStream__new_1(l_byteArray), l_file)
+    jm_write_2__hOO__xByteArrayInputStream_AbFile(FileUtil__s_getInstance_0(), ByteArrayInputStream__new_1(l_byteArray), l_file)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function DownloadableInventoryItemView__m_unzip_1__pO(ByVal this_ As LongInt, ByVal p_fileItem As LongInt) As LongInt
+Function DownloadableInventoryItemView__m_unzip_1__pO__xFileItem(ByVal this_ As LongInt, ByVal p_fileItem As LongInt) As LongInt
     Dim l_fileItem As LongInt = p_fileItem
     Dim l_fileName As LongInt = jm_getName_0(l_fileItem)
     If (jexc <> 0) Then
@@ -246,7 +246,7 @@ Function DownloadableInventoryItemView__m_unzip_1__pO(ByVal this_ As LongInt, By
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_unzip_3__hSOS(ZipFileUtil__s_getInstance_0(), l_fullPath, l_file, l_fileName)
+    jm_unzip_3__hSOS__xString_AbFile_String(ZipFileUtil__s_getInstance_0(), l_fullPath, l_file, l_fileName)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -300,7 +300,7 @@ Function DownloadableInventoryItemView__m_getItemFilePath_0(ByVal this_ As LongI
     Return jm_toString_0(l_stringBuffer)
     Return 0
 End Function
-Function DownloadableInventoryItemView__m_setRequestHashMap_1__pO(ByVal this_ As LongInt, ByVal p_requestHashMap As LongInt) As LongInt
+Function DownloadableInventoryItemView__m_setRequestHashMap_1__pO__xHashMap(ByVal this_ As LongInt, ByVal p_requestHashMap As LongInt) As LongInt
     Dim l_requestHashMap As LongInt = p_requestHashMap
     DownloadableInventoryItemView__uset_requestHashMap(this_, l_requestHashMap)
     Return 0

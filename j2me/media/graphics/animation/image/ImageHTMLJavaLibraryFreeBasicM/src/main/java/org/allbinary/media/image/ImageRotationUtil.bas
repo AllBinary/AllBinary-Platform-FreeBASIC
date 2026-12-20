@@ -60,7 +60,7 @@ Function ImageRotationUtil__new_0() As LongInt
     End If
     Return this_
 End Function
-Function ImageRotationUtil__m_createRotatedImage_2__pOI(ByVal this_ As LongInt, ByVal p_originalImage As LongInt, ByVal p_rotationInDegrees As LongInt) As LongInt
+Function ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int(ByVal this_ As LongInt, ByVal p_originalImage As LongInt, ByVal p_rotationInDegrees As LongInt) As LongInt
     Dim l_originalImage As LongInt = p_originalImage
     Dim l_rotationInDegrees As LongInt = p_rotationInDegrees
     Dim l_image As LongInt = jm_getInstance_2__hII(ImageCreationUtil__s_getInstance_0(), jm_getWidth_0(l_originalImage), jm_getHeight_0(l_originalImage))
@@ -87,7 +87,7 @@ Function ImageRotationUtil__m_createRotatedImage_2__pOI(ByVal this_ As LongInt, 
         If (jexc <> 0) Then
             Return 0
         End If
-        Dim l_canvasSurface As LongInt = jm_getCanvasSurface_1__hO(l_htmlImage, l_canvasImage)
+        Dim l_canvasSurface As LongInt = jm_getCanvasSurface_1__hO__xCanvasImage(l_htmlImage, l_canvasImage)
         If (jexc <> 0) Then
             Return 0
         End If

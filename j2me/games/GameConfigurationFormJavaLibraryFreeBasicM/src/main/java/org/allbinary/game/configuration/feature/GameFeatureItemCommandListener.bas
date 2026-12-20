@@ -51,7 +51,7 @@ Function GameFeatureItemCommandListener__new_1(ByVal p_gameOptionsForm As LongIn
     End If
     Return this_
 End Function
-Function GameFeatureItemCommandListener__m_commandAction_2__pOO(ByVal this_ As LongInt, ByVal p_command As LongInt, ByVal p_item As LongInt) As LongInt
+Function GameFeatureItemCommandListener__m_commandAction_2__pOO__xCommand_LcduiItem(ByVal this_ As LongInt, ByVal p_command As LongInt, ByVal p_item As LongInt) As LongInt
     Dim l_command As LongInt = p_command
     Dim l_item As LongInt = p_item
     Do

@@ -43,7 +43,7 @@ Function GeographicMapCellPositionBaseFactory__new_0() As LongInt
     End If
     Return this_
 End Function
-Function GeographicMapCellPositionBaseFactory__m_getInstance_1__pO(ByVal this_ As LongInt, ByVal p_geographicMapInterface As LongInt) As LongInt
+Function GeographicMapCellPositionBaseFactory__m_getInstance_1__pO__xBasicGeographicMap(ByVal this_ As LongInt, ByVal p_geographicMapInterface As LongInt) As LongInt
     Dim l_geographicMapInterface As LongInt = p_geographicMapInterface
     Return BasicGeographicMapCellPositionFactory__new_1(l_geographicMapInterface)
     Return 0

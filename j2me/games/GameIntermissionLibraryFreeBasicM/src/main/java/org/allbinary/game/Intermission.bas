@@ -53,7 +53,7 @@ Function Intermission__new_0() As LongInt
     End If
     Return this_
 End Function
-Function Intermission__m_setListener_1__pO(ByVal this_ As LongInt, ByVal p_enableListener As LongInt) As LongInt
+Function Intermission__m_setListener_1__pO__xIntermissionEnableListenerInterface(ByVal this_ As LongInt, ByVal p_enableListener As LongInt) As LongInt
     Dim l_enableListener As LongInt = p_enableListener
     Intermission__uset_intermissionEnableListener(this_, l_enableListener)
     Return 0

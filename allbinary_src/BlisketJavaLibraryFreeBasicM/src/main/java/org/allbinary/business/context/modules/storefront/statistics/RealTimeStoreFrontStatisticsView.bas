@@ -49,7 +49,7 @@ Function RealTimeStoreFrontStatisticsView__new_2(ByVal p_storeFrontStatisticsInt
     End If
     Return this_
 End Function
-Function RealTimeStoreFrontStatisticsView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function RealTimeStoreFrontStatisticsView__m_toXmlNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Dim l_node As LongInt = jm_createElement_1__hS(l_document, jgetf_NAME(StoreFrontStatisticsData__s_getInstance_0()))
     If (jexc <> 0) Then
@@ -63,7 +63,7 @@ Function RealTimeStoreFrontStatisticsView__m_toXmlNode_1__pO(ByVal this_ As Long
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_storeFrontAdvertisementsStatisticsDomNodeInterface, l_document))
+    jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_storeFrontAdvertisementsStatisticsDomNodeInterface, l_document))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -75,7 +75,7 @@ Function RealTimeStoreFrontStatisticsView__m_toXmlNode_1__pO(ByVal this_ As Long
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_storeFrontInventoryStatisticsDomNodeInterface, l_document))
+    jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_storeFrontInventoryStatisticsDomNodeInterface, l_document))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -87,7 +87,7 @@ Function RealTimeStoreFrontStatisticsView__m_toXmlNode_1__pO(ByVal this_ As Long
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_storeFrontOrdersHistoryStatisticsDomNodeInterface, l_document))
+    jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_storeFrontOrdersHistoryStatisticsDomNodeInterface, l_document))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -100,7 +100,7 @@ Function RealTimeStoreFrontStatisticsView__m_toXmlNode_1__pO(ByVal this_ As Long
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_storeFrontUsersStatisticsDomNodeInterface, l_document))
+        jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_storeFrontUsersStatisticsDomNodeInterface, l_document))
         If (jexc <> 0) Then
             Return 0
         End If

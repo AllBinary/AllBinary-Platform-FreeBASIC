@@ -59,13 +59,13 @@ Function VectorUtil__s_getInstance_0() As LongInt
     Return VectorUtil__sget_instance()
     Return 0
 End Function
-Function VectorUtil__m_getSize_1__pO(ByVal this_ As LongInt, ByVal p_anyType As LongInt) As LongInt
+Function VectorUtil__m_getSize_1__pO__xAny(ByVal this_ As LongInt, ByVal p_anyType As LongInt) As LongInt
     Dim l_anyType As LongInt = p_anyType
     Dim l_vector As LongInt = l_anyType
     Return jm_size_0(l_vector)
     Return 0
 End Function
-Function VectorUtil__m_elementAt_2__pOI(ByVal this_ As LongInt, ByVal p_anyType As LongInt, ByVal p_index As LongInt) As LongInt
+Function VectorUtil__m_elementAt_2__pOI__xAny_int(ByVal this_ As LongInt, ByVal p_anyType As LongInt, ByVal p_index As LongInt) As LongInt
     Dim l_anyType As LongInt = p_anyType
     Dim l_index As LongInt = p_index
     Dim l_vector As LongInt = l_anyType

@@ -43,7 +43,7 @@ Function AllBinaryOrientationSensor__initFields(ByVal this_ As LongInt) As LongI
     End If
     Return 0
 End Function
-Function AllBinaryOrientationSensor__m_setListener_1__pO(ByVal this_ As LongInt, ByVal p_completeMotionGestureInputEventListenerInterface As LongInt) As LongInt
+Function AllBinaryOrientationSensor__m_setListener_1__pO__xCompleteMotionGestureInputEventListenerInterface(ByVal this_ As LongInt, ByVal p_completeMotionGestureInputEventListenerInterface As LongInt) As LongInt
     Dim l_completeMotionGestureInputEventListenerInterface As LongInt = p_completeMotionGestureInputEventListenerInterface
     AllBinaryOrientationSensor__uset_listener(this_, l_completeMotionGestureInputEventListenerInterface)
     Return 0

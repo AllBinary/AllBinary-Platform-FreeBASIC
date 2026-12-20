@@ -81,7 +81,7 @@ Function VelocityWidget__new_4(ByVal p_powerOfTenVelocity As LongInt, ByVal p_lo
     End If
     Return this_
 End Function
-Function VelocityWidget__m_updateMeasurement_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function VelocityWidget__m_updateMeasurement_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_font As LongInt = jm_getFont_0(l_graphics)
     If (jexc <> 0) Then
@@ -91,15 +91,15 @@ Function VelocityWidget__m_updateMeasurement_1__pO(ByVal this_ As LongInt, ByVal
     If (jexc <> 0) Then
         Return 0
     End If
-    BasicHud__m_updateMeasurement_1__hO(this_, l_graphics)
+    BasicHud__m_updateMeasurement_1__hO__xGraphics(this_, l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If
-    VelocityWidget__uset_offset(this_, ji((MyFontProcessor__s_defaultStringWidth_2__hOI(l_font, jm_getMaxDigits_0(VelocityWidget__uget_primitiveLongUtil(this_))) + MyFontProcessor__s_defaultStringWidth_2__hOI(l_font, 2))))
+    VelocityWidget__uset_offset(this_, ji((MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(l_font, jm_getMaxDigits_0(VelocityWidget__uget_primitiveLongUtil(this_))) + MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(l_font, 2))))
     If (jexc <> 0) Then
         Return 0
     End If
-    VelocityWidget__uset_offset2(this_, ji((ji((VelocityWidget__uget_offset(this_) - MyFontProcessor__s_defaultStringWidth_2__hOI(l_font, VelocityWidget__uget_totalDigits(this_)))) - MyFontProcessor__s_defaultStringWidth_2__hOI(l_font, 2))))
+    VelocityWidget__uset_offset2(this_, ji((ji((VelocityWidget__uget_offset(this_) - MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(l_font, VelocityWidget__uget_totalDigits(this_)))) - MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(l_font, 2))))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -152,7 +152,7 @@ Function VelocityWidget__m_reduce_1__pI(ByVal this_ As LongInt, ByVal p_value As
     End If
     Return 0
 End Function
-Function VelocityWidget__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function VelocityWidget__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     BasicHud__m_paintDXY_9__hOAIIAIIII(this_, l_graphics, VelocityWidget__uget_string(this_), 0, VelocityWidget__uget_totalDigits(this_), VelocityWidget__uget_KILOMETERS_PER_HOUR_STR(this_), 0, VelocityWidget__uget_totalChars(this_), VelocityWidget__uget_offset2(this_), VelocityWidget__uget_offset(this_))
     If (jexc <> 0) Then

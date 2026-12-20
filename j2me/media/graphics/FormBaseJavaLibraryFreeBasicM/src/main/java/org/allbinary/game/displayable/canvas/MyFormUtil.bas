@@ -72,7 +72,7 @@ Function MyFormUtil__s_getInstance_0() As LongInt
     Return MyFormUtil__sget_instance()
     Return 0
 End Function
-Function MyFormUtil__m_updateMeasurement_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function MyFormUtil__m_updateMeasurement_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_font As LongInt = jm_getFont_0(l_graphics)
     If (jexc <> 0) Then
@@ -94,7 +94,7 @@ Function MyFormUtil__m_updateMeasurement_1__pO(ByVal this_ As LongInt, ByVal p_g
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_width As LongInt = MyFontProcessor__s_defaultStringWidth_2__hOI(l_font, l_TOTAL_CHAR_WIDTH)
+    Dim l_width As LongInt = MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(l_font, l_TOTAL_CHAR_WIDTH)
     If (jexc <> 0) Then
         Return 0
     End If

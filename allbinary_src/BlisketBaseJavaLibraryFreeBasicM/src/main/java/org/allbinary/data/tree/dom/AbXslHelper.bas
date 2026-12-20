@@ -59,13 +59,13 @@ Function AbXslHelper__s_getInstance_0() As LongInt
     Return AbXslHelper__sget_instance()
     Return 0
 End Function
-Function AbXslHelper__m_translate_2__pOO(ByVal this_ As LongInt, ByVal p_xslFile As LongInt, ByVal p_xmlFile As LongInt) As LongInt
+Function AbXslHelper__m_translate_2__pOO__xAbFile_AbFile(ByVal this_ As LongInt, ByVal p_xslFile As LongInt, ByVal p_xmlFile As LongInt) As LongInt
     Dim l_xslFile As LongInt = p_xslFile
     Dim l_xmlFile As LongInt = p_xmlFile
     Return jm_translate_2__hSS(this_, jm_getAbsolutePath_0(l_xslFile), jm_getAbsolutePath_0(l_xmlFile))
     Return 0
 End Function
-Function AbXslHelper__m_translate_2__pOO(ByVal this_ As LongInt, ByVal p_xslPath As LongInt, ByVal p_xmlPath As LongInt) As LongInt
+Function AbXslHelper__m_translate_2__pOO__xAbPath_AbPath(ByVal this_ As LongInt, ByVal p_xslPath As LongInt, ByVal p_xmlPath As LongInt) As LongInt
     Dim l_xslPath As LongInt = p_xslPath
     Dim l_xmlPath As LongInt = p_xmlPath
     Return jm_translate_2__hSS(this_, jm_getPath_0(l_xslPath), jm_getPath_0(l_xmlPath))
@@ -79,7 +79,7 @@ Function AbXslHelper__m_translate_2__pSS(ByVal this_ As LongInt, ByVal p_xsltFil
         If (jexc <> 0) Then
             Exit Do
         End If
-        Return jm_toString_0(jm_translate_3__hOOO(XslHelper__s_getInstance_0(), StreamSource__new_1(l_xsltFilePath), StreamSource__new_1(l_xmlFilePath), StreamResult__new_1(l_outputStream)))
+        Return jm_toString_0(jm_translate_3__hOOO__xStreamSource_StreamSource_StreamResult(XslHelper__s_getInstance_0(), StreamSource__new_1(l_xsltFilePath), StreamSource__new_1(l_xmlFilePath), StreamResult__new_1(l_outputStream)))
         Exit Do
     Loop
     If ((jexc <> 0) AndAlso (jr_catch(jcid_Exception))) Then

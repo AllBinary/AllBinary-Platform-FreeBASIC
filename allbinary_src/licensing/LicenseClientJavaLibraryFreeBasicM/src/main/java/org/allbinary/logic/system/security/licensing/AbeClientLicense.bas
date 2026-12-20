@@ -49,7 +49,7 @@ Function AbeClientLicense__init_1(ByVal this_ As LongInt, ByVal p_hashtable As L
     End If
     If jt(jb((l_keyValue <> 0))) Then
         If jt(jb(jisa(jclass(l_keyValue), jcid_String))) Then
-            jm_put_2__hSO(AbeClientLicense__uget_hashtable(this_), jgetf_KEY(l_abeClientInformationData), l_keyValue)
+            jm_put_2__hSO__xString_Any(AbeClientLicense__uget_hashtable(this_), jgetf_KEY(l_abeClientInformationData), l_keyValue)
             If (jexc <> 0) Then
                 Return 0
             End If
@@ -73,12 +73,12 @@ Function AbeClientLicense__init_1(ByVal this_ As LongInt, ByVal p_hashtable As L
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N69126 As Boolean = True
+        Dim jfirst_N69169 As Boolean = True
         Do
-            If (Not jfirst_N69126) Then
+            If (Not jfirst_N69169) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N69126 = False
+            jfirst_N69169 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -95,11 +95,11 @@ Function AbeClientLicense__init_1(ByVal this_ As LongInt, ByVal p_hashtable As L
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setSpecial_1__hS(this_, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_hashtable, jgetf_SPECIAL(l_abeClientInformationData))))
+    jm_setSpecial_1__hS(this_, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_hashtable, jgetf_SPECIAL(l_abeClientInformationData))))
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_licenseTypeString As LongInt = jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_hashtable, jgetf_LICENSE_TYPE(l_abeClientInformationData)))
+    Dim l_licenseTypeString As LongInt = jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_hashtable, jgetf_LICENSE_TYPE(l_abeClientInformationData)))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -212,12 +212,12 @@ Function AbeClientLicense__m_toString_0(ByVal this_ As LongInt) As LongInt
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N70742 As Boolean = True
+        Dim jfirst_N70785 As Boolean = True
         Do
-            If (Not jfirst_N70742) Then
+            If (Not jfirst_N70785) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N70742 = False
+            jfirst_N70785 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If

@@ -106,7 +106,7 @@ Function AndroidHardware__m_init_1__pS(ByVal this_ As LongInt, ByVal p_filePath 
         End If
     End If
     Scope
-        Dim jsave_N69939 As LongInt = jexc
+        Dim jsave_N69982 As LongInt = jexc
         jexc = 0
         If jt(jb((l_lineNumberReader <> 0))) Then
             jm_close_0(l_lineNumberReader)
@@ -115,7 +115,7 @@ Function AndroidHardware__m_init_1__pS(ByVal this_ As LongInt, ByVal p_filePath 
             End If
         End If
         If (jexc = 0) Then
-            jexc = jsave_N69939
+            jexc = jsave_N69982
         End If
     End Scope
     If (jexc <> 0) Then
@@ -150,7 +150,7 @@ Function AndroidHardware__m_get_1__pS(ByVal this_ As LongInt, ByVal p_filePath A
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_add_1__hO(AndroidHardware__uget_componentInterfaceVector(this_), UnknownHardware__new_1(l_nextLine))
+        jm_add_1__hO__xUnknownHardware(AndroidHardware__uget_componentInterfaceVector(this_), UnknownHardware__new_1(l_nextLine))
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -177,12 +177,12 @@ Function AndroidHardware__m_toString_0(ByVal this_ As LongInt) As LongInt
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N70873 As Boolean = True
+        Dim jfirst_N70916 As Boolean = True
         Do
-            If (Not jfirst_N70873) Then
+            If (Not jfirst_N70916) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N70873 = False
+            jfirst_N70916 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -206,12 +206,12 @@ Function AndroidHardware__m_toString_0(ByVal this_ As LongInt) As LongInt
     Return jm_toString_0(l_stringBuilder)
     Return 0
 End Function
-Function AndroidHardware__m_compareTo_1__pO(ByVal this_ As LongInt, ByVal p_hardwareInterface As LongInt) As LongInt
+Function AndroidHardware__m_compareTo_1__pO__xHardwareInterface(ByVal this_ As LongInt, ByVal p_hardwareInterface As LongInt) As LongInt
     Dim l_hardwareInterface As LongInt = p_hardwareInterface
     Return 1
     Return 0
 End Function
-Function AndroidHardware__m_difference_1__pO(ByVal this_ As LongInt, ByVal p_hardwareInterface As LongInt) As LongInt
+Function AndroidHardware__m_difference_1__pO__xHardwareInterface(ByVal this_ As LongInt, ByVal p_hardwareInterface As LongInt) As LongInt
     Dim l_hardwareInterface As LongInt = p_hardwareInterface
     Return jgetf_NULL_TABLE(StdUtil__s_getInstance_0())
     Return 0

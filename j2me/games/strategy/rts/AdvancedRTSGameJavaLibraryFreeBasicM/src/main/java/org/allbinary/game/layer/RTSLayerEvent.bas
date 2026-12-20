@@ -73,7 +73,7 @@ Function RTSLayerEvent__m_getRtsLayer_0(ByVal this_ As LongInt) As LongInt
     Return RTSLayerEvent__uget_rtsLayer(this_)
     Return 0
 End Function
-Function RTSLayerEvent__m_setRtsLayer_1__pO(ByVal this_ As LongInt, ByVal p_rtsLayer As LongInt) As LongInt
+Function RTSLayerEvent__m_setRtsLayer_1__pO__xPathFindingLayerInterface(ByVal this_ As LongInt, ByVal p_rtsLayer As LongInt) As LongInt
     Dim l_rtsLayer As LongInt = p_rtsLayer
     RTSLayerEvent__uset_rtsLayer(this_, l_rtsLayer)
     Return 0

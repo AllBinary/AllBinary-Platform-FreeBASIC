@@ -51,7 +51,7 @@ Function LurchAI__new_2(ByVal p_ownerLayerInterface As LongInt, ByVal p_gameInpu
     End If
     Return this_
 End Function
-Function LurchAI__m_processAI_1__pO(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt) As LongInt
+Function LurchAI__m_processAI_1__pO__xAllBinaryLayerManager(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt) As LongInt
     Dim l_allBinaryLayerManager As LongInt = p_allBinaryLayerManager
     If jt(jb((LurchAI__uget_currentSpeed(this_) = ((-1))))) Then
         LurchAI__uset_currentSpeed(this_, 5)

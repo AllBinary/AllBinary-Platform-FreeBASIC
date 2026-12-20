@@ -96,7 +96,7 @@ Function UserEmailEventsConfiguration__m_getEventConfigurationHashMap_0(ByVal th
     Return UserEmailEventsConfiguration__uget_emailEventHashMap(this_)
     Return 0
 End Function
-Function UserEmailEventsConfiguration__m_addUserEmailEventConfiguration_1__pO(ByVal this_ As LongInt, ByVal p_userEmailEventConfigurationInterface As LongInt) As LongInt
+Function UserEmailEventsConfiguration__m_addUserEmailEventConfiguration_1__pO__xUserEmailEventConfigurationInterface(ByVal this_ As LongInt, ByVal p_userEmailEventConfigurationInterface As LongInt) As LongInt
     Dim l_userEmailEventConfigurationInterface As LongInt = p_userEmailEventConfigurationInterface
     If jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()))) Then
         jm_putF_3__hSOS(UserEmailEventsConfiguration__uget_logUtil(this_), jr_concat(jr_str(!"Adding: "), jm_log_0(l_userEmailEventConfigurationInterface)), this_, jr_str(!"addUserEmailEventConfiguration"))
@@ -104,13 +104,13 @@ Function UserEmailEventsConfiguration__m_addUserEmailEventConfiguration_1__pO(By
             Return 0
         End If
     End If
-    jm_put_2__hSO(UserEmailEventsConfiguration__uget_emailEventHashMap(this_), jm_getName_0(l_userEmailEventConfigurationInterface), l_userEmailEventConfigurationInterface)
+    jm_put_2__hSO__xString_UserEmailEventConfigurationInterface(UserEmailEventsConfiguration__uget_emailEventHashMap(this_), jm_getName_0(l_userEmailEventConfigurationInterface), l_userEmailEventConfigurationInterface)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function UserEmailEventsConfiguration__m_getEventListener_3__pOOO(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_userEmailEventNameData As LongInt, ByVal p_userInterface As LongInt) As LongInt
+Function UserEmailEventsConfiguration__m_getEventListener_3__pOOO__xAbeClientInformationInterface_UserEmailEventNameData_UserInterface(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_userEmailEventNameData As LongInt, ByVal p_userInterface As LongInt) As LongInt
     Dim l_abeClientInformation As LongInt = p_abeClientInformation
     Dim l_userEmailEventNameData As LongInt = p_userEmailEventNameData
     Dim l_userInterface As LongInt = p_userInterface
@@ -118,7 +118,7 @@ Function UserEmailEventsConfiguration__m_getEventListener_3__pOOO(ByVal this_ As
     If (jexc <> 0) Then
         Return 0
     End If
-    Return UserEmailEventListenerFactory__s_getInstance_3__hOOO(l_abeClientInformation, l_userEmailEventConfigurationInterface, l_userInterface)
+    Return UserEmailEventListenerFactory__s_getInstance_3__hOOO__xAbeClientInformationInterface_UserEmailEventConfigurationInterface_UserInterface(l_abeClientInformation, l_userEmailEventConfigurationInterface, l_userInterface)
     Return 0
 End Function
 

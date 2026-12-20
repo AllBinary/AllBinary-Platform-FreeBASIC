@@ -235,7 +235,7 @@ Function Email__m_init_7__pSSSSSSS(ByVal this_ As LongInt, ByVal p_from As LongI
     End If
     Return 0
 End Function
-Function Email__m_init_8__pSOAAAASA(ByVal this_ As LongInt, ByVal p_server As LongInt, ByVal p_authenticator As LongInt, ByVal p_addresses_from As LongInt, ByVal p_addresses_to As LongInt, ByVal p_addresses_cc As LongInt, ByVal p_addresses_bcc As LongInt, ByVal p_subject As LongInt, ByVal p_mimeBodyParts As LongInt) As LongInt
+Function Email__m_init_8__pSOAAAASA__xString_Authenticator_InternetAddressA_InternetAddressA_InternetAddressA_InternetAddressA_String_MimeBodyPartA(ByVal this_ As LongInt, ByVal p_server As LongInt, ByVal p_authenticator As LongInt, ByVal p_addresses_from As LongInt, ByVal p_addresses_to As LongInt, ByVal p_addresses_cc As LongInt, ByVal p_addresses_bcc As LongInt, ByVal p_subject As LongInt, ByVal p_mimeBodyParts As LongInt) As LongInt
     Dim l_server As LongInt = p_server
     Dim l_authenticator As LongInt = p_authenticator
     Dim l_addresses_from As LongInt = p_addresses_from
@@ -311,7 +311,7 @@ Function Email__m_init_8__pSOAAAASA(ByVal this_ As LongInt, ByVal p_server As Lo
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_setDebugOut_1__hO(l_session, l_printStream)
+        jm_setDebugOut_1__hO__xPrintStream(l_session, l_printStream)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -320,19 +320,19 @@ Function Email__m_init_8__pSOAAAASA(ByVal this_ As LongInt, ByVal p_server As Lo
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addFrom_1__hA(Email__uget_msg(this_), l_addresses_from)
+    jm_addFrom_1__hA__xInternetAddressA(Email__uget_msg(this_), l_addresses_from)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setRecipients_2__hSA(Email__uget_msg(this_), jgetf_TO(Message__sget_RecipientType()), l_addresses_to)
+    jm_setRecipients_2__hSA__xString_InternetAddressA(Email__uget_msg(this_), jgetf_TO(Message__sget_RecipientType()), l_addresses_to)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setRecipients_2__hSA(Email__uget_msg(this_), jgetf_CC(Message__sget_RecipientType()), l_addresses_cc)
+    jm_setRecipients_2__hSA__xString_InternetAddressA(Email__uget_msg(this_), jgetf_CC(Message__sget_RecipientType()), l_addresses_cc)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setRecipients_2__hSA(Email__uget_msg(this_), jgetf_BCC(Message__sget_RecipientType()), l_addresses_bcc)
+    jm_setRecipients_2__hSA__xString_InternetAddressA(Email__uget_msg(this_), jgetf_BCC(Message__sget_RecipientType()), l_addresses_bcc)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -346,12 +346,12 @@ Function Email__m_init_8__pSOAAAASA(ByVal this_ As LongInt, ByVal p_server As Lo
     End If
     Scope
         Dim l_i As LongInt = 0
-        Dim jfirst_N76035 As Boolean = True
+        Dim jfirst_N76150 As Boolean = True
         Do
-            If (Not jfirst_N76035) Then
+            If (Not jfirst_N76150) Then
                 l_i = ji((l_i + 1))
             End If
-            jfirst_N76035 = False
+            jfirst_N76150 = False
             If (Not jt(jb((l_i < jr_alen(l_mimeBodyParts))))) Then
                 Exit Do
             End If
@@ -364,7 +364,7 @@ Function Email__m_init_8__pSOAAAASA(ByVal this_ As LongInt, ByVal p_server As Lo
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setContent_1__hO(Email__uget_msg(this_), l_mimeMultipart)
+    jm_setContent_1__hO__xMimeMultipart(Email__uget_msg(this_), l_mimeMultipart)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -392,7 +392,7 @@ Function Email__m_toHashMap_0(ByVal this_ As LongInt) As LongInt
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_put_2__hSO(l_hashMap, EmailData__sget_SERVER(), jm_get_1__hS(Email__uget_properties(this_), Email__sget_SMTP_HOST()))
+        jm_put_2__hSO__xString_String(l_hashMap, EmailData__sget_SERVER(), jm_get_1__hS(Email__uget_properties(this_), Email__sget_SMTP_HOST()))
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -403,12 +403,12 @@ Function Email__m_toHashMap_0(ByVal this_ As LongInt) As LongInt
         If jt(jb((l_addresses <> 0))) Then
             Scope
                 Dim l_index As LongInt = 0
-                Dim jfirst_N76853 As Boolean = True
+                Dim jfirst_N76968 As Boolean = True
                 Do
-                    If (Not jfirst_N76853) Then
+                    If (Not jfirst_N76968) Then
                         l_index = ji((l_index + 1))
                     End If
-                    jfirst_N76853 = False
+                    jfirst_N76968 = False
                     If (Not jt(jb((l_index < jr_alen(l_addresses))))) Then
                         Exit Do
                     End If
@@ -429,12 +429,12 @@ Function Email__m_toHashMap_0(ByVal this_ As LongInt) As LongInt
         If jt(jb((l_addresses <> 0))) Then
             Scope
                 Dim l_index As LongInt = 0
-                Dim jfirst_N77092 As Boolean = True
+                Dim jfirst_N77207 As Boolean = True
                 Do
-                    If (Not jfirst_N77092) Then
+                    If (Not jfirst_N77207) Then
                         l_index = ji((l_index + 1))
                     End If
-                    jfirst_N77092 = False
+                    jfirst_N77207 = False
                     If (Not jt(jb((l_index < jr_alen(l_addresses))))) Then
                         Exit Do
                     End If
@@ -455,12 +455,12 @@ Function Email__m_toHashMap_0(ByVal this_ As LongInt) As LongInt
         If jt(jb((l_addresses <> 0))) Then
             Scope
                 Dim l_index As LongInt = 0
-                Dim jfirst_N77331 As Boolean = True
+                Dim jfirst_N77446 As Boolean = True
                 Do
-                    If (Not jfirst_N77331) Then
+                    If (Not jfirst_N77446) Then
                         l_index = ji((l_index + 1))
                     End If
-                    jfirst_N77331 = False
+                    jfirst_N77446 = False
                     If (Not jt(jb((l_index < jr_alen(l_addresses))))) Then
                         Exit Do
                     End If
@@ -481,12 +481,12 @@ Function Email__m_toHashMap_0(ByVal this_ As LongInt) As LongInt
         If jt(jb((l_addresses <> 0))) Then
             Scope
                 Dim l_index As LongInt = 0
-                Dim jfirst_N77570 As Boolean = True
+                Dim jfirst_N77685 As Boolean = True
                 Do
-                    If (Not jfirst_N77570) Then
+                    If (Not jfirst_N77685) Then
                         l_index = ji((l_index + 1))
                     End If
-                    jfirst_N77570 = False
+                    jfirst_N77685 = False
                     If (Not jt(jb((l_index < jr_alen(l_addresses))))) Then
                         Exit Do
                     End If
@@ -511,12 +511,12 @@ Function Email__m_toHashMap_0(ByVal this_ As LongInt) As LongInt
         If jt(jb((l_mimeMultipart <> 0))) Then
             Scope
                 Dim l_index As LongInt = 0
-                Dim jfirst_N77859 As Boolean = True
+                Dim jfirst_N77974 As Boolean = True
                 Do
-                    If (Not jfirst_N77859) Then
+                    If (Not jfirst_N77974) Then
                         l_index = ji((l_index + 1))
                     End If
-                    jfirst_N77859 = False
+                    jfirst_N77974 = False
                     If (Not jt(jb((l_index < jm_getCount_0(l_mimeMultipart))))) Then
                         Exit Do
                     End If
@@ -556,7 +556,7 @@ Function Email__m_toHashMap_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function Email__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function Email__m_toXmlNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Dim l_node As LongInt = ModDomHelper__s_createNameValueNodes_3__hOSO(l_document, EmailData__sget_NAME(), jm_toHashMap_0(this_))
     If (jexc <> 0) Then

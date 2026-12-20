@@ -66,10 +66,10 @@ Function PaymentHelperFactory__new_0() As LongInt
     End If
     Return this_
 End Function
-Function PaymentHelperFactory__m_getInstance_2__pOO(ByVal this_ As LongInt, ByVal p_hashMap As LongInt, ByVal p_pageContext As LongInt) As LongInt
+Function PaymentHelperFactory__m_getInstance_2__pOO__xHashMap_PageContext(ByVal this_ As LongInt, ByVal p_hashMap As LongInt, ByVal p_pageContext As LongInt) As LongInt
     Dim l_hashMap As LongInt = p_hashMap
     Dim l_pageContext As LongInt = p_pageContext
-    Return HelperFactory__s_getInstance_4__hSSOO(PaymentHelperFactory__uget_FACTORYNAME(this_), PaymentHelperFactory__uget_CLASSNAME(this_), l_hashMap, l_pageContext)
+    Return HelperFactory__s_getInstance_4__hSSOO__xString_String_HashMap_PageContext(PaymentHelperFactory__uget_FACTORYNAME(this_), PaymentHelperFactory__uget_CLASSNAME(this_), l_hashMap, l_pageContext)
     Return 0
 End Function
 

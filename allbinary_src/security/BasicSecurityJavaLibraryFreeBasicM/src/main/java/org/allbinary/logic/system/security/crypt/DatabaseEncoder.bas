@@ -55,12 +55,12 @@ Function DatabaseEncoder__s_encode_1__pA(ByVal p_value As LongInt) As LongInt
         End If
         Scope
             Dim l_index As LongInt = 0
-            Dim jfirst_N67942 As Boolean = True
+            Dim jfirst_N69125 As Boolean = True
             Do
-                If (Not jfirst_N67942) Then
+                If (Not jfirst_N69125) Then
                     l_index = ji((l_index + 1))
                 End If
-                jfirst_N67942 = False
+                jfirst_N69125 = False
                 If (Not jt(jb((l_index < jr_alen(l_array))))) Then
                     Exit Do
                 End If
@@ -108,7 +108,7 @@ Function DatabaseEncoder__s_decode_1__pS(ByVal p_value As LongInt) As LongInt
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_vector As LongInt = jm_getTokensFromString_2__hSO(l_tokenizer, l_value, BasicArrayListD__new_0())
+        Dim l_vector As LongInt = jm_getTokensFromString_2__hSO__xString_BasicArrayListD(l_tokenizer, l_value, BasicArrayListD__new_0())
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -123,12 +123,12 @@ Function DatabaseEncoder__s_decode_1__pS(ByVal p_value As LongInt) As LongInt
         Dim l_byteOfData As LongInt = 0
         Scope
             Dim l_index As LongInt = 0
-            Dim jfirst_N68725 As Boolean = True
+            Dim jfirst_N69908 As Boolean = True
             Do
-                If (Not jfirst_N68725) Then
+                If (Not jfirst_N69908) Then
                     l_index = ji((l_index + 1))
                 End If
-                jfirst_N68725 = False
+                jfirst_N69908 = False
                 If (Not jt(jb((l_index < l_size)))) Then
                     Exit Do
                 End If

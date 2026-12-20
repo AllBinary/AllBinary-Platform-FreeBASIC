@@ -69,7 +69,7 @@ Function InputAutomationConfigurationFactory__new_0() As LongInt
     End If
     Return this_
 End Function
-Function InputAutomationConfigurationFactory__m_init_1__pO(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt) As LongInt
+Function InputAutomationConfigurationFactory__m_init_1__pO__xAbeClientInformationInterface(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt) As LongInt
     Dim l_abeClientInformation As LongInt = p_abeClientInformation
     Dim l_logUtil As LongInt = LogUtil__s_getInstance_0()
     If (jexc <> 0) Then
@@ -89,7 +89,7 @@ Function InputAutomationConfigurationFactory__m_init_1__pO(ByVal this_ As LongIn
         If (jexc <> 0) Then
             Return 0
         End If
-        Dim l_jaxbContext As LongInt = JAXBContext__s_newInstance_1__hU(jr_str(!"InputAutomationConfiguration"))
+        Dim l_jaxbContext As LongInt = JAXBContext__s_newInstance_1__hU__xClass(jr_str(!"InputAutomationConfiguration"))
         If (jexc <> 0) Then
             Return 0
         End If
@@ -97,7 +97,7 @@ Function InputAutomationConfigurationFactory__m_init_1__pO(ByVal this_ As LongIn
         If (jexc <> 0) Then
             Return 0
         End If
-        Dim l_root As LongInt = jm_unmarshal_2__hOU(l_unmarshaller, StreamSource__new_1(FileInputStream__new_1(l_file)), jr_str(!"InputAutomationConfiguration"))
+        Dim l_root As LongInt = jm_unmarshal_2__hOU__xStreamSource_Class(l_unmarshaller, StreamSource__new_1(FileInputStream__new_1(l_file)), jr_str(!"InputAutomationConfiguration"))
         If (jexc <> 0) Then
             Return 0
         End If
@@ -121,12 +121,12 @@ Function InputAutomationConfigurationFactory__m_init_1__pO(ByVal this_ As LongIn
             Dim l_inputAutomationModuleConfiguration As LongInt = 0
             Scope
                 Dim l_index As LongInt = 0
-                Dim jfirst_N78304 As Boolean = True
+                Dim jfirst_N78414 As Boolean = True
                 Do
-                    If (Not jfirst_N78304) Then
+                    If (Not jfirst_N78414) Then
                         l_index = ji((l_index + 1))
                     End If
-                    jfirst_N78304 = False
+                    jfirst_N78414 = False
                     If (Not jt(jb((l_index < l_size)))) Then
                         Exit Do
                     End If
@@ -134,7 +134,7 @@ Function InputAutomationConfigurationFactory__m_init_1__pO(ByVal this_ As LongIn
                     If (jexc <> 0) Then
                         Exit Do
                     End If
-                    jm_init_1__hO(l_inputAutomationModuleConfiguration, l_abeClientInformation)
+                    jm_init_1__hO__xAbeClientInformationInterface(l_inputAutomationModuleConfiguration, l_abeClientInformation)
                     If (jexc <> 0) Then
                         Exit Do
                     End If

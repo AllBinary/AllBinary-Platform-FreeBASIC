@@ -131,7 +131,7 @@ Function CustomUriResolver__m_resolve_2__pSS(ByVal this_ As LongInt, ByVal p_hre
                 Exit Do
             End If
         End If
-        Return StreamSource__new_1(jm_getInputStream_1__hO(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoTemplateData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoTemplateData__s_getInstance_0())), l_fileAbPath))
+        Return StreamSource__new_1(jm_getInputStream_1__hO__xAbPath(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoTemplateData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoTemplateData__s_getInstance_0())), l_fileAbPath))
         Exit Do
     Loop
     If ((jexc <> 0) AndAlso (jr_catch(jcid_TransformerException))) Then

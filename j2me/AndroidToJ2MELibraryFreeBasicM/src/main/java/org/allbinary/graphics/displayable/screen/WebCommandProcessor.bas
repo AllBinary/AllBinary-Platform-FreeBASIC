@@ -76,7 +76,7 @@ Function WebCommandProcessor__s_getInstance_0() As LongInt
     Return WebCommandProcessor__sget_instance()
     Return 0
 End Function
-Function WebCommandProcessor__m_process_3__pOOO(ByVal this_ As LongInt, ByVal p_midletCommandListener As LongInt, ByVal p_command As LongInt, ByVal p_canvas As LongInt) As LongInt
+Function WebCommandProcessor__m_process_3__pOOO__xCommandListener_Command_Canvas(ByVal this_ As LongInt, ByVal p_midletCommandListener As LongInt, ByVal p_command As LongInt, ByVal p_canvas As LongInt) As LongInt
     Dim l_midletCommandListener As LongInt = p_midletCommandListener
     Dim l_command As LongInt = p_command
     Dim l_canvas As LongInt = p_canvas
@@ -89,7 +89,7 @@ Function WebCommandProcessor__m_process_3__pOOO(ByVal this_ As LongInt, ByVal p_
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_putExtra_2__hSO(l_intent, jgetf_URL(WebCommandProcessor__uget_aboutCommandProcessor(this_)), jm_removeAt_1__hI(WebCommandProcessor__uget_list(this_), 0))
+        jm_putExtra_2__hSO__xString_String(l_intent, jgetf_URL(WebCommandProcessor__uget_aboutCommandProcessor(this_)), jm_removeAt_1__hI(WebCommandProcessor__uget_list(this_), 0))
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -97,7 +97,7 @@ Function WebCommandProcessor__m_process_3__pOOO(ByVal this_ As LongInt, ByVal p_
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_startActivity_1__hO(l_context, l_intent)
+        jm_startActivity_1__hO__xIntent(l_context, l_intent)
         If (jexc <> 0) Then
             Exit Do
         End If

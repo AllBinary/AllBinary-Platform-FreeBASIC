@@ -57,7 +57,7 @@ Function RemoteHighScoresSubmissionProcessor__new_0() As LongInt
     End If
     Return this_
 End Function
-Function RemoteHighScoresSubmissionProcessor__m_process_3__pOOO(ByVal this_ As LongInt, ByVal p_remoteHighScores As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_highScore As LongInt) As LongInt
+Function RemoteHighScoresSubmissionProcessor__m_process_3__pOOO__xRemoteHighScores_AbeClientInformationInterface_HighScore(ByVal this_ As LongInt, ByVal p_remoteHighScores As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_highScore As LongInt) As LongInt
     Dim l_remoteHighScores As LongInt = p_remoteHighScores
     Dim l_abeClientInformation As LongInt = p_abeClientInformation
     Dim l_highScore As LongInt = p_highScore
@@ -115,7 +115,7 @@ Function RemoteHighScoresSubmissionProcessor__m_process_3__pOOO(ByVal this_ As L
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_update_1__hO(l_remoteHighScores, l_resultHashtable)
+            jm_update_1__hO__xABHashtable(l_remoteHighScores, l_resultHashtable)
             If (jexc <> 0) Then
                 Exit Do
             End If

@@ -47,7 +47,7 @@ Function CollisionHelper__new_1(ByVal p_sourceLayerInterface As LongInt) As Long
     End If
     Return this_
 End Function
-Function CollisionHelper__m_isCollidable_1__pO(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt) As LongInt
+Function CollisionHelper__m_isCollidable_1__pO__xCollidableCompositeLayer(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt) As LongInt
     Dim l_layerInterface As LongInt = p_layerInterface
     Return 1
     Return 0
@@ -56,7 +56,7 @@ Function CollisionHelper__m_getOwnerLayerInterface_0(ByVal this_ As LongInt) As 
     Return CollisionHelper__uget_sourceLayerInterface(this_)
     Return 0
 End Function
-Function CollisionHelper__m_setOwnerLayerInterface_1__pO(ByVal this_ As LongInt, ByVal p_sourceLayerInterface As LongInt) As LongInt
+Function CollisionHelper__m_setOwnerLayerInterface_1__pO__xAllBinaryLayer(ByVal this_ As LongInt, ByVal p_sourceLayerInterface As LongInt) As LongInt
     Dim l_sourceLayerInterface As LongInt = p_sourceLayerInterface
     CollisionHelper__uset_sourceLayerInterface(this_, l_sourceLayerInterface)
     Return 0

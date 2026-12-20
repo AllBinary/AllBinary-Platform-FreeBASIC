@@ -83,7 +83,7 @@ Function HideVirtualKeyboardRunnable__m_run_0(ByVal this_ As LongInt) As LongInt
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_hideSoftInputFromWindow_2__hOI(l_inputMethodManager, l_token, 0)
+        jm_hideSoftInputFromWindow_2__hOI__xIBinder_int(l_inputMethodManager, l_token, 0)
         If (jexc <> 0) Then
             Exit Do
         End If

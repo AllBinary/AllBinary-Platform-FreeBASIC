@@ -62,11 +62,11 @@ Function GameOptionsForm__init_4(ByVal this_ As LongInt, ByVal p_commandListener
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_initCommands_1__hO(this_, l_commandListener)
+    jm_initCommands_1__hO__xCommandListener(this_, l_commandListener)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setItemStateListener_1__hO(this_, GameFeatureItemStateListener__new_1(this_))
+    jm_setItemStateListener_1__hO__xGameFeatureItemStateListener(this_, GameFeatureItemStateListener__new_1(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -85,13 +85,13 @@ Function GameOptionsForm__new_4(ByVal p_commandListener As LongInt, ByVal p_titl
     End If
     Return this_
 End Function
-Function GameOptionsForm__m_closeClientInformation_1__pO(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt) As LongInt
+Function GameOptionsForm__m_closeClientInformation_1__pO__xAbeClientInformationInterface(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt) As LongInt
     Dim l_abeClientInformation As LongInt = p_abeClientInformation
     CommandForm__m_close_0(this_)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_save_1__hO(this_, l_abeClientInformation)
+    jm_save_1__hO__xAbeClientInformationInterface(this_, l_abeClientInformation)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -132,7 +132,7 @@ Function GameOptionsForm__m_addTextFields_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_objectArray As LongInt = jm_getKeysAsArray_1__hO(HashtableUtil__s_getInstance_0(), l_hashtable)
+    Dim l_objectArray As LongInt = jm_getKeysAsArray_1__hO__xABHashtable(HashtableUtil__s_getInstance_0(), l_hashtable)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -140,16 +140,16 @@ Function GameOptionsForm__m_addTextFields_0(ByVal this_ As LongInt) As LongInt
     Dim l_textField As LongInt = 0
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N82421 As Boolean = True
+        Dim jfirst_N83527 As Boolean = True
         Do
-            If (Not jfirst_N82421) Then
+            If (Not jfirst_N83527) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N82421 = False
+            jfirst_N83527 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
-            l_gameConfigurationTextInput = jm_get_1__hO(l_hashtable, jr_aget(l_objectArray, l_index))
+            l_gameConfigurationTextInput = jm_get_1__hO__xAny(l_hashtable, jr_aget(l_objectArray, l_index))
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -191,12 +191,12 @@ Function GameOptionsForm__m_addConfiguration_0(ByVal this_ As LongInt) As LongIn
     Dim l_gauge As LongInt = 0
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N83059 As Boolean = True
+        Dim jfirst_N84165 As Boolean = True
         Do
-            If (Not jfirst_N83059) Then
+            If (Not jfirst_N84165) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N83059 = False
+            jfirst_N84165 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -216,11 +216,11 @@ Function GameOptionsForm__m_addConfiguration_0(ByVal this_ As LongInt) As LongIn
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_setDefaultCommand_1__hO(l_gauge, l_GAUGE_CHANGE)
+            jm_setDefaultCommand_1__hO__xCommand(l_gauge, l_GAUGE_CHANGE)
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_setItemCommandListener_1__hO(l_gauge, GameFeatureItemCommandListener__new_1(this_))
+            jm_setItemCommandListener_1__hO__xGameFeatureItemCommandListener(l_gauge, GameFeatureItemCommandListener__new_1(this_))
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -235,7 +235,7 @@ Function GameOptionsForm__m_addConfiguration_0(ByVal this_ As LongInt) As LongIn
     End If
     Return 0
 End Function
-Function GameOptionsForm__m_initCommands_1__pO(ByVal this_ As LongInt, ByVal p_cmdListener As LongInt) As LongInt
+Function GameOptionsForm__m_initCommands_1__pO__xCommandListener(ByVal this_ As LongInt, ByVal p_cmdListener As LongInt) As LongInt
     Dim l_cmdListener As LongInt = p_cmdListener
     Dim l_gameCommandsFactory As LongInt = GameCommandsFactory__s_getInstance_0()
     If (jexc <> 0) Then
@@ -253,13 +253,13 @@ Function GameOptionsForm__m_initCommands_1__pO(ByVal this_ As LongInt, ByVal p_c
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setCommandListener_1__hO(this_, l_cmdListener)
+    jm_setCommandListener_1__hO__xCommandListener(this_, l_cmdListener)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function GameOptionsForm__m_save_1__pO(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt) As LongInt
+Function GameOptionsForm__m_save_1__pO__xAbeClientInformationInterface(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt) As LongInt
     Dim l_abeClientInformation As LongInt = p_abeClientInformation
     Dim l_size As LongInt = jm_size_0(this_)
     If (jexc <> 0) Then
@@ -268,12 +268,12 @@ Function GameOptionsForm__m_save_1__pO(ByVal this_ As LongInt, ByVal p_abeClient
     Dim l_item As LongInt = 0
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N83800 As Boolean = True
+        Dim jfirst_N84906 As Boolean = True
         Do
-            If (Not jfirst_N83800) Then
+            If (Not jfirst_N84906) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N83800 = False
+            jfirst_N84906 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -282,12 +282,12 @@ Function GameOptionsForm__m_save_1__pO(ByVal this_ As LongInt, ByVal p_abeClient
                 Exit Do
             End If
             If jt(jb(jisa(jclass(l_item), jcid_GameConfigurationGauge))) Then
-                jm_update_1__hO(GameConfigurationUtil__s_getInstance_0(), l_item)
+                jm_update_1__hO__xGameConfigurationGauge(GameConfigurationUtil__s_getInstance_0(), l_item)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
             ElseIf jt(jb(jisa(jclass(l_item), jcid_TextField))) Then
-                GameConfigurationTextInput__s_update_1__hO(l_item)
+                GameConfigurationTextInput__s_update_1__hO__xTextField(l_item)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -321,7 +321,7 @@ Function GameOptionsForm__m_save_1__pO(ByVal this_ As LongInt, ByVal p_abeClient
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_loadAll_1__hO(l_keyValuePersistance, l_abeClientInformation)
+    jm_loadAll_1__hO__xAbeClientInformationInterface(l_keyValuePersistance, l_abeClientInformation)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -329,7 +329,7 @@ Function GameOptionsForm__m_save_1__pO(ByVal this_ As LongInt, ByVal p_abeClient
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_save_2__hOO(l_keyValuePersistance, l_abeClientInformation, l_hashtable)
+    jm_save_2__hOO__xAbeClientInformationInterface_ABHashtable(l_keyValuePersistance, l_abeClientInformation, l_hashtable)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -340,12 +340,12 @@ Function GameOptionsForm__m_save_1__pO(ByVal this_ As LongInt, ByVal p_abeClient
     Dim l_integer As LongInt = 0
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N84577 As Boolean = True
+        Dim jfirst_N85683 As Boolean = True
         Do
-            If (Not jfirst_N84577) Then
+            If (Not jfirst_N85683) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N84577 = False
+            jfirst_N85683 = False
             If (Not jt(jb((l_index < l_size2)))) Then
                 Exit Do
             End If
@@ -353,7 +353,7 @@ Function GameOptionsForm__m_save_1__pO(ByVal this_ As LongInt, ByVal p_abeClient
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_delete_2__hOI(l_keyValuePersistance, l_abeClientInformation, jm_intValue_0(l_integer))
+            jm_delete_2__hOI__xAbeClientInformationInterface_int(l_keyValuePersistance, l_abeClientInformation, jm_intValue_0(l_integer))
             If (jexc <> 0) Then
                 Exit Do
             End If

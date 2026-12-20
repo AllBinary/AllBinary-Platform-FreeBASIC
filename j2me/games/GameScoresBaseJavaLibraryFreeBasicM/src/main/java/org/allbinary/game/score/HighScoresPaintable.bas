@@ -65,7 +65,7 @@ Function HighScoresPaintable__new_0() As LongInt
     End If
     Return this_
 End Function
-Function HighScoresPaintable__m_updateMeasurement_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function HighScoresPaintable__m_updateMeasurement_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_font As LongInt = jm_getFont_0(l_graphics)
     If (jexc <> 0) Then
@@ -81,7 +81,7 @@ Function HighScoresPaintable__m_updateMeasurement_1__pO(ByVal this_ As LongInt, 
     End If
     Return 0
 End Function
-Function HighScoresPaintable__m_onEvent_1__pO(ByVal this_ As LongInt, ByVal p_eventObject As LongInt) As LongInt
+Function HighScoresPaintable__m_onEvent_1__pO__xAllBinaryEventObject(ByVal this_ As LongInt, ByVal p_eventObject As LongInt) As LongInt
     Dim l_eventObject As LongInt = p_eventObject
     Dim l_colorChangeEvent As LongInt = l_eventObject
     HighScoresPaintable__uset_basicColor(this_, jm_getBasicColorP_0(l_colorChangeEvent))
@@ -90,9 +90,9 @@ Function HighScoresPaintable__m_onEvent_1__pO(ByVal this_ As LongInt, ByVal p_ev
     End If
     Return 0
 End Function
-Function HighScoresPaintable__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function HighScoresPaintable__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
-    jm_process_1__hO(HighScoresPaintable__uget_myFontProcessor(this_), l_graphics)
+    jm_process_1__hO__xGraphics(HighScoresPaintable__uget_myFontProcessor(this_), l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -188,7 +188,7 @@ Function HighScoresPaintable__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_grap
     End If
     Return 0
 End Function
-Function HighScoresPaintable__m_setBasicColorP_1__pO(ByVal this_ As LongInt, ByVal p_basicColor As LongInt) As LongInt
+Function HighScoresPaintable__m_setBasicColorP_1__pO__xBasicColor(ByVal this_ As LongInt, ByVal p_basicColor As LongInt) As LongInt
     Dim l_basicColor As LongInt = p_basicColor
     HighScoresPaintable__uset_basicColor(this_, l_basicColor)
     Return 0
@@ -197,7 +197,7 @@ Function HighScoresPaintable__m_getBasicColorP_0(ByVal this_ As LongInt) As Long
     Return HighScoresPaintable__uget_basicColor(this_)
     Return 0
 End Function
-Function HighScoresPaintable__m_setHighScores_1__pO(ByVal this_ As LongInt, ByVal p_highScores As LongInt) As LongInt
+Function HighScoresPaintable__m_setHighScores_1__pO__xHighScores(ByVal this_ As LongInt, ByVal p_highScores As LongInt) As LongInt
     Dim l_highScores As LongInt = p_highScores
     HighScoresPaintable__uset_highScores(this_, l_highScores)
     Return 0

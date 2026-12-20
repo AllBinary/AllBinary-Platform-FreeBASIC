@@ -80,12 +80,12 @@ Function ChoiceGroupImageUtil__m_init_0(ByVal this_ As LongInt) As LongInt
         Dim l_size As LongInt = jr_alen(l_imageArray)
         Scope
             Dim l_index As LongInt = 0
-            Dim jfirst_N71876 As Boolean = True
+            Dim jfirst_N71903 As Boolean = True
             Do
-                If (Not jfirst_N71876) Then
+                If (Not jfirst_N71903) Then
                     l_index = ji((l_index + 1))
                 End If
-                jfirst_N71876 = False
+                jfirst_N71903 = False
                 If (Not jt(jb((l_index < l_size)))) Then
                     Exit Do
                 End If
@@ -98,14 +98,14 @@ Function ChoiceGroupImageUtil__m_init_0(ByVal this_ As LongInt) As LongInt
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_init_1__hA(l_choiceGroupFactory, l_imageArray)
+        jm_init_1__hA__xImageA(l_choiceGroupFactory, l_imageArray)
         If (jexc <> 0) Then
             Return 0
         End If
     End If
     Return 0
 End Function
-Function ChoiceGroupImageUtil__m_update_1__pO(ByVal this_ As LongInt, ByVal p_gl As LongInt) As LongInt
+Function ChoiceGroupImageUtil__m_update_1__pO__xGL(ByVal this_ As LongInt, ByVal p_gl As LongInt) As LongInt
     Dim l_gl As LongInt = p_gl
     Dim l_features As LongInt = Features__s_getInstance_0()
     If (jexc <> 0) Then
@@ -127,12 +127,12 @@ Function ChoiceGroupImageUtil__m_update_1__pO(ByVal this_ As LongInt, ByVal p_gl
         Dim l_size As LongInt = jr_alen(l_imageArray)
         Scope
             Dim l_index As LongInt = 0
-            Dim jfirst_N72379 As Boolean = True
+            Dim jfirst_N72406 As Boolean = True
             Do
-                If (Not jfirst_N72379) Then
+                If (Not jfirst_N72406) Then
                     l_index = ji((l_index + 1))
                 End If
-                jfirst_N72379 = False
+                jfirst_N72406 = False
                 If (Not jt(jb((l_index < l_size)))) Then
                     Exit Do
                 End If
@@ -146,13 +146,13 @@ Function ChoiceGroupImageUtil__m_update_1__pO(ByVal this_ As LongInt, ByVal p_gl
             Return 0
         End If
     End If
-    jm_init_1__hA(l_choiceGroupFactory, l_imageArray)
+    jm_init_1__hA__xImageA(l_choiceGroupFactory, l_imageArray)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function ChoiceGroupImageUtil__m_update_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function ChoiceGroupImageUtil__m_update_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_features As LongInt = Features__s_getInstance_0()
     If (jexc <> 0) Then
@@ -174,12 +174,12 @@ Function ChoiceGroupImageUtil__m_update_1__pO(ByVal this_ As LongInt, ByVal p_gr
         Dim l_size As LongInt = jr_alen(l_imageArray)
         Scope
             Dim l_index As LongInt = 0
-            Dim jfirst_N72885 As Boolean = True
+            Dim jfirst_N72912 As Boolean = True
             Do
-                If (Not jfirst_N72885) Then
+                If (Not jfirst_N72912) Then
                     l_index = ji((l_index + 1))
                 End If
-                jfirst_N72885 = False
+                jfirst_N72912 = False
                 If (Not jt(jb((l_index < l_size)))) Then
                     Exit Do
                 End If
@@ -193,7 +193,7 @@ Function ChoiceGroupImageUtil__m_update_1__pO(ByVal this_ As LongInt, ByVal p_gr
             Return 0
         End If
     End If
-    jm_init_1__hA(l_choiceGroupFactory, l_imageArray)
+    jm_init_1__hA__xImageA(l_choiceGroupFactory, l_imageArray)
     If (jexc <> 0) Then
         Return 0
     End If

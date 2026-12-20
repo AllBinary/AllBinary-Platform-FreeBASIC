@@ -45,20 +45,20 @@ Function CollidableCharacterNoDamageBehavior__new_1(ByVal p_collidable As LongIn
     End If
     Return this_
 End Function
-Function CollidableCharacterNoDamageBehavior__m_collide_2__pOO(ByVal this_ As LongInt, ByVal p_ownerLayer As LongInt, ByVal p_collidableInterfaceCompositeInterface As LongInt) As LongInt
+Function CollidableCharacterNoDamageBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(ByVal this_ As LongInt, ByVal p_ownerLayer As LongInt, ByVal p_collidableInterfaceCompositeInterface As LongInt) As LongInt
     Dim l_ownerLayer As LongInt = p_ownerLayer
     Dim l_collidableInterfaceCompositeInterface As LongInt = p_collidableInterfaceCompositeInterface
     Dim l_collisionTypeFactory As LongInt = CollisionTypeFactory__s_getInstance_0()
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_collisionType As LongInt = jm_getCollisionTypeWith_1__hO(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface), l_ownerLayer)
+    Dim l_collisionType As LongInt = jm_getCollisionTypeWith_1__hO__xCollidableCompositeLayer(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface), l_ownerLayer)
     If (jexc <> 0) Then
         Return 0
     End If
     If jt(jb((l_collisionType = jgetf_PICKUP(l_collisionTypeFactory)))) Then
         Dim l_collidableDestroyableDamageableLayer As LongInt = l_ownerLayer
-        jm_doPickupLayer_1__hO(jm_getPickupBehavior_0(l_collidableDestroyableDamageableLayer), l_collidableInterfaceCompositeInterface)
+        jm_doPickupLayer_1__hO__xPickedUpLayerInterface(jm_getPickupBehavior_0(l_collidableDestroyableDamageableLayer), l_collidableInterfaceCompositeInterface)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -66,7 +66,7 @@ Function CollidableCharacterNoDamageBehavior__m_collide_2__pOO(ByVal this_ As Lo
     End If
     Return 0
 End Function
-Function CollidableCharacterNoDamageBehavior__m_collideInterface_2__pOO(ByVal this_ As LongInt, ByVal p_ownerLayer As LongInt, ByVal p_collidableInterfaceCompositeInterface As LongInt) As LongInt
+Function CollidableCharacterNoDamageBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(ByVal this_ As LongInt, ByVal p_ownerLayer As LongInt, ByVal p_collidableInterfaceCompositeInterface As LongInt) As LongInt
     Dim l_ownerLayer As LongInt = p_ownerLayer
     Dim l_collidableInterfaceCompositeInterface As LongInt = p_collidableInterfaceCompositeInterface
     ForcedLogUtil__s_log_2__hSO(jgetf_NOT_IMPLEMENTED(CollidableCharacterNoDamageBehavior__uget_commonStrings(this_)), this_)

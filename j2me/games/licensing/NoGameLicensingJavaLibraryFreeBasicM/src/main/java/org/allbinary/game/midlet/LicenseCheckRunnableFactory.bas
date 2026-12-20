@@ -43,7 +43,7 @@ Function LicenseCheckRunnableFactory__new_0() As LongInt
     End If
     Return this_
 End Function
-Function LicenseCheckRunnableFactory__m_getInstance_1__pO(ByVal this_ As LongInt, ByVal p_specialDemoGameMidlet As LongInt) As LongInt
+Function LicenseCheckRunnableFactory__m_getInstance_1__pO__xSpecialDemoGameMidlet(ByVal this_ As LongInt, ByVal p_specialDemoGameMidlet As LongInt) As LongInt
     Dim l_specialDemoGameMidlet As LongInt = p_specialDemoGameMidlet
     Return NullABRunnable__s_getInstance_0()
     Return 0

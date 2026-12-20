@@ -59,38 +59,38 @@ Function RTSLayer2LogHelper__s_getInstance_0() As LongInt
     Return RTSLayer2LogHelper__sget_instance()
     Return 0
 End Function
-Function RTSLayer2LogHelper__m_steeringUp_1__pO(ByVal this_ As LongInt, ByVal p_pathFindingLayerInterface As LongInt) As LongInt
+Function RTSLayer2LogHelper__m_steeringUp_1__pO__xPathFindingLayerInterface(ByVal this_ As LongInt, ByVal p_pathFindingLayerInterface As LongInt) As LongInt
     Dim l_pathFindingLayerInterface As LongInt = p_pathFindingLayerInterface
     Return 0
 End Function
-Function RTSLayer2LogHelper__m_steeringFireOrStop_1__pO(ByVal this_ As LongInt, ByVal p_pathFindingLayerInterface As LongInt) As LongInt
+Function RTSLayer2LogHelper__m_steeringFireOrStop_1__pO__xPathFindingLayerInterface(ByVal this_ As LongInt, ByVal p_pathFindingLayerInterface As LongInt) As LongInt
     Dim l_pathFindingLayerInterface As LongInt = p_pathFindingLayerInterface
     Return 0
 End Function
-Function RTSLayer2LogHelper__m_buildingAbove_1__pO(ByVal this_ As LongInt, ByVal p_pathFindingLayerInterface As LongInt) As LongInt
+Function RTSLayer2LogHelper__m_buildingAbove_1__pO__xPathFindingLayerInterface(ByVal this_ As LongInt, ByVal p_pathFindingLayerInterface As LongInt) As LongInt
     Dim l_pathFindingLayerInterface As LongInt = p_pathFindingLayerInterface
     Return 0
 End Function
-Function RTSLayer2LogHelper__m_buildingChaseLeft_2__pOI(ByVal this_ As LongInt, ByVal p_pathFindingLayerInterface As LongInt, ByVal p_angle As LongInt) As LongInt
-    Dim l_pathFindingLayerInterface As LongInt = p_pathFindingLayerInterface
-    Dim l_angle As LongInt = p_angle
-    Return 0
-End Function
-Function RTSLayer2LogHelper__m_buildingChaseRight_2__pOI(ByVal this_ As LongInt, ByVal p_pathFindingLayerInterface As LongInt, ByVal p_angle As LongInt) As LongInt
+Function RTSLayer2LogHelper__m_buildingChaseLeft_2__pOI__xPathFindingLayerInterface_int(ByVal this_ As LongInt, ByVal p_pathFindingLayerInterface As LongInt, ByVal p_angle As LongInt) As LongInt
     Dim l_pathFindingLayerInterface As LongInt = p_pathFindingLayerInterface
     Dim l_angle As LongInt = p_angle
     Return 0
 End Function
-Function RTSLayer2LogHelper__m_buildingDown_1__pO(ByVal this_ As LongInt, ByVal p_pathFindingLayerInterface As LongInt) As LongInt
-    Dim l_pathFindingLayerInterface As LongInt = p_pathFindingLayerInterface
-    Return 0
-End Function
-Function RTSLayer2LogHelper__m_buildingChaseDown_2__pOI(ByVal this_ As LongInt, ByVal p_pathFindingLayerInterface As LongInt, ByVal p_angle As LongInt) As LongInt
+Function RTSLayer2LogHelper__m_buildingChaseRight_2__pOI__xPathFindingLayerInterface_int(ByVal this_ As LongInt, ByVal p_pathFindingLayerInterface As LongInt, ByVal p_angle As LongInt) As LongInt
     Dim l_pathFindingLayerInterface As LongInt = p_pathFindingLayerInterface
     Dim l_angle As LongInt = p_angle
     Return 0
 End Function
-Function RTSLayer2LogHelper__m_buildingChaseUp_2__pOI(ByVal this_ As LongInt, ByVal p_pathFindingLayerInterface As LongInt, ByVal p_angle As LongInt) As LongInt
+Function RTSLayer2LogHelper__m_buildingDown_1__pO__xPathFindingLayerInterface(ByVal this_ As LongInt, ByVal p_pathFindingLayerInterface As LongInt) As LongInt
+    Dim l_pathFindingLayerInterface As LongInt = p_pathFindingLayerInterface
+    Return 0
+End Function
+Function RTSLayer2LogHelper__m_buildingChaseDown_2__pOI__xPathFindingLayerInterface_int(ByVal this_ As LongInt, ByVal p_pathFindingLayerInterface As LongInt, ByVal p_angle As LongInt) As LongInt
+    Dim l_pathFindingLayerInterface As LongInt = p_pathFindingLayerInterface
+    Dim l_angle As LongInt = p_angle
+    Return 0
+End Function
+Function RTSLayer2LogHelper__m_buildingChaseUp_2__pOI__xPathFindingLayerInterface_int(ByVal this_ As LongInt, ByVal p_pathFindingLayerInterface As LongInt, ByVal p_angle As LongInt) As LongInt
     Dim l_pathFindingLayerInterface As LongInt = p_pathFindingLayerInterface
     Dim l_angle As LongInt = p_angle
     Return 0

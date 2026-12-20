@@ -73,7 +73,7 @@ Function ShaderManager__new_2(ByVal p_GL_VERTEX_SHADER As LongInt, ByVal p_GL_FR
     End If
     Return this_
 End Function
-Function ShaderManager__m_load_4__pOSAI(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_resource As LongInt, ByVal p_shaderAsStringArray As LongInt, ByVal p_shaderType As LongInt) As LongInt
+Function ShaderManager__m_load_4__pOSAI__xGL10_String_StringA_int(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_resource As LongInt, ByVal p_shaderAsStringArray As LongInt, ByVal p_shaderType As LongInt) As LongInt
     Dim l_gl As LongInt = p_gl
     Dim l_resource As LongInt = p_resource
     Dim l_shaderAsStringArray As LongInt = p_shaderAsStringArray
@@ -81,7 +81,7 @@ Function ShaderManager__m_load_4__pOSAI(ByVal this_ As LongInt, ByVal p_gl As Lo
     Return ((-1))
     Return 0
 End Function
-Function ShaderManager__m_loadShader_4__pOSOI(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_resource As LongInt, ByVal p_stringList As LongInt, ByVal p_shaderType As LongInt) As LongInt
+Function ShaderManager__m_loadShader_4__pOSOI__xGL10_String_BasicArrayList_int(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_resource As LongInt, ByVal p_stringList As LongInt, ByVal p_shaderType As LongInt) As LongInt
     Dim l_gl As LongInt = p_gl
     Dim l_resource As LongInt = p_resource
     Dim l_stringList As LongInt = p_stringList

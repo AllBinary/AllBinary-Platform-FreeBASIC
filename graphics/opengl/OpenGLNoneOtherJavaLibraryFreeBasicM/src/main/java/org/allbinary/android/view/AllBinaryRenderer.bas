@@ -59,7 +59,7 @@ Function AllBinaryRenderer__s_getInstance_0() As LongInt
     Return AllBinaryRenderer__sget_instance()
     Return 0
 End Function
-Function AllBinaryRenderer__m_setRunnable_1__pO(ByVal this_ As LongInt, ByVal p_runnable As LongInt) As LongInt
+Function AllBinaryRenderer__m_setRunnable_1__pO__xRunnable(ByVal this_ As LongInt, ByVal p_runnable As LongInt) As LongInt
     Dim l_runnable As LongInt = p_runnable
     Return 0
 End Function

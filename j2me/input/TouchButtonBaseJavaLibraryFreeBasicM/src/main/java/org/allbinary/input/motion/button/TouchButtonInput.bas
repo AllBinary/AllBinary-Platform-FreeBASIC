@@ -71,7 +71,7 @@ Function TouchButtonInput__new_2(ByVal p_id As LongInt, ByVal p_name As LongInt)
     End If
     Return this_
 End Function
-Function TouchButtonInput__m_update_1__pO(ByVal this_ As LongInt, ByVal p_inputToGameKeyMapping As LongInt) As LongInt
+Function TouchButtonInput__m_update_1__pO__xInputToGameKeyMapping(ByVal this_ As LongInt, ByVal p_inputToGameKeyMapping As LongInt) As LongInt
     Dim l_inputToGameKeyMapping As LongInt = p_inputToGameKeyMapping
     Do
         Dim l_gameKey As LongInt = jm_getInstance_1__hI(l_inputToGameKeyMapping, jm_getId_0(this_))

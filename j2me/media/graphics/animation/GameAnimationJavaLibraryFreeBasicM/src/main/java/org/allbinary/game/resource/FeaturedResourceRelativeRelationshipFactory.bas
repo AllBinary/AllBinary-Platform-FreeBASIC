@@ -65,7 +65,7 @@ Function FeaturedResourceRelativeRelationshipFactory__s_getInstance_0() As LongI
     Return FeaturedResourceRelativeRelationshipFactory__sget_INSTANCE()
     Return 0
 End Function
-Function FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipList_2__pSO(ByVal this_ As LongInt, ByVal p_resource As LongInt, ByVal p_layer As LongInt) As LongInt
+Function FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipList_2__pSO__xString_AllBinaryLayer(ByVal this_ As LongInt, ByVal p_resource As LongInt, ByVal p_layer As LongInt) As LongInt
     Dim l_resource As LongInt = p_resource
     Dim l_layer As LongInt = p_layer
     Dim l_featureReleaseList As LongInt = jm_getList_0(this_)
@@ -78,12 +78,12 @@ Function FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipL
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N69844 As Boolean = True
+        Dim jfirst_N69859 As Boolean = True
         Do
-            If (Not jfirst_N69844) Then
+            If (Not jfirst_N69859) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N69844 = False
+            jfirst_N69859 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -97,7 +97,7 @@ Function FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipL
                     Exit Do
                 End If
                 If jt(jb((l_list <> jm_getImmutableInstance_0(FeaturedResourceRelativeRelationshipFactory__uget_basicArrayListUtil(this_))))) Then
-                    Return jm_duplicate_2__hOO(this_, l_list, l_layer)
+                    Return jm_duplicate_2__hOO__xBasicArrayList_AllBinaryLayer(this_, l_list, l_layer)
                 End If
             End If
         Loop
@@ -111,7 +111,7 @@ Function FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipL
     End If
     Return 0
 End Function
-Function FeaturedResourceRelativeRelationshipFactory__m_duplicate_2__pOO(ByVal this_ As LongInt, ByVal p_list As LongInt, ByVal p_layer As LongInt) As LongInt
+Function FeaturedResourceRelativeRelationshipFactory__m_duplicate_2__pOO__xBasicArrayList_AllBinaryLayer(ByVal this_ As LongInt, ByVal p_list As LongInt, ByVal p_layer As LongInt) As LongInt
     Dim l_list As LongInt = p_list
     Dim l_layer As LongInt = p_layer
     Dim l_pointFactory As LongInt = PointFactory__s_getInstance_0()
@@ -128,12 +128,12 @@ Function FeaturedResourceRelativeRelationshipFactory__m_duplicate_2__pOO(ByVal t
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N70436 As Boolean = True
+        Dim jfirst_N70451 As Boolean = True
         Do
-            If (Not jfirst_N70436) Then
+            If (Not jfirst_N70451) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N70436 = False
+            jfirst_N70451 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -141,7 +141,7 @@ Function FeaturedResourceRelativeRelationshipFactory__m_duplicate_2__pOO(ByVal t
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_add_1__hO(l_newList, RelativeLayerRelationship__new_3(l_layer, jm_createXY_2__hII(l_pointFactory, jm_getX_0(l_relativeRelationship), jm_getY_0(l_relativeRelationship)), jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0())))
+            jm_add_1__hO__xRelativeLayerRelationship(l_newList, RelativeLayerRelationship__new_3(l_layer, jm_createXY_2__hII(l_pointFactory, jm_getX_0(l_relativeRelationship), jm_getY_0(l_relativeRelationship)), jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0())))
             If (jexc <> 0) Then
                 Exit Do
             End If

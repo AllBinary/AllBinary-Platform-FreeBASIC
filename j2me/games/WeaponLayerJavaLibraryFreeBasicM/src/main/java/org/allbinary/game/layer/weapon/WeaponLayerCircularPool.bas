@@ -44,7 +44,7 @@ Function WeaponLayerCircularPool__new_0() As LongInt
     End If
     Return this_
 End Function
-Function WeaponLayerCircularPool__m_getInstanceWeaponLayer_8__pOIIIIIOO(ByVal this_ As LongInt, ByVal p_sourceLayerInterface As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt, ByVal p_z As LongInt, ByVal p_angle As LongInt, ByVal p_otherAngle As LongInt, ByVal p_weaponProperties As LongInt, ByVal p_scoreable As LongInt) As LongInt
+Function WeaponLayerCircularPool__m_getInstanceWeaponLayer_8__pOIIIIIOO__xAllBinaryLayer_int_int_int_int_int_WeaponProperties_ScoreableInterface(ByVal this_ As LongInt, ByVal p_sourceLayerInterface As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt, ByVal p_z As LongInt, ByVal p_angle As LongInt, ByVal p_otherAngle As LongInt, ByVal p_weaponProperties As LongInt, ByVal p_scoreable As LongInt) As LongInt
     Dim l_sourceLayerInterface As LongInt = p_sourceLayerInterface
     Dim l_x As LongInt = p_x
     Dim l_y As LongInt = p_y
@@ -61,7 +61,7 @@ Function WeaponLayerCircularPool__m_getInstanceWeaponLayer_8__pOIIIIIOO(ByVal th
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_init_5__hOIIOO(l_weaponLayer, l_sourceLayerInterface, l_angle, l_otherAngle, l_weaponProperties, l_scoreable)
+    jm_init_5__hOIIOO__xAllBinaryLayer_int_int_WeaponProperties_ScoreableInterface(l_weaponLayer, l_sourceLayerInterface, l_angle, l_otherAngle, l_weaponProperties, l_scoreable)
     If (jexc <> 0) Then
         Return 0
     End If

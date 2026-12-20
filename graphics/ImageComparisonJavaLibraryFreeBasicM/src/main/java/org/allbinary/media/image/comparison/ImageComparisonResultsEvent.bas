@@ -36,7 +36,7 @@ Function ImageComparisonResultsEvent__init_2(ByVal this_ As LongInt, ByVal p_any
         Return 0
     End If
     ImageComparisonResultsEvent__initFields(this_)
-    jm_setImageComparisonResult_1__hO(this_, l_imageComparisonInfo)
+    jm_setImageComparisonResult_1__hO__xImageComparisonResult(this_, l_imageComparisonInfo)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -55,7 +55,7 @@ Function ImageComparisonResultsEvent__m_getImageComparisonResult_0(ByVal this_ A
     Return ImageComparisonResultsEvent__uget_imageComparisonResult(this_)
     Return 0
 End Function
-Function ImageComparisonResultsEvent__m_setImageComparisonResult_1__pO(ByVal this_ As LongInt, ByVal p_imageComparisonResult As LongInt) As LongInt
+Function ImageComparisonResultsEvent__m_setImageComparisonResult_1__pO__xImageComparisonResult(ByVal this_ As LongInt, ByVal p_imageComparisonResult As LongInt) As LongInt
     Dim l_imageComparisonResult As LongInt = p_imageComparisonResult
     ImageComparisonResultsEvent__uset_imageComparisonResult(this_, l_imageComparisonResult)
     Return 0

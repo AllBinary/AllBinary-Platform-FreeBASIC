@@ -60,11 +60,11 @@ Function NoPlayerGameInput__new_0() As LongInt
     End If
     Return this_
 End Function
-Function NoPlayerGameInput__m_onDownGameKeyEvent_1__pO(ByVal this_ As LongInt, ByVal p_gameKeyEvent As LongInt) As LongInt
+Function NoPlayerGameInput__m_onDownGameKeyEvent_1__pO__xGameKeyEvent(ByVal this_ As LongInt, ByVal p_gameKeyEvent As LongInt) As LongInt
     Dim l_gameKeyEvent As LongInt = p_gameKeyEvent
     Return 0
 End Function
-Function NoPlayerGameInput__m_onUpGameKeyEvent_1__pO(ByVal this_ As LongInt, ByVal p_gameKeyEvent As LongInt) As LongInt
+Function NoPlayerGameInput__m_onUpGameKeyEvent_1__pO__xGameKeyEvent(ByVal this_ As LongInt, ByVal p_gameKeyEvent As LongInt) As LongInt
     Dim l_gameKeyEvent As LongInt = p_gameKeyEvent
     Return 0
 End Function

@@ -169,12 +169,12 @@ Function LoggingInitInfo__s_getTypeList_0() As LongInt
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N67701 As Boolean = True
+        Dim jfirst_N67803 As Boolean = True
         Do
-            If (Not jfirst_N67701) Then
+            If (Not jfirst_N67803) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N67701 = False
+            jfirst_N67803 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -187,7 +187,7 @@ Function LoggingInitInfo__s_getTypeList_0() As LongInt
                 Exit Do
             End If
             If jt(jm_isEnabled_0(l_logConfigInfo)) Then
-                jm_addAllList_1__hO(l_allLogTypeVector, l_logTypeVector)
+                jm_addAllList_1__hO__xBasicArrayList(l_allLogTypeVector, l_logTypeVector)
                 If (jexc <> 0) Then
                     Exit Do
                 End If

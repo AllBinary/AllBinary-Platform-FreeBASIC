@@ -79,7 +79,7 @@ Function AllBinaryPreloaderActivator__s_getBundleContext_0() As LongInt
     Return AllBinaryPreloaderActivator__sget_context()
     Return 0
 End Function
-Function AllBinaryPreloaderActivator__m_start_1__pO(ByVal this_ As LongInt, ByVal p_context As LongInt) As LongInt
+Function AllBinaryPreloaderActivator__m_start_1__pO__xBundleContext(ByVal this_ As LongInt, ByVal p_context As LongInt) As LongInt
     Dim l_context As LongInt = p_context
     Do
         jm_putF_3__hSOS(AllBinaryPreloaderActivator__uget_logUtil(this_), jgetf_START(AllBinaryPreloaderActivator__uget_commonStrings(this_)), this_, jr_str(!"start"))
@@ -115,7 +115,7 @@ Function AllBinaryPreloaderActivator__m_registerAsService_0(ByVal this_ As LongI
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_serviceRegistration As LongInt = jm_registerService_3__hSOO(AllBinaryPreloaderActivator__sget_context(), AllBinaryPreloaderActivator__uget_CRYPT_REGISTRY_NAME(this_), CryptServiceFactory__new_0(), l_properties)
+    Dim l_serviceRegistration As LongInt = jm_registerService_3__hSOO__xString_CryptServiceFactory_ABHashtable(AllBinaryPreloaderActivator__sget_context(), AllBinaryPreloaderActivator__uget_CRYPT_REGISTRY_NAME(this_), CryptServiceFactory__new_0(), l_properties)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -135,7 +135,7 @@ Function AllBinaryPreloaderActivator__m_registerAsService_0(ByVal this_ As LongI
     End If
     Return 0
 End Function
-Function AllBinaryPreloaderActivator__m_stop_1__pO(ByVal this_ As LongInt, ByVal p_context As LongInt) As LongInt
+Function AllBinaryPreloaderActivator__m_stop_1__pO__xBundleContext(ByVal this_ As LongInt, ByVal p_context As LongInt) As LongInt
     Dim l_context As LongInt = p_context
     jm_putF_3__hSOS(AllBinaryPreloaderActivator__uget_logUtil(this_), jgetf_START(AllBinaryPreloaderActivator__uget_commonStrings(this_)), this_, jr_str(!"stop"))
     If (jexc <> 0) Then

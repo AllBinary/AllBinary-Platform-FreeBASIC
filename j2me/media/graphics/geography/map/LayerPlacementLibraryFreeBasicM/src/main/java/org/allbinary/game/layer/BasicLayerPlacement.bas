@@ -63,7 +63,7 @@ Function BasicLayerPlacement__m_getLayerType_0(ByVal this_ As LongInt) As LongIn
     Return BasicLayerPlacement__uget_layerType(this_)
     Return 0
 End Function
-Function BasicLayerPlacement__m_setLayerType_1__pO(ByVal this_ As LongInt, ByVal p_layerType As LongInt) As LongInt
+Function BasicLayerPlacement__m_setLayerType_1__pO__xLayerPlacementType(ByVal this_ As LongInt, ByVal p_layerType As LongInt) As LongInt
     Dim l_layerType As LongInt = p_layerType
     BasicLayerPlacement__uset_layerType(this_, l_layerType)
     Return 0

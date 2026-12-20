@@ -55,7 +55,7 @@ Function WorkFlowsView__new_1(ByVal p_transformInfoInterface As LongInt) As Long
     Return this_
 End Function
 Function WorkFlowsView__m_addDomNodeInterfaces_0(ByVal this_ As LongInt) As LongInt
-    jm_addDomNodeInterface_1__hO(this_, this_)
+    jm_addDomNodeInterface_1__hO__xDomNodeInterface(this_, this_)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -89,7 +89,7 @@ Function WorkFlowsView__m_view_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function WorkFlowsView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function WorkFlowsView__m_toXmlNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Do
         Dim l_node As LongInt = jm_createElement_1__hS(l_document, jgetf_WORKFLOWS(WorkFlowData__s_getInstance_0()))
@@ -102,12 +102,12 @@ Function WorkFlowsView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_docume
         End If
         Scope
             Dim l_index As LongInt = 0
-            Dim jfirst_N71751 As Boolean = True
+            Dim jfirst_N72879 As Boolean = True
             Do
-                If (Not jfirst_N71751) Then
+                If (Not jfirst_N72879) Then
                     l_index = ji((l_index + 1))
                 End If
-                jfirst_N71751 = False
+                jfirst_N72879 = False
                 If (Not jt(jb((l_index < l_size)))) Then
                     Exit Do
                 End If

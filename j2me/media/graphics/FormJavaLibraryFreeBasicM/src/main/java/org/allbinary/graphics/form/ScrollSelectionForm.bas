@@ -119,7 +119,7 @@ Function ScrollSelectionForm__s_createForm_6__pSAOIOO(ByVal p_title As LongInt, 
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_putF_3__hSOS(l_logUtil, jgetf_EXCEPTION(l_commonStrings), l_logUtil, jgetf_EXCEPTION(l_commonStrings))
+            jm_putF_3__hSOS__xString_LogUtil_String(l_logUtil, jgetf_EXCEPTION(l_commonStrings), l_logUtil, jgetf_EXCEPTION(l_commonStrings))
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -203,10 +203,10 @@ Function ScrollSelectionForm__new_7(ByVal p_title As LongInt, ByVal p_items As L
     End If
     Return this_
 End Function
-Function ScrollSelectionForm__m_init_2__pOO(ByVal this_ As LongInt, ByVal p_rectangle As LongInt, ByVal p_formType As LongInt) As LongInt
+Function ScrollSelectionForm__m_init_2__pOO__xRectangle_FormType(ByVal this_ As LongInt, ByVal p_rectangle As LongInt, ByVal p_formType As LongInt) As LongInt
     Dim l_rectangle As LongInt = p_rectangle
     Dim l_formType As LongInt = p_formType
-    PaintableForm__m_init_2__hOO(this_, l_rectangle, l_formType)
+    PaintableForm__m_init_2__hOO__xRectangle_FormType(this_, l_rectangle, l_formType)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -250,7 +250,7 @@ Function ScrollSelectionForm__m_init_2__pOO(ByVal this_ As LongInt, ByVal p_rect
     End If
     Return 0
 End Function
-Function ScrollSelectionForm__m_paintItemHorizontal_5__pOIOII(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_index As LongInt, ByVal p_item As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
+Function ScrollSelectionForm__m_paintItemHorizontal_5__pOIOII__xGraphics_int_ABCustomItem_int_int(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_index As LongInt, ByVal p_item As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_index As LongInt = p_index
     Dim l_item As LongInt = p_item
@@ -263,7 +263,7 @@ Function ScrollSelectionForm__m_paintItemHorizontal_5__pOIOII(ByVal this_ As Lon
     Return ji((ji((l_x + l_width)) + ScrollSelectionForm__uget_border(this_)))
     Return 0
 End Function
-Function ScrollSelectionForm__m_paintItemVertical_5__pOIOII(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_index As LongInt, ByVal p_item As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
+Function ScrollSelectionForm__m_paintItemVertical_5__pOIOII__xGraphics_int_ABCustomItem_int_int(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_index As LongInt, ByVal p_item As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_index As LongInt = p_index
     Dim l_item As LongInt = p_item
@@ -276,7 +276,7 @@ Function ScrollSelectionForm__m_paintItemVertical_5__pOIOII(ByVal this_ As LongI
     Return ji((ji((l_y + l_height)) + ScrollSelectionForm__uget_border(this_)))
     Return 0
 End Function
-Function ScrollSelectionForm__m_paintItemTempHorizontal_5__pOIOII(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_index As LongInt, ByVal p_item As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
+Function ScrollSelectionForm__m_paintItemTempHorizontal_5__pOIOII__xGraphics_int_ABCustomItem_int_int(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_index As LongInt, ByVal p_item As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_index As LongInt = p_index
     Dim l_item As LongInt = p_item
@@ -285,7 +285,7 @@ Function ScrollSelectionForm__m_paintItemTempHorizontal_5__pOIOII(ByVal this_ As
     Return 0
     Return 0
 End Function
-Function ScrollSelectionForm__m_getSelectedIndexForPointHorizontalDx_4__pIOII(ByVal this_ As LongInt, ByVal p_index As LongInt, ByVal p_item As LongInt, ByVal p_dx As LongInt, ByVal p_dy As LongInt) As LongInt
+Function ScrollSelectionForm__m_getSelectedIndexForPointHorizontalDx_4__pIOII__xint_ABCustomItem_int_int(ByVal this_ As LongInt, ByVal p_index As LongInt, ByVal p_item As LongInt, ByVal p_dx As LongInt, ByVal p_dy As LongInt) As LongInt
     Dim l_index As LongInt = p_index
     Dim l_item As LongInt = p_item
     Dim l_dx As LongInt = p_dx
@@ -293,30 +293,30 @@ Function ScrollSelectionForm__m_getSelectedIndexForPointHorizontalDx_4__pIOII(By
     Return ji((l_dx - ScrollSelectionForm__uget_halfBorder(this_)))
     Return 0
 End Function
-Function ScrollSelectionForm__m_getSelectedIndexForPointVerticalDx_4__pIOII(ByVal this_ As LongInt, ByVal p_index As LongInt, ByVal p_item As LongInt, ByVal p_dx As LongInt, ByVal p_dy As LongInt) As LongInt
+Function ScrollSelectionForm__m_getSelectedIndexForPointVerticalDx_4__pIOII__xint_ABCustomItem_int_int(ByVal this_ As LongInt, ByVal p_index As LongInt, ByVal p_item As LongInt, ByVal p_dx As LongInt, ByVal p_dy As LongInt) As LongInt
     Dim l_index As LongInt = p_index
     Dim l_item As LongInt = p_item
     Dim l_dx As LongInt = p_dx
     Dim l_dy As LongInt = p_dy
-    Return ji((l_dx + jm_getDiffX_1__hO(this_, l_item)))
+    Return ji((l_dx + jm_getDiffX_1__hO__xABCustomItem(this_, l_item)))
     Return 0
 End Function
-Function ScrollSelectionForm__m_getSelectedIndexForPointTempHorizontalDx_4__pIOII(ByVal this_ As LongInt, ByVal p_index As LongInt, ByVal p_item As LongInt, ByVal p_dx As LongInt, ByVal p_dy As LongInt) As LongInt
+Function ScrollSelectionForm__m_getSelectedIndexForPointTempHorizontalDx_4__pIOII__xint_ABCustomItem_int_int(ByVal this_ As LongInt, ByVal p_index As LongInt, ByVal p_item As LongInt, ByVal p_dx As LongInt, ByVal p_dy As LongInt) As LongInt
     Dim l_index As LongInt = p_index
     Dim l_item As LongInt = p_item
     Dim l_dx As LongInt = p_dx
     Dim l_dy As LongInt = p_dy
-    Return ji((l_dx + jm_getDiffX_1__hO(this_, l_item)))
+    Return ji((l_dx + jm_getDiffX_1__hO__xABCustomItem(this_, l_item)))
     Return 0
 End Function
-Function ScrollSelectionForm__m_append_1__pO(ByVal this_ As LongInt, ByVal p_item As LongInt) As LongInt
+Function ScrollSelectionForm__m_append_1__pO__xABCustomItem(ByVal this_ As LongInt, ByVal p_item As LongInt) As LongInt
     Dim l_item As LongInt = p_item
-    Return PaintableForm__m_append_1__hO(this_, l_item)
+    Return PaintableForm__m_append_1__hO__xABCustomItem(this_, l_item)
     Return 0
 End Function
-Function ScrollSelectionForm__m_getSelectedItem_1__pO(ByVal this_ As LongInt, ByVal p_point As LongInt) As LongInt
+Function ScrollSelectionForm__m_getSelectedItem_1__pO__xGPoint(ByVal this_ As LongInt, ByVal p_point As LongInt) As LongInt
     Dim l_point As LongInt = p_point
-    Dim l_index As LongInt = jm_getSelectedIndexForPoint_1__hO(this_, l_point)
+    Dim l_index As LongInt = jm_getSelectedIndexForPoint_1__hO__xGPoint(this_, l_point)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -327,7 +327,7 @@ Function ScrollSelectionForm__m_getSelectedItem_1__pO(ByVal this_ As LongInt, By
     End If
     Return 0
 End Function
-Function ScrollSelectionForm__m_getItemIndex_1__pO(ByVal this_ As LongInt, ByVal p_item As LongInt) As LongInt
+Function ScrollSelectionForm__m_getItemIndex_1__pO__xABCustomItem(ByVal this_ As LongInt, ByVal p_item As LongInt) As LongInt
     Dim l_item As LongInt = p_item
     Dim l_nextItem As LongInt = 0
     Dim l_size As LongInt = jm_size_0(this_)
@@ -336,12 +336,12 @@ Function ScrollSelectionForm__m_getItemIndex_1__pO(ByVal this_ As LongInt, ByVal
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N84409 As Boolean = True
+        Dim jfirst_N84507 As Boolean = True
         Do
-            If (Not jfirst_N84409) Then
+            If (Not jfirst_N84507) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N84409 = False
+            jfirst_N84507 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -364,7 +364,7 @@ Function ScrollSelectionForm__m_getStartIndex_0(ByVal this_ As LongInt) As LongI
     Return 0
     Return 0
 End Function
-Function ScrollSelectionForm__m_getSelectedIndexForPoint_1__pO(ByVal this_ As LongInt, ByVal p_point As LongInt) As LongInt
+Function ScrollSelectionForm__m_getSelectedIndexForPoint_1__pO__xGPoint(ByVal this_ As LongInt, ByVal p_point As LongInt) As LongInt
     Dim l_point As LongInt = p_point
     Dim l_start As LongInt = jm_getStartIndex_0(this_)
     If (jexc <> 0) Then
@@ -424,12 +424,12 @@ Function ScrollSelectionForm__m_getSelectedIndexForPoint_1__pO(ByVal this_ As Lo
     Dim l_diffX As LongInt = 0
     Scope
         Dim l_index As LongInt = l_start
-        Dim jfirst_N85371 As Boolean = True
+        Dim jfirst_N85469 As Boolean = True
         Do
-            If (Not jfirst_N85371) Then
+            If (Not jfirst_N85469) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N85371 = False
+            jfirst_N85469 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -445,7 +445,7 @@ Function ScrollSelectionForm__m_getSelectedIndexForPoint_1__pO(ByVal this_ As Lo
             If (jexc <> 0) Then
                 Exit Do
             End If
-            l_diffX = jm_getDx_4__hIOII(ScrollSelectionForm__uget_formTypeItemIndexDx(this_), l_index, l_item, l_dx, l_dy)
+            l_diffX = jm_getDx_4__hIOII__xint_ABCustomItem_int_int(ScrollSelectionForm__uget_formTypeItemIndexDx(this_), l_index, l_item, l_dx, l_dy)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -560,10 +560,10 @@ Function ScrollSelectionForm__m_processInputKey_1__pI(ByVal this_ As LongInt, By
     Return ((-1))
     Return 0
 End Function
-Function ScrollSelectionForm__m_isInForm_1__pO(ByVal this_ As LongInt, ByVal p_point As LongInt) As LongInt
+Function ScrollSelectionForm__m_isInForm_1__pO__xGPoint(ByVal this_ As LongInt, ByVal p_point As LongInt) As LongInt
     Dim l_point As LongInt = p_point
     If jt(jm_isInside_6__hUUIIII(ScrollSelectionForm__uget_rectangleCollisionUtil(this_), ScrollSelectionForm__uget_x(this_), ji((ScrollSelectionForm__uget_y(this_) - ScrollSelectionForm__uget_halfBorder(this_))), ji((jm_getMaxX_0(ScrollSelectionForm__uget_rectangle(this_)) + ScrollSelectionForm__uget_border(this_))), ji((jm_getMaxY_0(ScrollSelectionForm__uget_rectangle(this_)) + ScrollSelectionForm__uget_border(this_))), jm_getX_0(l_point), jm_getY_0(l_point))) Then
-        jm_putF_3__hSOS(ScrollSelectionForm__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_point)), ScrollSelectionForm__sget_INSIDE_FORM())), this_, ScrollSelectionForm__sget_IS_IN_FORM())
+        jm_putF_3__hSOS(ScrollSelectionForm__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_toString_1__hO__xGPoint(StringUtil__s_getInstance_0(), l_point)), ScrollSelectionForm__sget_INSIDE_FORM())), this_, ScrollSelectionForm__sget_IS_IN_FORM())
         If (jexc <> 0) Then
             Return 0
         End If
@@ -572,13 +572,13 @@ Function ScrollSelectionForm__m_isInForm_1__pO(ByVal this_ As LongInt, ByVal p_p
     Return 0
     Return 0
 End Function
-Function ScrollSelectionForm__m_paintItem_5__pOIOII(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_index As LongInt, ByVal p_item As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
+Function ScrollSelectionForm__m_paintItem_5__pOIOII__xGraphics_int_ABCustomItem_int_int(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_index As LongInt, ByVal p_item As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_index As LongInt = p_index
     Dim l_item As LongInt = p_item
     Dim l_x As LongInt = p_x
     Dim l_y As LongInt = p_y
-    jm_paintXY_3__hOII(l_item, l_graphics, l_x, l_y)
+    jm_paintXY_3__hOII__xGraphics_int_int(l_item, l_graphics, l_x, l_y)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -599,10 +599,10 @@ Function ScrollSelectionForm__m_paintItem_5__pOIOII(ByVal this_ As LongInt, ByVa
     If (jexc <> 0) Then
         Return 0
     End If
-    Return jm_paint_5__hOIOII(ScrollSelectionForm__uget_scrollSelectionFormFormTypeItemIndexPaintable(this_), l_graphics, l_index, l_item, l_x, l_y)
+    Return jm_paint_5__hOIOII__xGraphics_int_ABCustomItem_int_int(ScrollSelectionForm__uget_scrollSelectionFormFormTypeItemIndexPaintable(this_), l_graphics, l_index, l_item, l_x, l_y)
     Return 0
 End Function
-Function ScrollSelectionForm__m_paintUnselectedItem_5__pOIOII(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_index As LongInt, ByVal p_item As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
+Function ScrollSelectionForm__m_paintUnselectedItem_5__pOIOII__xGraphics_int_ABCustomItem_int_int(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_index As LongInt, ByVal p_item As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_index As LongInt = p_index
     Dim l_item As LongInt = p_item
@@ -612,14 +612,14 @@ Function ScrollSelectionForm__m_paintUnselectedItem_5__pOIOII(ByVal this_ As Lon
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_paintUnselected_3__hOII(l_item, l_graphics, l_x, l_y)
+    jm_paintUnselected_3__hOII__xGraphics_int_int(l_item, l_graphics, l_x, l_y)
     If (jexc <> 0) Then
         Return 0
     End If
-    Return jm_paint_5__hOIOII(ScrollSelectionForm__uget_scrollSelectionFormFormTypeItemIndexPaintable(this_), l_graphics, l_index, l_item, l_x, l_y)
+    Return jm_paint_5__hOIOII__xGraphics_int_ABCustomItem_int_int(ScrollSelectionForm__uget_scrollSelectionFormFormTypeItemIndexPaintable(this_), l_graphics, l_index, l_item, l_x, l_y)
     Return 0
 End Function
-Function ScrollSelectionForm__m_getDiffX_1__pO(ByVal this_ As LongInt, ByVal p_item As LongInt) As LongInt
+Function ScrollSelectionForm__m_getDiffX_1__pO__xABCustomItem(ByVal this_ As LongInt, ByVal p_item As LongInt) As LongInt
     Dim l_item As LongInt = p_item
     Return 0
     Return 0
@@ -632,7 +632,7 @@ Function ScrollSelectionForm__m_getDy_0(ByVal this_ As LongInt) As LongInt
     Return ScrollSelectionForm__uget_y(this_)
     Return 0
 End Function
-Function ScrollSelectionForm__m_setButtonBasicColor_1__pO(ByVal this_ As LongInt, ByVal p_buttonBasicColor As LongInt) As LongInt
+Function ScrollSelectionForm__m_setButtonBasicColor_1__pO__xBasicColor(ByVal this_ As LongInt, ByVal p_buttonBasicColor As LongInt) As LongInt
     Dim l_buttonBasicColor As LongInt = p_buttonBasicColor
     ScrollSelectionForm__uset_buttonBasicColor(this_, l_buttonBasicColor)
     Return 0

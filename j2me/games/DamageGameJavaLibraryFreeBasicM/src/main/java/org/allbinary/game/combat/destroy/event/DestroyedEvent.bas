@@ -43,7 +43,7 @@ Function DestroyedEvent__init_1(ByVal this_ As LongInt, ByVal p_combatGameCanvas
         Return 0
     End If
     DestroyedEvent__initFields(this_)
-    jm_setAllBinaryGameCanvas_1__hO(this_, l_combatGameCanvas)
+    jm_setAllBinaryGameCanvas_1__hO__xAllBinaryGameCanvas(this_, l_combatGameCanvas)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -66,12 +66,12 @@ Function DestroyedEvent__m_getLayerInterface_0(ByVal this_ As LongInt) As LongIn
     Return DestroyedEvent__uget_allBinaryLayerInterface(this_)
     Return 0
 End Function
-Function DestroyedEvent__m_setAllBinaryGameCanvas_1__pO(ByVal this_ As LongInt, ByVal p_allBinaryGameCanvas As LongInt) As LongInt
+Function DestroyedEvent__m_setAllBinaryGameCanvas_1__pO__xAllBinaryGameCanvas(ByVal this_ As LongInt, ByVal p_allBinaryGameCanvas As LongInt) As LongInt
     Dim l_allBinaryGameCanvas As LongInt = p_allBinaryGameCanvas
     DestroyedEvent__uset_allBinaryGameCanvas(this_, l_allBinaryGameCanvas)
     Return 0
 End Function
-Function DestroyedEvent__m_setLayerInterfaceForCircularStaticPool_1__pO(ByVal this_ As LongInt, ByVal p_allBinaryLayerInterface As LongInt) As LongInt
+Function DestroyedEvent__m_setLayerInterfaceForCircularStaticPool_1__pO__xAllBinaryLayer(ByVal this_ As LongInt, ByVal p_allBinaryLayerInterface As LongInt) As LongInt
     Dim l_allBinaryLayerInterface As LongInt = p_allBinaryLayerInterface
     DestroyedEvent__uset_allBinaryLayerInterface(this_, l_allBinaryLayerInterface)
     Return 0

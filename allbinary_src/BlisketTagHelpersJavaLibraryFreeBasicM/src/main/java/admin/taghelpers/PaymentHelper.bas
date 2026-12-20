@@ -85,11 +85,11 @@ Function PaymentHelper__m_insert_0(ByVal this_ As LongInt) As LongInt
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_add_2__hSO(l_paymentEntity, jm_getUserName_0(PaymentHelper__uget_weblisketSession(this_)), l_paymentInterface)
+        jm_add_2__hSO__xString_PaymentInterface(l_paymentEntity, jm_getUserName_0(PaymentHelper__uget_weblisketSession(this_)), l_paymentInterface)
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_setDefault_2__hSO(l_paymentEntity, jm_getUserName_0(PaymentHelper__uget_weblisketSession(this_)), Integer__new_1(jm_getLastId_1__hS(l_paymentEntity, jm_getUserName_0(PaymentHelper__uget_weblisketSession(this_)))))
+        jm_setDefault_2__hSO__xString_Integer(l_paymentEntity, jm_getUserName_0(PaymentHelper__uget_weblisketSession(this_)), Integer__new_1(jm_getLastId_1__hS(l_paymentEntity, jm_getUserName_0(PaymentHelper__uget_weblisketSession(this_)))))
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -126,7 +126,7 @@ Function PaymentHelper__m_select_0(ByVal this_ As LongInt) As LongInt
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_setDefault_2__hSO(l_paymentEntity, jm_getUserName_0(PaymentHelper__uget_weblisketSession(this_)), Integer__new_1(PaymentHelper__uget_value(this_)))
+        jm_setDefault_2__hSO__xString_Integer(l_paymentEntity, jm_getUserName_0(PaymentHelper__uget_weblisketSession(this_)), Integer__new_1(PaymentHelper__uget_value(this_)))
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -163,7 +163,7 @@ Function PaymentHelper__m_delete_0(ByVal this_ As LongInt) As LongInt
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_remove_2__hSO(l_paymentEntity, jm_getUserName_0(PaymentHelper__uget_weblisketSession(this_)), Integer__new_1(PaymentHelper__uget_value(this_)))
+        jm_remove_2__hSO__xString_Integer(l_paymentEntity, jm_getUserName_0(PaymentHelper__uget_weblisketSession(this_)), Integer__new_1(PaymentHelper__uget_value(this_)))
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -172,7 +172,7 @@ Function PaymentHelper__m_delete_0(ByVal this_ As LongInt) As LongInt
             Exit Do
         End If
         If jt(jb((l_paymentInterface = 0))) Then
-            jm_setDefault_2__hSO(l_paymentEntity, jm_getUserName_0(PaymentHelper__uget_weblisketSession(this_)), Integer__new_1(jm_getLastId_1__hS(l_paymentEntity, jm_getUserName_0(PaymentHelper__uget_weblisketSession(this_)))))
+            jm_setDefault_2__hSO__xString_Integer(l_paymentEntity, jm_getUserName_0(PaymentHelper__uget_weblisketSession(this_)), Integer__new_1(jm_getLastId_1__hS(l_paymentEntity, jm_getUserName_0(PaymentHelper__uget_weblisketSession(this_)))))
             If (jexc <> 0) Then
                 Exit Do
             End If

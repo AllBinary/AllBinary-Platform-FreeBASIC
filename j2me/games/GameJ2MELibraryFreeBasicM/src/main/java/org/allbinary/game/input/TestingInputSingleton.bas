@@ -76,7 +76,7 @@ End Function
 Function TestingInputSingleton__m_initInputProcessors_0(ByVal this_ As LongInt) As LongInt
     Return 0
 End Function
-Function TestingInputSingleton__m_initInputProcessorsForTestInput_1__pO(ByVal this_ As LongInt, ByVal p_aTestInputInterface As LongInt) As LongInt
+Function TestingInputSingleton__m_initInputProcessorsForTestInput_1__pO__xTestInputInterface(ByVal this_ As LongInt, ByVal p_aTestInputInterface As LongInt) As LongInt
     Dim l_aTestInputInterface As LongInt = p_aTestInputInterface
     Dim l_testInputInterface As LongInt = l_aTestInputInterface
     TestingInputSingleton__uset_testInputPaintable(this_, l_testInputInterface)
@@ -110,7 +110,7 @@ Function TestingInputSingleton__m_initInputProcessorsForTestInput_1__pO(ByVal th
     End If
     Return 0
 End Function
-Function TestingInputSingleton__m_processInputList_2__pOO(ByVal this_ As LongInt, ByVal p_allbinaryLayerManager As LongInt, ByVal p_list As LongInt) As LongInt
+Function TestingInputSingleton__m_processInputList_2__pOO__xAllBinaryLayerManager_BasicArrayList(ByVal this_ As LongInt, ByVal p_allbinaryLayerManager As LongInt, ByVal p_list As LongInt) As LongInt
     Dim l_allbinaryLayerManager As LongInt = p_allbinaryLayerManager
     Dim l_list As LongInt = p_list
     Dim l_key As LongInt = 0
@@ -121,12 +121,12 @@ Function TestingInputSingleton__m_processInputList_2__pOO(ByVal this_ As LongInt
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N79115 As Boolean = True
+        Dim jfirst_N79235 As Boolean = True
         Do
-            If (Not jfirst_N79115) Then
+            If (Not jfirst_N79235) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N79115 = False
+            jfirst_N79235 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -149,7 +149,7 @@ Function TestingInputSingleton__m_processInputList_2__pOO(ByVal this_ As LongInt
     End If
     Return 0
 End Function
-Function TestingInputSingleton__m_processInput_1__pO(ByVal this_ As LongInt, ByVal p_allbinaryLayerManager As LongInt) As LongInt
+Function TestingInputSingleton__m_processInput_1__pO__xAllBinaryLayerManager(ByVal this_ As LongInt, ByVal p_allbinaryLayerManager As LongInt) As LongInt
     Dim l_allbinaryLayerManager As LongInt = p_allbinaryLayerManager
     jm_processInputList_2__hOU(this_, l_allbinaryLayerManager, jm_getGameKeyEventList_0(this_))
     If (jexc <> 0) Then
@@ -161,9 +161,9 @@ Function TestingInputSingleton__m_processInput_1__pO(ByVal this_ As LongInt, ByV
     End If
     Return 0
 End Function
-Function TestingInputSingleton__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function TestingInputSingleton__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
-    jm_paint_1__hO(TestingInputSingleton__uget_testInputPaintable(this_), l_graphics)
+    jm_paint_1__hO__xGraphics(TestingInputSingleton__uget_testInputPaintable(this_), l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -196,7 +196,7 @@ Function TestingInputSingleton_1__new_2(ByVal p_jouter As LongInt, ByVal p_c_tes
     End If
     Return this_
 End Function
-Function TestingInputSingleton_1__m_processEvent_2__pOO(ByVal this_ As LongInt, ByVal p_allbinaryLayerManager As LongInt, ByVal p_gameKeyEvent As LongInt) As LongInt
+Function TestingInputSingleton_1__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(ByVal this_ As LongInt, ByVal p_allbinaryLayerManager As LongInt, ByVal p_gameKeyEvent As LongInt) As LongInt
     Dim l_allbinaryLayerManager As LongInt = p_allbinaryLayerManager
     Dim l_gameKeyEvent As LongInt = p_gameKeyEvent
     jm_up_0(TestingInputSingleton_1__uget_c_testInputInterface(this_))
@@ -228,7 +228,7 @@ Function TestingInputSingleton_2__new_2(ByVal p_jouter As LongInt, ByVal p_c_tes
     End If
     Return this_
 End Function
-Function TestingInputSingleton_2__m_processEvent_2__pOO(ByVal this_ As LongInt, ByVal p_allbinaryLayerManager As LongInt, ByVal p_gameKeyEvent As LongInt) As LongInt
+Function TestingInputSingleton_2__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(ByVal this_ As LongInt, ByVal p_allbinaryLayerManager As LongInt, ByVal p_gameKeyEvent As LongInt) As LongInt
     Dim l_allbinaryLayerManager As LongInt = p_allbinaryLayerManager
     Dim l_gameKeyEvent As LongInt = p_gameKeyEvent
     jm_down_0(TestingInputSingleton_2__uget_c_testInputInterface(this_))
@@ -260,7 +260,7 @@ Function TestingInputSingleton_3__new_2(ByVal p_jouter As LongInt, ByVal p_c_tes
     End If
     Return this_
 End Function
-Function TestingInputSingleton_3__m_processEvent_2__pOO(ByVal this_ As LongInt, ByVal p_allbinaryLayerManager As LongInt, ByVal p_gameKeyEvent As LongInt) As LongInt
+Function TestingInputSingleton_3__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(ByVal this_ As LongInt, ByVal p_allbinaryLayerManager As LongInt, ByVal p_gameKeyEvent As LongInt) As LongInt
     Dim l_allbinaryLayerManager As LongInt = p_allbinaryLayerManager
     Dim l_gameKeyEvent As LongInt = p_gameKeyEvent
     jm_left_0(TestingInputSingleton_3__uget_c_testInputInterface(this_))
@@ -292,7 +292,7 @@ Function TestingInputSingleton_4__new_2(ByVal p_jouter As LongInt, ByVal p_c_tes
     End If
     Return this_
 End Function
-Function TestingInputSingleton_4__m_processEvent_2__pOO(ByVal this_ As LongInt, ByVal p_allbinaryLayerManager As LongInt, ByVal p_gameKeyEvent As LongInt) As LongInt
+Function TestingInputSingleton_4__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(ByVal this_ As LongInt, ByVal p_allbinaryLayerManager As LongInt, ByVal p_gameKeyEvent As LongInt) As LongInt
     Dim l_allbinaryLayerManager As LongInt = p_allbinaryLayerManager
     Dim l_gameKeyEvent As LongInt = p_gameKeyEvent
     jm_right_0(TestingInputSingleton_4__uget_c_testInputInterface(this_))
@@ -324,7 +324,7 @@ Function TestingInputSingleton_5__new_2(ByVal p_jouter As LongInt, ByVal p_c_tes
     End If
     Return this_
 End Function
-Function TestingInputSingleton_5__m_processEvent_2__pOO(ByVal this_ As LongInt, ByVal p_allbinaryLayerManager As LongInt, ByVal p_gameKeyEvent As LongInt) As LongInt
+Function TestingInputSingleton_5__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(ByVal this_ As LongInt, ByVal p_allbinaryLayerManager As LongInt, ByVal p_gameKeyEvent As LongInt) As LongInt
     Dim l_allbinaryLayerManager As LongInt = p_allbinaryLayerManager
     Dim l_gameKeyEvent As LongInt = p_gameKeyEvent
     jm_strafeLeft_0(TestingInputSingleton_5__uget_c_testInputInterface(this_))
@@ -356,7 +356,7 @@ Function TestingInputSingleton_6__new_2(ByVal p_jouter As LongInt, ByVal p_c_tes
     End If
     Return this_
 End Function
-Function TestingInputSingleton_6__m_processEvent_2__pOO(ByVal this_ As LongInt, ByVal p_allbinaryLayerManager As LongInt, ByVal p_gameKeyEvent As LongInt) As LongInt
+Function TestingInputSingleton_6__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(ByVal this_ As LongInt, ByVal p_allbinaryLayerManager As LongInt, ByVal p_gameKeyEvent As LongInt) As LongInt
     Dim l_allbinaryLayerManager As LongInt = p_allbinaryLayerManager
     Dim l_gameKeyEvent As LongInt = p_gameKeyEvent
     jm_strafeRight_0(TestingInputSingleton_6__uget_c_testInputInterface(this_))

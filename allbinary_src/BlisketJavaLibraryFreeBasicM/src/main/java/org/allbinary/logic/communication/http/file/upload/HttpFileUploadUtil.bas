@@ -65,13 +65,13 @@ Function HttpFileUploadUtil__new_0() As LongInt
     End If
     Return this_
 End Function
-Function HttpFileUploadUtil__m_isValid_1__pO(ByVal this_ As LongInt, ByVal p_anyType As LongInt) As LongInt
+Function HttpFileUploadUtil__m_isValid_1__pO__xAny(ByVal this_ As LongInt, ByVal p_anyType As LongInt) As LongInt
     Dim l_anyType As LongInt = p_anyType
     If jt(jb((jt(jb((l_anyType <> 0))) AndAlso jt(jnot((jb(jisa(jclass(l_anyType), jcid_String)))))))) Then
         If jt(jb(jisa(jclass(l_anyType), jcid_FileItem))) Then
             Return 1
         Else
-            jthrow(Exception__new_1(jr_concat(jr_str(!"Object Not Instance Of FileItem but is: "), ClassUtil__s_viewAll_2__hOS(l_anyType, jgetf_NEW_LINE(CommonSeps__s_getInstance_0())))))
+            jthrow(Exception__new_1(jr_concat(jr_str(!"Object Not Instance Of FileItem but is: "), ClassUtil__s_viewAll_2__hOS__xAny_String(l_anyType, jgetf_NEW_LINE(CommonSeps__s_getInstance_0())))))
             If (jexc <> 0) Then
                 Return 0
             End If
@@ -80,7 +80,7 @@ Function HttpFileUploadUtil__m_isValid_1__pO(ByVal this_ As LongInt, ByVal p_any
     Return 0
     Return 0
 End Function
-Function HttpFileUploadUtil__s_log_1__pO(ByVal p_fileItem As LongInt) As LongInt
+Function HttpFileUploadUtil__s_log_1__pO__xFileItemStream(ByVal p_fileItem As LongInt) As LongInt
     HttpFileUploadUtil__clinit()
     Dim l_fileItem As LongInt = p_fileItem
     Dim l_logUtil As LongInt = LogUtil__s_getInstance_0()
@@ -155,7 +155,7 @@ Function HttpFileUploadUtil__s_log_1__pO(ByVal p_fileItem As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function HttpFileUploadUtil__s_log_1__pO(ByVal p_fileItem As LongInt) As LongInt
+Function HttpFileUploadUtil__s_log_1__pO__xFileItem(ByVal p_fileItem As LongInt) As LongInt
     HttpFileUploadUtil__clinit()
     Dim l_fileItem As LongInt = p_fileItem
     Dim l_logUtil As LongInt = LogUtil__s_getInstance_0()

@@ -76,7 +76,7 @@ Function LayerUtil__s_toString_4__pOIII(ByVal p_hashtable As LongInt, ByVal p_x 
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), l_hashtable))
+    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xABHashtable(StringUtil__s_getInstance_0(), l_hashtable))
     If (jexc <> 0) Then
         Return 0
     End If

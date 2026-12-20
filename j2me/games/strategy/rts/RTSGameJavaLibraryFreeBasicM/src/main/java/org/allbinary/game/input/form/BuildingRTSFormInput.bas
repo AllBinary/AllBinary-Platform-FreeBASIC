@@ -96,9 +96,9 @@ Function BuildingRTSFormInput__new_2(ByVal p_groupInterface As LongInt, ByVal p_
     End If
     Return this_
 End Function
-Function BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__pO(ByVal this_ As LongInt, ByVal p_allBinaryGameLayerManager As LongInt) As LongInt
+Function BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager(ByVal this_ As LongInt, ByVal p_allBinaryGameLayerManager As LongInt) As LongInt
     Dim l_allBinaryGameLayerManager As LongInt = p_allBinaryGameLayerManager
-    RTSFormInput__m_setAllBinaryGameLayerManager_1__hO(this_, l_allBinaryGameLayerManager)
+    RTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this_, l_allBinaryGameLayerManager)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -145,17 +145,17 @@ Function BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__pO(ByVal this_ 
     End If
     Return 0
 End Function
-Function BuildingRTSFormInput__m_processGameSpecific_5__pOOOOI(ByVal this_ As LongInt, ByVal p_associatedRtsLayer As LongInt, ByVal p_rtsPlayerLayerInterface As LongInt, ByVal p_layerManager As LongInt, ByVal p_item As LongInt, ByVal p_itemIndex As LongInt) As LongInt
+Function BuildingRTSFormInput__m_processGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int(ByVal this_ As LongInt, ByVal p_associatedRtsLayer As LongInt, ByVal p_rtsPlayerLayerInterface As LongInt, ByVal p_layerManager As LongInt, ByVal p_item As LongInt, ByVal p_itemIndex As LongInt) As LongInt
     Dim l_associatedRtsLayer As LongInt = p_associatedRtsLayer
     Dim l_rtsPlayerLayerInterface As LongInt = p_rtsPlayerLayerInterface
     Dim l_layerManager As LongInt = p_layerManager
     Dim l_item As LongInt = p_item
     Dim l_itemIndex As LongInt = p_itemIndex
-    RTSFormInput__m_process_1__hO(this_, l_layerManager)
+    RTSFormInput__m_process_1__hO__xAllBinaryLayerManager(this_, l_layerManager)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_buildFromMotionInput_4__hOOOI(this_, l_rtsPlayerLayerInterface, l_layerManager, l_item, l_itemIndex)
+    jm_buildFromMotionInput_4__hOOOI__xRTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int(this_, l_rtsPlayerLayerInterface, l_layerManager, l_item, l_itemIndex)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -165,7 +165,7 @@ Function BuildingRTSFormInput__m_isPositionBlocked_0(ByVal this_ As LongInt) As 
     Return jm_isCellPositionWithDrop_1__hU(BuildingRTSFormInput__uget_dropCellPositionHistory(this_), jm_getSelectedGeographicCellPosition_0(this_))
     Return 0
 End Function
-Function BuildingRTSFormInput__m_isDemoLocked_1__pO(ByVal this_ As LongInt, ByVal p_item As LongInt) As LongInt
+Function BuildingRTSFormInput__m_isDemoLocked_1__pO__xABCustomItem(ByVal this_ As LongInt, ByVal p_item As LongInt) As LongInt
     Dim l_item As LongInt = p_item
     Dim l_factoryItem As LongInt = l_item
     Dim l_layerInterfaceFactoryInterface As LongInt = jm_getLayerInterfaceFactoryInterface_0(l_factoryItem)
@@ -179,7 +179,7 @@ Function BuildingRTSFormInput__m_isDemoLocked_1__pO(ByVal this_ As LongInt, ByVa
     End If
     Return 0
 End Function
-Function BuildingRTSFormInput__m_buildFromMotionInput_4__pOOOI(ByVal this_ As LongInt, ByVal p_rtsPlayerLayerInterface As LongInt, ByVal p_layerManager As LongInt, ByVal p_item As LongInt, ByVal p_itemIndex As LongInt) As LongInt
+Function BuildingRTSFormInput__m_buildFromMotionInput_4__pOOOI__xRTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int(ByVal this_ As LongInt, ByVal p_rtsPlayerLayerInterface As LongInt, ByVal p_layerManager As LongInt, ByVal p_item As LongInt, ByVal p_itemIndex As LongInt) As LongInt
     Dim l_rtsPlayerLayerInterface As LongInt = p_rtsPlayerLayerInterface
     Dim l_layerManager As LongInt = p_layerManager
     Dim l_item As LongInt = p_item
@@ -203,7 +203,7 @@ Function BuildingRTSFormInput__m_buildFromMotionInput_4__pOOOI(ByVal this_ As Lo
     If (jexc <> 0) Then
         Return 0
     End If
-    If jt(jm_isDemoLocked_1__hO(this_, l_item)) Then
+    If jt(jm_isDemoLocked_1__hO__xABCustomItem(this_, l_item)) Then
         jm_add_1__hU(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0())
         If (jexc <> 0) Then
             Return 0
@@ -220,7 +220,7 @@ Function BuildingRTSFormInput__m_buildFromMotionInput_4__pOOOI(ByVal this_ As Lo
     End If
     If jt(jb((l_geographicMapCellPosition <> SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()))) Then
         If jt(jnot(jm_isPositionBlocked_0(this_))) Then
-            Dim l_geographicMapCellType As LongInt = jm_getCellTypeAt_1__hO(l_geographicMapInterface, l_geographicMapCellPosition)
+            Dim l_geographicMapCellType As LongInt = jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(l_geographicMapInterface, l_geographicMapCellPosition)
             If (jexc <> 0) Then
                 Return 0
             End If
@@ -228,9 +228,9 @@ Function BuildingRTSFormInput__m_buildFromMotionInput_4__pOOOI(ByVal this_ As Lo
             If (jexc <> 0) Then
                 Return 0
             End If
-            If jt(jnot(jm_isPath_1__hO(l_raceTrackGeographicMapCellTypeFactory, l_geographicMapCellType))) Then
+            If jt(jnot(jm_isPath_1__hO__xGeographicMapCellType(l_raceTrackGeographicMapCellTypeFactory, l_geographicMapCellType))) Then
                 If jt(jb((jr_aget(BuildingRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray(this_), l_itemIndex) = CollidableDestroyableDamageableLayer__s_getNullInstance_0()))) Then
-                    jr_aset(BuildingRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray(this_), l_itemIndex, jm_getInstance_3__hOOO(this_, l_layerManager, l_item, l_geographicMapCellPosition))
+                    jr_aset(BuildingRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray(this_), l_itemIndex, jm_getInstance_3__hOOO__xAllBinaryLayerManager_ABCustomItem_GeographicMapCellPosition(this_, l_layerManager, l_item, l_geographicMapCellPosition))
                     If (jexc <> 0) Then
                         Return 0
                     End If
@@ -247,7 +247,7 @@ Function BuildingRTSFormInput__m_buildFromMotionInput_4__pOOOI(ByVal this_ As Lo
                     If (jexc <> 0) Then
                         Return 0
                     End If
-                    jm_update_1__hO(jgetf_geographicMapCellPositionAreaBase(l_positionedLayer), l_geographicMapInterface)
+                    jm_update_1__hO__xBasicGeographicMap(jgetf_geographicMapCellPositionAreaBase(l_positionedLayer), l_geographicMapInterface)
                     If (jexc <> 0) Then
                         Return 0
                     End If
@@ -256,7 +256,7 @@ Function BuildingRTSFormInput__m_buildFromMotionInput_4__pOOOI(ByVal this_ As Lo
                 If (jexc <> 0) Then
                     Return 0
                 End If
-                jm_attemptBuild_4__hOOOI(this_, l_rtsPlayerLayerInterface, l_layerManager, l_rtsLayer, l_itemIndex)
+                jm_attemptBuild_4__hOOOI__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int(this_, l_rtsPlayerLayerInterface, l_layerManager, l_rtsLayer, l_itemIndex)
                 If (jexc <> 0) Then
                     Return 0
                 End If
@@ -298,12 +298,12 @@ Function BuildingRTSFormInput__m_buildFromMotionInput_4__pOOOI(ByVal this_ As Lo
     End If
     Return 0
 End Function
-Function BuildingRTSFormInput__m_attemptBuild_4__pOOOI(ByVal this_ As LongInt, ByVal p_rtsPlayerLayerInterface As LongInt, ByVal p_layerManager As LongInt, ByVal p_layerInterface As LongInt, ByVal p_itemIndex As LongInt) As LongInt
+Function BuildingRTSFormInput__m_attemptBuild_4__pOOOI__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int(ByVal this_ As LongInt, ByVal p_rtsPlayerLayerInterface As LongInt, ByVal p_layerManager As LongInt, ByVal p_layerInterface As LongInt, ByVal p_itemIndex As LongInt) As LongInt
     Dim l_rtsPlayerLayerInterface As LongInt = p_rtsPlayerLayerInterface
     Dim l_layerManager As LongInt = p_layerManager
     Dim l_layerInterface As LongInt = p_layerInterface
     Dim l_itemIndex As LongInt = p_itemIndex
-    jm_putF_3__hSOS(BuildingRTSFormInput__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(!"Layer: ")), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_layerInterface))), this_, jr_str(!"attemptBuild"))
+    jm_putF_3__hSOS(BuildingRTSFormInput__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(!"Layer: ")), jm_toString_1__hO__xRTSLayer(StringUtil__s_getInstance_0(), l_layerInterface))), this_, jr_str(!"attemptBuild"))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -312,18 +312,18 @@ Function BuildingRTSFormInput__m_attemptBuild_4__pOOOI(ByVal this_ As LongInt, B
     If (jexc <> 0) Then
         Return 0
     End If
-    If jt(jnot(jm_isBuildAttemptValid_2__hOO(this_, l_rtsPlayerLayerInterface, l_layerInterface))) Then
+    If jt(jnot(jm_isBuildAttemptValid_2__hOO__xRTSPlayerLayerInterface_RTSLayer(this_, l_rtsPlayerLayerInterface, l_layerInterface))) Then
         Return 0
     End If
     Dim l_geographicMapCellType As LongInt = 0
     Scope
         Dim l_index As LongInt = ji((jm_size_0(l_occupyList) - 1))
-        Dim jfirst_N92558 As Boolean = True
+        Dim jfirst_N93322 As Boolean = True
         Do
-            If (Not jfirst_N92558) Then
+            If (Not jfirst_N93322) Then
                 l_index = ji((l_index - 1))
             End If
-            jfirst_N92558 = False
+            jfirst_N93322 = False
             If (Not jt(jb((l_index >= 0)))) Then
                 Exit Do
             End If
@@ -332,7 +332,7 @@ Function BuildingRTSFormInput__m_attemptBuild_4__pOOOI(ByVal this_ As LongInt, B
             If (jexc <> 0) Then
                 Exit Do
             End If
-            l_geographicMapCellType = jm_getCellTypeAt_1__hO(l_geographicMapInterface, jm_get_1__hI(l_occupyList, l_index))
+            l_geographicMapCellType = jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(l_geographicMapInterface, jm_get_1__hI(l_occupyList, l_index))
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -340,7 +340,7 @@ Function BuildingRTSFormInput__m_attemptBuild_4__pOOOI(ByVal this_ As LongInt, B
             If (jexc <> 0) Then
                 Exit Do
             End If
-            If jt(jm_isPath_1__hO(l_raceTrackGeographicMapCellTypeFactory, l_geographicMapCellType)) Then
+            If jt(jm_isPath_1__hO__xGeographicMapCellType(l_raceTrackGeographicMapCellTypeFactory, l_geographicMapCellType)) Then
                 jm_add_1__hU(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0())
                 If (jexc <> 0) Then
                     Exit Do
@@ -399,7 +399,7 @@ Function BuildingRTSFormInput__m_attemptBuild_4__pOOOI(ByVal this_ As LongInt, B
         Return 0
     End If
     If jt(jb((l_cost <= jm_getTotalMoney_0(l_capital)))) Then
-        jm_construct_1__hO(l_layerInterface, l_rtsPlayerLayerInterface)
+        jm_construct_1__hO__xRTSPlayerLayerInterface(l_layerInterface, l_rtsPlayerLayerInterface)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -411,7 +411,7 @@ Function BuildingRTSFormInput__m_attemptBuild_4__pOOOI(ByVal this_ As LongInt, B
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_add_3__hOOO(this_, l_rtsPlayerLayerInterface, l_layerManager, l_layerInterface)
+        jm_add_3__hOOO__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer(this_, l_rtsPlayerLayerInterface, l_layerManager, l_layerInterface)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -431,7 +431,7 @@ Function BuildingRTSFormInput__m_attemptBuild_4__pOOOI(ByVal this_ As LongInt, B
     End If
     Return 0
 End Function
-Function BuildingRTSFormInput__m_isBuildAttemptValid_2__pOO(ByVal this_ As LongInt, ByVal p_rtsPlayerLayerInterface As LongInt, ByVal p_layerInterface As LongInt) As LongInt
+Function BuildingRTSFormInput__m_isBuildAttemptValid_2__pOO__xRTSPlayerLayerInterface_RTSLayer(ByVal this_ As LongInt, ByVal p_rtsPlayerLayerInterface As LongInt, ByVal p_layerInterface As LongInt) As LongInt
     Dim l_rtsPlayerLayerInterface As LongInt = p_rtsPlayerLayerInterface
     Dim l_layerInterface As LongInt = p_layerInterface
     Dim l_geographicMapCellPositionArea As LongInt = jgetf_geographicMapCellPositionAreaBase(l_layerInterface)
@@ -439,7 +439,7 @@ Function BuildingRTSFormInput__m_isBuildAttemptValid_2__pOO(ByVal this_ As LongI
     If (jexc <> 0) Then
         Return 0
     End If
-    If jt(jm_anyCellPositionWithDrop_1__hO(BuildingRTSFormInput__uget_dropCellPositionHistory(this_), l_occupyList)) Then
+    If jt(jm_anyCellPositionWithDrop_1__hO__xBasicArrayList(BuildingRTSFormInput__uget_dropCellPositionHistory(this_), l_occupyList)) Then
         jm_add_1__hU(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0())
         If (jexc <> 0) Then
             Return 0
@@ -465,7 +465,7 @@ Function BuildingRTSFormInput__m_isBuildAttemptValid_2__pOO(ByVal this_ As LongI
         End If
         Return 0
     Else
-        If jt(jm_isSurroundingCellsOffMap_1__hO(this_, l_layerInterface)) Then
+        If jt(jm_isSurroundingCellsOffMap_1__hO__xRTSLayer(this_, l_layerInterface)) Then
             jm_add_1__hU(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0())
             If (jexc <> 0) Then
                 Return 0
@@ -482,7 +482,7 @@ Function BuildingRTSFormInput__m_isBuildAttemptValid_2__pOO(ByVal this_ As LongI
     Return 1
     Return 0
 End Function
-Function BuildingRTSFormInput__m_add_3__pOOO(ByVal this_ As LongInt, ByVal p_rtsPlayerLayerInterface As LongInt, ByVal p_layerManager As LongInt, ByVal p_layerInterface As LongInt) As LongInt
+Function BuildingRTSFormInput__m_add_3__pOOO__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer(ByVal this_ As LongInt, ByVal p_rtsPlayerLayerInterface As LongInt, ByVal p_layerManager As LongInt, ByVal p_layerInterface As LongInt) As LongInt
     Dim l_rtsPlayerLayerInterface As LongInt = p_rtsPlayerLayerInterface
     Dim l_layerManager As LongInt = p_layerManager
     Dim l_layerInterface As LongInt = p_layerInterface
@@ -491,7 +491,7 @@ Function BuildingRTSFormInput__m_add_3__pOOO(ByVal this_ As LongInt, ByVal p_rts
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addAll_2__hOO(BuildingRTSFormInput__uget_dropCellPositionHistory(this_), l_occupyList, l_layerInterface)
+    jm_addAll_2__hOO__xBasicArrayList_RTSLayer(BuildingRTSFormInput__uget_dropCellPositionHistory(this_), l_occupyList, l_layerInterface)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -519,7 +519,7 @@ Function BuildingRTSFormInput__m_add_3__pOOO(ByVal this_ As LongInt, ByVal p_rts
     End If
     Return 0
 End Function
-Function BuildingRTSFormInput__m_isSurroundingCellsOffMap_1__pO(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt) As LongInt
+Function BuildingRTSFormInput__m_isSurroundingCellsOffMap_1__pO__xRTSLayer(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt) As LongInt
     Dim l_layerInterface As LongInt = p_layerInterface
     Dim l_geographicMapCellPositionArea As LongInt = jgetf_geographicMapCellPositionAreaBase(l_layerInterface)
     Dim l_occupyList As LongInt = jm_getOccupyingGeographicMapCellPositionList_0(l_geographicMapCellPositionArea)
@@ -562,7 +562,7 @@ Function BuildingRTSFormInput__m_isSurroundingCellsOffMap_1__pO(ByVal this_ As L
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), l_surroundList))
+    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xBasicArrayList(StringUtil__s_getInstance_0(), l_surroundList))
     If (jexc <> 0) Then
         Return 0
     End If

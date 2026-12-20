@@ -86,7 +86,7 @@ Function PathFindingInfoFactory__new_0() As LongInt
     End If
     Return this_
 End Function
-Function PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA(ByVal this_ As LongInt, ByVal p_geographicMapInterface As LongInt, ByVal p_mapArray As LongInt) As LongInt
+Function PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA__xBasicGeographicMap_intAA(ByVal this_ As LongInt, ByVal p_geographicMapInterface As LongInt, ByVal p_mapArray As LongInt) As LongInt
     Dim l_geographicMapInterface As LongInt = p_geographicMapInterface
     Dim l_mapArray As LongInt = p_mapArray
     Dim l_pathFindingInfo As LongInt = PathFindingInfo__new_3(jm_getPathFindingNodeCostInfoFactoryInterface_0(PathFindingInfoFactory__uget_pathFindingInfo(this_)), BasicArrayListS__new_1(1), BasicArrayListS__new_1(1))
@@ -97,11 +97,11 @@ Function PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA(ByVal this_
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_init_3__hOOA(this_, l_geographicMapInterface, l_pathFindingInfo, l_mapArray)
+    jm_init_3__hOOA__xBasicGeographicMap_PathFindingInfo_intAA(this_, l_geographicMapInterface, l_pathFindingInfo, l_mapArray)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_init_1__hO(PathFindingInfoFactory__uget_pathFinder(this_), l_geographicMapInterface)
+    jm_init_1__hO__xBasicGeographicMap(PathFindingInfoFactory__uget_pathFinder(this_), l_geographicMapInterface)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -112,28 +112,28 @@ Function PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA(ByVal this_
     Return l_pathFindingInfo
     Return 0
 End Function
-Function PathFindingInfoFactory__m_init_3__pOOA(ByVal this_ As LongInt, ByVal p_geographicMapInterface As LongInt, ByVal p_pathFindingInfo As LongInt, ByVal p_mapArray As LongInt) As LongInt
+Function PathFindingInfoFactory__m_init_3__pOOA__xBasicGeographicMap_PathFindingInfo_intAA(ByVal this_ As LongInt, ByVal p_geographicMapInterface As LongInt, ByVal p_pathFindingInfo As LongInt, ByVal p_mapArray As LongInt) As LongInt
     Dim l_geographicMapInterface As LongInt = p_geographicMapInterface
     Dim l_pathFindingInfo As LongInt = p_pathFindingInfo
     Dim l_mapArray As LongInt = p_mapArray
-    BasePathFindingInfoFactory__m_init_3__hOOA(this_, l_geographicMapInterface, l_pathFindingInfo, l_mapArray)
+    BasePathFindingInfoFactory__m_init_3__hOOA__xBasicGeographicMap_PathFindingInfo_intAA(this_, l_geographicMapInterface, l_pathFindingInfo, l_mapArray)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_buildPathFindingNodes_3__hOOA(this_, l_geographicMapInterface, l_pathFindingInfo, l_mapArray)
+    jm_buildPathFindingNodes_3__hOOA__xBasicGeographicMap_PathFindingInfo_intAA(this_, l_geographicMapInterface, l_pathFindingInfo, l_mapArray)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function PathFindingInfoFactory__m_buildPathFindingNodesForCellPosition_4__pOOAO(ByVal this_ As LongInt, ByVal p_geographicMapInterface As LongInt, ByVal p_pathFindingInfo As LongInt, ByVal p_mapArray As LongInt, ByVal p_cellPosition As LongInt) As LongInt
+Function PathFindingInfoFactory__m_buildPathFindingNodesForCellPosition_4__pOOAO__xBasicGeographicMap_PathFindingInfo_intAA_GeographicMapCellPosition(ByVal this_ As LongInt, ByVal p_geographicMapInterface As LongInt, ByVal p_pathFindingInfo As LongInt, ByVal p_mapArray As LongInt, ByVal p_cellPosition As LongInt) As LongInt
     Dim l_geographicMapInterface As LongInt = p_geographicMapInterface
     Dim l_pathFindingInfo As LongInt = p_pathFindingInfo
     Dim l_mapArray As LongInt = p_mapArray
     Dim l_cellPosition As LongInt = p_cellPosition
     Return 0
 End Function
-Function PathFindingInfoFactory__m_buildPathFindingNodes_3__pOOA(ByVal this_ As LongInt, ByVal p_geographicMapInterface As LongInt, ByVal p_pathFindingInfo As LongInt, ByVal p_mapArray As LongInt) As LongInt
+Function PathFindingInfoFactory__m_buildPathFindingNodes_3__pOOA__xBasicGeographicMap_PathFindingInfo_intAA(ByVal this_ As LongInt, ByVal p_geographicMapInterface As LongInt, ByVal p_pathFindingInfo As LongInt, ByVal p_mapArray As LongInt) As LongInt
     Dim l_geographicMapInterface As LongInt = p_geographicMapInterface
     Dim l_pathFindingInfo As LongInt = p_pathFindingInfo
     Dim l_mapArray As LongInt = p_mapArray

@@ -70,12 +70,12 @@ Function KeyboardInputAutomationProcessor__s_process_1__pO(ByVal p_keyActionScri
     If jt(jb((jm_getDelayBetweenKeys_0(l_keyActionScriptInputInterface) = 0))) Then
         Scope
             Dim l_index As LongInt = 0
-            Dim jfirst_N70549 As Boolean = True
+            Dim jfirst_N70651 As Boolean = True
             Do
-                If (Not jfirst_N70549) Then
+                If (Not jfirst_N70651) Then
                     l_index = ji((l_index + 1))
                 End If
-                jfirst_N70549 = False
+                jfirst_N70651 = False
                 If (Not jt(jb((l_index < jr_alen(jm_getKeyArray_0(l_keyActionScriptInputInterface)))))) Then
                     Exit Do
                 End If
@@ -96,12 +96,12 @@ Function KeyboardInputAutomationProcessor__s_process_1__pO(ByVal p_keyActionScri
         End If
         Scope
             Dim l_index As LongInt = ji((jr_alen(jm_getKeyArray_0(l_keyActionScriptInputInterface)) - 1))
-            Dim jfirst_N70748 As Boolean = True
+            Dim jfirst_N70850 As Boolean = True
             Do
-                If (Not jfirst_N70748) Then
+                If (Not jfirst_N70850) Then
                     l_index = ji((l_index - 1))
                 End If
-                jfirst_N70748 = False
+                jfirst_N70850 = False
                 If (Not jt(jb((l_index >= 0)))) Then
                     Exit Do
                 End If
@@ -119,12 +119,12 @@ Function KeyboardInputAutomationProcessor__s_process_1__pO(ByVal p_keyActionScri
     Else
         Scope
             Dim l_index As LongInt = 0
-            Dim jfirst_N70090 As Boolean = True
+            Dim jfirst_N70192 As Boolean = True
             Do
-                If (Not jfirst_N70090) Then
+                If (Not jfirst_N70192) Then
                     l_index = ji((l_index + 1))
                 End If
-                jfirst_N70090 = False
+                jfirst_N70192 = False
                 If (Not jt(jb((l_index < jr_alen(jm_getKeyArray_0(l_keyActionScriptInputInterface)))))) Then
                     Exit Do
                 End If

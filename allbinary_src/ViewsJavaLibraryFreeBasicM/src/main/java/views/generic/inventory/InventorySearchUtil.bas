@@ -76,7 +76,7 @@ Function InventorySearchUtil__s_getInstance_0() As LongInt
     Return InventorySearchUtil__sget_instance()
     Return 0
 End Function
-Function InventorySearchUtil__m_getBasicItemIdColumn_1__pO(ByVal this_ As LongInt, ByVal p_searchRequest As LongInt) As LongInt
+Function InventorySearchUtil__m_getBasicItemIdColumn_1__pO__xSearchRequest(ByVal this_ As LongInt, ByVal p_searchRequest As LongInt) As LongInt
     Dim l_searchRequest As LongInt = p_searchRequest
     Dim l_inventoryEntityInterface As LongInt = jm_getInventoryEntityInstance_0(InventoryEntityFactory__s_getInstance_0())
     If (jexc <> 0) Then
@@ -90,7 +90,7 @@ Function InventorySearchUtil__m_getBasicItemIdColumn_1__pO(ByVal this_ As LongIn
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_column As LongInt = jm_getColumnWhereLike_3__hOSS(l_inventorySearchUtil, l_inventoryEntityInterface, jm_getCategoryPath_0(l_storeFrontInterface), jgetf_ID(InventorySearchUtil__uget_basicItemData(this_)))
+    Dim l_column As LongInt = jm_getColumnWhereLike_3__hOSS__xInventoryEntity_String_String(l_inventorySearchUtil, l_inventoryEntityInterface, jm_getCategoryPath_0(l_storeFrontInterface), jgetf_ID(InventorySearchUtil__uget_basicItemData(this_)))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -110,12 +110,12 @@ Function InventorySearchUtil__m_getBasicItemIdColumn_1__pO(ByVal this_ As LongIn
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N78050 As Boolean = True
+        Dim jfirst_N79178 As Boolean = True
         Do
-            If (Not jfirst_N78050) Then
+            If (Not jfirst_N79178) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N78050 = False
+            jfirst_N79178 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -123,11 +123,11 @@ Function InventorySearchUtil__m_getBasicItemIdColumn_1__pO(ByVal this_ As LongIn
             If (jexc <> 0) Then
                 Exit Do
             End If
-            Dim l_substoreIdColumn As LongInt = jm_getColumnWhereLike_3__hOSS(l_inventorySearchUtil, l_inventoryEntityInterface, l_subStore, jgetf_ID(InventorySearchUtil__uget_basicItemData(this_)))
+            Dim l_substoreIdColumn As LongInt = jm_getColumnWhereLike_3__hOSS__xInventoryEntity_String_String(l_inventorySearchUtil, l_inventoryEntityInterface, l_subStore, jgetf_ID(InventorySearchUtil__uget_basicItemData(this_)))
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_addAllList_1__hO(l_column, l_substoreIdColumn)
+            jm_addAllList_1__hO__xBasicArrayList(l_column, l_substoreIdColumn)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -145,7 +145,7 @@ Function InventorySearchUtil__m_getBasicItemIdColumn_1__pO(ByVal this_ As LongIn
     Return l_column
     Return 0
 End Function
-Function InventorySearchUtil__m_getNoResults_2__pOO(ByVal this_ As LongInt, ByVal p_viewDocumentInterface As LongInt, ByVal p_inventoryNode As LongInt) As LongInt
+Function InventorySearchUtil__m_getNoResults_2__pOO__xTransformDocumentInterface_Node(ByVal this_ As LongInt, ByVal p_viewDocumentInterface As LongInt, ByVal p_inventoryNode As LongInt) As LongInt
     Dim l_viewDocumentInterface As LongInt = p_viewDocumentInterface
     Dim l_inventoryNode As LongInt = p_inventoryNode
     jm_appendChild_1__hU(l_inventoryNode, ModDomHelper__s_createNameValueNodes_3__hUSS(jm_getDoc_0(l_viewDocumentInterface), SearchData__sget_TOTAL_NUMBER_PAGES(), jgetf_ZERO(InventorySearchUtil__uget_commonPhoneStrings(this_))))
@@ -169,7 +169,7 @@ Function InventorySearchUtil__m_getNoResults_2__pOO(ByVal this_ As LongInt, ByVa
     Return l_success
     Return 0
 End Function
-Function InventorySearchUtil__m_search_3__pOOO(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_searchRequest As LongInt, ByVal p_column As LongInt) As LongInt
+Function InventorySearchUtil__m_search_3__pOOO__xAbeClientInformationInterface_SearchRequest_BasicArrayList(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_searchRequest As LongInt, ByVal p_column As LongInt) As LongInt
     Dim l_abeClientInformation As LongInt = p_abeClientInformation
     Dim l_searchRequest As LongInt = p_searchRequest
     Dim l_column As LongInt = p_column
@@ -199,7 +199,7 @@ Function InventorySearchUtil__m_search_3__pOOO(ByVal this_ As LongInt, ByVal p_a
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_keyword As LongInt = jm_all_1__hO(Replace__new_2(jr_str(!"-"), jgetf_SPACE(CommonSeps__s_getInstance_0())), jm_get_1__hS(l_columnValueHashMap, jgetf_KEYWORDS(InventorySearchUtil__uget_basicItemData(this_))))
+        Dim l_keyword As LongInt = jm_all_1__hO__xString(Replace__new_2(jr_str(!"-"), jgetf_SPACE(CommonSeps__s_getInstance_0())), jm_get_1__hS(l_columnValueHashMap, jgetf_KEYWORDS(InventorySearchUtil__uget_basicItemData(this_))))
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -234,7 +234,7 @@ Function InventorySearchUtil__m_search_3__pOOO(ByVal this_ As LongInt, ByVal p_a
             Dim l_lastPage As LongInt = ((-1))
             Dim l_numberOfResultsOnCurrentPage As LongInt = 0
             Dim l_numberOfResults As LongInt = 0
-            Dim l_viewDocumentInterface As LongInt = TransformStoreDocumentFactory__s_getInstance_1__hO(l_searchRequest)
+            Dim l_viewDocumentInterface As LongInt = TransformStoreDocumentFactory__s_getInstance_1__hO__xSearchRequest(l_searchRequest)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -242,7 +242,7 @@ Function InventorySearchUtil__m_search_3__pOOO(ByVal this_ As LongInt, ByVal p_a
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_appendChild_1__hO(jm_getBaseNode_0(l_viewDocumentInterface), l_inventoryNode)
+            jm_appendChild_1__hO__xNode(jm_getBaseNode_0(l_viewDocumentInterface), l_inventoryNode)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -263,12 +263,12 @@ Function InventorySearchUtil__m_search_3__pOOO(ByVal this_ As LongInt, ByVal p_a
             End If
             Scope
                 Dim l_index As LongInt = 0
-                Dim jfirst_N80381 As Boolean = True
+                Dim jfirst_N81509 As Boolean = True
                 Do
-                    If (Not jfirst_N80381) Then
+                    If (Not jfirst_N81509) Then
                         l_index = ji((l_index + 1))
                     End If
-                    jfirst_N80381 = False
+                    jfirst_N81509 = False
                     If (Not jt(jb((l_index < l_size)))) Then
                         Exit Do
                     End If
@@ -320,7 +320,7 @@ Function InventorySearchUtil__m_search_3__pOOO(ByVal this_ As LongInt, ByVal p_a
                                     Exit Do
                                 End If
                                 l_savedPagesInRange = ji((l_savedPagesInRange + 1))
-                                l_viewDocumentInterface = TransformStoreDocumentFactory__s_getInstance_1__hO(l_searchRequest)
+                                l_viewDocumentInterface = TransformStoreDocumentFactory__s_getInstance_1__hO__xSearchRequest(l_searchRequest)
                                 If (jexc <> 0) Then
                                     Exit Do
                                 End If
@@ -328,7 +328,7 @@ Function InventorySearchUtil__m_search_3__pOOO(ByVal this_ As LongInt, ByVal p_a
                                 If (jexc <> 0) Then
                                     Exit Do
                                 End If
-                                jm_appendChild_1__hO(jm_getBaseNode_0(l_viewDocumentInterface), l_inventoryNode)
+                                jm_appendChild_1__hO__xNode(jm_getBaseNode_0(l_viewDocumentInterface), l_inventoryNode)
                                 If (jexc <> 0) Then
                                     Exit Do
                                 End If
@@ -379,12 +379,12 @@ Function InventorySearchUtil__m_search_3__pOOO(ByVal this_ As LongInt, ByVal p_a
             End If
             Scope
                 Dim l_index As LongInt = l_startPage
-                Dim jfirst_N82343 As Boolean = True
+                Dim jfirst_N83471 As Boolean = True
                 Do
-                    If (Not jfirst_N82343) Then
+                    If (Not jfirst_N83471) Then
                         l_index = ji((l_index + 1))
                     End If
-                    jfirst_N82343 = False
+                    jfirst_N83471 = False
                     If (Not jt(jb((l_index <= l_endPage)))) Then
                         Exit Do
                     End If
@@ -393,22 +393,22 @@ Function InventorySearchUtil__m_search_3__pOOO(ByVal this_ As LongInt, ByVal p_a
                         If (jexc <> 0) Then
                             Exit Do
                         End If
-                        jm_appendChild_1__hU(jr_aget(l_inventoryNodes, l_index), ModDomHelper__s_createNameValueNodes_3__hOSS(l_tempDocument, SearchData__sget_TOTAL_NUMBER_PAGES(), jm_toString_0(Integer__new_1(ji((l_lastPage + 1))))))
+                        jm_appendChild_1__hU(jr_aget(l_inventoryNodes, l_index), ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_tempDocument, SearchData__sget_TOTAL_NUMBER_PAGES(), jm_toString_0(Integer__new_1(ji((l_lastPage + 1))))))
                         If (jexc <> 0) Then
                             Exit Do
                         End If
-                        jm_appendChild_1__hU(jr_aget(l_inventoryNodes, l_index), ModDomHelper__s_createNameValueNodes_3__hOSS(l_tempDocument, SearchData__sget_TOTAL_NUMBER_ITEMS(), jm_toString_0(Integer__new_1(l_numberOfResults))))
+                        jm_appendChild_1__hU(jr_aget(l_inventoryNodes, l_index), ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_tempDocument, SearchData__sget_TOTAL_NUMBER_ITEMS(), jm_toString_0(Integer__new_1(l_numberOfResults))))
                         If (jexc <> 0) Then
                             Exit Do
                         End If
                         Scope
                             Dim l_pageIndex As LongInt = 0
-                            Dim jfirst_N82658 As Boolean = True
+                            Dim jfirst_N83786 As Boolean = True
                             Do
-                                If (Not jfirst_N82658) Then
+                                If (Not jfirst_N83786) Then
                                     l_pageIndex = ji((l_pageIndex + 1))
                                 End If
-                                jfirst_N82658 = False
+                                jfirst_N83786 = False
                                 If (Not jt(jb((l_pageIndex <= l_lastPage)))) Then
                                     Exit Do
                                 End If
@@ -427,12 +427,12 @@ Function InventorySearchUtil__m_search_3__pOOO(ByVal this_ As LongInt, ByVal p_a
                                             Exit Do
                                         End If
                                     End If
-                                    jm_appendChild_1__hU(jr_aget(l_inventoryNodes, l_index), ModDomHelper__s_createNameValueNodes_4__hOSSS(l_tempDocument, SearchData__sget_PAGE_INFO(), jr_strOfLong(l_pageIndex), jm_toString_0(l_stringBuffer)))
+                                    jm_appendChild_1__hU(jr_aget(l_inventoryNodes, l_index), ModDomHelper__s_createNameValueNodes_4__hOSSS__xDocument_String_String_String(l_tempDocument, SearchData__sget_PAGE_INFO(), jr_strOfLong(l_pageIndex), jm_toString_0(l_stringBuffer)))
                                     If (jexc <> 0) Then
                                         Exit Do
                                     End If
                                 Else
-                                    jm_appendChild_1__hU(jr_aget(l_inventoryNodes, l_index), ModDomHelper__s_createNameValueNodes_4__hOSSS(l_tempDocument, SearchData__sget_PAGE_INFO(), jr_strOfLong(l_pageIndex), SearchData__sget_SEARCH()))
+                                    jm_appendChild_1__hU(jr_aget(l_inventoryNodes, l_index), ModDomHelper__s_createNameValueNodes_4__hOSSS__xDocument_String_String_String(l_tempDocument, SearchData__sget_PAGE_INFO(), jr_strOfLong(l_pageIndex), SearchData__sget_SEARCH()))
                                     If (jexc <> 0) Then
                                         Exit Do
                                     End If
@@ -442,7 +442,7 @@ Function InventorySearchUtil__m_search_3__pOOO(ByVal this_ As LongInt, ByVal p_a
                         If (jexc <> 0) Then
                             Exit Do
                         End If
-                        Dim l_success As LongInt = XmlDocumentHelper__s_toString_1__hO(l_tempDocument)
+                        Dim l_success As LongInt = XmlDocumentHelper__s_toString_1__hO__xDocument(l_tempDocument)
                         If (jexc <> 0) Then
                             Exit Do
                         End If
@@ -457,7 +457,7 @@ Function InventorySearchUtil__m_search_3__pOOO(ByVal this_ As LongInt, ByVal p_a
                 Exit Do
             End If
             If jt(jb((l_savedPagesInRange = 0))) Then
-                Dim l_result As LongInt = jm_getNoResults_2__hOO(this_, l_viewDocumentInterface, l_inventoryNode)
+                Dim l_result As LongInt = jm_getNoResults_2__hOO__xTransformDocumentInterface_Node(this_, l_viewDocumentInterface, l_inventoryNode)
                 If (jexc <> 0) Then
                     Exit Do
                 End If

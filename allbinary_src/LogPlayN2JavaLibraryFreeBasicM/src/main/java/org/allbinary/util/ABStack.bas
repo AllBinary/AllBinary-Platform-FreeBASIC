@@ -43,9 +43,9 @@ Function ABStack__new_0() As LongInt
     End If
     Return this_
 End Function
-Function ABStack__m_push_1__pO(ByVal this_ As LongInt, ByVal p_item As LongInt) As LongInt
+Function ABStack__m_push_1__pO__xE(ByVal this_ As LongInt, ByVal p_item As LongInt) As LongInt
     Dim l_item As LongInt = p_item
-    Return Stack__m_push_1__hO(this_, l_item)
+    Return Stack__m_push_1__hO__xE(this_, l_item)
     Return 0
 End Function
 Function ABStack__m_pop_0(ByVal this_ As LongInt) As LongInt
@@ -60,14 +60,14 @@ Function ABStack__m_empty_0(ByVal this_ As LongInt) As LongInt
     Return Stack__m_empty_0(this_)
     Return 0
 End Function
-Function ABStack__m_search_1__pO(ByVal this_ As LongInt, ByVal p_obj As LongInt) As LongInt
+Function ABStack__m_search_1__pO__xAny(ByVal this_ As LongInt, ByVal p_obj As LongInt) As LongInt
     Dim l_obj As LongInt = p_obj
-    Return Stack__m_search_1__hO(this_, l_obj)
+    Return Stack__m_search_1__hO__xAny(this_, l_obj)
     Return 0
 End Function
-Function ABStack__m_removeElement_1__pO(ByVal this_ As LongInt, ByVal p_obj As LongInt) As LongInt
+Function ABStack__m_removeElement_1__pO__xAny(ByVal this_ As LongInt, ByVal p_obj As LongInt) As LongInt
     Dim l_obj As LongInt = p_obj
-    Return Stack__m_removeElement_1__hO(this_, l_obj)
+    Return Stack__m_removeElement_1__hO__xAny(this_, l_obj)
     Return 0
 End Function
 

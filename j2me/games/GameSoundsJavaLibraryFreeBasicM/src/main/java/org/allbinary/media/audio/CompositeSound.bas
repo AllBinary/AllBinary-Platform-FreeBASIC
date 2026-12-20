@@ -46,7 +46,7 @@ Function CompositeSound__new_1(ByVal p_resource As LongInt) As LongInt
     Return this_
 End Function
 Function CompositeSound__m_init_0(ByVal this_ As LongInt) As LongInt
-    jm_setPlayerP_1__hO(this_, PlayerComposite__new_2(AllBinaryMediaManager__s_createPlayer_1__hU(jm_getResource_0(this_)), 570))
+    jm_setPlayerP_1__hO__xPlayerComposite(this_, PlayerComposite__new_2(AllBinaryMediaManager__s_createPlayer_1__hU(jm_getResource_0(this_)), 570))
     If (jexc <> 0) Then
         Return 0
     End If

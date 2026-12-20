@@ -73,7 +73,7 @@ Function KeySpecFactory__new_0() As LongInt
     End If
     Return this_
 End Function
-Function KeySpecFactory__m_getInstance_2__pSA(ByVal this_ As LongInt, ByVal p_algorithm As LongInt, ByVal p_keyData As LongInt) As LongInt
+Function KeySpecFactory__m_getInstance_2__pSA__xString_byteA(ByVal this_ As LongInt, ByVal p_algorithm As LongInt, ByVal p_keyData As LongInt) As LongInt
     Dim l_algorithm As LongInt = p_algorithm
     Dim l_keyData As LongInt = p_keyData
     Do

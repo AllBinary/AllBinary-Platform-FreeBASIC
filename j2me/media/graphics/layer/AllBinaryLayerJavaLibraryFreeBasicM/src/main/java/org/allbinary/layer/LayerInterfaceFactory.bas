@@ -79,7 +79,7 @@ Function LayerInterfaceFactory__m_init_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function LayerInterfaceFactory__m_getNexInstance_4__pOIII(ByVal this_ As LongInt, ByVal p_hashtable As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt, ByVal p_z As LongInt) As LongInt
+Function LayerInterfaceFactory__m_getNexInstance_4__pOIII__xABHashtable_int_int_int(ByVal this_ As LongInt, ByVal p_hashtable As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt, ByVal p_z As LongInt) As LongInt
     Dim l_hashtable As LongInt = p_hashtable
     Dim l_x As LongInt = p_x
     Dim l_y As LongInt = p_y
@@ -88,11 +88,11 @@ Function LayerInterfaceFactory__m_getNexInstance_4__pOIII(ByVal this_ As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_putF_3__hSOS(LayerInterfaceFactory__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), LayerInterfaceFactory__uget_HASHTABLE_LABEL(this_)), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_hashtable))), this_, jgetf_GET_INSTANCE(l_commonStrings))
+    jm_putF_3__hSOS(LayerInterfaceFactory__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), LayerInterfaceFactory__uget_HASHTABLE_LABEL(this_)), jm_toString_1__hO__xABHashtable(StringUtil__s_getInstance_0(), l_hashtable))), this_, jgetf_GET_INSTANCE(l_commonStrings))
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_typeInteger As LongInt = jm_get_1__hO(l_hashtable, Layer__sget_ID())
+    Dim l_typeInteger As LongInt = jm_get_1__hO__xAny(l_hashtable, Layer__sget_ID())
     If (jexc <> 0) Then
         Return 0
     End If
@@ -100,12 +100,12 @@ Function LayerInterfaceFactory__m_getNexInstance_4__pOIII(ByVal this_ As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    Return jm_getNextInstance_4__hOIII(l_layerInterfaceFactoryInterface, l_hashtable, l_x, l_y, l_z)
+    Return jm_getNextInstance_4__hOIII__xABHashtable_int_int_int(l_layerInterfaceFactoryInterface, l_hashtable, l_x, l_y, l_z)
     Return 0
 End Function
-Function LayerInterfaceFactory__m_add_1__pO(ByVal this_ As LongInt, ByVal p_layerInterfaceFactoryInterface As LongInt) As LongInt
+Function LayerInterfaceFactory__m_add_1__pO__xLayerInterfaceFactoryInterface(ByVal this_ As LongInt, ByVal p_layerInterfaceFactoryInterface As LongInt) As LongInt
     Dim l_layerInterfaceFactoryInterface As LongInt = p_layerInterfaceFactoryInterface
-    jm_add_1__hO(LayerInterfaceFactory__uget_list(this_), l_layerInterfaceFactoryInterface)
+    jm_add_1__hO__xLayerInterfaceFactoryInterface(LayerInterfaceFactory__uget_list(this_), l_layerInterfaceFactoryInterface)
     If (jexc <> 0) Then
         Return 0
     End If

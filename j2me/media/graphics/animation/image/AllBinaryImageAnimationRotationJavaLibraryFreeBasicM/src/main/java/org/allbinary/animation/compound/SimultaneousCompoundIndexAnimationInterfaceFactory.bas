@@ -76,10 +76,10 @@ Function SimultaneousCompoundIndexAnimationInterfaceFactory__m_getInstance_1__pI
     If (jexc <> 0) Then
         Return 0
     End If
-    Return jm_getOrCreate_1__hA(this_, l_animationInterfaceArray)
+    Return jm_getOrCreate_1__hA__xIndexedAnimationA(this_, l_animationInterfaceArray)
     Return 0
 End Function
-Function SimultaneousCompoundIndexAnimationInterfaceFactory__m_getOrCreate_1__pA(ByVal this_ As LongInt, ByVal p_animationInterfaceArray As LongInt) As LongInt
+Function SimultaneousCompoundIndexAnimationInterfaceFactory__m_getOrCreate_1__pA__xIndexedAnimationA(ByVal this_ As LongInt, ByVal p_animationInterfaceArray As LongInt) As LongInt
     Dim l_animationInterfaceArray As LongInt = p_animationInterfaceArray
     Return SimultaneousCompoundIndexAnimation__new_2(l_animationInterfaceArray, jm_getOrCreateInstance_0(SimultaneousCompoundIndexAnimationInterfaceFactory__uget_animationBehaviorFactory(this_)))
     Return 0
@@ -88,7 +88,7 @@ Function SimultaneousCompoundIndexAnimationInterfaceFactory__m_getBasicAnimation
     Return SimultaneousCompoundIndexAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArray(this_)
     Return 0
 End Function
-Function SimultaneousCompoundIndexAnimationInterfaceFactory__m_setInitialScale_1__pO(ByVal this_ As LongInt, ByVal p_scaleProperties As LongInt) As LongInt
+Function SimultaneousCompoundIndexAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties(ByVal this_ As LongInt, ByVal p_scaleProperties As LongInt) As LongInt
     Dim l_scaleProperties As LongInt = p_scaleProperties
     Return 0
 End Function

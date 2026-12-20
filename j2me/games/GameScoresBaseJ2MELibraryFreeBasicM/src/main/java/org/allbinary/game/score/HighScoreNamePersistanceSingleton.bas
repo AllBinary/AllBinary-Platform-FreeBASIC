@@ -95,7 +95,7 @@ Function HighScoreNamePersistanceSingleton__m_clear_0(ByVal this_ As LongInt) As
     End If
     Return 0
 End Function
-Function HighScoreNamePersistanceSingleton__m_deleteAll_2__pOO(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_gameInfo As LongInt) As LongInt
+Function HighScoreNamePersistanceSingleton__m_deleteAll_2__pOO__xAbeClientInformationInterface_GameInfo(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_gameInfo As LongInt) As LongInt
     Dim l_abeClientInformation As LongInt = p_abeClientInformation
     Dim l_gameInfo As LongInt = p_gameInfo
     Dim l_size As LongInt = jm_size_0(HighScoreNamePersistanceSingleton__uget_nameBasicArrayList(this_))
@@ -117,7 +117,7 @@ Function HighScoreNamePersistanceSingleton__m_deleteAll_2__pOO(ByVal this_ As Lo
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_delete_3__hOOI(this_, l_abeClientInformation, l_gameInfo, jm_intValue_0(l_integer))
+            jm_delete_3__hOOI__xAbeClientInformationInterface_GameInfo_int(this_, l_abeClientInformation, l_gameInfo, jm_intValue_0(l_integer))
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -132,12 +132,12 @@ Function HighScoreNamePersistanceSingleton__m_deleteAll_2__pOO(ByVal this_ As Lo
     End If
     Return 0
 End Function
-Function HighScoreNamePersistanceSingleton__m_getRecordId_1__pO(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt) As LongInt
+Function HighScoreNamePersistanceSingleton__m_getRecordId_1__pO__xAbeClientInformationInterface(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt) As LongInt
     Dim l_abeClientInformation As LongInt = p_abeClientInformation
-    Return jm_getRecordId_2__hOS(HighScoreNamePersistanceSingleton__uget_platformRecordIdUtil(this_), l_abeClientInformation, HighScoreNamePersistanceSingleton__uget_RECORD_ID(this_))
+    Return jm_getRecordId_2__hOS__xAbeClientInformationInterface_String(HighScoreNamePersistanceSingleton__uget_platformRecordIdUtil(this_), l_abeClientInformation, HighScoreNamePersistanceSingleton__uget_RECORD_ID(this_))
     Return 0
 End Function
-Function HighScoreNamePersistanceSingleton__m_delete_3__pOOI(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_gameInfo As LongInt, ByVal p_deleteId As LongInt) As LongInt
+Function HighScoreNamePersistanceSingleton__m_delete_3__pOOI__xAbeClientInformationInterface_GameInfo_int(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_gameInfo As LongInt, ByVal p_deleteId As LongInt) As LongInt
     Dim l_abeClientInformation As LongInt = p_abeClientInformation
     Dim l_gameInfo As LongInt = p_gameInfo
     Dim l_deleteId As LongInt = p_deleteId
@@ -147,7 +147,7 @@ Function HighScoreNamePersistanceSingleton__m_delete_3__pOOI(ByVal this_ As Long
         If (jexc <> 0) Then
             Exit Do
         End If
-        l_recordStore = RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO(this_, l_abeClientInformation), 1)
+        l_recordStore = RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this_, l_abeClientInformation), 1)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -191,14 +191,14 @@ Function HighScoreNamePersistanceSingleton__m_getIds_0(ByVal this_ As LongInt) A
     Return HighScoreNamePersistanceSingleton__uget_nameBasicArrayList(this_)
     Return 0
 End Function
-Function HighScoreNamePersistanceSingleton__m_load_2__pOO(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_gameInfo As LongInt) As LongInt
+Function HighScoreNamePersistanceSingleton__m_load_2__pOO__xAbeClientInformationInterface_GameInfo(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_gameInfo As LongInt) As LongInt
     Dim l_abeClientInformation As LongInt = p_abeClientInformation
     Dim l_gameInfo As LongInt = p_gameInfo
     Dim l_recordStore As LongInt = NullRecordStore__sget_NULL_RECORD_STORE()
     Do
         If jt(jb((HighScoreNamePersistanceSingleton__uget_name(this_) = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())))) Then
             Dim l_LOADING_ID As LongInt = jr_str(!"Loading id: ")
-            l_recordStore = RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO(this_, l_abeClientInformation), 1)
+            l_recordStore = RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this_, l_abeClientInformation), 1)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -222,7 +222,7 @@ Function HighScoreNamePersistanceSingleton__m_load_2__pOO(ByVal this_ As LongInt
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                l_recordAsBytes = jm_getRecord_2__hOI(HighScoreNamePersistanceSingleton__uget_tsUtil(this_), l_recordStore, l_id)
+                l_recordAsBytes = jm_getRecord_2__hOI__xRecordStore_int(HighScoreNamePersistanceSingleton__uget_tsUtil(this_), l_recordStore, l_id)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -257,7 +257,7 @@ Function HighScoreNamePersistanceSingleton__m_load_2__pOO(ByVal this_ As LongInt
     If ((jexc <> 0) AndAlso (jr_catch(jcid_Exception))) Then
         Dim l_e As LongInt = jexc
         jexc = 0
-        jm_save_3__hOOS(this_, l_abeClientInformation, l_gameInfo, HighScoreNamePersistanceSingleton__uget_name(this_))
+        jm_save_3__hOOS__xAbeClientInformationInterface_GameInfo_String(this_, l_abeClientInformation, l_gameInfo, HighScoreNamePersistanceSingleton__uget_name(this_))
         If (jexc <> 0) Then
             Return 0
         End If
@@ -303,7 +303,7 @@ Function HighScoreNamePersistanceSingleton__m_load_2__pOO(ByVal this_ As LongInt
     Return HighScoreNamePersistanceSingleton__uget_name(this_)
     Return 0
 End Function
-Function HighScoreNamePersistanceSingleton__m_save_3__pOOS(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_gameInfo As LongInt, ByVal p_name As LongInt) As LongInt
+Function HighScoreNamePersistanceSingleton__m_save_3__pOOS__xAbeClientInformationInterface_GameInfo_String(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_gameInfo As LongInt, ByVal p_name As LongInt) As LongInt
     Dim l_abeClientInformation As LongInt = p_abeClientInformation
     Dim l_gameInfo As LongInt = p_gameInfo
     Dim l_name As LongInt = p_name
@@ -313,7 +313,7 @@ Function HighScoreNamePersistanceSingleton__m_save_3__pOOS(ByVal this_ As LongIn
         If (jexc <> 0) Then
             Exit Do
         End If
-        l_recordStore = RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO(this_, l_abeClientInformation), 1)
+        l_recordStore = RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this_, l_abeClientInformation), 1)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -333,7 +333,7 @@ Function HighScoreNamePersistanceSingleton__m_save_3__pOOS(ByVal this_ As LongIn
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_addRecord_3__hAII(l_recordStore, l_savedGameBytes, 0, jr_alen(l_savedGameBytes))
+        jm_addRecord_3__hAII__xbyteA_int_int(l_recordStore, l_savedGameBytes, 0, jr_alen(l_savedGameBytes))
         If (jexc <> 0) Then
             Exit Do
         End If

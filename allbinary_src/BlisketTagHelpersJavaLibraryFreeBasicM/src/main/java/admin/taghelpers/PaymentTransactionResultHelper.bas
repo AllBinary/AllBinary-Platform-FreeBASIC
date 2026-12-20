@@ -155,7 +155,7 @@ End Function
 Function PaymentTransactionResultHelper__m_backup_0(ByVal this_ As LongInt) As LongInt
     Do
         Dim l_success As LongInt = jr_str(!"Restore Successful")
-        Dim l_result As LongInt = jm_backupTable_1__hO(AbSqlTableUtil__s_getInstance_0(), TransactionResultEntity__new_0())
+        Dim l_result As LongInt = jm_backupTable_1__hO__xTransactionResultEntity(AbSqlTableUtil__s_getInstance_0(), TransactionResultEntity__new_0())
         If (jexc <> 0) Then
             Exit Do
         End If

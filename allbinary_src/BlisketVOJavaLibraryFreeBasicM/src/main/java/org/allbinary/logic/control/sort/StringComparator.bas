@@ -44,7 +44,7 @@ Function StringComparator__new_0() As LongInt
     End If
     Return this_
 End Function
-Function StringComparator__m_compare_2__pOO(ByVal this_ As LongInt, ByVal p_anyType As LongInt, ByVal p_object2 As LongInt) As LongInt
+Function StringComparator__m_compare_2__pOO__xAny_Any(ByVal this_ As LongInt, ByVal p_anyType As LongInt, ByVal p_object2 As LongInt) As LongInt
     Dim l_anyType As LongInt = p_anyType
     Dim l_object2 As LongInt = p_object2
     Dim l_string As LongInt = l_anyType

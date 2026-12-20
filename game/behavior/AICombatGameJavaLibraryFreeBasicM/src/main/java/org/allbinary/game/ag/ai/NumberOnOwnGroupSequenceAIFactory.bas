@@ -48,7 +48,7 @@ Function NumberOnOwnGroupSequenceAIFactory__new_0() As LongInt
     End If
     Return this_
 End Function
-Function NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO(ByVal this_ As LongInt, ByVal p_hashtable As LongInt, ByVal p_artificialIntelligenceInterface As LongInt, ByVal p_ownerLayerInterface As LongInt, ByVal p_gameInput As LongInt) As LongInt
+Function NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO__xABHashtable_ArtificialIntelligenceInterfaceA_AllBinaryLayer_GameInput(ByVal this_ As LongInt, ByVal p_hashtable As LongInt, ByVal p_artificialIntelligenceInterface As LongInt, ByVal p_ownerLayerInterface As LongInt, ByVal p_gameInput As LongInt) As LongInt
     Dim l_hashtable As LongInt = p_hashtable
     Dim l_artificialIntelligenceInterface As LongInt = p_artificialIntelligenceInterface
     Dim l_ownerLayerInterface As LongInt = p_ownerLayerInterface
@@ -63,23 +63,23 @@ Function NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO(ByVal this_ A
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N71220 As Boolean = True
+        Dim jfirst_N71278 As Boolean = True
         Do
-            If (Not jfirst_N71220) Then
+            If (Not jfirst_N71278) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N71220 = False
+            jfirst_N71278 = False
             If (Not jt(jb((l_index < jr_alen(l_integerArray))))) Then
                 Exit Do
             End If
-            Dim l_integerCanBeNull As LongInt = jm_get_1__hO(l_hashtable, jr_aget(l_integerArray, l_index))
+            Dim l_integerCanBeNull As LongInt = jm_get_1__hO__xAny(l_hashtable, jr_aget(l_integerArray, l_index))
             If (jexc <> 0) Then
                 Exit Do
             End If
             If jt(jb((l_integerCanBeNull = 0))) Then
                 Exit Do
             End If
-            jm_add_1__hO(l_list, l_integerCanBeNull)
+            jm_add_1__hO__xAny(l_list, l_integerCanBeNull)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -138,12 +138,12 @@ Function NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO(ByVal this_ A
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N71984 As Boolean = True
+        Dim jfirst_N72042 As Boolean = True
         Do
-            If (Not jfirst_N71984) Then
+            If (Not jfirst_N72042) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N71984 = False
+            jfirst_N72042 = False
             If (Not jt(jb((l_index < jr_alen(l_numberOnSameTeam))))) Then
                 Exit Do
             End If

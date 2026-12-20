@@ -35,7 +35,7 @@ Function HealLayerCircularStaticPool__init_2(ByVal this_ As LongInt, ByVal p_all
         Return 0
     End If
     HealLayerCircularStaticPool__initFields(this_)
-    AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI(this_, l_allbinaryLayerFactoryInterface, l_total)
+    AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI__xAllBinaryLayerFactoryInterface_int(this_, l_allbinaryLayerFactoryInterface, l_total)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -50,7 +50,7 @@ Function HealLayerCircularStaticPool__new_2(ByVal p_allbinaryLayerFactoryInterfa
     End If
     Return this_
 End Function
-Function HealLayerCircularStaticPool__m_visit_1__pO(ByVal this_ As LongInt, ByVal p_sourceLayerInterface As LongInt) As LongInt
+Function HealLayerCircularStaticPool__m_visit_1__pO__xAllBinaryLayer(ByVal this_ As LongInt, ByVal p_sourceLayerInterface As LongInt) As LongInt
     Dim l_sourceLayerInterface As LongInt = p_sourceLayerInterface
     Dim l_healLayer As LongInt = jm_getNextInstance_0(this_)
     If (jexc <> 0) Then
@@ -61,7 +61,7 @@ Function HealLayerCircularStaticPool__m_visit_1__pO(ByVal this_ As LongInt, ByVa
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_visit_1__hO(l_healLayer, l_healthInterface)
+    jm_visit_1__hO__xHealthInterface(l_healLayer, l_healthInterface)
     If (jexc <> 0) Then
         Return 0
     End If

@@ -128,7 +128,7 @@ Function GameKeyEventFactory__m_init_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function GameKeyEventFactory__m_getInstanceForKey_2__pOI(ByVal this_ As LongInt, ByVal p_anyType As LongInt, ByVal p_key As LongInt) As LongInt
+Function GameKeyEventFactory__m_getInstanceForKey_2__pOI__xGameKeyEventSourceInterface_int(ByVal this_ As LongInt, ByVal p_anyType As LongInt, ByVal p_key As LongInt) As LongInt
     Dim l_anyType As LongInt = p_anyType
     Dim l_key As LongInt = p_key
     Dim l_gameKeyEvent As LongInt = jr_aget(jr_aget(GameKeyEventFactory__uget_ARRAY(this_), jm_getSourceId_0(l_anyType)), l_key)
@@ -138,7 +138,7 @@ Function GameKeyEventFactory__m_getInstanceForKey_2__pOI(ByVal this_ As LongInt,
     Return l_gameKeyEvent
     Return 0
 End Function
-Function GameKeyEventFactory__m_getInstanceForInput_2__pOO(ByVal this_ As LongInt, ByVal p_anyType As LongInt, ByVal p_input As LongInt) As LongInt
+Function GameKeyEventFactory__m_getInstanceForInput_2__pOO__xGameKeyEventSourceInterface_Input(ByVal this_ As LongInt, ByVal p_anyType As LongInt, ByVal p_input As LongInt) As LongInt
     Dim l_anyType As LongInt = p_anyType
     Dim l_input As LongInt = p_input
     Dim l_gameKeyEvent As LongInt = jr_aget(jr_aget(GameKeyEventFactory__uget_ARRAY(this_), jm_getSourceId_0(l_anyType)), jm_getId_0(l_input))

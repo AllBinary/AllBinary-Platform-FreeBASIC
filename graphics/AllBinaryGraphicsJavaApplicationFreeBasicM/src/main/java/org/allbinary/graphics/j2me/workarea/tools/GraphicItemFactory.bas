@@ -58,7 +58,7 @@ Function GraphicItemFactory__init_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_put_2__hSO(GraphicItemFactory__uget_graphicItems(this_), LinesGraphicItem__s_getStaticName_0(), LinesGraphicItemFactory__new_0())
+    jm_put_2__hSO__xString_LinesGraphicItemFactory(GraphicItemFactory__uget_graphicItems(this_), LinesGraphicItem__s_getStaticName_0(), LinesGraphicItemFactory__new_0())
     If (jexc <> 0) Then
         Return 0
     End If
@@ -85,7 +85,7 @@ Function GraphicItemFactory__m_getInstance_1__pS(ByVal this_ As LongInt, ByVal p
     Return l_graphicsItemInterfaceFactoryInterface
     Return 0
 End Function
-Function GraphicItemFactory__m_getInstance_1__pO(ByVal this_ As LongInt, ByVal p_graphicItemNodeList As LongInt) As LongInt
+Function GraphicItemFactory__m_getInstance_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_graphicItemNodeList As LongInt) As LongInt
     Dim l_graphicItemNodeList As LongInt = p_graphicItemNodeList
     Dim l_numberOfItems As LongInt = jm_size_0(l_graphicItemNodeList)
     If (jexc <> 0) Then
@@ -99,16 +99,16 @@ Function GraphicItemFactory__m_getInstance_1__pO(ByVal this_ As LongInt, ByVal p
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N69971 As Boolean = True
+        Dim jfirst_N71269 As Boolean = True
         Do
-            If (Not jfirst_N69971) Then
+            If (Not jfirst_N71269) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N69971 = False
+            jfirst_N71269 = False
             If (Not jt(jb((l_index < l_numberOfItems)))) Then
                 Exit Do
             End If
-            Dim l_graphicItem As LongInt = GraphicItemBuilder__s_getInstance_1__hO(jm_get_1__hI(l_graphicItemNodeList, l_index))
+            Dim l_graphicItem As LongInt = GraphicItemBuilder__s_getInstance_1__hO__xNode(jm_get_1__hI(l_graphicItemNodeList, l_index))
             If (jexc <> 0) Then
                 Exit Do
             End If

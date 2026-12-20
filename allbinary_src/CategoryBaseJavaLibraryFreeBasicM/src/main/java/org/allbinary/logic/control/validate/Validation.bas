@@ -55,7 +55,7 @@ Function Validation__m_isValid_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function Validation__m_toValidationInfoNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function Validation__m_toValidationInfoNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     jthrow(RuntimeException__new_0())
     If (jexc <> 0) Then

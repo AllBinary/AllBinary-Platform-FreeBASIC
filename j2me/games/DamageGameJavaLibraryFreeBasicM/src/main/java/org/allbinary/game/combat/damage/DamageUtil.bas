@@ -69,7 +69,7 @@ Function DamageUtil__new_0() As LongInt
     End If
     Return this_
 End Function
-Function DamageUtil__m_process_2__pOO(ByVal this_ As LongInt, ByVal p_damageableInterface As LongInt, ByVal p_damageableInterface2 As LongInt) As LongInt
+Function DamageUtil__m_process_2__pOO__xDamageableInterface_DamageableInterface(ByVal this_ As LongInt, ByVal p_damageableInterface As LongInt, ByVal p_damageableInterface2 As LongInt) As LongInt
     Dim l_damageableInterface As LongInt = p_damageableInterface
     Dim l_damageableInterface2 As LongInt = p_damageableInterface2
     jm_damage_2__hII(l_damageableInterface, jm_getDamage_1__hI(l_damageableInterface2, 0), 0)
@@ -78,7 +78,7 @@ Function DamageUtil__m_process_2__pOO(ByVal this_ As LongInt, ByVal p_damageable
     End If
     Return 0
 End Function
-Function DamageUtil__m_debugDamage_2__pOO(ByVal this_ As LongInt, ByVal p_collidableInterfaceCompositeInterface1 As LongInt, ByVal p_collidableInterfaceCompositeInterface As LongInt) As LongInt
+Function DamageUtil__m_debugDamage_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(ByVal this_ As LongInt, ByVal p_collidableInterfaceCompositeInterface1 As LongInt, ByVal p_collidableInterfaceCompositeInterface As LongInt) As LongInt
     Dim l_collidableInterfaceCompositeInterface1 As LongInt = p_collidableInterfaceCompositeInterface1
     Dim l_collidableInterfaceCompositeInterface As LongInt = p_collidableInterfaceCompositeInterface
     Dim l_collidableDestroyableDamageableLayer As LongInt = l_collidableInterfaceCompositeInterface
@@ -115,7 +115,7 @@ Function DamageUtil__m_debugDamage_2__pOO(ByVal this_ As LongInt, ByVal p_collid
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_putF_3__hSOS(DamageUtil__uget_logUtil(this_), jm_toString_0(l_stringBuffer), l_collidableInterfaceCompositeInterface1, DamageUtil__uget_COLLIDE(this_))
+        jm_putF_3__hSOS__xString_CollidableCompositeLayer_String(DamageUtil__uget_logUtil(this_), jm_toString_0(l_stringBuffer), l_collidableInterfaceCompositeInterface1, DamageUtil__uget_COLLIDE(this_))
         If (jexc <> 0) Then
             Return 0
         End If

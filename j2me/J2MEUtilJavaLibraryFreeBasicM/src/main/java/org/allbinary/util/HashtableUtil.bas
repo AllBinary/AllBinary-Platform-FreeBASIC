@@ -64,7 +64,7 @@ Function HashtableUtil__s_getInstance_0() As LongInt
     Return HashtableUtil__sget_instance()
     Return 0
 End Function
-Function HashtableUtil__m_putAll_2__pOO(ByVal this_ As LongInt, ByVal p_fromHashtable As LongInt, ByVal p_hashtable As LongInt) As LongInt
+Function HashtableUtil__m_putAll_2__pOO__xABHashtable_ABHashtable(ByVal this_ As LongInt, ByVal p_fromHashtable As LongInt, ByVal p_hashtable As LongInt) As LongInt
     Dim l_fromHashtable As LongInt = p_fromHashtable
     Dim l_hashtable As LongInt = p_hashtable
     Dim l_enumeration As LongInt = jm_keys_0(l_fromHashtable)
@@ -73,18 +73,18 @@ Function HashtableUtil__m_putAll_2__pOO(ByVal this_ As LongInt, ByVal p_fromHash
     End If
     Dim l_keyCanBeNull As LongInt = 0
     Dim l_valueCanBeNull As LongInt = 0
-    Do While jt(jm_hasMoreElements_1__hO(HashtableUtil__uget_enumerationUtil(this_), l_enumeration))
-        l_keyCanBeNull = jm_nextElement_1__hO(HashtableUtil__uget_enumerationUtil(this_), l_enumeration)
+    Do While jt(jm_hasMoreElements_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this_), l_enumeration))
+        l_keyCanBeNull = jm_nextElement_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this_), l_enumeration)
         If (jexc <> 0) Then
             Exit Do
         End If
-        l_valueCanBeNull = jm_get_1__hO(l_hashtable, l_keyCanBeNull)
+        l_valueCanBeNull = jm_get_1__hO__xAny(l_hashtable, l_keyCanBeNull)
         If (jexc <> 0) Then
             Exit Do
         End If
         If jt(jb((l_valueCanBeNull = 0))) Then
         Else
-            jm_put_2__hOO(l_hashtable, l_keyCanBeNull, l_valueCanBeNull)
+            jm_put_2__hOO__xAny_Any(l_hashtable, l_keyCanBeNull, l_valueCanBeNull)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -95,7 +95,7 @@ Function HashtableUtil__m_putAll_2__pOO(ByVal this_ As LongInt, ByVal p_fromHash
     End If
     Return 0
 End Function
-Function HashtableUtil__m_getKeysAsArray_1__pO(ByVal this_ As LongInt, ByVal p_hashtable As LongInt) As LongInt
+Function HashtableUtil__m_getKeysAsArray_1__pO__xABHashtable(ByVal this_ As LongInt, ByVal p_hashtable As LongInt) As LongInt
     Dim l_hashtable As LongInt = p_hashtable
     Dim l_objectArray As LongInt = jr_newArray(jm_size_0(l_hashtable))
     If (jexc <> 0) Then
@@ -106,8 +106,8 @@ Function HashtableUtil__m_getKeysAsArray_1__pO(ByVal this_ As LongInt, ByVal p_h
     If (jexc <> 0) Then
         Return 0
     End If
-    Do While jt(jm_hasMoreElements_1__hO(HashtableUtil__uget_enumerationUtil(this_), l_enumeration))
-        jr_aset(l_objectArray, jr_postinc(l_index), jm_nextElement_1__hO(HashtableUtil__uget_enumerationUtil(this_), l_enumeration))
+    Do While jt(jm_hasMoreElements_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this_), l_enumeration))
+        jr_aset(l_objectArray, jr_postinc(l_index), jm_nextElement_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this_), l_enumeration))
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -118,7 +118,7 @@ Function HashtableUtil__m_getKeysAsArray_1__pO(ByVal this_ As LongInt, ByVal p_h
     Return l_objectArray
     Return 0
 End Function
-Function HashtableUtil__m_getKeysAsList_1__pO(ByVal this_ As LongInt, ByVal p_hashtable As LongInt) As LongInt
+Function HashtableUtil__m_getKeysAsList_1__pO__xABHashtable(ByVal this_ As LongInt, ByVal p_hashtable As LongInt) As LongInt
     Dim l_hashtable As LongInt = p_hashtable
     Dim l_list As LongInt = BasicArrayListS__new_1(jm_size_0(l_hashtable))
     If (jexc <> 0) Then
@@ -128,8 +128,8 @@ Function HashtableUtil__m_getKeysAsList_1__pO(ByVal this_ As LongInt, ByVal p_ha
     If (jexc <> 0) Then
         Return 0
     End If
-    Do While jt(jm_hasMoreElements_1__hO(HashtableUtil__uget_enumerationUtil(this_), l_enumeration))
-        jm_add_1__hU(l_list, jm_nextElement_1__hO(HashtableUtil__uget_enumerationUtil(this_), l_enumeration))
+    Do While jt(jm_hasMoreElements_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this_), l_enumeration))
+        jm_add_1__hU(l_list, jm_nextElement_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this_), l_enumeration))
         If (jexc <> 0) Then
             Exit Do
         End If

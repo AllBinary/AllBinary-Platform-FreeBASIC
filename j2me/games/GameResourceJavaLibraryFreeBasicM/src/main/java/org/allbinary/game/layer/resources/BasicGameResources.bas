@@ -68,7 +68,7 @@ Function BasicGameResources__new_0() As LongInt
     End If
     Return this_
 End Function
-Function BasicGameResources__m_init_2__pSA(ByVal this_ As LongInt, ByVal p_ROOT As LongInt, ByVal p_SIZE As LongInt) As LongInt
+Function BasicGameResources__m_init_2__pSA__xString_StringA(ByVal this_ As LongInt, ByVal p_ROOT As LongInt, ByVal p_SIZE As LongInt) As LongInt
     Dim l_ROOT As LongInt = p_ROOT
     Dim l_SIZE As LongInt = p_SIZE
     Do

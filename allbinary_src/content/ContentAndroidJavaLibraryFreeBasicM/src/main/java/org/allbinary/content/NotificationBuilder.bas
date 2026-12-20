@@ -54,7 +54,7 @@ Function NotificationBuilder__new_0() As LongInt
     End If
     Return this_
 End Function
-Function NotificationBuilder__m_build_5__pOOSOO(ByVal this_ As LongInt, ByVal p_context As LongInt, ByVal p_command As LongInt, ByVal p_message As LongInt, ByVal p_integer As LongInt, ByVal p_pendingIntent As LongInt) As LongInt
+Function NotificationBuilder__m_build_5__pOOSOO__xContext_Command_String_Integer_PendingIntent(ByVal this_ As LongInt, ByVal p_context As LongInt, ByVal p_command As LongInt, ByVal p_message As LongInt, ByVal p_integer As LongInt, ByVal p_pendingIntent As LongInt) As LongInt
     Dim l_context As LongInt = p_context
     Dim l_command As LongInt = p_command
     Dim l_message As LongInt = p_message

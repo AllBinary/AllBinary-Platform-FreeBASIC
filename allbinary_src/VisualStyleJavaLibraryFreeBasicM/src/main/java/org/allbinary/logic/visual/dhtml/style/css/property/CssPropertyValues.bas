@@ -84,12 +84,12 @@ Function CssPropertyValues__init_1(ByVal this_ As LongInt, ByVal p_node As LongI
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N70629 As Boolean = True
+        Dim jfirst_N71927 As Boolean = True
         Do
-            If (Not jfirst_N70629) Then
+            If (Not jfirst_N71927) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N70629 = False
+            jfirst_N71927 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -101,7 +101,7 @@ Function CssPropertyValues__init_1(ByVal this_ As LongInt, ByVal p_node As LongI
             If (jexc <> 0) Then
                 Exit Do
             End If
-            Dim l_propertyValue As LongInt = DomNodeHelper__s_getTextNodeValue_1__hO(l_valueNode)
+            Dim l_propertyValue As LongInt = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_valueNode)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -115,7 +115,7 @@ Function CssPropertyValues__init_1(ByVal this_ As LongInt, ByVal p_node As LongI
             If (jexc <> 0) Then
                 Exit Do
             End If
-            Dim l_indexValue As LongInt = DomNodeHelper__s_getTextNodeValue_1__hO(l_indexNode)
+            Dim l_indexValue As LongInt = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_indexNode)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -134,12 +134,12 @@ Function CssPropertyValues__init_1(ByVal this_ As LongInt, ByVal p_node As LongI
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N71238 As Boolean = True
+        Dim jfirst_N72536 As Boolean = True
         Do
-            If (Not jfirst_N71238) Then
+            If (Not jfirst_N72536) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N71238 = False
+            jfirst_N72536 = False
             If (Not jt(jb((l_index < l_size2)))) Then
                 Exit Do
             End If
@@ -194,12 +194,12 @@ Function CssPropertyValues__m_toHashMap_0(ByVal this_ As LongInt) As LongInt
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N71776 As Boolean = True
+        Dim jfirst_N73074 As Boolean = True
         Do
-            If (Not jfirst_N71776) Then
+            If (Not jfirst_N73074) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N71776 = False
+            jfirst_N73074 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -240,7 +240,7 @@ Function CssPropertyValues__m_toHashMap_0(ByVal this_ As LongInt) As LongInt
     Return l_hashMap
     Return 0
 End Function
-Function CssPropertyValues__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function CssPropertyValues__m_toXmlNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     If jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) Then
         Dim l_hashMap As LongInt = jm_toHashMap_0(this_)
@@ -252,7 +252,7 @@ Function CssPropertyValues__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_do
             Return 0
         End If
     End If
-    Return ModDomHelper__s_createNameValueIndexNodes_4__hOUSO(l_document, jgetf_VALUES(CssPropertyData__s_getInstance_0()), jgetf_NAME(CssPropertyValueData__s_getInstance_0()), CssPropertyValues__uget_propertyValueVector(this_))
+    Return ModDomHelper__s_createNameValueIndexNodes_4__hOSSO(l_document, jgetf_VALUES(CssPropertyData__s_getInstance_0()), jgetf_NAME(CssPropertyValueData__s_getInstance_0()), CssPropertyValues__uget_propertyValueVector(this_))
     Return 0
 End Function
 

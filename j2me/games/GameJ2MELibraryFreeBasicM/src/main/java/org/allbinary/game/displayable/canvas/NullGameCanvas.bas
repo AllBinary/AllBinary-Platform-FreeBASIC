@@ -166,13 +166,13 @@ Function NullGameCanvas__m_unPause_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function NullGameCanvas__m_initCommands_1__pO(ByVal this_ As LongInt, ByVal p_cmdListener As LongInt) As LongInt
+Function NullGameCanvas__m_initCommands_1__pO__xCommandListener(ByVal this_ As LongInt, ByVal p_cmdListener As LongInt) As LongInt
     Dim l_cmdListener As LongInt = p_cmdListener
     jm_removeAllCommands_0(this_)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setCommandListener_1__hO(this_, l_cmdListener)
+    jm_setCommandListener_1__hO__xCommandListener(this_, l_cmdListener)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -182,7 +182,7 @@ Function NullGameCanvas__m_buildGameInit_1__pZ(ByVal this_ As LongInt, ByVal p_i
     Dim l_isProgress As LongInt = p_isProgress
     Return 0
 End Function
-Function NullGameCanvas__m_draw_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function NullGameCanvas__m_draw_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Return 0
 End Function

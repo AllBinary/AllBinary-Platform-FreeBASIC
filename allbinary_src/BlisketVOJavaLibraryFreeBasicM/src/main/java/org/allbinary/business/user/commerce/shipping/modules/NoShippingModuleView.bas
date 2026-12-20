@@ -57,7 +57,7 @@ Function NoShippingModuleView__m_toValidationInfoDoc_0(ByVal this_ As LongInt) A
     Return 0
     Return 0
 End Function
-Function NoShippingModuleView__m_toValidationInfoNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function NoShippingModuleView__m_toValidationInfoNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Return 0
     Return 0
@@ -66,14 +66,14 @@ Function NoShippingModuleView__m_toXmlDoc_0(ByVal this_ As LongInt) As LongInt
     Return 0
     Return 0
 End Function
-Function NoShippingModuleView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function NoShippingModuleView__m_toXmlNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Do
         Dim l_shippingMethodNode As LongInt = jm_createElement_1__hS(l_document, ShippingMethodData__sget_NAME())
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_appendChild_1__hU(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, ShippingMethodData__sget_NAME(), jm_getName_0(this_)))
+        jm_appendChild_1__hU(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, ShippingMethodData__sget_NAME(), jm_getName_0(this_)))
         If (jexc <> 0) Then
             Exit Do
         End If

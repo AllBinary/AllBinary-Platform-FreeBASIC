@@ -52,7 +52,7 @@ Function AllBinaryAdjustedSpriteRotationAnimation__new_5(ByVal p_sprite As LongI
     End If
     Return this_
 End Function
-Function AllBinaryAdjustedSpriteRotationAnimation__m_paintXY_3__pOII(ByVal this_ As LongInt, ByVal p_g As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
+Function AllBinaryAdjustedSpriteRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int(ByVal this_ As LongInt, ByVal p_g As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
     Dim l_g As LongInt = p_g
     Dim l_x As LongInt = p_x
     Dim l_y As LongInt = p_y
@@ -60,7 +60,7 @@ Function AllBinaryAdjustedSpriteRotationAnimation__m_paintXY_3__pOII(ByVal this_
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_paint_1__hO(this_, l_g)
+    jm_paint_1__hO__xGraphics(this_, l_g)
     If (jexc <> 0) Then
         Return 0
     End If

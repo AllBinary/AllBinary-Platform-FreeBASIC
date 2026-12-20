@@ -67,13 +67,13 @@ Function DirectoryOrIncludeFileExtensionBooleanFileVisitor__new_2(ByVal p_filter
     End If
     Return this_
 End Function
-Function DirectoryOrIncludeFileExtensionBooleanFileVisitor__m_visit_1__pO(ByVal this_ As LongInt, ByVal p_file As LongInt) As LongInt
+Function DirectoryOrIncludeFileExtensionBooleanFileVisitor__m_visit_1__pO__xAbFile(ByVal this_ As LongInt, ByVal p_file As LongInt) As LongInt
     Dim l_file As LongInt = p_file
     If jt(jm_isDirectory_0(l_file)) Then
         Return 1
     End If
     If jt(jb((jt(jb((DirectoryOrIncludeFileExtensionBooleanFileVisitor__uget_includesString(this_) = 0))) OrElse jt(jb((jm_indexOf_1__hS(jm_getAbsolutePath_0(l_file), DirectoryOrIncludeFileExtensionBooleanFileVisitor__uget_includesString(this_)) >= 0)))))) Then
-        Return IncludeFileExtensionsBooleanFileVisitor__m_visit_1__hO(this_, l_file)
+        Return IncludeFileExtensionsBooleanFileVisitor__m_visit_1__hO__xAbFile(this_, l_file)
     Else
         Return 0
     End If

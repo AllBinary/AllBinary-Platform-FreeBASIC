@@ -65,7 +65,7 @@ Function ImageAnalysis__new_0() As LongInt
     End If
     Return this_
 End Function
-Function ImageAnalysis__m_process_2__pAO(ByVal this_ As LongInt, ByVal p_bufferedImageArray As LongInt, ByVal p_colorRangeInterface As LongInt) As LongInt
+Function ImageAnalysis__m_process_2__pAO__xBufferedImageA_ColorRangeInterface(ByVal this_ As LongInt, ByVal p_bufferedImageArray As LongInt, ByVal p_colorRangeInterface As LongInt) As LongInt
     Dim l_bufferedImageArray As LongInt = p_bufferedImageArray
     Dim l_colorRangeInterface As LongInt = p_colorRangeInterface
     Dim l_commonStrings As LongInt = CommonStrings__s_getInstance_0()
@@ -140,7 +140,7 @@ Function ImageAnalysis__s_process_2__pOO(ByVal p_bufferedImage As LongInt, ByVal
                     If (jexc <> 0) Then
                         Exit Do
                     End If
-                    Dim l_colorCacheable As LongInt = jm_get_1__hO(ColorCacheFactory__s_getInstance_0(), l_keyInteger)
+                    Dim l_colorCacheable As LongInt = jm_get_1__hO__xInteger(ColorCacheFactory__s_getInstance_0(), l_keyInteger)
                     If (jexc <> 0) Then
                         Exit Do
                     End If
@@ -148,7 +148,7 @@ Function ImageAnalysis__s_process_2__pOO(ByVal p_bufferedImage As LongInt, ByVal
                     If (jexc <> 0) Then
                         Exit Do
                     End If
-                    ImageAnalysis__s_processColorRangeResults_3__hOOO(l_imageAnalysisResults, l_colorRangeInterface, l_color)
+                    ImageAnalysis__s_processColorRangeResults_3__hOOO__xImageAnalysisResults_ColorRangeInterface_Color(l_imageAnalysisResults, l_colorRangeInterface, l_color)
                     If (jexc <> 0) Then
                         Exit Do
                     End If
@@ -206,7 +206,7 @@ Function ImageAnalysis__s_processColorRangeResults_3__pOOO(ByVal p_imageAnalysis
     Dim l_imageAnalysisResults As LongInt = p_imageAnalysisResults
     Dim l_colorRangeInterface As LongInt = p_colorRangeInterface
     Dim l_color As LongInt = p_color
-    If jt(jm_isInRange_1__hO(l_colorRangeInterface, l_color)) Then
+    If jt(jm_isInRange_1__hO__xColor(l_colorRangeInterface, l_color)) Then
         jm_addMatchingPixelsChecked_0(jm_getImageColorRangeResults_0(l_imageAnalysisResults))
         If (jexc <> 0) Then
             Return 0

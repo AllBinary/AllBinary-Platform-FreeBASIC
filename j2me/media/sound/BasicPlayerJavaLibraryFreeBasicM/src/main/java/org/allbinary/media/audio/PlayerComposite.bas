@@ -65,17 +65,17 @@ Function PlayerComposite__new_2(ByVal p_player As LongInt, ByVal p_repeatTime As
     End If
     Return this_
 End Function
-Function PlayerComposite__m_addPlayerListener_1__pO(ByVal this_ As LongInt, ByVal p_playerListener As LongInt) As LongInt
+Function PlayerComposite__m_addPlayerListener_1__pO__xPlayerListener(ByVal this_ As LongInt, ByVal p_playerListener As LongInt) As LongInt
     Dim l_playerListener As LongInt = p_playerListener
-    jm_addPlayerListener_1__hO(PlayerComposite__uget_player(this_), l_playerListener)
+    jm_addPlayerListener_1__hO__xPlayerListener(PlayerComposite__uget_player(this_), l_playerListener)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function PlayerComposite__m_removePlayerListener_1__pO(ByVal this_ As LongInt, ByVal p_playerListener As LongInt) As LongInt
+Function PlayerComposite__m_removePlayerListener_1__pO__xPlayerListener(ByVal this_ As LongInt, ByVal p_playerListener As LongInt) As LongInt
     Dim l_playerListener As LongInt = p_playerListener
-    jm_removePlayerListener_1__hO(PlayerComposite__uget_player(this_), l_playerListener)
+    jm_removePlayerListener_1__hO__xPlayerListener(PlayerComposite__uget_player(this_), l_playerListener)
     If (jexc <> 0) Then
         Return 0
     End If

@@ -56,12 +56,12 @@ Function DomNodeListHelper__s_getVector_1__pO(ByVal p_nodeList As LongInt) As Lo
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N67539 As Boolean = True
+        Dim jfirst_N67641 As Boolean = True
         Do
-            If (Not jfirst_N67539) Then
+            If (Not jfirst_N67641) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N67539 = False
+            jfirst_N67641 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If

@@ -117,10 +117,10 @@ Function PlayerGameNotificationHud__new_4(ByVal p_location As LongInt, ByVal p_d
     End If
     Return this_
 End Function
-Function PlayerGameNotificationHud__m_updateMeasurement_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function PlayerGameNotificationHud__m_updateMeasurement_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Do
-        GameNotificationHud__m_updateMeasurement_1__hO(this_, l_graphics)
+        GameNotificationHud__m_updateMeasurement_1__hO__xGraphics(this_, l_graphics)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -181,7 +181,7 @@ Function PlayerGameNotificationHud__m_getPoint_2__pII(ByVal this_ As LongInt, By
     Return PlayerGameNotificationHud__uget_point(this_)
     Return 0
 End Function
-Function PlayerGameNotificationHud__m_add_4__pSOOO(ByVal this_ As LongInt, ByVal p_string As LongInt, ByVal p_seconds As LongInt, ByVal p_basicColor As LongInt, ByVal p_permanent As LongInt) As LongInt
+Function PlayerGameNotificationHud__m_add_4__pSOOO__xString_Integer_BasicColor_Boolean(ByVal this_ As LongInt, ByVal p_string As LongInt, ByVal p_seconds As LongInt, ByVal p_basicColor As LongInt, ByVal p_permanent As LongInt) As LongInt
     Dim l_string As LongInt = p_string
     Dim l_seconds As LongInt = p_seconds
     Dim l_basicColor As LongInt = p_basicColor
@@ -194,7 +194,7 @@ Function PlayerGameNotificationHud__m_add_4__pSOOO(ByVal this_ As LongInt, ByVal
                 Return 0
             End If
         End If
-        jm_add_3__hSOO(PlayerGameNotificationHud__uget_permanentGameNotification(this_), l_string, l_seconds, l_basicColor)
+        jm_add_3__hSOO__xString_Integer_BasicColor(PlayerGameNotificationHud__uget_permanentGameNotification(this_), l_string, l_seconds, l_basicColor)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -203,7 +203,7 @@ Function PlayerGameNotificationHud__m_add_4__pSOOO(ByVal this_ As LongInt, ByVal
             Return 0
         End If
     Else
-        jm_add_3__hSOO(PlayerGameNotificationHud__uget_gameNotification(this_), l_string, l_seconds, l_basicColor)
+        jm_add_3__hSOO__xString_Integer_BasicColor(PlayerGameNotificationHud__uget_gameNotification(this_), l_string, l_seconds, l_basicColor)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -270,7 +270,7 @@ Function PlayerGameNotificationHud__m_setAndRemoveProcess_0(ByVal this_ As LongI
         l_iTime = 500
     End If
     jsetf_delay(PlayerGameNotificationHud__uget_timeDelayHelper(this_), l_iTime)
-    jm_setBasicColorP_1__hO(this_, jm_removeAt_1__hI(jgetf_colorList(PlayerGameNotificationHud__uget_gameNotification(this_)), 0))
+    jm_setBasicColorP_1__hO__xBasicColor(this_, jm_removeAt_1__hI(jgetf_colorList(PlayerGameNotificationHud__uget_gameNotification(this_)), 0))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -313,7 +313,7 @@ Function PlayerGameNotificationHud__m_setNextUnremoveableProcess_0(ByVal this_ A
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setBasicColorP_1__hO(this_, jr_aget(jgetf_objectArray(jgetf_colorList(PlayerGameNotificationHud__uget_permanentGameNotification(this_))), l_index))
+    jm_setBasicColorP_1__hO__xBasicColor(this_, jr_aget(jgetf_objectArray(jgetf_colorList(PlayerGameNotificationHud__uget_permanentGameNotification(this_))), l_index))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -334,13 +334,13 @@ Function PlayerGameNotificationHud__m_clear_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function PlayerGameNotificationHud__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function PlayerGameNotificationHud__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
-    jm_process_1__hO(PlayerGameNotificationHud__uget_myFontProcessor(this_), l_graphics)
+    jm_process_1__hO__xGraphics(PlayerGameNotificationHud__uget_myFontProcessor(this_), l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If
-    GameNotificationHud__m_paintString_2__hOS(this_, l_graphics, PlayerGameNotificationHud__uget_string(this_))
+    GameNotificationHud__m_paintString_2__hOS__xGraphics_String(this_, l_graphics, PlayerGameNotificationHud__uget_string(this_))
     If (jexc <> 0) Then
         Return 0
     End If

@@ -68,11 +68,11 @@ Function RepaintBehavior__s_getInstance_0() As LongInt
     Return RepaintBehavior__sget_instance()
     Return 0
 End Function
-Function RepaintBehavior__m_repaint_1__pO(ByVal this_ As LongInt, ByVal p_canvas As LongInt) As LongInt
+Function RepaintBehavior__m_repaint_1__pO__xCanvas(ByVal this_ As LongInt, ByVal p_canvas As LongInt) As LongInt
     Dim l_canvas As LongInt = p_canvas
     Return 0
 End Function
-Function RepaintBehavior__m_onChangeRepaint_1__pO(ByVal this_ As LongInt, ByVal p_canvas As LongInt) As LongInt
+Function RepaintBehavior__m_onChangeRepaint_1__pO__xCanvas(ByVal this_ As LongInt, ByVal p_canvas As LongInt) As LongInt
     Dim l_canvas As LongInt = p_canvas
     Dim l_features As LongInt = Features__s_getInstance_0()
     If (jexc <> 0) Then

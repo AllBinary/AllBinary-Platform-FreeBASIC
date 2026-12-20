@@ -66,7 +66,7 @@ Function UnitItemArrayFactory__new_1(ByVal p_resources As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function UnitItemArrayFactory__m_createFlagItem_2__pOO(ByVal this_ As LongInt, ByVal p_flagResources As LongInt, ByVal p_layerInterfaceFactoryInterface As LongInt) As LongInt
+Function UnitItemArrayFactory__m_createFlagItem_2__pOO__xFlagGameResources_LayerInterfaceFactoryInterface(ByVal this_ As LongInt, ByVal p_flagResources As LongInt, ByVal p_layerInterfaceFactoryInterface As LongInt) As LongInt
     Dim l_flagResources As LongInt = p_flagResources
     Dim l_layerInterfaceFactoryInterface As LongInt = p_layerInterfaceFactoryInterface
     Dim l_name As LongInt = jgetf_NAME(l_flagResources)
@@ -80,10 +80,10 @@ Function UnitItemArrayFactory__m_createFlagItem_2__pOO(ByVal this_ As LongInt, B
             Return 0
         End If
     End If
-    Return jm_createNamedFlagItem_3__hOSO(this_, l_flagResources, l_name, l_layerInterfaceFactoryInterface)
+    Return jm_createNamedFlagItem_3__hOSO__xFlagGameResources_String_LayerInterfaceFactoryInterface(this_, l_flagResources, l_name, l_layerInterfaceFactoryInterface)
     Return 0
 End Function
-Function UnitItemArrayFactory__m_createNamedFlagItem_3__pOSO(ByVal this_ As LongInt, ByVal p_flagResources As LongInt, ByVal p_name As LongInt, ByVal p_layerInterfaceFactoryInterface As LongInt) As LongInt
+Function UnitItemArrayFactory__m_createNamedFlagItem_3__pOSO__xFlagGameResources_String_LayerInterfaceFactoryInterface(ByVal this_ As LongInt, ByVal p_flagResources As LongInt, ByVal p_name As LongInt, ByVal p_layerInterfaceFactoryInterface As LongInt) As LongInt
     Dim l_flagResources As LongInt = p_flagResources
     Dim l_name As LongInt = p_name
     Dim l_layerInterfaceFactoryInterface As LongInt = p_layerInterfaceFactoryInterface
@@ -110,16 +110,16 @@ Function UnitItemArrayFactory__m_getResources_0(ByVal this_ As LongInt) As LongI
     Return UnitItemArrayFactory__uget_resources(this_)
     Return 0
 End Function
-Function UnitItemArrayFactory__m_indexOf_1__pO(ByVal this_ As LongInt, ByVal p_basicGameResources As LongInt) As LongInt
+Function UnitItemArrayFactory__m_indexOf_1__pO__xBasicGameResources(ByVal this_ As LongInt, ByVal p_basicGameResources As LongInt) As LongInt
     Dim l_basicGameResources As LongInt = p_basicGameResources
     Scope
         Dim l_index As LongInt = ji((jr_alen(UnitItemArrayFactory__uget_resources(this_)) - 1))
-        Dim jfirst_N78789 As Boolean = True
+        Dim jfirst_N79033 As Boolean = True
         Do
-            If (Not jfirst_N78789) Then
+            If (Not jfirst_N79033) Then
                 l_index = ji((l_index - 1))
             End If
-            jfirst_N78789 = False
+            jfirst_N79033 = False
             If (Not jt(jb((l_index >= 0)))) Then
                 Exit Do
             End If

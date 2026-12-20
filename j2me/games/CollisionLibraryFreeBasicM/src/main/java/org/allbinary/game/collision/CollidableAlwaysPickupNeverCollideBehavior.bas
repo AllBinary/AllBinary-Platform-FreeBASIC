@@ -44,7 +44,7 @@ Function CollidableAlwaysPickupNeverCollideBehavior__new_0() As LongInt
     End If
     Return this_
 End Function
-Function CollidableAlwaysPickupNeverCollideBehavior__m_getCollisionTypeWith_1__pO(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt) As LongInt
+Function CollidableAlwaysPickupNeverCollideBehavior__m_getCollisionTypeWith_1__pO__xAllBinaryLayer(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt) As LongInt
     Dim l_layerInterface As LongInt = p_layerInterface
     Return jgetf_PICKUP(CollisionTypeFactory__s_getInstance_0())
     Return 0

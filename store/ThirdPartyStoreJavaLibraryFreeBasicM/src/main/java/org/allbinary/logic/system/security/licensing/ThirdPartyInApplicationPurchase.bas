@@ -43,12 +43,12 @@ Function ThirdPartyInApplicationPurchase__new_0() As LongInt
     End If
     Return this_
 End Function
-Function ThirdPartyInApplicationPurchase__m_isPurchased_1__pO(ByVal this_ As LongInt, ByVal p_lockableFeature As LongInt) As LongInt
+Function ThirdPartyInApplicationPurchase__m_isPurchased_1__pO__xLockableFeature(ByVal this_ As LongInt, ByVal p_lockableFeature As LongInt) As LongInt
     Dim l_lockableFeature As LongInt = p_lockableFeature
     Return 0
     Return 0
 End Function
-Function ThirdPartyInApplicationPurchase__m_onCreate_2__pOO(ByVal this_ As LongInt, ByVal p_anyType As LongInt, ByVal p_stateObject As LongInt) As LongInt
+Function ThirdPartyInApplicationPurchase__m_onCreate_2__pOO__xAny_Any(ByVal this_ As LongInt, ByVal p_anyType As LongInt, ByVal p_stateObject As LongInt) As LongInt
     Dim l_anyType As LongInt = p_anyType
     Dim l_stateObject As LongInt = p_stateObject
     Return 0
@@ -59,27 +59,27 @@ End Function
 Function ThirdPartyInApplicationPurchase__m_onStart_0(ByVal this_ As LongInt) As LongInt
     Return 0
 End Function
-Function ThirdPartyInApplicationPurchase__m_onActivityResult_3__pIIO(ByVal this_ As LongInt, ByVal p_requestCode As LongInt, ByVal p_resultCode As LongInt, ByVal p_dataObject As LongInt) As LongInt
+Function ThirdPartyInApplicationPurchase__m_onActivityResult_3__pIIO__xint_int_Any(ByVal this_ As LongInt, ByVal p_requestCode As LongInt, ByVal p_resultCode As LongInt, ByVal p_dataObject As LongInt) As LongInt
     Dim l_requestCode As LongInt = p_requestCode
     Dim l_resultCode As LongInt = p_resultCode
     Dim l_dataObject As LongInt = p_dataObject
     Return 0
 End Function
-Function ThirdPartyInApplicationPurchase__m_onSaveInstanceState_1__pO(ByVal this_ As LongInt, ByVal p_anyType As LongInt) As LongInt
+Function ThirdPartyInApplicationPurchase__m_onSaveInstanceState_1__pO__xAny(ByVal this_ As LongInt, ByVal p_anyType As LongInt) As LongInt
     Dim l_anyType As LongInt = p_anyType
     Return 0
 End Function
 Function ThirdPartyInApplicationPurchase__m_onStop_0(ByVal this_ As LongInt) As LongInt
     Return 0
 End Function
-Function ThirdPartyInApplicationPurchase__m_requestPurchase_1__pO(ByVal this_ As LongInt, ByVal p_lockableFeature As LongInt) As LongInt
+Function ThirdPartyInApplicationPurchase__m_requestPurchase_1__pO__xLockableFeature(ByVal this_ As LongInt, ByVal p_lockableFeature As LongInt) As LongInt
     Dim l_lockableFeature As LongInt = p_lockableFeature
     Return 0
 End Function
 Function ThirdPartyInApplicationPurchase__m_requestReceipts_0(ByVal this_ As LongInt) As LongInt
     Return 0
 End Function
-Function ThirdPartyInApplicationPurchase__m_add_1__pO(ByVal this_ As LongInt, ByVal p_lockableFeature As LongInt) As LongInt
+Function ThirdPartyInApplicationPurchase__m_add_1__pO__xLockableFeature(ByVal this_ As LongInt, ByVal p_lockableFeature As LongInt) As LongInt
     Dim l_lockableFeature As LongInt = p_lockableFeature
     Return 0
 End Function

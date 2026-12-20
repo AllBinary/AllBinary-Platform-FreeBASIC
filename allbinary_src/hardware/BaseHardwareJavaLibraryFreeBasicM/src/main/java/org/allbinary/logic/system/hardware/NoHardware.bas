@@ -68,12 +68,12 @@ Function NoHardware__m_toString_0(ByVal this_ As LongInt) As LongInt
     Return jr_str(!"No Hardware")
     Return 0
 End Function
-Function NoHardware__m_compareTo_1__pO(ByVal this_ As LongInt, ByVal p_hardwareInterface As LongInt) As LongInt
+Function NoHardware__m_compareTo_1__pO__xHardwareInterface(ByVal this_ As LongInt, ByVal p_hardwareInterface As LongInt) As LongInt
     Dim l_hardwareInterface As LongInt = p_hardwareInterface
     Return 1
     Return 0
 End Function
-Function NoHardware__m_difference_1__pO(ByVal this_ As LongInt, ByVal p_hardwareInterface As LongInt) As LongInt
+Function NoHardware__m_difference_1__pO__xHardwareInterface(ByVal this_ As LongInt, ByVal p_hardwareInterface As LongInt) As LongInt
     Dim l_hardwareInterface As LongInt = p_hardwareInterface
     Return jgetf_NULL_TABLE(StdUtil__s_getInstance_0())
     Return 0

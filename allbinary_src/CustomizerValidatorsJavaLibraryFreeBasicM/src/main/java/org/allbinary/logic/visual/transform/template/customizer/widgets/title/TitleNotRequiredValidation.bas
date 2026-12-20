@@ -114,7 +114,7 @@ Function TitleNotRequiredValidation__m_isValid_0(ByVal this_ As LongInt) As Long
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_appendboolean_1__hO(l_stringBuffer, l_valid)
+            jm_appendboolean_1__hO__xBoolean(l_stringBuffer, l_valid)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -175,7 +175,7 @@ Function TitleNotRequiredValidation__m_toValidationInfoDoc_0(ByVal this_ As Long
     Return 0
     Return 0
 End Function
-Function TitleNotRequiredValidation__m_toValidationInfoNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function TitleNotRequiredValidation__m_toValidationInfoNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Return 0
     Return 0

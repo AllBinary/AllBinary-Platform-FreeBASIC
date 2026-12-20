@@ -52,7 +52,7 @@ Function BasicArrayListPool__m_clear_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function BasicArrayListPool__m_remove_1__pO(ByVal this_ As LongInt, ByVal p_key As LongInt) As LongInt
+Function BasicArrayListPool__m_remove_1__pO__xAny(ByVal this_ As LongInt, ByVal p_key As LongInt) As LongInt
     Dim l_key As LongInt = p_key
     Dim l_size As LongInt = jm_size_0(BasicArrayListPool__uget_buffers(this_))
     If (jexc <> 0) Then
@@ -61,11 +61,11 @@ Function BasicArrayListPool__m_remove_1__pO(ByVal this_ As LongInt, ByVal p_key 
     If jt(jb((l_size > 0))) Then
         Return jm_removeAt_1__hI(BasicArrayListPool__uget_buffers(this_), ji((l_size - 1)))
     Else
-        Return jm_getInstance_1__hO(BasicArrayListPool__uget_cacheableInterfaceFactoryInterface(this_), l_key)
+        Return jm_getInstance_1__hO__xAny(BasicArrayListPool__uget_cacheableInterfaceFactoryInterface(this_), l_key)
     End If
     Return 0
 End Function
-Function BasicArrayListPool__m_addAll_1__pO(ByVal this_ As LongInt, ByVal p_usedList As LongInt) As LongInt
+Function BasicArrayListPool__m_addAll_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_usedList As LongInt) As LongInt
     Dim l_usedList As LongInt = p_usedList
     Scope
         Dim l_index As LongInt = jm_size_0(l_usedList)
@@ -79,7 +79,7 @@ Function BasicArrayListPool__m_addAll_1__pO(ByVal this_ As LongInt, ByVal p_used
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_add_1__hO(this_, l_anyType)
+            jm_add_1__hO__xCacheableInterface(this_, l_anyType)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -94,7 +94,7 @@ Function BasicArrayListPool__m_addAll_1__pO(ByVal this_ As LongInt, ByVal p_used
     End If
     Return 0
 End Function
-Function BasicArrayListPool__m_releaseUsedBackToPool_1__pO(ByVal this_ As LongInt, ByVal p_usedList As LongInt) As LongInt
+Function BasicArrayListPool__m_releaseUsedBackToPool_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_usedList As LongInt) As LongInt
     Dim l_usedList As LongInt = p_usedList
     Scope
         Dim l_index As LongInt = jm_size_0(l_usedList)
@@ -113,7 +113,7 @@ Function BasicArrayListPool__m_releaseUsedBackToPool_1__pO(ByVal this_ As LongIn
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                jm_add_1__hO(this_, l_list)
+                jm_add_1__hO__xBasicArrayListCacheable(this_, l_list)
                 If (jexc <> 0) Then
                     Exit Do
                 End If

@@ -197,11 +197,11 @@ Function SqlConnectionPool__m_get_1__pS(ByVal this_ As LongInt, ByVal p_url As L
                         Exit Do
                     End If
                     If jt(jnot(jm_isClosed_0(l_sqlConnection))) Then
-                        jm_remove_1__hO(l_connectionVector, l_sqlConnection)
+                        jm_remove_1__hO__xConnection(l_connectionVector, l_sqlConnection)
                         If (jexc <> 0) Then
                             Exit Do
                         End If
-                        jm_put_2__hSO(SqlConnectionPool__uget_connectionHashMap(this_), l_url, l_connectionVector)
+                        jm_put_2__hSO__xString_BasicArrayList(SqlConnectionPool__uget_connectionHashMap(this_), l_url, l_connectionVector)
                         If (jexc <> 0) Then
                             Exit Do
                         End If
@@ -269,7 +269,7 @@ Function SqlConnectionPool__m_get_1__pS(ByVal this_ As LongInt, ByVal p_url As L
     Return DriverManager__s_getConnection_1__hS(l_url)
     Return 0
 End Function
-Function SqlConnectionPool__m_add_2__pSO(ByVal this_ As LongInt, ByVal p_url As LongInt, ByVal p_sqlConnection As LongInt) As LongInt
+Function SqlConnectionPool__m_add_2__pSO__xString_Connection(ByVal this_ As LongInt, ByVal p_url As LongInt, ByVal p_sqlConnection As LongInt) As LongInt
     Dim l_url As LongInt = p_url
     Dim l_sqlConnection As LongInt = p_sqlConnection
     If jt(jnot(jm_isClosed_0(l_sqlConnection))) Then
@@ -283,7 +283,7 @@ Function SqlConnectionPool__m_add_2__pSO(ByVal this_ As LongInt, ByVal p_url As 
             If (jexc <> 0) Then
                 Return 0
             End If
-            jm_add_1__hO(l_connectionVector, l_sqlConnection)
+            jm_add_1__hO__xConnection(l_connectionVector, l_sqlConnection)
             If (jexc <> 0) Then
                 Return 0
             End If
@@ -298,11 +298,11 @@ Function SqlConnectionPool__m_add_2__pSO(ByVal this_ As LongInt, ByVal p_url As 
                     Return 0
                 End If
             End If
-            jm_add_1__hO(l_connectionVector, l_sqlConnection)
+            jm_add_1__hO__xConnection(l_connectionVector, l_sqlConnection)
             If (jexc <> 0) Then
                 Return 0
             End If
-            jm_put_2__hSO(SqlConnectionPool__uget_connectionHashMap(this_), l_url, l_connectionVector)
+            jm_put_2__hSO__xString_BasicArrayList(SqlConnectionPool__uget_connectionHashMap(this_), l_url, l_connectionVector)
             If (jexc <> 0) Then
                 Return 0
             End If

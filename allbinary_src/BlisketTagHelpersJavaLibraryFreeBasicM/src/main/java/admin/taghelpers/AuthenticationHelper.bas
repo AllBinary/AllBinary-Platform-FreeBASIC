@@ -337,7 +337,7 @@ Function AuthenticationHelper__m_isAuthenticated_0(ByVal this_ As LongInt) As Lo
     End If
     Return 0
 End Function
-Function AuthenticationHelper__m_isAuthenticationSessionValid_1__pO(ByVal this_ As LongInt, ByVal p_roles As LongInt) As LongInt
+Function AuthenticationHelper__m_isAuthenticationSessionValid_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_roles As LongInt) As LongInt
     Dim l_roles As LongInt = p_roles
     Do
         If jt(jb((AuthenticationHelper__uget_role(this_) <> 0))) Then
@@ -354,12 +354,12 @@ Function AuthenticationHelper__m_isAuthenticationSessionValid_1__pO(ByVal this_ 
                     Dim l_size As LongInt = jr_alen(l_basicUserRoleArray)
                     Scope
                         Dim l_index As LongInt = 0
-                        Dim jfirst_N76171 As Boolean = True
+                        Dim jfirst_N76273 As Boolean = True
                         Do
-                            If (Not jfirst_N76171) Then
+                            If (Not jfirst_N76273) Then
                                 l_index = ji((l_index + 1))
                             End If
-                            jfirst_N76171 = False
+                            jfirst_N76273 = False
                             If (Not jt(jb((l_index < l_size)))) Then
                                 Exit Do
                             End If
@@ -367,7 +367,7 @@ Function AuthenticationHelper__m_isAuthenticationSessionValid_1__pO(ByVal this_ 
                             If (jexc <> 0) Then
                                 Exit Do
                             End If
-                            If jt(jm_equals_1__hO(l_basicUserRole, l_mustBeOfRole)) Then
+                            If jt(jm_equals_1__hO__xBasicUserRole(l_basicUserRole, l_mustBeOfRole)) Then
                                 If jt(jm_equals_1__hU(l_basicUserRole, jgetf_CUSTOMER(UserRoleFactory__s_getInstance_0()))) Then
                                     Dim l_userEntityInterface As LongInt = UserEntityFactory__s_getInstance_0()
                                     If (jexc <> 0) Then
@@ -420,12 +420,12 @@ Function AuthenticationHelper__m_isAuthenticationSessionValid_1__pO(ByVal this_ 
 End Function
 Function AuthenticationHelper__m_nextAttempt_0(ByVal this_ As LongInt) As LongInt
     If jt(jb((jt(jb((AuthenticationHelper__uget_attemptsInteger(this_) <> 0))) AndAlso jt(jb((jm_intValue_0(AuthenticationHelper__uget_attemptsInteger(this_)) > 0)))))) Then
-        jm_setAttempts_1__hO(AuthenticationHelper__uget_weblisketSession(this_), Integer__new_1(ji((jm_intValue_0(AuthenticationHelper__uget_attemptsInteger(this_)) + 1))))
+        jm_setAttempts_1__hO__xInteger(AuthenticationHelper__uget_weblisketSession(this_), Integer__new_1(ji((jm_intValue_0(AuthenticationHelper__uget_attemptsInteger(this_)) + 1))))
         If (jexc <> 0) Then
             Return 0
         End If
     Else
-        jm_setAttempts_1__hO(AuthenticationHelper__uget_weblisketSession(this_), Integer__new_1(1))
+        jm_setAttempts_1__hO__xInteger(AuthenticationHelper__uget_weblisketSession(this_), Integer__new_1(1))
         If (jexc <> 0) Then
             Return 0
         End If
@@ -458,7 +458,7 @@ Function AuthenticationHelper__m_processIfNewLogin_2__pSS(ByVal this_ As LongInt
                     Exit Do
                 End If
                 If jt(jm_booleanValue_0(jm_isSessionValid_0(l_userInterface))) Then
-                    jm_setAttempts_1__hO(AuthenticationHelper__uget_weblisketSession(this_), Integer__new_1(0))
+                    jm_setAttempts_1__hO__xInteger(AuthenticationHelper__uget_weblisketSession(this_), Integer__new_1(0))
                     If (jexc <> 0) Then
                         Exit Do
                     End If

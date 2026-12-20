@@ -59,7 +59,7 @@ Function AnimationFrameToImageUtil__s_getInstance_0() As LongInt
     Return AnimationFrameToImageUtil__sget_instance()
     Return 0
 End Function
-Function AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO(ByVal this_ As LongInt, ByVal p_width As LongInt, ByVal p_height As LongInt, ByVal p_animationInterface As LongInt) As LongInt
+Function AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO__xint_int_Animation(ByVal this_ As LongInt, ByVal p_width As LongInt, ByVal p_height As LongInt, ByVal p_animationInterface As LongInt) As LongInt
     Dim l_width As LongInt = p_width
     Dim l_height As LongInt = p_height
     Dim l_animationInterface As LongInt = p_animationInterface
@@ -77,7 +77,7 @@ Function AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO(ByVal this_ A
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_paintXY_3__hOII(l_animationInterface, l_graphics, 0, 0)
+    jm_paintXY_3__hOII__xGraphics_int_int(l_animationInterface, l_graphics, 0, 0)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -88,7 +88,7 @@ Function AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO(ByVal this_ A
     Return l_image
     Return 0
 End Function
-Function AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO(ByVal this_ As LongInt, ByVal p_width As LongInt, ByVal p_height As LongInt, ByVal p_animationInterface As LongInt) As LongInt
+Function AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO__xint_int_Animation(ByVal this_ As LongInt, ByVal p_width As LongInt, ByVal p_height As LongInt, ByVal p_animationInterface As LongInt) As LongInt
     Dim l_width As LongInt = p_width
     Dim l_height As LongInt = p_height
     Dim l_animationInterface As LongInt = p_animationInterface
@@ -100,7 +100,7 @@ Function AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO(ByVal this_ As LongI
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_paintXY_3__hOII(l_animationInterface, l_graphics, 0, 0)
+    jm_paintXY_3__hOII__xGraphics_int_int(l_animationInterface, l_graphics, 0, 0)
     If (jexc <> 0) Then
         Return 0
     End If

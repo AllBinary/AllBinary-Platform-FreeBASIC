@@ -45,7 +45,7 @@ Function VectorExplosionAnimationFactory__init_2(ByVal this_ As LongInt, ByVal p
     End If
     VectorExplosionAnimationFactory__initFields(this_)
     VectorExplosionAnimationFactory__uset_animationBehaviorFactory(this_, l_animationBehaviorFactory)
-    jm_setBasicColorP_1__hO(this_, l_basicColor)
+    jm_setBasicColorP_1__hO__xBasicColor(this_, l_basicColor)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -60,7 +60,7 @@ Function VectorExplosionAnimationFactory__new_2(ByVal p_basicColor As LongInt, B
     End If
     Return this_
 End Function
-Function VectorExplosionAnimationFactory__m_getInstanceAnimation_1__pO(ByVal this_ As LongInt, ByVal p_animationInterface As LongInt) As LongInt
+Function VectorExplosionAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation(ByVal this_ As LongInt, ByVal p_animationInterface As LongInt) As LongInt
     Dim l_animationInterface As LongInt = p_animationInterface
     Dim l_vectorRotationAnimationInterface As LongInt = l_animationInterface
     Dim l_frame As LongInt = jm_getFrame_0(l_vectorRotationAnimationInterface)
@@ -78,7 +78,7 @@ Function VectorExplosionAnimationFactory__m_getInstanceAnimation_1__pO(ByVal thi
     Return VectorRotationAnimation__new_3(l_points, jm_getBasicColorP_0(this_), jm_getOrCreateInstance_0(VectorExplosionAnimationFactory__uget_animationBehaviorFactory(this_)))
     Return 0
 End Function
-Function VectorExplosionAnimationFactory__m_setBasicColorP_1__pO(ByVal this_ As LongInt, ByVal p_basicColor As LongInt) As LongInt
+Function VectorExplosionAnimationFactory__m_setBasicColorP_1__pO__xBasicColor(ByVal this_ As LongInt, ByVal p_basicColor As LongInt) As LongInt
     Dim l_basicColor As LongInt = p_basicColor
     VectorExplosionAnimationFactory__uset_basicColor(this_, l_basicColor)
     Return 0

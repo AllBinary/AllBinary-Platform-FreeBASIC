@@ -62,11 +62,11 @@ Function GenericProfileActionJPanel__m_updateProfileActionUI_0(ByVal this_ As Lo
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_set_1__hO(JTreeInterfaceFactory__s_getInstance_0(), l_genericProfileActionScriptJPanel)
+    jm_set_1__hO__xGenericProfileActionScriptJPanel(JTreeInterfaceFactory__s_getInstance_0(), l_genericProfileActionScriptJPanel)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setGenericProfileActionScriptJPanel_1__hO(this_, l_genericProfileActionScriptJPanel)
+    jm_setGenericProfileActionScriptJPanel_1__hO__xGenericProfileActionScriptJPanel(this_, l_genericProfileActionScriptJPanel)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -100,7 +100,7 @@ Function GenericProfileActionJPanel__m_getGenericProfileAction_0(ByVal this_ As 
     Return GenericProfileActionJPanel__uget_genericProfileAction(this_)
     Return 0
 End Function
-Function GenericProfileActionJPanel__m_setGenericProfileAction_1__pO(ByVal this_ As LongInt, ByVal p_genericProfileAction As LongInt) As LongInt
+Function GenericProfileActionJPanel__m_setGenericProfileAction_1__pO__xGenericProfileAction(ByVal this_ As LongInt, ByVal p_genericProfileAction As LongInt) As LongInt
     Dim l_genericProfileAction As LongInt = p_genericProfileAction
     GenericProfileActionJPanel__uset_genericProfileAction(this_, l_genericProfileAction)
     Return 0
@@ -109,7 +109,7 @@ Function GenericProfileActionJPanel__m_getGenericProfileActionScriptJPanel_0(ByV
     Return GenericProfileActionJPanel__uget_genericProfileActionScriptJPanel(this_)
     Return 0
 End Function
-Function GenericProfileActionJPanel__m_setGenericProfileActionScriptJPanel_1__pO(ByVal this_ As LongInt, ByVal p_genericProfileActionScriptJPanel As LongInt) As LongInt
+Function GenericProfileActionJPanel__m_setGenericProfileActionScriptJPanel_1__pO__xGenericProfileActionScriptJPanel(ByVal this_ As LongInt, ByVal p_genericProfileActionScriptJPanel As LongInt) As LongInt
     Dim l_genericProfileActionScriptJPanel As LongInt = p_genericProfileActionScriptJPanel
     GenericProfileActionJPanel__uset_genericProfileActionScriptJPanel(this_, l_genericProfileActionScriptJPanel)
     Return 0
@@ -139,19 +139,19 @@ Function GenericProfileActionJPanel__m_initComponents_0(ByVal this_ As LongInt) 
     If (jexc <> 0) Then
         Return 0
     End If
-    GenericProfileActionJPanel__u_setMinimumSize_1__hO(this_, Dimension__new_2(440, 275))
+    GenericProfileActionJPanel__u_setMinimumSize_1__hO__xDimension(this_, Dimension__new_2(440, 275))
     If (jexc <> 0) Then
         Return 0
     End If
-    GenericProfileActionJPanel__u_setPreferredSize_1__hO(this_, Dimension__new_2(440, 275))
+    GenericProfileActionJPanel__u_setPreferredSize_1__hO__xDimension(this_, Dimension__new_2(440, 275))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setPreferredSize_1__hO(GenericProfileActionJPanel__uget_genericProfileActionScriptJScrollPane(this_), Dimension__new_2(474, 270))
+    jm_setPreferredSize_1__hO__xDimension(GenericProfileActionJPanel__uget_genericProfileActionScriptJScrollPane(this_), Dimension__new_2(474, 270))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setMinimumSize_1__hO(GenericProfileActionJPanel__uget_blankProfileActionScriptJPanel(this_), Dimension__new_2(400, 200))
+    jm_setMinimumSize_1__hO__xDimension(GenericProfileActionJPanel__uget_blankProfileActionScriptJPanel(this_), Dimension__new_2(400, 200))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -159,7 +159,7 @@ Function GenericProfileActionJPanel__m_initComponents_0(ByVal this_ As LongInt) 
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setLayout_1__hO(GenericProfileActionJPanel__uget_blankProfileActionScriptJPanel(this_), l_blankProfileActionScriptJPanelLayout)
+    jm_setLayout_1__hO__xGroupLayout(GenericProfileActionJPanel__uget_blankProfileActionScriptJPanel(this_), l_blankProfileActionScriptJPanelLayout)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -183,7 +183,7 @@ Function GenericProfileActionJPanel__m_initComponents_0(ByVal this_ As LongInt) 
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addActionListener_1__hO(GenericProfileActionJPanel__uget_newColorAtJButton(this_), GenericProfileActionJPanel_1__new_1(this_))
+    jm_addActionListener_1__hO__xActionListener(GenericProfileActionJPanel__uget_newColorAtJButton(this_), GenericProfileActionJPanel_1__new_1(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -191,7 +191,7 @@ Function GenericProfileActionJPanel__m_initComponents_0(ByVal this_ As LongInt) 
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addActionListener_1__hO(GenericProfileActionJPanel__uget_newTimeIntervalJButton(this_), GenericProfileActionJPanel_2__new_1(this_))
+    jm_addActionListener_1__hO__xActionListener(GenericProfileActionJPanel__uget_newTimeIntervalJButton(this_), GenericProfileActionJPanel_2__new_1(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -199,7 +199,7 @@ Function GenericProfileActionJPanel__m_initComponents_0(ByVal this_ As LongInt) 
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addActionListener_1__hO(GenericProfileActionJPanel__uget_newAlwaysJButton(this_), GenericProfileActionJPanel_3__new_1(this_))
+    jm_addActionListener_1__hO__xActionListener(GenericProfileActionJPanel__uget_newAlwaysJButton(this_), GenericProfileActionJPanel_3__new_1(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -207,27 +207,27 @@ Function GenericProfileActionJPanel__m_initComponents_0(ByVal this_ As LongInt) 
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setLayout_1__hO(this_, l_layout)
+    jm_setLayout_1__hO__xGroupLayout(this_, l_layout)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setHorizontalGroup_1__hU(l_layout, jm_addComponent_4__hOUII(jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addContainerGap_2__hII(jm_addComponent_1__hO(jm_addPreferredGap_1__hU(jm_addComponent_1__hO(jm_addPreferredGap_1__hU(jm_addComponent_1__hO(jm_addPreferredGap_1__hU(jm_addComponent_1__hO(jm_createSequentialGroup_0(l_layout), GenericProfileActionJPanel__uget_ifJLabel(this_)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), GenericProfileActionJPanel__uget_newColorAtJButton(this_)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), GenericProfileActionJPanel__uget_newTimeIntervalJButton(this_)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), GenericProfileActionJPanel__uget_newAlwaysJButton(this_)), 61, Short__sget_MAX_VALUE())), GenericProfileActionJPanel__uget_genericProfileActionScriptJScrollPane(this_), GroupLayout__sget_DEFAULT_SIZE(), 440, Short__sget_MAX_VALUE()))
+    jm_setHorizontalGroup_1__hU(l_layout, jm_addComponent_4__hOUII(jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addContainerGap_2__hII(jm_addComponent_1__hO__xJButton(jm_addPreferredGap_1__hU(jm_addComponent_1__hO__xJButton(jm_addPreferredGap_1__hU(jm_addComponent_1__hO__xJButton(jm_addPreferredGap_1__hU(jm_addComponent_1__hO__xJLabel(jm_createSequentialGroup_0(l_layout), GenericProfileActionJPanel__uget_ifJLabel(this_)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), GenericProfileActionJPanel__uget_newColorAtJButton(this_)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), GenericProfileActionJPanel__uget_newTimeIntervalJButton(this_)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), GenericProfileActionJPanel__uget_newAlwaysJButton(this_)), 61, Short__sget_MAX_VALUE())), GenericProfileActionJPanel__uget_genericProfileActionScriptJScrollPane(this_), GroupLayout__sget_DEFAULT_SIZE(), 440, Short__sget_MAX_VALUE()))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setVerticalGroup_1__hU(l_layout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addComponent_4__hOUII(jm_addPreferredGap_1__hU(jm_addGroup_1__hU(jm_createSequentialGroup_0(l_layout), jm_addComponent_1__hO(jm_addComponent_1__hO(jm_addComponent_1__hO(jm_addComponent_4__hOUIU(jm_createParallelGroup_1__hU(l_layout, jgetf_BASELINE(GroupLayout__sget_Alignment())), GenericProfileActionJPanel__uget_ifJLabel(this_), GroupLayout__sget_PREFERRED_SIZE(), 14, GroupLayout__sget_PREFERRED_SIZE()), GenericProfileActionJPanel__uget_newColorAtJButton(this_)), GenericProfileActionJPanel__uget_newTimeIntervalJButton(this_)), GenericProfileActionJPanel__uget_newAlwaysJButton(this_))), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), GenericProfileActionJPanel__uget_genericProfileActionScriptJScrollPane(this_), GroupLayout__sget_DEFAULT_SIZE(), 246, Short__sget_MAX_VALUE())))
+    jm_setVerticalGroup_1__hU(l_layout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addComponent_4__hOUII(jm_addPreferredGap_1__hU(jm_addGroup_1__hU(jm_createSequentialGroup_0(l_layout), jm_addComponent_1__hO__xJButton(jm_addComponent_1__hO__xJButton(jm_addComponent_1__hO__xJButton(jm_addComponent_4__hOUIU(jm_createParallelGroup_1__hU(l_layout, jgetf_BASELINE(GroupLayout__sget_Alignment())), GenericProfileActionJPanel__uget_ifJLabel(this_), GroupLayout__sget_PREFERRED_SIZE(), 14, GroupLayout__sget_PREFERRED_SIZE()), GenericProfileActionJPanel__uget_newColorAtJButton(this_)), GenericProfileActionJPanel__uget_newTimeIntervalJButton(this_)), GenericProfileActionJPanel__uget_newAlwaysJButton(this_))), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), GenericProfileActionJPanel__uget_genericProfileActionScriptJScrollPane(this_), GroupLayout__sget_DEFAULT_SIZE(), 246, Short__sget_MAX_VALUE())))
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function GenericProfileActionJPanel__m_newTimeIntervalJButtonActionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function GenericProfileActionJPanel__m_newTimeIntervalJButtonActionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     jm_putF_3__hSOS(GenericProfileActionJPanel__uget_logUtil(this_), jr_str(!"New Time Interval Action Condition"), this_, jr_str(!"newTimeIntervalJButtonActionPerformed"))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addCondition_1__hO(jm_getGenericProfileActionScript_0(jm_getGenericProfileAction_0(this_)), TimeIntervalActionScriptCondition__new_0())
+    jm_addCondition_1__hO__xProfileActionScriptConditionInterface(jm_getGenericProfileActionScript_0(jm_getGenericProfileAction_0(this_)), TimeIntervalActionScriptCondition__new_0())
     If (jexc <> 0) Then
         Return 0
     End If
@@ -237,13 +237,13 @@ Function GenericProfileActionJPanel__m_newTimeIntervalJButtonActionPerformed_1__
     End If
     Return 0
 End Function
-Function GenericProfileActionJPanel__m_newAlwaysJButtonActionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function GenericProfileActionJPanel__m_newAlwaysJButtonActionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     jm_putF_3__hSOS(GenericProfileActionJPanel__uget_logUtil(this_), jr_str(!"New EveryTime Action Condition"), this_, jr_str(!"newEveryTimeJButtonActionPerformed"))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addCondition_1__hO(jm_getGenericProfileActionScript_0(jm_getGenericProfileAction_0(this_)), AlwaysActionScriptCondition__new_0())
+    jm_addCondition_1__hO__xProfileActionScriptConditionInterface(jm_getGenericProfileActionScript_0(jm_getGenericProfileAction_0(this_)), AlwaysActionScriptCondition__new_0())
     If (jexc <> 0) Then
         Return 0
     End If
@@ -253,13 +253,13 @@ Function GenericProfileActionJPanel__m_newAlwaysJButtonActionPerformed_1__pO(ByV
     End If
     Return 0
 End Function
-Function GenericProfileActionJPanel__m_newColorAtJButtonActionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function GenericProfileActionJPanel__m_newColorAtJButtonActionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     jm_putF_3__hSOS(GenericProfileActionJPanel__uget_logUtil(this_), jr_str(!"New Color At Action Condition"), this_, jr_str(!"newColorAtJButtonActionPerformed"))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addCondition_1__hO(jm_getGenericProfileActionScript_0(jm_getGenericProfileAction_0(this_)), ColorAtActionScriptCondition__new_0())
+    jm_addCondition_1__hO__xProfileActionScriptConditionInterface(jm_getGenericProfileActionScript_0(jm_getGenericProfileAction_0(this_)), ColorAtActionScriptCondition__new_0())
     If (jexc <> 0) Then
         Return 0
     End If
@@ -291,9 +291,9 @@ Function GenericProfileActionJPanel_1__new_1(ByVal p_jouter As LongInt) As LongI
     End If
     Return this_
 End Function
-Function GenericProfileActionJPanel_1__m_actionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function GenericProfileActionJPanel_1__m_actionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
-    GenericProfileActionJPanel_1__u_newColorAtJButtonActionPerformed_1__hU(this_, l_evt)
+    GenericProfileActionJPanel_1__u_newColorAtJButtonActionPerformed_1__hU__xActionEvent(this_, l_evt)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -321,9 +321,9 @@ Function GenericProfileActionJPanel_2__new_1(ByVal p_jouter As LongInt) As LongI
     End If
     Return this_
 End Function
-Function GenericProfileActionJPanel_2__m_actionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function GenericProfileActionJPanel_2__m_actionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
-    GenericProfileActionJPanel_2__u_newTimeIntervalJButtonActionPerformed_1__hU(this_, l_evt)
+    GenericProfileActionJPanel_2__u_newTimeIntervalJButtonActionPerformed_1__hU__xActionEvent(this_, l_evt)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -351,9 +351,9 @@ Function GenericProfileActionJPanel_3__new_1(ByVal p_jouter As LongInt) As LongI
     End If
     Return this_
 End Function
-Function GenericProfileActionJPanel_3__m_actionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function GenericProfileActionJPanel_3__m_actionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
-    GenericProfileActionJPanel_3__u_newAlwaysJButtonActionPerformed_1__hU(this_, l_evt)
+    GenericProfileActionJPanel_3__u_newAlwaysJButtonActionPerformed_1__hU__xActionEvent(this_, l_evt)
     If (jexc <> 0) Then
         Return 0
     End If

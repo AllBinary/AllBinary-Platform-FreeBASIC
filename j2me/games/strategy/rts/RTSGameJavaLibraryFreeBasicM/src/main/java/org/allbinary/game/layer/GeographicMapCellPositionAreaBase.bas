@@ -75,7 +75,7 @@ Function GeographicMapCellPositionAreaBase__m_getSurroundingGeographicMapCellPos
     End If
     Return 0
 End Function
-Function GeographicMapCellPositionAreaBase__m_update_1__pO(ByVal this_ As LongInt, ByVal p_geographicMapInterface As LongInt) As LongInt
+Function GeographicMapCellPositionAreaBase__m_update_1__pO__xBasicGeographicMap(ByVal this_ As LongInt, ByVal p_geographicMapInterface As LongInt) As LongInt
     Dim l_geographicMapInterface As LongInt = p_geographicMapInterface
     jthrow(RuntimeException__new_0())
     If (jexc <> 0) Then

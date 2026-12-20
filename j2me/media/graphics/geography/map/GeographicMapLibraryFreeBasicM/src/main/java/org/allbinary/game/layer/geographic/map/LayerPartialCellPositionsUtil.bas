@@ -54,7 +54,7 @@ Function LayerPartialCellPositionsUtil__new_0() As LongInt
     End If
     Return this_
 End Function
-Function LayerPartialCellPositionsUtil__m_getAll_3__pOOO(ByVal this_ As LongInt, ByVal p_geographicMapInterface As LongInt, ByVal p_layerInterface As LongInt, ByVal p_reusableList As LongInt) As LongInt
+Function LayerPartialCellPositionsUtil__m_getAll_3__pOOO__xBasicGeographicMap_AllBinaryLayer_BasicArrayList(ByVal this_ As LongInt, ByVal p_geographicMapInterface As LongInt, ByVal p_layerInterface As LongInt, ByVal p_reusableList As LongInt) As LongInt
     Dim l_geographicMapInterface As LongInt = p_geographicMapInterface
     Dim l_layerInterface As LongInt = p_layerInterface
     Dim l_reusableList As LongInt = p_reusableList
@@ -79,25 +79,25 @@ Function LayerPartialCellPositionsUtil__m_getAll_3__pOOO(ByVal this_ As LongInt,
         Return 0
     End If
     If jt(jb((l_topLeftGeographicMapCellPosition <> SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()))) Then
-        jm_add_1__hO(l_reusableList, l_topLeftGeographicMapCellPosition)
+        jm_add_1__hO__xGeographicMapCellPosition(l_reusableList, l_topLeftGeographicMapCellPosition)
         If (jexc <> 0) Then
             Return 0
         End If
     End If
     If jt(jb((jt(jb((l_topRightGeographicMapCellPosition <> SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()))) AndAlso jt(jb((l_topLeftGeographicMapCellPosition <> l_topRightGeographicMapCellPosition)))))) Then
-        jm_add_1__hO(l_reusableList, l_topRightGeographicMapCellPosition)
+        jm_add_1__hO__xGeographicMapCellPosition(l_reusableList, l_topRightGeographicMapCellPosition)
         If (jexc <> 0) Then
             Return 0
         End If
     End If
-    If jt(jb((jt(jb((l_bottomLeftGeographicMapCellPosition <> SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()))) AndAlso jt(jnot(jm_contains_1__hO(l_reusableList, l_bottomLeftGeographicMapCellPosition)))))) Then
-        jm_add_1__hO(l_reusableList, l_bottomLeftGeographicMapCellPosition)
+    If jt(jb((jt(jb((l_bottomLeftGeographicMapCellPosition <> SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()))) AndAlso jt(jnot(jm_contains_1__hO__xGeographicMapCellPosition(l_reusableList, l_bottomLeftGeographicMapCellPosition)))))) Then
+        jm_add_1__hO__xGeographicMapCellPosition(l_reusableList, l_bottomLeftGeographicMapCellPosition)
         If (jexc <> 0) Then
             Return 0
         End If
     End If
-    If jt(jb((jt(jb((l_bottomRightGeographicMapCellPosition <> SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()))) AndAlso jt(jnot(jm_contains_1__hO(l_reusableList, l_bottomRightGeographicMapCellPosition)))))) Then
-        jm_add_1__hO(l_reusableList, l_bottomRightGeographicMapCellPosition)
+    If jt(jb((jt(jb((l_bottomRightGeographicMapCellPosition <> SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()))) AndAlso jt(jnot(jm_contains_1__hO__xGeographicMapCellPosition(l_reusableList, l_bottomRightGeographicMapCellPosition)))))) Then
+        jm_add_1__hO__xGeographicMapCellPosition(l_reusableList, l_bottomRightGeographicMapCellPosition)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -105,7 +105,7 @@ Function LayerPartialCellPositionsUtil__m_getAll_3__pOOO(ByVal this_ As LongInt,
     Return l_reusableList
     Return 0
 End Function
-Function LayerPartialCellPositionsUtil__m_getAllDXY_5__pOOIIO(ByVal this_ As LongInt, ByVal p_geographicMapInterface As LongInt, ByVal p_layerInterface As LongInt, ByVal p_dx As LongInt, ByVal p_dy As LongInt, ByVal p_reusableList As LongInt) As LongInt
+Function LayerPartialCellPositionsUtil__m_getAllDXY_5__pOOIIO__xBasicGeographicMap_AllBinaryLayer_int_int_BasicArrayList(ByVal this_ As LongInt, ByVal p_geographicMapInterface As LongInt, ByVal p_layerInterface As LongInt, ByVal p_dx As LongInt, ByVal p_dy As LongInt, ByVal p_reusableList As LongInt) As LongInt
     Dim l_geographicMapInterface As LongInt = p_geographicMapInterface
     Dim l_layerInterface As LongInt = p_layerInterface
     Dim l_dx As LongInt = p_dx
@@ -132,25 +132,25 @@ Function LayerPartialCellPositionsUtil__m_getAllDXY_5__pOOIIO(ByVal this_ As Lon
         Return 0
     End If
     If jt(jb((l_topLeftGeographicMapCellPosition <> SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()))) Then
-        jm_add_1__hO(l_reusableList, l_topLeftGeographicMapCellPosition)
+        jm_add_1__hO__xGeographicMapCellPosition(l_reusableList, l_topLeftGeographicMapCellPosition)
         If (jexc <> 0) Then
             Return 0
         End If
     End If
     If jt(jb((jt(jb((l_topRightGeographicMapCellPosition <> SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()))) AndAlso jt(jb((l_topLeftGeographicMapCellPosition <> l_topRightGeographicMapCellPosition)))))) Then
-        jm_add_1__hO(l_reusableList, l_topRightGeographicMapCellPosition)
+        jm_add_1__hO__xGeographicMapCellPosition(l_reusableList, l_topRightGeographicMapCellPosition)
         If (jexc <> 0) Then
             Return 0
         End If
     End If
-    If jt(jb((jt(jb((l_bottomLeftGeographicMapCellPosition <> SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()))) AndAlso jt(jnot(jm_contains_1__hO(l_reusableList, l_bottomLeftGeographicMapCellPosition)))))) Then
-        jm_add_1__hO(l_reusableList, l_bottomLeftGeographicMapCellPosition)
+    If jt(jb((jt(jb((l_bottomLeftGeographicMapCellPosition <> SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()))) AndAlso jt(jnot(jm_contains_1__hO__xGeographicMapCellPosition(l_reusableList, l_bottomLeftGeographicMapCellPosition)))))) Then
+        jm_add_1__hO__xGeographicMapCellPosition(l_reusableList, l_bottomLeftGeographicMapCellPosition)
         If (jexc <> 0) Then
             Return 0
         End If
     End If
-    If jt(jb((jt(jb((l_bottomRightGeographicMapCellPosition <> SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()))) AndAlso jt(jnot(jm_contains_1__hO(l_reusableList, l_bottomRightGeographicMapCellPosition)))))) Then
-        jm_add_1__hO(l_reusableList, l_bottomRightGeographicMapCellPosition)
+    If jt(jb((jt(jb((l_bottomRightGeographicMapCellPosition <> SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()))) AndAlso jt(jnot(jm_contains_1__hO__xGeographicMapCellPosition(l_reusableList, l_bottomRightGeographicMapCellPosition)))))) Then
+        jm_add_1__hO__xGeographicMapCellPosition(l_reusableList, l_bottomRightGeographicMapCellPosition)
         If (jexc <> 0) Then
             Return 0
         End If

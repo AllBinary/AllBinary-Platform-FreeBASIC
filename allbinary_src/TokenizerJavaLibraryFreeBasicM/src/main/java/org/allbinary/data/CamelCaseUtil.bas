@@ -64,7 +64,7 @@ Function CamelCaseUtil__s_getInstance_0() As LongInt
     Return CamelCaseUtil__sget_instance()
     Return 0
 End Function
-Function CamelCaseUtil__m_getAsCamelCase_2__pSO(ByVal this_ As LongInt, ByVal p_string As LongInt, ByVal p_stringBuilder As LongInt) As LongInt
+Function CamelCaseUtil__m_getAsCamelCase_2__pSO__xString_StringMaker(ByVal this_ As LongInt, ByVal p_string As LongInt, ByVal p_stringBuilder As LongInt) As LongInt
     Dim l_string As LongInt = p_string
     Dim l_stringBuilder As LongInt = p_stringBuilder
     Dim l_stringValidationUtil As LongInt = StringValidationUtil__s_getInstance_0()
@@ -83,7 +83,7 @@ Function CamelCaseUtil__m_getAsCamelCase_2__pSO(ByVal this_ As LongInt, ByVal p_
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_getTokensFromString_2__hSO(l_tokenizer, l_string, l_list)
+    jm_getTokensFromString_2__hSO__xString_BasicArrayList(l_tokenizer, l_string, l_list)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -94,12 +94,12 @@ Function CamelCaseUtil__m_getAsCamelCase_2__pSO(ByVal this_ As LongInt, ByVal p_
     Dim l_word As LongInt = 0
     Scope
         Dim l_i As LongInt = 0
-        Dim jfirst_N68086 As Boolean = True
+        Dim jfirst_N69269 As Boolean = True
         Do
-            If (Not jfirst_N68086) Then
+            If (Not jfirst_N69269) Then
                 l_i = ji((l_i + 1))
             End If
-            jfirst_N68086 = False
+            jfirst_N69269 = False
             If (Not jt(jb((l_i < l_size)))) Then
                 Exit Do
             End If

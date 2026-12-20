@@ -47,7 +47,7 @@ Function MultipartRequestParamForwardHelper__init_5(ByVal this_ As LongInt, ByVa
     MultipartRequestParamForwardHelper__uset_page(this_, l_page)
     MultipartRequestParamForwardHelper__uset_command(this_, l_command)
     MultipartRequestParamForwardHelper__uset_paramVector(this_, l_paramVector)
-    MultipartRequestParamForwardHelper__uset_requestMapInterface(this_, jm_getRequestMapInterface_1__hO(InventoryItemViewParentTagHelper__s_getInstance_0(), l_parentHelperTag))
+    MultipartRequestParamForwardHelper__uset_requestMapInterface(this_, jm_getRequestMapInterface_1__hO__xHelperTag(InventoryItemViewParentTagHelper__s_getInstance_0(), l_parentHelperTag))
     If (jexc <> 0) Then
         Return 0
     End If

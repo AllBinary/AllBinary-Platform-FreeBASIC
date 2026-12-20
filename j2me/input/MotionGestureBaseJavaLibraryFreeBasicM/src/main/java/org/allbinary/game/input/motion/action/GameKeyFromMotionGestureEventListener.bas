@@ -52,7 +52,7 @@ Function GameKeyFromMotionGestureEventListener__new_0() As LongInt
     End If
     Return this_
 End Function
-Function GameKeyFromMotionGestureEventListener__m_onEvent_1__pO(ByVal this_ As LongInt, ByVal p_eventObject As LongInt) As LongInt
+Function GameKeyFromMotionGestureEventListener__m_onEvent_1__pO__xAllBinaryEventObject(ByVal this_ As LongInt, ByVal p_eventObject As LongInt) As LongInt
     Dim l_eventObject As LongInt = p_eventObject
     ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this_)
     If (jexc <> 0) Then
@@ -60,7 +60,7 @@ Function GameKeyFromMotionGestureEventListener__m_onEvent_1__pO(ByVal this_ As L
     End If
     Return 0
 End Function
-Function GameKeyFromMotionGestureEventListener__m_onCompleteMotionGestureInputEvent_1__pO(ByVal this_ As LongInt, ByVal p_completeMotionGestureInputEvent As LongInt) As LongInt
+Function GameKeyFromMotionGestureEventListener__m_onCompleteMotionGestureInputEvent_1__pO__xCompleteMotionGestureInputEvent(ByVal this_ As LongInt, ByVal p_completeMotionGestureInputEvent As LongInt) As LongInt
     Dim l_completeMotionGestureInputEvent As LongInt = p_completeMotionGestureInputEvent
     Do
         Dim l_gameKeyCompleteMotionGestureInputEvent As LongInt = l_completeMotionGestureInputEvent
@@ -77,7 +77,7 @@ Function GameKeyFromMotionGestureEventListener__m_onCompleteMotionGestureInputEv
             End If
             GameKeyFromMotionGestureEventListener__uset_previousGameKeyEvent(this_, l_gameKeyEvent)
             If jt(jb((jt(jb((l_gameKeyEvent <> 0))) AndAlso jt(jb((l_gameKeyEvent <> GameKeyEvent__sget_NONE())))))) Then
-                jm_fireEvent_1__hO(DownGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent)
+                jm_fireEvent_1__hO__xGameKeyEvent(DownGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent)
                 If (jexc <> 0) Then
                     Exit Do
                 End If

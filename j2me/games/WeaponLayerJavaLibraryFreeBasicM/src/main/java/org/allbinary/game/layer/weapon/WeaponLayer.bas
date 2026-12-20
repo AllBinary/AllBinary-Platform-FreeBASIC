@@ -67,7 +67,7 @@ Function WeaponLayer__init_8(ByVal this_ As LongInt, ByVal p_name As LongInt, By
     End If
     WeaponLayer__initFields(this_)
     WeaponLayer__uset_initAnimationInterface(this_, l_animationInterface)
-    jm_setAnimationInterface_1__hO(this_, l_animationInterface)
+    jm_setAnimationInterface_1__hO__xAnimation(this_, l_animationInterface)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -85,9 +85,9 @@ Function WeaponLayer__new_8(ByVal p_name As LongInt, ByVal p_remoteInfo As LongI
     End If
     Return this_
 End Function
-Function WeaponLayer__m_setCollidableInferface_1__pO(ByVal this_ As LongInt, ByVal p_collidableInferface As LongInt) As LongInt
+Function WeaponLayer__m_setCollidableInferface_1__pO__xCollidableBaseBehavior(ByVal this_ As LongInt, ByVal p_collidableInferface As LongInt) As LongInt
     Dim l_collidableInferface As LongInt = p_collidableInferface
-    MultiPlayerGameLayer__m_setCollidableInferface_1__hO(this_, l_collidableInferface)
+    MultiPlayerGameLayer__m_setCollidableInferface_1__hO__xCollidableBaseBehavior(this_, l_collidableInferface)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -106,13 +106,13 @@ Function WeaponLayer__m_initXYZ_3__pIII(ByVal this_ As LongInt, ByVal p_x As Lon
     WeaponLayer__uset_z(this_, l_z)
     Return 0
 End Function
-Function WeaponLayer__m_init_5__pOIIOO(ByVal this_ As LongInt, ByVal p_sourceLayerInterface As LongInt, ByVal p_angle As LongInt, ByVal p_otherAngle As LongInt, ByVal p_weaponProperties As LongInt, ByVal p_scoreable As LongInt) As LongInt
+Function WeaponLayer__m_init_5__pOIIOO__xAllBinaryLayer_int_int_WeaponProperties_ScoreableInterface(ByVal this_ As LongInt, ByVal p_sourceLayerInterface As LongInt, ByVal p_angle As LongInt, ByVal p_otherAngle As LongInt, ByVal p_weaponProperties As LongInt, ByVal p_scoreable As LongInt) As LongInt
     Dim l_sourceLayerInterface As LongInt = p_sourceLayerInterface
     Dim l_angle As LongInt = p_angle
     Dim l_otherAngle As LongInt = p_otherAngle
     Dim l_weaponProperties As LongInt = p_weaponProperties
     Dim l_scoreable As LongInt = p_scoreable
-    jm_setWeaponPropertiesP_1__hO(this_, l_weaponProperties)
+    jm_setWeaponPropertiesP_1__hO__xWeaponProperties(this_, l_weaponProperties)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -124,11 +124,11 @@ Function WeaponLayer__m_init_5__pOIIOO(ByVal this_ As LongInt, ByVal p_sourceLay
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setOwnerLayerInterface_1__hO(this_, l_sourceLayerInterface)
+    jm_setOwnerLayerInterface_1__hO__xAllBinaryLayer(this_, l_sourceLayerInterface)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_init_1__hO(WeaponLayer__uget_collidableWeaponBehavior(this_), l_sourceLayerInterface)
+    jm_init_1__hO__xAllBinaryLayer(WeaponLayer__uget_collidableWeaponBehavior(this_), l_sourceLayerInterface)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -172,7 +172,7 @@ Function WeaponLayer__m_setGroupInterfaces_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function WeaponLayer__m_processTick_1__pO(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt) As LongInt
+Function WeaponLayer__m_processTick_1__pO__xAllBinaryLayerManager(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt) As LongInt
     Dim l_allBinaryLayerManager As LongInt = p_allBinaryLayerManager
     If jt(jb((jt(jm_isExhausted_0(this_)) AndAlso jt(jnot(jm_isDestroyed_0(this_)))))) Then
         If jt(jm_isReadyForExplosion_0(this_)) Then
@@ -292,7 +292,7 @@ Function WeaponLayer__m_getInitDamage_0(ByVal this_ As LongInt) As LongInt
     Return WeaponLayer__uget_initDamage(this_)
     Return 0
 End Function
-Function WeaponLayer__m_setAnimationInterface_1__pO(ByVal this_ As LongInt, ByVal p_animationInterface As LongInt) As LongInt
+Function WeaponLayer__m_setAnimationInterface_1__pO__xAnimation(ByVal this_ As LongInt, ByVal p_animationInterface As LongInt) As LongInt
     Dim l_animationInterface As LongInt = p_animationInterface
     WeaponLayer__uset_animationInterface(this_, l_animationInterface)
     Return 0
@@ -305,7 +305,7 @@ Function WeaponLayer__m_getInitAnimationInterfaceP_0(ByVal this_ As LongInt) As 
     Return WeaponLayer__uget_initAnimationInterface(this_)
     Return 0
 End Function
-Function WeaponLayer__m_setInitAnimationInterfaceP_1__pO(ByVal this_ As LongInt, ByVal p_initAnimationInterface As LongInt) As LongInt
+Function WeaponLayer__m_setInitAnimationInterfaceP_1__pO__xAnimation(ByVal this_ As LongInt, ByVal p_initAnimationInterface As LongInt) As LongInt
     Dim l_initAnimationInterface As LongInt = p_initAnimationInterface
     WeaponLayer__uset_initAnimationInterface(this_, l_initAnimationInterface)
     Return 0
@@ -318,30 +318,30 @@ Function WeaponLayer__m_getOwnerLayerInterface_0(ByVal this_ As LongInt) As Long
     Return WeaponLayer__uget_sourceLayerInterface(this_)
     Return 0
 End Function
-Function WeaponLayer__m_setOwnerLayerInterface_1__pO(ByVal this_ As LongInt, ByVal p_sourceLayerInterface As LongInt) As LongInt
+Function WeaponLayer__m_setOwnerLayerInterface_1__pO__xAllBinaryLayer(ByVal this_ As LongInt, ByVal p_sourceLayerInterface As LongInt) As LongInt
     Dim l_sourceLayerInterface As LongInt = p_sourceLayerInterface
     WeaponLayer__uset_sourceLayerInterface(this_, l_sourceLayerInterface)
     Return 0
 End Function
-Function WeaponLayer__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function WeaponLayer__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_viewPosition As LongInt = jm_getViewPosition_0(this_)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_paintXY_3__hOII(WeaponLayer__uget_animationInterface(this_), l_graphics, ji((jm_getX_0(l_viewPosition) - jm_getHalfWidth_0(this_))), ji((jm_getY_0(l_viewPosition) - jm_getHalfHeight_0(this_))))
+    jm_paintXY_3__hOII__xGraphics_int_int(WeaponLayer__uget_animationInterface(this_), l_graphics, ji((jm_getX_0(l_viewPosition) - jm_getHalfWidth_0(this_))), ji((jm_getY_0(l_viewPosition) - jm_getHalfHeight_0(this_))))
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function WeaponLayer__m_paintThreed_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function WeaponLayer__m_paintThreed_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_viewPosition As LongInt = jm_getViewPosition_0(this_)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_paintThreedXYZ_4__hOIII(WeaponLayer__uget_animationInterface(this_), l_graphics, ji((jm_getX_0(l_viewPosition) - jm_getHalfWidth_0(this_))), ji((jm_getY_0(l_viewPosition) - jm_getHalfHeight_0(this_))), ji((jm_getZ_0(l_viewPosition) - jm_getHalfDepth_0(this_))))
+    jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(WeaponLayer__uget_animationInterface(this_), l_graphics, ji((jm_getX_0(l_viewPosition) - jm_getHalfWidth_0(this_))), ji((jm_getY_0(l_viewPosition) - jm_getHalfHeight_0(this_))), ji((jm_getZ_0(l_viewPosition) - jm_getHalfDepth_0(this_))))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -351,7 +351,7 @@ Function WeaponLayer__m_getMovement_0(ByVal this_ As LongInt) As LongInt
     Return WeaponLayer__uget_movement(this_)
     Return 0
 End Function
-Function WeaponLayer__m_setMovement_1__pO(ByVal this_ As LongInt, ByVal p_movement As LongInt) As LongInt
+Function WeaponLayer__m_setMovement_1__pO__xMovement(ByVal this_ As LongInt, ByVal p_movement As LongInt) As LongInt
     Dim l_movement As LongInt = p_movement
     WeaponLayer__uset_movement(this_, l_movement)
     Return 0
@@ -369,7 +369,7 @@ Function WeaponLayer__m_getMultiPlayerType_0(ByVal this_ As LongInt) As LongInt
     Return WeaponLayer__uget_multiPlayerType(this_)
     Return 0
 End Function
-Function WeaponLayer__m_setWeaponPropertiesP_1__pO(ByVal this_ As LongInt, ByVal p_weaponProperties As LongInt) As LongInt
+Function WeaponLayer__m_setWeaponPropertiesP_1__pO__xWeaponProperties(ByVal this_ As LongInt, ByVal p_weaponProperties As LongInt) As LongInt
     Dim l_weaponProperties As LongInt = p_weaponProperties
     WeaponLayer__uset_weaponProperties(this_, l_weaponProperties)
     Return 0
@@ -382,9 +382,9 @@ Function WeaponLayer__m_implmentsTickableInterface_0(ByVal this_ As LongInt) As 
     Return 1
     Return 0
 End Function
-Function WeaponLayer__m_set_1__pO(ByVal this_ As LongInt, ByVal p_gl As LongInt) As LongInt
+Function WeaponLayer__m_set_1__pO__xGL(ByVal this_ As LongInt, ByVal p_gl As LongInt) As LongInt
     Dim l_gl As LongInt = p_gl
-    jm_set_1__hO(WeaponLayer__uget_initAnimationInterface(this_), l_gl)
+    jm_set_1__hO__xGL(WeaponLayer__uget_initAnimationInterface(this_), l_gl)
     If (jexc <> 0) Then
         Return 0
     End If

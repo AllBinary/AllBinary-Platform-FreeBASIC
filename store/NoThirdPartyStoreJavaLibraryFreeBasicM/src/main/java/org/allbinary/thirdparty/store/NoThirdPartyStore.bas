@@ -44,7 +44,7 @@ Function NoThirdPartyStore__new_0() As LongInt
     End If
     Return this_
 End Function
-Function NoThirdPartyStore__m_authorize_1__pO(ByVal this_ As LongInt, ByVal p_clientInformationInterface As LongInt) As LongInt
+Function NoThirdPartyStore__m_authorize_1__pO__xAbeClientInformationInterface(ByVal this_ As LongInt, ByVal p_clientInformationInterface As LongInt) As LongInt
     Dim l_clientInformationInterface As LongInt = p_clientInformationInterface
     jm_setAuthorized_1__hZ(this_, 1)
     If (jexc <> 0) Then

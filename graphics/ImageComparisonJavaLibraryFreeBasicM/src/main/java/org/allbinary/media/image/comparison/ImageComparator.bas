@@ -47,10 +47,10 @@ Function ImageComparator__new_1(ByVal p_imageComparatorConstraintsInterface As L
     End If
     Return this_
 End Function
-Function ImageComparator__m_process_2__pOO(ByVal this_ As LongInt, ByVal p_imageComparisonInfo As LongInt, ByVal p_point As LongInt) As LongInt
+Function ImageComparator__m_process_2__pOO__xImageComparisonResult_GPoint(ByVal this_ As LongInt, ByVal p_imageComparisonInfo As LongInt, ByVal p_point As LongInt) As LongInt
     Dim l_imageComparisonInfo As LongInt = p_imageComparisonInfo
     Dim l_point As LongInt = p_point
-    Dim l_isCollsionWithAvoidRectangles As LongInt = jm_isCollisionWithAvoidRectangles_1__hO(ImageComparator__uget_imageComparatorConstraintsInterface(this_), l_point)
+    Dim l_isCollsionWithAvoidRectangles As LongInt = jm_isCollisionWithAvoidRectangles_1__hO__xGPoint(ImageComparator__uget_imageComparatorConstraintsInterface(this_), l_point)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -71,7 +71,7 @@ Function ImageComparator__m_process_2__pOO(ByVal this_ As LongInt, ByVal p_image
         If (jexc <> 0) Then
             Return 0
         End If
-        Dim l_colorCacheable As LongInt = jm_get_1__hO(l_automaticCacheInterface, l_colorInteger)
+        Dim l_colorCacheable As LongInt = jm_get_1__hO__xInteger(l_automaticCacheInterface, l_colorInteger)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -83,7 +83,7 @@ Function ImageComparator__m_process_2__pOO(ByVal this_ As LongInt, ByVal p_image
         If (jexc <> 0) Then
             Return 0
         End If
-        Dim l_colorCacheable2 As LongInt = jm_get_1__hO(l_automaticCacheInterface, l_colorInteger)
+        Dim l_colorCacheable2 As LongInt = jm_get_1__hO__xInteger(l_automaticCacheInterface, l_colorInteger)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -91,7 +91,7 @@ Function ImageComparator__m_process_2__pOO(ByVal this_ As LongInt, ByVal p_image
         If (jexc <> 0) Then
             Return 0
         End If
-        If jt(jb((jt(jm_isColorAllowed_3__hIOO(ImageComparator__uget_imageComparatorConstraintsInterface(this_), 0, l_point, l_color)) OrElse jt(jm_isColorAllowed_3__hIOO(ImageComparator__uget_imageComparatorConstraintsInterface(this_), 1, l_point, l_color2))))) Then
+        If jt(jb((jt(jm_isColorAllowed_3__hIOO__xint_GPoint_Color(ImageComparator__uget_imageComparatorConstraintsInterface(this_), 0, l_point, l_color)) OrElse jt(jm_isColorAllowed_3__hIOO__xint_GPoint_Color(ImageComparator__uget_imageComparatorConstraintsInterface(this_), 1, l_point, l_color2))))) Then
             If jt(jb((jr_iabs(ji((l_rgb1 - l_rgb2))) <= jm_getTolerance_0(l_imageComparisonInfo)))) Then
                 jsetf_pixelsThatMatch(l_imageComparisonInfo, ji((jgetf_pixelsThatMatch(l_imageComparisonInfo) + 1)))
             Else
@@ -106,16 +106,16 @@ Function ImageComparator__m_process_2__pOO(ByVal this_ As LongInt, ByVal p_image
     End If
     Return 0
 End Function
-Function ImageComparator__m_compare_5__pOOOOI(ByVal this_ As LongInt, ByVal p_bufferedImage1 As LongInt, ByVal p_bufferedImage2 As LongInt, ByVal p_frameOne As LongInt, ByVal p_frameTwo As LongInt, ByVal p_tolerance As LongInt) As LongInt
+Function ImageComparator__m_compare_5__pOOOOI__xBufferedImage_BufferedImage_Long_Long_int(ByVal this_ As LongInt, ByVal p_bufferedImage1 As LongInt, ByVal p_bufferedImage2 As LongInt, ByVal p_frameOne As LongInt, ByVal p_frameTwo As LongInt, ByVal p_tolerance As LongInt) As LongInt
     Dim l_bufferedImage1 As LongInt = p_bufferedImage1
     Dim l_bufferedImage2 As LongInt = p_bufferedImage2
     Dim l_frameOne As LongInt = p_frameOne
     Dim l_frameTwo As LongInt = p_frameTwo
     Dim l_tolerance As LongInt = p_tolerance
-    Return jm_compare_6__hOOOOIS(this_, l_bufferedImage1, l_bufferedImage2, l_frameOne, l_frameTwo, l_tolerance, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
+    Return jm_compare_6__hOOOOIS__xBufferedImage_BufferedImage_Long_Long_int_String(this_, l_bufferedImage1, l_bufferedImage2, l_frameOne, l_frameTwo, l_tolerance, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
     Return 0
 End Function
-Function ImageComparator__m_compare_6__pOOOOIS(ByVal this_ As LongInt, ByVal p_bufferedImage1 As LongInt, ByVal p_bufferedImage2 As LongInt, ByVal p_frameOne As LongInt, ByVal p_frameTwo As LongInt, ByVal p_tolerance As LongInt, ByVal p_name As LongInt) As LongInt
+Function ImageComparator__m_compare_6__pOOOOIS__xBufferedImage_BufferedImage_Long_Long_int_String(ByVal this_ As LongInt, ByVal p_bufferedImage1 As LongInt, ByVal p_bufferedImage2 As LongInt, ByVal p_frameOne As LongInt, ByVal p_frameTwo As LongInt, ByVal p_tolerance As LongInt, ByVal p_name As LongInt) As LongInt
     Dim l_bufferedImage1 As LongInt = p_bufferedImage1
     Dim l_bufferedImage2 As LongInt = p_bufferedImage2
     Dim l_frameOne As LongInt = p_frameOne

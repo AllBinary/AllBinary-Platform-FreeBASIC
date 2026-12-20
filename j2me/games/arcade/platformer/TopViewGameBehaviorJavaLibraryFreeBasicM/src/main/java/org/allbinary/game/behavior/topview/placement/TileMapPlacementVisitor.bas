@@ -43,7 +43,7 @@ Function TileMapPlacementVisitor__new_0() As LongInt
     End If
     Return this_
 End Function
-Function TileMapPlacementVisitor__m_visit_2__pOA(ByVal this_ As LongInt, ByVal p_lastMap As LongInt, ByVal p_mapData As LongInt) As LongInt
+Function TileMapPlacementVisitor__m_visit_2__pOA__xTiledMap_intAA(ByVal this_ As LongInt, ByVal p_lastMap As LongInt, ByVal p_mapData As LongInt) As LongInt
     Dim l_lastMap As LongInt = p_lastMap
     Dim l_mapData As LongInt = p_mapData
     Return 0

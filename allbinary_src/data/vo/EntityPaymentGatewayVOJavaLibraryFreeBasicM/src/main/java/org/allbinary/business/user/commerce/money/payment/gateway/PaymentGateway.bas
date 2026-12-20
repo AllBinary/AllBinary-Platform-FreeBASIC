@@ -35,7 +35,7 @@ Function PaymentGateway__init_1(ByVal this_ As LongInt, ByVal p_hashMap As LongI
         Return 0
     End If
     PaymentGateway__initFields(this_)
-    jm_getFormData_1__hO(this_, l_hashMap)
+    jm_getFormData_1__hO__xHashMap(this_, l_hashMap)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -50,7 +50,7 @@ Function PaymentGateway__new_1(ByVal p_hashMap As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function PaymentGateway__m_getFormData_1__pO(ByVal this_ As LongInt, ByVal p_hashMap As LongInt) As LongInt
+Function PaymentGateway__m_getFormData_1__pO__xHashMap(ByVal this_ As LongInt, ByVal p_hashMap As LongInt) As LongInt
     Dim l_hashMap As LongInt = p_hashMap
     Dim l_stringUtil As LongInt = StringUtil__s_getInstance_0()
     If (jexc <> 0) Then
@@ -65,27 +65,27 @@ Function PaymentGateway__m_getFormData_1__pO(ByVal this_ As LongInt, ByVal p_has
     If (jexc <> 0) Then
         Return 0
     End If
-    PaymentGateway__uset_enable(this_, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_hashMap, jm_toString_0(jgetf_ENABLE(EntryData__s_getInstance_0())))))
+    PaymentGateway__uset_enable(this_, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_hashMap, jm_toString_0(jgetf_ENABLE(EntryData__s_getInstance_0())))))
     If (jexc <> 0) Then
         Return 0
     End If
-    PaymentGateway__uset_paymentMethod(this_, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_hashMap, jm_toString_0(PaymentData__sget_METHOD()))))
+    PaymentGateway__uset_paymentMethod(this_, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_hashMap, jm_toString_0(PaymentData__sget_METHOD()))))
     If (jexc <> 0) Then
         Return 0
     End If
-    PaymentGateway__uset_mode(this_, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_hashMap, jm_toString_0(PaymentGatewayData__sget_MODE()))))
+    PaymentGateway__uset_mode(this_, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_hashMap, jm_toString_0(PaymentGatewayData__sget_MODE()))))
     If (jexc <> 0) Then
         Return 0
     End If
-    PaymentGateway__uset_testProtocol(this_, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_hashMap, jm_toString_0(PaymentGatewayData__sget_TESTPROTOCOL()))))
+    PaymentGateway__uset_testProtocol(this_, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_hashMap, jm_toString_0(PaymentGatewayData__sget_TESTPROTOCOL()))))
     If (jexc <> 0) Then
         Return 0
     End If
-    PaymentGateway__uset_testServer(this_, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_hashMap, jm_toString_0(PaymentGatewayData__sget_TESTSERVER()))))
+    PaymentGateway__uset_testServer(this_, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_hashMap, jm_toString_0(PaymentGatewayData__sget_TESTSERVER()))))
     If (jexc <> 0) Then
         Return 0
     End If
-    PaymentGateway__uset_testPort(this_, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_hashMap, jm_toString_0(PaymentGatewayData__sget_TESTPORT()))))
+    PaymentGateway__uset_testPort(this_, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_hashMap, jm_toString_0(PaymentGatewayData__sget_TESTPORT()))))
     If (jexc <> 0) Then
         Return 0
     End If

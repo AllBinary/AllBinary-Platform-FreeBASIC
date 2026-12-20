@@ -47,7 +47,7 @@ Function OpenGLBitmap__m_getDepth_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function OpenGLBitmap__m_getPixels_7__pAIIIIII(ByVal this_ As LongInt, ByVal p_pixels As LongInt, ByVal p_offset As LongInt, ByVal p_stride As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt, ByVal p_width As LongInt, ByVal p_height As LongInt) As LongInt
+Function OpenGLBitmap__m_getPixels_7__pAIIIIII__xintA_int_int_int_int_int_int(ByVal this_ As LongInt, ByVal p_pixels As LongInt, ByVal p_offset As LongInt, ByVal p_stride As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt, ByVal p_width As LongInt, ByVal p_height As LongInt) As LongInt
     Dim l_pixels As LongInt = p_pixels
     Dim l_offset As LongInt = p_offset
     Dim l_stride As LongInt = p_stride
@@ -57,20 +57,20 @@ Function OpenGLBitmap__m_getPixels_7__pAIIIIII(ByVal this_ As LongInt, ByVal p_p
     Dim l_height As LongInt = p_height
     If jt(jm_isMutable_0(OpenGLBitmap__uget_image(this_))) Then
         Dim l_mutableImage As LongInt = OpenGLBitmap__uget_image(this_)
-        jm_getRGB_7__hAIIIIII(l_mutableImage, l_pixels, l_offset, l_stride, l_x, l_y, l_width, l_height)
+        jm_getRGB_7__hAIIIIII__xintA_int_int_int_int_int_int(l_mutableImage, l_pixels, l_offset, l_stride, l_x, l_y, l_width, l_height)
         If (jexc <> 0) Then
             Return 0
         End If
     Else
         Dim l_immutableImage As LongInt = OpenGLBitmap__uget_image(this_)
-        jm_getRGB_7__hAIIIIII(l_immutableImage, l_pixels, l_offset, l_stride, l_x, l_y, l_width, l_height)
+        jm_getRGB_7__hAIIIIII__xintA_int_int_int_int_int_int(l_immutableImage, l_pixels, l_offset, l_stride, l_x, l_y, l_width, l_height)
         If (jexc <> 0) Then
             Return 0
         End If
     End If
     Return 0
 End Function
-Function OpenGLBitmap__m_setPixels_7__pAIIIIII(ByVal this_ As LongInt, ByVal p_pixels As LongInt, ByVal p_offset As LongInt, ByVal p_stride As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt, ByVal p_width As LongInt, ByVal p_height As LongInt) As LongInt
+Function OpenGLBitmap__m_setPixels_7__pAIIIIII__xintA_int_int_int_int_int_int(ByVal this_ As LongInt, ByVal p_pixels As LongInt, ByVal p_offset As LongInt, ByVal p_stride As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt, ByVal p_width As LongInt, ByVal p_height As LongInt) As LongInt
     Dim l_pixels As LongInt = p_pixels
     Dim l_offset As LongInt = p_offset
     Dim l_stride As LongInt = p_stride
@@ -78,7 +78,7 @@ Function OpenGLBitmap__m_setPixels_7__pAIIIIII(ByVal this_ As LongInt, ByVal p_p
     Dim l_y As LongInt = p_y
     Dim l_width As LongInt = p_width
     Dim l_height As LongInt = p_height
-    jm_setRGB2_7__hAIIIIII(OpenGLBitmap__uget_image(this_), l_pixels, l_offset, l_height, l_x, l_y, l_width, l_height)
+    jm_setRGB2_7__hAIIIIII__xintA_int_int_int_int_int_int(OpenGLBitmap__uget_image(this_), l_pixels, l_offset, l_height, l_x, l_y, l_width, l_height)
     If (jexc <> 0) Then
         Return 0
     End If

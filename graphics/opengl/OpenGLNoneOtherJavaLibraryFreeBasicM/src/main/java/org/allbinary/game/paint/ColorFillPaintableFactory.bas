@@ -59,7 +59,7 @@ Function ColorFillPaintableFactory__s_getInstance_0() As LongInt
     Return ColorFillPaintableFactory__sget_instance()
     Return 0
 End Function
-Function ColorFillPaintableFactory__m_getInstance_2__pOZ(ByVal this_ As LongInt, ByVal p_basicColor As LongInt, ByVal p_forThreedCanvas As LongInt) As LongInt
+Function ColorFillPaintableFactory__m_getInstance_2__pOZ__xBasicColor_boolean(ByVal this_ As LongInt, ByVal p_basicColor As LongInt, ByVal p_forThreedCanvas As LongInt) As LongInt
     Dim l_basicColor As LongInt = p_basicColor
     Dim l_forThreedCanvas As LongInt = p_forThreedCanvas
     Dim l_operatingSystem As LongInt = jm_getOperatingSystemInstance_0(OperatingSystemFactory__s_getInstance_0())

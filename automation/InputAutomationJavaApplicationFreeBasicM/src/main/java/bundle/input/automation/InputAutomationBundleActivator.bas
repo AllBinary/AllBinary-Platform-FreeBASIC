@@ -77,7 +77,7 @@ Function InputAutomationBundleActivator__s_getBundleContext_0() As LongInt
     Return InputAutomationBundleActivator__sget_bundleContext()
     Return 0
 End Function
-Function InputAutomationBundleActivator__m_start_1__pO(ByVal this_ As LongInt, ByVal p_bundleContext As LongInt) As LongInt
+Function InputAutomationBundleActivator__m_start_1__pO__xBundleContext(ByVal this_ As LongInt, ByVal p_bundleContext As LongInt) As LongInt
     Dim l_bundleContext As LongInt = p_bundleContext
     Do
         jm_putF_3__hSOS(InputAutomationBundleActivator__uget_logUtil(this_), jgetf_START(InputAutomationBundleActivator__uget_commonStrings(this_)), this_, jgetf_START(InputAutomationBundleActivator__uget_commonStrings(this_)))
@@ -138,7 +138,7 @@ Function InputAutomationBundleActivator__m_useServices_0(ByVal this_ As LongInt)
     End If
     Return 0
 End Function
-Function InputAutomationBundleActivator__m_stop_1__pO(ByVal this_ As LongInt, ByVal p_context As LongInt) As LongInt
+Function InputAutomationBundleActivator__m_stop_1__pO__xBundleContext(ByVal this_ As LongInt, ByVal p_context As LongInt) As LongInt
     Dim l_context As LongInt = p_context
     jm_putF_3__hSOS(InputAutomationBundleActivator__uget_logUtil(this_), jgetf_START(InputAutomationBundleActivator__uget_commonStrings(this_)), this_, jr_str(!"stop"))
     If (jexc <> 0) Then

@@ -43,7 +43,7 @@ Function ContextConfigurationView__init_1(ByVal this_ As LongInt, ByVal p_node A
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_emailConfigurationNode As LongInt = DomSearchHelper__s_getNode_2__hSO(EmailServerConfigurationData__sget_NAME(), l_childNodeList)
+    Dim l_emailConfigurationNode As LongInt = DomSearchHelper__s_getNode_2__hSO__xString_NodeList(EmailServerConfigurationData__sget_NAME(), l_childNodeList)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -51,7 +51,7 @@ Function ContextConfigurationView__init_1(ByVal this_ As LongInt, ByVal p_node A
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setEmailServerConfigurationInterface_1__hO(ContextConfigurationView__uget_contextConfigurationInterface(this_), jm_getEmailConfigurationInterface_0(l_emailServerConfigurationView))
+    jm_setEmailServerConfigurationInterface_1__hO__xEmailServerConfigurationInterface(ContextConfigurationView__uget_contextConfigurationInterface(this_), jm_getEmailConfigurationInterface_0(l_emailServerConfigurationView))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -89,7 +89,7 @@ Function ContextConfigurationView__m_getContextConfigurationInterface_0(ByVal th
     Return ContextConfigurationView__uget_contextConfigurationInterface(this_)
     Return 0
 End Function
-Function ContextConfigurationView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function ContextConfigurationView__m_toXmlNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Dim l_node As LongInt = jm_createElement_1__hS(l_document, jgetf_NAME(ContextConfigurationData__s_getInstance_0()))
     If (jexc <> 0) Then
@@ -99,7 +99,7 @@ Function ContextConfigurationView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByV
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_emailServerConfigurationView, l_document))
+    jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_emailServerConfigurationView, l_document))
     If (jexc <> 0) Then
         Return 0
     End If

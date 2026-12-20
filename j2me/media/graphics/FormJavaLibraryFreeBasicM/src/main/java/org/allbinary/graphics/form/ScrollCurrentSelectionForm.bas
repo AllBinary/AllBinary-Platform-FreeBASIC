@@ -74,10 +74,10 @@ Function ScrollCurrentSelectionForm__new_8(ByVal p_title As LongInt, ByVal p_ite
     End If
     Return this_
 End Function
-Function ScrollCurrentSelectionForm__m_init_2__pOO(ByVal this_ As LongInt, ByVal p_rectangle As LongInt, ByVal p_formType As LongInt) As LongInt
+Function ScrollCurrentSelectionForm__m_init_2__pOO__xRectangle_FormType(ByVal this_ As LongInt, ByVal p_rectangle As LongInt, ByVal p_formType As LongInt) As LongInt
     Dim l_rectangle As LongInt = p_rectangle
     Dim l_formType As LongInt = p_formType
-    ScrollSelectionForm__m_init_2__hOO(this_, l_rectangle, l_formType)
+    ScrollSelectionForm__m_init_2__hOO__xRectangle_FormType(this_, l_rectangle, l_formType)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -122,7 +122,7 @@ Function ScrollCurrentSelectionForm__m_init_2__pOO(ByVal this_ As LongInt, ByVal
     ScrollCurrentSelectionForm__uset_myFontProcessor(this_, ScrollCurrentSelectionForm__uget_updateMyFontProcessor(this_))
     Return 0
 End Function
-Function ScrollCurrentSelectionForm__m_updateMeasurement_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function ScrollCurrentSelectionForm__m_updateMeasurement_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     ScrollCurrentSelectionForm__uset_myFontProcessor(this_, MyFontProcessor__s_getInstance_0())
     If (jexc <> 0) Then
@@ -147,12 +147,12 @@ Function ScrollCurrentSelectionForm__m_processHorizontalForm_0(ByVal this_ As Lo
     Dim l_item As LongInt = 0
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N75084 As Boolean = True
+        Dim jfirst_N75104 As Boolean = True
         Do
-            If (Not jfirst_N75084) Then
+            If (Not jfirst_N75104) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N75084 = False
+            jfirst_N75104 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -194,12 +194,12 @@ Function ScrollCurrentSelectionForm__m_processVerticalForm_0(ByVal this_ As Long
     Dim l_item2 As LongInt = 0
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N75641 As Boolean = True
+        Dim jfirst_N75661 As Boolean = True
         Do
-            If (Not jfirst_N75641) Then
+            If (Not jfirst_N75661) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N75641 = False
+            jfirst_N75661 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -242,15 +242,15 @@ Function ScrollCurrentSelectionForm__m_processVerticalForm_0(ByVal this_ As Long
     End If
     Return 0
 End Function
-Function ScrollCurrentSelectionForm__m_getXTempHorizontalForm_4__pIOII(ByVal this_ As LongInt, ByVal p_index As LongInt, ByVal p_item As LongInt, ByVal p_dx As LongInt, ByVal p_dy As LongInt) As LongInt
+Function ScrollCurrentSelectionForm__m_getXTempHorizontalForm_4__pIOII__xint_ABCustomItem_int_int(ByVal this_ As LongInt, ByVal p_index As LongInt, ByVal p_item As LongInt, ByVal p_dx As LongInt, ByVal p_dy As LongInt) As LongInt
     Dim l_index As LongInt = p_index
     Dim l_item As LongInt = p_item
     Dim l_dx As LongInt = p_dx
     Dim l_dy As LongInt = p_dy
-    Return jm_getDiffX_1__hO(this_, l_item)
+    Return jm_getDiffX_1__hO__xABCustomItem(this_, l_item)
     Return 0
 End Function
-Function ScrollCurrentSelectionForm__m_getXHorizontalForm_4__pIOII(ByVal this_ As LongInt, ByVal p_index As LongInt, ByVal p_item As LongInt, ByVal p_dx As LongInt, ByVal p_dy As LongInt) As LongInt
+Function ScrollCurrentSelectionForm__m_getXHorizontalForm_4__pIOII__xint_ABCustomItem_int_int(ByVal this_ As LongInt, ByVal p_index As LongInt, ByVal p_item As LongInt, ByVal p_dx As LongInt, ByVal p_dy As LongInt) As LongInt
     Dim l_index As LongInt = p_index
     Dim l_item As LongInt = p_item
     Dim l_dx As LongInt = p_dx
@@ -258,15 +258,15 @@ Function ScrollCurrentSelectionForm__m_getXHorizontalForm_4__pIOII(ByVal this_ A
     Return 0
     Return 0
 End Function
-Function ScrollCurrentSelectionForm__m_getXVerticalForm_4__pIOII(ByVal this_ As LongInt, ByVal p_index As LongInt, ByVal p_item As LongInt, ByVal p_dx As LongInt, ByVal p_dy As LongInt) As LongInt
+Function ScrollCurrentSelectionForm__m_getXVerticalForm_4__pIOII__xint_ABCustomItem_int_int(ByVal this_ As LongInt, ByVal p_index As LongInt, ByVal p_item As LongInt, ByVal p_dx As LongInt, ByVal p_dy As LongInt) As LongInt
     Dim l_index As LongInt = p_index
     Dim l_item As LongInt = p_item
     Dim l_dx As LongInt = p_dx
     Dim l_dy As LongInt = p_dy
-    Return ji((jm_getDiffX_1__hO(this_, l_item) + ScrollCurrentSelectionForm__uget_halfBorder(this_)))
+    Return ji((jm_getDiffX_1__hO__xABCustomItem(this_, l_item) + ScrollCurrentSelectionForm__uget_halfBorder(this_)))
     Return 0
 End Function
-Function ScrollCurrentSelectionForm__m_getDiffX_1__pO(ByVal this_ As LongInt, ByVal p_item As LongInt) As LongInt
+Function ScrollCurrentSelectionForm__m_getDiffX_1__pO__xABCustomItem(ByVal this_ As LongInt, ByVal p_item As LongInt) As LongInt
     Dim l_item As LongInt = p_item
     Return (jishr((ji((ScrollCurrentSelectionForm__uget_maxWidth(this_) - jm_getMinimumWidth_0(l_item)))), 1))
     Return 0
@@ -279,7 +279,7 @@ Function ScrollCurrentSelectionForm__m_getDy_0(ByVal this_ As LongInt) As LongIn
     Return ScrollCurrentSelectionForm__uget_dy(this_)
     Return 0
 End Function
-Function ScrollCurrentSelectionForm__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function ScrollCurrentSelectionForm__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Do
         jm_process_0(ScrollCurrentSelectionForm__uget_processor(this_))
@@ -306,12 +306,12 @@ Function ScrollCurrentSelectionForm__m_paint_1__pO(ByVal this_ As LongInt, ByVal
         Dim l_item As LongInt = 0
         Scope
             Dim l_index As LongInt = 0
-            Dim jfirst_N77097 As Boolean = True
+            Dim jfirst_N77117 As Boolean = True
             Do
-                If (Not jfirst_N77097) Then
+                If (Not jfirst_N77117) Then
                     l_index = ji((l_index + 1))
                 End If
-                jfirst_N77097 = False
+                jfirst_N77117 = False
                 If (Not jt(jb((l_index < l_size)))) Then
                     Exit Do
                 End If
@@ -319,25 +319,25 @@ Function ScrollCurrentSelectionForm__m_paint_1__pO(ByVal this_ As LongInt, ByVal
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                Dim l_diffX As LongInt = jm_getDx_4__hIOII(ScrollCurrentSelectionForm__uget_preItemIndexDx(this_), l_index, l_item, ScrollCurrentSelectionForm__uget_dx(this_), ScrollCurrentSelectionForm__uget_dy(this_))
+                Dim l_diffX As LongInt = jm_getDx_4__hIOII__xint_ABCustomItem_int_int(ScrollCurrentSelectionForm__uget_preItemIndexDx(this_), l_index, l_item, ScrollCurrentSelectionForm__uget_dx(this_), ScrollCurrentSelectionForm__uget_dy(this_))
                 If (jexc <> 0) Then
                     Exit Do
                 End If
                 If jt(jb((l_index = jm_getSelectedIndex_0(this_)))) Then
-                    l_delta = jm_paintItem_5__hOIOII(this_, l_graphics, l_index, l_item, ji((l_deltaX + l_diffX)), l_deltaY)
+                    l_delta = jm_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int(this_, l_graphics, l_index, l_item, ji((l_deltaX + l_diffX)), l_deltaY)
                     If (jexc <> 0) Then
                         Exit Do
                     End If
-                    jm_paint_4__hOIII(ScrollCurrentSelectionForm__uget_paintable(this_), l_graphics, l_index, ji((l_deltaX + l_diffX)), l_deltaY)
+                    jm_paint_4__hOIII__xGraphics_int_int_int(ScrollCurrentSelectionForm__uget_paintable(this_), l_graphics, l_index, ji((l_deltaX + l_diffX)), l_deltaY)
                     If (jexc <> 0) Then
                         Exit Do
                     End If
                 Else
-                    l_delta = jm_paintUnselectedItem_5__hOIOII(this_, l_graphics, l_index, l_item, ji((l_deltaX + l_diffX)), l_deltaY)
+                    l_delta = jm_paintUnselectedItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int(this_, l_graphics, l_index, l_item, ji((l_deltaX + l_diffX)), l_deltaY)
                     If (jexc <> 0) Then
                         Exit Do
                     End If
-                    jm_paint_4__hOIII(ScrollCurrentSelectionForm__uget_paintable(this_), l_graphics, l_index, ji((l_deltaX + l_diffX)), l_deltaY)
+                    jm_paint_4__hOIII__xGraphics_int_int_int(ScrollCurrentSelectionForm__uget_paintable(this_), l_graphics, l_index, ji((l_deltaX + l_diffX)), l_deltaY)
                     If (jexc <> 0) Then
                         Exit Do
                     End If

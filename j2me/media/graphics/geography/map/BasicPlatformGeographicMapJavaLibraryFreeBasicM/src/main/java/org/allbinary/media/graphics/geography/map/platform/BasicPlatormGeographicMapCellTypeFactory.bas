@@ -69,8 +69,8 @@ Function BasicPlatormGeographicMapCellTypeFactory__init_2(ByVal this_ As LongInt
     Dim l_idsWithTypeList As LongInt = 0
     Dim l_key As LongInt = 0
     Dim l_basicPlatormGeographicMapCellType As LongInt = 0
-    Do While jt(jm_hasMoreElements_1__hO(BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil(this_), l_enumeration))
-        l_key = jm_nextElement_1__hO(BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil(this_), l_enumeration)
+    Do While jt(jm_hasMoreElements_1__hO__xEnumeration(BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil(this_), l_enumeration))
+        l_key = jm_nextElement_1__hO__xEnumeration(BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil(this_), l_enumeration)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -133,7 +133,7 @@ Function BasicPlatormGeographicMapCellTypeFactory__m_getEmptyType_0(ByVal this_ 
     Return 0
     Return 0
 End Function
-Function BasicPlatormGeographicMapCellTypeFactory__m_isPath_1__pO(ByVal this_ As LongInt, ByVal p_cellType As LongInt) As LongInt
+Function BasicPlatormGeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType(ByVal this_ As LongInt, ByVal p_cellType As LongInt) As LongInt
     Dim l_cellType As LongInt = p_cellType
     If jt(jb((jm_getType_0(l_cellType) = 0))) Then
         Return 1

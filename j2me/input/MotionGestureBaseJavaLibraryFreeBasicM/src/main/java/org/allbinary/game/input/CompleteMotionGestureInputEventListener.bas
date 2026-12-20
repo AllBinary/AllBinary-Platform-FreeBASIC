@@ -29,11 +29,11 @@ Function CompleteMotionGestureInputEventListener__new_0() As LongInt
     End If
     Return this_
 End Function
-Function CompleteMotionGestureInputEventListener__m_onEvent_1__pO(ByVal this_ As LongInt, ByVal p_eventObject As LongInt) As LongInt
+Function CompleteMotionGestureInputEventListener__m_onEvent_1__pO__xAllBinaryEventObject(ByVal this_ As LongInt, ByVal p_eventObject As LongInt) As LongInt
     Dim l_eventObject As LongInt = p_eventObject
     Return 0
 End Function
-Function CompleteMotionGestureInputEventListener__m_onCompleteMotionGestureInputEvent_1__pO(ByVal this_ As LongInt, ByVal p_completeMotionGestureInputEvent As LongInt) As LongInt
+Function CompleteMotionGestureInputEventListener__m_onCompleteMotionGestureInputEvent_1__pO__xCompleteMotionGestureInputEvent(ByVal this_ As LongInt, ByVal p_completeMotionGestureInputEvent As LongInt) As LongInt
     Dim l_completeMotionGestureInputEvent As LongInt = p_completeMotionGestureInputEvent
     Return 0
 End Function

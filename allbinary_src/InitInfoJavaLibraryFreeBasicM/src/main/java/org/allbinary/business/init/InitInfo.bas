@@ -142,7 +142,7 @@ Function InitInfo__m_set_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function InitInfo__m_set_1__pO(ByVal this_ As LongInt, ByVal p_hashMap As LongInt) As LongInt
+Function InitInfo__m_set_1__pO__xHashMap(ByVal this_ As LongInt, ByVal p_hashMap As LongInt) As LongInt
     Dim l_hashMap As LongInt = p_hashMap
     Do
         InitInfo__uset_testing(this_, jm_get_1__hS(l_hashMap, InitInfo__uget_TESTING(this_)))
@@ -299,22 +299,22 @@ Function InitInfo__m_setTesting_1__pS(ByVal this_ As LongInt, ByVal p_value As L
     InitInfo__uset_testing(this_, l_value)
     Return 0
 End Function
-Function InitInfo__m_setTestHtmlPath_1__pO(ByVal this_ As LongInt, ByVal p_value As LongInt) As LongInt
+Function InitInfo__m_setTestHtmlPath_1__pO__xAbPath(ByVal this_ As LongInt, ByVal p_value As LongInt) As LongInt
     Dim l_value As LongInt = p_value
     InitInfo__uset_testHtmlPath(this_, l_value)
     Return 0
 End Function
-Function InitInfo__m_setMainPath_1__pO(ByVal this_ As LongInt, ByVal p_value As LongInt) As LongInt
+Function InitInfo__m_setMainPath_1__pO__xAbPath(ByVal this_ As LongInt, ByVal p_value As LongInt) As LongInt
     Dim l_value As LongInt = p_value
     InitInfo__uset_mainPath(this_, l_value)
     Return 0
 End Function
-Function InitInfo__m_isMainPathValid_1__pO(ByVal this_ As LongInt, ByVal p_abPath As LongInt) As LongInt
+Function InitInfo__m_isMainPathValid_1__pO__xAbPath(ByVal this_ As LongInt, ByVal p_abPath As LongInt) As LongInt
     Dim l_abPath As LongInt = p_abPath
     Return 1
     Return 0
 End Function
-Function InitInfo__m_isTestHtmlPathValid_1__pO(ByVal this_ As LongInt, ByVal p_abPath As LongInt) As LongInt
+Function InitInfo__m_isTestHtmlPathValid_1__pO__xAbPath(ByVal this_ As LongInt, ByVal p_abPath As LongInt) As LongInt
     Dim l_abPath As LongInt = p_abPath
     Return 1
     Return 0

@@ -71,7 +71,7 @@ Function CountedPickedUpLayerInterfaceFactory__new_3(ByVal p_pickeUpLayerType As
     End If
     Return this_
 End Function
-Function CountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII(ByVal this_ As LongInt, ByVal p_hashtable As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt, ByVal p_z As LongInt) As LongInt
+Function CountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII__xABHashtable_int_int_int(ByVal this_ As LongInt, ByVal p_hashtable As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt, ByVal p_z As LongInt) As LongInt
     Dim l_hashtable As LongInt = p_hashtable
     Dim l_x As LongInt = p_x
     Dim l_y As LongInt = p_y

@@ -130,10 +130,10 @@ Function ValidationViewHelper__m_toValidationInfoDoc_0(ByVal this_ As LongInt) A
     End If
     Return 0
 End Function
-Function ValidationViewHelper__m_toValidationInfoNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function ValidationViewHelper__m_toValidationInfoNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Do
-        Return jm_toValidationInfoNode_1__hO(ValidationViewHelper__uget_viewInterface(this_), l_document)
+        Return jm_toValidationInfoNode_1__hO__xDocument(ValidationViewHelper__uget_viewInterface(this_), l_document)
         Exit Do
     Loop
     If ((jexc <> 0) AndAlso (jr_catch(jcid_Exception))) Then

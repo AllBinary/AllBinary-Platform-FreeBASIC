@@ -204,18 +204,18 @@ Function Category__m_getPath_0(ByVal this_ As LongInt) As LongInt
     Return jm_getPath_1__hO(Category__uget_categoryPropertiesInterface(this_), Category__uget_categoryHierarchyInterface(this_))
     Return 0
 End Function
-Function Category__m_addChildProperty_1__pO(ByVal this_ As LongInt, ByVal p_categoryPropertiesInterface As LongInt) As LongInt
+Function Category__m_addChildProperty_1__pO__xCategoryPropertiesInterface(ByVal this_ As LongInt, ByVal p_categoryPropertiesInterface As LongInt) As LongInt
     Dim l_categoryPropertiesInterface As LongInt = p_categoryPropertiesInterface
     jm_add_1__hO(Category__uget_typeVector(this_), Category__uget_PROPERTIES(this_))
     If (jexc <> 0) Then
         Return 0
     End If
-    Return jm_add_1__hO(Category__uget_childCategoryVector(this_), l_categoryPropertiesInterface)
+    Return jm_add_1__hO__xCategoryPropertiesInterface(Category__uget_childCategoryVector(this_), l_categoryPropertiesInterface)
     Return 0
 End Function
-Function Category__m_addChild_1__pO(ByVal this_ As LongInt, ByVal p_categoryInterface As LongInt) As LongInt
+Function Category__m_addChild_1__pO__xCategoryInterface(ByVal this_ As LongInt, ByVal p_categoryInterface As LongInt) As LongInt
     Dim l_categoryInterface As LongInt = p_categoryInterface
-    jm_removeDuplicateChild_1__hO(this_, l_categoryInterface)
+    jm_removeDuplicateChild_1__hO__xCategoryInterface(this_, l_categoryInterface)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -237,7 +237,7 @@ Function Category__m_addChild_1__pO(ByVal this_ As LongInt, ByVal p_categoryInte
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setHierarchy_1__hO(l_categoryInterface, l_childCategoryHierarchyInterface)
+    jm_setHierarchy_1__hO__xCategoryHierarchyInterface(l_categoryInterface, l_childCategoryHierarchyInterface)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -245,14 +245,14 @@ Function Category__m_addChild_1__pO(ByVal this_ As LongInt, ByVal p_categoryInte
     If (jexc <> 0) Then
         Return 0
     End If
-    Return jm_add_1__hO(Category__uget_childCategoryVector(this_), l_categoryInterface)
+    Return jm_add_1__hO__xCategoryInterface(Category__uget_childCategoryVector(this_), l_categoryInterface)
     Return 0
 End Function
 Function Category__m_getChildNodes_0(ByVal this_ As LongInt) As LongInt
     Return Category__uget_childCategoryVector(this_)
     Return 0
 End Function
-Function Category__m_removeChild_1__pO(ByVal this_ As LongInt, ByVal p_categoryInterface As LongInt) As LongInt
+Function Category__m_removeChild_1__pO__xCategoryInterface(ByVal this_ As LongInt, ByVal p_categoryInterface As LongInt) As LongInt
     Dim l_categoryInterface As LongInt = p_categoryInterface
     Dim l_removalVector As LongInt = BasicArrayListD__new_0()
     If (jexc <> 0) Then
@@ -265,12 +265,12 @@ Function Category__m_removeChild_1__pO(ByVal this_ As LongInt, ByVal p_categoryI
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N73825 As Boolean = True
+        Dim jfirst_N75123 As Boolean = True
         Do
-            If (Not jfirst_N73825) Then
+            If (Not jfirst_N75123) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N73825 = False
+            jfirst_N75123 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -281,7 +281,7 @@ Function Category__m_removeChild_1__pO(ByVal this_ As LongInt, ByVal p_categoryI
                 End If
                 Dim l_currentCategoryInterface As LongInt = l_anyType
                 If jt(jb((jm_compareTo_1__hS(jm_getValue_0(jm_getProperties_0(l_currentCategoryInterface)), jm_getValue_0(jm_getProperties_0(l_categoryInterface))) = 0))) Then
-                    jm_add_1__hO(l_removalVector, l_currentCategoryInterface)
+                    jm_add_1__hO__xCategoryInterface(l_removalVector, l_currentCategoryInterface)
                     If (jexc <> 0) Then
                         Exit Do
                     End If
@@ -293,14 +293,14 @@ Function Category__m_removeChild_1__pO(ByVal this_ As LongInt, ByVal p_categoryI
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_removal_1__hO(this_, l_removalVector)
+    jm_removal_1__hO__xBasicArrayList(this_, l_removalVector)
     If (jexc <> 0) Then
         Return 0
     End If
     Return l_bool_return
     Return 0
 End Function
-Function Category__m_removal_1__pO(ByVal this_ As LongInt, ByVal p_removalVector As LongInt) As LongInt
+Function Category__m_removal_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_removalVector As LongInt) As LongInt
     Dim l_removalVector As LongInt = p_removalVector
     Dim l_removalSize As LongInt = jm_size_0(l_removalVector)
     If (jexc <> 0) Then
@@ -308,12 +308,12 @@ Function Category__m_removal_1__pO(ByVal this_ As LongInt, ByVal p_removalVector
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N74329 As Boolean = True
+        Dim jfirst_N75627 As Boolean = True
         Do
-            If (Not jfirst_N74329) Then
+            If (Not jfirst_N75627) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N74329 = False
+            jfirst_N75627 = False
             If (Not jt(jb((l_index < l_removalSize)))) Then
                 Exit Do
             End If
@@ -321,7 +321,7 @@ Function Category__m_removal_1__pO(ByVal this_ As LongInt, ByVal p_removalVector
             If (jexc <> 0) Then
                 Exit Do
             End If
-            Dim l_objectIndex As LongInt = jm_indexOf_1__hO(Category__uget_childCategoryVector(this_), l_anyType)
+            Dim l_objectIndex As LongInt = jm_indexOf_1__hO__xAny(Category__uget_childCategoryVector(this_), l_anyType)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -340,7 +340,7 @@ Function Category__m_removal_1__pO(ByVal this_ As LongInt, ByVal p_removalVector
     End If
     Return 0
 End Function
-Function Category__m_removeDuplicateChild_1__pO(ByVal this_ As LongInt, ByVal p_categoryInterface As LongInt) As LongInt
+Function Category__m_removeDuplicateChild_1__pO__xCategoryInterface(ByVal this_ As LongInt, ByVal p_categoryInterface As LongInt) As LongInt
     Dim l_categoryInterface As LongInt = p_categoryInterface
     Dim l_removalVector As LongInt = BasicArrayListD__new_0()
     If (jexc <> 0) Then
@@ -353,12 +353,12 @@ Function Category__m_removeDuplicateChild_1__pO(ByVal this_ As LongInt, ByVal p_
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N74749 As Boolean = True
+        Dim jfirst_N76047 As Boolean = True
         Do
-            If (Not jfirst_N74749) Then
+            If (Not jfirst_N76047) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N74749 = False
+            jfirst_N76047 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -369,7 +369,7 @@ Function Category__m_removeDuplicateChild_1__pO(ByVal this_ As LongInt, ByVal p_
             If jt(jb((Category__uget_PROPERTIES(this_) = jm_get_1__hI(Category__uget_typeVector(this_), l_index)))) Then
                 Dim l_categoryPropertiesInterface As LongInt = l_anyType
                 If jt(jb((jm_compareTo_1__hS(jm_getValue_0(jm_getProperties_0(l_categoryInterface)), jm_getValue_0(l_categoryPropertiesInterface)) = 0))) Then
-                    jm_add_1__hO(l_removalVector, l_categoryPropertiesInterface)
+                    jm_add_1__hO__xCategoryPropertiesInterface(l_removalVector, l_categoryPropertiesInterface)
                     If (jexc <> 0) Then
                         Exit Do
                     End If
@@ -383,7 +383,7 @@ Function Category__m_removeDuplicateChild_1__pO(ByVal this_ As LongInt, ByVal p_
                     Exit Do
                 End If
                 If jt(jb((jm_compareTo_1__hS(jm_getValue_0(jm_getProperties_0(l_categoryInterface)), jm_getValue_0(l_categoryPropertiesInterface)) = 0))) Then
-                    jm_add_1__hO(l_removalVector, l_existingCategoryInterface)
+                    jm_add_1__hO__xCategoryInterface(l_removalVector, l_existingCategoryInterface)
                     If (jexc <> 0) Then
                         Exit Do
                     End If
@@ -396,7 +396,7 @@ Function Category__m_removeDuplicateChild_1__pO(ByVal this_ As LongInt, ByVal p_
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_removal_1__hO(this_, l_removalVector)
+    jm_removal_1__hO__xBasicArrayList(this_, l_removalVector)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -421,7 +421,7 @@ Function Category__m_getProperties_0(ByVal this_ As LongInt) As LongInt
     Return Category__uget_categoryPropertiesInterface(this_)
     Return 0
 End Function
-Function Category__m_setProperties_1__pO(ByVal this_ As LongInt, ByVal p_categoryPropertiesInterface As LongInt) As LongInt
+Function Category__m_setProperties_1__pO__xCategoryPropertiesInterface(ByVal this_ As LongInt, ByVal p_categoryPropertiesInterface As LongInt) As LongInt
     Dim l_categoryPropertiesInterface As LongInt = p_categoryPropertiesInterface
     Category__uset_categoryPropertiesInterface(this_, l_categoryPropertiesInterface)
     Return 0
@@ -430,7 +430,7 @@ Function Category__m_getHierarchy_0(ByVal this_ As LongInt) As LongInt
     Return Category__uget_categoryHierarchyInterface(this_)
     Return 0
 End Function
-Function Category__m_setHierarchy_1__pO(ByVal this_ As LongInt, ByVal p_categoryHierarchyInterface As LongInt) As LongInt
+Function Category__m_setHierarchy_1__pO__xCategoryHierarchyInterface(ByVal this_ As LongInt, ByVal p_categoryHierarchyInterface As LongInt) As LongInt
     Dim l_categoryHierarchyInterface As LongInt = p_categoryHierarchyInterface
     Category__uset_categoryHierarchyInterface(this_, l_categoryHierarchyInterface)
     Return 0
@@ -445,12 +445,12 @@ Function Category__m_isValid_0(ByVal this_ As LongInt) As LongInt
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N75971 As Boolean = True
+        Dim jfirst_N77269 As Boolean = True
         Do
-            If (Not jfirst_N75971) Then
+            If (Not jfirst_N77269) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N75971 = False
+            jfirst_N77269 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -481,7 +481,7 @@ Function Category__m_toValidationInfoDoc_0(ByVal this_ As LongInt) As LongInt
     Return 0
     Return 0
 End Function
-Function Category__m_toValidationInfoNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function Category__m_toValidationInfoNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Return 0
     Return 0

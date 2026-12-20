@@ -48,7 +48,7 @@ Function ImageArrayAnimation__init_2(ByVal this_ As LongInt, ByVal p_imageArray 
         Return 0
     End If
     ImageArrayAnimation__initFields(this_)
-    jm_setImageArray_1__hA(this_, l_imageArray)
+    jm_setImageArray_1__hA__xImageA(this_, l_imageArray)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -97,7 +97,7 @@ Function ImageArrayAnimation__m_getSize_0(ByVal this_ As LongInt) As LongInt
     Return ImageArrayAnimation__uget_totalFrames(this_)
     Return 0
 End Function
-Function ImageArrayAnimation__m_setSequence_1__pA(ByVal this_ As LongInt, ByVal p_sequence As LongInt) As LongInt
+Function ImageArrayAnimation__m_setSequence_1__pA__xintA(ByVal this_ As LongInt, ByVal p_sequence As LongInt) As LongInt
     Dim l_sequence As LongInt = p_sequence
     Return 0
 End Function
@@ -114,7 +114,7 @@ Function ImageArrayAnimation__m_getImageArray_0(ByVal this_ As LongInt) As LongI
     Return ImageArrayAnimation__uget_imageArray(this_)
     Return 0
 End Function
-Function ImageArrayAnimation__m_setImageArray_1__pA(ByVal this_ As LongInt, ByVal p_imageArray As LongInt) As LongInt
+Function ImageArrayAnimation__m_setImageArray_1__pA__xImageA(ByVal this_ As LongInt, ByVal p_imageArray As LongInt) As LongInt
     Dim l_imageArray As LongInt = p_imageArray
     ImageArrayAnimation__uset_imageArray(this_, l_imageArray)
     ImageArrayAnimation__uset_totalFrames(this_, jr_alen(l_imageArray))
@@ -124,7 +124,7 @@ Function ImageArrayAnimation__m_setImageArray_1__pA(ByVal this_ As LongInt, ByVa
     End If
     Return 0
 End Function
-Function ImageArrayAnimation__m_paintXY_3__pOII(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
+Function ImageArrayAnimation__m_paintXY_3__pOII__xGraphics_int_int(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_x As LongInt = p_x
     Dim l_y As LongInt = p_y

@@ -79,7 +79,7 @@ Function FormInputProcessor__m_keyPressedByDevice_2__pII(ByVal this_ As LongInt,
     Dim l_keyCode As LongInt = p_keyCode
     Dim l_deviceId As LongInt = p_deviceId
     Do
-        PreLogUtil__s_put_3__hSOU(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hU(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_KEY_CODE_LABEL(FormInputProcessor__uget_inputFactory(this_))), l_keyCode), jgetf_SPACE(CommonSeps__s_getInstance_0())), jgetf_DEVICE_ID_LABEL(FormInputProcessor__uget_inputFactory(this_))), l_deviceId)), this_, jgetf_KEY_PRESSED(FormInputProcessor__uget_gameInputStrings(this_)))
+        PreLogUtil__s_put_3__hSOU(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_KEY_CODE_LABEL(FormInputProcessor__uget_inputFactory(this_))), l_keyCode), jgetf_SPACE(CommonSeps__s_getInstance_0())), jgetf_DEVICE_ID_LABEL(FormInputProcessor__uget_inputFactory(this_))), l_deviceId)), this_, jgetf_KEY_PRESSED(FormInputProcessor__uget_gameInputStrings(this_)))
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -91,7 +91,7 @@ Function FormInputProcessor__m_keyPressedByDevice_2__pII(ByVal this_ As LongInt,
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_fireEventForGameKeyEvent_1__hO(FormInputProcessor__uget_downKeyEventHandler(this_), l_gameKeyEvent)
+        jm_fireEventForGameKeyEvent_1__hO__xGameKeyEvent(FormInputProcessor__uget_downKeyEventHandler(this_), l_gameKeyEvent)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -110,7 +110,7 @@ Function FormInputProcessor__m_keyPressedByDevice_2__pII(ByVal this_ As LongInt,
     End If
     Return 0
 End Function
-Function FormInputProcessor__m_keyReleasedByDevice_3__pOII(ByVal this_ As LongInt, ByVal p_canvas As LongInt, ByVal p_keyCode As LongInt, ByVal p_deviceId As LongInt) As LongInt
+Function FormInputProcessor__m_keyReleasedByDevice_3__pOII__xCanvas_int_int(ByVal this_ As LongInt, ByVal p_canvas As LongInt, ByVal p_keyCode As LongInt, ByVal p_deviceId As LongInt) As LongInt
     Dim l_canvas As LongInt = p_canvas
     Dim l_keyCode As LongInt = p_keyCode
     Dim l_deviceId As LongInt = p_deviceId
@@ -119,8 +119,8 @@ Function FormInputProcessor__m_keyReleasedByDevice_3__pOII(ByVal this_ As LongIn
         If (jexc <> 0) Then
             Exit Do
         End If
-        If jt(jm_isEnter_1__hO(FormInputProcessor__uget_platformKeyFactory(this_), l_input)) Then
-            PreLogUtil__s_put_3__hSOU(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hU(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_KEY_CODE_LABEL(FormInputProcessor__uget_inputFactory(this_))), l_keyCode), jgetf_SPACE(CommonSeps__s_getInstance_0())), jgetf_DEVICE_ID_LABEL(FormInputProcessor__uget_inputFactory(this_))), l_deviceId)), this_, jgetf_KEY_RELEASED(FormInputProcessor__uget_gameInputStrings(this_)))
+        If jt(jm_isEnter_1__hO__xInput(FormInputProcessor__uget_platformKeyFactory(this_), l_input)) Then
+            PreLogUtil__s_put_3__hSOU(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_KEY_CODE_LABEL(FormInputProcessor__uget_inputFactory(this_))), l_keyCode), jgetf_SPACE(CommonSeps__s_getInstance_0())), jgetf_DEVICE_ID_LABEL(FormInputProcessor__uget_inputFactory(this_))), l_deviceId)), this_, jgetf_KEY_RELEASED(FormInputProcessor__uget_gameInputStrings(this_)))
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -129,15 +129,15 @@ Function FormInputProcessor__m_keyReleasedByDevice_3__pOII(ByVal this_ As LongIn
                 Exit Do
             End If
             Dim l_gameKeyEventSourceInterface As LongInt = l_canvas
-            Dim l_gameKeyEvent As LongInt = jm_getInstanceForInput_2__hOO(FormInputProcessor__uget_gameKeyEventFactory(this_), l_gameKeyEventSourceInterface, l_gameKey)
+            Dim l_gameKeyEvent As LongInt = jm_getInstanceForInput_2__hOO__xGameKeyEventSourceInterface_GameKey(FormInputProcessor__uget_gameKeyEventFactory(this_), l_gameKeyEventSourceInterface, l_gameKey)
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_fireEvent_1__hO(FormInputProcessor__uget_upGameKeyEventHandler(this_), l_gameKeyEvent)
+            jm_fireEvent_1__hO__xGameKeyEvent(FormInputProcessor__uget_upGameKeyEventHandler(this_), l_gameKeyEvent)
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_fireEvent_1__hO(jm_getInstanceForDevice_1__hI(FormInputProcessor__uget_upGameKeyEventHandler(this_), l_deviceId), l_gameKeyEvent)
+            jm_fireEvent_1__hO__xGameKeyEvent(jm_getInstanceForDevice_1__hI(FormInputProcessor__uget_upGameKeyEventHandler(this_), l_deviceId), l_gameKeyEvent)
             If (jexc <> 0) Then
                 Exit Do
             End If

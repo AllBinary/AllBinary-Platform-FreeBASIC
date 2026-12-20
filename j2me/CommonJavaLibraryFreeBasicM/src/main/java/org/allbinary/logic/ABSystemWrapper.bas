@@ -59,7 +59,7 @@ Function ABSystemWrapper__s_getInstance_0() As LongInt
     Return ABSystemWrapper__sget_instance()
     Return 0
 End Function
-Function ABSystemWrapper__m_arraycopy_5__pOIOII(ByVal this_ As LongInt, ByVal p_src As LongInt, ByVal p_srcPos As LongInt, ByVal p_dest As LongInt, ByVal p_destPos As LongInt, ByVal p_length As LongInt) As LongInt
+Function ABSystemWrapper__m_arraycopy_5__pOIOII__xAny_int_Any_int_int(ByVal this_ As LongInt, ByVal p_src As LongInt, ByVal p_srcPos As LongInt, ByVal p_dest As LongInt, ByVal p_destPos As LongInt, ByVal p_length As LongInt) As LongInt
     Dim l_src As LongInt = p_src
     Dim l_srcPos As LongInt = p_srcPos
     Dim l_dest As LongInt = p_dest

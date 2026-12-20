@@ -157,14 +157,14 @@ Function LicenseServerInitFileUtil__m_write_0(ByVal this_ As LongInt) As LongInt
         End If
     End If
     Scope
-        Dim jsave_N71670 As LongInt = jexc
+        Dim jsave_N72461 As LongInt = jexc
         jexc = 0
-        jm_close_1__hO(StreamUtil__s_getInstance_0(), l_fileOutputStream)
+        jm_close_1__hO__xOutputStream(StreamUtil__s_getInstance_0(), l_fileOutputStream)
         If (jexc <> 0) Then
             Return 0
         End If
         If (jexc = 0) Then
-            jexc = jsave_N71670
+            jexc = jsave_N72461
         End If
     End Scope
     If (jexc <> 0) Then

@@ -55,17 +55,17 @@ Function ABCustomItem__new_3(ByVal p_label As LongInt, ByVal p_backgroundBasicCo
     End If
     Return this_
 End Function
-Function ABCustomItem__m_setOwner_1__pO(ByVal this_ As LongInt, ByVal p_owner As LongInt) As LongInt
+Function ABCustomItem__m_setOwner_1__pO__xScreen(ByVal this_ As LongInt, ByVal p_owner As LongInt) As LongInt
     Dim l_owner As LongInt = p_owner
     Return 0
 End Function
-Function ABCustomItem__m_paintXY_3__pOII(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
+Function ABCustomItem__m_paintXY_3__pOII__xGraphics_int_int(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_x As LongInt = p_x
     Dim l_y As LongInt = p_y
     Return 0
 End Function
-Function ABCustomItem__m_paintUnselected_3__pOII(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
+Function ABCustomItem__m_paintUnselected_3__pOII__xGraphics_int_int(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_x As LongInt = p_x
     Dim l_y As LongInt = p_y
@@ -107,7 +107,7 @@ Function ABCustomItem__m_getMinimumHeight_0(ByVal this_ As LongInt) As LongInt
     Return 0
     Return 0
 End Function
-Function ABCustomItem__m_preMeasurement_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function ABCustomItem__m_preMeasurement_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Return 0
 End Function

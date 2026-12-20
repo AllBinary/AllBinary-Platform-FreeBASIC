@@ -61,7 +61,7 @@ Function OSGIActivatorUtil__s_registerAsService_4__pOOSO(ByVal p_bundleContext A
     Dim l_anyType As LongInt = p_anyType
     Dim l_serviceName As LongInt = p_serviceName
     Dim l_properties As LongInt = p_properties
-    Dim l_serviceRegistration As LongInt = jm_registerService_3__hSOO(l_bundleContext, l_serviceName, l_anyType, l_properties)
+    Dim l_serviceRegistration As LongInt = jm_registerService_3__hSOO__xString_Any_ABHashtable(l_bundleContext, l_serviceName, l_anyType, l_properties)
     If (jexc <> 0) Then
         Return 0
     End If

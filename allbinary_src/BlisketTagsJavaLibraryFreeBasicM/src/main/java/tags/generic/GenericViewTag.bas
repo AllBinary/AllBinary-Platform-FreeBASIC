@@ -67,7 +67,7 @@ End Function
 Function GenericViewTag__m_setFile_1__pS(ByVal this_ As LongInt, ByVal p_value As LongInt) As LongInt
     Dim l_value As LongInt = p_value
     GenericViewTag__uset_file(this_, l_value)
-    jm_put_2__hUS(jm_getPropertiesHashMap_0(this_), jgetf_FILE(InputOutputTypeData__s_getInstance_0()), GenericViewTag__uget_file(this_))
+    jm_put_2__hSS(jm_getPropertiesHashMap_0(this_), jgetf_FILE(InputOutputTypeData__s_getInstance_0()), GenericViewTag__uget_file(this_))
     If (jexc <> 0) Then
         Return 0
     End If

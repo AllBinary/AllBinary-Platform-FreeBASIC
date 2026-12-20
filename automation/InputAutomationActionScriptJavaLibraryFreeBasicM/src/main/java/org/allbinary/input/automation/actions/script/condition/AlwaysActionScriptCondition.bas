@@ -61,12 +61,12 @@ Function AlwaysActionScriptCondition__init_1(ByVal this_ As LongInt, ByVal p_nod
         End If
         Scope
             Dim l_index As LongInt = 0
-            Dim jfirst_N70228 As Boolean = True
+            Dim jfirst_N71526 As Boolean = True
             Do
-                If (Not jfirst_N70228) Then
+                If (Not jfirst_N71526) Then
                     l_index = ji((l_index + 1))
                 End If
-                jfirst_N70228 = False
+                jfirst_N71526 = False
                 If (Not jt(jb((l_index < jm_getLength_0(l_nodeList))))) Then
                     Exit Do
                 End If
@@ -75,7 +75,7 @@ Function AlwaysActionScriptCondition__init_1(ByVal this_ As LongInt, ByVal p_nod
                     Exit Do
                 End If
                 If jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), AlwaysActionScriptConditionData__sget_IS_ON()) = 0))) Then
-                    Dim l_booleanString As LongInt = DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode)
+                    Dim l_booleanString As LongInt = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode)
                     If (jexc <> 0) Then
                         Exit Do
                     End If
@@ -175,9 +175,9 @@ Function AlwaysActionScriptCondition__m_toHashMap_0(ByVal this_ As LongInt) As L
     Return l_hashMap
     Return 0
 End Function
-Function AlwaysActionScriptCondition__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function AlwaysActionScriptCondition__m_toXmlNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
-    Dim l_node As LongInt = BasicProfileActionScriptCondition__m_toXmlNode_1__hO(this_, l_document)
+    Dim l_node As LongInt = BasicProfileActionScriptCondition__m_toXmlNode_1__hO__xDocument(this_, l_document)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -188,10 +188,10 @@ Function AlwaysActionScriptCondition__m_toXmlNode_1__pO(ByVal this_ As LongInt, 
     Return l_node
     Return 0
 End Function
-Function AlwaysActionScriptCondition__m_shouldProcess_1__pO(ByVal this_ As LongInt, ByVal p_frame As LongInt) As LongInt
+Function AlwaysActionScriptCondition__m_shouldProcess_1__pO__xLong(ByVal this_ As LongInt, ByVal p_frame As LongInt) As LongInt
     Dim l_frame As LongInt = p_frame
     If jt(jm_isIsOn_0(this_)) Then
-        Return BasicProfileActionScriptCondition__m_shouldProcess_1__hO(this_, l_frame)
+        Return BasicProfileActionScriptCondition__m_shouldProcess_1__hO__xLong(this_, l_frame)
     End If
     Return 0
     Return 0

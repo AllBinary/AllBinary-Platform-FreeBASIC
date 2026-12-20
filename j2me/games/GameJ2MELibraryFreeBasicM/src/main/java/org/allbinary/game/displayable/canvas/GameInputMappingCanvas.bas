@@ -139,7 +139,7 @@ Function GameInputMappingCanvas__m_close_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function GameInputMappingCanvas__m_initCommands_1__pO(ByVal this_ As LongInt, ByVal p_cmdListener As LongInt) As LongInt
+Function GameInputMappingCanvas__m_initCommands_1__pO__xCommandListener(ByVal this_ As LongInt, ByVal p_cmdListener As LongInt) As LongInt
     Dim l_cmdListener As LongInt = p_cmdListener
     jm_removeAllCommands_0(this_)
     If (jexc <> 0) Then
@@ -157,7 +157,7 @@ Function GameInputMappingCanvas__m_initCommands_1__pO(ByVal this_ As LongInt, By
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setCommandListener_1__hO(this_, l_cmdListener)
+    jm_setCommandListener_1__hO__xCommandListener(this_, l_cmdListener)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -216,7 +216,7 @@ Function GameInputMappingCanvas__m_addGameKey_2__pIZ(ByVal this_ As LongInt, ByV
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_processInputMapping_2__hOO(this_, l_gameKey, l_input)
+        jm_processInputMapping_2__hOO__xGameKey_Input(this_, l_gameKey, l_input)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -235,7 +235,7 @@ Function GameInputMappingCanvas__m_addGameKey_2__pIZ(ByVal this_ As LongInt, ByV
     End If
     Return 0
 End Function
-Function GameInputMappingCanvas__m_processInputMapping_2__pOO(ByVal this_ As LongInt, ByVal p_gameKey As LongInt, ByVal p_input As LongInt) As LongInt
+Function GameInputMappingCanvas__m_processInputMapping_2__pOO__xGameKey_Input(ByVal this_ As LongInt, ByVal p_gameKey As LongInt, ByVal p_input As LongInt) As LongInt
     Dim l_gameKey As LongInt = p_gameKey
     Dim l_input As LongInt = p_input
     Dim l_stringBuffer As LongInt = StringMaker__new_0()
@@ -246,7 +246,7 @@ Function GameInputMappingCanvas__m_processInputMapping_2__pOO(ByVal this_ As Lon
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(GameInputMappingCanvas__uget_stringUtil(this_), l_gameKey))
+    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xGameKey(GameInputMappingCanvas__uget_stringUtil(this_), l_gameKey))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -254,7 +254,7 @@ Function GameInputMappingCanvas__m_processInputMapping_2__pOO(ByVal this_ As Lon
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(GameInputMappingCanvas__uget_stringUtil(this_), l_input))
+    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xInput(GameInputMappingCanvas__uget_stringUtil(this_), l_input))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -263,21 +263,21 @@ Function GameInputMappingCanvas__m_processInputMapping_2__pOO(ByVal this_ As Lon
         Return 0
     End If
     If jt(jb((GameInputMappingCanvas__uget_selectedGameKey(this_) <> GameInputMappingCanvas__uget_NONE(this_)))) Then
-        jm_gameActionCrud_2__hOO(this_, l_gameKey, l_input)
+        jm_gameActionCrud_2__hOO__xGameKey_Input(this_, l_gameKey, l_input)
         If (jexc <> 0) Then
             Return 0
         End If
     Else
-        jm_setSelectedAction_1__hO(this_, l_gameKey)
+        jm_setSelectedAction_1__hO__xGameKey(this_, l_gameKey)
         If (jexc <> 0) Then
             Return 0
         End If
     End If
     Return 0
 End Function
-Function GameInputMappingCanvas__m_setSelectedAction_1__pO(ByVal this_ As LongInt, ByVal p_gameKey As LongInt) As LongInt
+Function GameInputMappingCanvas__m_setSelectedAction_1__pO__xGameKey(ByVal this_ As LongInt, ByVal p_gameKey As LongInt) As LongInt
     Dim l_gameKey As LongInt = p_gameKey
-    jm_putF_3__hSOS(GameInputMappingCanvas__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(!"Selected GameKey: ")), jm_toString_1__hO(GameInputMappingCanvas__uget_stringUtil(this_), l_gameKey))), this_, jr_str(!"setSelectedAction"))
+    jm_putF_3__hSOS(GameInputMappingCanvas__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(!"Selected GameKey: ")), jm_toString_1__hO__xGameKey(GameInputMappingCanvas__uget_stringUtil(this_), l_gameKey))), this_, jr_str(!"setSelectedAction"))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -293,7 +293,7 @@ Function GameInputMappingCanvas__m_setSelectedAction_1__pO(ByVal this_ As LongIn
     End If
     Return 0
 End Function
-Function GameInputMappingCanvas__m_gameActionCrud_2__pOO(ByVal this_ As LongInt, ByVal p_gameKey As LongInt, ByVal p_input As LongInt) As LongInt
+Function GameInputMappingCanvas__m_gameActionCrud_2__pOO__xGameKey_Input(ByVal this_ As LongInt, ByVal p_gameKey As LongInt, ByVal p_input As LongInt) As LongInt
     Dim l_gameKey As LongInt = p_gameKey
     Dim l_input As LongInt = p_input
     Dim l_stringBuffer As LongInt = StringMaker__new_0()
@@ -325,12 +325,12 @@ Function GameInputMappingCanvas__m_gameActionCrud_2__pOO(ByVal this_ As LongInt,
         If (jexc <> 0) Then
             Return 0
         End If
-        Dim l_isInputAlreadyMappedToSelectedAction As LongInt = jm_contains_1__hO(l_list, l_input)
+        Dim l_isInputAlreadyMappedToSelectedAction As LongInt = jm_contains_1__hO__xInput(l_list, l_input)
         If (jexc <> 0) Then
             Return 0
         End If
         If jt(l_isInputAlreadyMappedToSelectedAction) Then
-            jm_putF_3__hSOS(GameInputMappingCanvas__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(!"Already Mapped Input: ")), jm_toString_1__hO(GameInputMappingCanvas__uget_stringUtil(this_), l_input))), this_, jr_str(!"gameActionCrud"))
+            jm_putF_3__hSOS(GameInputMappingCanvas__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(!"Already Mapped Input: ")), jm_toString_1__hO__xInput(GameInputMappingCanvas__uget_stringUtil(this_), l_input))), this_, jr_str(!"gameActionCrud"))
             If (jexc <> 0) Then
                 Return 0
             End If
@@ -344,25 +344,25 @@ Function GameInputMappingCanvas__m_gameActionCrud_2__pOO(ByVal this_ As LongInt,
                 Return 0
             End If
         Else
-            jm_addNewMapping_2__hOO(this_, l_gameKey, l_input)
+            jm_addNewMapping_2__hOO__xGameKey_Input(this_, l_gameKey, l_input)
             If (jexc <> 0) Then
                 Return 0
             End If
         End If
-    ElseIf jt(jm_isDelete_1__hO(GameInputMappingCanvas__uget_inputMapping(this_), l_input)) Then
+    ElseIf jt(jm_isDelete_1__hO__xInput(GameInputMappingCanvas__uget_inputMapping(this_), l_input)) Then
         jm_deleteCurrentMapping_0(this_)
         If (jexc <> 0) Then
             Return 0
         End If
     Else
-        jm_setSelectedAction_1__hO(this_, l_gameKey)
+        jm_setSelectedAction_1__hO__xGameKey(this_, l_gameKey)
         If (jexc <> 0) Then
             Return 0
         End If
     End If
     Return 0
 End Function
-Function GameInputMappingCanvas__m_addNewMapping_2__pOO(ByVal this_ As LongInt, ByVal p_gameKey As LongInt, ByVal p_input As LongInt) As LongInt
+Function GameInputMappingCanvas__m_addNewMapping_2__pOO__xGameKey_Input(ByVal this_ As LongInt, ByVal p_gameKey As LongInt, ByVal p_input As LongInt) As LongInt
     Dim l_gameKey As LongInt = p_gameKey
     Dim l_input As LongInt = p_input
     Dim l_METHOD_NAME As LongInt = jr_str(!"addNewMapping")
@@ -370,11 +370,11 @@ Function GameInputMappingCanvas__m_addNewMapping_2__pOO(ByVal this_ As LongInt, 
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_isInputAlreadyMapped As LongInt = jm_isMapped_1__hO(jm_getInputMapping_0(GameInputMappingCanvas__uget_inputMapping(this_)), l_input)
+    Dim l_isInputAlreadyMapped As LongInt = jm_isMapped_1__hO__xInput(jm_getInputMapping_0(GameInputMappingCanvas__uget_inputMapping(this_)), l_input)
     If (jexc <> 0) Then
         Return 0
     End If
-    If jt(jb((jt(jnot(l_isInputAlreadyMapped)) AndAlso jt(jnot(jm_isSystemInput_1__hO(GameInputMappingCanvas__uget_inputMapping(this_), l_input)))))) Then
+    If jt(jb((jt(jnot(l_isInputAlreadyMapped)) AndAlso jt(jnot(jm_isSystemInput_1__hO__xInput(GameInputMappingCanvas__uget_inputMapping(this_), l_input)))))) Then
         Dim l_stringBuffer As LongInt = StringMaker__new_0()
         If (jexc <> 0) Then
             Return 0
@@ -413,7 +413,7 @@ Function GameInputMappingCanvas__m_addNewMapping_2__pOO(ByVal this_ As LongInt, 
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_setSelectedAction_1__hO(this_, l_gameKey)
+        jm_setSelectedAction_1__hO__xGameKey(this_, l_gameKey)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -502,21 +502,21 @@ Function GameInputMappingCanvas__m_update_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function GameInputMappingCanvas__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function GameInputMappingCanvas__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
-    jm_paint_1__hO(GameInputMappingCanvas__uget_colorFillPaintable(this_), l_graphics)
+    jm_paint_1__hO__xGraphics(GameInputMappingCanvas__uget_colorFillPaintable(this_), l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_paint_1__hO(GameInputMappingCanvas__uget_helpPaintable(this_), l_graphics)
+    jm_paint_1__hO__xGraphics(GameInputMappingCanvas__uget_helpPaintable(this_), l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_paint_1__hO(GameInputMappingCanvas__uget_paintable(this_), l_graphics)
+    jm_paint_1__hO__xGraphics(GameInputMappingCanvas__uget_paintable(this_), l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If
-    GameCommandCanvas__m_paint_1__hO(this_, l_graphics)
+    GameCommandCanvas__m_paint_1__hO__xGraphics(this_, l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If

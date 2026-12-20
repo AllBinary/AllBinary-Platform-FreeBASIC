@@ -129,7 +129,7 @@ Function Money__m_isValid_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function Money__m_add_1__pO(ByVal this_ As LongInt, ByVal p_moreMoney As LongInt) As LongInt
+Function Money__m_add_1__pO__xMoney(ByVal this_ As LongInt, ByVal p_moreMoney As LongInt) As LongInt
     Dim l_moreMoney As LongInt = p_moreMoney
     jm_add_1__hS(this_, jm_toString_0(l_moreMoney))
     If (jexc <> 0) Then
@@ -153,7 +153,7 @@ Function Money__m_subtract_1__pS(ByVal this_ As LongInt, ByVal p_usDollarStr As 
     End If
     Return 0
 End Function
-Function Money__m_multiply_1__pO(ByVal this_ As LongInt, ByVal p_multiplier As LongInt) As LongInt
+Function Money__m_multiply_1__pO__xFloat(ByVal this_ As LongInt, ByVal p_multiplier As LongInt) As LongInt
     Dim l_multiplier As LongInt = p_multiplier
     Money__uset_units(this_, Long__new_1(jm_longValue_0(Float__new_1(jd2f(jd((jf(jd2f(jl2d(jm_longValue_0(Money__uget_units(this_))))) * jf(jm_floatValue_0(l_multiplier)))))))))
     If (jexc <> 0) Then

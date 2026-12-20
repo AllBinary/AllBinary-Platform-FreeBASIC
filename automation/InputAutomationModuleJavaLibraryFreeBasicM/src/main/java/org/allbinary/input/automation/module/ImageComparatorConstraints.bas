@@ -40,7 +40,7 @@ Function ImageComparatorConstraints__init_1(ByVal this_ As LongInt, ByVal p_doIm
     End If
     ImageComparatorConstraints__initFields(this_)
     ImageComparatorConstraints__uset_doImageComparisonEveryNthFrame(this_, l_doImageComparisonEveryNthFrame)
-    jm_setAvoidVector_1__hO(this_, BasicArrayListD__new_0())
+    jm_setAvoidVector_1__hO__xBasicArrayListD(this_, BasicArrayListD__new_0())
     If (jexc <> 0) Then
         Return 0
     End If
@@ -59,7 +59,7 @@ Function ImageComparatorConstraints__m_getAvoidVector_0(ByVal this_ As LongInt) 
     Return ImageComparatorConstraints__uget_avoidVector(this_)
     Return 0
 End Function
-Function ImageComparatorConstraints__m_isColorAllowed_3__pIOO(ByVal this_ As LongInt, ByVal p_frame As LongInt, ByVal p_point As LongInt, ByVal p_color As LongInt) As LongInt
+Function ImageComparatorConstraints__m_isColorAllowed_3__pIOO__xint_GPoint_Color(ByVal this_ As LongInt, ByVal p_frame As LongInt, ByVal p_point As LongInt, ByVal p_color As LongInt) As LongInt
     Dim l_frame As LongInt = p_frame
     Dim l_point As LongInt = p_point
     Dim l_color As LongInt = p_color
@@ -69,7 +69,7 @@ Function ImageComparatorConstraints__m_isColorAllowed_3__pIOO(ByVal this_ As Lon
     End If
     Return 0
 End Function
-Function ImageComparatorConstraints__m_isCollisionWithAvoidRectangles_1__pO(ByVal this_ As LongInt, ByVal p_rectangle As LongInt) As LongInt
+Function ImageComparatorConstraints__m_isCollisionWithAvoidRectangles_1__pO__xRectangle(ByVal this_ As LongInt, ByVal p_rectangle As LongInt) As LongInt
     Dim l_rectangle As LongInt = p_rectangle
     Dim l_isCollsionWithAvoidRectangles As LongInt = 0
     Dim l_avoidVector As LongInt = jm_getAvoidVector_0(this_)
@@ -82,12 +82,12 @@ Function ImageComparatorConstraints__m_isCollisionWithAvoidRectangles_1__pO(ByVa
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N69179 As Boolean = True
+        Dim jfirst_N69206 As Boolean = True
         Do
-            If (Not jfirst_N69179) Then
+            If (Not jfirst_N69206) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N69179 = False
+            jfirst_N69206 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -95,7 +95,7 @@ Function ImageComparatorConstraints__m_isCollisionWithAvoidRectangles_1__pO(ByVa
             If (jexc <> 0) Then
                 Exit Do
             End If
-            If jt(RectangleCollisionUtil__s_isCollision_2__hOO(l_avoidRectangle, l_rectangle)) Then
+            If jt(RectangleCollisionUtil__s_isCollision_2__hOO__xRectangle_Rectangle(l_avoidRectangle, l_rectangle)) Then
                 l_isCollsionWithAvoidRectangles = 1
             End If
         Loop
@@ -106,7 +106,7 @@ Function ImageComparatorConstraints__m_isCollisionWithAvoidRectangles_1__pO(ByVa
     Return l_isCollsionWithAvoidRectangles
     Return 0
 End Function
-Function ImageComparatorConstraints__m_isCollisionWithAvoidRectangles_1__pO(ByVal this_ As LongInt, ByVal p_point As LongInt) As LongInt
+Function ImageComparatorConstraints__m_isCollisionWithAvoidRectangles_1__pO__xGPoint(ByVal this_ As LongInt, ByVal p_point As LongInt) As LongInt
     Dim l_point As LongInt = p_point
     Dim l_isCollsionWithAvoidRectangles As LongInt = 0
     Dim l_avoidVector As LongInt = jm_getAvoidVector_0(this_)
@@ -119,12 +119,12 @@ Function ImageComparatorConstraints__m_isCollisionWithAvoidRectangles_1__pO(ByVa
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N69566 As Boolean = True
+        Dim jfirst_N69593 As Boolean = True
         Do
-            If (Not jfirst_N69566) Then
+            If (Not jfirst_N69593) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N69566 = False
+            jfirst_N69593 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -132,7 +132,7 @@ Function ImageComparatorConstraints__m_isCollisionWithAvoidRectangles_1__pO(ByVa
             If (jexc <> 0) Then
                 Exit Do
             End If
-            If jt(RectangleCollisionUtil__s_isCollision_2__hOO(l_avoidRectangle, l_point)) Then
+            If jt(RectangleCollisionUtil__s_isCollision_2__hOO__xRectangle_GPoint(l_avoidRectangle, l_point)) Then
                 l_isCollsionWithAvoidRectangles = 1
                 Exit Do
             End If
@@ -144,7 +144,7 @@ Function ImageComparatorConstraints__m_isCollisionWithAvoidRectangles_1__pO(ByVa
     Return l_isCollsionWithAvoidRectangles
     Return 0
 End Function
-Function ImageComparatorConstraints__m_setAvoidVector_1__pO(ByVal this_ As LongInt, ByVal p_avoidVector As LongInt) As LongInt
+Function ImageComparatorConstraints__m_setAvoidVector_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_avoidVector As LongInt) As LongInt
     Dim l_avoidVector As LongInt = p_avoidVector
     ImageComparatorConstraints__uset_avoidVector(this_, l_avoidVector)
     Return 0
@@ -172,7 +172,7 @@ Function ImageComparatorConstraints__m_isFrameAllowed_1__pI(ByVal this_ As LongI
     End If
     Return 0
 End Function
-Function ImageComparatorConstraints__m_isImageValid_1__pO(ByVal this_ As LongInt, ByVal p_bufferedImage As LongInt) As LongInt
+Function ImageComparatorConstraints__m_isImageValid_1__pO__xBufferedImage(ByVal this_ As LongInt, ByVal p_bufferedImage As LongInt) As LongInt
     Dim l_bufferedImage As LongInt = p_bufferedImage
     jthrow(RuntimeException__new_0())
     If (jexc <> 0) Then
@@ -191,12 +191,12 @@ Function ImageComparatorConstraints__m_log_0(ByVal this_ As LongInt) As LongInt
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N70439 As Boolean = True
+        Dim jfirst_N70466 As Boolean = True
         Do
-            If (Not jfirst_N70439) Then
+            If (Not jfirst_N70466) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N70439 = False
+            jfirst_N70466 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If

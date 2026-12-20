@@ -43,11 +43,11 @@ Function WaypointEventHandler__new_0() As LongInt
     End If
     Return this_
 End Function
-Function WaypointEventHandler__m_process_2__pOO(ByVal this_ As LongInt, ByVal p_eventObject As LongInt, ByVal p_eventListenerInterface As LongInt) As LongInt
+Function WaypointEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface(ByVal this_ As LongInt, ByVal p_eventObject As LongInt, ByVal p_eventListenerInterface As LongInt) As LongInt
     Dim l_eventObject As LongInt = p_eventObject
     Dim l_eventListenerInterface As LongInt = p_eventListenerInterface
     Dim l_waypointEventListenerInterface As LongInt = (l_eventListenerInterface)
-    jm_onWaypointEvent_1__hO(l_waypointEventListenerInterface, l_eventObject)
+    jm_onWaypointEvent_1__hO__xRTSLayerEvent(l_waypointEventListenerInterface, l_eventObject)
     If (jexc <> 0) Then
         Return 0
     End If

@@ -51,7 +51,7 @@ Function CommandTextItemArrayFactory__new_1(ByVal p_visitorInterface As LongInt)
     End If
     Return this_
 End Function
-Function CommandTextItemArrayFactory__m_getInstance_3__pOOO(ByVal this_ As LongInt, ByVal p_vector As LongInt, ByVal p_backgroundBasicColor As LongInt, ByVal p_foregroundBasicColor As LongInt) As LongInt
+Function CommandTextItemArrayFactory__m_getInstance_3__pOOO__xAny_BasicColor_BasicColor(ByVal this_ As LongInt, ByVal p_vector As LongInt, ByVal p_backgroundBasicColor As LongInt, ByVal p_foregroundBasicColor As LongInt) As LongInt
     Dim l_vector As LongInt = p_vector
     Dim l_backgroundBasicColor As LongInt = p_backgroundBasicColor
     Dim l_foregroundBasicColor As LongInt = p_foregroundBasicColor
@@ -59,7 +59,7 @@ Function CommandTextItemArrayFactory__m_getInstance_3__pOOO(ByVal this_ As LongI
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_size As LongInt = jm_getSize_1__hO(l_vectorUtil, l_vector)
+    Dim l_size As LongInt = jm_getSize_1__hO__xAny(l_vectorUtil, l_vector)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -83,21 +83,21 @@ Function CommandTextItemArrayFactory__m_getInstance_3__pOOO(ByVal this_ As LongI
     Dim l_command As LongInt = 0
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N73682 As Boolean = True
+        Dim jfirst_N73899 As Boolean = True
         Do
-            If (Not jfirst_N73682) Then
+            If (Not jfirst_N73899) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N73682 = False
+            jfirst_N73899 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
-            l_command = jm_elementAt_2__hOI(l_vectorUtil, l_vector, l_index)
+            l_command = jm_elementAt_2__hOI__xAny_int(l_vectorUtil, l_vector, l_index)
             If (jexc <> 0) Then
                 Exit Do
             End If
             If jt(jb((jm_getPriority_0(l_command) < l_priorityLimit))) Then
-                Dim l_aBoolean As LongInt = jm_visit_1__hO(CommandTextItemArrayFactory__uget_visitorInterface(this_), l_command)
+                Dim l_aBoolean As LongInt = jm_visit_1__hO__xCommand(CommandTextItemArrayFactory__uget_visitorInterface(this_), l_command)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -106,7 +106,7 @@ Function CommandTextItemArrayFactory__m_getInstance_3__pOOO(ByVal this_ As LongI
                     If (jexc <> 0) Then
                         Exit Do
                     End If
-                    jm_add_1__hO(CommandTextItemArrayFactory__uget_list(this_), l_textItem)
+                    jm_add_1__hO__xCommandTextItem(CommandTextItemArrayFactory__uget_list(this_), l_textItem)
                     If (jexc <> 0) Then
                         Exit Do
                     End If
@@ -124,12 +124,12 @@ Function CommandTextItemArrayFactory__m_getInstance_3__pOOO(ByVal this_ As LongI
     Dim l_size2 As LongInt = jr_alen(l_textItemArray)
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N74217 As Boolean = True
+        Dim jfirst_N74434 As Boolean = True
         Do
-            If (Not jfirst_N74217) Then
+            If (Not jfirst_N74434) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N74217 = False
+            jfirst_N74434 = False
             If (Not jt(jb((l_index < l_size2)))) Then
                 Exit Do
             End If

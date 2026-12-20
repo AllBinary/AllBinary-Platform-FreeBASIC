@@ -99,12 +99,12 @@ Function AndroidServicesUtil__m_isServiceRunning_1__pS(ByVal this_ As LongInt, B
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N77343 As Boolean = True
+        Dim jfirst_N77671 As Boolean = True
         Do
-            If (Not jfirst_N77343) Then
+            If (Not jfirst_N77671) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N77343 = False
+            jfirst_N77671 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If

@@ -69,12 +69,12 @@ Function TsUtil__m_intBitsToFloat_1__pI(ByVal this_ As LongInt, ByVal p_bits As 
     Return Float__s_intBitsToFloat_1__hI(l_bits)
     Return 0
 End Function
-Function TsUtil__m_hashCode_1__pO(ByVal this_ As LongInt, ByVal p_anyType As LongInt) As LongInt
+Function TsUtil__m_hashCode_1__pO__xAny(ByVal this_ As LongInt, ByVal p_anyType As LongInt) As LongInt
     Dim l_anyType As LongInt = p_anyType
     Return jm_hashCode_0(l_anyType)
     Return 0
 End Function
-Function TsUtil__m_waitFor_2__pOL(ByVal this_ As LongInt, ByVal p_any As LongInt, ByVal p_timeoutMillis As LongInt) As LongInt
+Function TsUtil__m_waitFor_2__pOL__xAny_long(ByVal this_ As LongInt, ByVal p_any As LongInt, ByVal p_timeoutMillis As LongInt) As LongInt
     Dim l_any As LongInt = p_any
     Dim l_timeoutMillis As LongInt = p_timeoutMillis
     Dim l_anyType As LongInt = l_any

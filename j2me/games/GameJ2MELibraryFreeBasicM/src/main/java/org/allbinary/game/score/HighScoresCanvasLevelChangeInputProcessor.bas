@@ -66,7 +66,7 @@ Function HighScoresCanvasLevelChangeInputProcessor__new_1(ByVal p_highScoresCanv
     End If
     Return this_
 End Function
-Function HighScoresCanvasLevelChangeInputProcessor__m_updateMeasurement_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function HighScoresCanvasLevelChangeInputProcessor__m_updateMeasurement_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_font As LongInt = jm_getFont_0(l_graphics)
     If (jexc <> 0) Then
@@ -107,12 +107,12 @@ Function HighScoresCanvasLevelChangeInputProcessor__m_update_0(ByVal this_ As Lo
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N79925 As Boolean = True
+        Dim jfirst_N80030 As Boolean = True
         Do
-            If (Not jfirst_N79925) Then
+            If (Not jfirst_N80030) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N79925 = False
+            jfirst_N80030 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -120,7 +120,7 @@ Function HighScoresCanvasLevelChangeInputProcessor__m_update_0(ByVal this_ As Lo
             If (jexc <> 0) Then
                 Exit Do
             End If
-            Dim l_key As LongInt = GameKeyEventUtil__s_getKey_1__hO(l_anyType)
+            Dim l_key As LongInt = GameKeyEventUtil__s_getKey_1__hO__xAny(l_anyType)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -150,9 +150,9 @@ Function HighScoresCanvasLevelChangeInputProcessor__m_update_0(ByVal this_ As Lo
     End If
     Return 0
 End Function
-Function HighScoresCanvasLevelChangeInputProcessor__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function HighScoresCanvasLevelChangeInputProcessor__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
-    jm_process_1__hO(HighScoresCanvasLevelChangeInputProcessor__uget_myFontProcessor(this_), l_graphics)
+    jm_process_1__hO__xGraphics(HighScoresCanvasLevelChangeInputProcessor__uget_myFontProcessor(this_), l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If

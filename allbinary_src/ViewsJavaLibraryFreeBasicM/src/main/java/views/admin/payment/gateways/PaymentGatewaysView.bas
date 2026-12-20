@@ -52,7 +52,7 @@ Function PaymentGatewaysView__new_2(ByVal p_transformInfoInterface As LongInt, B
     End If
     Return this_
 End Function
-Function PaymentGatewaysView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function PaymentGatewaysView__m_toXmlNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Do
         Dim l_storeName As LongInt = jm_getStoreName_0(jm_getTransformInfoInterface_0(this_))
@@ -69,12 +69,12 @@ Function PaymentGatewaysView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_
         End If
         Scope
             Dim l_index As LongInt = 0
-            Dim jfirst_N71319 As Boolean = True
+            Dim jfirst_N72447 As Boolean = True
             Do
-                If (Not jfirst_N71319) Then
+                If (Not jfirst_N72447) Then
                     l_index = ji((l_index + 1))
                 End If
-                jfirst_N71319 = False
+                jfirst_N72447 = False
                 If (Not jt(jb((l_index < l_size)))) Then
                     Exit Do
                 End If
@@ -90,11 +90,11 @@ Function PaymentGatewaysView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                Dim l_paymentGatewayNode As LongInt = ModDomHelper__s_createNodeWithValueNodes_3__hOSO(l_document, jm_toString_0(PaymentGatewayData__sget_NAME()), l_hashMap)
+                Dim l_paymentGatewayNode As LongInt = ModDomHelper__s_createNodeWithValueNodes_3__hOSO__xDocument_String_HashMap(l_document, jm_toString_0(PaymentGatewayData__sget_NAME()), l_hashMap)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                jm_appendChild_1__hO(l_paymentGatewaysNode, l_paymentGatewayNode)
+                jm_appendChild_1__hO__xNode(l_paymentGatewaysNode, l_paymentGatewayNode)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -126,7 +126,7 @@ Function PaymentGatewaysView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_
     Return 0
 End Function
 Function PaymentGatewaysView__m_addDomNodeInterfaces_0(ByVal this_ As LongInt) As LongInt
-    jm_addDomNodeInterface_1__hO(this_, this_)
+    jm_addDomNodeInterface_1__hO__xDomNodeInterface(this_, this_)
     If (jexc <> 0) Then
         Return 0
     End If

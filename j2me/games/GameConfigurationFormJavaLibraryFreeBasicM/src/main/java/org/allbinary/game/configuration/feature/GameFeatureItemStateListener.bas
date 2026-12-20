@@ -101,15 +101,15 @@ End Function
 Function GameFeatureItemStateListener__s_add_1__pO(ByVal p_gameFeature As LongInt) As LongInt
     GameFeatureItemStateListener__clinit()
     Dim l_gameFeature As LongInt = p_gameFeature
-    If jt(jnot(jm_contains_1__hO(GameFeatureItemStateListener__sget_toggleList(), l_gameFeature))) Then
-        jm_add_1__hO(GameFeatureItemStateListener__sget_toggleList(), l_gameFeature)
+    If jt(jnot(jm_contains_1__hO__xGameFeature(GameFeatureItemStateListener__sget_toggleList(), l_gameFeature))) Then
+        jm_add_1__hO__xGameFeature(GameFeatureItemStateListener__sget_toggleList(), l_gameFeature)
         If (jexc <> 0) Then
             Return 0
         End If
     End If
     Return 0
 End Function
-Function GameFeatureItemStateListener__m_itemStateChanged_1__pO(ByVal this_ As LongInt, ByVal p_item As LongInt) As LongInt
+Function GameFeatureItemStateListener__m_itemStateChanged_1__pO__xLcduiItem(ByVal this_ As LongInt, ByVal p_item As LongInt) As LongInt
     Dim l_item As LongInt = p_item
     Do
         Dim l_itemLabel As LongInt = jm_getLabel_0(l_item)
@@ -131,12 +131,12 @@ Function GameFeatureItemStateListener__m_itemStateChanged_1__pO(ByVal this_ As L
                 Exit Do
             End If
             If jt(jm_isExclusive_1__hS(l_gameFeatureUtil, l_itemLabel)) Then
-                jm_updateExclusiveForChoiceGroup_1__hO(l_gameFeatureUtil, l_item)
+                jm_updateExclusiveForChoiceGroup_1__hO__xChoiceGroup(l_gameFeatureUtil, l_item)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
             Else
-                jm_updateMultiple_1__hO(l_gameFeatureUtil, l_item)
+                jm_updateMultiple_1__hO__xChoiceGroup(l_gameFeatureUtil, l_item)
                 If (jexc <> 0) Then
                     Exit Do
                 End If

@@ -69,12 +69,12 @@ Function MouseActionScriptInput__init_1(ByVal this_ As LongInt, ByVal p_node As 
         End If
         Scope
             Dim l_index As LongInt = 0
-            Dim jfirst_N70923 As Boolean = True
+            Dim jfirst_N72221 As Boolean = True
             Do
-                If (Not jfirst_N70923) Then
+                If (Not jfirst_N72221) Then
                     l_index = ji((l_index + 1))
                 End If
-                jfirst_N70923 = False
+                jfirst_N72221 = False
                 If (Not jt(jb((l_index < jm_getLength_0(l_nodeList))))) Then
                     Exit Do
                 End If
@@ -83,7 +83,7 @@ Function MouseActionScriptInput__init_1(ByVal this_ As LongInt, ByVal p_node As 
                     Exit Do
                 End If
                 If jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), MouseActionScriptInputData__sget_BUTTONS()) = 0))) Then
-                    Dim l_buttons As LongInt = DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode)
+                    Dim l_buttons As LongInt = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode)
                     If (jexc <> 0) Then
                         Exit Do
                     End If
@@ -96,7 +96,7 @@ Function MouseActionScriptInput__init_1(ByVal this_ As LongInt, ByVal p_node As 
                     If (jexc <> 0) Then
                         Exit Do
                     End If
-                    Dim l_mouseXString As LongInt = DomNodeHelper__s_getTextNodeValue_1__hO(l_mouseXNode)
+                    Dim l_mouseXString As LongInt = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_mouseXNode)
                     If (jexc <> 0) Then
                         Exit Do
                     End If
@@ -108,7 +108,7 @@ Function MouseActionScriptInput__init_1(ByVal this_ As LongInt, ByVal p_node As 
                     If (jexc <> 0) Then
                         Exit Do
                     End If
-                    Dim l_mouseYString As LongInt = DomNodeHelper__s_getTextNodeValue_1__hO(l_mouseYNode)
+                    Dim l_mouseYString As LongInt = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_mouseYNode)
                     If (jexc <> 0) Then
                         Exit Do
                     End If
@@ -120,7 +120,7 @@ Function MouseActionScriptInput__init_1(ByVal this_ As LongInt, ByVal p_node As 
                     If (jexc <> 0) Then
                         Exit Do
                     End If
-                    jm_setPoint_1__hO(this_, l_newPoint)
+                    jm_setPoint_1__hO__xPoint(this_, l_newPoint)
                     If (jexc <> 0) Then
                         Exit Do
                     End If
@@ -189,7 +189,7 @@ Function MouseActionScriptInput__new_0() As LongInt
     End If
     Return this_
 End Function
-Function MouseActionScriptInput__m_setPoint_1__pO(ByVal this_ As LongInt, ByVal p_point As LongInt) As LongInt
+Function MouseActionScriptInput__m_setPoint_1__pO__xPoint(ByVal this_ As LongInt, ByVal p_point As LongInt) As LongInt
     Dim l_point As LongInt = p_point
     MouseActionScriptInput__uset_point(this_, l_point)
     Return 0
@@ -230,9 +230,9 @@ Function MouseActionScriptInput__m_toHashMap_0(ByVal this_ As LongInt) As LongIn
     Return l_hashMap
     Return 0
 End Function
-Function MouseActionScriptInput__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function MouseActionScriptInput__m_toXmlNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
-    Dim l_node As LongInt = BasicProfileActionScriptInput__m_toXmlNode_1__hO(this_, l_document)
+    Dim l_node As LongInt = BasicProfileActionScriptInput__m_toXmlNode_1__hO__xDocument(this_, l_document)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -240,7 +240,7 @@ Function MouseActionScriptInput__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_appendChild_1__hO(l_node, l_mouseNode)
+    jm_appendChild_1__hO__xNode(l_node, l_mouseNode)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -256,14 +256,14 @@ Function MouseActionScriptInput__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_appendChild_1__hU(l_mouseNode, ModDomHelper__s_createNodeWithValueNodes_3__hOSO(l_document, MouseActionScriptInputData__sget_MOVE(), l_hashMap))
+    jm_appendChild_1__hU(l_mouseNode, ModDomHelper__s_createNodeWithValueNodes_3__hOSO__xDocument_String_HashMap(l_document, MouseActionScriptInputData__sget_MOVE(), l_hashMap))
     If (jexc <> 0) Then
         Return 0
     End If
     Return l_node
     Return 0
 End Function
-Function MouseActionScriptInput__m_process_1__pO(ByVal this_ As LongInt, ByVal p_frame As LongInt) As LongInt
+Function MouseActionScriptInput__m_process_1__pO__xLong(ByVal this_ As LongInt, ByVal p_frame As LongInt) As LongInt
     Dim l_frame As LongInt = p_frame
     MouseInputAutomationProcessor__s_process_1__hO(this_)
     If (jexc <> 0) Then

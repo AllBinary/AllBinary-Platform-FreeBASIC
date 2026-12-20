@@ -147,7 +147,7 @@ Function ThreadPool__m_runAPriorityTask_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function ThreadPool__m_runTaskWithPriority_1__pO(ByVal this_ As LongInt, ByVal p_task As LongInt) As LongInt
+Function ThreadPool__m_runTaskWithPriority_1__pO__xPriorityRunnable(ByVal this_ As LongInt, ByVal p_task As LongInt) As LongInt
     Dim l_task As LongInt = p_task
     Scope
         If jt(jnot(ThreadPool__uget_isAlive(this_))) Then
@@ -188,16 +188,16 @@ Function ThreadPool__m_runTaskWithPriority_1__pO(ByVal this_ As LongInt, ByVal p
                 Return 0
             End If
             If jt(jb((l_lowerPriorityRunnable = jgetf_NULL_PRIORITY_RUNNABLE(ThreadPool__uget_threadObjectUtil(this_))))) Then
-                jm_add_1__hO(ThreadPool__uget_taskQueue(this_), l_task)
+                jm_add_1__hO__xPriorityRunnable(ThreadPool__uget_taskQueue(this_), l_task)
                 If (jexc <> 0) Then
                     Return 0
                 End If
             Else
-                Dim l_index As LongInt = jm_indexOf_1__hO(ThreadPool__uget_taskQueue(this_), l_lowerPriorityRunnable)
+                Dim l_index As LongInt = jm_indexOf_1__hO__xPriorityRunnable(ThreadPool__uget_taskQueue(this_), l_lowerPriorityRunnable)
                 If (jexc <> 0) Then
                     Return 0
                 End If
-                jm_addAt_2__hIO(ThreadPool__uget_taskQueue(this_), l_index, l_task)
+                jm_addAt_2__hIO__xint_PriorityRunnable(ThreadPool__uget_taskQueue(this_), l_index, l_task)
                 If (jexc <> 0) Then
                     Return 0
                 End If
@@ -210,7 +210,7 @@ Function ThreadPool__m_runTaskWithPriority_1__pO(ByVal this_ As LongInt, ByVal p
     End Scope
     Return 0
 End Function
-Function ThreadPool__m_runTask_1__pO(ByVal this_ As LongInt, ByVal p_task As LongInt) As LongInt
+Function ThreadPool__m_runTask_1__pO__xRunnable(ByVal this_ As LongInt, ByVal p_task As LongInt) As LongInt
     Dim l_task As LongInt = p_task
     Scope
         If jt(jnot(ThreadPool__uget_isAlive(this_))) Then
@@ -220,7 +220,7 @@ Function ThreadPool__m_runTask_1__pO(ByVal this_ As LongInt, ByVal p_task As Lon
             End If
         End If
         If jt(jb((l_task <> 0))) Then
-            jm_add_1__hO(ThreadPool__uget_taskQueue(this_), l_task)
+            jm_add_1__hO__xRunnable(ThreadPool__uget_taskQueue(this_), l_task)
             If (jexc <> 0) Then
                 Return 0
             End If
@@ -317,11 +317,11 @@ Function ThreadPool__m_threadStopped_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function ThreadPool__m_startTask_1__pO(ByVal this_ As LongInt, ByVal p_task As LongInt) As LongInt
+Function ThreadPool__m_startTask_1__pO__xRunnable(ByVal this_ As LongInt, ByVal p_task As LongInt) As LongInt
     Dim l_task As LongInt = p_task
     Return 0
 End Function
-Function ThreadPool__m_completedTask_1__pO(ByVal this_ As LongInt, ByVal p_task As LongInt) As LongInt
+Function ThreadPool__m_completedTask_1__pO__xRunnable(ByVal this_ As LongInt, ByVal p_task As LongInt) As LongInt
     Dim l_task As LongInt = p_task
     Return 0
 End Function

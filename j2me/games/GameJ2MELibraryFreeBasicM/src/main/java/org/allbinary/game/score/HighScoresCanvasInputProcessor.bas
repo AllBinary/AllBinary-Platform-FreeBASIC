@@ -53,9 +53,9 @@ End Function
 Function HighScoresCanvasInputProcessor__m_close_0(ByVal this_ As LongInt) As LongInt
     Return 0
 End Function
-Function HighScoresCanvasInputProcessor__m_onPressGameKeyEvent_1__pO(ByVal this_ As LongInt, ByVal p_gameKeyEvent As LongInt) As LongInt
+Function HighScoresCanvasInputProcessor__m_onPressGameKeyEvent_1__pO__xGameKeyEvent(ByVal this_ As LongInt, ByVal p_gameKeyEvent As LongInt) As LongInt
     Dim l_gameKeyEvent As LongInt = p_gameKeyEvent
-    PlayerGameInput__m_onPressGameKeyEvent_1__hO(this_, l_gameKeyEvent)
+    PlayerGameInput__m_onPressGameKeyEvent_1__hO__xGameKeyEvent(this_, l_gameKeyEvent)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -65,9 +65,9 @@ Function HighScoresCanvasInputProcessor__m_onPressGameKeyEvent_1__pO(ByVal this_
     End If
     Return 0
 End Function
-Function HighScoresCanvasInputProcessor__m_onDownGameKeyEvent_1__pO(ByVal this_ As LongInt, ByVal p_gameKeyEvent As LongInt) As LongInt
+Function HighScoresCanvasInputProcessor__m_onDownGameKeyEvent_1__pO__xGameKeyEvent(ByVal this_ As LongInt, ByVal p_gameKeyEvent As LongInt) As LongInt
     Dim l_gameKeyEvent As LongInt = p_gameKeyEvent
-    PlayerGameInput__m_onDownGameKeyEvent_1__hO(this_, l_gameKeyEvent)
+    PlayerGameInput__m_onDownGameKeyEvent_1__hO__xGameKeyEvent(this_, l_gameKeyEvent)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -77,9 +77,9 @@ Function HighScoresCanvasInputProcessor__m_onDownGameKeyEvent_1__pO(ByVal this_ 
     End If
     Return 0
 End Function
-Function HighScoresCanvasInputProcessor__m_onUpGameKeyEvent_1__pO(ByVal this_ As LongInt, ByVal p_gameKeyEvent As LongInt) As LongInt
+Function HighScoresCanvasInputProcessor__m_onUpGameKeyEvent_1__pO__xGameKeyEvent(ByVal this_ As LongInt, ByVal p_gameKeyEvent As LongInt) As LongInt
     Dim l_gameKeyEvent As LongInt = p_gameKeyEvent
-    PlayerGameInput__m_onUpGameKeyEvent_1__hO(this_, l_gameKeyEvent)
+    PlayerGameInput__m_onUpGameKeyEvent_1__hO__xGameKeyEvent(this_, l_gameKeyEvent)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -89,7 +89,7 @@ Function HighScoresCanvasInputProcessor__m_onUpGameKeyEvent_1__pO(ByVal this_ As
     End If
     Return 0
 End Function
-Function HighScoresCanvasInputProcessor__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function HighScoresCanvasInputProcessor__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Return 0
 End Function

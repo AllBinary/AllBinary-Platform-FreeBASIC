@@ -44,7 +44,7 @@ Function IntArrayUtil__new_0() As LongInt
     End If
     Return this_
 End Function
-Function IntArrayUtil__s_toString_1__pA(ByVal p_array As LongInt) As LongInt
+Function IntArrayUtil__s_toString_1__pA__xintA(ByVal p_array As LongInt) As LongInt
     IntArrayUtil__clinit()
     Dim l_array As LongInt = p_array
     Dim l_stringBuffer As LongInt = StringMaker__new_0()
@@ -80,7 +80,7 @@ Function IntArrayUtil__s_toString_1__pA(ByVal p_array As LongInt) As LongInt
     Return jm_toString_0(l_stringBuffer)
     Return 0
 End Function
-Function IntArrayUtil__s_toString_1__pA(ByVal p_array As LongInt) As LongInt
+Function IntArrayUtil__s_toString_1__pA__xintAA(ByVal p_array As LongInt) As LongInt
     IntArrayUtil__clinit()
     Dim l_array As LongInt = p_array
     Dim l_stringBuffer As LongInt = StringMaker__new_0()
@@ -146,7 +146,7 @@ Function IntArrayUtil__s_toString_1__pA(ByVal p_array As LongInt) As LongInt
     Return jm_toString_0(l_stringBuffer)
     Return 0
 End Function
-Function IntArrayUtil__s_toString_1__pA(ByVal p_array As LongInt) As LongInt
+Function IntArrayUtil__s_toString_1__pA__xintAAA(ByVal p_array As LongInt) As LongInt
     IntArrayUtil__clinit()
     Dim l_array As LongInt = p_array
     Dim l_stringBuffer As LongInt = StringMaker__new_0()

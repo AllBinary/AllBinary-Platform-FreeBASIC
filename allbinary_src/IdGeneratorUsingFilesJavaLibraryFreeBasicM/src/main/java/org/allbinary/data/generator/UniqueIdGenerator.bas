@@ -162,11 +162,11 @@ Function UniqueIdGenerator__m_getNext_0(ByVal this_ As LongInt) As LongInt
     Scope
         Dim jsave_N73346 As LongInt = jexc
         jexc = 0
-        jm_close_1__hO(StreamUtil__s_getInstance_0(), l_idData)
+        jm_close_1__hO__xAbDataInputStream(StreamUtil__s_getInstance_0(), l_idData)
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_close_1__hO(StreamUtil__s_getInstance_0(), l_idOutData)
+        jm_close_1__hO__xAbDataOutputStream(StreamUtil__s_getInstance_0(), l_idOutData)
         If (jexc <> 0) Then
             Return 0
         End If

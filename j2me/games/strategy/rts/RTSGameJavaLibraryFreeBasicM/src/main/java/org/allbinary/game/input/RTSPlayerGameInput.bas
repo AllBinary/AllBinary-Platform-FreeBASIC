@@ -103,21 +103,21 @@ Function RTSPlayerGameInput__new_7(ByVal p_gameCanvas As LongInt, ByVal p_inputL
     End If
     Return this_
 End Function
-Function RTSPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO(ByVal this_ As LongInt, ByVal p_allBinaryGameLayerManager As LongInt) As LongInt
+Function RTSPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager(ByVal this_ As LongInt, ByVal p_allBinaryGameLayerManager As LongInt) As LongInt
     Dim l_allBinaryGameLayerManager As LongInt = p_allBinaryGameLayerManager
-    jm_setAllBinaryGameLayerManager_1__hO(RTSPlayerGameInput__uget_selectedRTSLayerPlayerGameInput(this_), l_allBinaryGameLayerManager)
+    jm_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(RTSPlayerGameInput__uget_selectedRTSLayerPlayerGameInput(this_), l_allBinaryGameLayerManager)
     If (jexc <> 0) Then
         Return 0
     End If
     If jt(jb((RTSPlayerGameInput__uget_selectedRtsFormInput(this_) <> NullRTSFormInputFactory__s_getInstance_0()))) Then
-        jm_setAllBinaryGameLayerManager_1__hO(RTSPlayerGameInput__uget_selectedRtsFormInput(this_), l_allBinaryGameLayerManager)
+        jm_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(RTSPlayerGameInput__uget_selectedRtsFormInput(this_), l_allBinaryGameLayerManager)
         If (jexc <> 0) Then
             Return 0
         End If
     End If
     Return 0
 End Function
-Function RTSPlayerGameInput__m_onDisplayChangeEvent_1__pO(ByVal this_ As LongInt, ByVal p_displayChangeEvent As LongInt) As LongInt
+Function RTSPlayerGameInput__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent(ByVal this_ As LongInt, ByVal p_displayChangeEvent As LongInt) As LongInt
     Dim l_displayChangeEvent As LongInt = p_displayChangeEvent
     Do
         jm_putF_3__hSOS(RTSPlayerGameInput__uget_logUtil(this_), jgetf_START(RTSPlayerGameInput__uget_commonStrings(this_)), this_, jr_str(!"onDisplayChangeEvent"))
@@ -212,10 +212,10 @@ Function RTSPlayerGameInput__m_initInputProcessors_0(ByVal this_ As LongInt) As 
     End If
     Return 0
 End Function
-Function RTSPlayerGameInput__m_processInput_1__pO(ByVal this_ As LongInt, ByVal p_layerManager As LongInt) As LongInt
+Function RTSPlayerGameInput__m_processInput_1__pO__xAllBinaryLayerManager(ByVal this_ As LongInt, ByVal p_layerManager As LongInt) As LongInt
     Dim l_layerManager As LongInt = p_layerManager
     Do
-        jm_processMotionInput_1__hO(this_, l_layerManager)
+        jm_processMotionInput_1__hO__xAllBinaryLayerManager(this_, l_layerManager)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -226,12 +226,12 @@ Function RTSPlayerGameInput__m_processInput_1__pO(ByVal this_ As LongInt, ByVal 
         Dim l_key As LongInt = 0
         Scope
             Dim l_index As LongInt = 0
-            Dim jfirst_N97708 As Boolean = True
+            Dim jfirst_N97809 As Boolean = True
             Do
-                If (Not jfirst_N97708) Then
+                If (Not jfirst_N97809) Then
                     l_index = ji((l_index + 1))
                 End If
-                jfirst_N97708 = False
+                jfirst_N97809 = False
                 If (Not jt(jb((l_index < l_size)))) Then
                     Exit Do
                 End If
@@ -251,11 +251,11 @@ Function RTSPlayerGameInput__m_processInput_1__pO(ByVal this_ As LongInt, ByVal 
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                jm_processEvent_2__hOO(jr_aget(RTSPlayerGameInput__uget_inputProcessorArray(this_), l_key), l_layerManager, l_gameKeyEvent)
+                jm_processEvent_2__hOO__xAllBinaryLayerManager_GameKeyEvent(jr_aget(RTSPlayerGameInput__uget_inputProcessorArray(this_), l_key), l_layerManager, l_gameKeyEvent)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                jm_processEvent_2__hOO(jr_aget(RTSPlayerGameInput__uget_removeInputProcessorArray(this_), l_key), l_layerManager, l_gameKeyEvent)
+                jm_processEvent_2__hOO__xAllBinaryLayerManager_GameKeyEvent(jr_aget(RTSPlayerGameInput__uget_removeInputProcessorArray(this_), l_key), l_layerManager, l_gameKeyEvent)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -290,11 +290,11 @@ Function RTSPlayerGameInput__m_processInput_1__pO(ByVal this_ As LongInt, ByVal 
     End If
     Return 0
 End Function
-Function RTSPlayerGameInput__m_processMotionInput_1__pO(ByVal this_ As LongInt, ByVal p_layerManager As LongInt) As LongInt
+Function RTSPlayerGameInput__m_processMotionInput_1__pO__xAllBinaryLayerManager(ByVal this_ As LongInt, ByVal p_layerManager As LongInt) As LongInt
     Dim l_layerManager As LongInt = p_layerManager
     Return 0
 End Function
-Function RTSPlayerGameInput__m_select_1__pO(ByVal this_ As LongInt, ByVal p_motionGestureEvent As LongInt) As LongInt
+Function RTSPlayerGameInput__m_select_1__pO__xMotionGestureEvent(ByVal this_ As LongInt, ByVal p_motionGestureEvent As LongInt) As LongInt
     Dim l_motionGestureEvent As LongInt = p_motionGestureEvent
     Dim l_point As LongInt = jm_getCurrentPoint_0(l_motionGestureEvent)
     If (jexc <> 0) Then
@@ -329,7 +329,7 @@ Function RTSPlayerGameInput__m_select_1__pO(ByVal this_ As LongInt, ByVal p_moti
         If (jexc <> 0) Then
             Return 0
         End If
-        Dim l_layer As LongInt = jm_getLayerInterface_1__hO(RTSPlayerGameInput__uget_layerPositionFinderInterface(this_), l_geographicMapCellPosition)
+        Dim l_layer As LongInt = jm_getLayerInterface_1__hO__xGeographicMapCellPosition(RTSPlayerGameInput__uget_layerPositionFinderInterface(this_), l_geographicMapCellPosition)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -345,7 +345,7 @@ Function RTSPlayerGameInput__m_select_1__pO(ByVal this_ As LongInt, ByVal p_moti
             End If
         End If
         Dim l_foundRTSLayer As LongInt = l_layer
-        jm_setSelectedRTSLayer_2__hOO(this_, l_foundRTSLayer, l_geographicMapCellPosition)
+        jm_setSelectedRTSLayer_2__hOO__xCollidableDestroyableDamageableLayer_GeographicMapCellPosition(this_, l_foundRTSLayer, l_geographicMapCellPosition)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -361,16 +361,16 @@ Function RTSPlayerGameInput__m_select_1__pO(ByVal this_ As LongInt, ByVal p_moti
     End If
     Return 0
 End Function
-Function RTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO(ByVal this_ As LongInt, ByVal p_rtsLayer As LongInt, ByVal p_geographicMapCellPosition As LongInt) As LongInt
+Function RTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO__xCollidableDestroyableDamageableLayer_GeographicMapCellPosition(ByVal this_ As LongInt, ByVal p_rtsLayer As LongInt, ByVal p_geographicMapCellPosition As LongInt) As LongInt
     Dim l_rtsLayer As LongInt = p_rtsLayer
     Dim l_geographicMapCellPosition As LongInt = p_geographicMapCellPosition
-    jm_setSelectedRTSLayer_1__hO(jm_getSelectedBuildingPlayerGameInput_0(this_), l_rtsLayer)
+    jm_setSelectedRTSLayer_1__hO__xCollidableDestroyableDamageableLayer(jm_getSelectedBuildingPlayerGameInput_0(this_), l_rtsLayer)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function RTSPlayerGameInput__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function RTSPlayerGameInput__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_geographicMapCellPosition As LongInt = jm_getSelectedGeographicCellPosition_0(jm_getSelectedRtsFormInput_0(this_))
     If (jexc <> 0) Then
@@ -401,12 +401,12 @@ Function RTSPlayerGameInput__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graph
     If jt(jb((jm_size_0(l_list) > 0))) Then
         Scope
             Dim l_index As LongInt = ji((jm_size_0(l_list) - 1))
-            Dim jfirst_N100237 As Boolean = True
+            Dim jfirst_N100338 As Boolean = True
             Do
-                If (Not jfirst_N100237) Then
+                If (Not jfirst_N100338) Then
                     l_index = ji((l_index - 1))
                 End If
-                jfirst_N100237 = False
+                jfirst_N100338 = False
                 If (Not jt(jb((l_index >= 0)))) Then
                     Exit Do
                 End If
@@ -462,9 +462,9 @@ Function RTSPlayerGameInput__m_getSelectedRtsFormInput_0(ByVal this_ As LongInt)
     Return RTSPlayerGameInput__uget_selectedRtsFormInput(this_)
     Return 0
 End Function
-Function RTSPlayerGameInput__m_setSelectedRtsFormInput_1__pO(ByVal this_ As LongInt, ByVal p_selectedRtsFormInput As LongInt) As LongInt
+Function RTSPlayerGameInput__m_setSelectedRtsFormInput_1__pO__xRTSFormInput(ByVal this_ As LongInt, ByVal p_selectedRtsFormInput As LongInt) As LongInt
     Dim l_selectedRtsFormInput As LongInt = p_selectedRtsFormInput
-    jm_putF_3__hSOS(RTSPlayerGameInput__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(!"RTSFormInput: ")), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_selectedRtsFormInput))), this_, jr_str(!"setSelectedRtsFormInput"))
+    jm_putF_3__hSOS(RTSPlayerGameInput__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(!"RTSFormInput: ")), jm_toString_1__hO__xRTSFormInput(StringUtil__s_getInstance_0(), l_selectedRtsFormInput))), this_, jr_str(!"setSelectedRtsFormInput"))
     If (jexc <> 0) Then
         Return 0
     End If

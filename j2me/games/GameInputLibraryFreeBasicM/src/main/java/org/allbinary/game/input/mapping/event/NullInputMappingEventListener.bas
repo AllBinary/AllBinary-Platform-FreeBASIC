@@ -54,11 +54,11 @@ Function NullInputMappingEventListener__new_0() As LongInt
     End If
     Return this_
 End Function
-Function NullInputMappingEventListener__m_onInputMappingEvent_1__pO(ByVal this_ As LongInt, ByVal p_inputMappingEvent As LongInt) As LongInt
+Function NullInputMappingEventListener__m_onInputMappingEvent_1__pO__xInputMappingEvent(ByVal this_ As LongInt, ByVal p_inputMappingEvent As LongInt) As LongInt
     Dim l_inputMappingEvent As LongInt = p_inputMappingEvent
     Return 0
 End Function
-Function NullInputMappingEventListener__m_onEvent_1__pO(ByVal this_ As LongInt, ByVal p_eventObject As LongInt) As LongInt
+Function NullInputMappingEventListener__m_onEvent_1__pO__xAllBinaryEventObject(ByVal this_ As LongInt, ByVal p_eventObject As LongInt) As LongInt
     Dim l_eventObject As LongInt = p_eventObject
     Return 0
 End Function

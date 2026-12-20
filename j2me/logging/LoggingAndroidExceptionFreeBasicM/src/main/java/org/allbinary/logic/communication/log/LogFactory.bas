@@ -66,7 +66,7 @@ Function LogFactory__s_getInstanceSE_4__pSSSO(ByVal p_specialMessage As LongInt,
     Dim l_className As LongInt = p_className
     Dim l_functionName As LongInt = p_functionName
     Dim l_exception As LongInt = p_exception
-    Return LogFactory__s_getInstance_4__hSSSO(l_specialMessage, l_className, l_functionName, l_exception)
+    Return LogFactory__s_getInstance_4__hSSSO__xString_String_String_Any(l_specialMessage, l_className, l_functionName, l_exception)
     Return 0
 End Function
 

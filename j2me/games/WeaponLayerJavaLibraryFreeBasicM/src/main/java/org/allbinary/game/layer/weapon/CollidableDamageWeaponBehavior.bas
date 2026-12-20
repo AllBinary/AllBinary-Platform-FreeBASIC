@@ -58,46 +58,46 @@ Function CollidableDamageWeaponBehavior__new_1(ByVal p_collidable As LongInt) As
     End If
     Return this_
 End Function
-Function CollidableDamageWeaponBehavior__m_init_1__pO(ByVal this_ As LongInt, ByVal p_sourceLayerInterface As LongInt) As LongInt
+Function CollidableDamageWeaponBehavior__m_init_1__pO__xAllBinaryLayer(ByVal this_ As LongInt, ByVal p_sourceLayerInterface As LongInt) As LongInt
     Dim l_sourceLayerInterface As LongInt = p_sourceLayerInterface
     jm_setCollided_1__hZ(this_, 0)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setOwnerLayerInterface_1__hO(CollidableDamageWeaponBehavior__uget_collisionHelper(this_), l_sourceLayerInterface)
+    jm_setOwnerLayerInterface_1__hO__xAllBinaryLayer(CollidableDamageWeaponBehavior__uget_collisionHelper(this_), l_sourceLayerInterface)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function CollidableDamageWeaponBehavior__m_isCollision_2__pOO(ByVal this_ As LongInt, ByVal p_ownerLayer As LongInt, ByVal p_collisionLayer As LongInt) As LongInt
+Function CollidableDamageWeaponBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(ByVal this_ As LongInt, ByVal p_ownerLayer As LongInt, ByVal p_collisionLayer As LongInt) As LongInt
     Dim l_ownerLayer As LongInt = p_ownerLayer
     Dim l_collisionLayer As LongInt = p_collisionLayer
-    If jt(jm_isCollidable_1__hO(CollidableDamageWeaponBehavior__uget_collisionHelper(this_), l_collisionLayer)) Then
+    If jt(jm_isCollidable_1__hO__xCollidableCompositeLayer(CollidableDamageWeaponBehavior__uget_collisionHelper(this_), l_collisionLayer)) Then
         If jt(jb((jr_aget(jm_getGroupInterface_0(l_ownerLayer), 0) <> jr_aget(jm_getGroupInterface_0(l_collisionLayer), 0)))) Then
-            Return CollidableDestroyableDamageableBehavior__m_isCollision_2__hOO(this_, l_ownerLayer, l_collisionLayer)
+            Return CollidableDestroyableDamageableBehavior__m_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(this_, l_ownerLayer, l_collisionLayer)
         End If
     End If
     Return 0
     Return 0
 End Function
-Function CollidableDamageWeaponBehavior__m_collide_2__pOO(ByVal this_ As LongInt, ByVal p_ownerLayer As LongInt, ByVal p_collisionLayer As LongInt) As LongInt
+Function CollidableDamageWeaponBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(ByVal this_ As LongInt, ByVal p_ownerLayer As LongInt, ByVal p_collisionLayer As LongInt) As LongInt
     Dim l_ownerLayer As LongInt = p_ownerLayer
     Dim l_collisionLayer As LongInt = p_collisionLayer
-    CollidableDestroyableDamageableBehavior__m_collide_2__hOO(this_, l_ownerLayer, l_collisionLayer)
+    CollidableDestroyableDamageableBehavior__m_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(this_, l_ownerLayer, l_collisionLayer)
     If (jexc <> 0) Then
         Return 0
     End If
     CollidableDamageWeaponBehavior__uset_collided(this_, 1)
     Return 0
 End Function
-Function CollidableDamageWeaponBehavior__m_isCollisionInterface_2__pOO(ByVal this_ As LongInt, ByVal p_ownerLayer As LongInt, ByVal p_collidableInterfaceCompositeInterface As LongInt) As LongInt
+Function CollidableDamageWeaponBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(ByVal this_ As LongInt, ByVal p_ownerLayer As LongInt, ByVal p_collidableInterfaceCompositeInterface As LongInt) As LongInt
     Dim l_ownerLayer As LongInt = p_ownerLayer
     Dim l_collidableInterfaceCompositeInterface As LongInt = p_collidableInterfaceCompositeInterface
-    If jt(jm_isCollidable_1__hO(CollidableDamageWeaponBehavior__uget_collisionHelper(this_), l_collidableInterfaceCompositeInterface)) Then
+    If jt(jm_isCollidable_1__hO__xCollidableCompositeLayer(CollidableDamageWeaponBehavior__uget_collisionHelper(this_), l_collidableInterfaceCompositeInterface)) Then
         Dim l_layerInterface As LongInt = l_collidableInterfaceCompositeInterface
         If jt(jb((jr_aget(jm_getGroupInterface_0(l_ownerLayer), 0) <> jr_aget(jm_getGroupInterface_0(l_layerInterface), 0)))) Then
-            If jt(jm_isCollision_2__hOO(CollidableDamageWeaponBehavior__uget_layerCollisionUtil(this_), l_ownerLayer, l_layerInterface)) Then
+            If jt(jm_isCollision_2__hOO__xCollidableCompositeLayer_AllBinaryLayer(CollidableDamageWeaponBehavior__uget_layerCollisionUtil(this_), l_ownerLayer, l_layerInterface)) Then
                 Return 1
             End If
         End If
@@ -105,17 +105,17 @@ Function CollidableDamageWeaponBehavior__m_isCollisionInterface_2__pOO(ByVal thi
     Return 0
     Return 0
 End Function
-Function CollidableDamageWeaponBehavior__m_collideInterface_2__pOO(ByVal this_ As LongInt, ByVal p_ownerLayer As LongInt, ByVal p_collidableInterfaceCompositeInterface As LongInt) As LongInt
+Function CollidableDamageWeaponBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(ByVal this_ As LongInt, ByVal p_ownerLayer As LongInt, ByVal p_collidableInterfaceCompositeInterface As LongInt) As LongInt
     Dim l_ownerLayer As LongInt = p_ownerLayer
     Dim l_collidableInterfaceCompositeInterface As LongInt = p_collidableInterfaceCompositeInterface
-    jm_process_2__hOO(CollidableDamageWeaponBehavior__uget_damageUtil(this_), l_ownerLayer, l_collidableInterfaceCompositeInterface)
+    jm_process_2__hOO__xDamageableInterface_DamageableInterface(CollidableDamageWeaponBehavior__uget_damageUtil(this_), l_ownerLayer, l_collidableInterfaceCompositeInterface)
     If (jexc <> 0) Then
         Return 0
     End If
     CollidableDamageWeaponBehavior__uset_collided(this_, 1)
     Return 0
 End Function
-Function CollidableDamageWeaponBehavior__m_getCollisionTypeWith_1__pO(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt) As LongInt
+Function CollidableDamageWeaponBehavior__m_getCollisionTypeWith_1__pO__xAllBinaryLayer(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt) As LongInt
     Dim l_layerInterface As LongInt = p_layerInterface
     Return jgetf_COLLISION(CollisionTypeFactory__s_getInstance_0())
     Return 0

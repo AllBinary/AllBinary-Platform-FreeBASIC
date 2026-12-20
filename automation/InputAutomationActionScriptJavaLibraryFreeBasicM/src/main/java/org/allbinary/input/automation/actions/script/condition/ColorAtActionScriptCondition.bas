@@ -69,12 +69,12 @@ Function ColorAtActionScriptCondition__init_1(ByVal this_ As LongInt, ByVal p_no
         End If
         Scope
             Dim l_index As LongInt = 0
-            Dim jfirst_N72220 As Boolean = True
+            Dim jfirst_N73518 As Boolean = True
             Do
-                If (Not jfirst_N72220) Then
+                If (Not jfirst_N73518) Then
                     l_index = ji((l_index + 1))
                 End If
-                jfirst_N72220 = False
+                jfirst_N73518 = False
                 If (Not jt(jb((l_index < jm_getLength_0(l_nodeList))))) Then
                     Exit Do
                 End If
@@ -83,7 +83,7 @@ Function ColorAtActionScriptCondition__init_1(ByVal this_ As LongInt, ByVal p_no
                     Exit Do
                 End If
                 If jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), ColorAtActionScriptConditionData__sget_LOCATION_X()) = 0))) Then
-                    Dim l_locationX As LongInt = DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode)
+                    Dim l_locationX As LongInt = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode)
                     If (jexc <> 0) Then
                         Exit Do
                     End If
@@ -92,7 +92,7 @@ Function ColorAtActionScriptCondition__init_1(ByVal this_ As LongInt, ByVal p_no
                         Exit Do
                     End If
                 ElseIf jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), ColorAtActionScriptConditionData__sget_LOCATION_Y()) = 0))) Then
-                    Dim l_locationY As LongInt = DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode)
+                    Dim l_locationY As LongInt = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode)
                     If (jexc <> 0) Then
                         Exit Do
                     End If
@@ -101,7 +101,7 @@ Function ColorAtActionScriptCondition__init_1(ByVal this_ As LongInt, ByVal p_no
                         Exit Do
                     End If
                 ElseIf jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), ColorAtActionScriptConditionData__sget_MIN_RED()) = 0))) Then
-                    Dim l_string As LongInt = DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode)
+                    Dim l_string As LongInt = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode)
                     If (jexc <> 0) Then
                         Exit Do
                     End If
@@ -110,7 +110,7 @@ Function ColorAtActionScriptCondition__init_1(ByVal this_ As LongInt, ByVal p_no
                         Exit Do
                     End If
                 ElseIf jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), ColorAtActionScriptConditionData__sget_MAX_RED()) = 0))) Then
-                    Dim l_string As LongInt = DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode)
+                    Dim l_string As LongInt = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode)
                     If (jexc <> 0) Then
                         Exit Do
                     End If
@@ -119,7 +119,7 @@ Function ColorAtActionScriptCondition__init_1(ByVal this_ As LongInt, ByVal p_no
                         Exit Do
                     End If
                 ElseIf jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), ColorAtActionScriptConditionData__sget_MIN_GREEN()) = 0))) Then
-                    Dim l_string As LongInt = DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode)
+                    Dim l_string As LongInt = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode)
                     If (jexc <> 0) Then
                         Exit Do
                     End If
@@ -128,7 +128,7 @@ Function ColorAtActionScriptCondition__init_1(ByVal this_ As LongInt, ByVal p_no
                         Exit Do
                     End If
                 ElseIf jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), ColorAtActionScriptConditionData__sget_MAX_GREEN()) = 0))) Then
-                    Dim l_string As LongInt = DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode)
+                    Dim l_string As LongInt = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode)
                     If (jexc <> 0) Then
                         Exit Do
                     End If
@@ -137,7 +137,7 @@ Function ColorAtActionScriptCondition__init_1(ByVal this_ As LongInt, ByVal p_no
                         Exit Do
                     End If
                 ElseIf jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), ColorAtActionScriptConditionData__sget_MIN_BLUE()) = 0))) Then
-                    Dim l_string As LongInt = DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode)
+                    Dim l_string As LongInt = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode)
                     If (jexc <> 0) Then
                         Exit Do
                     End If
@@ -146,7 +146,7 @@ Function ColorAtActionScriptCondition__init_1(ByVal this_ As LongInt, ByVal p_no
                         Exit Do
                     End If
                 ElseIf jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), ColorAtActionScriptConditionData__sget_MAX_BLUE()) = 0))) Then
-                    Dim l_string As LongInt = DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode)
+                    Dim l_string As LongInt = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode)
                     If (jexc <> 0) Then
                         Exit Do
                     End If
@@ -217,7 +217,7 @@ Function ColorAtActionScriptCondition__m_getPoint_0(ByVal this_ As LongInt) As L
     Return ColorAtActionScriptCondition__uget_point(this_)
     Return 0
 End Function
-Function ColorAtActionScriptCondition__m_setPoint_1__pO(ByVal this_ As LongInt, ByVal p_point As LongInt) As LongInt
+Function ColorAtActionScriptCondition__m_setPoint_1__pO__xPoint(ByVal this_ As LongInt, ByVal p_point As LongInt) As LongInt
     Dim l_point As LongInt = p_point
     ColorAtActionScriptCondition__uset_point(this_, l_point)
     Return 0
@@ -273,9 +273,9 @@ Function ColorAtActionScriptCondition__m_toHashMap_0(ByVal this_ As LongInt) As 
     Return l_hashMap
     Return 0
 End Function
-Function ColorAtActionScriptCondition__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function ColorAtActionScriptCondition__m_toXmlNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
-    Dim l_node As LongInt = BasicProfileActionScriptCondition__m_toXmlNode_1__hO(this_, l_document)
+    Dim l_node As LongInt = BasicProfileActionScriptCondition__m_toXmlNode_1__hO__xDocument(this_, l_document)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -304,7 +304,7 @@ Function ColorAtActionScriptCondition__m_shouldProcess_1__pL(ByVal this_ As Long
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_colorCacheable As LongInt = jm_get_1__hO(l_automaticCacheInterface, l_colorInteger)
+    Dim l_colorCacheable As LongInt = jm_get_1__hO__xInteger(l_automaticCacheInterface, l_colorInteger)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -312,7 +312,7 @@ Function ColorAtActionScriptCondition__m_shouldProcess_1__pL(ByVal this_ As Long
     If (jexc <> 0) Then
         Return 0
     End If
-    If jt(jm_isInRange_1__hO(ColorAtActionScriptCondition__uget_colorRangeInterface(this_), l_color)) Then
+    If jt(jm_isInRange_1__hO__xColor(ColorAtActionScriptCondition__uget_colorRangeInterface(this_), l_color)) Then
         Return BasicProfileActionScriptCondition__m_shouldProcess_1__hL(this_, l_frame)
     End If
     Return 0
@@ -333,7 +333,7 @@ Function ColorAtActionScriptCondition__m_getColorRangeInterface_0(ByVal this_ As
     Return ColorAtActionScriptCondition__uget_colorRangeInterface(this_)
     Return 0
 End Function
-Function ColorAtActionScriptCondition__m_setColorRangeInterface_1__pO(ByVal this_ As LongInt, ByVal p_colorRangeInterface As LongInt) As LongInt
+Function ColorAtActionScriptCondition__m_setColorRangeInterface_1__pO__xColorRangeInterface(ByVal this_ As LongInt, ByVal p_colorRangeInterface As LongInt) As LongInt
     Dim l_colorRangeInterface As LongInt = p_colorRangeInterface
     ColorAtActionScriptCondition__uset_colorRangeInterface(this_, l_colorRangeInterface)
     Return 0

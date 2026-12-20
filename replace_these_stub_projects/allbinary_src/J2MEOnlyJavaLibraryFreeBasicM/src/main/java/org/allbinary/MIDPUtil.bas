@@ -65,25 +65,25 @@ Function MIDPUtil__m_createImageWH_2__pII(ByVal this_ As LongInt, ByVal p_width 
     Return Image__s_createImageWH_2(l_width, l_height)
     Return 0
 End Function
-Function MIDPUtil__m_createImageFromByteArray_3__pAII(ByVal this_ As LongInt, ByVal p_imageData As LongInt, ByVal p_imageOffset As LongInt, ByVal p_imageLength As LongInt) As LongInt
+Function MIDPUtil__m_createImageFromByteArray_3__pAII__xbyteA_int_int(ByVal this_ As LongInt, ByVal p_imageData As LongInt, ByVal p_imageOffset As LongInt, ByVal p_imageLength As LongInt) As LongInt
     Dim l_imageData As LongInt = p_imageData
     Dim l_imageOffset As LongInt = p_imageOffset
     Dim l_imageLength As LongInt = p_imageLength
     Return Image__s_createImageFromByteArray_3(l_imageData, l_imageOffset, l_imageLength)
     Return 0
 End Function
-Function MIDPUtil__m_createImageFromInputStream_1__pO(ByVal this_ As LongInt, ByVal p_inputStream As LongInt) As LongInt
+Function MIDPUtil__m_createImageFromInputStream_1__pO__xInputStream(ByVal this_ As LongInt, ByVal p_inputStream As LongInt) As LongInt
     Dim l_inputStream As LongInt = p_inputStream
     Return Image__s_createImageFromInputStream_1(l_inputStream)
     Return 0
 End Function
-Function MIDPUtil__m_createPlayerFromInputStream_2__pOS(ByVal this_ As LongInt, ByVal p_inputStream As LongInt, ByVal p_type As LongInt) As LongInt
+Function MIDPUtil__m_createPlayerFromInputStream_2__pOS__xInputStream_String(ByVal this_ As LongInt, ByVal p_inputStream As LongInt, ByVal p_type As LongInt) As LongInt
     Dim l_inputStream As LongInt = p_inputStream
     Dim l_type As LongInt = p_type
     Return Manager__s_createPlayerFromInputStream_2(l_inputStream, l_type)
     Return 0
 End Function
-Function MIDPUtil__m_appendItem_2__pOO(ByVal this_ As LongInt, ByVal p_form As LongInt, ByVal p_item As LongInt) As LongInt
+Function MIDPUtil__m_appendItem_2__pOO__xForm_LcduiItem(ByVal this_ As LongInt, ByVal p_form As LongInt, ByVal p_item As LongInt) As LongInt
     Dim l_form As LongInt = p_form
     Dim l_item As LongInt = p_item
     Return jm_appendItem_1(l_form, l_item)

@@ -58,9 +58,9 @@ Function TechRTSFormInput__new_1(ByVal p_groupInterface As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function TechRTSFormInput__m_setAllBinaryGameLayerManager_1__pO(ByVal this_ As LongInt, ByVal p_allBinaryGameLayerManager As LongInt) As LongInt
+Function TechRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager(ByVal this_ As LongInt, ByVal p_allBinaryGameLayerManager As LongInt) As LongInt
     Dim l_allBinaryGameLayerManager As LongInt = p_allBinaryGameLayerManager
-    RTSFormInput__m_setAllBinaryGameLayerManager_1__hO(this_, l_allBinaryGameLayerManager)
+    RTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this_, l_allBinaryGameLayerManager)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -75,13 +75,13 @@ Function TechRTSFormInput__m_setAllBinaryGameLayerManager_1__pO(ByVal this_ As L
     End If
     Return 0
 End Function
-Function TechRTSFormInput__m_processGameSpecific_5__pOOOOI(ByVal this_ As LongInt, ByVal p_associatedRtsLayer As LongInt, ByVal p_rtsPlayerLayerInterface As LongInt, ByVal p_layerManager As LongInt, ByVal p_item As LongInt, ByVal p_itemIndex As LongInt) As LongInt
+Function TechRTSFormInput__m_processGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int(ByVal this_ As LongInt, ByVal p_associatedRtsLayer As LongInt, ByVal p_rtsPlayerLayerInterface As LongInt, ByVal p_layerManager As LongInt, ByVal p_item As LongInt, ByVal p_itemIndex As LongInt) As LongInt
     Dim l_associatedRtsLayer As LongInt = p_associatedRtsLayer
     Dim l_rtsPlayerLayerInterface As LongInt = p_rtsPlayerLayerInterface
     Dim l_layerManager As LongInt = p_layerManager
     Dim l_item As LongInt = p_item
     Dim l_itemIndex As LongInt = p_itemIndex
-    RTSFormInput__m_process_1__hO(this_, l_layerManager)
+    RTSFormInput__m_process_1__hO__xAllBinaryLayerManager(this_, l_layerManager)
     If (jexc <> 0) Then
         Return 0
     End If

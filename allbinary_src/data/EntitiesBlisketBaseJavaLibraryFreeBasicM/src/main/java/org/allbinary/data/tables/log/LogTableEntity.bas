@@ -82,9 +82,9 @@ Function LogTableEntity__m_deleteWhere_2__pSS(ByVal this_ As LongInt, ByVal p_ke
     End If
     Return 0
 End Function
-Function LogTableEntity__m_insert_1__pO(ByVal this_ As LongInt, ByVal p_values As LongInt) As LongInt
+Function LogTableEntity__m_insert_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_values As LongInt) As LongInt
     Dim l_values As LongInt = p_values
-    AbSqlBean__m_insert_1__hO(this_, l_values)
+    AbSqlBean__m_insert_1__hO__xBasicArrayList(this_, l_values)
     If (jexc <> 0) Then
         Return 0
     End If

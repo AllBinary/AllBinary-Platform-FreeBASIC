@@ -60,7 +60,7 @@ Function GameSkill__init_3(ByVal this_ As LongInt, ByVal p_gameSkillType As Long
         Return 0
     End If
     GameSkill__initFields(this_)
-    jm_setGameSkillType_1__hO(this_, l_gameSkillType)
+    jm_setGameSkillType_1__hO__xGameSkillType(this_, l_gameSkillType)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -95,7 +95,7 @@ Function GameSkill__m_getGameSkillType_0(ByVal this_ As LongInt) As LongInt
     Return GameSkill__uget_gameSkillType(this_)
     Return 0
 End Function
-Function GameSkill__m_setGameSkillType_1__pO(ByVal this_ As LongInt, ByVal p_gameSkillType As LongInt) As LongInt
+Function GameSkill__m_setGameSkillType_1__pO__xGameSkillType(ByVal this_ As LongInt, ByVal p_gameSkillType As LongInt) As LongInt
     Dim l_gameSkillType As LongInt = p_gameSkillType
     GameSkill__uset_gameSkillType(this_, l_gameSkillType)
     Return 0
@@ -118,9 +118,9 @@ Function GameSkill__m_setTime_1__pI(ByVal this_ As LongInt, ByVal p_time As Long
     GameSkill__uset_time(this_, l_time)
     Return 0
 End Function
-Function GameSkill__m_addProperty_1__pO(ByVal this_ As LongInt, ByVal p_gameSkillPropertyInterface As LongInt) As LongInt
+Function GameSkill__m_addProperty_1__pO__xGameSkillPropertyInterface(ByVal this_ As LongInt, ByVal p_gameSkillPropertyInterface As LongInt) As LongInt
     Dim l_gameSkillPropertyInterface As LongInt = p_gameSkillPropertyInterface
-    jm_add_1__hO(GameSkill__uget_vector(this_), l_gameSkillPropertyInterface)
+    jm_add_1__hO__xGameSkillPropertyInterface(GameSkill__uget_vector(this_), l_gameSkillPropertyInterface)
     If (jexc <> 0) Then
         Return 0
     End If

@@ -84,7 +84,7 @@ Function PointsDomUtil__s_getInstance_0() As LongInt
     Return PointsDomUtil__sget_instance()
     Return 0
 End Function
-Function PointsDomUtil__m_toDom_2__pOO(ByVal this_ As LongInt, ByVal p_canvasDom As LongInt, ByVal p_pointVector As LongInt) As LongInt
+Function PointsDomUtil__m_toDom_2__pOO__xCanvasDom_BasicArrayList(ByVal this_ As LongInt, ByVal p_canvasDom As LongInt, ByVal p_pointVector As LongInt) As LongInt
     Dim l_canvasDom As LongInt = p_canvasDom
     Dim l_pointVector As LongInt = p_pointVector
     Dim l_tempPointVector As LongInt = jm_doTransforms_3__hOOU(PointsUtil__s_getInstance_0(), l_pointVector, Double__new_1(jm_getAngle_0(l_canvasDom)), jm_createXY_2__hUU(PointFactory__s_getInstance_0(), jm_getWidth_0(jm_getDimension_0(l_canvasDom)), jm_getHeight_0(jm_getDimension_0(l_canvasDom))))
@@ -134,41 +134,41 @@ Function PointsDomUtil__m_toDom_2__pOO(ByVal this_ As LongInt, ByVal p_canvasDom
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_pointOneNode As LongInt = jm_getPointNode_2__hOS(this_, l_firstPoint, PointsDomUtil__uget_POINTONE(this_))
+        Dim l_pointOneNode As LongInt = jm_getPointNode_2__hOS__xGPoint_String(this_, l_firstPoint, PointsDomUtil__uget_POINTONE(this_))
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_pointTwoNode As LongInt = jm_getPointNode_2__hOS(this_, l_secondPoint, PointsDomUtil__uget_POINTTWO(this_))
+        Dim l_pointTwoNode As LongInt = jm_getPointNode_2__hOS__xGPoint_String(this_, l_secondPoint, PointsDomUtil__uget_POINTTWO(this_))
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_rotatedPointOneNode As LongInt = jm_getPointNode_2__hOS(this_, l_rotatedFirstPoint, PointsDomUtil__uget_ROTATEDPOINTONE(this_))
+        Dim l_rotatedPointOneNode As LongInt = jm_getPointNode_2__hOS__xGPoint_String(this_, l_rotatedFirstPoint, PointsDomUtil__uget_ROTATEDPOINTONE(this_))
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_rotatedPointTwoNode As LongInt = jm_getPointNode_2__hOS(this_, l_rotatedSecondPoint, PointsDomUtil__uget_ROTATEDPOINTTWO(this_))
+        Dim l_rotatedPointTwoNode As LongInt = jm_getPointNode_2__hOS__xGPoint_String(this_, l_rotatedSecondPoint, PointsDomUtil__uget_ROTATEDPOINTTWO(this_))
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_appendChild_1__hO(l_lineNode, l_pointOneNode)
+        jm_appendChild_1__hO__xNode(l_lineNode, l_pointOneNode)
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_appendChild_1__hO(l_lineNode, l_pointTwoNode)
+        jm_appendChild_1__hO__xNode(l_lineNode, l_pointTwoNode)
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_appendChild_1__hO(l_lineNode, l_rotatedPointOneNode)
+        jm_appendChild_1__hO__xNode(l_lineNode, l_rotatedPointOneNode)
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_appendChild_1__hO(l_lineNode, l_rotatedPointTwoNode)
+        jm_appendChild_1__hO__xNode(l_lineNode, l_rotatedPointTwoNode)
         If (jexc <> 0) Then
             Exit Do
         End If
         l_firstPoint = l_secondPoint
         l_rotatedFirstPoint = l_rotatedSecondPoint
-        jm_appendChild_1__hO(l_linesNode, l_lineNode)
+        jm_appendChild_1__hO__xNode(l_linesNode, l_lineNode)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -180,7 +180,7 @@ Function PointsDomUtil__m_toDom_2__pOO(ByVal this_ As LongInt, ByVal p_canvasDom
     Return l_linesNode
     Return 0
 End Function
-Function PointsDomUtil__m_getPointNode_2__pOS(ByVal this_ As LongInt, ByVal p_point As LongInt, ByVal p_pointName As LongInt) As LongInt
+Function PointsDomUtil__m_getPointNode_2__pOS__xGPoint_String(ByVal this_ As LongInt, ByVal p_point As LongInt, ByVal p_pointName As LongInt) As LongInt
     Dim l_point As LongInt = p_point
     Dim l_pointName As LongInt = p_pointName
     Dim l_document As LongInt = WorkAreaJPanel__s_getDocument_0()
@@ -199,7 +199,7 @@ Function PointsDomUtil__m_getPointNode_2__pOS(ByVal this_ As LongInt, ByVal p_po
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_appendChild_1__hO(l_xNode, l_xTextNode)
+    jm_appendChild_1__hO__xNode(l_xNode, l_xTextNode)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -211,15 +211,15 @@ Function PointsDomUtil__m_getPointNode_2__pOS(ByVal this_ As LongInt, ByVal p_po
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_appendChild_1__hO(l_yNode, l_yTextNode)
+    jm_appendChild_1__hO__xNode(l_yNode, l_yTextNode)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_appendChild_1__hO(l_pointNode, l_xNode)
+    jm_appendChild_1__hO__xNode(l_pointNode, l_xNode)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_appendChild_1__hO(l_pointNode, l_yNode)
+    jm_appendChild_1__hO__xNode(l_pointNode, l_yNode)
     If (jexc <> 0) Then
         Return 0
     End If

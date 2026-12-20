@@ -185,23 +185,23 @@ Function AbFile__m_list_0(ByVal this_ As LongInt) As LongInt
     Return jm_list_0(AbFile__uget_file(this_))
     Return 0
 End Function
-Function AbFile__m_listWithFilter_1__pO(ByVal this_ As LongInt, ByVal p_filter As LongInt) As LongInt
+Function AbFile__m_listWithFilter_1__pO__xFilenameFilter(ByVal this_ As LongInt, ByVal p_filter As LongInt) As LongInt
     Dim l_filter As LongInt = p_filter
-    Return jm_list_1__hO(AbFile__uget_file(this_), l_filter)
+    Return jm_list_1__hO__xFilenameFilter(AbFile__uget_file(this_), l_filter)
     Return 0
 End Function
 Function AbFile__m_listFiles_0(ByVal this_ As LongInt) As LongInt
     Return jm_listFiles_0(AbFile__uget_file(this_))
     Return 0
 End Function
-Function AbFile__m_listFilesFileNameFilter_1__pO(ByVal this_ As LongInt, ByVal p_filter As LongInt) As LongInt
+Function AbFile__m_listFilesFileNameFilter_1__pO__xFilenameFilter(ByVal this_ As LongInt, ByVal p_filter As LongInt) As LongInt
     Dim l_filter As LongInt = p_filter
-    Return jm_listFiles_1__hO(AbFile__uget_file(this_), l_filter)
+    Return jm_listFiles_1__hO__xFilenameFilter(AbFile__uget_file(this_), l_filter)
     Return 0
 End Function
-Function AbFile__m_listFilesFileFilter_1__pO(ByVal this_ As LongInt, ByVal p_filter As LongInt) As LongInt
+Function AbFile__m_listFilesFileFilter_1__pO__xFileFilter(ByVal this_ As LongInt, ByVal p_filter As LongInt) As LongInt
     Dim l_filter As LongInt = p_filter
-    Return jm_listFiles_1__hO(AbFile__uget_file(this_), l_filter)
+    Return jm_listFiles_1__hO__xFileFilter(AbFile__uget_file(this_), l_filter)
     Return 0
 End Function
 Function AbFile__m_mkdir_0(ByVal this_ As LongInt) As LongInt
@@ -212,7 +212,7 @@ Function AbFile__m_mkdirs_0(ByVal this_ As LongInt) As LongInt
     Return jm_mkdirs_0(AbFile__uget_file(this_))
     Return 0
 End Function
-Function AbFile__m_renameTo_1__pO(ByVal this_ As LongInt, ByVal p_dest As LongInt) As LongInt
+Function AbFile__m_renameTo_1__pO__xAbFile(ByVal this_ As LongInt, ByVal p_dest As LongInt) As LongInt
     Dim l_dest As LongInt = p_dest
     Return jm_renameTo_1__hO(AbFile__uget_file(this_), jm_getFile_0(l_dest))
     Return 0
@@ -275,12 +275,12 @@ Function AbFile__m_getUsableSpace_0(ByVal this_ As LongInt) As LongInt
     Return jm_getUsableSpace_0(AbFile__uget_file(this_))
     Return 0
 End Function
-Function AbFile__m_compareTo_1__pO(ByVal this_ As LongInt, ByVal p_pathname As LongInt) As LongInt
+Function AbFile__m_compareTo_1__pO__xFile(ByVal this_ As LongInt, ByVal p_pathname As LongInt) As LongInt
     Dim l_pathname As LongInt = p_pathname
-    Return jm_compareTo_1__hO(AbFile__uget_file(this_), l_pathname)
+    Return jm_compareTo_1__hO__xFile(AbFile__uget_file(this_), l_pathname)
     Return 0
 End Function
-Function AbFile__m_equals_1__pO(ByVal this_ As LongInt, ByVal p_obj As LongInt) As LongInt
+Function AbFile__m_equals_1__pO__xAny(ByVal this_ As LongInt, ByVal p_obj As LongInt) As LongInt
     Dim l_obj As LongInt = p_obj
     Return jm_equalsNotstring_2__hOO(TsUtil__s_getInstance_0(), AbFile__uget_file(this_), l_obj)
     Return 0

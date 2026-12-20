@@ -80,7 +80,7 @@ Function BasicDirectionAIHelper__m_turnAI_1__pI(ByVal this_ As LongInt, ByVal p_
     Return l_keyDirection
     Return 0
 End Function
-Function BasicDirectionAIHelper__m_getAIKeyPressed_1__pO(ByVal this_ As LongInt, ByVal p_frame As LongInt) As LongInt
+Function BasicDirectionAIHelper__m_getAIKeyPressed_1__pO__xInteger(ByVal this_ As LongInt, ByVal p_frame As LongInt) As LongInt
     Dim l_frame As LongInt = p_frame
     Dim l_angle As LongInt = jr_i16(jm_getFrameAngle_1__hI(jm_getAngleIncrementInfo_0(BasicDirectionAIHelper__uget_angleInfo(this_)), jm_intValue_0(l_frame)))
     If (jexc <> 0) Then
@@ -93,7 +93,7 @@ Function BasicDirectionAIHelper__m_getAIKeyPressed_1__pO(ByVal this_ As LongInt,
     End If
     Return 0
 End Function
-Function BasicDirectionAIHelper__m_getAIKeyPressedFromDirection_1__pO(ByVal this_ As LongInt, ByVal p_geographicMapDirectionData As LongInt) As LongInt
+Function BasicDirectionAIHelper__m_getAIKeyPressedFromDirection_1__pO__xDirection(ByVal this_ As LongInt, ByVal p_geographicMapDirectionData As LongInt) As LongInt
     Dim l_geographicMapDirectionData As LongInt = p_geographicMapDirectionData
     Dim l_keyDirection As LongInt = ((-1))
     Dim l_angleIncrementInfo As LongInt = jm_getAngleIncrementInfo_0(BasicDirectionAIHelper__uget_angleInfo(this_))

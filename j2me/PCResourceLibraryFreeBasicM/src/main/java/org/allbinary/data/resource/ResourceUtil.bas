@@ -80,7 +80,7 @@ Function ResourceUtil__m_setLoadingPaths_2__pSS(ByVal this_ As LongInt, ByVal p_
     ResourceUtil__uset_ext(this_, l_ext)
     Return 0
 End Function
-Function ResourceUtil__m_setClassLoader_1__pO(ByVal this_ As LongInt, ByVal p_classLoader As LongInt) As LongInt
+Function ResourceUtil__m_setClassLoader_1__pO__xClassLoader(ByVal this_ As LongInt, ByVal p_classLoader As LongInt) As LongInt
     Dim l_classLoader As LongInt = p_classLoader
     Return 0
 End Function
@@ -117,7 +117,7 @@ Function ResourceUtil__m_getResourceAsStreamAtStart_2__pSI(ByVal this_ As LongIn
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_getByteArray_3__hOOA(StreamUtil__s_getInstance_0(), l_inputStream, ByteArrayOutputStream__new_0(), l_byteArray)
+        jm_getByteArray_3__hOOA__xInputStream_ByteArrayOutputStream_byteA(StreamUtil__s_getInstance_0(), l_inputStream, ByteArrayOutputStream__new_0(), l_byteArray)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -126,7 +126,7 @@ Function ResourceUtil__m_getResourceAsStreamAtStart_2__pSI(ByVal this_ As LongIn
     Return l_inputStream
     Return 0
 End Function
-Function ResourceUtil__m_addResource_2__pSO(ByVal this_ As LongInt, ByVal p_resource As LongInt, ByVal p_value As LongInt) As LongInt
+Function ResourceUtil__m_addResource_2__pSO__xString_Integer(ByVal this_ As LongInt, ByVal p_resource As LongInt, ByVal p_value As LongInt) As LongInt
     Dim l_resource As LongInt = p_resource
     Dim l_value As LongInt = p_value
     Return 0

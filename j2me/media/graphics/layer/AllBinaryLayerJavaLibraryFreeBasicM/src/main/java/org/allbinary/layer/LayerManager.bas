@@ -61,14 +61,14 @@ Function LayerManager__new_1(ByVal p_layerManagerLogging As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function LayerManager__m_contains_1__pO(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt) As LongInt
+Function LayerManager__m_contains_1__pO__xAllBinaryLayer(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt) As LongInt
     Dim l_layerInterface As LongInt = p_layerInterface
-    Return jm_contains_1__hO(LayerManager__uget_list(this_), l_layerInterface)
+    Return jm_contains_1__hO__xAllBinaryLayer(LayerManager__uget_list(this_), l_layerInterface)
     Return 0
 End Function
-Function LayerManager__m_update_1__pO(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt) As LongInt
+Function LayerManager__m_update_1__pO__xAllBinaryLayer(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt) As LongInt
     Dim l_layerInterface As LongInt = p_layerInterface
-    Dim l_had As LongInt = jm_remove_1__hO(LayerManager__uget_list(this_), l_layerInterface)
+    Dim l_had As LongInt = jm_remove_1__hO__xAllBinaryLayer(LayerManager__uget_list(this_), l_layerInterface)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -80,12 +80,12 @@ Function LayerManager__m_update_1__pO(ByVal this_ As LongInt, ByVal p_layerInter
         End If
         Scope
             Dim l_index As LongInt = 0
-            Dim jfirst_N71513 As Boolean = True
+            Dim jfirst_N71528 As Boolean = True
             Do
-                If (Not jfirst_N71513) Then
+                If (Not jfirst_N71528) Then
                     l_index = ji((l_index + 1))
                 End If
-                jfirst_N71513 = False
+                jfirst_N71528 = False
                 If (Not jt(jb((l_index < l_size)))) Then
                     Exit Do
                 End If
@@ -94,7 +94,7 @@ Function LayerManager__m_update_1__pO(ByVal this_ As LongInt, ByVal p_layerInter
                     Exit Do
                 End If
                 If jt(jb((jm_getZP_0(l_layerInterface) > jm_getZP_0(l_nextLayerInterface)))) Then
-                    jm_addAt_2__hIO(LayerManager__uget_list(this_), l_index, l_layerInterface)
+                    jm_addAt_2__hIO__xint_AllBinaryLayer(LayerManager__uget_list(this_), l_index, l_layerInterface)
                     If (jexc <> 0) Then
                         Exit Do
                     End If
@@ -105,14 +105,14 @@ Function LayerManager__m_update_1__pO(ByVal this_ As LongInt, ByVal p_layerInter
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_add_1__hO(LayerManager__uget_list(this_), l_layerInterface)
+        jm_add_1__hO__xAllBinaryLayer(LayerManager__uget_list(this_), l_layerInterface)
         If (jexc <> 0) Then
             Return 0
         End If
     End If
     Return 0
 End Function
-Function LayerManager__m_insert_1__pO(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt) As LongInt
+Function LayerManager__m_insert_1__pO__xAllBinaryLayer(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt) As LongInt
     Dim l_layerInterface As LongInt = p_layerInterface
     Dim l_nextLayerInterface As LongInt = 0
     Dim l_size As LongInt = jm_size_0(LayerManager__uget_list(this_))
@@ -121,12 +121,12 @@ Function LayerManager__m_insert_1__pO(ByVal this_ As LongInt, ByVal p_layerInter
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N71915 As Boolean = True
+        Dim jfirst_N71930 As Boolean = True
         Do
-            If (Not jfirst_N71915) Then
+            If (Not jfirst_N71930) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N71915 = False
+            jfirst_N71930 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -135,7 +135,7 @@ Function LayerManager__m_insert_1__pO(ByVal this_ As LongInt, ByVal p_layerInter
                 Exit Do
             End If
             If jt(jb((jm_getZP_0(l_layerInterface) > jm_getZP_0(l_nextLayerInterface)))) Then
-                jm_appendAt_2__hOI(this_, l_layerInterface, l_index)
+                jm_appendAt_2__hOI__xAllBinaryLayer_int(this_, l_layerInterface, l_index)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -146,45 +146,45 @@ Function LayerManager__m_insert_1__pO(ByVal this_ As LongInt, ByVal p_layerInter
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_append_1__hO(this_, l_layerInterface)
+    jm_append_1__hO__xAllBinaryLayer(this_, l_layerInterface)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function LayerManager__m_append_1__pO(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt) As LongInt
+Function LayerManager__m_append_1__pO__xAllBinaryLayer(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt) As LongInt
     Dim l_layerInterface As LongInt = p_layerInterface
-    jm_append_1__hO(LayerManager__uget_layerManagerLogging(this_), l_layerInterface)
+    jm_append_1__hO__xAllBinaryLayer(LayerManager__uget_layerManagerLogging(this_), l_layerInterface)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_add_1__hO(LayerManager__uget_list(this_), l_layerInterface)
+    jm_add_1__hO__xAllBinaryLayer(LayerManager__uget_list(this_), l_layerInterface)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function LayerManager__m_appendAt_2__pOI(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt, ByVal p_index As LongInt) As LongInt
+Function LayerManager__m_appendAt_2__pOI__xAllBinaryLayer_int(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt, ByVal p_index As LongInt) As LongInt
     Dim l_layerInterface As LongInt = p_layerInterface
     Dim l_index As LongInt = p_index
-    jm_appendAt_2__hOI(LayerManager__uget_layerManagerLogging(this_), l_layerInterface, l_index)
+    jm_appendAt_2__hOI__xAllBinaryLayer_int(LayerManager__uget_layerManagerLogging(this_), l_layerInterface, l_index)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addAt_2__hIO(LayerManager__uget_list(this_), l_index, l_layerInterface)
+    jm_addAt_2__hIO__xint_AllBinaryLayer(LayerManager__uget_list(this_), l_index, l_layerInterface)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function LayerManager__m_remove_1__pO(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt) As LongInt
+Function LayerManager__m_remove_1__pO__xAllBinaryLayer(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt) As LongInt
     Dim l_layerInterface As LongInt = p_layerInterface
     Scope
-        jm_remove_1__hO(LayerManager__uget_layerManagerLogging(this_), l_layerInterface)
+        jm_remove_1__hO__xAllBinaryLayer(LayerManager__uget_layerManagerLogging(this_), l_layerInterface)
         If (jexc <> 0) Then
             Return 0
         End If
-        Dim l_result As LongInt = jm_remove_1__hO(LayerManager__uget_list(this_), l_layerInterface)
+        Dim l_result As LongInt = jm_remove_1__hO__xAllBinaryLayer(LayerManager__uget_list(this_), l_layerInterface)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -225,7 +225,7 @@ Function LayerManager__m_cleanup_0(ByVal this_ As LongInt) As LongInt
     End Scope
     Return 0
 End Function
-Function LayerManager__m_paint_3__pOII(ByVal this_ As LongInt, ByVal p_g As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
+Function LayerManager__m_paint_3__pOII__xGraphics_int_int(ByVal this_ As LongInt, ByVal p_g As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
     Dim l_g As LongInt = p_g
     Dim l_x As LongInt = p_x
     Dim l_y As LongInt = p_y
@@ -233,9 +233,9 @@ Function LayerManager__m_paint_3__pOII(ByVal this_ As LongInt, ByVal p_g As Long
         Dim l_comp As LongInt = 0
         Scope
             Dim l_index As LongInt = jm_size_0(LayerManager__uget_list(this_))
-            Dim jfirst_N73086 As Boolean = True
+            Dim jfirst_N73101 As Boolean = True
             Do
-                jfirst_N73086 = False
+                jfirst_N73101 = False
                 If (Not jt(jb((jr_predec(l_index) >= 0)))) Then
                     Exit Do
                 End If
@@ -244,7 +244,7 @@ Function LayerManager__m_paint_3__pOII(ByVal this_ As LongInt, ByVal p_g As Long
                     Exit Do
                 End If
                 If jt(jb((jt(jb((l_comp <> 0))) AndAlso jt(jm_isVisible_0(l_comp))))) Then
-                    jm_paint_1__hO(l_comp, l_g)
+                    jm_paint_1__hO__xGraphics(l_comp, l_g)
                     If (jexc <> 0) Then
                         Exit Do
                     End If

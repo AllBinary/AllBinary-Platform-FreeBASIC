@@ -54,7 +54,7 @@ Function NullProgressActivity__new_0() As LongInt
     End If
     Return this_
 End Function
-Function NullProgressActivity__m_runOnUiThread_1__pO(ByVal this_ As LongInt, ByVal p_action As LongInt) As LongInt
+Function NullProgressActivity__m_runOnUiThread_1__pO__xRunnable(ByVal this_ As LongInt, ByVal p_action As LongInt) As LongInt
     Dim l_action As LongInt = p_action
     Return 0
 End Function

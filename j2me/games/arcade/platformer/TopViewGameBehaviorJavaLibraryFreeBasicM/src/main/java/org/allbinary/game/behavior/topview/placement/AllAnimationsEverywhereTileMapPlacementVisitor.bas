@@ -43,7 +43,7 @@ Function AllAnimationsEverywhereTileMapPlacementVisitor__new_0() As LongInt
     End If
     Return this_
 End Function
-Function AllAnimationsEverywhereTileMapPlacementVisitor__m_visit_2__pOA(ByVal this_ As LongInt, ByVal p_lastMap As LongInt, ByVal p_mapData As LongInt) As LongInt
+Function AllAnimationsEverywhereTileMapPlacementVisitor__m_visit_2__pOA__xTiledMap_intAA(ByVal this_ As LongInt, ByVal p_lastMap As LongInt, ByVal p_mapData As LongInt) As LongInt
     Dim l_lastMap As LongInt = p_lastMap
     Dim l_mapData As LongInt = p_mapData
     Dim l_size As LongInt = jr_alen(l_mapData)
@@ -53,23 +53,23 @@ Function AllAnimationsEverywhereTileMapPlacementVisitor__m_visit_2__pOA(ByVal th
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N67621 As Boolean = True
+        Dim jfirst_N67648 As Boolean = True
         Do
-            If (Not jfirst_N67621) Then
+            If (Not jfirst_N67648) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N67621 = False
+            jfirst_N67648 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
             Scope
                 Dim l_index2 As LongInt = 0
-                Dim jfirst_N67629 As Boolean = True
+                Dim jfirst_N67656 As Boolean = True
                 Do
-                    If (Not jfirst_N67629) Then
+                    If (Not jfirst_N67656) Then
                         l_index2 = ji((l_index2 + 7))
                     End If
-                    jfirst_N67629 = False
+                    jfirst_N67656 = False
                     If (Not jt(jb((l_index2 < l_size2)))) Then
                         Exit Do
                     End If

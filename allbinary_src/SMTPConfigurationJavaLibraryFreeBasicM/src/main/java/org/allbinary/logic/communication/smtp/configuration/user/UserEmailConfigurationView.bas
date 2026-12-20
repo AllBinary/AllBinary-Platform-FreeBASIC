@@ -57,7 +57,7 @@ Function UserEmailConfigurationView__init_1(ByVal this_ As LongInt, ByVal p_node
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_userEmailEventsConfigurationNode As LongInt = DomSearchHelper__s_getNodeNoThrow_2__hSO(UserEmailEventsConfigurationData__sget_NAME(), l_childNodeList)
+    Dim l_userEmailEventsConfigurationNode As LongInt = DomSearchHelper__s_getNodeNoThrow_2__hSO__xString_NodeList(UserEmailEventsConfigurationData__sget_NAME(), l_childNodeList)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -103,7 +103,7 @@ Function UserEmailConfigurationView__m_getEmailConfigurationInterface_0(ByVal th
     Return UserEmailConfigurationView__uget_userEmailConfigurationInterface(this_)
     Return 0
 End Function
-Function UserEmailConfigurationView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function UserEmailConfigurationView__m_toXmlNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Dim l_emailConfigurationMapping As LongInt = UserEmailConfigurationMapping__new_1(UserEmailConfigurationView__uget_userEmailConfigurationInterface(this_))
     If (jexc <> 0) Then
@@ -113,7 +113,7 @@ Function UserEmailConfigurationView__m_toXmlNode_1__pO(ByVal this_ As LongInt, B
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_node As LongInt = ModDomHelper__s_createNameValueNodes_3__hOSO(l_document, UserEmailConfigurationData__sget_NAME(), l_hashMap)
+    Dim l_node As LongInt = ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap(l_document, UserEmailConfigurationData__sget_NAME(), l_hashMap)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -129,7 +129,7 @@ Function UserEmailConfigurationView__m_toXmlNode_1__pO(ByVal this_ As LongInt, B
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_userEmailEventsConfigurationView, l_document))
+    jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_userEmailEventsConfigurationView, l_document))
     If (jexc <> 0) Then
         Return 0
     End If

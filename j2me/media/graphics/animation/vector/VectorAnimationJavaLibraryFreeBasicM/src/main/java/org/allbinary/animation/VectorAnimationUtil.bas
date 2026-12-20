@@ -60,7 +60,7 @@ Function VectorAnimationUtil__new_0() As LongInt
     End If
     Return this_
 End Function
-Function VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__pOI(ByVal this_ As LongInt, ByVal p_vector As LongInt, ByVal p_pointsPerFrame As LongInt) As LongInt
+Function VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__pOI__xBasicArrayList_int(ByVal this_ As LongInt, ByVal p_vector As LongInt, ByVal p_pointsPerFrame As LongInt) As LongInt
     Dim l_vector As LongInt = p_vector
     Dim l_pointsPerFrame As LongInt = p_pointsPerFrame
     Dim l_size As LongInt = jm_size_0(l_vector)
@@ -88,7 +88,7 @@ Function VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPer
             If (jexc <> 0) Then
                 Exit Do
             End If
-            l_framePoints = jm_toFrameArrayFromPointBasicArrayList_1__hO(this_, l_nextBasicArrayList)
+            l_framePoints = jm_toFrameArrayFromPointBasicArrayList_1__hO__xBasicArrayList(this_, l_nextBasicArrayList)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -124,7 +124,7 @@ Function VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPer
     Return l_points
     Return 0
 End Function
-Function VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO(ByVal this_ As LongInt, ByVal p_vector As LongInt) As LongInt
+Function VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_vector As LongInt) As LongInt
     Dim l_vector As LongInt = p_vector
     Dim l_size As LongInt = jm_size_0(l_vector)
     If (jexc <> 0) Then
@@ -151,7 +151,7 @@ Function VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO(ByVal 
             If (jexc <> 0) Then
                 Exit Do
             End If
-            l_framePoints = jm_toFrameArrayFromPointBasicArrayList_1__hO(this_, l_nextBasicArrayList)
+            l_framePoints = jm_toFrameArrayFromPointBasicArrayList_1__hO__xBasicArrayList(this_, l_nextBasicArrayList)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -191,7 +191,7 @@ Function VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO(ByVal 
     Return l_points
     Return 0
 End Function
-Function VectorAnimationUtil__m_toFrameArrayFromPointBasicArrayList_1__pO(ByVal this_ As LongInt, ByVal p_list As LongInt) As LongInt
+Function VectorAnimationUtil__m_toFrameArrayFromPointBasicArrayList_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_list As LongInt) As LongInt
     Dim l_list As LongInt = p_list
     Dim l_points As LongInt = jr_newArray2(jm_size_0(l_list), 2)
     If (jexc <> 0) Then

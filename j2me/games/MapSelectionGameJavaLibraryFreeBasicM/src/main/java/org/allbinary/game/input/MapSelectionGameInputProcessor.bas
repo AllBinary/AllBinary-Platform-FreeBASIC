@@ -76,7 +76,7 @@ Function MapSelectionGameInputProcessor__m_process_0(ByVal this_ As LongInt) As 
     End If
     Return 0
 End Function
-Function MapSelectionGameInputProcessor__m_onInput_1__pO(ByVal this_ As LongInt, ByVal p_list As LongInt) As LongInt
+Function MapSelectionGameInputProcessor__m_onInput_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_list As LongInt) As LongInt
     Dim l_list As LongInt = p_list
     Dim l_size As LongInt = jm_size_0(l_list)
     If (jexc <> 0) Then
@@ -97,7 +97,7 @@ Function MapSelectionGameInputProcessor__m_onInput_1__pO(ByVal this_ As LongInt,
             If (jexc <> 0) Then
                 Exit Do
             End If
-            Dim l_key As LongInt = GameKeyEventUtil__s_getKey_1__hO(l_anyType)
+            Dim l_key As LongInt = GameKeyEventUtil__s_getKey_1__hO__xAny(l_anyType)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -124,7 +124,7 @@ Function MapSelectionGameInputProcessor__m_onInput_1__pO(ByVal this_ As LongInt,
                         If (jexc <> 0) Then
                             Exit Do
                         End If
-                        jm_processThread_1__hO(ThreadObjectUtil__s_getInstance_0(), MapSelectionGameInputProcessor__uget_abRunnable(this_))
+                        jm_processThread_1__hO__xABRunnable(ThreadObjectUtil__s_getInstance_0(), MapSelectionGameInputProcessor__uget_abRunnable(this_))
                         If (jexc <> 0) Then
                             Exit Do
                         End If
@@ -148,7 +148,7 @@ Function MapSelectionGameInputProcessor__m_onInput_1__pO(ByVal this_ As LongInt,
     End If
     Return 0
 End Function
-Function MapSelectionGameInputProcessor__m_processInput_1__pO(ByVal this_ As LongInt, ByVal p_layerManager As LongInt) As LongInt
+Function MapSelectionGameInputProcessor__m_processInput_1__pO__xAllBinaryLayerManager(ByVal this_ As LongInt, ByVal p_layerManager As LongInt) As LongInt
     Dim l_layerManager As LongInt = p_layerManager
     Return 0
 End Function
@@ -163,7 +163,7 @@ Function MapSelectionGameInputProcessor__m_getPlayerGameInput_0(ByVal this_ As L
     Return MapSelectionGameInputProcessor__uget_playerGameInput(this_)
     Return 0
 End Function
-' jclass MapSelectionRunnable extends Processor
+' jclass MapSelectionRunnable extends ABRunnable
 ' jfield MapSelectionRunnable jouter inputProcessor
 ' jouter MapSelectionRunnable MapSelectionGameInputProcessor
 Dim Shared MapSelectionRunnable__sinit As LongInt = 0
@@ -172,32 +172,33 @@ Function MapSelectionRunnable__clinit() As LongInt
         Return 0
     End If
     MapSelectionRunnable__sinit = 1
-    Processor__clinit()
+    ABRunnable__clinit()
     Return 0
 End Function
 Function MapSelectionRunnable__initFields(ByVal this_ As LongInt) As LongInt
     Return 0
 End Function
-Function MapSelectionGameInputProcessor__init_1(ByVal this_ As LongInt, ByVal p_inputProcessor As LongInt) As LongInt
+Function MapSelectionRunnable__init_2(ByVal this_ As LongInt, ByVal p_jouter As LongInt, ByVal p_inputProcessor As LongInt) As LongInt
+    MapSelectionRunnable__uset_jouter(this_, p_jouter)
     Dim l_inputProcessor As LongInt = p_inputProcessor
-    Processor__init_0(this_)
+    ABRunnable__init_0(this_)
     If (jexc <> 0) Then
         Return 0
     End If
-    MapSelectionGameInputProcessor__initFields(this_)
-    MapSelectionGameInputProcessor__uset_inputProcessor(this_, l_inputProcessor)
+    MapSelectionRunnable__initFields(this_)
+    MapSelectionRunnable__uset_inputProcessor(this_, l_inputProcessor)
     Return 0
 End Function
-Function MapSelectionGameInputProcessor__new_1(ByVal p_inputProcessor As LongInt) As LongInt
-    MapSelectionGameInputProcessor__clinit()
-    Dim this_ As LongInt = jnew(jcid_MapSelectionGameInputProcessor, jsize_MapSelectionGameInputProcessor)
-    MapSelectionGameInputProcessor__init_1(this_, p_inputProcessor)
+Function MapSelectionRunnable__new_2(ByVal p_jouter As LongInt, ByVal p_inputProcessor As LongInt) As LongInt
+    MapSelectionRunnable__clinit()
+    Dim this_ As LongInt = jnew(jcid_MapSelectionRunnable, jsize_MapSelectionRunnable)
+    MapSelectionRunnable__init_2(this_, p_jouter, p_inputProcessor)
     If (jexc <> 0) Then
         Return 0
     End If
     Return this_
 End Function
-Function MapSelectionGameInputProcessor__m_run_0(ByVal this_ As LongInt) As LongInt
+Function MapSelectionRunnable__m_run_0(ByVal this_ As LongInt) As LongInt
     Do
         jm_setRunning_1__hZ(this_, 1)
         If (jexc <> 0) Then
@@ -207,23 +208,23 @@ Function MapSelectionGameInputProcessor__m_run_0(ByVal this_ As LongInt) As Long
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_track As LongInt = ji((jm_getSelectedIndex_0(jm_getPreGameSelectionForm_0(jgetf_preGameSelectorPaintable(MapSelectionGameInputProcessor__uget_inputProcessor(this_)))) + 1))
+        Dim l_track As LongInt = ji((jm_getSelectedIndex_0(jm_getPreGameSelectionForm_0(jgetf_preGameSelectorPaintable(MapSelectionRunnable__uget_inputProcessor(this_)))) + 1))
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_wave As LongInt = jm_getFirstWaveWithTrack_1__hI(jgetf_raceTrackGeographicMapInterfaceFactoryInterface(MapSelectionGameInputProcessor__uget_inputProcessor(this_)), l_track)
+        Dim l_wave As LongInt = jm_getFirstWaveWithTrack_1__hI(jgetf_raceTrackGeographicMapInterfaceFactoryInterface(MapSelectionRunnable__uget_inputProcessor(this_)), l_track)
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_setCurrentLevel_1__hI(jm_getGameInfo_0(jm_getLayerManager_0(jgetf_gameCanvas(MapSelectionGameInputProcessor__uget_inputProcessor(this_)))), l_wave)
+        jm_setCurrentLevel_1__hI(jm_getGameInfo_0(jm_getLayerManager_0(jgetf_gameCanvas(MapSelectionRunnable__uget_inputProcessor(this_)))), l_wave)
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_buildGameInit_1__hZ(jgetf_gameCanvas(MapSelectionGameInputProcessor__uget_inputProcessor(this_)), 0)
+        jm_buildGameInit_1__hZ(jgetf_gameCanvas(MapSelectionRunnable__uget_inputProcessor(this_)), 0)
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_removeListener_1__hU(GameKeyEventHandler__s_getInstance_0(), jm_getPlayerGameInput_0(MapSelectionGameInputProcessor__uget_inputProcessor(this_)))
+        jm_removeListener_1__hU(GameKeyEventHandler__s_getInstance_0(), jm_getPlayerGameInput_0(MapSelectionRunnable__uget_inputProcessor(this_)))
         If (jexc <> 0) Then
             Exit Do
         End If

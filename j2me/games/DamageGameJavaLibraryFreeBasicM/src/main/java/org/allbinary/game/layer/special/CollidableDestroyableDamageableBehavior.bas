@@ -50,16 +50,16 @@ Function CollidableDestroyableDamageableBehavior__new_1(ByVal p_collidable As Lo
     End If
     Return this_
 End Function
-Function CollidableDestroyableDamageableBehavior__m_isCollision_2__pOO(ByVal this_ As LongInt, ByVal p_ownerLayer As LongInt, ByVal p_collisionLayer As LongInt) As LongInt
+Function CollidableDestroyableDamageableBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(ByVal this_ As LongInt, ByVal p_ownerLayer As LongInt, ByVal p_collisionLayer As LongInt) As LongInt
     Dim l_ownerLayer As LongInt = p_ownerLayer
     Dim l_collisionLayer As LongInt = p_collisionLayer
     If jt(jb((jr_aget(jm_getGroupInterface_0(l_ownerLayer), 0) <> jr_aget(jm_getGroupInterface_0(l_collisionLayer), 0)))) Then
-        Return CollidableBaseBehavior__m_isCollision_2__hOO(this_, l_ownerLayer, l_collisionLayer)
+        Return CollidableBaseBehavior__m_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(this_, l_ownerLayer, l_collisionLayer)
     End If
     Return 0
     Return 0
 End Function
-Function CollidableDestroyableDamageableBehavior__m_collide_2__pOO(ByVal this_ As LongInt, ByVal p_ownerLayer As LongInt, ByVal p_collidableInterfaceCompositeInterface As LongInt) As LongInt
+Function CollidableDestroyableDamageableBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(ByVal this_ As LongInt, ByVal p_ownerLayer As LongInt, ByVal p_collidableInterfaceCompositeInterface As LongInt) As LongInt
     Dim l_ownerLayer As LongInt = p_ownerLayer
     Dim l_collidableInterfaceCompositeInterface As LongInt = p_collidableInterfaceCompositeInterface
     Dim l_ownerCollidableDestroyableDamageableLayer As LongInt = l_ownerLayer
@@ -70,7 +70,7 @@ Function CollidableDestroyableDamageableBehavior__m_collide_2__pOO(ByVal this_ A
     End If
     Return 0
 End Function
-Function CollidableDestroyableDamageableBehavior__m_isCollisionInterface_2__pOO(ByVal this_ As LongInt, ByVal p_ownerLayer As LongInt, ByVal p_collidableInterfaceCompositeInterface As LongInt) As LongInt
+Function CollidableDestroyableDamageableBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(ByVal this_ As LongInt, ByVal p_ownerLayer As LongInt, ByVal p_collidableInterfaceCompositeInterface As LongInt) As LongInt
     Dim l_ownerLayer As LongInt = p_ownerLayer
     Dim l_collidableInterfaceCompositeInterface As LongInt = p_collidableInterfaceCompositeInterface
     ForcedLogUtil__s_log_2__hSO(jr_str(!"No Longer Used"), this_)
@@ -80,7 +80,7 @@ Function CollidableDestroyableDamageableBehavior__m_isCollisionInterface_2__pOO(
     Return 0
     Return 0
 End Function
-Function CollidableDestroyableDamageableBehavior__m_collideInterface_2__pOO(ByVal this_ As LongInt, ByVal p_ownerLayer As LongInt, ByVal p_collidableInterfaceCompositeInterface As LongInt) As LongInt
+Function CollidableDestroyableDamageableBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(ByVal this_ As LongInt, ByVal p_ownerLayer As LongInt, ByVal p_collidableInterfaceCompositeInterface As LongInt) As LongInt
     Dim l_ownerLayer As LongInt = p_ownerLayer
     Dim l_collidableInterfaceCompositeInterface As LongInt = p_collidableInterfaceCompositeInterface
     ForcedLogUtil__s_log_2__hSO(jr_str(!"No Longer Used"), this_)

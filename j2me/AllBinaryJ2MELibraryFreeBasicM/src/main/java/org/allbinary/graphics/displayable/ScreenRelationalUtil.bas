@@ -45,7 +45,7 @@ Function ScreenRelationalUtil__s_getInstance_0() As LongInt
     Return ScreenRelationalUtil__sget_instance()
     Return 0
 End Function
-Function ScreenRelationalUtil__m_getScaleImage_1__pO(ByVal this_ As LongInt, ByVal p_image As LongInt) As LongInt
+Function ScreenRelationalUtil__m_getScaleImage_1__pO__xImage(ByVal this_ As LongInt, ByVal p_image As LongInt) As LongInt
     Dim l_image As LongInt = p_image
     Return jm_getScaleWH_2__hII(this_, jm_getWidth_0(l_image), jm_getHeight_0(l_image))
     Return 0

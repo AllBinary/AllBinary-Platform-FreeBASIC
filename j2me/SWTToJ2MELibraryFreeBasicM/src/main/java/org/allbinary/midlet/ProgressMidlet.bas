@@ -76,7 +76,7 @@ Function ProgressMidlet__m_exitProgress_1__pZ(ByVal this_ As LongInt, ByVal p_is
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_runTask_1__hO(l_primaryThreadPool, l_runnable)
+        jm_runTask_1__hO__xRunnable(l_primaryThreadPool, l_runnable)
         If (jexc <> 0) Then
             Exit Do
         End If

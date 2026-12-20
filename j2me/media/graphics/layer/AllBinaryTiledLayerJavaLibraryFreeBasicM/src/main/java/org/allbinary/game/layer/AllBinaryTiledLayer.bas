@@ -75,7 +75,7 @@ Function AllBinaryTiledLayer__new_5(ByVal p_dataId As LongInt, ByVal p_width As 
     End If
     Return this_
 End Function
-Function AllBinaryTiledLayer__m_setCells_1__pA(ByVal this_ As LongInt, ByVal p_mapTwoDArray As LongInt) As LongInt
+Function AllBinaryTiledLayer__m_setCells_1__pA__xintAA(ByVal this_ As LongInt, ByVal p_mapTwoDArray As LongInt) As LongInt
     Dim l_mapTwoDArray As LongInt = p_mapTwoDArray
     Dim l_stringBuffer As LongInt = StringMaker__new_0()
     If (jexc <> 0) Then
@@ -163,7 +163,7 @@ Function AllBinaryTiledLayer__m_setCells_1__pA(ByVal this_ As LongInt, ByVal p_m
     End If
     Return 0
 End Function
-Function AllBinaryTiledLayer__m_updateCells_3__pAII(ByVal this_ As LongInt, ByVal p_mapTwoDArray As LongInt, ByVal p_fromTileId As LongInt, ByVal p_toTileId As LongInt) As LongInt
+Function AllBinaryTiledLayer__m_updateCells_3__pAII__xintAA_int_int(ByVal this_ As LongInt, ByVal p_mapTwoDArray As LongInt, ByVal p_fromTileId As LongInt, ByVal p_toTileId As LongInt) As LongInt
     Dim l_mapTwoDArray As LongInt = p_mapTwoDArray
     Dim l_fromTileId As LongInt = p_fromTileId
     Dim l_toTileId As LongInt = p_toTileId
@@ -223,11 +223,11 @@ Function AllBinaryTiledLayer__m_getName_0(ByVal this_ As LongInt) As LongInt
     Return jr_classNameOf(this_)
     Return 0
 End Function
-Function AllBinaryTiledLayer__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function AllBinaryTiledLayer__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Return 0
 End Function
-Function AllBinaryTiledLayer__m_paintThreed_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function AllBinaryTiledLayer__m_paintThreed_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Return 0
 End Function

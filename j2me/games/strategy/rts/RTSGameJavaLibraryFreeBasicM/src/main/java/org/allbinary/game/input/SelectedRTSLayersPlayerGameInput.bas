@@ -100,7 +100,7 @@ Function SelectedRTSLayersPlayerGameInput__new_5(ByVal p_towerInfoPaintable As L
     End If
     Return this_
 End Function
-Function SelectedRTSLayersPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO(ByVal this_ As LongInt, ByVal p_allBinaryGameLayerManager As LongInt) As LongInt
+Function SelectedRTSLayersPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager(ByVal this_ As LongInt, ByVal p_allBinaryGameLayerManager As LongInt) As LongInt
     Dim l_allBinaryGameLayerManager As LongInt = p_allBinaryGameLayerManager
     Dim l_geographicMapCompositeInterface As LongInt = l_allBinaryGameLayerManager
     Dim l_geographicMapInterface As LongInt = jr_aget(jm_getGeographicMapInterface_0(l_geographicMapCompositeInterface), 0)
@@ -121,9 +121,9 @@ Function SelectedRTSLayersPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO(
     End If
     Return 0
 End Function
-Function SelectedRTSLayersPlayerGameInput__m_isSelected_1__pO(ByVal this_ As LongInt, ByVal p_rtsLayer As LongInt) As LongInt
+Function SelectedRTSLayersPlayerGameInput__m_isSelected_1__pO__xRTSLayer(ByVal this_ As LongInt, ByVal p_rtsLayer As LongInt) As LongInt
     Dim l_rtsLayer As LongInt = p_rtsLayer
-    If jt(jm_contains_1__hO(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this_), l_rtsLayer)) Then
+    If jt(jm_contains_1__hO__xRTSLayer(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this_), l_rtsLayer)) Then
         Return 1
     Else
         Return 0
@@ -134,12 +134,12 @@ Function SelectedRTSLayersPlayerGameInput__m_upgrade_0(ByVal this_ As LongInt) A
     Dim l_anyChanged As LongInt = 0
     Scope
         Dim l_index As LongInt = ji((jm_size_0(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this_)) - 1))
-        Dim jfirst_N90781 As Boolean = True
+        Dim jfirst_N90874 As Boolean = True
         Do
-            If (Not jfirst_N90781) Then
+            If (Not jfirst_N90874) Then
                 l_index = ji((l_index - 1))
             End If
-            jfirst_N90781 = False
+            jfirst_N90874 = False
             If (Not jt(jb((l_index >= 0)))) Then
                 Exit Do
             End If
@@ -210,9 +210,9 @@ Function SelectedRTSLayersPlayerGameInput__m_downgrade_0(ByVal this_ As LongInt)
     Dim l_anyChanged As LongInt = 0
     Scope
         Dim l_index As LongInt = jm_size_0(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this_))
-        Dim jfirst_N91596 As Boolean = True
+        Dim jfirst_N91689 As Boolean = True
         Do
-            jfirst_N91596 = False
+            jfirst_N91689 = False
             If (Not jt(jb((jr_predec(l_index) >= 0)))) Then
                 Exit Do
             End If
@@ -291,7 +291,7 @@ Function SelectedRTSLayersPlayerGameInput__m_processInputKey_1__pI(ByVal this_ A
     End If
     Return 0
 End Function
-Function SelectedRTSLayersPlayerGameInput__m_processInput_1__pO(ByVal this_ As LongInt, ByVal p_layerManager As LongInt) As LongInt
+Function SelectedRTSLayersPlayerGameInput__m_processInput_1__pO__xAllBinaryLayerManager(ByVal this_ As LongInt, ByVal p_layerManager As LongInt) As LongInt
     Dim l_layerManager As LongInt = p_layerManager
     Do
         Dim l_size As LongInt = jm_size_0(SelectedRTSLayersPlayerGameInput__uget_list(this_))
@@ -301,12 +301,12 @@ Function SelectedRTSLayersPlayerGameInput__m_processInput_1__pO(ByVal this_ As L
         Dim l_key As LongInt = 0
         Scope
             Dim l_index As LongInt = 0
-            Dim jfirst_N92598 As Boolean = True
+            Dim jfirst_N92691 As Boolean = True
             Do
-                If (Not jfirst_N92598) Then
+                If (Not jfirst_N92691) Then
                     l_index = ji((l_index + 1))
                 End If
-                jfirst_N92598 = False
+                jfirst_N92691 = False
                 If (Not jt(jb((l_index < l_size)))) Then
                     Exit Do
                 End If
@@ -357,7 +357,7 @@ Function SelectedRTSLayersPlayerGameInput__m_getSelectedBasicArrayList_0(ByVal t
     Return SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this_)
     Return 0
 End Function
-Function SelectedRTSLayersPlayerGameInput__m_addSelectedRTSLayer_1__pO(ByVal this_ As LongInt, ByVal p_selectedLayer As LongInt) As LongInt
+Function SelectedRTSLayersPlayerGameInput__m_addSelectedRTSLayer_1__pO__xRTSLayer(ByVal this_ As LongInt, ByVal p_selectedLayer As LongInt) As LongInt
     Dim l_selectedLayer As LongInt = p_selectedLayer
     SelectedRTSLayersPlayerGameInput__uset_paintSelectedRTSLayersList(this_, jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0()))
     If (jexc <> 0) Then
@@ -373,8 +373,8 @@ Function SelectedRTSLayersPlayerGameInput__m_addSelectedRTSLayer_1__pO(ByVal thi
             Return 0
         End If
     Else
-        If jt(jnot(jm_contains_1__hO(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this_), l_selectedLayer))) Then
-            jm_add_1__hO(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this_), l_selectedLayer)
+        If jt(jnot(jm_contains_1__hO__xRTSLayer(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this_), l_selectedLayer))) Then
+            jm_add_1__hO__xRTSLayer(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this_), l_selectedLayer)
             If (jexc <> 0) Then
                 Return 0
             End If
@@ -383,7 +383,7 @@ Function SelectedRTSLayersPlayerGameInput__m_addSelectedRTSLayer_1__pO(ByVal thi
     SelectedRTSLayersPlayerGameInput__uset_paintSelectedRTSLayersList(this_, SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this_))
     Return 0
 End Function
-Function SelectedRTSLayersPlayerGameInput__m_setSelectedRTSLayer_1__pO(ByVal this_ As LongInt, ByVal p_selectedLayer As LongInt) As LongInt
+Function SelectedRTSLayersPlayerGameInput__m_setSelectedRTSLayer_1__pO__xCollidableDestroyableDamageableLayer(ByVal this_ As LongInt, ByVal p_selectedLayer As LongInt) As LongInt
     Dim l_selectedLayer As LongInt = p_selectedLayer
     Dim l_stringBuffer As LongInt = StringMaker__new_0()
     If (jexc <> 0) Then
@@ -407,7 +407,7 @@ Function SelectedRTSLayersPlayerGameInput__m_setSelectedRTSLayer_1__pO(ByVal thi
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_visit_1__hO(SelectedRTSLayersPlayerGameInput__uget_selectRTSLayerVisitorInterface(this_), l_selectedLayer)
+    jm_visit_1__hO__xCollidableDestroyableDamageableLayer(SelectedRTSLayersPlayerGameInput__uget_selectRTSLayerVisitorInterface(this_), l_selectedLayer)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -432,7 +432,7 @@ Function SelectedRTSLayersPlayerGameInput__m_setSelectedRTSLayer_1__pO(ByVal thi
         End If
     End If
     If jt(jb((l_selectedLayer <> CollidableDestroyableDamageableLayer__s_getNullInstance_0()))) Then
-        jm_add_1__hO(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this_), l_selectedLayer)
+        jm_add_1__hO__xCollidableDestroyableDamageableLayer(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this_), l_selectedLayer)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -467,12 +467,12 @@ Function SelectedRTSLayersPlayerGameInput__m_selectAllPreselected_0(ByVal this_ 
     End If
     Scope
         Dim l_index As LongInt = ji((jm_size_0(SelectedRTSLayersPlayerGameInput__uget_preSelectedRTSLayersList(this_)) - 1))
-        Dim jfirst_N94374 As Boolean = True
+        Dim jfirst_N94467 As Boolean = True
         Do
-            If (Not jfirst_N94374) Then
+            If (Not jfirst_N94467) Then
                 l_index = ji((l_index - 1))
             End If
-            jfirst_N94374 = False
+            jfirst_N94467 = False
             If (Not jt(jb((l_index >= 0)))) Then
                 Exit Do
             End If
@@ -510,12 +510,12 @@ Function SelectedRTSLayersPlayerGameInput__m_deselectAllPreselected_0(ByVal this
     End If
     Scope
         Dim l_index As LongInt = ji((jm_size_0(SelectedRTSLayersPlayerGameInput__uget_preSelectedRTSLayersList(this_)) - 1))
-        Dim jfirst_N94746 As Boolean = True
+        Dim jfirst_N94839 As Boolean = True
         Do
-            If (Not jfirst_N94746) Then
+            If (Not jfirst_N94839) Then
                 l_index = ji((l_index - 1))
             End If
-            jfirst_N94746 = False
+            jfirst_N94839 = False
             If (Not jt(jb((l_index >= 0)))) Then
                 Exit Do
             End If
@@ -541,12 +541,12 @@ End Function
 Function SelectedRTSLayersPlayerGameInput__m_deselectAll_0(ByVal this_ As LongInt) As LongInt
     Scope
         Dim l_index As LongInt = ji((jm_size_0(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this_)) - 1))
-        Dim jfirst_N94977 As Boolean = True
+        Dim jfirst_N95070 As Boolean = True
         Do
-            If (Not jfirst_N94977) Then
+            If (Not jfirst_N95070) Then
                 l_index = ji((l_index - 1))
             End If
-            jfirst_N94977 = False
+            jfirst_N95070 = False
             If (Not jt(jb((l_index >= 0)))) Then
                 Exit Do
             End If

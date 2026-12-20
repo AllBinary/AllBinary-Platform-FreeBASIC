@@ -39,15 +39,15 @@ Function EmailServerConfigurationView__init_1(ByVal this_ As LongInt, ByVal p_no
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_server As LongInt = DomNodeHelper__s_getTextNodeValue_2__hSO(EmailServerConfigurationData__sget_SERVER(), l_childNodeList)
+    Dim l_server As LongInt = DomNodeHelper__s_getTextNodeValue_2__hSO__xString_NodeList(EmailServerConfigurationData__sget_SERVER(), l_childNodeList)
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_accountName As LongInt = DomNodeHelper__s_getTextNodeValue_2__hSO(EmailServerConfigurationData__sget_ACCOUNT(), l_childNodeList)
+    Dim l_accountName As LongInt = DomNodeHelper__s_getTextNodeValue_2__hSO__xString_NodeList(EmailServerConfigurationData__sget_ACCOUNT(), l_childNodeList)
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_password As LongInt = DomNodeHelper__s_getTextNodeValue_2__hSO(EmailServerConfigurationData__sget_PASSWORD(), l_childNodeList)
+    Dim l_password As LongInt = DomNodeHelper__s_getTextNodeValue_2__hSO__xString_NodeList(EmailServerConfigurationData__sget_PASSWORD(), l_childNodeList)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -89,7 +89,7 @@ Function EmailServerConfigurationView__m_getEmailConfigurationInterface_0(ByVal 
     Return EmailServerConfigurationView__uget_emailServerConfigurationInterface(this_)
     Return 0
 End Function
-Function EmailServerConfigurationView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function EmailServerConfigurationView__m_toXmlNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Dim l_emailConfigurationMapping As LongInt = EmailServerConfigurationMapping__new_1(EmailServerConfigurationView__uget_emailServerConfigurationInterface(this_))
     If (jexc <> 0) Then
@@ -99,7 +99,7 @@ Function EmailServerConfigurationView__m_toXmlNode_1__pO(ByVal this_ As LongInt,
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_node As LongInt = ModDomHelper__s_createNodeWithValueNodes_3__hOSO(l_document, EmailServerConfigurationData__sget_NAME(), l_hashMap)
+    Dim l_node As LongInt = ModDomHelper__s_createNodeWithValueNodes_3__hOSO__xDocument_String_HashMap(l_document, EmailServerConfigurationData__sget_NAME(), l_hashMap)
     If (jexc <> 0) Then
         Return 0
     End If

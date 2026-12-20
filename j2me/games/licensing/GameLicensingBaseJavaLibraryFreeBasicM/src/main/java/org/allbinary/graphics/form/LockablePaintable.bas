@@ -51,13 +51,13 @@ Function LockablePaintable__new_1(ByVal p_lockedIndex As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function LockablePaintable__m_paint_4__pOIII(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_currentIndex As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
+Function LockablePaintable__m_paint_4__pOIII__xGraphics_int_int_int(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_currentIndex As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_currentIndex As LongInt = p_currentIndex
     Dim l_x As LongInt = p_x
     Dim l_y As LongInt = p_y
     If jt(jb((jt(jm_isLocked_0(LockedUtil__s_getInstance_0())) AndAlso jt(jb((l_currentIndex >= jm_getLockedIndex_0(this_))))))) Then
-        jm_paintXY_3__hOII(jm_getAnimation_0(this_), l_graphics, l_x, l_y)
+        jm_paintXY_3__hOII__xGraphics_int_int(jm_getAnimation_0(this_), l_graphics, l_x, l_y)
         If (jexc <> 0) Then
             Return 0
         End If

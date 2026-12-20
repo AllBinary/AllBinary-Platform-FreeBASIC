@@ -56,7 +56,7 @@ Function FlockingAI__new_3(ByVal p_hashtable As LongInt, ByVal p_ownerLayerInter
     End If
     Return this_
 End Function
-Function FlockingAI__m_processAI_1__pO(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt) As LongInt
+Function FlockingAI__m_processAI_1__pO__xAllBinaryLayerManager(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt) As LongInt
     Dim l_allBinaryLayerManager As LongInt = p_allBinaryLayerManager
     Dim l_maxDistance As LongInt = 0
     Dim l_farAllbinaryLayer As LongInt = AllBinaryLayer__sget_NULL_ALLBINARY_LAYER()
@@ -76,12 +76,12 @@ Function FlockingAI__m_processAI_1__pO(ByVal this_ As LongInt, ByVal p_allBinary
     Dim l_ownerLayerInterface As LongInt = 0
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N80771 As Boolean = True
+        Dim jfirst_N80907 As Boolean = True
         Do
-            If (Not jfirst_N80771) Then
+            If (Not jfirst_N80907) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N80771 = False
+            jfirst_N80907 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -90,7 +90,7 @@ Function FlockingAI__m_processAI_1__pO(ByVal this_ As LongInt, ByVal p_allBinary
                 Exit Do
             End If
             If jt(jb((jm_getType_0(l_allBinaryLayer) <> WeaponLayer__s_getStaticType_0()))) Then
-                Dim l_distance As LongInt = jm_getXYDistance_1__hO(this_, l_allBinaryLayer)
+                Dim l_distance As LongInt = jm_getXYDistance_1__hO__xAllBinaryLayer(this_, l_allBinaryLayer)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -138,7 +138,7 @@ Function FlockingAI__m_processAI_1__pO(ByVal this_ As LongInt, ByVal p_allBinary
     End If
     Return 0
 End Function
-Function FlockingAI__m_getXYDistance_1__pO(ByVal this_ As LongInt, ByVal p_allBinaryLayer As LongInt) As LongInt
+Function FlockingAI__m_getXYDistance_1__pO__xAllBinaryLayer(ByVal this_ As LongInt, ByVal p_allBinaryLayer As LongInt) As LongInt
     Dim l_allBinaryLayer As LongInt = p_allBinaryLayer
     Dim l_ownerLayerInterface As LongInt = jm_getOwnerLayerInterface_0(this_)
     If (jexc <> 0) Then

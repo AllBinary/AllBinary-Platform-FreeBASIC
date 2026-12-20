@@ -79,9 +79,9 @@ Function BasicGameDemoPaintable__m_setState_1__pI(ByVal this_ As LongInt, ByVal 
     End If
     Return 0
 End Function
-Function BasicGameDemoPaintable__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function BasicGameDemoPaintable__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
-    jm_paint_1__hO(jm_getCurrentStatePaintable_0(this_), l_graphics)
+    jm_paint_1__hO__xGraphics(jm_getCurrentStatePaintable_0(this_), l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -91,7 +91,7 @@ Function BasicGameDemoPaintable__m_getHelpPaintableInterface_0(ByVal this_ As Lo
     Return BasicGameDemoPaintable__uget_helpPaintableInterface(this_)
     Return 0
 End Function
-Function BasicGameDemoPaintable__m_setCurrentStatePaintable_1__pO(ByVal this_ As LongInt, ByVal p_currentStatePaintable As LongInt) As LongInt
+Function BasicGameDemoPaintable__m_setCurrentStatePaintable_1__pO__xPaintable(ByVal this_ As LongInt, ByVal p_currentStatePaintable As LongInt) As LongInt
     Dim l_currentStatePaintable As LongInt = p_currentStatePaintable
     BasicGameDemoPaintable__uset_currentStatePaintable(this_, l_currentStatePaintable)
     Return 0

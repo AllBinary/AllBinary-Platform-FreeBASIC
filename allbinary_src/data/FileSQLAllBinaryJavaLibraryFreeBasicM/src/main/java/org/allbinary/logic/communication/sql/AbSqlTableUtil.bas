@@ -179,12 +179,12 @@ Function AbSqlTableUtil__m_getOutputStream_2__pSS(ByVal this_ As LongInt, ByVal 
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_backupFile As LongInt = AbFile__s_createAbFile_1__hO(l_backupFilePath)
+        Dim l_backupFile As LongInt = AbFile__s_createAbFile_1__hO__xAbPath(l_backupFilePath)
         If (jexc <> 0) Then
             Exit Do
         End If
         If jt(jm_exists_0(l_backupFile)) Then
-            jm_backupFile_3__hOSS(this_, l_backupFilePath, l_backupPath, l_tableName)
+            jm_backupFile_3__hOSS__xAbPath_String_String(this_, l_backupFilePath, l_backupPath, l_tableName)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -220,7 +220,7 @@ Function AbSqlTableUtil__m_getOutputStream_2__pSS(ByVal this_ As LongInt, ByVal 
     End If
     Return 0
 End Function
-Function AbSqlTableUtil__m_backupFile_3__pOSS(ByVal this_ As LongInt, ByVal p_path As LongInt, ByVal p_backupPath As LongInt, ByVal p_tableName As LongInt) As LongInt
+Function AbSqlTableUtil__m_backupFile_3__pOSS__xAbPath_String_String(ByVal this_ As LongInt, ByVal p_path As LongInt, ByVal p_backupPath As LongInt, ByVal p_tableName As LongInt) As LongInt
     Dim l_path As LongInt = p_path
     Dim l_backupPath As LongInt = p_backupPath
     Dim l_tableName As LongInt = p_tableName
@@ -284,7 +284,7 @@ Function AbSqlTableUtil__m_backupFile_3__pOSS(ByVal this_ As LongInt, ByVal p_pa
                 Exit Do
             End If
         End If
-        Directory__s_create_1__hO(l_backupAbPath)
+        Directory__s_create_1__hO__xAbPath(l_backupAbPath)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -296,7 +296,7 @@ Function AbSqlTableUtil__m_backupFile_3__pOSS(ByVal this_ As LongInt, ByVal p_pa
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_copy_2__hOO(FileUtil__s_getInstance_0(), l_path, l_backupAbPath)
+        jm_copy_2__hOO__xAbPath_AbPath(FileUtil__s_getInstance_0(), l_path, l_backupAbPath)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -362,7 +362,7 @@ Function AbSqlTableUtil__m_convertNewLines_1__pS(ByVal this_ As LongInt, ByVal p
     Return jm_toString_0(l_stringBuffer)
     Return 0
 End Function
-Function AbSqlTableUtil__m_backupTable_1__pO(ByVal this_ As LongInt, ByVal p_abSqlTable As LongInt) As LongInt
+Function AbSqlTableUtil__m_backupTable_1__pO__xAbSqlTable(ByVal this_ As LongInt, ByVal p_abSqlTable As LongInt) As LongInt
     Dim l_abSqlTable As LongInt = p_abSqlTable
     Dim l_tableName As LongInt = jm_getTableName_0(l_abSqlTable)
     If (jexc <> 0) Then
@@ -375,7 +375,7 @@ Function AbSqlTableUtil__m_backupTable_1__pO(ByVal this_ As LongInt, ByVal p_abS
         If (jexc <> 0) Then
             Exit Do
         End If
-        If jt(jnot(Directory__s_create_1__hO(AbPath__new_1(l_path)))) Then
+        If jt(jnot(Directory__s_create_1__hO__xAbPath(AbPath__new_1(l_path)))) Then
             If jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) Then
                 jm_putF_3__hSOS(AbSqlTableUtil__uget_logUtil(this_), jr_concat(AbSqlTableUtil__uget_ERROR_CREATING(this_), l_path), this_, AbSqlTableUtil__uget_METHOD_BACKUP_TABLE(this_))
                 If (jexc <> 0) Then
@@ -470,7 +470,7 @@ Function AbSqlTableUtil__m_backupTable_1__pO(ByVal this_ As LongInt, ByVal p_abS
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_close_1__hO(StreamUtil__s_getInstance_0(), l_outputStream)
+        jm_close_1__hO__xOutputStream(StreamUtil__s_getInstance_0(), l_outputStream)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -493,7 +493,7 @@ Function AbSqlTableUtil__m_backupTable_1__pO(ByVal this_ As LongInt, ByVal p_abS
     End If
     Return 0
 End Function
-Function AbSqlTableUtil__m_restoreTable_2__pOO(ByVal this_ As LongInt, ByVal p_abSqlTable As LongInt, ByVal p_portion As LongInt) As LongInt
+Function AbSqlTableUtil__m_restoreTable_2__pOO__xAbSqlTable_Portion(ByVal this_ As LongInt, ByVal p_abSqlTable As LongInt, ByVal p_portion As LongInt) As LongInt
     Dim l_abSqlTable As LongInt = p_abSqlTable
     Dim l_portion As LongInt = p_portion
     Dim l_tableName As LongInt = jm_getTableName_0(l_abSqlTable)
@@ -510,7 +510,7 @@ Function AbSqlTableUtil__m_restoreTable_2__pOO(ByVal this_ As LongInt, ByVal p_a
             Exit Do
         End If
         If jt(jb((l_current = 0))) Then
-            If jt(Directory__s_create_1__hO(AbPath__new_1(l_path))) Then
+            If jt(Directory__s_create_1__hO__xAbPath(AbPath__new_1(l_path))) Then
                 If jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) Then
                     jm_putF_3__hSOS(AbSqlTableUtil__uget_logUtil(this_), jr_concat(AbSqlTableUtil__uget_ERROR_CREATING(this_), l_path), this_, AbSqlTableUtil__uget_METHOD_RESTORE_TABLE(this_))
                     If (jexc <> 0) Then

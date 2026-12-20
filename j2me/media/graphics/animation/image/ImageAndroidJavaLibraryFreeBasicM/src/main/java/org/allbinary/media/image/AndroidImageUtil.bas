@@ -59,7 +59,7 @@ Function AndroidImageUtil__s_getInstance_0() As LongInt
     Return AndroidImageUtil__sget_instance()
     Return 0
 End Function
-Function AndroidImageUtil__m_paintBitmap_3__pOOO(ByVal this_ As LongInt, ByVal p_bitmap As LongInt, ByVal p_originalBitmap As LongInt, ByVal p_paint As LongInt) As LongInt
+Function AndroidImageUtil__m_paintBitmap_3__pOOO__xBitmap_Bitmap_Paint(ByVal this_ As LongInt, ByVal p_bitmap As LongInt, ByVal p_originalBitmap As LongInt, ByVal p_paint As LongInt) As LongInt
     Dim l_bitmap As LongInt = p_bitmap
     Dim l_originalBitmap As LongInt = p_originalBitmap
     Dim l_paint As LongInt = p_paint
@@ -71,17 +71,17 @@ Function AndroidImageUtil__m_paintBitmap_3__pOOO(ByVal this_ As LongInt, ByVal p
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setBitmap_1__hO(l_canvas, l_bitmap)
+    jm_setBitmap_1__hO__xBitmap(l_canvas, l_bitmap)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_drawBitmap_4__hODDO(l_canvas, l_originalBitmap, jd(0.0), jd(0.0), l_paint)
+    jm_drawBitmap_4__hODDO__xBitmap_float_float_Paint(l_canvas, l_originalBitmap, jd(0.0), jd(0.0), l_paint)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function AndroidImageUtil__m_paint_3__pOOO(ByVal this_ As LongInt, ByVal p_image As LongInt, ByVal p_originalImage As LongInt, ByVal p_paint As LongInt) As LongInt
+Function AndroidImageUtil__m_paint_3__pOOO__xImage_Image_Paint(ByVal this_ As LongInt, ByVal p_image As LongInt, ByVal p_originalImage As LongInt, ByVal p_paint As LongInt) As LongInt
     Dim l_image As LongInt = p_image
     Dim l_originalImage As LongInt = p_originalImage
     Dim l_paint As LongInt = p_paint
@@ -101,7 +101,7 @@ Function AndroidImageUtil__m_paint_3__pOOO(ByVal this_ As LongInt, ByVal p_image
     End If
     Return 0
 End Function
-Function AndroidImageUtil__m_rotate_4__pOOOO(ByVal this_ As LongInt, ByVal p_image As LongInt, ByVal p_originalImage As LongInt, ByVal p_matrix As LongInt, ByVal p_paint As LongInt) As LongInt
+Function AndroidImageUtil__m_rotate_4__pOOOO__xImage_Image_Matrix_Paint(ByVal this_ As LongInt, ByVal p_image As LongInt, ByVal p_originalImage As LongInt, ByVal p_matrix As LongInt, ByVal p_paint As LongInt) As LongInt
     Dim l_image As LongInt = p_image
     Dim l_originalImage As LongInt = p_originalImage
     Dim l_matrix As LongInt = p_matrix
@@ -115,7 +115,7 @@ Function AndroidImageUtil__m_rotate_4__pOOOO(ByVal this_ As LongInt, ByVal p_ima
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_concat_1__hO(l_canvas, l_matrix)
+    jm_concat_1__hO__xMatrix(l_canvas, l_matrix)
     If (jexc <> 0) Then
         Return 0
     End If

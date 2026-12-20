@@ -35,11 +35,11 @@ Function TransformInfoCustomUriTransformer__init_2(ByVal this_ As LongInt, ByVal
         Return 0
     End If
     TransformInfoCustomUriTransformer__initFields(this_)
-    Dim l_transformInfoObjectConfigInterface As LongInt = jm_getInstance_2__hOO(TransformInfoObjectConfigAndManipulatorFactory__s_getInstance_0(), l_abeClientInformation, l_transformInfoInterface)
+    Dim l_transformInfoObjectConfigInterface As LongInt = jm_getInstance_2__hOO__xAbeClientInformationInterface_TransformInfoInterface(TransformInfoObjectConfigAndManipulatorFactory__s_getInstance_0(), l_abeClientInformation, l_transformInfoInterface)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setURIResolver_1__hO(this_, CustomUriResolver__new_2(jm_getImportUriPath_0(l_transformInfoObjectConfigInterface), jm_getURIResolver_0(this_)))
+    jm_setURIResolver_1__hO__xURIResolver(this_, CustomUriResolver__new_2(jm_getImportUriPath_0(l_transformInfoObjectConfigInterface), jm_getURIResolver_0(this_)))
     If (jexc <> 0) Then
         Return 0
     End If

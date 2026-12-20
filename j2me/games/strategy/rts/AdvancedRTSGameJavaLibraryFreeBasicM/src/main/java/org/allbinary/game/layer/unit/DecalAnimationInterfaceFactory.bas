@@ -59,7 +59,7 @@ Function DecalAnimationInterfaceFactory__s_getInstance_0() As LongInt
     Return DecalAnimationInterfaceFactory__sget_instance()
     Return 0
 End Function
-Function DecalAnimationInterfaceFactory__m_getAnimationFactory_2__pOO(ByVal this_ As LongInt, ByVal p_basicGameResources As LongInt, ByVal p_basicColor As LongInt) As LongInt
+Function DecalAnimationInterfaceFactory__m_getAnimationFactory_2__pOO__xBasicGameResources_BasicColor(ByVal this_ As LongInt, ByVal p_basicGameResources As LongInt, ByVal p_basicColor As LongInt) As LongInt
     Dim l_basicGameResources As LongInt = p_basicGameResources
     Dim l_basicColor As LongInt = p_basicColor
     Dim l_animationInterfaceFactoryInterface As LongInt = 0

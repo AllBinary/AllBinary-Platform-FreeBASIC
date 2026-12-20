@@ -237,9 +237,9 @@ Function RTSLayer__new_16(ByVal p_remoteInfo As LongInt, ByVal p_groupInterface 
     End If
     Return this_
 End Function
-Function RTSLayer__m_setAllBinaryGameLayerManager_1__pO(ByVal this_ As LongInt, ByVal p_allBinaryGameLayerManager As LongInt) As LongInt
+Function RTSLayer__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager(ByVal this_ As LongInt, ByVal p_allBinaryGameLayerManager As LongInt) As LongInt
     Dim l_allBinaryGameLayerManager As LongInt = p_allBinaryGameLayerManager
-    MultiPlayerGameLayer__m_setAllBinaryGameLayerManager_1__hO(this_, l_allBinaryGameLayerManager)
+    MultiPlayerGameLayer__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this_, l_allBinaryGameLayerManager)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -256,27 +256,27 @@ Function RTSLayer__m_setAllBinaryGameLayerManager_1__pO(ByVal this_ As LongInt, 
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setTiledLayer_1__hO(l_viewPosition2, l_tiledLayer)
+    jm_setTiledLayer_1__hO__xAllBinaryTiledLayer(l_viewPosition2, l_tiledLayer)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_updateWaypointBehavior_1__hO(this_, l_geographicMapInterface)
+    jm_updateWaypointBehavior_1__hO__xBasicGeographicMap(this_, l_geographicMapInterface)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function RTSLayer__m_updateWaypointBehavior_1__pO(ByVal this_ As LongInt, ByVal p_geographicMapInterface As LongInt) As LongInt
+Function RTSLayer__m_updateWaypointBehavior_1__pO__xBasicGeographicMap(ByVal this_ As LongInt, ByVal p_geographicMapInterface As LongInt) As LongInt
     Dim l_geographicMapInterface As LongInt = p_geographicMapInterface
-    jm_update_1__hO(RTSLayer__uget_geographicMapCellPositionAreaBase(this_), l_geographicMapInterface)
+    jm_update_1__hO__xBasicGeographicMap(RTSLayer__uget_geographicMapCellPositionAreaBase(this_), l_geographicMapInterface)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function RTSLayer__m_construct_1__pO(ByVal this_ As LongInt, ByVal p_rtsPlayerLayerInterface As LongInt) As LongInt
+Function RTSLayer__m_construct_1__pO__xRTSPlayerLayerInterface(ByVal this_ As LongInt, ByVal p_rtsPlayerLayerInterface As LongInt) As LongInt
     Dim l_rtsPlayerLayerInterface As LongInt = p_rtsPlayerLayerInterface
-    jm_addListener_1__hO(ViewPositionEventHandler__s_getInstance_0(), this_)
+    jm_addListener_1__hO__xAllBinaryLayer(ViewPositionEventHandler__s_getInstance_0(), this_)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -330,16 +330,16 @@ Function RTSLayer__m_initInputProcessors_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function RTSLayer__m_processBuiltTick_1__pO(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt) As LongInt
+Function RTSLayer__m_processBuiltTick_1__pO__xAllBinaryLayerManager(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt) As LongInt
     Dim l_allBinaryLayerManager As LongInt = p_allBinaryLayerManager
     RTSLayer__uset_animationInterface(this_, RTSLayer__uget_indexedButShouldBeRotationAnimationInterface(this_))
     Return 0
 End Function
-Function RTSLayer__m_processTick_1__pO(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt) As LongInt
+Function RTSLayer__m_processTick_1__pO__xAllBinaryLayerManager(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt) As LongInt
     Dim l_allBinaryLayerManager As LongInt = p_allBinaryLayerManager
     Do
         If jt(jm_isCompleted_0(this_)) Then
-            jm_processBuiltTick_1__hO(this_, l_allBinaryLayerManager)
+            jm_processBuiltTick_1__hO__xAllBinaryLayerManager(this_, l_allBinaryLayerManager)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -364,24 +364,24 @@ Function RTSLayer__m_processTick_1__pO(ByVal this_ As LongInt, ByVal p_allBinary
     End If
     Return 0
 End Function
-Function RTSLayer__m_processInput_1__pO(ByVal this_ As LongInt, ByVal p_layerManager As LongInt) As LongInt
+Function RTSLayer__m_processInput_1__pO__xAllBinaryLayerManager(ByVal this_ As LongInt, ByVal p_layerManager As LongInt) As LongInt
     Dim l_layerManager As LongInt = p_layerManager
     Return 0
 End Function
 Function RTSLayer__m_reload_0(ByVal this_ As LongInt) As LongInt
     Return 0
 End Function
-Function RTSLayer__m_onMovement_1__pO(ByVal this_ As LongInt, ByVal p_trackingEvent As LongInt) As LongInt
+Function RTSLayer__m_onMovement_1__pO__xTrackingEvent(ByVal this_ As LongInt, ByVal p_trackingEvent As LongInt) As LongInt
     Dim l_trackingEvent As LongInt = p_trackingEvent
     Return 0
 End Function
-Function RTSLayer__m_onMovementFound_1__pO(ByVal this_ As LongInt, ByVal p_trackingEvent As LongInt) As LongInt
+Function RTSLayer__m_onMovementFound_1__pO__xTrackingEvent(ByVal this_ As LongInt, ByVal p_trackingEvent As LongInt) As LongInt
     Dim l_trackingEvent As LongInt = p_trackingEvent
     Return 0
 End Function
-Function RTSLayer__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function RTSLayer__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
-    MultiPlayerGameLayer__m_paintFirst_1__hO(this_, l_graphics)
+    MultiPlayerGameLayer__m_paintFirst_1__hO__xGraphics(this_, l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -397,7 +397,7 @@ Function RTSLayer__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As Lon
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_paintXY_3__hOII(jm_getAnimationInterface_0(this_), l_graphics, l_viewX, l_viewY)
+    jm_paintXY_3__hOII__xGraphics_int_int(jm_getAnimationInterface_0(this_), l_graphics, l_viewX, l_viewY)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -499,14 +499,14 @@ Function RTSLayer__m_getAnimationInterface_0(ByVal this_ As LongInt) As LongInt
     Return RTSLayer__uget_animationInterface(this_)
     Return 0
 End Function
-Function RTSLayer__m_setAnimationInterface_1__pO(ByVal this_ As LongInt, ByVal p_animationInterface As LongInt) As LongInt
+Function RTSLayer__m_setAnimationInterface_1__pO__xAnimation(ByVal this_ As LongInt, ByVal p_animationInterface As LongInt) As LongInt
     Dim l_animationInterface As LongInt = p_animationInterface
     RTSLayer__uset_animationInterface(this_, l_animationInterface)
     Return 0
 End Function
-Function RTSLayer__m_setTarget_1__pO(ByVal this_ As LongInt, ByVal p_targetGameLayer As LongInt) As LongInt
+Function RTSLayer__m_setTarget_1__pO__xPathFindingLayerInterface(ByVal this_ As LongInt, ByVal p_targetGameLayer As LongInt) As LongInt
     Dim l_targetGameLayer As LongInt = p_targetGameLayer
-    Dim l_anotherTargetDistance As LongInt = jm_getDistance_2__hOO(RTSLayer__uget_layerDistanceUtil(this_), this_, l_targetGameLayer)
+    Dim l_anotherTargetDistance As LongInt = jm_getDistance_2__hOO__xAllBinaryLayer_AllBinaryLayer(RTSLayer__uget_layerDistanceUtil(this_), this_, l_targetGameLayer)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -514,7 +514,7 @@ Function RTSLayer__m_setTarget_1__pO(ByVal this_ As LongInt, ByVal p_targetGameL
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setTargetWithDistance_2__hOI(l_waypointBehaviorBase, l_targetGameLayer, l_anotherTargetDistance)
+    jm_setTargetWithDistance_2__hOI__xPathFindingLayerInterface_int(l_waypointBehaviorBase, l_targetGameLayer, l_anotherTargetDistance)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -547,7 +547,7 @@ Function RTSLayer__m_getHealthInterface_0(ByVal this_ As LongInt) As LongInt
     Return RTSLayer__uget_healthInterface(this_)
     Return 0
 End Function
-Function RTSLayer__m_setHealthInterface_1__pO(ByVal this_ As LongInt, ByVal p_healthInterface As LongInt) As LongInt
+Function RTSLayer__m_setHealthInterface_1__pO__xHealth(ByVal this_ As LongInt, ByVal p_healthInterface As LongInt) As LongInt
     Dim l_healthInterface As LongInt = p_healthInterface
     RTSLayer__uset_healthInterface(this_, l_healthInterface)
     Return 0
@@ -587,7 +587,7 @@ Function RTSLayer__m_shouldHandleStartSameAsEnd_0(ByVal this_ As LongInt) As Lon
     Return 1
     Return 0
 End Function
-Function RTSLayer__m_handleCost_1__pO(ByVal this_ As LongInt, ByVal p_ownerLayer As LongInt) As LongInt
+Function RTSLayer__m_handleCost_1__pO__xPathFindingLayerInterface(ByVal this_ As LongInt, ByVal p_ownerLayer As LongInt) As LongInt
     Dim l_ownerLayer As LongInt = p_ownerLayer
     Return 0
 End Function
@@ -636,7 +636,7 @@ Function RTSLayer__m_isShowMoreCaptionStates_0(ByVal this_ As LongInt) As LongIn
     Return RTSLayer__uget_showMoreCaptionStates(this_)
     Return 0
 End Function
-Function RTSLayer__m_init_2__pOO(ByVal this_ As LongInt, ByVal p_geographicMapCellHistory As LongInt, ByVal p_geographicMapCellPositionBasicArrayList As LongInt) As LongInt
+Function RTSLayer__m_init_2__pOO__xGeographicMapCellHistory_BasicArrayList(ByVal this_ As LongInt, ByVal p_geographicMapCellHistory As LongInt, ByVal p_geographicMapCellPositionBasicArrayList As LongInt) As LongInt
     Dim l_geographicMapCellHistory As LongInt = p_geographicMapCellHistory
     Dim l_geographicMapCellPositionBasicArrayList As LongInt = p_geographicMapCellPositionBasicArrayList
     Return 0
@@ -655,7 +655,7 @@ Function RTSLayer__m_getTopLeftGeographicMapCellPosition_0(ByVal this_ As LongIn
     End If
     Return 0
 End Function
-Function RTSLayer__m_getMoveOutOfBuildAreaPath_1__pO(ByVal this_ As LongInt, ByVal p_geographicMapCellPosition As LongInt) As LongInt
+Function RTSLayer__m_getMoveOutOfBuildAreaPath_1__pO__xGeographicMapCellPosition(ByVal this_ As LongInt, ByVal p_geographicMapCellPosition As LongInt) As LongInt
     Dim l_geographicMapCellPosition As LongInt = p_geographicMapCellPosition
     jthrow(RuntimeException__new_0())
     If (jexc <> 0) Then
@@ -663,11 +663,11 @@ Function RTSLayer__m_getMoveOutOfBuildAreaPath_1__pO(ByVal this_ As LongInt, ByV
     End If
     Return 0
 End Function
-Function RTSLayer__m_setClosestGeographicMapCellHistory_1__pO(ByVal this_ As LongInt, ByVal p_pathsList As LongInt) As LongInt
+Function RTSLayer__m_setClosestGeographicMapCellHistory_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_pathsList As LongInt) As LongInt
     Dim l_pathsList As LongInt = p_pathsList
     Return 0
 End Function
-Function RTSLayer__m_teleportTo_1__pO(ByVal this_ As LongInt, ByVal p_geographicMapCellPosition As LongInt) As LongInt
+Function RTSLayer__m_teleportTo_1__pO__xGeographicMapCellPosition(ByVal this_ As LongInt, ByVal p_geographicMapCellPosition As LongInt) As LongInt
     Dim l_geographicMapCellPosition As LongInt = p_geographicMapCellPosition
     Return 0
 End Function
@@ -702,7 +702,7 @@ Function RTSLayer__m_getTrackingEvent_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function RTSLayer__m_buildingChase_2__pOO(ByVal this_ As LongInt, ByVal p_allbinaryLayer As LongInt, ByVal p_cellPosition As LongInt) As LongInt
+Function RTSLayer__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellPosition(ByVal this_ As LongInt, ByVal p_allbinaryLayer As LongInt, ByVal p_cellPosition As LongInt) As LongInt
     Dim l_allbinaryLayer As LongInt = p_allbinaryLayer
     Dim l_cellPosition As LongInt = p_cellPosition
     Return 0
@@ -754,7 +754,7 @@ Function RTSLayer__m_setFrame_1__pI(ByVal this_ As LongInt, ByVal p_index As Lon
     End If
     Return 0
 End Function
-Function RTSLayer__m_setRotationAnimationInterface_1__pO(ByVal this_ As LongInt, ByVal p_rotationAnimationInterface As LongInt) As LongInt
+Function RTSLayer__m_setRotationAnimationInterface_1__pO__xRotationAnimation(ByVal this_ As LongInt, ByVal p_rotationAnimationInterface As LongInt) As LongInt
     Dim l_rotationAnimationInterface As LongInt = p_rotationAnimationInterface
     RTSLayer__uset_indexedButShouldBeRotationAnimationInterface(this_, l_rotationAnimationInterface)
     Return 0

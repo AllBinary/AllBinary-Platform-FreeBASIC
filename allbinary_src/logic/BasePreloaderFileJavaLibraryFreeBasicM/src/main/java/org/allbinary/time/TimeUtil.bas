@@ -70,7 +70,7 @@ Function TimeUtil__s_getInstance_0() As LongInt
     Return TimeUtil__sget_instance()
     Return 0
 End Function
-Function TimeUtil__m_setCalendar_5__pOSSSS(ByVal this_ As LongInt, ByVal p_calendar As LongInt, ByVal p_yearString As LongInt, ByVal p_monthString As LongInt, ByVal p_dayString As LongInt, ByVal p_hourString As LongInt) As LongInt
+Function TimeUtil__m_setCalendar_5__pOSSSS__xCalendar_String_String_String_String(ByVal this_ As LongInt, ByVal p_calendar As LongInt, ByVal p_yearString As LongInt, ByVal p_monthString As LongInt, ByVal p_dayString As LongInt, ByVal p_hourString As LongInt) As LongInt
     Dim l_calendar As LongInt = p_calendar
     Dim l_yearString As LongInt = p_yearString
     Dim l_monthString As LongInt = p_monthString
@@ -98,7 +98,7 @@ Function TimeUtil__m_setCalendar_5__pOSSSS(ByVal this_ As LongInt, ByVal p_calen
     End If
     Return 0
 End Function
-Function TimeUtil__m_setCalendarWithTime_7__pOSSSSSS(ByVal this_ As LongInt, ByVal p_calendar As LongInt, ByVal p_yearString As LongInt, ByVal p_monthString As LongInt, ByVal p_dayString As LongInt, ByVal p_hourString As LongInt, ByVal p_minuteString As LongInt, ByVal p_secondString As LongInt) As LongInt
+Function TimeUtil__m_setCalendarWithTime_7__pOSSSSSS__xCalendar_String_String_String_String_String_String(ByVal this_ As LongInt, ByVal p_calendar As LongInt, ByVal p_yearString As LongInt, ByVal p_monthString As LongInt, ByVal p_dayString As LongInt, ByVal p_hourString As LongInt, ByVal p_minuteString As LongInt, ByVal p_secondString As LongInt) As LongInt
     Dim l_calendar As LongInt = p_calendar
     Dim l_yearString As LongInt = p_yearString
     Dim l_monthString As LongInt = p_monthString
@@ -136,7 +136,7 @@ Function TimeUtil__m_setCalendarWithTime_7__pOSSSSSS(ByVal this_ As LongInt, ByV
     End If
     Return 0
 End Function
-Function TimeUtil__m_setExpirationCalendar_7__pOSSSSSS(ByVal this_ As LongInt, ByVal p_calendar As LongInt, ByVal p_yearsString As LongInt, ByVal p_monthsString As LongInt, ByVal p_daysString As LongInt, ByVal p_hoursString As LongInt, ByVal p_minutesString As LongInt, ByVal p_secondsString As LongInt) As LongInt
+Function TimeUtil__m_setExpirationCalendar_7__pOSSSSSS__xCalendar_String_String_String_String_String_String(ByVal this_ As LongInt, ByVal p_calendar As LongInt, ByVal p_yearsString As LongInt, ByVal p_monthsString As LongInt, ByVal p_daysString As LongInt, ByVal p_hoursString As LongInt, ByVal p_minutesString As LongInt, ByVal p_secondsString As LongInt) As LongInt
     Dim l_calendar As LongInt = p_calendar
     Dim l_yearsString As LongInt = p_yearsString
     Dim l_monthsString As LongInt = p_monthsString

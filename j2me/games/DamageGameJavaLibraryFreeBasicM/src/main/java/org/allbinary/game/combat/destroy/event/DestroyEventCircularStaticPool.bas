@@ -65,21 +65,21 @@ Function DestroyEventCircularStaticPool__new_0() As LongInt
     End If
     Return this_
 End Function
-Function DestroyEventCircularStaticPool__m_init_1__pO(ByVal this_ As LongInt, ByVal p_combatGameCanvas As LongInt) As LongInt
+Function DestroyEventCircularStaticPool__m_init_1__pO__xAllBinaryGameCanvas(ByVal this_ As LongInt, ByVal p_combatGameCanvas As LongInt) As LongInt
     Dim l_combatGameCanvas As LongInt = p_combatGameCanvas
-    jm_initAllBinaryEventCircularPool_1__hO(DestroyEventCircularStaticPool__uget_EVENT_POOL(this_), DestroyEventFactory__new_1(l_combatGameCanvas))
+    jm_initAllBinaryEventCircularPool_1__hO__xDestroyEventFactory(DestroyEventCircularStaticPool__uget_EVENT_POOL(this_), DestroyEventFactory__new_1(l_combatGameCanvas))
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function DestroyEventCircularStaticPool__m_getInstanceForLayer_1__pO(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt) As LongInt
+Function DestroyEventCircularStaticPool__m_getInstanceForLayer_1__pO__xAllBinaryLayer(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt) As LongInt
     Dim l_layerInterface As LongInt = p_layerInterface
     Dim l_destroyedEvent As LongInt = jm_getNextInstance_0(DestroyEventCircularStaticPool__uget_EVENT_POOL(this_))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setLayerInterfaceForCircularStaticPool_1__hO(l_destroyedEvent, l_layerInterface)
+    jm_setLayerInterfaceForCircularStaticPool_1__hO__xAllBinaryLayer(l_destroyedEvent, l_layerInterface)
     If (jexc <> 0) Then
         Return 0
     End If

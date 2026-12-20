@@ -90,7 +90,7 @@ Function User__init_b_1(ByVal this_ As LongInt, ByVal p_userHashMap As LongInt) 
         Return 0
     End If
     User__initFields(this_)
-    jm_getFormData_1__hO(this_, l_userHashMap)
+    jm_getFormData_1__hO__xHashMap(this_, l_userHashMap)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -109,7 +109,7 @@ Function User__new_b_1(ByVal p_userHashMap As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function User__m_getFormData_1__pO(ByVal this_ As LongInt, ByVal p_userHashMap As LongInt) As LongInt
+Function User__m_getFormData_1__pO__xHashMap(ByVal this_ As LongInt, ByVal p_userHashMap As LongInt) As LongInt
     Dim l_userHashMap As LongInt = p_userHashMap
     User__uset_userName(this_, jm_get_0(UserName__new_1(l_userHashMap)))
     If (jexc <> 0) Then
@@ -119,7 +119,7 @@ Function User__m_getFormData_1__pO(ByVal this_ As LongInt, ByVal p_userHashMap A
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_passwordString As LongInt = jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_PASSWORD()))
+    Dim l_passwordString As LongInt = jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_PASSWORD()))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -128,20 +128,20 @@ Function User__m_getFormData_1__pO(ByVal this_ As LongInt, ByVal p_userHashMap A
         Return 0
     End If
     If jt(jb((jt(jm_isEmpty_1__hS(l_stringValidationUtil, User__uget_userName(this_))) AndAlso jt(jm_isEmpty_1__hS(l_stringValidationUtil, l_passwordString))))) Then
-        User__uset_userName(this_, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, WeblisketSessionData__sget_REMOVABLEUSERNAME())))
+        User__uset_userName(this_, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, WeblisketSessionData__sget_REMOVABLEUSERNAME())))
         If (jexc <> 0) Then
             Return 0
         End If
-        l_passwordString = jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, WeblisketSessionData__sget_REMOVABLEPASSWORD()))
+        l_passwordString = jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, WeblisketSessionData__sget_REMOVABLEPASSWORD()))
         If (jexc <> 0) Then
             Return 0
         End If
     End If
-    Dim l_encryption As LongInt = jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, jgetf_ENCRYPTION(EntryData__s_getInstance_0())))
+    Dim l_encryption As LongInt = jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, jgetf_ENCRYPTION(EntryData__s_getInstance_0())))
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_secret As LongInt = jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_SECRET()))
+    Dim l_secret As LongInt = jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_SECRET()))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -149,83 +149,83 @@ Function User__m_getFormData_1__pO(ByVal this_ As LongInt, ByVal p_userHashMap A
     If (jexc <> 0) Then
         Return 0
     End If
-    User__uset_prefixName(this_, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_PREFIXNAME())))
+    User__uset_prefixName(this_, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_PREFIXNAME())))
     If (jexc <> 0) Then
         Return 0
     End If
-    User__uset_firstName(this_, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_FIRSTNAME())))
+    User__uset_firstName(this_, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_FIRSTNAME())))
     If (jexc <> 0) Then
         Return 0
     End If
-    User__uset_lastName(this_, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_LASTNAME())))
+    User__uset_lastName(this_, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_LASTNAME())))
     If (jexc <> 0) Then
         Return 0
     End If
-    User__uset_middleName(this_, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_MIDDLENAME())))
+    User__uset_middleName(this_, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_MIDDLENAME())))
     If (jexc <> 0) Then
         Return 0
     End If
-    User__uset_suffixName(this_, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_SUFFIXNAME())))
+    User__uset_suffixName(this_, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_SUFFIXNAME())))
     If (jexc <> 0) Then
         Return 0
     End If
-    User__uset_company(this_, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_COMPANY())))
+    User__uset_company(this_, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_COMPANY())))
     If (jexc <> 0) Then
         Return 0
     End If
-    User__uset_positionAtCompany(this_, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_POSITIONATCOMPANY())))
+    User__uset_positionAtCompany(this_, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_POSITIONATCOMPANY())))
     If (jexc <> 0) Then
         Return 0
     End If
-    User__uset_mainEmail(this_, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_MAINEMAIL())))
+    User__uset_mainEmail(this_, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_MAINEMAIL())))
     If (jexc <> 0) Then
         Return 0
     End If
-    User__uset_secondaryEmail(this_, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_SECONDARYEMAIL())))
+    User__uset_secondaryEmail(this_, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_SECONDARYEMAIL())))
     If (jexc <> 0) Then
         Return 0
     End If
-    User__uset_homePhone(this_, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_HOMEPHONE())))
+    User__uset_homePhone(this_, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_HOMEPHONE())))
     If (jexc <> 0) Then
         Return 0
     End If
-    User__uset_cellPhone(this_, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_CELLPHONE())))
+    User__uset_cellPhone(this_, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_CELLPHONE())))
     If (jexc <> 0) Then
         Return 0
     End If
-    User__uset_workPhone(this_, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_WORKPHONE())))
+    User__uset_workPhone(this_, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_WORKPHONE())))
     If (jexc <> 0) Then
         Return 0
     End If
-    User__uset_otherContact(this_, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_OTHERCONTACT())))
+    User__uset_otherContact(this_, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_OTHERCONTACT())))
     If (jexc <> 0) Then
         Return 0
     End If
-    User__uset_electronicDevice(this_, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_ELECTRONICDEVICE())))
+    User__uset_electronicDevice(this_, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_ELECTRONICDEVICE())))
     If (jexc <> 0) Then
         Return 0
     End If
-    User__uset_fax(this_, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_FAX())))
+    User__uset_fax(this_, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_FAX())))
     If (jexc <> 0) Then
         Return 0
     End If
-    User__uset_role(this_, UserRoleB__s_getRole_1__hO(jm_get_1__hS(l_userHashMap, jm_toString_0(UserRoleData__sget_NAME()))))
+    User__uset_role(this_, UserRoleB__s_getRole_1__hO__xString(jm_get_1__hS(l_userHashMap, jm_toString_0(UserRoleData__sget_NAME()))))
     If (jexc <> 0) Then
         Return 0
     End If
-    User__uset_permissions(this_, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_PERMISSIONS())))
+    User__uset_permissions(this_, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, UserData__sget_PERMISSIONS())))
     If (jexc <> 0) Then
         Return 0
     End If
     If jt(jb((jt(jnot(jm_isEmpty_1__hS(l_stringValidationUtil, User__uget_permissions(this_)))) AndAlso jt(jb((jm_compareTo_1__hS(User__uget_permissions(this_), jgetf_NAME(StoreFrontData__s_getInstance_0())) = 0)))))) Then
-        User__uset_permissions(this_, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, jgetf_NAME(StoreFrontData__s_getInstance_0()))))
+        User__uset_permissions(this_, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, jgetf_NAME(StoreFrontData__s_getInstance_0()))))
         If (jexc <> 0) Then
             Return 0
         End If
     ElseIf jt(jb((User__uget_permissions(this_) = 0))) Then
         User__uset_permissions(this_, jr_str(!"No Permissions"))
     End If
-    User__uset_enable(this_, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_userHashMap, jgetf_ENABLE(EntryData__s_getInstance_0()))))
+    User__uset_enable(this_, jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_userHashMap, jgetf_ENABLE(EntryData__s_getInstance_0()))))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -411,7 +411,7 @@ Function User__m_setFax_1__pS(ByVal this_ As LongInt, ByVal p_value As LongInt) 
     User__uset_fax(this_, l_value)
     Return 0
 End Function
-Function User__m_setRole_1__pO(ByVal this_ As LongInt, ByVal p_role As LongInt) As LongInt
+Function User__m_setRole_1__pO__xUserRole(ByVal this_ As LongInt, ByVal p_role As LongInt) As LongInt
     Dim l_role As LongInt = p_role
     User__uset_role(this_, l_role)
     Return 0
@@ -768,7 +768,7 @@ Function User__m_toPasswordHashMap_0(ByVal this_ As LongInt) As LongInt
     Return jm_toHashMap_1__hS(User__uget_password(this_), User__uget_secret(this_))
     Return 0
 End Function
-Function User__m_validateSession_1__pO(ByVal this_ As LongInt, ByVal p_weblisketSession As LongInt) As LongInt
+Function User__m_validateSession_1__pO__xWeblisketSessionInterface(ByVal this_ As LongInt, ByVal p_weblisketSession As LongInt) As LongInt
     Dim l_weblisketSession As LongInt = p_weblisketSession
     jm_setAuthenticated_0(l_weblisketSession)
     If (jexc <> 0) Then
@@ -784,7 +784,7 @@ Function User__m_validateSession_1__pO(ByVal this_ As LongInt, ByVal p_weblisket
     End If
     Return 0
 End Function
-Function User__m_updateSession_1__pO(ByVal this_ As LongInt, ByVal p_weblisketSession As LongInt) As LongInt
+Function User__m_updateSession_1__pO__xWeblisketSessionInterface(ByVal this_ As LongInt, ByVal p_weblisketSession As LongInt) As LongInt
     Dim l_weblisketSession As LongInt = p_weblisketSession
     Return 0
 End Function
@@ -800,7 +800,7 @@ Function User__m_toValidationInfoDoc_0(ByVal this_ As LongInt) As LongInt
     Return 0
     Return 0
 End Function
-Function User__m_toValidationInfoNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function User__m_toValidationInfoNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Return 0
     Return 0
@@ -809,7 +809,7 @@ Function User__m_getUserConfigurationInterface_0(ByVal this_ As LongInt) As Long
     Return User__uget_userConfigurationInterface(this_)
     Return 0
 End Function
-Function User__m_setUserConfigurationInterface_1__pO(ByVal this_ As LongInt, ByVal p_userConfigurationInterface As LongInt) As LongInt
+Function User__m_setUserConfigurationInterface_1__pO__xUserConfigurationInterface(ByVal this_ As LongInt, ByVal p_userConfigurationInterface As LongInt) As LongInt
     Dim l_userConfigurationInterface As LongInt = p_userConfigurationInterface
     User__uset_userConfigurationInterface(this_, l_userConfigurationInterface)
     Return 0

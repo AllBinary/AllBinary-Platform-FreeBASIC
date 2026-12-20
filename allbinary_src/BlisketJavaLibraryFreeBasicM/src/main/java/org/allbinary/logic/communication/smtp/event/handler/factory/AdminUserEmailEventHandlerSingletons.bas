@@ -79,7 +79,7 @@ Function AdminUserEmailEventHandlerSingletons__new_0() As LongInt
     End If
     Return this_
 End Function
-Function AdminUserEmailEventHandlerSingletons__m_getInstance_2__pOO(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_userEmailEventNameData As LongInt) As LongInt
+Function AdminUserEmailEventHandlerSingletons__m_getInstance_2__pOO__xAbeClientInformationInterface_UserEmailEventNameData(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_userEmailEventNameData As LongInt) As LongInt
     Dim l_abeClientInformation As LongInt = p_abeClientInformation
     Dim l_userEmailEventNameData As LongInt = p_userEmailEventNameData
     If jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()))) Then
@@ -88,7 +88,7 @@ Function AdminUserEmailEventHandlerSingletons__m_getInstance_2__pOO(ByVal this_ 
             Return 0
         End If
     End If
-    Dim l_userEmailEventHandler As LongInt = jm_get_1__hO(AdminUserEmailEventHandlerSingletons__uget_userEmailEventHandlerHashMap(this_), l_userEmailEventNameData)
+    Dim l_userEmailEventHandler As LongInt = jm_get_1__hO__xUserEmailEventNameData(AdminUserEmailEventHandlerSingletons__uget_userEmailEventHandlerHashMap(this_), l_userEmailEventNameData)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -103,11 +103,11 @@ Function AdminUserEmailEventHandlerSingletons__m_getInstance_2__pOO(ByVal this_ 
         If (jexc <> 0) Then
             Return 0
         End If
-        Dim l_newUserEmailEventHandler As LongInt = jm_getEventHandler_3__hOOO(EmailEventHandlerUtil__s_getInstance_0(), l_abeClientInformation, l_userEmailEventNameData, l_userVector)
+        Dim l_newUserEmailEventHandler As LongInt = jm_getEventHandler_3__hOOO__xAbeClientInformationInterface_UserEmailEventNameData_BasicArrayList(EmailEventHandlerUtil__s_getInstance_0(), l_abeClientInformation, l_userEmailEventNameData, l_userVector)
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_put_2__hOO(AdminUserEmailEventHandlerSingletons__uget_userEmailEventHandlerHashMap(this_), l_userEmailEventNameData, l_newUserEmailEventHandler)
+        jm_put_2__hOO__xUserEmailEventNameData_UserEmailEventHandler(AdminUserEmailEventHandlerSingletons__uget_userEmailEventHandlerHashMap(this_), l_userEmailEventNameData, l_newUserEmailEventHandler)
         If (jexc <> 0) Then
             Return 0
         End If

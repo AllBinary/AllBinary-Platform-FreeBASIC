@@ -73,10 +73,10 @@ Function LayerManagerEventHandler__new_0() As LongInt
     End If
     Return this_
 End Function
-Function LayerManagerEventHandler__m_addListener_1__pO(ByVal this_ As LongInt, ByVal p_layerManagerEventListener As LongInt) As LongInt
+Function LayerManagerEventHandler__m_addListener_1__pO__xLayerManagerEventListener(ByVal this_ As LongInt, ByVal p_layerManagerEventListener As LongInt) As LongInt
     Dim l_layerManagerEventListener As LongInt = p_layerManagerEventListener
-    If jt(jnot(jm_contains_1__hO(LayerManagerEventHandler__uget_list(this_), l_layerManagerEventListener))) Then
-        jm_add_1__hO(LayerManagerEventHandler__uget_list(this_), l_layerManagerEventListener)
+    If jt(jnot(jm_contains_1__hO__xLayerManagerEventListener(LayerManagerEventHandler__uget_list(this_), l_layerManagerEventListener))) Then
+        jm_add_1__hO__xLayerManagerEventListener(LayerManagerEventHandler__uget_list(this_), l_layerManagerEventListener)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -94,19 +94,19 @@ Function LayerManagerEventHandler__m_removeAllListeners_0(ByVal this_ As LongInt
     End If
     Return 0
 End Function
-Function LayerManagerEventHandler__m_removeListener_1__pO(ByVal this_ As LongInt, ByVal p_eventListenerInterface As LongInt) As LongInt
+Function LayerManagerEventHandler__m_removeListener_1__pO__xEventListenerInterface(ByVal this_ As LongInt, ByVal p_eventListenerInterface As LongInt) As LongInt
     Dim l_eventListenerInterface As LongInt = p_eventListenerInterface
-    jm_remove_1__hO(LayerManagerEventHandler__uget_list(this_), l_eventListenerInterface)
+    jm_remove_1__hO__xEventListenerInterface(LayerManagerEventHandler__uget_list(this_), l_eventListenerInterface)
     If (jexc <> 0) Then
         Return 0
     End If
-    BasicEventHandler__m_removeListener_1__hO(this_, l_eventListenerInterface)
+    BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this_, l_eventListenerInterface)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function LayerManagerEventHandler__m_fireEvent_1__pO(ByVal this_ As LongInt, ByVal p_eventObject As LongInt) As LongInt
+Function LayerManagerEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject(ByVal this_ As LongInt, ByVal p_eventObject As LongInt) As LongInt
     Dim l_eventObject As LongInt = p_eventObject
     Scope
         Dim l_index As LongInt = jm_size_0(LayerManagerEventHandler__uget_list(this_))
@@ -121,7 +121,7 @@ Function LayerManagerEventHandler__m_fireEvent_1__pO(ByVal this_ As LongInt, ByV
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                jm_onCreateLayerManagerEvent_1__hO(l_layerManagerEventListener, l_eventObject)
+                jm_onCreateLayerManagerEvent_1__hO__xLayerManagerEvent(l_layerManagerEventListener, l_eventObject)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -143,13 +143,13 @@ Function LayerManagerEventHandler__m_fireEvent_1__pO(ByVal this_ As LongInt, ByV
     If (jexc <> 0) Then
         Return 0
     End If
-    BasicEventHandler__m_fireEvent_1__hO(this_, l_eventObject)
+    BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(this_, l_eventObject)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function LayerManagerEventHandler__m_fireDeleteEvent_1__pO(ByVal this_ As LongInt, ByVal p_eventObject As LongInt) As LongInt
+Function LayerManagerEventHandler__m_fireDeleteEvent_1__pO__xAllBinaryEventObject(ByVal this_ As LongInt, ByVal p_eventObject As LongInt) As LongInt
     Dim l_eventObject As LongInt = p_eventObject
     Scope
         Dim l_index As LongInt = jm_size_0(LayerManagerEventHandler__uget_list(this_))
@@ -164,7 +164,7 @@ Function LayerManagerEventHandler__m_fireDeleteEvent_1__pO(ByVal this_ As LongIn
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                jm_onDeleteLayerManagerEvent_1__hO(l_layerManagerEventListener, l_eventObject)
+                jm_onDeleteLayerManagerEvent_1__hO__xLayerManagerEvent(l_layerManagerEventListener, l_eventObject)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -197,7 +197,7 @@ Function LayerManagerEventHandler__m_fireDeleteEvent_1__pO(ByVal this_ As LongIn
                 Exit Do
             End If
             l_layerManagerEventListenerInterface = (l_eventListenerInterface)
-            jm_onDeleteLayerManagerEvent_1__hO(l_layerManagerEventListenerInterface, l_eventObject)
+            jm_onDeleteLayerManagerEvent_1__hO__xLayerManagerEvent(l_layerManagerEventListenerInterface, l_eventObject)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -221,11 +221,11 @@ Function LayerManagerEventHandler__m_fireDeleteEvent_1__pO(ByVal this_ As LongIn
     End If
     Return 0
 End Function
-Function LayerManagerEventHandler__m_process_2__pOO(ByVal this_ As LongInt, ByVal p_eventObject As LongInt, ByVal p_eventListenerInterface As LongInt) As LongInt
+Function LayerManagerEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface(ByVal this_ As LongInt, ByVal p_eventObject As LongInt, ByVal p_eventListenerInterface As LongInt) As LongInt
     Dim l_eventObject As LongInt = p_eventObject
     Dim l_eventListenerInterface As LongInt = p_eventListenerInterface
     Dim l_layerManagerEventListenerInterface As LongInt = (l_eventListenerInterface)
-    jm_onCreateLayerManagerEvent_1__hO(l_layerManagerEventListenerInterface, l_eventObject)
+    jm_onCreateLayerManagerEvent_1__hO__xLayerManagerEvent(l_layerManagerEventListenerInterface, l_eventObject)
     If (jexc <> 0) Then
         Return 0
     End If

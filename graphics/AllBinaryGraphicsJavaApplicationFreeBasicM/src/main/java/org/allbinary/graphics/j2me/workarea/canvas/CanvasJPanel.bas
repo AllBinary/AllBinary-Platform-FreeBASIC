@@ -105,7 +105,7 @@ Function CanvasJPanel__init_4(ByVal this_ As LongInt, ByVal p_workAreaJTreeJPane
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_setSize_1__hO(this_, l_dimension)
+        jm_setSize_1__hO__xDimension(this_, l_dimension)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -162,7 +162,7 @@ Function CanvasJPanel__init_3(ByVal this_ As LongInt, ByVal p_workAreaJTreeJPane
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_setSize_1__hO(this_, l_dimension)
+        jm_setSize_1__hO__xDimension(this_, l_dimension)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -181,12 +181,12 @@ Function CanvasJPanel__init_3(ByVal this_ As LongInt, ByVal p_workAreaJTreeJPane
         Dim l_size As LongInt = jr_alen(l_graphicItemArray)
         Scope
             Dim l_index As LongInt = 0
-            Dim jfirst_N80077 As Boolean = True
+            Dim jfirst_N81375 As Boolean = True
             Do
-                If (Not jfirst_N80077) Then
+                If (Not jfirst_N81375) Then
                     l_index = ji((l_index + 1))
                 End If
-                jfirst_N80077 = False
+                jfirst_N81375 = False
                 If (Not jt(jb((l_index < l_size)))) Then
                     Exit Do
                 End If
@@ -194,7 +194,7 @@ Function CanvasJPanel__init_3(ByVal this_ As LongInt, ByVal p_workAreaJTreeJPane
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                jm_add_1__hO(CanvasJPanel__uget_canvasTreeNode(this_), l_graphicItemTreeNode)
+                jm_add_1__hO__xMutableTreeNode(CanvasJPanel__uget_canvasTreeNode(this_), l_graphicItemTreeNode)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -271,7 +271,7 @@ Function CanvasJPanel__m_initMyComponents_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setCanvasDimension_1__hO(this_, IntegerDimension__new_2(0, 0))
+    jm_setCanvasDimension_1__hO__xIntegerDimension(this_, IntegerDimension__new_2(0, 0))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -299,7 +299,7 @@ Function CanvasJPanel__m_getTreeNode_0(ByVal this_ As LongInt) As LongInt
     Return 0
 End Function
 Function CanvasJPanel__m_initComponents_0(ByVal this_ As LongInt) As LongInt
-    CanvasJPanel__u_setLayout_1__hO(this_, GridLayout__new_2(1, 1))
+    CanvasJPanel__u_setLayout_1__hO__xGridLayout(this_, GridLayout__new_2(1, 1))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -329,14 +329,14 @@ Function CanvasJPanel__m_setCanvasSize_2__pII(ByVal this_ As LongInt, ByVal p_x 
     If jt(jb((l_y > jm_getHeight_0(this_)))) Then
         jsetf_isGridPossible(CanvasJPanel__uget_grid(this_), 0)
     End If
-    jm_setCanvasDimension_1__hO(this_, IntegerDimension__new_2(l_x, l_y))
+    jm_setCanvasDimension_1__hO__xIntegerDimension(this_, IntegerDimension__new_2(l_x, l_y))
     If (jexc <> 0) Then
         Return 0
     End If
     jsetf_isChanged(CanvasJPanel__uget_grid(this_), 1)
     Return 0
 End Function
-Function CanvasJPanel__m_setGrid_1__pO(ByVal this_ As LongInt, ByVal p_point As LongInt) As LongInt
+Function CanvasJPanel__m_setGrid_1__pO__xGPoint(ByVal this_ As LongInt, ByVal p_point As LongInt) As LongInt
     Dim l_point As LongInt = p_point
     jm_setGrid_2__hII(this_, jm_getX_0(l_point), jm_getY_0(l_point))
     If (jexc <> 0) Then
@@ -421,12 +421,12 @@ Function CanvasJPanel__m_explodeAll_0(ByVal this_ As LongInt) As LongInt
     Dim l_size As LongInt = jr_alen(l_graphicItemArray)
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N82834 As Boolean = True
+        Dim jfirst_N84132 As Boolean = True
         Do
-            If (Not jfirst_N82834) Then
+            If (Not jfirst_N84132) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N82834 = False
+            jfirst_N84132 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -434,7 +434,7 @@ Function CanvasJPanel__m_explodeAll_0(ByVal this_ As LongInt) As LongInt
             If (jexc <> 0) Then
                 Exit Do
             End If
-            Dim l_graphicItem As LongInt = jm_get_1__hO(jm_getGraphicItemHashMap_0(this_), l_graphicItemNode)
+            Dim l_graphicItem As LongInt = jm_get_1__hO__xMutableTreeNode(jm_getGraphicItemHashMap_0(this_), l_graphicItemNode)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -453,16 +453,16 @@ Function CanvasJPanel__m_explodeAll_0(ByVal this_ As LongInt) As LongInt
                         Exit Do
                     End If
                     If jt(jb((jt(jb((l_pointOne <> 0))) AndAlso jt(jb((l_pointTwo <> 0)))))) Then
-                        jm_addPoint_1__hO(l_newGraphicItem, l_pointOne)
+                        jm_addPoint_1__hO__xGPoint(l_newGraphicItem, l_pointOne)
                         If (jexc <> 0) Then
                             Exit Do
                         End If
-                        jm_addPoint_1__hO(l_newGraphicItem, l_pointTwo)
+                        jm_addPoint_1__hO__xGPoint(l_newGraphicItem, l_pointTwo)
                         If (jexc <> 0) Then
                             Exit Do
                         End If
                     End If
-                    jm_add_1__hO(l_newPoints, l_newGraphicItem)
+                    jm_add_1__hO__xGraphicItemInterface(l_newPoints, l_newGraphicItem)
                     If (jexc <> 0) Then
                         Exit Do
                     End If
@@ -482,12 +482,12 @@ Function CanvasJPanel__m_explodeAll_0(ByVal this_ As LongInt) As LongInt
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N83527 As Boolean = True
+        Dim jfirst_N84825 As Boolean = True
         Do
-            If (Not jfirst_N83527) Then
+            If (Not jfirst_N84825) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N83527 = False
+            jfirst_N84825 = False
             If (Not jt(jb((l_index < l_size2)))) Then
                 Exit Do
             End If
@@ -532,12 +532,12 @@ Function CanvasJPanel__m_explode_2__pII(ByVal this_ As LongInt, ByVal p_howMuch 
     Dim l_size As LongInt = jr_alen(l_graphicItemArray)
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N83973 As Boolean = True
+        Dim jfirst_N85271 As Boolean = True
         Do
-            If (Not jfirst_N83973) Then
+            If (Not jfirst_N85271) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N83973 = False
+            jfirst_N85271 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -553,11 +553,11 @@ Function CanvasJPanel__m_explode_2__pII(ByVal this_ As LongInt, ByVal p_howMuch 
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_addPoints_1__hO(l_newPoints, l_basicArrayList)
+            jm_addPoints_1__hO__xBasicArrayList(l_newPoints, l_basicArrayList)
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_setPointsInterface_1__hO(l_item, l_newPoints)
+            jm_setPointsInterface_1__hO__xPoints(l_item, l_newPoints)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -592,12 +592,12 @@ Function CanvasJPanel__m_mirror_0(ByVal this_ As LongInt) As LongInt
     Dim l_size As LongInt = jr_alen(l_graphicItemArray)
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N84670 As Boolean = True
+        Dim jfirst_N85968 As Boolean = True
         Do
-            If (Not jfirst_N84670) Then
+            If (Not jfirst_N85968) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N84670 = False
+            jfirst_N85968 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -613,11 +613,11 @@ Function CanvasJPanel__m_mirror_0(ByVal this_ As LongInt) As LongInt
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_addPoints_1__hO(l_newPoints, l_basicArrayList)
+            jm_addPoints_1__hO__xBasicArrayList(l_newPoints, l_basicArrayList)
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_setPointsInterface_1__hO(l_item, l_newPoints)
+            jm_setPointsInterface_1__hO__xPoints(l_item, l_newPoints)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -661,7 +661,7 @@ Function CanvasJPanel__m_setNewTool_0(ByVal this_ As LongInt) As LongInt
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_add_1__hO(CanvasJPanel__uget_canvasTreeNode(this_), l_newNode)
+        jm_add_1__hO__xMutableTreeNode(CanvasJPanel__uget_canvasTreeNode(this_), l_newNode)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -682,7 +682,7 @@ Function CanvasJPanel__m_setNewTool_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function CanvasJPanel__m_duplicateGraphicItem_1__pO(ByVal this_ As LongInt, ByVal p_graphicItem As LongInt) As LongInt
+Function CanvasJPanel__m_duplicateGraphicItem_1__pO__xGraphicItemInterface(ByVal this_ As LongInt, ByVal p_graphicItem As LongInt) As LongInt
     Dim l_graphicItem As LongInt = p_graphicItem
     Dim l_graphicItemClone As LongInt = jm_duplicate_0(l_graphicItem)
     If (jexc <> 0) Then
@@ -698,7 +698,7 @@ Function CanvasJPanel__m_duplicateGraphicItem_1__pO(ByVal this_ As LongInt, ByVa
     End If
     Return 0
 End Function
-Function CanvasJPanel__m_duplicateGraphicItemHashMap_1__pO(ByVal this_ As LongInt, ByVal p_hashMap As LongInt) As LongInt
+Function CanvasJPanel__m_duplicateGraphicItemHashMap_1__pO__xHashMap(ByVal this_ As LongInt, ByVal p_hashMap As LongInt) As LongInt
     Dim l_hashMap As LongInt = p_hashMap
     Dim l_mutableTreeNodeArray As LongInt = jm_toArray_0(jm_keySet_0(l_hashMap))
     If (jexc <> 0) Then
@@ -707,12 +707,12 @@ Function CanvasJPanel__m_duplicateGraphicItemHashMap_1__pO(ByVal this_ As LongIn
     Dim l_size As LongInt = jr_alen(l_mutableTreeNodeArray)
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N85809 As Boolean = True
+        Dim jfirst_N87107 As Boolean = True
         Do
-            If (Not jfirst_N85809) Then
+            If (Not jfirst_N87107) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N85809 = False
+            jfirst_N87107 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -720,11 +720,11 @@ Function CanvasJPanel__m_duplicateGraphicItemHashMap_1__pO(ByVal this_ As LongIn
             If (jexc <> 0) Then
                 Exit Do
             End If
-            Dim l_graphicItem As LongInt = jm_get_1__hO(l_hashMap, l_treeNode)
+            Dim l_graphicItem As LongInt = jm_get_1__hO__xMutableTreeNode(l_hashMap, l_treeNode)
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_duplicateGraphicItem_1__hO(this_, l_graphicItem)
+            jm_duplicateGraphicItem_1__hO__xGraphicItemInterface(this_, l_graphicItem)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -767,7 +767,7 @@ Function CanvasJPanel__m_getSelectedTool_0(ByVal this_ As LongInt) As LongInt
     Return CanvasJPanel__uget_selectedTool(this_)
     Return 0
 End Function
-Function CanvasJPanel__m_drawItems_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function CanvasJPanel__m_drawItems_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_angleDouble As LongInt = Double__new_1(CanvasJPanel__uget_angle(this_))
     If (jexc <> 0) Then
@@ -780,12 +780,12 @@ Function CanvasJPanel__m_drawItems_1__pO(ByVal this_ As LongInt, ByVal p_graphic
     Dim l_size As LongInt = jr_alen(l_graphicItemArray)
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N86743 As Boolean = True
+        Dim jfirst_N88041 As Boolean = True
         Do
-            If (Not jfirst_N86743) Then
+            If (Not jfirst_N88041) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N86743 = False
+            jfirst_N88041 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -804,7 +804,7 @@ Function CanvasJPanel__m_drawItems_1__pO(ByVal this_ As LongInt, ByVal p_graphic
     End If
     Return 0
 End Function
-Function CanvasJPanel__m_drawGrid_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function CanvasJPanel__m_drawGrid_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_xAdjust As LongInt = jidiv((jirem(jm_getWidth_0(this_), jm_getXPixelsPerWorkAreaPixel_0(this_))), 2)
     If (jexc <> 0) Then
@@ -830,12 +830,12 @@ Function CanvasJPanel__m_drawGrid_1__pO(ByVal this_ As LongInt, ByVal p_graphics
     End If
     Scope
         Dim l_value As LongInt = l_yAdjust
-        Dim jfirst_N87336 As Boolean = True
+        Dim jfirst_N88634 As Boolean = True
         Do
-            If (Not jfirst_N87336) Then
+            If (Not jfirst_N88634) Then
                 l_value = ji((l_value + jm_getYPixelsPerWorkAreaPixel_0(this_)))
             End If
-            jfirst_N87336 = False
+            jfirst_N88634 = False
             If (Not jt(jb((l_value <= ji((jm_getHeight_0(this_) - l_yAdjust)))))) Then
                 Exit Do
             End If
@@ -850,12 +850,12 @@ Function CanvasJPanel__m_drawGrid_1__pO(ByVal this_ As LongInt, ByVal p_graphics
     End If
     Scope
         Dim l_value As LongInt = l_xAdjust
-        Dim jfirst_N87496 As Boolean = True
+        Dim jfirst_N88794 As Boolean = True
         Do
-            If (Not jfirst_N87496) Then
+            If (Not jfirst_N88794) Then
                 l_value = ji((l_value + jm_getYPixelsPerWorkAreaPixel_0(this_)))
             End If
-            jfirst_N87496 = False
+            jfirst_N88794 = False
             If (Not jt(jb((l_value <= ji((jm_getWidth_0(this_) - l_xAdjust)))))) Then
                 Exit Do
             End If
@@ -870,7 +870,7 @@ Function CanvasJPanel__m_drawGrid_1__pO(ByVal this_ As LongInt, ByVal p_graphics
     End If
     Return 0
 End Function
-Function CanvasJPanel__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function CanvasJPanel__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Do
         If jt(jgetf_isChanged(jm_getGrid_0(this_))) Then
@@ -887,12 +887,12 @@ Function CanvasJPanel__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                jm_drawGrid_1__hO(this_, l_graphics)
+                jm_drawGrid_1__hO__xGraphics(this_, l_graphics)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
             End If
-            jm_drawItems_1__hO(this_, l_graphics)
+            jm_drawItems_1__hO__xGraphics(this_, l_graphics)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -931,9 +931,9 @@ Function CanvasJPanel__m_changed_0(ByVal this_ As LongInt) As LongInt
     jsetf_isChanged(CanvasJPanel__uget_grid(this_), 1)
     Return 0
 End Function
-Function CanvasJPanel__m_mouseClicked_1__pO(ByVal this_ As LongInt, ByVal p_mouseEvent As LongInt) As LongInt
+Function CanvasJPanel__m_mouseClicked_1__pO__xMouseEvent(ByVal this_ As LongInt, ByVal p_mouseEvent As LongInt) As LongInt
     Dim l_mouseEvent As LongInt = p_mouseEvent
-    jm_setStatusNoLog_1__hS(StatusFactory__s_getInstance_0(), jr_concat(jgetf_MOUSE_CLICKED_LABEL(MouseStrings__s_getInstance_0()), jr_strOf(jm_logMouseEvent_1__hO(this_, l_mouseEvent))))
+    jm_setStatusNoLog_1__hS(StatusFactory__s_getInstance_0(), jr_concat(jgetf_MOUSE_CLICKED_LABEL(MouseStrings__s_getInstance_0()), jr_strOf(jm_logMouseEvent_1__hO__xMouseEvent(this_, l_mouseEvent))))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -942,7 +942,7 @@ Function CanvasJPanel__m_mouseClicked_1__pO(ByVal this_ As LongInt, ByVal p_mous
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_mouseClicked_3__hOII(l_graphicItem, l_mouseEvent, jm_getXPixelsPerWorkAreaPixel_0(this_), jm_getYPixelsPerWorkAreaPixel_0(this_))
+        jm_mouseClicked_3__hOII__xMouseEvent_int_int(l_graphicItem, l_mouseEvent, jm_getXPixelsPerWorkAreaPixel_0(this_), jm_getYPixelsPerWorkAreaPixel_0(this_))
         If (jexc <> 0) Then
             Return 0
         End If
@@ -956,7 +956,7 @@ Function CanvasJPanel__m_mouseClicked_1__pO(ByVal this_ As LongInt, ByVal p_mous
             Return 0
         End If
         If jt(jb((l_graphicItem <> 0))) Then
-            jm_mouseClicked_3__hOII(l_graphicItem, l_mouseEvent, jm_getXPixelsPerWorkAreaPixel_0(this_), jm_getYPixelsPerWorkAreaPixel_0(this_))
+            jm_mouseClicked_3__hOII__xMouseEvent_int_int(l_graphicItem, l_mouseEvent, jm_getXPixelsPerWorkAreaPixel_0(this_), jm_getYPixelsPerWorkAreaPixel_0(this_))
             If (jexc <> 0) Then
                 Return 0
             End If
@@ -981,25 +981,25 @@ Function CanvasJPanel__m_mouseClicked_1__pO(ByVal this_ As LongInt, ByVal p_mous
     End If
     Return 0
 End Function
-Function CanvasJPanel__m_mouseEntered_1__pO(ByVal this_ As LongInt, ByVal p_mouseEvent As LongInt) As LongInt
+Function CanvasJPanel__m_mouseEntered_1__pO__xMouseEvent(ByVal this_ As LongInt, ByVal p_mouseEvent As LongInt) As LongInt
     Dim l_mouseEvent As LongInt = p_mouseEvent
-    jm_setStatusNoLog_1__hO(StatusFactory__s_getInstance_0(), jm_logMouseEvent_1__hO(this_, l_mouseEvent))
+    jm_setStatusNoLog_1__hO(StatusFactory__s_getInstance_0(), jm_logMouseEvent_1__hO__xMouseEvent(this_, l_mouseEvent))
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function CanvasJPanel__m_mouseExited_1__pO(ByVal this_ As LongInt, ByVal p_mouseEvent As LongInt) As LongInt
+Function CanvasJPanel__m_mouseExited_1__pO__xMouseEvent(ByVal this_ As LongInt, ByVal p_mouseEvent As LongInt) As LongInt
     Dim l_mouseEvent As LongInt = p_mouseEvent
-    jm_setStatusNoLog_1__hO(StatusFactory__s_getInstance_0(), jm_logMouseEvent_1__hO(this_, l_mouseEvent))
+    jm_setStatusNoLog_1__hO(StatusFactory__s_getInstance_0(), jm_logMouseEvent_1__hO__xMouseEvent(this_, l_mouseEvent))
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function CanvasJPanel__m_mousePressed_1__pO(ByVal this_ As LongInt, ByVal p_mouseEvent As LongInt) As LongInt
+Function CanvasJPanel__m_mousePressed_1__pO__xMouseEvent(ByVal this_ As LongInt, ByVal p_mouseEvent As LongInt) As LongInt
     Dim l_mouseEvent As LongInt = p_mouseEvent
-    jm_setStatusNoLog_1__hS(StatusFactory__s_getInstance_0(), jr_concat(jgetf_MOUSE_PRESSED_LABEL(MouseStrings__s_getInstance_0()), jr_strOf(jm_logMouseEvent_1__hO(this_, l_mouseEvent))))
+    jm_setStatusNoLog_1__hS(StatusFactory__s_getInstance_0(), jr_concat(jgetf_MOUSE_PRESSED_LABEL(MouseStrings__s_getInstance_0()), jr_strOf(jm_logMouseEvent_1__hO__xMouseEvent(this_, l_mouseEvent))))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -1008,7 +1008,7 @@ Function CanvasJPanel__m_mousePressed_1__pO(ByVal this_ As LongInt, ByVal p_mous
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_mousePressed_3__hOII(l_graphicItem, l_mouseEvent, jm_getXPixelsPerWorkAreaPixel_0(this_), jm_getYPixelsPerWorkAreaPixel_0(this_))
+        jm_mousePressed_3__hOII__xMouseEvent_int_int(l_graphicItem, l_mouseEvent, jm_getXPixelsPerWorkAreaPixel_0(this_), jm_getYPixelsPerWorkAreaPixel_0(this_))
         If (jexc <> 0) Then
             Return 0
         End If
@@ -1024,9 +1024,9 @@ Function CanvasJPanel__m_mousePressed_1__pO(ByVal this_ As LongInt, ByVal p_mous
     End If
     Return 0
 End Function
-Function CanvasJPanel__m_mouseReleased_1__pO(ByVal this_ As LongInt, ByVal p_mouseEvent As LongInt) As LongInt
+Function CanvasJPanel__m_mouseReleased_1__pO__xMouseEvent(ByVal this_ As LongInt, ByVal p_mouseEvent As LongInt) As LongInt
     Dim l_mouseEvent As LongInt = p_mouseEvent
-    jm_setStatusNoLog_1__hS(StatusFactory__s_getInstance_0(), jr_concat(jgetf_MOUSE_RELEASED_LABEL(MouseStrings__s_getInstance_0()), jr_strOf(jm_logMouseEvent_1__hO(this_, l_mouseEvent))))
+    jm_setStatusNoLog_1__hS(StatusFactory__s_getInstance_0(), jr_concat(jgetf_MOUSE_RELEASED_LABEL(MouseStrings__s_getInstance_0()), jr_strOf(jm_logMouseEvent_1__hO__xMouseEvent(this_, l_mouseEvent))))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -1035,7 +1035,7 @@ Function CanvasJPanel__m_mouseReleased_1__pO(ByVal this_ As LongInt, ByVal p_mou
         Return 0
     End If
     If jt(jb((l_graphicItem <> 0))) Then
-        jm_mouseReleased_3__hOII(l_graphicItem, l_mouseEvent, jm_getXPixelsPerWorkAreaPixel_0(this_), jm_getYPixelsPerWorkAreaPixel_0(this_))
+        jm_mouseReleased_3__hOII__xMouseEvent_int_int(l_graphicItem, l_mouseEvent, jm_getXPixelsPerWorkAreaPixel_0(this_), jm_getYPixelsPerWorkAreaPixel_0(this_))
         If (jexc <> 0) Then
             Return 0
         End If
@@ -1051,9 +1051,9 @@ Function CanvasJPanel__m_mouseReleased_1__pO(ByVal this_ As LongInt, ByVal p_mou
     End If
     Return 0
 End Function
-Function CanvasJPanel__m_mouseDragged_1__pO(ByVal this_ As LongInt, ByVal p_mouseEvent As LongInt) As LongInt
+Function CanvasJPanel__m_mouseDragged_1__pO__xMouseEvent(ByVal this_ As LongInt, ByVal p_mouseEvent As LongInt) As LongInt
     Dim l_mouseEvent As LongInt = p_mouseEvent
-    jm_setStatusNoLog_1__hS(StatusFactory__s_getInstance_0(), jr_concat(jgetf_MOUSE_DRAGGED_LABEL(MouseStrings__s_getInstance_0()), jr_strOf(jm_logMouseEvent_1__hO(this_, l_mouseEvent))))
+    jm_setStatusNoLog_1__hS(StatusFactory__s_getInstance_0(), jr_concat(jgetf_MOUSE_DRAGGED_LABEL(MouseStrings__s_getInstance_0()), jr_strOf(jm_logMouseEvent_1__hO__xMouseEvent(this_, l_mouseEvent))))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -1062,7 +1062,7 @@ Function CanvasJPanel__m_mouseDragged_1__pO(ByVal this_ As LongInt, ByVal p_mous
         Return 0
     End If
     If jt(jb((l_graphicItem <> 0))) Then
-        jm_mouseDragged_3__hOII(l_graphicItem, l_mouseEvent, jm_getXPixelsPerWorkAreaPixel_0(this_), jm_getYPixelsPerWorkAreaPixel_0(this_))
+        jm_mouseDragged_3__hOII__xMouseEvent_int_int(l_graphicItem, l_mouseEvent, jm_getXPixelsPerWorkAreaPixel_0(this_), jm_getYPixelsPerWorkAreaPixel_0(this_))
         If (jexc <> 0) Then
             Return 0
         End If
@@ -1078,9 +1078,9 @@ Function CanvasJPanel__m_mouseDragged_1__pO(ByVal this_ As LongInt, ByVal p_mous
     End If
     Return 0
 End Function
-Function CanvasJPanel__m_mouseMoved_1__pO(ByVal this_ As LongInt, ByVal p_mouseEvent As LongInt) As LongInt
+Function CanvasJPanel__m_mouseMoved_1__pO__xMouseEvent(ByVal this_ As LongInt, ByVal p_mouseEvent As LongInt) As LongInt
     Dim l_mouseEvent As LongInt = p_mouseEvent
-    jm_setStatusNoLog_1__hS(StatusFactory__s_getInstance_0(), jr_concat(jgetf_MOUSE_MOVED_LABEL(MouseStrings__s_getInstance_0()), jr_strOf(jm_logMouseEvent_1__hO(this_, l_mouseEvent))))
+    jm_setStatusNoLog_1__hS(StatusFactory__s_getInstance_0(), jr_concat(jgetf_MOUSE_MOVED_LABEL(MouseStrings__s_getInstance_0()), jr_strOf(jm_logMouseEvent_1__hO__xMouseEvent(this_, l_mouseEvent))))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -1089,7 +1089,7 @@ Function CanvasJPanel__m_mouseMoved_1__pO(ByVal this_ As LongInt, ByVal p_mouseE
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_mouseMoved_3__hOII(l_graphicItem, l_mouseEvent, jm_getXPixelsPerWorkAreaPixel_0(this_), jm_getYPixelsPerWorkAreaPixel_0(this_))
+        jm_mouseMoved_3__hOII__xMouseEvent_int_int(l_graphicItem, l_mouseEvent, jm_getXPixelsPerWorkAreaPixel_0(this_), jm_getYPixelsPerWorkAreaPixel_0(this_))
         If (jexc <> 0) Then
             Return 0
         End If
@@ -1105,7 +1105,7 @@ Function CanvasJPanel__m_mouseMoved_1__pO(ByVal this_ As LongInt, ByVal p_mouseE
     End If
     Return 0
 End Function
-Function CanvasJPanel__m_logMouseEvent_1__pO(ByVal this_ As LongInt, ByVal p_mouseEvent As LongInt) As LongInt
+Function CanvasJPanel__m_logMouseEvent_1__pO__xMouseEvent(ByVal this_ As LongInt, ByVal p_mouseEvent As LongInt) As LongInt
     Dim l_mouseEvent As LongInt = p_mouseEvent
     Dim l_stringBuffer As LongInt = StringMaker__new_0()
     If (jexc <> 0) Then
@@ -1134,7 +1134,7 @@ Function CanvasJPanel__m_logMouseEvent_1__pO(ByVal this_ As LongInt, ByVal p_mou
     Return jm_toString_0(l_stringBuffer)
     Return 0
 End Function
-Function CanvasJPanel__m_keyPressed_1__pO(ByVal this_ As LongInt, ByVal p_keyEvent As LongInt) As LongInt
+Function CanvasJPanel__m_keyPressed_1__pO__xAwtKeyEvent(ByVal this_ As LongInt, ByVal p_keyEvent As LongInt) As LongInt
     Dim l_keyEvent As LongInt = p_keyEvent
     jm_setStatus_1__hS(StatusFactory__s_getInstance_0(), jr_str(!"Key Pressed"))
     If (jexc <> 0) Then
@@ -1148,12 +1148,12 @@ Function CanvasJPanel__m_keyPressed_1__pO(ByVal this_ As LongInt, ByVal p_keyEve
         Dim l_size As LongInt = jr_alen(l_graphicItemArray)
         Scope
             Dim l_index As LongInt = 0
-            Dim jfirst_N90952 As Boolean = True
+            Dim jfirst_N92250 As Boolean = True
             Do
-                If (Not jfirst_N90952) Then
+                If (Not jfirst_N92250) Then
                     l_index = ji((l_index + 1))
                 End If
-                jfirst_N90952 = False
+                jfirst_N92250 = False
                 If (Not jt(jb((l_index < l_size)))) Then
                     Exit Do
                 End If
@@ -1219,7 +1219,7 @@ Function CanvasJPanel__m_keyPressed_1__pO(ByVal this_ As LongInt, ByVal p_keyEve
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_keyPressed_1__hO(l_graphicItem, l_keyEvent)
+        jm_keyPressed_1__hO__xAwtKeyEvent(l_graphicItem, l_keyEvent)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -1236,15 +1236,15 @@ Function CanvasJPanel__m_keyPressed_1__pO(ByVal this_ As LongInt, ByVal p_keyEve
     End If
     Return 0
 End Function
-Function CanvasJPanel__m_keyReleased_1__pO(ByVal this_ As LongInt, ByVal p_keyEvent As LongInt) As LongInt
+Function CanvasJPanel__m_keyReleased_1__pO__xAwtKeyEvent(ByVal this_ As LongInt, ByVal p_keyEvent As LongInt) As LongInt
     Dim l_keyEvent As LongInt = p_keyEvent
     Return 0
 End Function
-Function CanvasJPanel__m_keyTyped_1__pO(ByVal this_ As LongInt, ByVal p_keyEvent As LongInt) As LongInt
+Function CanvasJPanel__m_keyTyped_1__pO__xAwtKeyEvent(ByVal this_ As LongInt, ByVal p_keyEvent As LongInt) As LongInt
     Dim l_keyEvent As LongInt = p_keyEvent
     Return 0
 End Function
-Function CanvasJPanel__m_delete_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function CanvasJPanel__m_delete_1__pO__xMyGraphicItemEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     jm_remove_1__hU(jm_getGraphicItemHashMap_0(this_), jm_getTreeNode_0(l_evt))
     If (jexc <> 0) Then
@@ -1264,7 +1264,7 @@ Function CanvasJPanel__m_delete_1__pO(ByVal this_ As LongInt, ByVal p_evt As Lon
     End If
     Return 0
 End Function
-Function CanvasJPanel__m_deselect_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function CanvasJPanel__m_deselect_1__pO__xMyGraphicItemEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     Dim l_graphicItemInterface As LongInt = jm_get_1__hU(jm_getGraphicItemHashMap_0(this_), jm_getTreeNode_0(l_evt))
     If (jexc <> 0) Then
@@ -1286,7 +1286,7 @@ Function CanvasJPanel__m_deselect_1__pO(ByVal this_ As LongInt, ByVal p_evt As L
     End If
     Return 0
 End Function
-Function CanvasJPanel__m_highlight_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function CanvasJPanel__m_highlight_1__pO__xMyGraphicItemEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     Dim l_graphicItemInterface As LongInt = jm_get_1__hU(jm_getGraphicItemHashMap_0(this_), jm_getTreeNode_0(l_evt))
     If (jexc <> 0) Then
@@ -1340,18 +1340,18 @@ Function CanvasJPanel__m_duplicate_0(ByVal this_ As LongInt) As LongInt
     Return l_newCanvasJPanel
     Return 0
 End Function
-Function CanvasJPanel__m_duplicate_1__pO(ByVal this_ As LongInt, ByVal p_event As LongInt) As LongInt
+Function CanvasJPanel__m_duplicate_1__pO__xMyGraphicItemEvent(ByVal this_ As LongInt, ByVal p_event As LongInt) As LongInt
     Dim l_event As LongInt = p_event
     Dim l_treeNode As LongInt = jm_getTreeNode_0(l_event)
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_graphicItem As LongInt = jm_get_1__hO(jm_getGraphicItemHashMap_0(this_), l_treeNode)
+    Dim l_graphicItem As LongInt = jm_get_1__hO__xMutableTreeNode(jm_getGraphicItemHashMap_0(this_), l_treeNode)
     If (jexc <> 0) Then
         Return 0
     End If
     If jt(jb((l_graphicItem <> 0))) Then
-        jm_duplicateGraphicItem_1__hO(this_, l_graphicItem)
+        jm_duplicateGraphicItem_1__hO__xGraphicItemInterface(this_, l_graphicItem)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -1370,13 +1370,13 @@ Function CanvasJPanel__m_duplicate_1__pO(ByVal this_ As LongInt, ByVal p_event A
     End If
     Return 0
 End Function
-Function CanvasJPanel__m_rotate_1__pO(ByVal this_ As LongInt, ByVal p_event As LongInt) As LongInt
+Function CanvasJPanel__m_rotate_1__pO__xMyGraphicItemEvent(ByVal this_ As LongInt, ByVal p_event As LongInt) As LongInt
     Dim l_event As LongInt = p_event
     Dim l_treeNode As LongInt = jm_getTreeNode_0(l_event)
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_graphicItem As LongInt = jm_get_1__hO(jm_getGraphicItemHashMap_0(this_), l_treeNode)
+    Dim l_graphicItem As LongInt = jm_get_1__hO__xMutableTreeNode(jm_getGraphicItemHashMap_0(this_), l_treeNode)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -1392,7 +1392,7 @@ Function CanvasJPanel__m_getCanvasDimension_0(ByVal this_ As LongInt) As LongInt
     Return CanvasJPanel__uget_canvasDimension(this_)
     Return 0
 End Function
-Function CanvasJPanel__m_setCanvasDimension_1__pO(ByVal this_ As LongInt, ByVal p_canvasDimension As LongInt) As LongInt
+Function CanvasJPanel__m_setCanvasDimension_1__pO__xIntegerDimension(ByVal this_ As LongInt, ByVal p_canvasDimension As LongInt) As LongInt
     Dim l_canvasDimension As LongInt = p_canvasDimension
     CanvasJPanel__uset_canvasDimension(this_, l_canvasDimension)
     Return 0

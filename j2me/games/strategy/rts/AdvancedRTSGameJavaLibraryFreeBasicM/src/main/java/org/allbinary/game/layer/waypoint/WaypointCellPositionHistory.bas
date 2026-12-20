@@ -68,34 +68,34 @@ Function WaypointCellPositionHistory__s_getInstance_0() As LongInt
     Return WaypointCellPositionHistory__sget_SINGLETON()
     Return 0
 End Function
-Function WaypointCellPositionHistory__m_add_2__pOO(ByVal this_ As LongInt, ByVal p_cellPosition As LongInt, ByVal p_layerInterface As LongInt) As LongInt
+Function WaypointCellPositionHistory__m_add_2__pOO__xCellPosition_AllBinaryLayer(ByVal this_ As LongInt, ByVal p_cellPosition As LongInt, ByVal p_layerInterface As LongInt) As LongInt
     Dim l_cellPosition As LongInt = p_cellPosition
     Dim l_layerInterface As LongInt = p_layerInterface
-    jm_add_1__hO(WaypointCellPositionHistory__uget_positionList(this_), l_cellPosition)
+    jm_add_1__hO__xCellPosition(WaypointCellPositionHistory__uget_positionList(this_), l_cellPosition)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_add_1__hO(WaypointCellPositionHistory__uget_layerList(this_), l_layerInterface)
+    jm_add_1__hO__xAllBinaryLayer(WaypointCellPositionHistory__uget_layerList(this_), l_layerInterface)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function WaypointCellPositionHistory__m_addList_2__pOO(ByVal this_ As LongInt, ByVal p_list As LongInt, ByVal p_layerInterface As LongInt) As LongInt
+Function WaypointCellPositionHistory__m_addList_2__pOO__xBasicArrayList_AllBinaryLayer(ByVal this_ As LongInt, ByVal p_list As LongInt, ByVal p_layerInterface As LongInt) As LongInt
     Dim l_list As LongInt = p_list
     Dim l_layerInterface As LongInt = p_layerInterface
     Scope
         Dim l_index As LongInt = ji((jm_size_0(l_list) - 1))
-        Dim jfirst_N68961 As Boolean = True
+        Dim jfirst_N68976 As Boolean = True
         Do
-            If (Not jfirst_N68961) Then
+            If (Not jfirst_N68976) Then
                 l_index = ji((l_index - 1))
             End If
-            jfirst_N68961 = False
+            jfirst_N68976 = False
             If (Not jt(jb((l_index >= 0)))) Then
                 Exit Do
             End If
-            jm_add_2__hOO(this_, jm_get_1__hI(l_list, l_index), l_layerInterface)
+            jm_add_2__hOO__xCellPosition_AllBinaryLayer(this_, jm_get_1__hI(l_list, l_index), l_layerInterface)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -106,9 +106,9 @@ Function WaypointCellPositionHistory__m_addList_2__pOO(ByVal this_ As LongInt, B
     End If
     Return 0
 End Function
-Function WaypointCellPositionHistory__m_remove_1__pO(ByVal this_ As LongInt, ByVal p_cellPosition As LongInt) As LongInt
+Function WaypointCellPositionHistory__m_remove_1__pO__xCellPosition(ByVal this_ As LongInt, ByVal p_cellPosition As LongInt) As LongInt
     Dim l_cellPosition As LongInt = p_cellPosition
-    Dim l_index As LongInt = jm_indexOf_1__hO(WaypointCellPositionHistory__uget_positionList(this_), l_cellPosition)
+    Dim l_index As LongInt = jm_indexOf_1__hO__xCellPosition(WaypointCellPositionHistory__uget_positionList(this_), l_cellPosition)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -124,11 +124,11 @@ Function WaypointCellPositionHistory__m_remove_1__pO(ByVal this_ As LongInt, ByV
     End If
     Return 0
 End Function
-Function WaypointCellPositionHistory__m_removeLayer_1__pO(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt) As LongInt
+Function WaypointCellPositionHistory__m_removeLayer_1__pO__xAllBinaryLayer(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt) As LongInt
     Dim l_layerInterface As LongInt = p_layerInterface
     Dim l_index As LongInt = 0
     Do While jt(jb((l_index <> ((-1)))))
-        l_index = jm_indexOf_1__hO(WaypointCellPositionHistory__uget_layerList(this_), l_layerInterface)
+        l_index = jm_indexOf_1__hO__xAllBinaryLayer(WaypointCellPositionHistory__uget_layerList(this_), l_layerInterface)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -159,25 +159,25 @@ Function WaypointCellPositionHistory__m_clear_0(ByVal this_ As LongInt) As LongI
     End If
     Return 0
 End Function
-Function WaypointCellPositionHistory__m_isCellPositionWithDrop_1__pO(ByVal this_ As LongInt, ByVal p_cellPosition As LongInt) As LongInt
+Function WaypointCellPositionHistory__m_isCellPositionWithDrop_1__pO__xCellPosition(ByVal this_ As LongInt, ByVal p_cellPosition As LongInt) As LongInt
     Dim l_cellPosition As LongInt = p_cellPosition
-    Return jm_contains_1__hO(WaypointCellPositionHistory__uget_positionList(this_), l_cellPosition)
+    Return jm_contains_1__hO__xCellPosition(WaypointCellPositionHistory__uget_positionList(this_), l_cellPosition)
     Return 0
 End Function
-Function WaypointCellPositionHistory__m_anyCellPositionWithDrop_1__pO(ByVal this_ As LongInt, ByVal p_list As LongInt) As LongInt
+Function WaypointCellPositionHistory__m_anyCellPositionWithDrop_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_list As LongInt) As LongInt
     Dim l_list As LongInt = p_list
     Scope
         Dim l_index As LongInt = ji((jm_size_0(l_list) - 1))
-        Dim jfirst_N69772 As Boolean = True
+        Dim jfirst_N69787 As Boolean = True
         Do
-            If (Not jfirst_N69772) Then
+            If (Not jfirst_N69787) Then
                 l_index = ji((l_index - 1))
             End If
-            jfirst_N69772 = False
+            jfirst_N69787 = False
             If (Not jt(jb((l_index >= 0)))) Then
                 Exit Do
             End If
-            If jt(jm_isCellPositionWithDrop_1__hO(this_, jm_get_1__hI(l_list, l_index))) Then
+            If jt(jm_isCellPositionWithDrop_1__hO__xCellPosition(this_, jm_get_1__hI(l_list, l_index))) Then
                 Return 1
             End If
         Loop
@@ -188,9 +188,9 @@ Function WaypointCellPositionHistory__m_anyCellPositionWithDrop_1__pO(ByVal this
     Return 0
     Return 0
 End Function
-Function WaypointCellPositionHistory__m_getLayerInterface_1__pO(ByVal this_ As LongInt, ByVal p_cellPosition As LongInt) As LongInt
+Function WaypointCellPositionHistory__m_getLayerInterface_1__pO__xCellPosition(ByVal this_ As LongInt, ByVal p_cellPosition As LongInt) As LongInt
     Dim l_cellPosition As LongInt = p_cellPosition
-    Dim l_index As LongInt = jm_indexOf_1__hO(WaypointCellPositionHistory__uget_positionList(this_), l_cellPosition)
+    Dim l_index As LongInt = jm_indexOf_1__hO__xCellPosition(WaypointCellPositionHistory__uget_positionList(this_), l_cellPosition)
     If (jexc <> 0) Then
         Return 0
     End If

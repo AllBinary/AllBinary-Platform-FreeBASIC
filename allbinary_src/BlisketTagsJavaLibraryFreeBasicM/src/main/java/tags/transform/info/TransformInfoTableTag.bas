@@ -33,7 +33,7 @@ Function TransformInfoTableTag__init_0(ByVal this_ As LongInt) As LongInt
         Return 0
     End If
     TransformInfoTableTag__initFields(this_)
-    jm_setTagHelperFactory_1__hO(this_, TransformInfoHelperFactory__new_0())
+    jm_setTagHelperFactory_1__hO__xTransformInfoHelperFactory(this_, TransformInfoHelperFactory__new_0())
     If (jexc <> 0) Then
         Return 0
     End If

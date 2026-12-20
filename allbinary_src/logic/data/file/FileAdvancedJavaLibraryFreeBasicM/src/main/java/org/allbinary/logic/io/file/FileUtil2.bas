@@ -73,13 +73,13 @@ Function FileUtil2__new_0() As LongInt
     End If
     Return this_
 End Function
-Function FileUtil2__m_loadFileAsList_3__pOIA(ByVal this_ As LongInt, ByVal p_file As LongInt, ByVal p_max As LongInt, ByVal p_byteArray1 As LongInt) As LongInt
+Function FileUtil2__m_loadFileAsList_3__pOIA__xAbFile_int_byteA(ByVal this_ As LongInt, ByVal p_file As LongInt, ByVal p_max As LongInt, ByVal p_byteArray1 As LongInt) As LongInt
     Dim l_file As LongInt = p_file
     Dim l_max As LongInt = p_max
     Dim l_byteArray1 As LongInt = p_byteArray1
     Dim l_inputStream As LongInt = 0
     Do
-        l_inputStream = AbFileInputStream__s_createFromAbFile_1__hO(l_file)
+        l_inputStream = AbFileInputStream__s_createFromAbFile_1__hO__xAbFile(l_file)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -96,7 +96,7 @@ Function FileUtil2__m_loadFileAsList_3__pOIA(ByVal this_ As LongInt, ByVal p_fil
     If (jexc <> 0) Then
         Return 0
     End If
-    Return jm_loadFileAsList_3__hOIA(SimpleFileUtil__s_getInstance_0(), l_inputStream, l_max, l_byteArray1)
+    Return jm_loadFileAsList_3__hOIA__xAbFileInputStream_int_byteA(SimpleFileUtil__s_getInstance_0(), l_inputStream, l_max, l_byteArray1)
     Return 0
 End Function
 

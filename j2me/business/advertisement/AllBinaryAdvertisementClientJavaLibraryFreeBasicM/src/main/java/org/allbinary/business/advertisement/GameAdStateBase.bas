@@ -51,11 +51,11 @@ Function GameAdStateBase__new_1(ByVal p_adConfiguration As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function GameAdStateBase__m_initViewArray_1__pA(ByVal this_ As LongInt, ByVal p_viewArray As LongInt) As LongInt
+Function GameAdStateBase__m_initViewArray_1__pA__xAnyA(ByVal this_ As LongInt, ByVal p_viewArray As LongInt) As LongInt
     Dim l_viewArray As LongInt = p_viewArray
     Return 0
 End Function
-Function GameAdStateBase__m_onStart_1__pO(ByVal this_ As LongInt, ByVal p_anyType As LongInt) As LongInt
+Function GameAdStateBase__m_onStart_1__pO__xAny(ByVal this_ As LongInt, ByVal p_anyType As LongInt) As LongInt
     Dim l_anyType As LongInt = p_anyType
     jm_init_0(this_)
     If (jexc <> 0) Then
@@ -81,7 +81,7 @@ End Function
 Function GameAdStateBase__m_hide_0(ByVal this_ As LongInt) As LongInt
     Return 0
 End Function
-Function GameAdStateBase__m_onEvent_1__pO(ByVal this_ As LongInt, ByVal p_eventObject As LongInt) As LongInt
+Function GameAdStateBase__m_onEvent_1__pO__xAllBinaryEventObject(ByVal this_ As LongInt, ByVal p_eventObject As LongInt) As LongInt
     Dim l_eventObject As LongInt = p_eventObject
     ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this_)
     If (jexc <> 0) Then
@@ -89,7 +89,7 @@ Function GameAdStateBase__m_onEvent_1__pO(ByVal this_ As LongInt, ByVal p_eventO
     End If
     Return 0
 End Function
-Function GameAdStateBase__m_processAdState_2__pOO(ByVal this_ As LongInt, ByVal p_gameState As LongInt, ByVal p_gameType As LongInt) As LongInt
+Function GameAdStateBase__m_processAdState_2__pOO__xGameState_GameType(ByVal this_ As LongInt, ByVal p_gameState As LongInt, ByVal p_gameType As LongInt) As LongInt
     Dim l_gameState As LongInt = p_gameState
     Dim l_gameType As LongInt = p_gameType
     Return 0

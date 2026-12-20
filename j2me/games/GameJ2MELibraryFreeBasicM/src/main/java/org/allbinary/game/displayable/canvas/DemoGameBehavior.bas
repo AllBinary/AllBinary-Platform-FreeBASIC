@@ -67,19 +67,19 @@ End Function
 Function DemoGameBehavior__m_init_0(ByVal this_ As LongInt) As LongInt
     Return 0
 End Function
-Function DemoGameBehavior__m_pause_1__pO(ByVal this_ As LongInt, ByVal p_allBinaryGameCanvas As LongInt) As LongInt
+Function DemoGameBehavior__m_pause_1__pO__xAllBinaryGameCanvas(ByVal this_ As LongInt, ByVal p_allBinaryGameCanvas As LongInt) As LongInt
     Dim l_allBinaryGameCanvas As LongInt = p_allBinaryGameCanvas
     Return 0
 End Function
-Function DemoGameBehavior__m_unPause_1__pO(ByVal this_ As LongInt, ByVal p_allBinaryGameCanvas As LongInt) As LongInt
+Function DemoGameBehavior__m_unPause_1__pO__xAllBinaryGameCanvas(ByVal this_ As LongInt, ByVal p_allBinaryGameCanvas As LongInt) As LongInt
     Dim l_allBinaryGameCanvas As LongInt = p_allBinaryGameCanvas
     Return 0
 End Function
-Function DemoGameBehavior__m_updateTouch_1__pO(ByVal this_ As LongInt, ByVal p_allBinaryGameCanvas As LongInt) As LongInt
+Function DemoGameBehavior__m_updateTouch_1__pO__xAllBinaryGameCanvas(ByVal this_ As LongInt, ByVal p_allBinaryGameCanvas As LongInt) As LongInt
     Dim l_allBinaryGameCanvas As LongInt = p_allBinaryGameCanvas
     Return 0
 End Function
-Function DemoGameBehavior__m_updateScreenButtonPaintable_1__pO(ByVal this_ As LongInt, ByVal p_allBinaryGameCanvas As LongInt) As LongInt
+Function DemoGameBehavior__m_updateScreenButtonPaintable_1__pO__xAllBinaryGameCanvas(ByVal this_ As LongInt, ByVal p_allBinaryGameCanvas As LongInt) As LongInt
     Dim l_allBinaryGameCanvas As LongInt = p_allBinaryGameCanvas
     jm_setTouchPaintableP_1__hU(l_allBinaryGameCanvas, NullPaintable__s_getInstance_0())
     If (jexc <> 0) Then
@@ -87,23 +87,23 @@ Function DemoGameBehavior__m_updateScreenButtonPaintable_1__pO(ByVal this_ As Lo
     End If
     Return 0
 End Function
-Function DemoGameBehavior__m_setGameState_1__pO(ByVal this_ As LongInt, ByVal p_allBinaryGameCanvas As LongInt) As LongInt
+Function DemoGameBehavior__m_setGameState_1__pO__xAllBinaryGameCanvas(ByVal this_ As LongInt, ByVal p_allBinaryGameCanvas As LongInt) As LongInt
     Dim l_allBinaryGameCanvas As LongInt = p_allBinaryGameCanvas
     Return 0
 End Function
-Function DemoGameBehavior__m_removeAllGameKeyInputListeners_1__pO(ByVal this_ As LongInt, ByVal p_allBinaryGameCanvas As LongInt) As LongInt
+Function DemoGameBehavior__m_removeAllGameKeyInputListeners_1__pO__xAllBinaryGameCanvas(ByVal this_ As LongInt, ByVal p_allBinaryGameCanvas As LongInt) As LongInt
     Dim l_allBinaryGameCanvas As LongInt = p_allBinaryGameCanvas
     Return 0
 End Function
-Function DemoGameBehavior__m_updateEndGameProcessor_1__pO(ByVal this_ As LongInt, ByVal p_allBinaryGameCanvas As LongInt) As LongInt
+Function DemoGameBehavior__m_updateEndGameProcessor_1__pO__xAllBinaryGameCanvas(ByVal this_ As LongInt, ByVal p_allBinaryGameCanvas As LongInt) As LongInt
     Dim l_allBinaryGameCanvas As LongInt = p_allBinaryGameCanvas
     Return 0
 End Function
-Function DemoGameBehavior__m_buildGame_1__pO(ByVal this_ As LongInt, ByVal p_allBinaryGameCanvas As LongInt) As LongInt
+Function DemoGameBehavior__m_buildGame_1__pO__xAllBinaryGameCanvas(ByVal this_ As LongInt, ByVal p_allBinaryGameCanvas As LongInt) As LongInt
     Dim l_allBinaryGameCanvas As LongInt = p_allBinaryGameCanvas
     Return 0
 End Function
-Function DemoGameBehavior__m_run_1__pO(ByVal this_ As LongInt, ByVal p_allBinaryGameCanvas As LongInt) As LongInt
+Function DemoGameBehavior__m_run_1__pO__xAllBinaryGameCanvas(ByVal this_ As LongInt, ByVal p_allBinaryGameCanvas As LongInt) As LongInt
     Dim l_allBinaryGameCanvas As LongInt = p_allBinaryGameCanvas
     Dim l_commonStrings As LongInt = CommonStrings__s_getInstance_0()
     If (jexc <> 0) Then
@@ -115,7 +115,7 @@ Function DemoGameBehavior__m_run_1__pO(ByVal this_ As LongInt, ByVal p_allBinary
     End If
     Return 0
 End Function
-Function DemoGameBehavior__m_setHighScore_6__pOOSLZZ(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_allBinaryGameCanvas As LongInt, ByVal p_name As LongInt, ByVal p_score As LongInt, ByVal p_autoSubmit As LongInt, ByVal p_isLast As LongInt) As LongInt
+Function DemoGameBehavior__m_setHighScore_6__pOOSLZZ__xAbeClientInformationInterface_AllBinaryGameCanvas_String_long_boolean_boolean(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_allBinaryGameCanvas As LongInt, ByVal p_name As LongInt, ByVal p_score As LongInt, ByVal p_autoSubmit As LongInt, ByVal p_isLast As LongInt) As LongInt
     Dim l_abeClientInformation As LongInt = p_abeClientInformation
     Dim l_allBinaryGameCanvas As LongInt = p_allBinaryGameCanvas
     Dim l_name As LongInt = p_name

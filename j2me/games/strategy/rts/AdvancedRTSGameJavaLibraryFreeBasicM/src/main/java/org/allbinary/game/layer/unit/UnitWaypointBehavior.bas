@@ -122,7 +122,7 @@ Function UnitWaypointBehavior__m_initRange_1__pI(ByVal this_ As LongInt, ByVal p
     UnitWaypointBehavior__uset_longWeaponRange(this_, jidiv(l_weaponRange, 2))
     Return 0
 End Function
-Function UnitWaypointBehavior__m_onEvent_1__pO(ByVal this_ As LongInt, ByVal p_eventObject As LongInt) As LongInt
+Function UnitWaypointBehavior__m_onEvent_1__pO__xAllBinaryEventObject(ByVal this_ As LongInt, ByVal p_eventObject As LongInt) As LongInt
     Dim l_eventObject As LongInt = p_eventObject
     ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this_)
     If (jexc <> 0) Then
@@ -130,7 +130,7 @@ Function UnitWaypointBehavior__m_onEvent_1__pO(ByVal this_ As LongInt, ByVal p_e
     End If
     Return 0
 End Function
-Function UnitWaypointBehavior__m_onWaypointEvent_1__pO(ByVal this_ As LongInt, ByVal p_event As LongInt) As LongInt
+Function UnitWaypointBehavior__m_onWaypointEvent_1__pO__xRTSLayerEvent(ByVal this_ As LongInt, ByVal p_event As LongInt) As LongInt
     Dim l_event As LongInt = p_event
     Dim l_advancedRTSGameLayer As LongInt = jm_getRtsLayer_0(l_event)
     If (jexc <> 0) Then
@@ -141,26 +141,26 @@ Function UnitWaypointBehavior__m_onWaypointEvent_1__pO(ByVal this_ As LongInt, B
         Return 0
     End If
     If jt(jm_isSelected_0(UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(this_))) Then
-        jm_addWaypointFromUser_1__hO(this_, l_advancedRTSGameLayer)
+        jm_addWaypointFromUser_1__hO__xAdvancedRTSGameLayer(this_, l_advancedRTSGameLayer)
         If (jexc <> 0) Then
             Return 0
         End If
     ElseIf jt(jm_shouldAddWaypointFromBuilding_0(l_advancedRTSGameLayer)) Then
-        jm_addWaypointFromBuilding_1__hO(this_, l_advancedRTSGameLayer)
+        jm_addWaypointFromBuilding_1__hO__xAdvancedRTSGameLayer(this_, l_advancedRTSGameLayer)
         If (jexc <> 0) Then
             Return 0
         End If
     End If
     Return 0
 End Function
-Function UnitWaypointBehavior__m_addWaypointFromUser_1__pO(ByVal this_ As LongInt, ByVal p_advancedRTSGameLayer As LongInt) As LongInt
+Function UnitWaypointBehavior__m_addWaypointFromUser_1__pO__xAdvancedRTSGameLayer(ByVal this_ As LongInt, ByVal p_advancedRTSGameLayer As LongInt) As LongInt
     Dim l_advancedRTSGameLayer As LongInt = p_advancedRTSGameLayer
     Return 0
 End Function
-Function UnitWaypointBehavior__m_addWaypointFromBuilding_1__pO(ByVal this_ As LongInt, ByVal p_advancedRTSGameLayer As LongInt) As LongInt
+Function UnitWaypointBehavior__m_addWaypointFromBuilding_1__pO__xAdvancedRTSGameLayer(ByVal this_ As LongInt, ByVal p_advancedRTSGameLayer As LongInt) As LongInt
     Dim l_advancedRTSGameLayer As LongInt = p_advancedRTSGameLayer
     If jt(jb((jt(jb((l_advancedRTSGameLayer = jm_getWaypointLayer_0(PrimaryWaypointHelper__s_getInstance_0())))) OrElse jt(jb((jm_getParentLayer_0(l_advancedRTSGameLayer) = jm_getParentLayer_0(UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(this_)))))))) Then
-        If jt(jnot(jm_contains_1__hO(UnitWaypointBehavior__uget_targetList(this_), l_advancedRTSGameLayer))) Then
+        If jt(jnot(jm_contains_1__hO__xAdvancedRTSGameLayer(UnitWaypointBehavior__uget_targetList(this_), l_advancedRTSGameLayer))) Then
             jm_addWaypointFromBuilding_2__hOO(jgetf_waypointLogHelperP(UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(this_)), UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(this_), l_advancedRTSGameLayer)
             If (jexc <> 0) Then
                 Return 0
@@ -171,7 +171,7 @@ Function UnitWaypointBehavior__m_addWaypointFromBuilding_1__pO(ByVal this_ As Lo
                     Return 0
                 End If
             End If
-            jm_add_1__hO(UnitWaypointBehavior__uget_targetList(this_), l_advancedRTSGameLayer)
+            jm_add_1__hO__xAdvancedRTSGameLayer(UnitWaypointBehavior__uget_targetList(this_), l_advancedRTSGameLayer)
             If (jexc <> 0) Then
                 Return 0
             End If
@@ -187,10 +187,10 @@ Function UnitWaypointBehavior__m_isWaypointListEmptyOrOnlyTargets_0(ByVal this_ 
     Return 0
     Return 0
 End Function
-Function UnitWaypointBehavior__m_insertWaypoint_2__pIO(ByVal this_ As LongInt, ByVal p_index As LongInt, ByVal p_rtsLayer As LongInt) As LongInt
+Function UnitWaypointBehavior__m_insertWaypoint_2__pIO__xint_CollidableDestroyableDamageableLayer(ByVal this_ As LongInt, ByVal p_index As LongInt, ByVal p_rtsLayer As LongInt) As LongInt
     Dim l_index As LongInt = p_index
     Dim l_rtsLayer As LongInt = p_rtsLayer
-    If jt(jm_canInsertWaypoint_2__hIO(this_, l_index, l_rtsLayer)) Then
+    If jt(jm_canInsertWaypoint_2__hIO__xint_CollidableDestroyableDamageableLayer(this_, l_index, l_rtsLayer)) Then
         jm_insertWaypoint_4__hOIOS(jgetf_waypointLogHelperP(UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(this_)), UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(this_), l_index, l_rtsLayer, jm_getName_0(this_))
         If (jexc <> 0) Then
             Return 0
@@ -201,7 +201,7 @@ Function UnitWaypointBehavior__m_insertWaypoint_2__pIO(ByVal this_ As LongInt, B
                 Return 0
             End If
         End If
-        jm_addAt_2__hIO(UnitWaypointBehavior__uget_targetList(this_), l_index, l_rtsLayer)
+        jm_addAt_2__hIO__xint_CollidableDestroyableDamageableLayer(UnitWaypointBehavior__uget_targetList(this_), l_index, l_rtsLayer)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -232,7 +232,7 @@ Function UnitWaypointBehavior__m_move_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function UnitWaypointBehavior__m_setRandomGeographicMapCellHistory_1__pO(ByVal this_ As LongInt, ByVal p_pathsList As LongInt) As LongInt
+Function UnitWaypointBehavior__m_setRandomGeographicMapCellHistory_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_pathsList As LongInt) As LongInt
     Dim l_pathsList As LongInt = p_pathsList
     Dim l_size As LongInt = jm_size_0(l_pathsList)
     If (jexc <> 0) Then
@@ -243,18 +243,18 @@ Function UnitWaypointBehavior__m_setRandomGeographicMapCellHistory_1__pO(ByVal t
         Return 0
     End If
     If jt(jb((l_size > 0))) Then
-        Dim l_geographicMapCellPositionBasicArrayList As LongInt = jm_getRandom_1__hO(BasicArrayListUtil__s_getInstance_0(), l_pathsList)
+        Dim l_geographicMapCellPositionBasicArrayList As LongInt = jm_getRandom_1__hO__xBasicArrayList(BasicArrayListUtil__s_getInstance_0(), l_pathsList)
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_setGeographicMapCellHistoryPath_1__hO(this_, l_geographicMapCellPositionBasicArrayList)
+        jm_setGeographicMapCellHistoryPath_1__hO__xBasicArrayList(this_, l_geographicMapCellPositionBasicArrayList)
         If (jexc <> 0) Then
             Return 0
         End If
     End If
     Return 0
 End Function
-Function UnitWaypointBehavior__m_setGeographicMapCellHistoryPath_1__pO(ByVal this_ As LongInt, ByVal p_geographicMapCellPositionBasicArrayList As LongInt) As LongInt
+Function UnitWaypointBehavior__m_setGeographicMapCellHistoryPath_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_geographicMapCellPositionBasicArrayList As LongInt) As LongInt
     Dim l_geographicMapCellPositionBasicArrayList As LongInt = p_geographicMapCellPositionBasicArrayList
     UnitWaypointBehavior__uset_lastPathGeographicMapCellPosition(this_, SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION())
     If jt(jgetf_showMoreCaptionStates(UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(this_))) Then
@@ -281,23 +281,23 @@ Function UnitWaypointBehavior__m_setGeographicMapCellHistoryPath_1__pO(ByVal thi
     End If
     Return 0
 End Function
-Function UnitWaypointBehavior__m_canInsertWaypoint_2__pIO(ByVal this_ As LongInt, ByVal p_index As LongInt, ByVal p_rtsLayer As LongInt) As LongInt
+Function UnitWaypointBehavior__m_canInsertWaypoint_2__pIO__xint_CollidableDestroyableDamageableLayer(ByVal this_ As LongInt, ByVal p_index As LongInt, ByVal p_rtsLayer As LongInt) As LongInt
     Dim l_index As LongInt = p_index
     Dim l_rtsLayer As LongInt = p_rtsLayer
     If jt(jb((jm_size_0(UnitWaypointBehavior__uget_targetList(this_)) > 4))) Then
-    ElseIf jt(jm_contains_1__hO(UnitWaypointBehavior__uget_targetList(this_), l_rtsLayer)) Then
+    ElseIf jt(jm_contains_1__hO__xCollidableDestroyableDamageableLayer(UnitWaypointBehavior__uget_targetList(this_), l_rtsLayer)) Then
     Else
         Return 1
     End If
     Return 0
     Return 0
 End Function
-Function UnitWaypointBehavior__m_addBuildingChase_2__pOO(ByVal this_ As LongInt, ByVal p_allbinaryLayer As LongInt, ByVal p_cellPosition As LongInt) As LongInt
+Function UnitWaypointBehavior__m_addBuildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellPosition(ByVal this_ As LongInt, ByVal p_allbinaryLayer As LongInt, ByVal p_cellPosition As LongInt) As LongInt
     Dim l_allbinaryLayer As LongInt = p_allbinaryLayer
     Dim l_cellPosition As LongInt = p_cellPosition
     Return 0
 End Function
-Function UnitWaypointBehavior__m_moveAwayFromBuilding_1__pO(ByVal this_ As LongInt, ByVal p_buildingLayer As LongInt) As LongInt
+Function UnitWaypointBehavior__m_moveAwayFromBuilding_1__pO__xBuildingLayer(ByVal this_ As LongInt, ByVal p_buildingLayer As LongInt) As LongInt
     Dim l_buildingLayer As LongInt = p_buildingLayer
     Dim l_geographicMapCellPosition As LongInt = jm_getCurrentGeographicMapCellPosition_0(UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(this_))
     If (jexc <> 0) Then
@@ -307,21 +307,21 @@ Function UnitWaypointBehavior__m_moveAwayFromBuilding_1__pO(ByVal this_ As LongI
     If (jexc <> 0) Then
         Return 0
     End If
-    If jt(jm_contains_1__hO(l_list, l_geographicMapCellPosition)) Then
+    If jt(jm_contains_1__hO__xGeographicMapCellPosition(l_list, l_geographicMapCellPosition)) Then
         If jt(jm_insertWaypoint_2__hIO(this_, 0, UnitWaypointBehavior__uget_FAKE_WAYPOINT_LAYER(this_))) Then
             jm_moveAwayFromBuilding_1__hO(jgetf_waypointLogHelperP(UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(this_)), UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(this_))
             If (jexc <> 0) Then
                 Return 0
             End If
-            jm_setCurrentTargetLayerInterface_1__hO(this_, UnitWaypointBehavior__uget_FAKE_WAYPOINT_LAYER(this_))
+            jm_setCurrentTargetLayerInterface_1__hO__xCollidableDestroyableDamageableLayer(this_, UnitWaypointBehavior__uget_FAKE_WAYPOINT_LAYER(this_))
             If (jexc <> 0) Then
                 Return 0
             End If
-            Dim l_pathsList As LongInt = jm_getMoveOutOfBuildAreaPath_1__hO(l_buildingLayer, l_geographicMapCellPosition)
+            Dim l_pathsList As LongInt = jm_getMoveOutOfBuildAreaPath_1__hO__xGeographicMapCellPosition(l_buildingLayer, l_geographicMapCellPosition)
             If (jexc <> 0) Then
                 Return 0
             End If
-            jm_setClosestGeographicMapCellHistory_1__hO(UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(this_), l_pathsList)
+            jm_setClosestGeographicMapCellHistory_1__hO__xBasicArrayList(UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(this_), l_pathsList)
             If (jexc <> 0) Then
                 Return 0
             End If
@@ -413,7 +413,7 @@ Function UnitWaypointBehavior__m_setMovingFromStopped_1__pZ(ByVal this_ As LongI
     UnitWaypointBehavior__uset_movingFromStopped(this_, l_movingFromStopped)
     Return 0
 End Function
-Function UnitWaypointBehavior__m_setWaypointPathsList_1__pO(ByVal this_ As LongInt, ByVal p_waypointPathsList As LongInt) As LongInt
+Function UnitWaypointBehavior__m_setWaypointPathsList_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_waypointPathsList As LongInt) As LongInt
     Dim l_waypointPathsList As LongInt = p_waypointPathsList
     UnitWaypointBehavior__uset_waypointPathsListP(this_, l_waypointPathsList)
     Return 0
@@ -439,7 +439,7 @@ Function UnitWaypointBehavior__m_getPossibleTargetList_0(ByVal this_ As LongInt)
     Return UnitWaypointBehavior__uget_possibleTargetList(this_)
     Return 0
 End Function
-Function UnitWaypointBehavior__m_setLastPathGeographicMapCellPosition_1__pO(ByVal this_ As LongInt, ByVal p_lastPathGeographicMapCellPosition As LongInt) As LongInt
+Function UnitWaypointBehavior__m_setLastPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition(ByVal this_ As LongInt, ByVal p_lastPathGeographicMapCellPosition As LongInt) As LongInt
     Dim l_lastPathGeographicMapCellPosition As LongInt = p_lastPathGeographicMapCellPosition
     UnitWaypointBehavior__uset_lastPathGeographicMapCellPosition(this_, l_lastPathGeographicMapCellPosition)
     Return 0
@@ -448,7 +448,7 @@ Function UnitWaypointBehavior__m_getLastPathGeographicMapCellPosition_0(ByVal th
     Return UnitWaypointBehavior__uget_lastPathGeographicMapCellPosition(this_)
     Return 0
 End Function
-Function UnitWaypointBehavior__m_setCurrentPathGeographicMapCellPosition_1__pO(ByVal this_ As LongInt, ByVal p_currentPathGeographicMapCellPosition As LongInt) As LongInt
+Function UnitWaypointBehavior__m_setCurrentPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition(ByVal this_ As LongInt, ByVal p_currentPathGeographicMapCellPosition As LongInt) As LongInt
     Dim l_currentPathGeographicMapCellPosition As LongInt = p_currentPathGeographicMapCellPosition
     UnitWaypointBehavior__uset_currentPathGeographicMapCellPosition(this_, l_currentPathGeographicMapCellPosition)
     Return 0
@@ -457,7 +457,7 @@ Function UnitWaypointBehavior__m_getCurrentPathGeographicMapCellPosition_0(ByVal
     Return UnitWaypointBehavior__uget_currentPathGeographicMapCellPosition(this_)
     Return 0
 End Function
-Function UnitWaypointBehavior__m_setSensorAction_1__pO(ByVal this_ As LongInt, ByVal p_sensorAction As LongInt) As LongInt
+Function UnitWaypointBehavior__m_setSensorAction_1__pO__xSensorAction(ByVal this_ As LongInt, ByVal p_sensorAction As LongInt) As LongInt
     Dim l_sensorAction As LongInt = p_sensorAction
     UnitWaypointBehavior__uset_sensorAction(this_, l_sensorAction)
     Return 0
@@ -466,7 +466,7 @@ Function UnitWaypointBehavior__m_getSensorAction_0(ByVal this_ As LongInt) As Lo
     Return UnitWaypointBehavior__uget_sensorAction(this_)
     Return 0
 End Function
-Function UnitWaypointBehavior__m_setCurrentTargetLayerInterface_1__pO(ByVal this_ As LongInt, ByVal p_currentTargetLayerInterface As LongInt) As LongInt
+Function UnitWaypointBehavior__m_setCurrentTargetLayerInterface_1__pO__xCollidableDestroyableDamageableLayer(ByVal this_ As LongInt, ByVal p_currentTargetLayerInterface As LongInt) As LongInt
     Dim l_currentTargetLayerInterface As LongInt = p_currentTargetLayerInterface
     UnitWaypointBehavior__uset_currentTargetLayerInterfaceP(this_, l_currentTargetLayerInterface)
     Return 0

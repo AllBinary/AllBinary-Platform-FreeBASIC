@@ -136,7 +136,7 @@ Function UpdateFileValidationView__m_isValid_0(ByVal this_ As LongInt) As LongIn
         If (jexc <> 0) Then
             Exit Do
         End If
-        If jt(jm_isValid_1__hO(HttpFileUploadUtil__s_getInstance_0(), l_downloadableFileObject)) Then
+        If jt(jm_isValid_1__hO__xAny(HttpFileUploadUtil__s_getInstance_0(), l_downloadableFileObject)) Then
             Dim l_fileItem As LongInt = l_downloadableFileObject
             Dim l_fileName As LongInt = jm_getName_0(l_fileItem)
             If (jexc <> 0) Then
@@ -146,14 +146,14 @@ Function UpdateFileValidationView__m_isValid_0(ByVal this_ As LongInt) As LongIn
             If (jexc <> 0) Then
                 Exit Do
             End If
-            HttpFileUploadUtil__s_log_1__hO(l_fileItem)
+            HttpFileUploadUtil__s_log_1__hO__xFileItem(l_fileItem)
             If (jexc <> 0) Then
                 Exit Do
             End If
             If jt(jb((jm_isValid_2__hSL(this_, l_fileName, l_size) = 0))) Then
                 Return 0
             Else
-                jm_processFile_1__hO(this_, l_fileItem)
+                jm_processFile_1__hO__xFileItem(this_, l_fileItem)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -172,7 +172,7 @@ Function UpdateFileValidationView__m_isValid_0(ByVal this_ As LongInt) As LongIn
         If (jexc <> 0) Then
             Exit Do
         End If
-        If jt(jm_isValid_1__hO(HttpFileUploadUtil__s_getInstance_0(), l_licenseFileObject)) Then
+        If jt(jm_isValid_1__hO__xAny(HttpFileUploadUtil__s_getInstance_0(), l_licenseFileObject)) Then
             Dim l_fileItem As LongInt = l_licenseFileObject
             Dim l_fileName As LongInt = jm_getName_0(l_fileItem)
             If (jexc <> 0) Then
@@ -182,13 +182,13 @@ Function UpdateFileValidationView__m_isValid_0(ByVal this_ As LongInt) As LongIn
             If (jexc <> 0) Then
                 Exit Do
             End If
-            HttpFileUploadUtil__s_log_1__hO(l_fileItem)
+            HttpFileUploadUtil__s_log_1__hO__xFileItem(l_fileItem)
             If (jexc <> 0) Then
                 Exit Do
             End If
             If jt(jb((jm_isValid_2__hSL(this_, l_fileName, l_size) = 0))) Then
             Else
-                jm_processFile_1__hO(this_, l_fileItem)
+                jm_processFile_1__hO__xFileItem(this_, l_fileItem)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -203,7 +203,7 @@ Function UpdateFileValidationView__m_isValid_0(ByVal this_ As LongInt) As LongIn
         If (jexc <> 0) Then
             Exit Do
         End If
-        If jt(jm_isValid_1__hO(HttpFileUploadUtil__s_getInstance_0(), l_extraFilesObject)) Then
+        If jt(jm_isValid_1__hO__xAny(HttpFileUploadUtil__s_getInstance_0(), l_extraFilesObject)) Then
             Dim l_fileItem As LongInt = l_extraFilesObject
             Dim l_fileName As LongInt = jm_getName_0(l_fileItem)
             If (jexc <> 0) Then
@@ -213,17 +213,17 @@ Function UpdateFileValidationView__m_isValid_0(ByVal this_ As LongInt) As LongIn
             If (jexc <> 0) Then
                 Exit Do
             End If
-            HttpFileUploadUtil__s_log_1__hO(l_fileItem)
+            HttpFileUploadUtil__s_log_1__hO__xFileItem(l_fileItem)
             If (jexc <> 0) Then
                 Exit Do
             End If
             If jt(jb((jm_isValid_2__hSL(this_, l_fileName, l_size) = 0))) Then
             Else
-                jm_processFile_1__hO(this_, l_fileItem)
+                jm_processFile_1__hO__xFileItem(this_, l_fileItem)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                jm_unzip_1__hO(this_, l_fileItem)
+                jm_unzip_1__hO__xFileItem(this_, l_fileItem)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -312,7 +312,7 @@ Function UpdateFileValidationView__m_toValidationInfoDoc_0(ByVal this_ As LongIn
     Return 0
     Return 0
 End Function
-Function UpdateFileValidationView__m_toValidationInfoNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function UpdateFileValidationView__m_toValidationInfoNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Return 0
     Return 0
@@ -394,7 +394,7 @@ Function UpdateFileValidationView__m_validationInfo_0(ByVal this_ As LongInt) As
         If (jexc <> 0) Then
             Exit Do
         End If
-        If jt(jm_isValid_1__hO(HttpFileUploadUtil__s_getInstance_0(), l_downloadableFileObject)) Then
+        If jt(jm_isValid_1__hO__xAny(HttpFileUploadUtil__s_getInstance_0(), l_downloadableFileObject)) Then
             Dim l_fileItem As LongInt = l_downloadableFileObject
             Dim l_fileName As LongInt = jm_getName_0(l_fileItem)
             If (jexc <> 0) Then
@@ -404,7 +404,7 @@ Function UpdateFileValidationView__m_validationInfo_0(ByVal this_ As LongInt) As
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_validationInfo_3__hOSL(this_, l_stringBuffer, l_fileName, l_size)
+            jm_validationInfo_3__hOSL__xStringMaker_String_long(this_, l_stringBuffer, l_fileName, l_size)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -422,7 +422,7 @@ Function UpdateFileValidationView__m_validationInfo_0(ByVal this_ As LongInt) As
         If (jexc <> 0) Then
             Exit Do
         End If
-        If jt(jm_isValid_1__hO(HttpFileUploadUtil__s_getInstance_0(), l_licenseFileObject)) Then
+        If jt(jm_isValid_1__hO__xAny(HttpFileUploadUtil__s_getInstance_0(), l_licenseFileObject)) Then
             Dim l_fileItem As LongInt = l_licenseFileObject
             Dim l_fileName As LongInt = jm_getName_0(l_fileItem)
             If (jexc <> 0) Then
@@ -432,7 +432,7 @@ Function UpdateFileValidationView__m_validationInfo_0(ByVal this_ As LongInt) As
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_validationInfo_3__hOSL(this_, l_stringBuffer, l_fileName, l_size)
+            jm_validationInfo_3__hOSL__xStringMaker_String_long(this_, l_stringBuffer, l_fileName, l_size)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -442,7 +442,7 @@ Function UpdateFileValidationView__m_validationInfo_0(ByVal this_ As LongInt) As
         If (jexc <> 0) Then
             Exit Do
         End If
-        If jt(jm_isValid_1__hO(HttpFileUploadUtil__s_getInstance_0(), l_extraFilesObject)) Then
+        If jt(jm_isValid_1__hO__xAny(HttpFileUploadUtil__s_getInstance_0(), l_extraFilesObject)) Then
             Dim l_fileItem As LongInt = l_extraFilesObject
             Dim l_fileName As LongInt = jm_getName_0(l_fileItem)
             If (jexc <> 0) Then
@@ -452,7 +452,7 @@ Function UpdateFileValidationView__m_validationInfo_0(ByVal this_ As LongInt) As
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_validationInfo_3__hOSL(this_, l_stringBuffer, l_fileName, l_size)
+            jm_validationInfo_3__hOSL__xStringMaker_String_long(this_, l_stringBuffer, l_fileName, l_size)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -595,7 +595,7 @@ Function UpdateFileValidationView__m_isValid_2__pSL(ByVal this_ As LongInt, ByVa
     Return 1
     Return 0
 End Function
-Function UpdateFileValidationView__m_validationInfo_3__pOSL(ByVal this_ As LongInt, ByVal p_stringBuffer As LongInt, ByVal p_fileName As LongInt, ByVal p_size As LongInt) As LongInt
+Function UpdateFileValidationView__m_validationInfo_3__pOSL__xStringMaker_String_long(ByVal this_ As LongInt, ByVal p_stringBuffer As LongInt, ByVal p_fileName As LongInt, ByVal p_size As LongInt) As LongInt
     Dim l_stringBuffer As LongInt = p_stringBuffer
     Dim l_fileName As LongInt = p_fileName
     Dim l_size As LongInt = p_size

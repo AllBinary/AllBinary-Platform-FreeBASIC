@@ -101,7 +101,7 @@ Function BufferedGameCanvasPaintHelper__m_process_0(ByVal this_ As LongInt) As L
     End If
     Return 0
 End Function
-Function BufferedGameCanvasPaintHelper__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function BufferedGameCanvasPaintHelper__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     BufferedGameCanvasPaintHelper__uset_previousImage(this_, jr_aget(BufferedGameCanvasPaintHelper__uget_offScreenImage(this_), jm_getIndex_0(BufferedGameCanvasPaintHelper__uget_drawCircularIndexUtil(this_))))
     If (jexc <> 0) Then

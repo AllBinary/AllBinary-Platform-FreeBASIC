@@ -60,12 +60,12 @@ Function ConsolidateMotionRectangles__init_1(ByVal this_ As LongInt, ByVal p_mot
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N69119 As Boolean = True
+        Dim jfirst_N69146 As Boolean = True
         Do
-            If (Not jfirst_N69119) Then
+            If (Not jfirst_N69146) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N69119 = False
+            jfirst_N69146 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -116,12 +116,12 @@ Function ConsolidateMotionRectangles__m_consolidateMotionRectangles_0(ByVal this
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N69561 As Boolean = True
+        Dim jfirst_N69588 As Boolean = True
         Do
-            If (Not jfirst_N69561) Then
+            If (Not jfirst_N69588) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N69561 = False
+            jfirst_N69588 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -131,12 +131,12 @@ Function ConsolidateMotionRectangles__m_consolidateMotionRectangles_0(ByVal this
             End If
             Scope
                 Dim l_i As LongInt = ji((l_index + 1))
-                Dim jfirst_N69635 As Boolean = True
+                Dim jfirst_N69662 As Boolean = True
                 Do
-                    If (Not jfirst_N69635) Then
+                    If (Not jfirst_N69662) Then
                         l_i = ji((l_i + 1))
                     End If
-                    jfirst_N69635 = False
+                    jfirst_N69662 = False
                     If (Not jt(jb((l_i < jm_size_0(l_vector))))) Then
                         Exit Do
                     End If
@@ -157,7 +157,7 @@ Function ConsolidateMotionRectangles__m_consolidateMotionRectangles_0(ByVal this
                     Dim l_rightX As LongInt = ji((jgetf_x(l_rectangle2) + jgetf_width(l_rectangle2)))
                     Dim l_bottomY As LongInt = ji((jgetf_y(l_rectangle2) + jgetf_height(l_rectangle2)))
                     If jt(jb((jt(jb((jt(jb((jt(jb((jgetf_x(l_rectangle) <= jgetf_x(l_rectangle2)))) AndAlso jt(jb((jgetf_y(l_rectangle) <= jgetf_y(l_rectangle2))))))) AndAlso jt(jb((l_x2 >= l_rightX)))))) AndAlso jt(jb((l_y2 >= l_bottomY)))))) Then
-                        jm_add_1__hO(l_removeVector, l_motionRectangle2)
+                        jm_add_1__hO__xMotionRectangle(l_removeVector, l_motionRectangle2)
                         If (jexc <> 0) Then
                             Exit Do
                         End If
@@ -172,13 +172,13 @@ Function ConsolidateMotionRectangles__m_consolidateMotionRectangles_0(ByVal this
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_remove_1__hO(this_, l_removeVector)
+    jm_remove_1__hO__xBasicArrayList(this_, l_removeVector)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function ConsolidateMotionRectangles__m_remove_1__pO(ByVal this_ As LongInt, ByVal p_removeVector As LongInt) As LongInt
+Function ConsolidateMotionRectangles__m_remove_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_removeVector As LongInt) As LongInt
     Dim l_removeVector As LongInt = p_removeVector
     Dim l_vector As LongInt = jm_getVector_0(this_)
     If (jexc <> 0) Then
@@ -190,12 +190,12 @@ Function ConsolidateMotionRectangles__m_remove_1__pO(ByVal this_ As LongInt, ByV
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N70515 As Boolean = True
+        Dim jfirst_N70542 As Boolean = True
         Do
-            If (Not jfirst_N70515) Then
+            If (Not jfirst_N70542) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N70515 = False
+            jfirst_N70542 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If

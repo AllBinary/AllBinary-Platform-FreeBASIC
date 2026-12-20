@@ -84,7 +84,7 @@ Function InputMapping__m_removeAll_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function InputMapping__m_remove_2__pOO(ByVal this_ As LongInt, ByVal p_input As LongInt, ByVal p_mappedToInput As LongInt) As LongInt
+Function InputMapping__m_remove_2__pOO__xInput_Input(ByVal this_ As LongInt, ByVal p_input As LongInt, ByVal p_mappedToInput As LongInt) As LongInt
     Dim l_input As LongInt = p_input
     Dim l_mappedToInput As LongInt = p_mappedToInput
     Dim l_stringBuffer As LongInt = StringMaker__new_0()
@@ -99,7 +99,7 @@ Function InputMapping__m_remove_2__pOO(ByVal this_ As LongInt, ByVal p_input As 
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, l_input))
+    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xInput(l_stringUtil, l_input))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -107,7 +107,7 @@ Function InputMapping__m_remove_2__pOO(ByVal this_ As LongInt, ByVal p_input As 
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, l_mappedToInput))
+    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xInput(l_stringUtil, l_mappedToInput))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -115,16 +115,16 @@ Function InputMapping__m_remove_2__pOO(ByVal this_ As LongInt, ByVal p_input As 
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_list As LongInt = jm_getMappedInput_1__hO(this_, l_input)
+    Dim l_list As LongInt = jm_getMappedInput_1__hO__xInput(this_, l_input)
     If (jexc <> 0) Then
         Return 0
     End If
-    If jt(jm_contains_1__hO(l_list, l_mappedToInput)) Then
-        jm_remove_1__hO(l_list, l_mappedToInput)
+    If jt(jm_contains_1__hO__xInput(l_list, l_mappedToInput)) Then
+        jm_remove_1__hO__xInput(l_list, l_mappedToInput)
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_remove_1__hO(InputMapping__uget_mappedList(this_), l_mappedToInput)
+        jm_remove_1__hO__xInput(InputMapping__uget_mappedList(this_), l_mappedToInput)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -136,7 +136,7 @@ Function InputMapping__m_remove_2__pOO(ByVal this_ As LongInt, ByVal p_input As 
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, l_input))
+        jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xInput(l_stringUtil, l_input))
         If (jexc <> 0) Then
             Return 0
         End If
@@ -144,7 +144,7 @@ Function InputMapping__m_remove_2__pOO(ByVal this_ As LongInt, ByVal p_input As 
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, l_mappedToInput))
+        jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xInput(l_stringUtil, l_mappedToInput))
         If (jexc <> 0) Then
             Return 0
         End If
@@ -161,7 +161,7 @@ Function InputMapping__m_remove_2__pOO(ByVal this_ As LongInt, ByVal p_input As 
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, l_input))
+        jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xInput(l_stringUtil, l_input))
         If (jexc <> 0) Then
             Return 0
         End If
@@ -169,7 +169,7 @@ Function InputMapping__m_remove_2__pOO(ByVal this_ As LongInt, ByVal p_input As 
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, l_mappedToInput))
+        jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xInput(l_stringUtil, l_mappedToInput))
         If (jexc <> 0) Then
             Return 0
         End If
@@ -180,7 +180,7 @@ Function InputMapping__m_remove_2__pOO(ByVal this_ As LongInt, ByVal p_input As 
     End If
     Return 0
 End Function
-Function InputMapping__m_addMapping_1__pO(ByVal this_ As LongInt, ByVal p_inputToGameKeyMapping As LongInt) As LongInt
+Function InputMapping__m_addMapping_1__pO__xInputToGameKeyMapping(ByVal this_ As LongInt, ByVal p_inputToGameKeyMapping As LongInt) As LongInt
     Dim l_inputToGameKeyMapping As LongInt = p_inputToGameKeyMapping
     jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(InputMapping__uget_commonStrings(this_))))
     If (jexc <> 0) Then
@@ -188,33 +188,33 @@ Function InputMapping__m_addMapping_1__pO(ByVal this_ As LongInt, ByVal p_inputT
     End If
     Return 0
 End Function
-Function InputMapping__m_add_2__pOO(ByVal this_ As LongInt, ByVal p_input As LongInt, ByVal p_mappedToInput As LongInt) As LongInt
+Function InputMapping__m_add_2__pOO__xInput_Input(ByVal this_ As LongInt, ByVal p_input As LongInt, ByVal p_mappedToInput As LongInt) As LongInt
     Dim l_input As LongInt = p_input
     Dim l_mappedToInput As LongInt = p_mappedToInput
-    Dim l_list As LongInt = jm_getMappedInput_1__hO(this_, l_input)
+    Dim l_list As LongInt = jm_getMappedInput_1__hO__xInput(this_, l_input)
     If (jexc <> 0) Then
         Return 0
     End If
-    If jt(jnot(jm_contains_1__hO(l_list, l_mappedToInput))) Then
-        jm_add_1__hO(l_list, l_mappedToInput)
+    If jt(jnot(jm_contains_1__hO__xInput(l_list, l_mappedToInput))) Then
+        jm_add_1__hO__xInput(l_list, l_mappedToInput)
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_add_1__hO(InputMapping__uget_mappedList(this_), l_mappedToInput)
+        jm_add_1__hO__xInput(InputMapping__uget_mappedList(this_), l_mappedToInput)
         If (jexc <> 0) Then
             Return 0
         End If
     End If
     Return 0
 End Function
-Function InputMapping__m_isMapped_1__pO(ByVal this_ As LongInt, ByVal p_input As LongInt) As LongInt
+Function InputMapping__m_isMapped_1__pO__xInput(ByVal this_ As LongInt, ByVal p_input As LongInt) As LongInt
     Dim l_input As LongInt = p_input
-    Return jm_contains_1__hO(InputMapping__uget_mappedList(this_), l_input)
+    Return jm_contains_1__hO__xInput(InputMapping__uget_mappedList(this_), l_input)
     Return 0
 End Function
-Function InputMapping__m_getMappedInput_1__pO(ByVal this_ As LongInt, ByVal p_id As LongInt) As LongInt
+Function InputMapping__m_getMappedInput_1__pO__xInput(ByVal this_ As LongInt, ByVal p_id As LongInt) As LongInt
     Dim l_id As LongInt = p_id
-    Dim l_mappingInputCanBeNullList As LongInt = jm_get_1__hO(InputMapping__uget_hashtable(this_), l_id)
+    Dim l_mappingInputCanBeNullList As LongInt = jm_get_1__hO__xInput(InputMapping__uget_hashtable(this_), l_id)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -223,7 +223,7 @@ Function InputMapping__m_getMappedInput_1__pO(ByVal this_ As LongInt, ByVal p_id
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_put_2__hOO(InputMapping__uget_hashtable(this_), l_id, l_list)
+        jm_put_2__hOO__xInput_BasicArrayList(InputMapping__uget_hashtable(this_), l_id, l_list)
         If (jexc <> 0) Then
             Return 0
         End If

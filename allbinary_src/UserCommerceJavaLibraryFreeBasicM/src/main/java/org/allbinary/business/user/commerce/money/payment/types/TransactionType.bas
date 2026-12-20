@@ -47,7 +47,7 @@ Function TransactionType__new_1(ByVal p_name As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function TransactionType__m_isEqual_1__pO(ByVal this_ As LongInt, ByVal p_transactionType As LongInt) As LongInt
+Function TransactionType__m_isEqual_1__pO__xTransactionType(ByVal this_ As LongInt, ByVal p_transactionType As LongInt) As LongInt
     Dim l_transactionType As LongInt = p_transactionType
     If jt(jb((jm_compareTo_1__hS(jm_toString_0(this_), jm_toString_0(l_transactionType)) = 0))) Then
         Return 1

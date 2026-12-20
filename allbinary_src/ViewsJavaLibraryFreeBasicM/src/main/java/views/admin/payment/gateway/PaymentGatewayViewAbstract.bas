@@ -35,7 +35,7 @@ Function PaymentGatewayViewAbstract__init_1(ByVal this_ As LongInt, ByVal p_tran
         Return 0
     End If
     PaymentGatewayViewAbstract__initFields(this_)
-    jm_getFormData_1__hO(this_, jm_getRequest_0(jm_getPageContext_0(this_)))
+    jm_getFormData_1__hO__xHttpServletRequest(this_, jm_getRequest_0(jm_getPageContext_0(this_)))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -50,7 +50,7 @@ Function PaymentGatewayViewAbstract__new_1(ByVal p_transformInfoInterface As Lon
     End If
     Return this_
 End Function
-Function PaymentGatewayViewAbstract__m_getFormData_1__pO(ByVal this_ As LongInt, ByVal p_request As LongInt) As LongInt
+Function PaymentGatewayViewAbstract__m_getFormData_1__pO__xHttpServletRequest(ByVal this_ As LongInt, ByVal p_request As LongInt) As LongInt
     Dim l_request As LongInt = p_request
     Dim l_storeName As LongInt = jm_getStoreName_0(jm_getWeblisketSession_0(this_))
     If (jexc <> 0) Then
@@ -60,7 +60,7 @@ Function PaymentGatewayViewAbstract__m_getFormData_1__pO(ByVal this_ As LongInt,
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setPaymentGatewayPrimaryKey_1__hO(this_, PaymentGatewayPrimaryKey__new_2(l_storeName, l_gatewayName))
+    jm_setPaymentGatewayPrimaryKey_1__hO__xPaymentGatewayPrimaryKey(this_, PaymentGatewayPrimaryKey__new_2(l_storeName, l_gatewayName))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -70,7 +70,7 @@ Function PaymentGatewayViewAbstract__m_getPaymentGatewayPrimaryKey_0(ByVal this_
     Return PaymentGatewayViewAbstract__uget_paymentGatewayPrimaryKey(this_)
     Return 0
 End Function
-Function PaymentGatewayViewAbstract__m_setPaymentGatewayPrimaryKey_1__pO(ByVal this_ As LongInt, ByVal p_paymentGatewayPrimaryKey As LongInt) As LongInt
+Function PaymentGatewayViewAbstract__m_setPaymentGatewayPrimaryKey_1__pO__xPaymentGatewayPrimaryKey(ByVal this_ As LongInt, ByVal p_paymentGatewayPrimaryKey As LongInt) As LongInt
     Dim l_paymentGatewayPrimaryKey As LongInt = p_paymentGatewayPrimaryKey
     PaymentGatewayViewAbstract__uset_paymentGatewayPrimaryKey(this_, l_paymentGatewayPrimaryKey)
     Return 0

@@ -59,11 +59,11 @@ Function LocalPlayerBuildingEventHandler__s_getInstance_0() As LongInt
     Return LocalPlayerBuildingEventHandler__sget_eventHandler()
     Return 0
 End Function
-Function LocalPlayerBuildingEventHandler__m_process_2__pOO(ByVal this_ As LongInt, ByVal p_eventObject As LongInt, ByVal p_eventListenerInterface As LongInt) As LongInt
+Function LocalPlayerBuildingEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface(ByVal this_ As LongInt, ByVal p_eventObject As LongInt, ByVal p_eventListenerInterface As LongInt) As LongInt
     Dim l_eventObject As LongInt = p_eventObject
     Dim l_eventListenerInterface As LongInt = p_eventListenerInterface
     Dim l_buildingEventListenerInterface As LongInt = (l_eventListenerInterface)
-    jm_onBuildingEvent_1__hO(l_buildingEventListenerInterface, l_eventObject)
+    jm_onBuildingEvent_1__hO__xRTSLayerEvent(l_buildingEventListenerInterface, l_eventObject)
     If (jexc <> 0) Then
         Return 0
     End If

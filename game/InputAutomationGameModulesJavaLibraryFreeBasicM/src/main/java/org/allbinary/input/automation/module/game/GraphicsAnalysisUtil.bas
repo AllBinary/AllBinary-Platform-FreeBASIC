@@ -80,7 +80,7 @@ Function GraphicsAnalysisUtil__s_getNominator_4__pOOOO(ByVal p_bufferedImage As 
             If (jexc <> 0) Then
                 Exit Do
             End If
-            Dim l_colorCacheable As LongInt = jm_get_1__hO(l_automaticCacheInterface, l_colorInteger)
+            Dim l_colorCacheable As LongInt = jm_get_1__hO__xInteger(l_automaticCacheInterface, l_colorInteger)
             If (jexc <> 0) Then
                 Exit Do
             End If

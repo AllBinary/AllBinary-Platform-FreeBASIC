@@ -99,9 +99,9 @@ Function CssPropertyView__m_getProperty_0(ByVal this_ As LongInt) As LongInt
     Return CssPropertyView__uget_cssProperty(this_)
     Return 0
 End Function
-Function CssPropertyView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function CssPropertyView__m_toXmlNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
-    Return jm_toXmlNode_1__hO(CssPropertyView__uget_cssProperty(this_), l_document)
+    Return jm_toXmlNode_1__hO__xDocument(CssPropertyView__uget_cssProperty(this_), l_document)
     Return 0
 End Function
 

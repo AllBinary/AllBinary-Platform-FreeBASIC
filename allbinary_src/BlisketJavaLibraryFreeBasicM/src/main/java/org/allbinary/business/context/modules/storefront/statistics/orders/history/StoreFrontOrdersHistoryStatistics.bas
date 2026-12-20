@@ -55,7 +55,7 @@ Function StoreFrontOrdersHistoryStatistics__init_1(ByVal this_ As LongInt, ByVal
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_orderHistoryInterfaceVector As LongInt = jm_getStoreOrders_1__hO(l_orderHistoryEntityInterface, l_storeFrontInterface)
+    Dim l_orderHistoryInterfaceVector As LongInt = jm_getStoreOrders_1__hO__xStoreFrontInterface(l_orderHistoryEntityInterface, l_storeFrontInterface)
     If (jexc <> 0) Then
         Return 0
     End If

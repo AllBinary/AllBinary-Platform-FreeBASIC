@@ -63,7 +63,7 @@ Function RTSLayerCompositePaintable__new_1(ByVal p_upgradableRTSLayerHudPaintabl
     End If
     Return this_
 End Function
-Function RTSLayerCompositePaintable__m_update_1__pO(ByVal this_ As LongInt, ByVal p_rtsLayer As LongInt) As LongInt
+Function RTSLayerCompositePaintable__m_update_1__pO__xRTSLayer(ByVal this_ As LongInt, ByVal p_rtsLayer As LongInt) As LongInt
     Dim l_rtsLayer As LongInt = p_rtsLayer
     If jt(jm_isUpgradeable_0(l_rtsLayer)) Then
         jm_setUpgradeCost_1__hS(this_, jm_toString_0(jm_appendint_1__hU(jm_append_1__hS(StringMaker__new_0(), RTSLayerCompositePaintable__uget_UPGRADE(this_)), ji(jm_getUpgradeCost_0(l_rtsLayer)))))
@@ -89,7 +89,7 @@ Function RTSLayerCompositePaintable__m_update_1__pO(ByVal this_ As LongInt, ByVa
     End If
     Return 0
 End Function
-Function RTSLayerCompositePaintable__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function RTSLayerCompositePaintable__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     jm_drawString_4__hOIII(l_graphics, jm_getDownGradeCost_0(this_), jgetf_textX(RTSLayerCompositePaintable__uget_upgradableRTSLayerHudPaintable(this_)), jgetf_costY1(RTSLayerCompositePaintable__uget_upgradableRTSLayerHudPaintable(this_)), 0)
     If (jexc <> 0) Then

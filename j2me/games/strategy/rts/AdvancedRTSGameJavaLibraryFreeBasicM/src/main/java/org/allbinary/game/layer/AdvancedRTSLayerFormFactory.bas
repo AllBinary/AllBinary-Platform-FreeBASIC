@@ -49,7 +49,7 @@ Function AdvancedRTSLayerFormFactory__init_2(ByVal this_ As LongInt, ByVal p_lab
         If (jexc <> 0) Then
             Exit Do
         End If
-        l_scrollSelectionForm = RTSScrollSelectionFormFactory__s_getInstance_2__hSA(l_label, l_items)
+        l_scrollSelectionForm = RTSScrollSelectionFormFactory__s_getInstance_2__hSA__xString_ABCustomItemA(l_label, l_items)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -82,7 +82,7 @@ Function AdvancedRTSLayerFormFactory__new_2(ByVal p_label As LongInt, ByVal p_it
     End If
     Return this_
 End Function
-Function AdvancedRTSLayerFormFactory__m_getInstance_1__pO(ByVal this_ As LongInt, ByVal p_rtsLayer As LongInt) As LongInt
+Function AdvancedRTSLayerFormFactory__m_getInstance_1__pO__xRTSLayer(ByVal this_ As LongInt, ByVal p_rtsLayer As LongInt) As LongInt
     Dim l_rtsLayer As LongInt = p_rtsLayer
     Return AdvancedRTSLayerFormFactory__uget_scrollSelectionForm(this_)
     Return 0

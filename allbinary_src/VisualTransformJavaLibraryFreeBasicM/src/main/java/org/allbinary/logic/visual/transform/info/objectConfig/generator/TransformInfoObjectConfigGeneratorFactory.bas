@@ -65,7 +65,7 @@ Function TransformInfoObjectConfigGeneratorFactory__new_0() As LongInt
     End If
     Return this_
 End Function
-Function TransformInfoObjectConfigGeneratorFactory__m_getInstance_1__pO(ByVal this_ As LongInt, ByVal p_transformInfoInterface As LongInt) As LongInt
+Function TransformInfoObjectConfigGeneratorFactory__m_getInstance_1__pO__xTransformInfoInterface(ByVal this_ As LongInt, ByVal p_transformInfoInterface As LongInt) As LongInt
     Dim l_transformInfoInterface As LongInt = p_transformInfoInterface
     Dim l_type As LongInt = jm_getOutputTypeName_0(jm_getObjectConfigInterface_0(l_transformInfoInterface))
     If (jexc <> 0) Then
@@ -83,7 +83,7 @@ Function TransformInfoObjectConfigGeneratorFactory__m_getInstance_1__pO(ByVal th
     End If
     If jt(jb((jt(jb((jt(jb((l_type = 0))) OrElse jt(jb((jm_compareTo_1__hS(l_type, jgetf_RESPONSE(InputOutputTypeData__s_getInstance_0())) = 0)))))) OrElse jt(jm_isChild_0(l_transformInfoInterface))))) Then
         Return BasicGenerator__new_0()
-    ElseIf jt(jb((jm_compareTo_1__hU(l_type, jgetf_FILE(InputOutputTypeData__s_getInstance_0())) = 0))) Then
+    ElseIf jt(jb((jm_compareTo_1__hS(l_type, jgetf_FILE(InputOutputTypeData__s_getInstance_0())) = 0))) Then
         Return StoreFileGenerator__new_1(l_transformInfoInterface)
     Else
         jthrow(Exception__new_1(jr_str(!"No Such TransformInfoObjectConfigGenerator Type")))

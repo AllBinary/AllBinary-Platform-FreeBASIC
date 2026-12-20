@@ -384,7 +384,7 @@ Function PCKeyFactory__s_getInstance_0() As LongInt
     Return PCKeyFactory__sget_SINGLETON()
     Return 0
 End Function
-Function PCKeyFactory__m_isSubmission_1__pO(ByVal this_ As LongInt, ByVal p_input As LongInt) As LongInt
+Function PCKeyFactory__m_isSubmission_1__pO__xInput(ByVal this_ As LongInt, ByVal p_input As LongInt) As LongInt
     Dim l_input As LongInt = p_input
     If jt(jb((l_input = PCKeyFactory__uget_ENTER(this_)))) Then
         Return 1
@@ -392,7 +392,7 @@ Function PCKeyFactory__m_isSubmission_1__pO(ByVal this_ As LongInt, ByVal p_inpu
     Return 0
     Return 0
 End Function
-Function PCKeyFactory__m_isDelete_1__pO(ByVal this_ As LongInt, ByVal p_input As LongInt) As LongInt
+Function PCKeyFactory__m_isDelete_1__pO__xInput(ByVal this_ As LongInt, ByVal p_input As LongInt) As LongInt
     Dim l_input As LongInt = p_input
     If jt(jb((l_input = PCKeyFactory__uget_DEL(this_)))) Then
         Return 1
@@ -400,7 +400,7 @@ Function PCKeyFactory__m_isDelete_1__pO(ByVal this_ As LongInt, ByVal p_input As
     Return 0
     Return 0
 End Function
-Function PCKeyFactory__m_isBackSpace_1__pO(ByVal this_ As LongInt, ByVal p_input As LongInt) As LongInt
+Function PCKeyFactory__m_isBackSpace_1__pO__xInput(ByVal this_ As LongInt, ByVal p_input As LongInt) As LongInt
     Dim l_input As LongInt = p_input
     If jt(jb((l_input = PCKeyFactory__uget_BACK_SPACE(this_)))) Then
         Return 1
@@ -408,7 +408,7 @@ Function PCKeyFactory__m_isBackSpace_1__pO(ByVal this_ As LongInt, ByVal p_input
     Return 0
     Return 0
 End Function
-Function PCKeyFactory__m_isUp_1__pO(ByVal this_ As LongInt, ByVal p_input As LongInt) As LongInt
+Function PCKeyFactory__m_isUp_1__pO__xInput(ByVal this_ As LongInt, ByVal p_input As LongInt) As LongInt
     Dim l_input As LongInt = p_input
     If jt(jb((jt(jb((l_input = PCKeyFactory__uget_DPAD_UP(this_)))) OrElse jt(jb((l_input = PCKeyFactory__uget_DPAD_UP2(this_))))))) Then
         Return 1
@@ -416,7 +416,7 @@ Function PCKeyFactory__m_isUp_1__pO(ByVal this_ As LongInt, ByVal p_input As Lon
     Return 0
     Return 0
 End Function
-Function PCKeyFactory__m_isDown_1__pO(ByVal this_ As LongInt, ByVal p_input As LongInt) As LongInt
+Function PCKeyFactory__m_isDown_1__pO__xInput(ByVal this_ As LongInt, ByVal p_input As LongInt) As LongInt
     Dim l_input As LongInt = p_input
     If jt(jb((jt(jb((l_input = PCKeyFactory__uget_DPAD_DOWN(this_)))) OrElse jt(jb((l_input = PCKeyFactory__uget_DPAD_DOWN2(this_))))))) Then
         Return 1
@@ -424,7 +424,7 @@ Function PCKeyFactory__m_isDown_1__pO(ByVal this_ As LongInt, ByVal p_input As L
     Return 0
     Return 0
 End Function
-Function PCKeyFactory__m_isLeft_1__pO(ByVal this_ As LongInt, ByVal p_input As LongInt) As LongInt
+Function PCKeyFactory__m_isLeft_1__pO__xInput(ByVal this_ As LongInt, ByVal p_input As LongInt) As LongInt
     Dim l_input As LongInt = p_input
     If jt(jb((jt(jb((l_input = PCKeyFactory__uget_DPAD_LEFT(this_)))) OrElse jt(jb((l_input = PCKeyFactory__uget_DPAD_LEFT2(this_))))))) Then
         Return 1
@@ -432,7 +432,7 @@ Function PCKeyFactory__m_isLeft_1__pO(ByVal this_ As LongInt, ByVal p_input As L
     Return 0
     Return 0
 End Function
-Function PCKeyFactory__m_isRight_1__pO(ByVal this_ As LongInt, ByVal p_input As LongInt) As LongInt
+Function PCKeyFactory__m_isRight_1__pO__xInput(ByVal this_ As LongInt, ByVal p_input As LongInt) As LongInt
     Dim l_input As LongInt = p_input
     If jt(jb((jt(jb((l_input = PCKeyFactory__uget_DPAD_RIGHT(this_)))) OrElse jt(jb((l_input = PCKeyFactory__uget_DPAD_RIGHT2(this_))))))) Then
         Return 1
@@ -440,7 +440,7 @@ Function PCKeyFactory__m_isRight_1__pO(ByVal this_ As LongInt, ByVal p_input As 
     Return 0
     Return 0
 End Function
-Function PCKeyFactory__m_isEnter_1__pO(ByVal this_ As LongInt, ByVal p_input As LongInt) As LongInt
+Function PCKeyFactory__m_isEnter_1__pO__xInput(ByVal this_ As LongInt, ByVal p_input As LongInt) As LongInt
     Dim l_input As LongInt = p_input
     If jt(jb((l_input = PCKeyFactory__uget_ENTER(this_)))) Then
         Return 1

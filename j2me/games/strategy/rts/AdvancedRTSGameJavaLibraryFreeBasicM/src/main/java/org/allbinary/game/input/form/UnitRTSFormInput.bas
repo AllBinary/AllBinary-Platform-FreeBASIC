@@ -76,9 +76,9 @@ Function UnitRTSFormInput__new_1(ByVal p_groupInterface As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function UnitRTSFormInput__m_setAllBinaryGameLayerManager_1__pO(ByVal this_ As LongInt, ByVal p_allBinaryGameLayerManager As LongInt) As LongInt
+Function UnitRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager(ByVal this_ As LongInt, ByVal p_allBinaryGameLayerManager As LongInt) As LongInt
     Dim l_allBinaryGameLayerManager As LongInt = p_allBinaryGameLayerManager
-    RTSFormInput__m_setAllBinaryGameLayerManager_1__hO(this_, l_allBinaryGameLayerManager)
+    RTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this_, l_allBinaryGameLayerManager)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -97,13 +97,13 @@ Function UnitRTSFormInput__m_setAllBinaryGameLayerManager_1__pO(ByVal this_ As L
     End If
     Return 0
 End Function
-Function UnitRTSFormInput__m_processGameSpecific_5__pOOOOI(ByVal this_ As LongInt, ByVal p_associatedRtsLayer As LongInt, ByVal p_rtsPlayerLayerInterface As LongInt, ByVal p_layerManager As LongInt, ByVal p_item As LongInt, ByVal p_itemIndex As LongInt) As LongInt
+Function UnitRTSFormInput__m_processGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int(ByVal this_ As LongInt, ByVal p_associatedRtsLayer As LongInt, ByVal p_rtsPlayerLayerInterface As LongInt, ByVal p_layerManager As LongInt, ByVal p_item As LongInt, ByVal p_itemIndex As LongInt) As LongInt
     Dim l_associatedRtsLayer As LongInt = p_associatedRtsLayer
     Dim l_rtsPlayerLayerInterface As LongInt = p_rtsPlayerLayerInterface
     Dim l_layerManager As LongInt = p_layerManager
     Dim l_item As LongInt = p_item
     Dim l_itemIndex As LongInt = p_itemIndex
-    RTSFormInput__m_process_1__hO(this_, l_layerManager)
+    RTSFormInput__m_process_1__hO__xAllBinaryLayerManager(this_, l_layerManager)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -122,7 +122,7 @@ Function UnitRTSFormInput__m_processGameSpecific_5__pOOOOI(ByVal this_ As LongIn
         Return 0
     End If
     If jt(jb((jr_aget(UnitRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray(this_), l_itemIndex) = CollidableDestroyableDamageableLayer__s_getNullInstance_0()))) Then
-        jr_aset(UnitRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray(this_), l_itemIndex, jm_getInstance_3__hOOO(this_, l_layerManager, l_item, l_geographicMapCellPosition))
+        jr_aset(UnitRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray(this_), l_itemIndex, jm_getInstance_3__hOOO__xAllBinaryLayerManager_ABCustomItem_GeographicMapCellPosition(this_, l_layerManager, l_item, l_geographicMapCellPosition))
         If (jexc <> 0) Then
             Return 0
         End If
@@ -144,7 +144,7 @@ Function UnitRTSFormInput__m_processGameSpecific_5__pOOOOI(ByVal this_ As LongIn
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_update_1__hO(jgetf_geographicMapCellPositionAreaBase(l_positionedLayer), l_geographicMapInterface)
+        jm_update_1__hO__xBasicGeographicMap(jgetf_geographicMapCellPositionAreaBase(l_positionedLayer), l_geographicMapInterface)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -161,13 +161,13 @@ Function UnitRTSFormInput__m_processGameSpecific_5__pOOOOI(ByVal this_ As LongIn
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_attemptBuild_5__hOOOOI(this_, l_associatedRtsLayer2, l_rtsPlayerLayerInterface, l_layerManager, l_rtsLayer, l_itemIndex)
+    jm_attemptBuild_5__hOOOOI__xRTSLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int(this_, l_associatedRtsLayer2, l_rtsPlayerLayerInterface, l_layerManager, l_rtsLayer, l_itemIndex)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function UnitRTSFormInput__m_attemptBuild_5__pOOOOI(ByVal this_ As LongInt, ByVal p_associatedRtsLayer As LongInt, ByVal p_rtsPlayerLayerInterface As LongInt, ByVal p_layerManager As LongInt, ByVal p_layerInterface As LongInt, ByVal p_itemIndex As LongInt) As LongInt
+Function UnitRTSFormInput__m_attemptBuild_5__pOOOOI__xRTSLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int(ByVal this_ As LongInt, ByVal p_associatedRtsLayer As LongInt, ByVal p_rtsPlayerLayerInterface As LongInt, ByVal p_layerManager As LongInt, ByVal p_layerInterface As LongInt, ByVal p_itemIndex As LongInt) As LongInt
     Dim l_associatedRtsLayer As LongInt = p_associatedRtsLayer
     Dim l_rtsPlayerLayerInterface As LongInt = p_rtsPlayerLayerInterface
     Dim l_layerManager As LongInt = p_layerManager
@@ -214,7 +214,7 @@ Function UnitRTSFormInput__m_attemptBuild_5__pOOOOI(ByVal this_ As LongInt, ByVa
         Return 0
     End If
     If jt(jb((l_cost <= jm_getTotalMoney_0(l_capital)))) Then
-        jm_construct_1__hO(l_layerInterface, l_rtsPlayerLayerInterface)
+        jm_construct_1__hO__xRTSPlayerLayerInterface(l_layerInterface, l_rtsPlayerLayerInterface)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -230,11 +230,11 @@ Function UnitRTSFormInput__m_attemptBuild_5__pOOOOI(ByVal this_ As LongInt, ByVa
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_set_2__hOO(AssignWaypointsUtil__s_getInstance_0(), l_layerInterface, l_associatedRtsLayer)
+        jm_set_2__hOO__xUnitLayer_AdvancedRTSGameLayer(AssignWaypointsUtil__s_getInstance_0(), l_layerInterface, l_associatedRtsLayer)
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_appendAt_2__hOI(l_layerManager, l_layerInterface, PlayersSingletonFactory__sget_total())
+        jm_appendAt_2__hOI__xRTSLayer_int(l_layerManager, l_layerInterface, PlayersSingletonFactory__sget_total())
         If (jexc <> 0) Then
             Return 0
         End If
@@ -243,7 +243,7 @@ Function UnitRTSFormInput__m_attemptBuild_5__pOOOOI(ByVal this_ As LongInt, ByVa
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_addUnit_1__hO(l_advancedPlayerOwnedRTSLayers, l_layerInterface)
+        jm_addUnit_1__hO__xRTSLayer(l_advancedPlayerOwnedRTSLayers, l_layerInterface)
         If (jexc <> 0) Then
             Return 0
         End If

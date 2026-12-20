@@ -76,7 +76,7 @@ Function StoreEmailInfo__m_init_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setEmailServerConfigurationInterface_1__hO(this_, l_emailServerConfigurationInterface)
+    jm_setEmailServerConfigurationInterface_1__hO__xEmailServerConfigurationInterface(this_, l_emailServerConfigurationInterface)
     If (jexc <> 0) Then
         Return 0
     End If

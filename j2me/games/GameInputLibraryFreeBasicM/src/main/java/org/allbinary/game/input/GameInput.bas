@@ -61,13 +61,13 @@ Function GameInput__new_2(ByVal p_gameKeyEventList As LongInt, ByVal p_removalGa
     End If
     Return this_
 End Function
-Function GameInput__m_add_1__pO(ByVal this_ As LongInt, ByVal p_gameKeyEvent As LongInt) As LongInt
+Function GameInput__m_add_1__pO__xGameKeyEvent(ByVal this_ As LongInt, ByVal p_gameKeyEvent As LongInt) As LongInt
     Dim l_gameKeyEvent As LongInt = p_gameKeyEvent
-    If jt(jb((jt(GameInput__uget_isRemoveDuplicateKeyPresses(this_)) AndAlso jt(jm_contains_1__hO(GameInput__uget_gameKeyEventList(this_), l_gameKeyEvent))))) Then
+    If jt(jb((jt(GameInput__uget_isRemoveDuplicateKeyPresses(this_)) AndAlso jt(jm_contains_1__hO__xGameKeyEvent(GameInput__uget_gameKeyEventList(this_), l_gameKeyEvent))))) Then
         Return 0
     End If
     If jt(jb((l_gameKeyEvent <> 0))) Then
-        jm_add_1__hO(GameInput__uget_gameKeyEventList(this_), l_gameKeyEvent)
+        jm_add_1__hO__xGameKeyEvent(GameInput__uget_gameKeyEventList(this_), l_gameKeyEvent)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -79,17 +79,17 @@ Function GameInput__m_add_1__pO(ByVal this_ As LongInt, ByVal p_gameKeyEvent As 
     End If
     Return 0
 End Function
-Function GameInput__m_addForRemoval_1__pO(ByVal this_ As LongInt, ByVal p_gameKeyEvent As LongInt) As LongInt
+Function GameInput__m_addForRemoval_1__pO__xGameKeyEvent(ByVal this_ As LongInt, ByVal p_gameKeyEvent As LongInt) As LongInt
     Dim l_gameKeyEvent As LongInt = p_gameKeyEvent
-    jm_add_1__hO(GameInput__uget_removalGameKeyEventList(this_), l_gameKeyEvent)
+    jm_add_1__hO__xGameKeyEvent(GameInput__uget_removalGameKeyEventList(this_), l_gameKeyEvent)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function GameInput__m_isForRemoval_1__pO(ByVal this_ As LongInt, ByVal p_gameKeyEvent As LongInt) As LongInt
+Function GameInput__m_isForRemoval_1__pO__xGameKeyEvent(ByVal this_ As LongInt, ByVal p_gameKeyEvent As LongInt) As LongInt
     Dim l_gameKeyEvent As LongInt = p_gameKeyEvent
-    Return jm_contains_1__hO(GameInput__uget_removalGameKeyEventList(this_), l_gameKeyEvent)
+    Return jm_contains_1__hO__xGameKeyEvent(GameInput__uget_removalGameKeyEventList(this_), l_gameKeyEvent)
     Return 0
 End Function
 Function GameInput__m_clear_0(ByVal this_ As LongInt) As LongInt

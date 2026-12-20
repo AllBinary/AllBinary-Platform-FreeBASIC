@@ -82,7 +82,7 @@ Function NullRaceTrackGeographicMap__m_getAllBinaryTiledLayer_0(ByVal this_ As L
     End If
     Return 0
 End Function
-Function NullRaceTrackGeographicMap__m_getCellPositionsAt_3__pOAA(ByVal this_ As LongInt, ByVal p_layer As LongInt, ByVal p_currentCellPositionArray As LongInt, ByVal p_cellPositionArray As LongInt) As LongInt
+Function NullRaceTrackGeographicMap__m_getCellPositionsAt_3__pOAA__xLayer_GeographicMapCellPositionAA_GeographicMapCellPositionAA(ByVal this_ As LongInt, ByVal p_layer As LongInt, ByVal p_currentCellPositionArray As LongInt, ByVal p_cellPositionArray As LongInt) As LongInt
     Dim l_layer As LongInt = p_layer
     Dim l_currentCellPositionArray As LongInt = p_currentCellPositionArray
     Dim l_cellPositionArray As LongInt = p_cellPositionArray
@@ -127,7 +127,7 @@ Function NullRaceTrackGeographicMap__m_getCellTypeAtXY_2__pII(ByVal this_ As Lon
     End If
     Return 0
 End Function
-Function NullRaceTrackGeographicMap__m_getCellTypeAt_1__pO(ByVal this_ As LongInt, ByVal p_geographicMapCellPosition As LongInt) As LongInt
+Function NullRaceTrackGeographicMap__m_getCellTypeAt_1__pO__xGeographicMapCellPosition(ByVal this_ As LongInt, ByVal p_geographicMapCellPosition As LongInt) As LongInt
     Dim l_geographicMapCellPosition As LongInt = p_geographicMapCellPosition
     jthrow(RuntimeException__new_0())
     If (jexc <> 0) Then
@@ -170,7 +170,7 @@ Function NullRaceTrackGeographicMap__m_getRaceTrackInfo_0(ByVal this_ As LongInt
     End If
     Return 0
 End Function
-Function NullRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO(ByVal this_ As LongInt, ByVal p_aRaceTrackInfo As LongInt) As LongInt
+Function NullRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO__xRaceTrackInfo(ByVal this_ As LongInt, ByVal p_aRaceTrackInfo As LongInt) As LongInt
     Dim l_aRaceTrackInfo As LongInt = p_aRaceTrackInfo
     jthrow(RuntimeException__new_0())
     If (jexc <> 0) Then
@@ -185,7 +185,7 @@ Function NullRaceTrackGeographicMap__m_getRaceTrackData_0(ByVal this_ As LongInt
     End If
     Return 0
 End Function
-Function NullRaceTrackGeographicMap__m_setRaceTrackData_1__pO(ByVal this_ As LongInt, ByVal p_raceTrackData As LongInt) As LongInt
+Function NullRaceTrackGeographicMap__m_setRaceTrackData_1__pO__xRaceTrackData(ByVal this_ As LongInt, ByVal p_raceTrackData As LongInt) As LongInt
     Dim l_raceTrackData As LongInt = p_raceTrackData
     jthrow(RuntimeException__new_0())
     If (jexc <> 0) Then

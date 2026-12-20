@@ -69,7 +69,7 @@ Function DemoGameMidlet__m_createDemoGameCanvasRunnableInterface_0(ByVal this_ A
     Return NullGameCanvasRunnable__sget_NULL_GAME_CANVAS_RUNNABLE()
     Return 0
 End Function
-Function DemoGameMidlet__m_createGameCanvasRunnable_1__pO(ByVal this_ As LongInt, ByVal p_allBinaryGameLayerManager As LongInt) As LongInt
+Function DemoGameMidlet__m_createGameCanvasRunnable_1__pO__xAllBinaryGameLayerManager(ByVal this_ As LongInt, ByVal p_allBinaryGameLayerManager As LongInt) As LongInt
     Dim l_allBinaryGameLayerManager As LongInt = p_allBinaryGameLayerManager
     jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(DemoGameMidlet__uget_commonStrings(this_))))
     If (jexc <> 0) Then
@@ -100,7 +100,7 @@ Function DemoGameMidlet__m_setDemo_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_runTask_1__hO(PrimaryThreadPool__s_getInstance_0(), DemoRunnable__new_1(this_))
+    jm_runTask_1__hO__xDemoRunnable(PrimaryThreadPool__s_getInstance_0(), DemoRunnable__new_1(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -128,7 +128,7 @@ Function DemoGameMidlet__m_createGame_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_runTask_1__hO(PrimaryThreadPool__s_getInstance_0(), CreateGameRunnable__new_2(this_, l_hashtable))
+    jm_runTask_1__hO__xCreateGameRunnable(PrimaryThreadPool__s_getInstance_0(), CreateGameRunnable__new_2(this_, l_hashtable))
     If (jexc <> 0) Then
         Return 0
     End If

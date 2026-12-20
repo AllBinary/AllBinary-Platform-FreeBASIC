@@ -71,19 +71,19 @@ Function ImageFactory__m_createImage_3__pSII(ByVal this_ As LongInt, ByVal p_cal
     Return jm_createImageWH_2__hII(MIDPUtil__s_getInstance_0(), l_width, l_height)
     Return 0
 End Function
-Function ImageFactory__m_createImageFromInputStream_2__pOO(ByVal this_ As LongInt, ByVal p_key As LongInt, ByVal p_inputStream As LongInt) As LongInt
+Function ImageFactory__m_createImageFromInputStream_2__pOO__xAny_InputStream(ByVal this_ As LongInt, ByVal p_key As LongInt, ByVal p_inputStream As LongInt) As LongInt
     Dim l_key As LongInt = p_key
     Dim l_inputStream As LongInt = p_inputStream
-    Dim l_image As LongInt = jm_createImageFromInputStream_1__hO(MIDPUtil__s_getInstance_0(), l_inputStream)
+    Dim l_image As LongInt = jm_createImageFromInputStream_1__hO__xInputStream(MIDPUtil__s_getInstance_0(), l_inputStream)
     If (jexc <> 0) Then
         Return 0
     End If
     Return l_image
     Return 0
 End Function
-Function ImageFactory__m_createImageFromInputStream_1__pO(ByVal this_ As LongInt, ByVal p_inputStream As LongInt) As LongInt
+Function ImageFactory__m_createImageFromInputStream_1__pO__xInputStream(ByVal this_ As LongInt, ByVal p_inputStream As LongInt) As LongInt
     Dim l_inputStream As LongInt = p_inputStream
-    Return jm_createImageFromInputStream_1__hO(MIDPUtil__s_getInstance_0(), l_inputStream)
+    Return jm_createImageFromInputStream_1__hO__xInputStream(MIDPUtil__s_getInstance_0(), l_inputStream)
     Return 0
 End Function
 

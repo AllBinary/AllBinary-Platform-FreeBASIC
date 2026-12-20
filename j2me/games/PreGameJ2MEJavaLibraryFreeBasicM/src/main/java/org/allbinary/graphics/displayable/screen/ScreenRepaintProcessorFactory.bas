@@ -60,7 +60,7 @@ Function ScreenRepaintProcessorFactory__new_0() As LongInt
     End If
     Return this_
 End Function
-Function ScreenRepaintProcessorFactory__m_create_1__pO(ByVal this_ As LongInt, ByVal p_displayable As LongInt) As LongInt
+Function ScreenRepaintProcessorFactory__m_create_1__pO__xDisplayable(ByVal this_ As LongInt, ByVal p_displayable As LongInt) As LongInt
     Dim l_displayable As LongInt = p_displayable
     If jt(jnot(J2MEUtil__s_isJ2ME_0())) Then
         Return ScreenRepaintProcessor__new_1(l_displayable)

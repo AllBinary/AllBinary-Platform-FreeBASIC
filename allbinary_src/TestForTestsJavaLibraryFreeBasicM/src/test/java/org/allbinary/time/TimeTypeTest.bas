@@ -57,10 +57,10 @@ Function TimeTypeTest__s_millisForHourLocal_1__pI(ByVal p_hour As LongInt) As Lo
 End Function
 Function TimeTypeTest__m_isNight_returnsTrue_for_hours_less_than_6_0(ByVal this_ As LongInt) As LongInt
     Scope
-        Dim jiterable_N67060 As LongInt = jr_arrayOfN(6, CLngInt(0), CLngInt(1), CLngInt(2), CLngInt(3), CLngInt(4), CLngInt(5))
-        Dim jiterator_N67060 As LongInt = jm_iterator_0(jiterable_N67060)
-        Do While ((jexc = 0) AndAlso (jm_hasNext_0(jiterator_N67060) <> 0))
-            Dim l_h As LongInt = jm_next_0(jiterator_N67060)
+        Dim jiterable_N67050 As LongInt = jr_arrayOfN(6, CLngInt(0), CLngInt(1), CLngInt(2), CLngInt(3), CLngInt(4), CLngInt(5))
+        Dim jiterator_N67050 As LongInt = jm_iterator_0(jiterable_N67050)
+        Do While ((jexc = 0) AndAlso (jm_hasNext_0(jiterator_N67050) <> 0))
+            Dim l_h As LongInt = jm_next_0(jiterator_N67050)
             Dim l_util As LongInt = TestableTimeTypeUtil__new_1(l_h)
             If (jexc <> 0) Then
                 Exit Do
@@ -78,10 +78,10 @@ Function TimeTypeTest__m_isNight_returnsTrue_for_hours_less_than_6_0(ByVal this_
 End Function
 Function TimeTypeTest__m_isNight_returnsTrue_for_hours_greater_than_18_0(ByVal this_ As LongInt) As LongInt
     Scope
-        Dim jiterable_N67282 As LongInt = jr_arrayOfN(5, CLngInt(19), CLngInt(20), CLngInt(21), CLngInt(22), CLngInt(23))
-        Dim jiterator_N67282 As LongInt = jm_iterator_0(jiterable_N67282)
-        Do While ((jexc = 0) AndAlso (jm_hasNext_0(jiterator_N67282) <> 0))
-            Dim l_h As LongInt = jm_next_0(jiterator_N67282)
+        Dim jiterable_N67272 As LongInt = jr_arrayOfN(5, CLngInt(19), CLngInt(20), CLngInt(21), CLngInt(22), CLngInt(23))
+        Dim jiterator_N67272 As LongInt = jm_iterator_0(jiterable_N67272)
+        Do While ((jexc = 0) AndAlso (jm_hasNext_0(jiterator_N67272) <> 0))
+            Dim l_h As LongInt = jm_next_0(jiterator_N67272)
             Dim l_util As LongInt = TestableTimeTypeUtil__new_1(l_h)
             If (jexc <> 0) Then
                 Exit Do
@@ -99,10 +99,10 @@ Function TimeTypeTest__m_isNight_returnsTrue_for_hours_greater_than_18_0(ByVal t
 End Function
 Function TimeTypeTest__m_isNight_returnsFalse_for_boundary_hours_6_and_18_0(ByVal this_ As LongInt) As LongInt
     Scope
-        Dim jiterable_N67500 As LongInt = jr_arrayOfN(2, CLngInt(6), CLngInt(18))
-        Dim jiterator_N67500 As LongInt = jm_iterator_0(jiterable_N67500)
-        Do While ((jexc = 0) AndAlso (jm_hasNext_0(jiterator_N67500) <> 0))
-            Dim l_h As LongInt = jm_next_0(jiterator_N67500)
+        Dim jiterable_N67490 As LongInt = jr_arrayOfN(2, CLngInt(6), CLngInt(18))
+        Dim jiterator_N67490 As LongInt = jm_iterator_0(jiterable_N67490)
+        Do While ((jexc = 0) AndAlso (jm_hasNext_0(jiterator_N67490) <> 0))
+            Dim l_h As LongInt = jm_next_0(jiterator_N67490)
             Dim l_util As LongInt = TestableTimeTypeUtil__new_1(l_h)
             If (jexc <> 0) Then
                 Exit Do
@@ -143,10 +143,10 @@ Function TimeTypeTest__m_getHourOfDay_long_converts_epoch_to_local_hour_0(ByVal 
         Return 0
     End If
     Scope
-        Dim jiterable_N67988 As LongInt = jr_arrayOfN(5, CLngInt(0), CLngInt(6), CLngInt(12), CLngInt(18), CLngInt(23))
-        Dim jiterator_N67988 As LongInt = jm_iterator_0(jiterable_N67988)
-        Do While ((jexc = 0) AndAlso (jm_hasNext_0(jiterator_N67988) <> 0))
-            Dim l_h As LongInt = jm_next_0(jiterator_N67988)
+        Dim jiterable_N67978 As LongInt = jr_arrayOfN(5, CLngInt(0), CLngInt(6), CLngInt(12), CLngInt(18), CLngInt(23))
+        Dim jiterator_N67978 As LongInt = jm_iterator_0(jiterable_N67978)
+        Do While ((jexc = 0) AndAlso (jm_hasNext_0(jiterator_N67978) <> 0))
+            Dim l_h As LongInt = jm_next_0(jiterator_N67978)
             Dim l_millis As LongInt = TimeTypeTest__s_millisForHourLocal_1__hI(l_h)
             If (jexc <> 0) Then
                 Exit Do
@@ -168,10 +168,10 @@ Function TimeTypeTest__m_isNight_long_expected_ranges_0(ByVal this_ As LongInt) 
         Return 0
     End If
     Scope
-        Dim jiterable_N68264 As LongInt = jr_arrayOfN(11, CLngInt(0), CLngInt(1), CLngInt(2), CLngInt(3), CLngInt(4), CLngInt(5), CLngInt(19), CLngInt(20), CLngInt(21), CLngInt(22), CLngInt(23))
-        Dim jiterator_N68264 As LongInt = jm_iterator_0(jiterable_N68264)
-        Do While ((jexc = 0) AndAlso (jm_hasNext_0(jiterator_N68264) <> 0))
-            Dim l_h As LongInt = jm_next_0(jiterator_N68264)
+        Dim jiterable_N68254 As LongInt = jr_arrayOfN(11, CLngInt(0), CLngInt(1), CLngInt(2), CLngInt(3), CLngInt(4), CLngInt(5), CLngInt(19), CLngInt(20), CLngInt(21), CLngInt(22), CLngInt(23))
+        Dim jiterator_N68254 As LongInt = jm_iterator_0(jiterable_N68254)
+        Do While ((jexc = 0) AndAlso (jm_hasNext_0(jiterator_N68254) <> 0))
+            Dim l_h As LongInt = jm_next_0(jiterator_N68254)
             Dim l_millis As LongInt = TimeTypeTest__s_millisForHourLocal_1__hI(l_h)
             If (jexc <> 0) Then
                 Exit Do
@@ -186,10 +186,10 @@ Function TimeTypeTest__m_isNight_long_expected_ranges_0(ByVal this_ As LongInt) 
         Return 0
     End If
     Scope
-        Dim jiterable_N68480 As LongInt = jr_arrayOfN(4, CLngInt(6), CLngInt(7), CLngInt(12), CLngInt(18))
-        Dim jiterator_N68480 As LongInt = jm_iterator_0(jiterable_N68480)
-        Do While ((jexc = 0) AndAlso (jm_hasNext_0(jiterator_N68480) <> 0))
-            Dim l_h As LongInt = jm_next_0(jiterator_N68480)
+        Dim jiterable_N68470 As LongInt = jr_arrayOfN(4, CLngInt(6), CLngInt(7), CLngInt(12), CLngInt(18))
+        Dim jiterator_N68470 As LongInt = jm_iterator_0(jiterable_N68470)
+        Do While ((jexc = 0) AndAlso (jm_hasNext_0(jiterator_N68470) <> 0))
+            Dim l_h As LongInt = jm_next_0(jiterator_N68470)
             Dim l_millis As LongInt = TimeTypeTest__s_millisForHourLocal_1__hI(l_h)
             If (jexc <> 0) Then
                 Exit Do
@@ -234,10 +234,10 @@ Function TimeTypeTest__m_boundaries_day_for_long_based_api_0(ByVal this_ As Long
         Return 0
     End If
     Scope
-        Dim jiterable_N69052 As LongInt = jr_arrayOfN(2, CLngInt(6), CLngInt(18))
-        Dim jiterator_N69052 As LongInt = jm_iterator_0(jiterable_N69052)
-        Do While ((jexc = 0) AndAlso (jm_hasNext_0(jiterator_N69052) <> 0))
-            Dim l_h As LongInt = jm_next_0(jiterator_N69052)
+        Dim jiterable_N69042 As LongInt = jr_arrayOfN(2, CLngInt(6), CLngInt(18))
+        Dim jiterator_N69042 As LongInt = jm_iterator_0(jiterable_N69042)
+        Do While ((jexc = 0) AndAlso (jm_hasNext_0(jiterator_N69042) <> 0))
+            Dim l_h As LongInt = jm_next_0(jiterator_N69042)
             Dim l_millis As LongInt = TimeTypeTest__s_millisForHourLocal_1__hI(l_h)
             If (jexc <> 0) Then
                 Exit Do
@@ -281,13 +281,13 @@ Function TimeTypeTest__m_getInstance_returns_same_singleton_0(ByVal this_ As Lon
     If (jexc <> 0) Then
         Return 0
     End If
-    Assertions__s_assertSame_2__hOO(l_a, l_b)
+    Assertions__s_assertSame_2__hOO__xTimeTypeUtil_TimeTypeUtil(l_a, l_b)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-' jclass TestableTimeTypeUtil extends Object
+' jclass TestableTimeTypeUtil extends TimeTypeUtil
 ' jfield TestableTimeTypeUtil hour
 ' jouter TestableTimeTypeUtil TimeTypeTest
 Dim Shared TestableTimeTypeUtil__sinit As LongInt = 0
@@ -296,33 +296,33 @@ Function TestableTimeTypeUtil__clinit() As LongInt
         Return 0
     End If
     TestableTimeTypeUtil__sinit = 1
-    Object__clinit()
+    TimeTypeUtil__clinit()
     Return 0
 End Function
 Function TestableTimeTypeUtil__initFields(ByVal this_ As LongInt) As LongInt
     Return 0
 End Function
-Function TimeTypeTest__init_1(ByVal this_ As LongInt, ByVal p_hour As LongInt) As LongInt
+Function TestableTimeTypeUtil__init_1(ByVal this_ As LongInt, ByVal p_hour As LongInt) As LongInt
     Dim l_hour As LongInt = p_hour
-    Object__init_0(this_)
+    TimeTypeUtil__init_0(this_)
     If (jexc <> 0) Then
         Return 0
     End If
-    TimeTypeTest__initFields(this_)
-    TimeTypeTest__uset_hour(this_, l_hour)
+    TestableTimeTypeUtil__initFields(this_)
+    TestableTimeTypeUtil__uset_hour(this_, l_hour)
     Return 0
 End Function
-Function TimeTypeTest__new_1(ByVal p_hour As LongInt) As LongInt
-    TimeTypeTest__clinit()
-    Dim this_ As LongInt = jnew(jcid_TimeTypeTest, jsize_TimeTypeTest)
-    TimeTypeTest__init_1(this_, p_hour)
+Function TestableTimeTypeUtil__new_1(ByVal p_hour As LongInt) As LongInt
+    TestableTimeTypeUtil__clinit()
+    Dim this_ As LongInt = jnew(jcid_TestableTimeTypeUtil, jsize_TestableTimeTypeUtil)
+    TestableTimeTypeUtil__init_1(this_, p_hour)
     If (jexc <> 0) Then
         Return 0
     End If
     Return this_
 End Function
-Function TimeTypeTest__m_getHourOfDay_0(ByVal this_ As LongInt) As LongInt
-    Return TimeTypeTest__uget_hour(this_)
+Function TestableTimeTypeUtil__m_getHourOfDay_0(ByVal this_ As LongInt) As LongInt
+    Return TestableTimeTypeUtil__uget_hour(this_)
     Return 0
 End Function
 

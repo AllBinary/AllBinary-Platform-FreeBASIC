@@ -74,7 +74,7 @@ Function TimeStampUtil__m_getAsString_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    Return jm_format_1__hO(TimeStampUtil__uget_simpleDataFormat(this_), l_date)
+    Return jm_format_1__hO__xDate(TimeStampUtil__uget_simpleDataFormat(this_), l_date)
     Return 0
 End Function
 

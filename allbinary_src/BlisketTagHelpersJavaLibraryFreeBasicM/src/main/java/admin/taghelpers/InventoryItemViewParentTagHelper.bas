@@ -59,7 +59,7 @@ Function InventoryItemViewParentTagHelper__s_getInstance_0() As LongInt
     Return InventoryItemViewParentTagHelper__sget_instance()
     Return 0
 End Function
-Function InventoryItemViewParentTagHelper__m_getInventoryItemView_1__pO(ByVal this_ As LongInt, ByVal p_inventoryTag As LongInt) As LongInt
+Function InventoryItemViewParentTagHelper__m_getInventoryItemView_1__pO__xHelperTag(ByVal this_ As LongInt, ByVal p_inventoryTag As LongInt) As LongInt
     Dim l_inventoryTag As LongInt = p_inventoryTag
     If jt(jb((l_inventoryTag <> 0))) Then
         jm_checkForValidationViewHelper_1__hU(this_, jm_getHelper_0(l_inventoryTag))
@@ -105,7 +105,7 @@ Function InventoryItemViewParentTagHelper__m_getInventoryItemView_1__pO(ByVal th
     End If
     Return 0
 End Function
-Function InventoryItemViewParentTagHelper__m_getDownloadableInventoryItemView_1__pO(ByVal this_ As LongInt, ByVal p_inventoryTag As LongInt) As LongInt
+Function InventoryItemViewParentTagHelper__m_getDownloadableInventoryItemView_1__pO__xHelperTag(ByVal this_ As LongInt, ByVal p_inventoryTag As LongInt) As LongInt
     Dim l_inventoryTag As LongInt = p_inventoryTag
     If jt(jb((l_inventoryTag <> 0))) Then
         jm_checkForValidationViewHelper_1__hU(this_, jm_getHelper_0(l_inventoryTag))
@@ -151,7 +151,7 @@ Function InventoryItemViewParentTagHelper__m_getDownloadableInventoryItemView_1_
     End If
     Return 0
 End Function
-Function InventoryItemViewParentTagHelper__m_getRequestMapInterface_1__pO(ByVal this_ As LongInt, ByVal p_inventoryTag As LongInt) As LongInt
+Function InventoryItemViewParentTagHelper__m_getRequestMapInterface_1__pO__xHelperTag(ByVal this_ As LongInt, ByVal p_inventoryTag As LongInt) As LongInt
     Dim l_inventoryTag As LongInt = p_inventoryTag
     If jt(jb((l_inventoryTag <> 0))) Then
         jm_checkForValidationViewHelper_1__hU(this_, jm_getHelper_0(l_inventoryTag))
@@ -197,7 +197,7 @@ Function InventoryItemViewParentTagHelper__m_getRequestMapInterface_1__pO(ByVal 
     End If
     Return 0
 End Function
-Function InventoryItemViewParentTagHelper__m_checkForValidationViewHelper_1__pO(ByVal this_ As LongInt, ByVal p_helperObject As LongInt) As LongInt
+Function InventoryItemViewParentTagHelper__m_checkForValidationViewHelper_1__pO__xAny(ByVal this_ As LongInt, ByVal p_helperObject As LongInt) As LongInt
     Dim l_helperObject As LongInt = p_helperObject
     If jt(jnot((jb(jisa(jclass(l_helperObject), jcid_ValidationViewHelper))))) Then
         Dim l_stringBuffer As LongInt = StringMaker__new_0()

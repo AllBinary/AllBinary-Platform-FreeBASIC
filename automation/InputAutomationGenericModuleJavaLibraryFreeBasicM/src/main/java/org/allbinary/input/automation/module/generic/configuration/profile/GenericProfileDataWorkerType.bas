@@ -118,9 +118,9 @@ Function GenericProfileDataWorkerType__m_setName_1__pS(ByVal this_ As LongInt, B
     GenericProfileDataWorkerType__uset_name(this_, l_name)
     Return 0
 End Function
-Function GenericProfileDataWorkerType__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function GenericProfileDataWorkerType__m_toXmlNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
-    Dim l_node As LongInt = ModDomHelper__s_createTextNode_3__hOSS(l_document, GenericProfileDataWorkerData__sget_NAME(), GenericProfileDataWorkerType__uget_name(this_))
+    Dim l_node As LongInt = ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String(l_document, GenericProfileDataWorkerData__sget_NAME(), GenericProfileDataWorkerType__uget_name(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -134,7 +134,7 @@ End Function
 Function GenericProfileDataWorkerType__s_getInstance_1__pO(ByVal p_node As LongInt) As LongInt
     GenericProfileDataWorkerType__clinit()
     Dim l_node As LongInt = p_node
-    Dim l_name As LongInt = DomNodeHelper__s_getTextNodeValue_1__hO(l_node)
+    Dim l_name As LongInt = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_node)
     If (jexc <> 0) Then
         Return 0
     End If

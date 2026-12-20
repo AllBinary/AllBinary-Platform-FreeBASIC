@@ -116,11 +116,11 @@ Function ImageComparisonResult__init_6(ByVal this_ As LongInt, ByVal p_name As L
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_putF_3__hSOS(ImageComparisonResult__uget_logUtil(this_), jr_concat(jr_str(!"1: "), jm_toString_1__hO(l_imageUtil, l_bufferedImage)), this_, jgetf_CONSTRUCTOR(ImageComparisonResult__uget_commonStrings(this_)))
+        jm_putF_3__hSOS(ImageComparisonResult__uget_logUtil(this_), jr_concat(jr_str(!"1: "), jm_toString_1__hO__xBufferedImage(l_imageUtil, l_bufferedImage)), this_, jgetf_CONSTRUCTOR(ImageComparisonResult__uget_commonStrings(this_)))
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_putF_3__hSOS(ImageComparisonResult__uget_logUtil(this_), jr_concat(jr_str(!"2: "), jm_toString_1__hO(l_imageUtil, l_bufferedImage2)), this_, jgetf_CONSTRUCTOR(ImageComparisonResult__uget_commonStrings(this_)))
+        jm_putF_3__hSOS(ImageComparisonResult__uget_logUtil(this_), jr_concat(jr_str(!"2: "), jm_toString_1__hO__xBufferedImage(l_imageUtil, l_bufferedImage2)), this_, jgetf_CONSTRUCTOR(ImageComparisonResult__uget_commonStrings(this_)))
         If (jexc <> 0) Then
             Return 0
         End If
@@ -143,9 +143,9 @@ Function ImageComparisonResult__m_getMatchingPercent_0(ByVal this_ As LongInt) A
     Return ImageComparisonResult__uget_matchingPercent(this_)
     Return 0
 End Function
-Function ImageComparisonResult__m_add_1__pO(ByVal this_ As LongInt, ByVal p_pixel As LongInt) As LongInt
+Function ImageComparisonResult__m_add_1__pO__xPixelDelta(ByVal this_ As LongInt, ByVal p_pixel As LongInt) As LongInt
     Dim l_pixel As LongInt = p_pixel
-    jm_add_1__hO(ImageComparisonResult__uget_nonMatchingPixelVector(this_), l_pixel)
+    jm_add_1__hO__xPixelDelta(ImageComparisonResult__uget_nonMatchingPixelVector(this_), l_pixel)
     If (jexc <> 0) Then
         Return 0
     End If

@@ -46,7 +46,7 @@ Function ScrollOverAllowOutsideAtEndAI__new_2(ByVal p_ownerLayerInterface As Lon
     End If
     Return this_
 End Function
-Function ScrollOverAllowOutsideAtEndAI__m_processAI_1__pO(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt) As LongInt
+Function ScrollOverAllowOutsideAtEndAI__m_processAI_1__pO__xAllBinaryLayerManager(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt) As LongInt
     Dim l_allBinaryLayerManager As LongInt = p_allBinaryLayerManager
     Dim l_ownerLayerInterface As LongInt = jm_getOwnerLayerInterface_0(this_)
     If (jexc <> 0) Then

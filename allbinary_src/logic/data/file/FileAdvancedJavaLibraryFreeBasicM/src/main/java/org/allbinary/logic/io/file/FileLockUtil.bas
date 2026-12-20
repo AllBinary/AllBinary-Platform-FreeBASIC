@@ -65,7 +65,7 @@ Function FileLockUtil__new_0() As LongInt
     End If
     Return this_
 End Function
-Function FileLockUtil__m_getAll_2__pOZ(ByVal this_ As LongInt, ByVal p_vector As LongInt, ByVal p_isReturnOnFailure As LongInt) As LongInt
+Function FileLockUtil__m_getAll_2__pOZ__xBasicArrayList_boolean(ByVal this_ As LongInt, ByVal p_vector As LongInt, ByVal p_isReturnOnFailure As LongInt) As LongInt
     Dim l_vector As LongInt = p_vector
     Dim l_isReturnOnFailure As LongInt = p_isReturnOnFailure
     Dim l_fileLockVector As LongInt = BasicArrayListD__new_0()
@@ -91,7 +91,7 @@ Function FileLockUtil__m_getAll_2__pOZ(ByVal this_ As LongInt, ByVal p_vector As
             If (jexc <> 0) Then
                 Exit Do
             End If
-            Dim l_fileLock As LongInt = jm_getLock_1__hO(this_, l_file)
+            Dim l_fileLock As LongInt = jm_getLock_1__hO__xAbFile(this_, l_file)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -100,7 +100,7 @@ Function FileLockUtil__m_getAll_2__pOZ(ByVal this_ As LongInt, ByVal p_vector As
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                jm_add_1__hO(l_fileLockVector, l_fileLock)
+                jm_add_1__hO__xFileLock(l_fileLockVector, l_fileLock)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -123,14 +123,14 @@ Function FileLockUtil__m_getAll_2__pOZ(ByVal this_ As LongInt, ByVal p_vector As
     Return l_fileLockVector
     Return 0
 End Function
-Function FileLockUtil__m_getAllPossible_1__pO(ByVal this_ As LongInt, ByVal p_vector As LongInt) As LongInt
+Function FileLockUtil__m_getAllPossible_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_vector As LongInt) As LongInt
     Dim l_vector As LongInt = p_vector
-    Return jm_getAll_2__hOZ(this_, l_vector, 0)
+    Return jm_getAll_2__hOZ__xBasicArrayList_boolean(this_, l_vector, 0)
     Return 0
 End Function
-Function FileLockUtil__m_getAllOrNone_1__pO(ByVal this_ As LongInt, ByVal p_vector As LongInt) As LongInt
+Function FileLockUtil__m_getAllOrNone_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_vector As LongInt) As LongInt
     Dim l_vector As LongInt = p_vector
-    Dim l_fileLockVector As LongInt = jm_getAll_2__hOZ(this_, l_vector, 1)
+    Dim l_fileLockVector As LongInt = jm_getAll_2__hOZ__xBasicArrayList_boolean(this_, l_vector, 1)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -141,10 +141,10 @@ Function FileLockUtil__m_getAllOrNone_1__pO(ByVal this_ As LongInt, ByVal p_vect
     End If
     Return 0
 End Function
-Function FileLockUtil__m_getLock_1__pO(ByVal this_ As LongInt, ByVal p_file As LongInt) As LongInt
+Function FileLockUtil__m_getLock_1__pO__xAbFile(ByVal this_ As LongInt, ByVal p_file As LongInt) As LongInt
     Dim l_file As LongInt = p_file
     Do
-        Return jm_getLock_1__hU(this_, AbFileOutputStream__s_createFromAbFileAppend_2__hOZ(l_file, 1))
+        Return jm_getLock_1__hU(this_, AbFileOutputStream__s_createFromAbFileAppend_2__hOZ__xAbFile_boolean(l_file, 1))
         Exit Do
     Loop
     If ((jexc <> 0) AndAlso (jr_catch(jcid_Exception))) Then
@@ -168,7 +168,7 @@ Function FileLockUtil__m_getLock_1__pO(ByVal this_ As LongInt, ByVal p_file As L
     End If
     Return 0
 End Function
-Function FileLockUtil__m_getLock_1__pO(ByVal this_ As LongInt, ByVal p_fileOutputStream As LongInt) As LongInt
+Function FileLockUtil__m_getLock_1__pO__xAbFileOutputStream(ByVal this_ As LongInt, ByVal p_fileOutputStream As LongInt) As LongInt
     Dim l_fileOutputStream As LongInt = p_fileOutputStream
     Do
         Dim l_fileLock As LongInt = jm_getLock_1__hU(this_, jm_getChannel_0(l_fileOutputStream))
@@ -194,7 +194,7 @@ Function FileLockUtil__m_getLock_1__pO(ByVal this_ As LongInt, ByVal p_fileOutpu
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_close_1__hO(StreamUtil__s_getInstance_0(), l_fileOutputStream)
+        jm_close_1__hO__xAbFileOutputStream(StreamUtil__s_getInstance_0(), l_fileOutputStream)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -207,7 +207,7 @@ Function FileLockUtil__m_getLock_1__pO(ByVal this_ As LongInt, ByVal p_fileOutpu
     End If
     Return 0
 End Function
-Function FileLockUtil__m_getLock_1__pO(ByVal this_ As LongInt, ByVal p_fileChannel As LongInt) As LongInt
+Function FileLockUtil__m_getLock_1__pO__xFileChannel(ByVal this_ As LongInt, ByVal p_fileChannel As LongInt) As LongInt
     Dim l_fileChannel As LongInt = p_fileChannel
     Do
         Dim l_fileLock As LongInt = jm_tryLock_0(l_fileChannel)

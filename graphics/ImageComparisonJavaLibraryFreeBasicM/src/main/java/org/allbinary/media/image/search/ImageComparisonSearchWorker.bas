@@ -59,7 +59,7 @@ Function ImageComparisonSearchWorker__new_1(ByVal p_imageSearchConstraintsInterf
     End If
     Return this_
 End Function
-Function ImageComparisonSearchWorker__m_onImageComparisonResultsEvent_1__pO(ByVal this_ As LongInt, ByVal p_imageComparisonResultsEvent As LongInt) As LongInt
+Function ImageComparisonSearchWorker__m_onImageComparisonResultsEvent_1__pO__xImageComparisonResultsEvent(ByVal this_ As LongInt, ByVal p_imageComparisonResultsEvent As LongInt) As LongInt
     Dim l_imageComparisonResultsEvent As LongInt = p_imageComparisonResultsEvent
     jm_add_1__hU(ImageComparisonSearchWorker__uget_imageComparisonInfoVector(this_), jm_getImageComparisonResult_0(l_imageComparisonResultsEvent))
     If (jexc <> 0) Then
@@ -71,9 +71,9 @@ Function ImageComparisonSearchWorker__m_onImageComparisonResultsEvent_1__pO(ByVa
     End If
     Return 0
 End Function
-Function ImageComparisonSearchWorker__m_onEvent_1__pO(ByVal this_ As LongInt, ByVal p_allBinaryEventObject As LongInt) As LongInt
+Function ImageComparisonSearchWorker__m_onEvent_1__pO__xAllBinaryEventObject(ByVal this_ As LongInt, ByVal p_allBinaryEventObject As LongInt) As LongInt
     Dim l_allBinaryEventObject As LongInt = p_allBinaryEventObject
-    jm_onImageComparisonResultsEvent_1__hO(this_, l_allBinaryEventObject)
+    jm_onImageComparisonResultsEvent_1__hO__xImageComparisonResultsEvent(this_, l_allBinaryEventObject)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -118,7 +118,7 @@ Function ImageComparisonSearchWorker__m_run_0(ByVal this_ As LongInt) As LongInt
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_remove_1__hO(ImageComparisonSearchWorker__uget_imageComparisonInfoVector(this_), l_imageComparisonInfo)
+        jm_remove_1__hO__xImageComparisonResult(ImageComparisonSearchWorker__uget_imageComparisonInfoVector(this_), l_imageComparisonInfo)
         If (jexc <> 0) Then
             Exit Do
         End If

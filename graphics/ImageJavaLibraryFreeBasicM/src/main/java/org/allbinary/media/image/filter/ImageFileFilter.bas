@@ -43,7 +43,7 @@ Function ImageFileFilter__new_0() As LongInt
     End If
     Return this_
 End Function
-Function ImageFileFilter__m_accept_1__pO(ByVal this_ As LongInt, ByVal p_f As LongInt) As LongInt
+Function ImageFileFilter__m_accept_1__pO__xFile(ByVal this_ As LongInt, ByVal p_f As LongInt) As LongInt
     Dim l_f As LongInt = p_f
     If jt(jm_isDirectory_0(l_f)) Then
         Return 1

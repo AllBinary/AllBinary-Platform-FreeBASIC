@@ -63,19 +63,19 @@ Function ABVector__m_isEmpty_0(ByVal this_ As LongInt) As LongInt
     Return Vector__m_isEmpty_0(this_)
     Return 0
 End Function
-Function ABVector__m_contains_1__pO(ByVal this_ As LongInt, ByVal p_obj As LongInt) As LongInt
+Function ABVector__m_contains_1__pO__xAny(ByVal this_ As LongInt, ByVal p_obj As LongInt) As LongInt
     Dim l_obj As LongInt = p_obj
-    Return Vector__m_contains_1__hO(this_, l_obj)
+    Return Vector__m_contains_1__hO__xAny(this_, l_obj)
     Return 0
 End Function
-Function ABVector__m_indexOf_1__pO(ByVal this_ As LongInt, ByVal p_obj As LongInt) As LongInt
+Function ABVector__m_indexOf_1__pO__xAny(ByVal this_ As LongInt, ByVal p_obj As LongInt) As LongInt
     Dim l_obj As LongInt = p_obj
-    Return Vector__m_indexOf_1__hO(this_, l_obj)
+    Return Vector__m_indexOf_1__hO__xAny(this_, l_obj)
     Return 0
 End Function
-Function ABVector__m_lastIndexOf_1__pO(ByVal this_ As LongInt, ByVal p_obj As LongInt) As LongInt
+Function ABVector__m_lastIndexOf_1__pO__xAny(ByVal this_ As LongInt, ByVal p_obj As LongInt) As LongInt
     Dim l_obj As LongInt = p_obj
-    Return Vector__m_lastIndexOf_1__hO(this_, l_obj)
+    Return Vector__m_lastIndexOf_1__hO__xAny(this_, l_obj)
     Return 0
 End Function
 Function ABVector__m_elementAt_1__pI(ByVal this_ As LongInt, ByVal p_index As LongInt) As LongInt
@@ -91,10 +91,10 @@ Function ABVector__m_lastElement_0(ByVal this_ As LongInt) As LongInt
     Return Vector__m_lastElement_0(this_)
     Return 0
 End Function
-Function ABVector__m_setElementAt_2__pOI(ByVal this_ As LongInt, ByVal p_obj As LongInt, ByVal p_index As LongInt) As LongInt
+Function ABVector__m_setElementAt_2__pOI__xE_int(ByVal this_ As LongInt, ByVal p_obj As LongInt, ByVal p_index As LongInt) As LongInt
     Dim l_obj As LongInt = p_obj
     Dim l_index As LongInt = p_index
-    Vector__m_setElementAt_2__hOI(this_, l_obj, l_index)
+    Vector__m_setElementAt_2__hOI__xE_int(this_, l_obj, l_index)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -108,26 +108,26 @@ Function ABVector__m_removeElementAt_1__pI(ByVal this_ As LongInt, ByVal p_index
     End If
     Return 0
 End Function
-Function ABVector__m_addElement_1__pO(ByVal this_ As LongInt, ByVal p_obj As LongInt) As LongInt
+Function ABVector__m_addElement_1__pO__xE(ByVal this_ As LongInt, ByVal p_obj As LongInt) As LongInt
     Dim l_obj As LongInt = p_obj
-    Vector__m_addElement_1__hO(this_, l_obj)
+    Vector__m_addElement_1__hO__xE(this_, l_obj)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function ABVector__m_insertElementAt_2__pOI(ByVal this_ As LongInt, ByVal p_obj As LongInt, ByVal p_index As LongInt) As LongInt
+Function ABVector__m_insertElementAt_2__pOI__xE_int(ByVal this_ As LongInt, ByVal p_obj As LongInt, ByVal p_index As LongInt) As LongInt
     Dim l_obj As LongInt = p_obj
     Dim l_index As LongInt = p_index
-    Vector__m_insertElementAt_2__hOI(this_, l_obj, l_index)
+    Vector__m_insertElementAt_2__hOI__xE_int(this_, l_obj, l_index)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function ABVector__m_removeElement_1__pO(ByVal this_ As LongInt, ByVal p_obj As LongInt) As LongInt
+Function ABVector__m_removeElement_1__pO__xAny(ByVal this_ As LongInt, ByVal p_obj As LongInt) As LongInt
     Dim l_obj As LongInt = p_obj
-    Return Vector__m_removeElement_1__hO(this_, l_obj)
+    Return Vector__m_removeElement_1__hO__xAny(this_, l_obj)
     Return 0
 End Function
 Function ABVector__m_removeAllElements_0(ByVal this_ As LongInt) As LongInt
@@ -145,26 +145,26 @@ Function ABVector__m_toArray_0(ByVal this_ As LongInt) As LongInt
     Return Vector__m_toArray_0(this_)
     Return 0
 End Function
-Function ABVector__m_set_2__pIO(ByVal this_ As LongInt, ByVal p_index As LongInt, ByVal p_element As LongInt) As LongInt
+Function ABVector__m_set_2__pIO__xint_E(ByVal this_ As LongInt, ByVal p_index As LongInt, ByVal p_element As LongInt) As LongInt
     Dim l_index As LongInt = p_index
     Dim l_element As LongInt = p_element
-    Return Vector__m_set_2__hIO(this_, l_index, l_element)
+    Return Vector__m_set_2__hIO__xint_E(this_, l_index, l_element)
     Return 0
 End Function
-Function ABVector__m_add_1__pO(ByVal this_ As LongInt, ByVal p_element As LongInt) As LongInt
+Function ABVector__m_add_1__pO__xE(ByVal this_ As LongInt, ByVal p_element As LongInt) As LongInt
     Dim l_element As LongInt = p_element
-    Return Vector__m_add_1__hO(this_, l_element)
+    Return Vector__m_add_1__hO__xE(this_, l_element)
     Return 0
 End Function
-Function ABVector__m_remove_1__pO(ByVal this_ As LongInt, ByVal p_obj As LongInt) As LongInt
+Function ABVector__m_remove_1__pO__xAny(ByVal this_ As LongInt, ByVal p_obj As LongInt) As LongInt
     Dim l_obj As LongInt = p_obj
-    Return Vector__m_remove_1__hO(this_, l_obj)
+    Return Vector__m_remove_1__hO__xAny(this_, l_obj)
     Return 0
 End Function
-Function ABVector__m_add_2__pIO(ByVal this_ As LongInt, ByVal p_index As LongInt, ByVal p_element As LongInt) As LongInt
+Function ABVector__m_add_2__pIO__xint_E(ByVal this_ As LongInt, ByVal p_index As LongInt, ByVal p_element As LongInt) As LongInt
     Dim l_index As LongInt = p_index
     Dim l_element As LongInt = p_element
-    Vector__m_add_2__hIO(this_, l_index, l_element)
+    Vector__m_add_2__hIO__xint_E(this_, l_index, l_element)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -182,9 +182,9 @@ Function ABVector__m_clear_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function ABVector__m_equals_1__pO(ByVal this_ As LongInt, ByVal p_obj As LongInt) As LongInt
+Function ABVector__m_equals_1__pO__xAny(ByVal this_ As LongInt, ByVal p_obj As LongInt) As LongInt
     Dim l_obj As LongInt = p_obj
-    Return Vector__m_equals_1__hO(this_, l_obj)
+    Return Vector__m_equals_1__hO__xAny(this_, l_obj)
     Return 0
 End Function
 Function ABVector__m_hashCode_0(ByVal this_ As LongInt) As LongInt

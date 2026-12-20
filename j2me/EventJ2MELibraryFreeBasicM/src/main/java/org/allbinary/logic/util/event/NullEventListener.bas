@@ -54,7 +54,7 @@ Function NullEventListener__new_0() As LongInt
     End If
     Return this_
 End Function
-Function NullEventListener__m_onEvent_1__pO(ByVal this_ As LongInt, ByVal p_eventObject As LongInt) As LongInt
+Function NullEventListener__m_onEvent_1__pO__xAllBinaryEventObject(ByVal this_ As LongInt, ByVal p_eventObject As LongInt) As LongInt
     Dim l_eventObject As LongInt = p_eventObject
     Return 0
 End Function

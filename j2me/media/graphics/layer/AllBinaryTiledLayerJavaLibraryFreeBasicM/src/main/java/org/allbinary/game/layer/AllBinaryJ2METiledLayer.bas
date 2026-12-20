@@ -44,7 +44,7 @@ Function AllBinaryJ2METiledLayer__init_4(ByVal this_ As LongInt, ByVal p_dataId 
     AllBinaryJ2METiledLayer__initFields(this_)
     AllBinaryJ2METiledLayer__uset_tiledLayerP(this_, l_tiledLayer)
     AllBinaryJ2METiledLayer__uset_debugColor(this_, l_debugColor)
-    jm_setCells_1__hA(this_, l_mapTwoDArray)
+    jm_setCells_1__hA__xintAA(this_, l_mapTwoDArray)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -59,15 +59,15 @@ Function AllBinaryJ2METiledLayer__new_4(ByVal p_dataId As LongInt, ByVal p_tiled
     End If
     Return this_
 End Function
-Function AllBinaryJ2METiledLayer__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function AllBinaryJ2METiledLayer__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
-    jm_paint_1__hO(AllBinaryJ2METiledLayer__uget_tiledLayerP(this_), l_graphics)
+    jm_paint_1__hO__xGraphics(AllBinaryJ2METiledLayer__uget_tiledLayerP(this_), l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function AllBinaryJ2METiledLayer__m_paintDebug_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function AllBinaryJ2METiledLayer__m_paintDebug_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_font As LongInt = jm_getFont_0(l_graphics)
     If (jexc <> 0) Then
@@ -174,7 +174,7 @@ Function AllBinaryJ2METiledLayer__m_paintDebug_1__pO(ByVal this_ As LongInt, ByV
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setFont_1__hO(l_graphics, l_font)
+    jm_setFont_1__hO__xFont(l_graphics, l_font)
     If (jexc <> 0) Then
         Return 0
     End If

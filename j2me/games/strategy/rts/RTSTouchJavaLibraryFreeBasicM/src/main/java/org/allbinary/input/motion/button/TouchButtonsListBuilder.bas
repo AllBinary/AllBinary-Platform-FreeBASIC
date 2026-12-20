@@ -48,7 +48,7 @@ Function TouchButtonsListBuilder__new_0() As LongInt
     End If
     Return this_
 End Function
-Function TouchButtonsListBuilder__m_addList_1__pO(ByVal this_ As LongInt, ByVal p_list As LongInt) As LongInt
+Function TouchButtonsListBuilder__m_addList_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_list As LongInt) As LongInt
     Dim l_list As LongInt = p_list
     Dim l_size As LongInt = jm_size_0(TouchButtonsListBuilder__uget_baseTouchInputList(this_))
     If (jexc <> 0) Then
@@ -81,9 +81,9 @@ Function TouchButtonsListBuilder__m_addList_1__pO(ByVal this_ As LongInt, ByVal 
     End If
     Return 0
 End Function
-Function TouchButtonsListBuilder__m_add_1__pO(ByVal this_ As LongInt, ByVal p_baseTouchInput As LongInt) As LongInt
+Function TouchButtonsListBuilder__m_add_1__pO__xBaseTouchInput(ByVal this_ As LongInt, ByVal p_baseTouchInput As LongInt) As LongInt
     Dim l_baseTouchInput As LongInt = p_baseTouchInput
-    jm_add_1__hO(TouchButtonsListBuilder__uget_baseTouchInputList(this_), l_baseTouchInput)
+    jm_add_1__hO__xBaseTouchInput(TouchButtonsListBuilder__uget_baseTouchInputList(this_), l_baseTouchInput)
     If (jexc <> 0) Then
         Return 0
     End If

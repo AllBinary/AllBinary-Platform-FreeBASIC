@@ -90,7 +90,7 @@ Function J2MEKeyFactory__m_init_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function J2MEKeyFactory__m_isSubmission_1__pO(ByVal this_ As LongInt, ByVal p_input As LongInt) As LongInt
+Function J2MEKeyFactory__m_isSubmission_1__pO__xInput(ByVal this_ As LongInt, ByVal p_input As LongInt) As LongInt
     Dim l_input As LongInt = p_input
     If jt(jb((l_input = jgetf_FIRE(J2MEKeyFactory__uget_gameKeyFactory(this_))))) Then
         Return 1
@@ -98,7 +98,7 @@ Function J2MEKeyFactory__m_isSubmission_1__pO(ByVal this_ As LongInt, ByVal p_in
     Return 0
     Return 0
 End Function
-Function J2MEKeyFactory__m_isDelete_1__pO(ByVal this_ As LongInt, ByVal p_input As LongInt) As LongInt
+Function J2MEKeyFactory__m_isDelete_1__pO__xInput(ByVal this_ As LongInt, ByVal p_input As LongInt) As LongInt
     Dim l_input As LongInt = p_input
     If jt(jb((l_input = jgetf_GAME_D(J2MEKeyFactory__uget_gameKeyFactory(this_))))) Then
         Return 1
@@ -106,12 +106,12 @@ Function J2MEKeyFactory__m_isDelete_1__pO(ByVal this_ As LongInt, ByVal p_input 
     Return 0
     Return 0
 End Function
-Function J2MEKeyFactory__m_isBackSpace_1__pO(ByVal this_ As LongInt, ByVal p_input As LongInt) As LongInt
+Function J2MEKeyFactory__m_isBackSpace_1__pO__xInput(ByVal this_ As LongInt, ByVal p_input As LongInt) As LongInt
     Dim l_input As LongInt = p_input
     Return 0
     Return 0
 End Function
-Function J2MEKeyFactory__m_isUp_1__pO(ByVal this_ As LongInt, ByVal p_input As LongInt) As LongInt
+Function J2MEKeyFactory__m_isUp_1__pO__xInput(ByVal this_ As LongInt, ByVal p_input As LongInt) As LongInt
     Dim l_input As LongInt = p_input
     If jt(jb((l_input = jgetf_UP(J2MEKeyFactory__uget_gameKeyFactory(this_))))) Then
         Return 1
@@ -119,7 +119,7 @@ Function J2MEKeyFactory__m_isUp_1__pO(ByVal this_ As LongInt, ByVal p_input As L
     Return 0
     Return 0
 End Function
-Function J2MEKeyFactory__m_isDown_1__pO(ByVal this_ As LongInt, ByVal p_input As LongInt) As LongInt
+Function J2MEKeyFactory__m_isDown_1__pO__xInput(ByVal this_ As LongInt, ByVal p_input As LongInt) As LongInt
     Dim l_input As LongInt = p_input
     If jt(jb((l_input = jgetf_DOWN(J2MEKeyFactory__uget_gameKeyFactory(this_))))) Then
         Return 1
@@ -127,7 +127,7 @@ Function J2MEKeyFactory__m_isDown_1__pO(ByVal this_ As LongInt, ByVal p_input As
     Return 0
     Return 0
 End Function
-Function J2MEKeyFactory__m_isLeft_1__pO(ByVal this_ As LongInt, ByVal p_input As LongInt) As LongInt
+Function J2MEKeyFactory__m_isLeft_1__pO__xInput(ByVal this_ As LongInt, ByVal p_input As LongInt) As LongInt
     Dim l_input As LongInt = p_input
     If jt(jb((l_input = jgetf_LEFT(J2MEKeyFactory__uget_gameKeyFactory(this_))))) Then
         Return 1
@@ -135,7 +135,7 @@ Function J2MEKeyFactory__m_isLeft_1__pO(ByVal this_ As LongInt, ByVal p_input As
     Return 0
     Return 0
 End Function
-Function J2MEKeyFactory__m_isRight_1__pO(ByVal this_ As LongInt, ByVal p_input As LongInt) As LongInt
+Function J2MEKeyFactory__m_isRight_1__pO__xInput(ByVal this_ As LongInt, ByVal p_input As LongInt) As LongInt
     Dim l_input As LongInt = p_input
     If jt(jb((l_input = jgetf_RIGHT(J2MEKeyFactory__uget_gameKeyFactory(this_))))) Then
         Return 1
@@ -143,7 +143,7 @@ Function J2MEKeyFactory__m_isRight_1__pO(ByVal this_ As LongInt, ByVal p_input A
     Return 0
     Return 0
 End Function
-Function J2MEKeyFactory__m_isEnter_1__pO(ByVal this_ As LongInt, ByVal p_input As LongInt) As LongInt
+Function J2MEKeyFactory__m_isEnter_1__pO__xInput(ByVal this_ As LongInt, ByVal p_input As LongInt) As LongInt
     Dim l_input As LongInt = p_input
     If jt(jb((l_input = jgetf_FIRE(J2MEKeyFactory__uget_gameKeyFactory(this_))))) Then
         Return 1

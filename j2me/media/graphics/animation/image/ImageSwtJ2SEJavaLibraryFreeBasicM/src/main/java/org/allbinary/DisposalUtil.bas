@@ -64,14 +64,14 @@ Function DisposalUtil__s_getInstance_0() As LongInt
     Return DisposalUtil__sget_instance()
     Return 0
 End Function
-Function DisposalUtil__m_disposeImage_1__pO(ByVal this_ As LongInt, ByVal p_image As LongInt) As LongInt
+Function DisposalUtil__m_disposeImage_1__pO__xImage(ByVal this_ As LongInt, ByVal p_image As LongInt) As LongInt
     Dim l_image As LongInt = p_image
     If jt(jb((l_image = 0))) Then
         Return 0
     End If
     If jt(jm_isMutable_0(l_image)) Then
         Dim l_mutableImage As LongInt = l_image
-        jm_disposeResource_1__hO(this_, jm_getImage_0(l_mutableImage))
+        jm_disposeResource_1__hO__xResource(this_, jm_getImage_0(l_mutableImage))
         If (jexc <> 0) Then
             Return 0
         End If
@@ -79,7 +79,7 @@ Function DisposalUtil__m_disposeImage_1__pO(ByVal this_ As LongInt, ByVal p_imag
     End If
     Return 0
 End Function
-Function DisposalUtil__m_disposeResource_1__pO(ByVal this_ As LongInt, ByVal p_resource As LongInt) As LongInt
+Function DisposalUtil__m_disposeResource_1__pO__xResource(ByVal this_ As LongInt, ByVal p_resource As LongInt) As LongInt
     Dim l_resource As LongInt = p_resource
     If jt(jnot(jm_isDisposed_0(l_resource))) Then
         jr_println(jgetf_CLOSE(DisposalUtil__uget_commonStrings(this_)))

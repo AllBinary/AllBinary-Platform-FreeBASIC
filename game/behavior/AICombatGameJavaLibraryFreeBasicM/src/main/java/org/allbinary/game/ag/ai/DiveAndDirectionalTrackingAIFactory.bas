@@ -43,11 +43,11 @@ Function DiveAndDirectionalTrackingAIFactory__new_0() As LongInt
     End If
     Return this_
 End Function
-Function DiveAndDirectionalTrackingAIFactory__m_getInstance_3__pOOO(ByVal this_ As LongInt, ByVal p_hashtable As LongInt, ByVal p_ownerLayerInterface As LongInt, ByVal p_gameInput As LongInt) As LongInt
+Function DiveAndDirectionalTrackingAIFactory__m_getInstance_3__pOOO__xABHashtable_AllBinaryLayer_GameInput(ByVal this_ As LongInt, ByVal p_hashtable As LongInt, ByVal p_ownerLayerInterface As LongInt, ByVal p_gameInput As LongInt) As LongInt
     Dim l_hashtable As LongInt = p_hashtable
     Dim l_ownerLayerInterface As LongInt = p_ownerLayerInterface
     Dim l_gameInput As LongInt = p_gameInput
-    Dim l_visitorCanBeNull As LongInt = jm_get_1__hO(l_hashtable, BasicAI__sget_AI_VISITOR())
+    Dim l_visitorCanBeNull As LongInt = jm_get_1__hO__xAny(l_hashtable, BasicAI__sget_AI_VISITOR())
     If (jexc <> 0) Then
         Return 0
     End If
@@ -65,7 +65,7 @@ Function DiveAndDirectionalTrackingAIFactory__m_getInstance_3__pOOO(ByVal this_ 
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_artificialIntelligenceInterface As LongInt = jm_getInstance_3__hOOO(BasicRandomAIFactory__new_0(), l_hashtable2, l_ownerLayerInterface, l_gameInput)
+    Dim l_artificialIntelligenceInterface As LongInt = jm_getInstance_3__hOOO__xABHashtable_AllBinaryLayer_GameInput(BasicRandomAIFactory__new_0(), l_hashtable2, l_ownerLayerInterface, l_gameInput)
     If (jexc <> 0) Then
         Return 0
     End If

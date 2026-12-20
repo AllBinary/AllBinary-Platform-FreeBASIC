@@ -119,7 +119,7 @@ Function GameCommandCanvas__init_4(ByVal this_ As LongInt, ByVal p_cmdListener A
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_initCommands_1__hO(this_, l_cmdListener)
+    jm_initCommands_1__hO__xCommandListener(this_, l_cmdListener)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -158,14 +158,14 @@ Function GameCommandCanvas__new_4(ByVal p_cmdListener As LongInt, ByVal p_name A
     End If
     Return this_
 End Function
-Function GameCommandCanvas__m_updateMeasurement_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function GameCommandCanvas__m_updateMeasurement_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Do
         Dim l_font As LongInt = jm_getFont_0(l_graphics)
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_putF_3__hSOS(GameCommandCanvas__uget_logUtil(this_), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START(GameCommandCanvas__uget_commonStrings(this_))), jgetf_FD_WIDTH(GameCommandCanvas__uget_canvasStrings(this_))), MyFontProcessor__s_defaultCharWidth_1__hO(l_font)), jgetf_FD_HEIGHT(GameCommandCanvas__uget_canvasStrings(this_))), jm_getHeight_0(l_font))), this_, jgetf_UPDATE_MEASUREMENT(GameCommandCanvas__uget_canvasStrings(this_)))
+        jm_putF_3__hSOS(GameCommandCanvas__uget_logUtil(this_), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START(GameCommandCanvas__uget_commonStrings(this_))), jgetf_FD_WIDTH(GameCommandCanvas__uget_canvasStrings(this_))), MyFontProcessor__s_defaultCharWidth_1__hO__xFont(l_font)), jgetf_FD_HEIGHT(GameCommandCanvas__uget_canvasStrings(this_))), jm_getHeight_0(l_font))), this_, jgetf_UPDATE_MEASUREMENT(GameCommandCanvas__uget_canvasStrings(this_)))
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -204,7 +204,7 @@ Function GameCommandCanvas__m_updateMeasurement_1__pO(ByVal this_ As LongInt, By
     End If
     Return 0
 End Function
-Function GameCommandCanvas__m_onEvent_1__pO(ByVal this_ As LongInt, ByVal p_eventObject As LongInt) As LongInt
+Function GameCommandCanvas__m_onEvent_1__pO__xAllBinaryEventObject(ByVal this_ As LongInt, ByVal p_eventObject As LongInt) As LongInt
     Dim l_eventObject As LongInt = p_eventObject
     ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this_)
     If (jexc <> 0) Then
@@ -212,7 +212,7 @@ Function GameCommandCanvas__m_onEvent_1__pO(ByVal this_ As LongInt, ByVal p_even
     End If
     Return 0
 End Function
-Function GameCommandCanvas__m_onDisplayChangeEvent_1__pO(ByVal this_ As LongInt, ByVal p_displayChangeEvent As LongInt) As LongInt
+Function GameCommandCanvas__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent(ByVal this_ As LongInt, ByVal p_displayChangeEvent As LongInt) As LongInt
     Dim l_displayChangeEvent As LongInt = p_displayChangeEvent
     jm_putF_3__hSOS(GameCommandCanvas__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START(GameCommandCanvas__uget_commonStrings(this_))), jm_toString_0(DisplayInfoSingleton__s_getInstance_0()))), this_, jgetf_ON_DISPLAY_CHANGE_EVENT(GameCommandCanvas__uget_canvasStrings(this_)))
     If (jexc <> 0) Then
@@ -221,7 +221,7 @@ Function GameCommandCanvas__m_onDisplayChangeEvent_1__pO(ByVal this_ As LongInt,
     GameCommandCanvas__uset_myFontProcessor(this_, GameCommandCanvas__uget_updateMyFontProcessor(this_))
     Return 0
 End Function
-Function GameCommandCanvas__m_initCommands_1__pO(ByVal this_ As LongInt, ByVal p_cmdListener As LongInt) As LongInt
+Function GameCommandCanvas__m_initCommands_1__pO__xCommandListener(ByVal this_ As LongInt, ByVal p_cmdListener As LongInt) As LongInt
     Dim l_cmdListener As LongInt = p_cmdListener
     jm_removeAllCommands_0(this_)
     If (jexc <> 0) Then
@@ -231,7 +231,7 @@ Function GameCommandCanvas__m_initCommands_1__pO(ByVal this_ As LongInt, ByVal p
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setCommandListener_1__hO(this_, l_cmdListener)
+    jm_setCommandListener_1__hO__xCommandListener(this_, l_cmdListener)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -244,7 +244,7 @@ Function GameCommandCanvas__m_initMenu_0(ByVal this_ As LongInt) As LongInt
     End If
     GameCommandCanvas__uset_menuForm(this_, l_form)
     If jt(jb((l_form <> ScrollSelectionFormNoneFactory__s_getInstance_0()))) Then
-        jm_setMenuInputProcessor_1__hO(this_, ImmediateCommandFormInputProcessor__new_4(BasicArrayListD__new_0(), ((-1)), this_, l_form))
+        jm_setMenuInputProcessor_1__hO__xImmediateCommandFormInputProcessor(this_, ImmediateCommandFormInputProcessor__new_4(BasicArrayListD__new_0(), ((-1)), this_, l_form))
         If (jexc <> 0) Then
             Return 0
         End If
@@ -409,11 +409,11 @@ Function GameCommandCanvas__m_addGameKeyEvent_3__pIIZ(ByVal this_ As LongInt, By
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_fireEvent_1__hO(GameCommandCanvas__uget_downGameKeyEventHandler(this_), l_gameKeyEvent)
+            jm_fireEvent_1__hO__xGameKeyEvent(GameCommandCanvas__uget_downGameKeyEventHandler(this_), l_gameKeyEvent)
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_fireEvent_1__hO(jm_getInstanceForDevice_1__hI(GameCommandCanvas__uget_downGameKeyEventHandler(this_), l_deviceId), l_gameKeyEvent)
+            jm_fireEvent_1__hO__xGameKeyEvent(jm_getInstanceForDevice_1__hI(GameCommandCanvas__uget_downGameKeyEventHandler(this_), l_deviceId), l_gameKeyEvent)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -452,11 +452,11 @@ Function GameCommandCanvas__m_removeGameKeyEvent_3__pIIZ(ByVal this_ As LongInt,
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_fireEvent_1__hO(GameCommandCanvas__uget_upGameKeyEventHandler(this_), l_gameKeyEvent)
+            jm_fireEvent_1__hO__xGameKeyEvent(GameCommandCanvas__uget_upGameKeyEventHandler(this_), l_gameKeyEvent)
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_fireEvent_1__hO(jm_getInstanceForDevice_1__hI(GameCommandCanvas__uget_upGameKeyEventHandler(this_), l_deviceId), l_gameKeyEvent)
+            jm_fireEvent_1__hO__xGameKeyEvent(jm_getInstanceForDevice_1__hI(GameCommandCanvas__uget_upGameKeyEventHandler(this_), l_deviceId), l_gameKeyEvent)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -481,13 +481,13 @@ Function GameCommandCanvas__m_removeGameKeyEvent_3__pIIZ(ByVal this_ As LongInt,
     End If
     Return 0
 End Function
-Function GameCommandCanvas__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function GameCommandCanvas__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
-    jm_process_1__hO(GameCommandCanvas__uget_myFontProcessor(this_), l_graphics)
+    jm_process_1__hO__xGraphics(GameCommandCanvas__uget_myFontProcessor(this_), l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_paint_1__hO(GameCommandCanvas__uget_menuPaintable(this_), l_graphics)
+    jm_paint_1__hO__xGraphics(GameCommandCanvas__uget_menuPaintable(this_), l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -497,7 +497,7 @@ Function GameCommandCanvas__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphi
     End If
     Return 0
 End Function
-Function GameCommandCanvas__m_setMenuInputProcessor_1__pO(ByVal this_ As LongInt, ByVal p_menuInputProcessor As LongInt) As LongInt
+Function GameCommandCanvas__m_setMenuInputProcessor_1__pO__xBasicMenuInputProcessor(ByVal this_ As LongInt, ByVal p_menuInputProcessor As LongInt) As LongInt
     Dim l_menuInputProcessor As LongInt = p_menuInputProcessor
     GameCommandCanvas__uset_menuInputProcessor(this_, l_menuInputProcessor)
     Return 0

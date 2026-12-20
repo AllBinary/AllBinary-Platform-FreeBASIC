@@ -34,11 +34,11 @@ Function InventoryTag__init_0(ByVal this_ As LongInt) As LongInt
         Return 0
     End If
     InventoryTag__initFields(this_)
-    jm_setTagHelperFactory_1__hO(this_, InventoryHelperFactory__new_0())
+    jm_setTagHelperFactory_1__hO__xInventoryHelperFactory(this_, InventoryHelperFactory__new_0())
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setTagRequestHelperFactory_1__hO(this_, InventoryRequestHelperFactory__new_0())
+    jm_setTagRequestHelperFactory_1__hO__xInventoryRequestHelperFactory(this_, InventoryRequestHelperFactory__new_0())
     If (jexc <> 0) Then
         Return 0
     End If
@@ -71,7 +71,7 @@ Function InventoryTag__m_doStartTag_0(ByVal this_ As LongInt) As LongInt
                     If (jexc <> 0) Then
                         Exit Do
                     End If
-                    jm_put_2__hSO(jm_getPropertiesHashMap_0(this_), AbTagData__sget_PARENT(), l_parentTag)
+                    jm_put_2__hSO__xString_Tag(jm_getPropertiesHashMap_0(this_), AbTagData__sget_PARENT(), l_parentTag)
                     If (jexc <> 0) Then
                         Exit Do
                     End If

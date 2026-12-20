@@ -73,12 +73,12 @@ Function VectorRotationGenerator__new_0() As LongInt
     End If
     Return this_
 End Function
-Function VectorRotationGenerator__m_getInstance_1__pO(ByVal this_ As LongInt, ByVal p_vectorRotationInfo As LongInt) As LongInt
+Function VectorRotationGenerator__m_getInstance_1__pO__xVectorInfo(ByVal this_ As LongInt, ByVal p_vectorRotationInfo As LongInt) As LongInt
     Dim l_vectorRotationInfo As LongInt = p_vectorRotationInfo
     Return jm_getInstanceFrames_4__hIIUI(this_, jm_getWidth_0(l_vectorRotationInfo), jm_getHeight_0(l_vectorRotationInfo), jm_getPoints_0(l_vectorRotationInfo), jm_getTotalFrames_0(l_vectorRotationInfo))
     Return 0
 End Function
-Function VectorRotationGenerator__m_getInstanceFrames_4__pIIAI(ByVal this_ As LongInt, ByVal p_width As LongInt, ByVal p_height As LongInt, ByVal p_points As LongInt, ByVal p_frames As LongInt) As LongInt
+Function VectorRotationGenerator__m_getInstanceFrames_4__pIIAI__xint_int_intAA_int(ByVal this_ As LongInt, ByVal p_width As LongInt, ByVal p_height As LongInt, ByVal p_points As LongInt, ByVal p_frames As LongInt) As LongInt
     Dim l_width As LongInt = p_width
     Dim l_height As LongInt = p_height
     Dim l_points As LongInt = p_points
@@ -130,7 +130,7 @@ Function VectorRotationGenerator__m_getInstanceFrames_4__pIIAI(ByVal this_ As Lo
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_newPoints As LongInt = jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI(VectorRotationGenerator__uget_vectorAnimationUtil(this_), l_pointsBasicArrayList, jm_size_0(l_pointBasicArrayList))
+        Dim l_newPoints As LongInt = jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI__xBasicArrayList_int(VectorRotationGenerator__uget_vectorAnimationUtil(this_), l_pointsBasicArrayList, jm_size_0(l_pointBasicArrayList))
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -155,7 +155,7 @@ Function VectorRotationGenerator__m_getInstanceFrames_4__pIIAI(ByVal this_ As Lo
     End If
     Return 0
 End Function
-Function VectorRotationGenerator__m_getListAtAngle_4__pIIOO(ByVal this_ As LongInt, ByVal p_width As LongInt, ByVal p_height As LongInt, ByVal p_pointBasicArrayList As LongInt, ByVal p_angle As LongInt) As LongInt
+Function VectorRotationGenerator__m_getListAtAngle_4__pIIOO__xint_int_BasicArrayList_Angle(ByVal this_ As LongInt, ByVal p_width As LongInt, ByVal p_height As LongInt, ByVal p_pointBasicArrayList As LongInt, ByVal p_angle As LongInt) As LongInt
     Dim l_width As LongInt = p_width
     Dim l_height As LongInt = p_height
     Dim l_pointBasicArrayList As LongInt = p_pointBasicArrayList
@@ -172,7 +172,7 @@ Function VectorRotationGenerator__m_getListAtAngle_4__pIIOO(ByVal this_ As LongI
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_rotateToAngle_1__hO(l_graphicsPipe, l_angle)
+    jm_rotateToAngle_1__hO__xAngle(l_graphicsPipe, l_angle)
     If (jexc <> 0) Then
         Return 0
     End If

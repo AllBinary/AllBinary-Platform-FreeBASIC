@@ -59,11 +59,11 @@ Function ActivityFractureUtilAPI1__s_getInstance_0() As LongInt
     Return ActivityFractureUtilAPI1__sget_instance()
     Return 0
 End Function
-Function ActivityFractureUtilAPI1__m_process_1__pO(ByVal this_ As LongInt, ByVal p_activity As LongInt) As LongInt
+Function ActivityFractureUtilAPI1__m_process_1__pO__xActivity(ByVal this_ As LongInt, ByVal p_activity As LongInt) As LongInt
     Dim l_activity As LongInt = p_activity
     Return 0
 End Function
-Function ActivityFractureUtilAPI1__m_setFullScreen_1__pO(ByVal this_ As LongInt, ByVal p_activity As LongInt) As LongInt
+Function ActivityFractureUtilAPI1__m_setFullScreen_1__pO__xActivity(ByVal this_ As LongInt, ByVal p_activity As LongInt) As LongInt
     Dim l_activity As LongInt = p_activity
     jm_setFlags_2__hUU(jm_getWindow_0(l_activity), jgetf_FLAG_FULLSCREEN(WindowManager__sget_LayoutParams()), jgetf_FLAG_FULLSCREEN(WindowManager__sget_LayoutParams()))
     If (jexc <> 0) Then

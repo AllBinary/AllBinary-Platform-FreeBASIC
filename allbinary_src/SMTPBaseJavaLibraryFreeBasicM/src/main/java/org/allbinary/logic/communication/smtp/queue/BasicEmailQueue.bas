@@ -81,22 +81,22 @@ Function BasicEmailQueue__s_getInstance_0() As LongInt
     Return BasicEmailQueue__sget_basicEmailQueue()
     Return 0
 End Function
-Function BasicEmailQueue__m_offer_1__pO(ByVal this_ As LongInt, ByVal p_emailInterface As LongInt) As LongInt
+Function BasicEmailQueue__m_offer_1__pO__xEmailInterface(ByVal this_ As LongInt, ByVal p_emailInterface As LongInt) As LongInt
     Dim l_emailInterface As LongInt = p_emailInterface
-    jm_offer_1__hO(this_, l_emailInterface)
+    jm_offer_1__hO__xAny(this_, l_emailInterface)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_post_1__hO(this_, l_emailInterface)
+    jm_post_1__hO__xEmailInterface(this_, l_emailInterface)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 1
     Return 0
 End Function
-Function BasicEmailQueue__m_remove_1__pO(ByVal this_ As LongInt, ByVal p_emailInterface As LongInt) As LongInt
+Function BasicEmailQueue__m_remove_1__pO__xEmailInterface(ByVal this_ As LongInt, ByVal p_emailInterface As LongInt) As LongInt
     Dim l_emailInterface As LongInt = p_emailInterface
-    jm_remove_1__hO(this_, l_emailInterface)
+    jm_remove_1__hO__xAny(this_, l_emailInterface)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -106,10 +106,10 @@ Function BasicEmailQueue__m_remove_0(ByVal this_ As LongInt) As LongInt
     Return 0
     Return 0
 End Function
-Function BasicEmailQueue__m_post_1__pO(ByVal this_ As LongInt, ByVal p_emailInterface As LongInt) As LongInt
+Function BasicEmailQueue__m_post_1__pO__xEmailInterface(ByVal this_ As LongInt, ByVal p_emailInterface As LongInt) As LongInt
     Dim l_emailInterface As LongInt = p_emailInterface
-    If jt(jm_send_1__hO(this_, l_emailInterface)) Then
-        jm_remove_1__hO(this_, l_emailInterface)
+    If jt(jm_send_1__hO__xEmailInterface(this_, l_emailInterface)) Then
+        jm_remove_1__hO__xEmailInterface(this_, l_emailInterface)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -127,12 +127,12 @@ Function BasicEmailQueue__m_processAllUnsent_0(ByVal this_ As LongInt) As LongIn
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N69105 As Boolean = True
+        Dim jfirst_N69207 As Boolean = True
         Do
-            If (Not jfirst_N69105) Then
+            If (Not jfirst_N69207) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N69105 = False
+            jfirst_N69207 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -140,8 +140,8 @@ Function BasicEmailQueue__m_processAllUnsent_0(ByVal this_ As LongInt) As LongIn
             If (jexc <> 0) Then
                 Exit Do
             End If
-            If jt(jm_send_1__hO(this_, l_emailInterface)) Then
-                jm_remove_1__hO(this_, l_emailInterface)
+            If jt(jm_send_1__hO__xEmailInterface(this_, l_emailInterface)) Then
+                jm_remove_1__hO__xEmailInterface(this_, l_emailInterface)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -157,7 +157,7 @@ Function BasicEmailQueue__m_processAllUnsent_0(ByVal this_ As LongInt) As LongIn
     End If
     Return 0
 End Function
-Function BasicEmailQueue__m_send_1__pO(ByVal this_ As LongInt, ByVal p_emailInterface As LongInt) As LongInt
+Function BasicEmailQueue__m_send_1__pO__xEmailInterface(ByVal this_ As LongInt, ByVal p_emailInterface As LongInt) As LongInt
     Dim l_emailInterface As LongInt = p_emailInterface
     Do
         If jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()))) Then

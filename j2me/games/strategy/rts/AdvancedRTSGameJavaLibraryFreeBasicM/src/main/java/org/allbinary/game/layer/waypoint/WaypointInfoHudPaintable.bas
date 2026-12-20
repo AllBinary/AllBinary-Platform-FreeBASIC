@@ -53,9 +53,9 @@ Function WaypointInfoHudPaintable__new_0() As LongInt
     End If
     Return this_
 End Function
-Function WaypointInfoHudPaintable__m_updateMeasurement_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function WaypointInfoHudPaintable__m_updateMeasurement_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
-    SelectionHudPaintable__m_updateMeasurement_1__hO(this_, l_graphics)
+    SelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics(this_, l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -85,7 +85,7 @@ Function WaypointInfoHudPaintable__m_updateSelectionInfo_0(ByVal this_ As LongIn
     End If
     Return 0
 End Function
-Function WaypointInfoHudPaintable__m_setRtsLayer_1__pO(ByVal this_ As LongInt, ByVal p_rtsLayer As LongInt) As LongInt
+Function WaypointInfoHudPaintable__m_setRtsLayer_1__pO__xRTSLayer(ByVal this_ As LongInt, ByVal p_rtsLayer As LongInt) As LongInt
     Dim l_rtsLayer As LongInt = p_rtsLayer
     WaypointInfoHudPaintable__uset_rtsLayerP(this_, l_rtsLayer)
     Return 0
@@ -94,13 +94,13 @@ Function WaypointInfoHudPaintable__m_getRtsLayer_0(ByVal this_ As LongInt) As Lo
     Return WaypointInfoHudPaintable__uget_rtsLayerP(this_)
     Return 0
 End Function
-Function WaypointInfoHudPaintable__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function WaypointInfoHudPaintable__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
-    SelectionHudPaintable__m_paint_1__hO(this_, l_graphics)
+    SelectionHudPaintable__m_paint_1__hO__xGraphics(this_, l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_paint_2__hOI(WaypointInfoHudPaintable__uget_keyvalueDrawString(this_), l_graphics, WaypointInfoHudPaintable__uget_textLine2Y(this_))
+    jm_paint_2__hOI__xGraphics_int(WaypointInfoHudPaintable__uget_keyvalueDrawString(this_), l_graphics, WaypointInfoHudPaintable__uget_textLine2Y(this_))
     If (jexc <> 0) Then
         Return 0
     End If

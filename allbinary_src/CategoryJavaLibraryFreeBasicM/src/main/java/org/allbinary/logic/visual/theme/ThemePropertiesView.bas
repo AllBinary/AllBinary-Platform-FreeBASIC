@@ -47,7 +47,7 @@ Function ThemePropertiesView__new_1(ByVal p_themeInterface As LongInt) As LongIn
     End If
     Return this_
 End Function
-Function ThemePropertiesView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function ThemePropertiesView__m_toXmlNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Dim l_node As LongInt = ModDomHelper__s_createNameValueNodes_3__hOSU(l_document, jgetf_NAME(ThemeData__s_getInstance_0()), jm_toHashMap_0(ThemePropertiesView__uget_themeInterface(this_)))
     If (jexc <> 0) Then

@@ -106,7 +106,7 @@ Function GameKeyCompleteMotionGestureInputEvent__m_update_0(ByVal this_ As LongI
     End If
     Return 0
 End Function
-Function GameKeyCompleteMotionGestureInputEvent__m_setGameKeyEvent_1__pO(ByVal this_ As LongInt, ByVal p_gameKeyEvent As LongInt) As LongInt
+Function GameKeyCompleteMotionGestureInputEvent__m_setGameKeyEvent_1__pO__xGameKeyEvent(ByVal this_ As LongInt, ByVal p_gameKeyEvent As LongInt) As LongInt
     Dim l_gameKeyEvent As LongInt = p_gameKeyEvent
     GameKeyCompleteMotionGestureInputEvent__uset_gameKeyEvent(this_, l_gameKeyEvent)
     Return 0
@@ -115,7 +115,7 @@ Function GameKeyCompleteMotionGestureInputEvent__m_getGameKeyEvent_0(ByVal this_
     Return GameKeyCompleteMotionGestureInputEvent__uget_gameKeyEvent(this_)
     Return 0
 End Function
-Function GameKeyCompleteMotionGestureInputEvent__m_setGameKey_1__pO(ByVal this_ As LongInt, ByVal p_gameKey As LongInt) As LongInt
+Function GameKeyCompleteMotionGestureInputEvent__m_setGameKey_1__pO__xGameKey(ByVal this_ As LongInt, ByVal p_gameKey As LongInt) As LongInt
     Dim l_gameKey As LongInt = p_gameKey
     GameKeyCompleteMotionGestureInputEvent__uset_gameKey(this_, l_gameKey)
     Return 0

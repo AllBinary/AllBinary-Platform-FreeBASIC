@@ -59,7 +59,7 @@ Function ModifierBaseProcessor__s_getInstance_0() As LongInt
     Return ModifierBaseProcessor__sget_instance()
     Return 0
 End Function
-Function ModifierBaseProcessor__m_updateColor_5__pOOOIO(ByVal this_ As LongInt, ByVal p_imageModifierUtil As LongInt, ByVal p_originalImage As LongInt, ByVal p_imageToShow As LongInt, ByVal p_index As LongInt, ByVal p_basicColor As LongInt) As LongInt
+Function ModifierBaseProcessor__m_updateColor_5__pOOOIO__xImageModifierUtil_Image_Image_int_BasicColor(ByVal this_ As LongInt, ByVal p_imageModifierUtil As LongInt, ByVal p_originalImage As LongInt, ByVal p_imageToShow As LongInt, ByVal p_index As LongInt, ByVal p_basicColor As LongInt) As LongInt
     Dim l_imageModifierUtil As LongInt = p_imageModifierUtil
     Dim l_originalImage As LongInt = p_originalImage
     Dim l_imageToShow As LongInt = p_imageToShow
@@ -67,7 +67,7 @@ Function ModifierBaseProcessor__m_updateColor_5__pOOOIO(ByVal this_ As LongInt, 
     Dim l_basicColor As LongInt = p_basicColor
     Return 0
 End Function
-Function ModifierBaseProcessor__m_updateAlpha_5__pOOOII(ByVal this_ As LongInt, ByVal p_imageModifierUtil As LongInt, ByVal p_originalImage As LongInt, ByVal p_imageToShow As LongInt, ByVal p_index As LongInt, ByVal p_alpha As LongInt) As LongInt
+Function ModifierBaseProcessor__m_updateAlpha_5__pOOOII__xImageModifierUtil_Image_Image_int_int(ByVal this_ As LongInt, ByVal p_imageModifierUtil As LongInt, ByVal p_originalImage As LongInt, ByVal p_imageToShow As LongInt, ByVal p_index As LongInt, ByVal p_alpha As LongInt) As LongInt
     Dim l_imageModifierUtil As LongInt = p_imageModifierUtil
     Dim l_originalImage As LongInt = p_originalImage
     Dim l_imageToShow As LongInt = p_imageToShow

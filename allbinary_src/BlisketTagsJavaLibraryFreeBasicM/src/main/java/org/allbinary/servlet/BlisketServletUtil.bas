@@ -59,7 +59,7 @@ Function BlisketServletUtil__s_getInstance_0() As LongInt
     Return BlisketServletUtil__sget_instance()
     Return 0
 End Function
-Function BlisketServletUtil__m_init_1__pO(ByVal this_ As LongInt, ByVal p_request As LongInt) As LongInt
+Function BlisketServletUtil__m_init_1__pO__xHttpServletRequest(ByVal this_ As LongInt, ByVal p_request As LongInt) As LongInt
     Dim l_request As LongInt = p_request
     Dim l_urlGlobals As LongInt = AppUrlGlobals__new_0()
     If (jexc <> 0) Then
@@ -69,7 +69,7 @@ Function BlisketServletUtil__m_init_1__pO(ByVal this_ As LongInt, ByVal p_reques
     If (jexc <> 0) Then
         Return 0
     End If
-    URLGLOBALS__s_init_1__hO(l_urlGlobals)
+    URLGLOBALS__s_init_1__hO__xAppUrlGlobals(l_urlGlobals)
     If (jexc <> 0) Then
         Return 0
     End If

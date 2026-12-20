@@ -69,7 +69,7 @@ Function PathAnimation__new_2(ByVal p_pathFindingLayer As LongInt, ByVal p_lineP
     End If
     Return this_
 End Function
-Function PathAnimation__m_setAllBinaryGameLayerManager_1__pO(ByVal this_ As LongInt, ByVal p_allBinaryGameLayerManager As LongInt) As LongInt
+Function PathAnimation__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager(ByVal this_ As LongInt, ByVal p_allBinaryGameLayerManager As LongInt) As LongInt
     Dim l_allBinaryGameLayerManager As LongInt = p_allBinaryGameLayerManager
     PathAnimation__uset_allBinaryGameLayerManagerP(this_, l_allBinaryGameLayerManager)
     Return 0
@@ -77,7 +77,7 @@ End Function
 Function PathAnimation__m_nextFrame_0(ByVal this_ As LongInt) As LongInt
     Return 0
 End Function
-Function PathAnimation__m_paintXY_3__pOII(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
+Function PathAnimation__m_paintXY_3__pOII__xGraphics_int_int(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_x As LongInt = p_x
     Dim l_y As LongInt = p_y
@@ -115,12 +115,12 @@ Function PathAnimation__m_paintXY_3__pOII(ByVal this_ As LongInt, ByVal p_graphi
                 Dim l_start As LongInt = ji((l_size - 2))
                 Scope
                     Dim l_index As LongInt = 0
-                    Dim jfirst_N76923 As Boolean = True
+                    Dim jfirst_N76938 As Boolean = True
                     Do
-                        If (Not jfirst_N76923) Then
+                        If (Not jfirst_N76938) Then
                             l_index = ji((l_index + 1))
                         End If
-                        jfirst_N76923 = False
+                        jfirst_N76938 = False
                         If (Not jt(jb((l_index < ji((l_size - 1)))))) Then
                             Exit Do
                         End If
@@ -133,7 +133,7 @@ Function PathAnimation__m_paintXY_3__pOII(ByVal this_ As LongInt, ByVal p_graphi
                             If (jexc <> 0) Then
                                 Exit Do
                             End If
-                        ElseIf jt(jm_isVisited_1__hO(l_geographicMapCellHistory, l_geographicMapCellPosition)) Then
+                        ElseIf jt(jm_isVisited_1__hO__xGeographicMapCellPosition(l_geographicMapCellHistory, l_geographicMapCellPosition)) Then
                             jm_setBasicColorP_1__hO(this_, PathAnimation__uget_endColor(this_))
                             If (jexc <> 0) Then
                                 Exit Do
@@ -168,7 +168,7 @@ Function PathAnimation__m_paintXY_3__pOII(ByVal this_ As LongInt, ByVal p_graphi
                         If (jexc <> 0) Then
                             Exit Do
                         End If
-                        jm_paint_4__hOOOO(PathAnimation__uget_linePathAnimation(this_), l_graphics, l_point, l_nextPoint, l_tiledLayer)
+                        jm_paint_4__hOOOO__xGraphics_GPoint_GPoint_AllBinaryTiledLayer(PathAnimation__uget_linePathAnimation(this_), l_graphics, l_point, l_nextPoint, l_tiledLayer)
                         If (jexc <> 0) Then
                             Exit Do
                         End If

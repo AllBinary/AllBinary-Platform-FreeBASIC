@@ -50,19 +50,19 @@ Function FontDebugBase__s_getInstance_0() As LongInt
     Return FontDebugBase__sget_instanceBase()
     Return 0
 End Function
-Function FontDebugBase__m_debugMetrics_4__pODOO(ByVal this_ As LongInt, ByVal p_currentFont As LongInt, ByVal p_convertedTextSize As LongInt, ByVal p_displayMetrics As LongInt, ByVal p_stringBuffer As LongInt) As LongInt
+Function FontDebugBase__m_debugMetrics_4__pODOO__xFont_float_Any_StringMaker(ByVal this_ As LongInt, ByVal p_currentFont As LongInt, ByVal p_convertedTextSize As LongInt, ByVal p_displayMetrics As LongInt, ByVal p_stringBuffer As LongInt) As LongInt
     Dim l_currentFont As LongInt = p_currentFont
     Dim l_convertedTextSize As LongInt = p_convertedTextSize
     Dim l_displayMetrics As LongInt = p_displayMetrics
     Dim l_stringBuffer As LongInt = p_stringBuffer
     Return 0
 End Function
-Function FontDebugBase__m_debugDpi_2__pIO(ByVal this_ As LongInt, ByVal p_densityDpi As LongInt, ByVal p_stringBuffer As LongInt) As LongInt
+Function FontDebugBase__m_debugDpi_2__pIO__xint_StringMaker(ByVal this_ As LongInt, ByVal p_densityDpi As LongInt, ByVal p_stringBuffer As LongInt) As LongInt
     Dim l_densityDpi As LongInt = p_densityDpi
     Dim l_stringBuffer As LongInt = p_stringBuffer
     Return 0
 End Function
-Function FontDebugBase__m_debugDimension_4__pODIO(ByVal this_ As LongInt, ByVal p_currentFont As LongInt, ByVal p_convertedTextSize As LongInt, ByVal p_longestDimensionTotalPixels As LongInt, ByVal p_stringBuffer As LongInt) As LongInt
+Function FontDebugBase__m_debugDimension_4__pODIO__xFont_float_int_StringMaker(ByVal this_ As LongInt, ByVal p_currentFont As LongInt, ByVal p_convertedTextSize As LongInt, ByVal p_longestDimensionTotalPixels As LongInt, ByVal p_stringBuffer As LongInt) As LongInt
     Dim l_currentFont As LongInt = p_currentFont
     Dim l_convertedTextSize As LongInt = p_convertedTextSize
     Dim l_longestDimensionTotalPixels As LongInt = p_longestDimensionTotalPixels

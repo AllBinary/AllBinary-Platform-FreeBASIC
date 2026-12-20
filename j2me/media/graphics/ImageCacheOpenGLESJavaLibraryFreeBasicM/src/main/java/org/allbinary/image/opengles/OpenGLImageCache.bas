@@ -69,23 +69,23 @@ Function OpenGLImageCache__new_0() As LongInt
     End If
     Return this_
 End Function
-Function OpenGLImageCache__m_addListener_1__pO(ByVal this_ As LongInt, ByVal p_renderer As LongInt) As LongInt
+Function OpenGLImageCache__m_addListener_1__pO__xAny(ByVal this_ As LongInt, ByVal p_renderer As LongInt) As LongInt
     Dim l_renderer As LongInt = p_renderer
     OpenGLImageCache__uset_renderer(this_, l_renderer)
     Return 0
 End Function
-Function OpenGLImageCache__m_update_1__pO(ByVal this_ As LongInt, ByVal p_gl As LongInt) As LongInt
+Function OpenGLImageCache__m_update_1__pO__xGL10(ByVal this_ As LongInt, ByVal p_gl As LongInt) As LongInt
     Dim l_gl As LongInt = p_gl
     OpenGLImageCache__uset_gl(this_, l_gl)
     Scope
         Scope
             Dim l_index As LongInt = ji((jm_size_0(OpenGLImageCache__uget_list(this_)) - 1))
-            Dim jfirst_N77471 As Boolean = True
+            Dim jfirst_N77576 As Boolean = True
             Do
-                If (Not jfirst_N77471) Then
+                If (Not jfirst_N77576) Then
                     l_index = ji((l_index - 1))
                 End If
-                jfirst_N77471 = False
+                jfirst_N77576 = False
                 If (Not jt(jb((l_index >= 0)))) Then
                     Exit Do
                 End If
@@ -94,7 +94,7 @@ Function OpenGLImageCache__m_update_1__pO(ByVal this_ As LongInt, ByVal p_gl As 
                     Exit Do
                 End If
                 If jt(jb((l_openGLESImage <> OpenGLESImage__sget_NULL_OPENGL_IMAGE()))) Then
-                    jm_set_1__hO(l_openGLESImage, l_gl)
+                    jm_set_1__hO__xGL10(l_openGLESImage, l_gl)
                     If (jexc <> 0) Then
                         Exit Do
                     End If
@@ -124,13 +124,13 @@ Function OpenGLImageCache__m_createImage_3__pSII(ByVal this_ As LongInt, ByVal p
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_image As LongInt = jm_encapsulate_1__hO(OpenGLImageCache__uget_preResourceImageUtil(this_), l_image2)
+    Dim l_image As LongInt = jm_encapsulate_1__hO__xImage(OpenGLImageCache__uget_preResourceImageUtil(this_), l_image2)
     If (jexc <> 0) Then
         Return 0
     End If
     Scope
         If jt(jb((l_image <> NullImage__sget_NULL_IMAGE()))) Then
-            jm_add_1__hO(OpenGLImageCache__uget_list(this_), l_image)
+            jm_add_1__hO__xImage(OpenGLImageCache__uget_list(this_), l_image)
             If (jexc <> 0) Then
                 Return 0
             End If
@@ -139,20 +139,20 @@ Function OpenGLImageCache__m_createImage_3__pSII(ByVal this_ As LongInt, ByVal p
     Return l_image
     Return 0
 End Function
-Function OpenGLImageCache__m_createImageFromInputStream_2__pOO(ByVal this_ As LongInt, ByVal p_key As LongInt, ByVal p_inputStream As LongInt) As LongInt
+Function OpenGLImageCache__m_createImageFromInputStream_2__pOO__xAny_InputStream(ByVal this_ As LongInt, ByVal p_key As LongInt, ByVal p_inputStream As LongInt) As LongInt
     Dim l_key As LongInt = p_key
     Dim l_inputStream As LongInt = p_inputStream
-    Dim l_cachedImage As LongInt = jm_getWithKey_1__hO(OpenGLImageCache__uget_imageCache(this_), l_key)
+    Dim l_cachedImage As LongInt = jm_getWithKey_1__hO__xAny(OpenGLImageCache__uget_imageCache(this_), l_key)
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_image As LongInt = jm_encapsulate_1__hO(OpenGLImageCache__uget_preResourceImageUtil(this_), l_cachedImage)
+    Dim l_image As LongInt = jm_encapsulate_1__hO__xImage(OpenGLImageCache__uget_preResourceImageUtil(this_), l_cachedImage)
     If (jexc <> 0) Then
         Return 0
     End If
     Scope
         If jt(jb((l_image <> NullImage__sget_NULL_IMAGE()))) Then
-            jm_add_1__hO(OpenGLImageCache__uget_list(this_), l_image)
+            jm_add_1__hO__xImage(OpenGLImageCache__uget_list(this_), l_image)
             If (jexc <> 0) Then
                 Return 0
             End If
@@ -165,22 +165,22 @@ Function OpenGLImageCache__m_getGlP_0(ByVal this_ As LongInt) As LongInt
     Return OpenGLImageCache__uget_gl(this_)
     Return 0
 End Function
-Function OpenGLImageCache__m_init_1__pO(ByVal this_ As LongInt, ByVal p_image As LongInt) As LongInt
+Function OpenGLImageCache__m_init_1__pO__xImage(ByVal this_ As LongInt, ByVal p_image As LongInt) As LongInt
     Dim l_image As LongInt = p_image
     Do
         Scope
-            If jt(jm_contains_1__hO(OpenGLImageCache__uget_list(this_), l_image)) Then
+            If jt(jm_contains_1__hO__xImage(OpenGLImageCache__uget_list(this_), l_image)) Then
                 jthrow(RuntimeException__new_0())
                 If (jexc <> 0) Then
                     Exit Do
                 End If
             End If
-            jm_add_1__hO(OpenGLImageCache__uget_list(this_), l_image)
+            jm_add_1__hO__xImage(OpenGLImageCache__uget_list(this_), l_image)
             If (jexc <> 0) Then
                 Exit Do
             End If
         End Scope
-        jm_add_1__hO(OpenGLImageCache__uget_renderer(this_), l_image)
+        jm_add_1__hO__xImage(OpenGLImageCache__uget_renderer(this_), l_image)
         If (jexc <> 0) Then
             Exit Do
         End If

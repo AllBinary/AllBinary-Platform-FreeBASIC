@@ -36,11 +36,11 @@ Function PixelDelta__init_2(ByVal this_ As LongInt, ByVal p_point As LongInt, By
         Return 0
     End If
     PixelDelta__initFields(this_)
-    jm_setPoint_1__hO(this_, l_point)
+    jm_setPoint_1__hO__xGPoint(this_, l_point)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setColorDelta_1__hO(this_, l_colorDelta)
+    jm_setColorDelta_1__hO__xColorDelta(this_, l_colorDelta)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -67,14 +67,14 @@ Function PixelDelta__s_getKey_2__pOO(ByVal p_point As LongInt, ByVal p_colorDelt
     PixelDelta__clinit()
     Dim l_point As LongInt = p_point
     Dim l_colorDelta As LongInt = p_colorDelta
-    Return jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(StringMaker__new_0(), jm_hashCode_1__hO(TsUtil__s_getInstance_0(), l_point)), jgetf_UNDERSCORE(CommonSeps__s_getInstance_0())), jm_toString_0(jm_getKey_0(l_colorDelta))))
+    Return jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(StringMaker__new_0(), jm_hashCode_1__hO__xGPoint(TsUtil__s_getInstance_0(), l_point)), jgetf_UNDERSCORE(CommonSeps__s_getInstance_0())), jm_toString_0(jm_getKey_0(l_colorDelta))))
     Return 0
 End Function
 Function PixelDelta__m_getPoint_0(ByVal this_ As LongInt) As LongInt
     Return PixelDelta__uget_point(this_)
     Return 0
 End Function
-Function PixelDelta__m_setPoint_1__pO(ByVal this_ As LongInt, ByVal p_point As LongInt) As LongInt
+Function PixelDelta__m_setPoint_1__pO__xGPoint(ByVal this_ As LongInt, ByVal p_point As LongInt) As LongInt
     Dim l_point As LongInt = p_point
     PixelDelta__uset_point(this_, l_point)
     Return 0
@@ -83,7 +83,7 @@ Function PixelDelta__m_getColorDelta_0(ByVal this_ As LongInt) As LongInt
     Return PixelDelta__uget_colorDelta(this_)
     Return 0
 End Function
-Function PixelDelta__m_setColorDelta_1__pO(ByVal this_ As LongInt, ByVal p_colorDelta As LongInt) As LongInt
+Function PixelDelta__m_setColorDelta_1__pO__xColorDelta(ByVal this_ As LongInt, ByVal p_colorDelta As LongInt) As LongInt
     Dim l_colorDelta As LongInt = p_colorDelta
     PixelDelta__uset_colorDelta(this_, l_colorDelta)
     Return 0

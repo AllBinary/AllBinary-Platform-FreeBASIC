@@ -94,7 +94,7 @@ Function NullShaderComposite_1__new_9(ByVal p_jouter As LongInt, ByVal a1 As Lon
     End If
     Return this_
 End Function
-Function NullShaderComposite_1__m_init_1__pO(ByVal this_ As LongInt, ByVal p_gl As LongInt) As LongInt
+Function NullShaderComposite_1__m_init_1__pO__xGL10(ByVal this_ As LongInt, ByVal p_gl As LongInt) As LongInt
     Dim l_gl As LongInt = p_gl
     Return 0
 End Function

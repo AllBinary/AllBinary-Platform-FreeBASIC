@@ -49,7 +49,7 @@ Function PreGameScrollSelectionForm__new_5(ByVal p_title As LongInt, ByVal p_ite
     End If
     Return this_
 End Function
-Function PreGameScrollSelectionForm__m_init_1__pO(ByVal this_ As LongInt, ByVal p_rectangle As LongInt) As LongInt
+Function PreGameScrollSelectionForm__m_init_1__pO__xRectangle(ByVal this_ As LongInt, ByVal p_rectangle As LongInt) As LongInt
     Dim l_rectangle As LongInt = p_rectangle
     ScrollCurrentSelectionForm__m_init_2__hOU(this_, l_rectangle, jgetf_TEMP_HORIZONTAL_FORM(FormTypeFactory__s_getInstance_0()))
     If (jexc <> 0) Then

@@ -105,7 +105,7 @@ Function OverrideObjectConfigRootContextView__m_view_0(ByVal this_ As LongInt) A
             Exit Do
         End If
         If jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) Then
-            jm_putF_3__hSOS(OverrideObjectConfigRootContextView__uget_logUtil(this_), jr_concat(jr_str(!"Retrieved OverrideObjectConfig: "), XmlDocumentHelper__s_toString_1__hO(l_overrideObjectConfigDocument)), this_, jr_str(!"view()"))
+            jm_putF_3__hSOS(OverrideObjectConfigRootContextView__uget_logUtil(this_), jr_concat(jr_str(!"Retrieved OverrideObjectConfig: "), XmlDocumentHelper__s_toString_1__hO__xDocument(l_overrideObjectConfigDocument)), this_, jr_str(!"view()"))
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -127,7 +127,7 @@ Function OverrideObjectConfigRootContextView__m_view_0(ByVal this_ As LongInt) A
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_setObjectConfigInterface_1__hO(jm_getTransformInfoInterface_0(l_componentInterface), l_transformInfoObjectConfigInterface)
+        jm_setObjectConfigInterface_1__hO__xTransformInfoObjectConfigInterface(jm_getTransformInfoInterface_0(l_componentInterface), l_transformInfoObjectConfigInterface)
         If (jexc <> 0) Then
             Exit Do
         End If

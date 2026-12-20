@@ -54,15 +54,15 @@ Function NullEmulatorView__new_0() As LongInt
     End If
     Return this_
 End Function
-Function NullEmulatorView__m_setMidlet_1__pO(ByVal this_ As LongInt, ByVal p_midlet As LongInt) As LongInt
+Function NullEmulatorView__m_setMidlet_1__pO__xMIDlet(ByVal this_ As LongInt, ByVal p_midlet As LongInt) As LongInt
     Dim l_midlet As LongInt = p_midlet
     Return 0
 End Function
-Function NullEmulatorView__m_onEmulatorInitComplete_1__pO(ByVal this_ As LongInt, ByVal p_midletActivity As LongInt) As LongInt
+Function NullEmulatorView__m_onEmulatorInitComplete_1__pO__xAny(ByVal this_ As LongInt, ByVal p_midletActivity As LongInt) As LongInt
     Dim l_midletActivity As LongInt = p_midletActivity
     Return 0
 End Function
-Function NullEmulatorView__m_onSetDisplayable_1__pO(ByVal this_ As LongInt, ByVal p_displayable As LongInt) As LongInt
+Function NullEmulatorView__m_onSetDisplayable_1__pO__xDisplayable(ByVal this_ As LongInt, ByVal p_displayable As LongInt) As LongInt
     Dim l_displayable As LongInt = p_displayable
     Return 0
 End Function

@@ -93,7 +93,7 @@ Function InventoryUploadMediaUtil__new_2(ByVal p_storeFrontInterface As LongInt,
     End If
     Return this_
 End Function
-Function InventoryUploadMediaUtil__m_saveFiles_3__pASO(ByVal this_ As LongInt, ByVal p_byteArray As LongInt, ByVal p_fileName As LongInt, ByVal p_mediaData As LongInt) As LongInt
+Function InventoryUploadMediaUtil__m_saveFiles_3__pASO__xbyteA_String_MediaData(ByVal this_ As LongInt, ByVal p_byteArray As LongInt, ByVal p_fileName As LongInt, ByVal p_mediaData As LongInt) As LongInt
     Dim l_byteArray As LongInt = p_byteArray
     Dim l_fileName As LongInt = p_fileName
     Dim l_mediaData As LongInt = p_mediaData
@@ -177,7 +177,7 @@ Function InventoryUploadMediaUtil__m_saveFiles_3__pASO(ByVal this_ As LongInt, B
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_write_2__hOO(l_fileUtil, ByteArrayInputStream__new_1(l_byteArray), l_originalImageFile)
+    jm_write_2__hOO__xByteArrayInputStream_AbFile(l_fileUtil, ByteArrayInputStream__new_1(l_byteArray), l_originalImageFile)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -269,20 +269,20 @@ Function InventoryUploadMediaUtil__m_saveFiles_3__pASO(ByVal this_ As LongInt, B
                     Return 0
                 End If
             End If
-            jm_saveImageFile_6__hOSSOII(InventoryUploadMediaUtil__uget_mediaUtil(this_), l_originalImageFile, jm_getSmallImage_0(InventoryUploadMediaUtil__uget_itemInterface(this_)), l_fullPath, l_mediaData, InventoryUploadMediaUtil__uget_SMALLWIDTH(this_), InventoryUploadMediaUtil__uget_SMALLHEIGHT(this_))
+            jm_saveImageFile_6__hOSSOII__xAbFile_String_String_MediaData_int_int(InventoryUploadMediaUtil__uget_mediaUtil(this_), l_originalImageFile, jm_getSmallImage_0(InventoryUploadMediaUtil__uget_itemInterface(this_)), l_fullPath, l_mediaData, InventoryUploadMediaUtil__uget_SMALLWIDTH(this_), InventoryUploadMediaUtil__uget_SMALLHEIGHT(this_))
             If (jexc <> 0) Then
                 Return 0
             End If
-            jm_saveImageFile_6__hOSSOII(InventoryUploadMediaUtil__uget_mediaUtil(this_), l_originalImageFile, jm_getMediumImage_0(InventoryUploadMediaUtil__uget_itemInterface(this_)), l_fullPath, l_mediaData, InventoryUploadMediaUtil__uget_MEDIUMWIDTH(this_), InventoryUploadMediaUtil__uget_MEDIUMHEIGHT(this_))
+            jm_saveImageFile_6__hOSSOII__xAbFile_String_String_MediaData_int_int(InventoryUploadMediaUtil__uget_mediaUtil(this_), l_originalImageFile, jm_getMediumImage_0(InventoryUploadMediaUtil__uget_itemInterface(this_)), l_fullPath, l_mediaData, InventoryUploadMediaUtil__uget_MEDIUMWIDTH(this_), InventoryUploadMediaUtil__uget_MEDIUMHEIGHT(this_))
             If (jexc <> 0) Then
                 Return 0
             End If
-            jm_saveImageFile_6__hOSSOII(InventoryUploadMediaUtil__uget_mediaUtil(this_), l_originalImageFile, jm_getLargeImage_0(InventoryUploadMediaUtil__uget_itemInterface(this_)), l_fullPath, l_mediaData, InventoryUploadMediaUtil__uget_LARGEWIDTH(this_), InventoryUploadMediaUtil__uget_LARGEHEIGHT(this_))
+            jm_saveImageFile_6__hOSSOII__xAbFile_String_String_MediaData_int_int(InventoryUploadMediaUtil__uget_mediaUtil(this_), l_originalImageFile, jm_getLargeImage_0(InventoryUploadMediaUtil__uget_itemInterface(this_)), l_fullPath, l_mediaData, InventoryUploadMediaUtil__uget_LARGEWIDTH(this_), InventoryUploadMediaUtil__uget_LARGEHEIGHT(this_))
             If (jexc <> 0) Then
                 Return 0
             End If
         Else
-            Dim l_isConvertable As LongInt = jm_isConvertableTo_1__hO(l_mediaData, l_defaultMediaData)
+            Dim l_isConvertable As LongInt = jm_isConvertableTo_1__hO__xMediaData(l_mediaData, l_defaultMediaData)
             If (jexc <> 0) Then
                 Return 0
             End If
@@ -327,15 +327,15 @@ Function InventoryUploadMediaUtil__m_saveFiles_3__pASO(ByVal this_ As LongInt, B
                         Return 0
                     End If
                 End If
-                jm_saveImageFile_6__hOSSOII(InventoryUploadMediaUtil__uget_mediaUtil(this_), l_originalImageFile, jm_getSmallImage_0(InventoryUploadMediaUtil__uget_itemInterface(this_)), l_fullPath, l_defaultMediaData, InventoryUploadMediaUtil__uget_SMALLWIDTH(this_), InventoryUploadMediaUtil__uget_SMALLHEIGHT(this_))
+                jm_saveImageFile_6__hOSSOII__xAbFile_String_String_MediaData_int_int(InventoryUploadMediaUtil__uget_mediaUtil(this_), l_originalImageFile, jm_getSmallImage_0(InventoryUploadMediaUtil__uget_itemInterface(this_)), l_fullPath, l_defaultMediaData, InventoryUploadMediaUtil__uget_SMALLWIDTH(this_), InventoryUploadMediaUtil__uget_SMALLHEIGHT(this_))
                 If (jexc <> 0) Then
                     Return 0
                 End If
-                jm_saveImageFile_6__hOSSOII(InventoryUploadMediaUtil__uget_mediaUtil(this_), l_originalImageFile, jm_getMediumImage_0(InventoryUploadMediaUtil__uget_itemInterface(this_)), l_fullPath, l_defaultMediaData, InventoryUploadMediaUtil__uget_MEDIUMWIDTH(this_), InventoryUploadMediaUtil__uget_MEDIUMHEIGHT(this_))
+                jm_saveImageFile_6__hOSSOII__xAbFile_String_String_MediaData_int_int(InventoryUploadMediaUtil__uget_mediaUtil(this_), l_originalImageFile, jm_getMediumImage_0(InventoryUploadMediaUtil__uget_itemInterface(this_)), l_fullPath, l_defaultMediaData, InventoryUploadMediaUtil__uget_MEDIUMWIDTH(this_), InventoryUploadMediaUtil__uget_MEDIUMHEIGHT(this_))
                 If (jexc <> 0) Then
                     Return 0
                 End If
-                jm_saveImageFile_6__hOSSOII(InventoryUploadMediaUtil__uget_mediaUtil(this_), l_originalImageFile, jm_getLargeImage_0(InventoryUploadMediaUtil__uget_itemInterface(this_)), l_fullPath, l_defaultMediaData, InventoryUploadMediaUtil__uget_LARGEWIDTH(this_), InventoryUploadMediaUtil__uget_LARGEHEIGHT(this_))
+                jm_saveImageFile_6__hOSSOII__xAbFile_String_String_MediaData_int_int(InventoryUploadMediaUtil__uget_mediaUtil(this_), l_originalImageFile, jm_getLargeImage_0(InventoryUploadMediaUtil__uget_itemInterface(this_)), l_fullPath, l_defaultMediaData, InventoryUploadMediaUtil__uget_LARGEWIDTH(this_), InventoryUploadMediaUtil__uget_LARGEHEIGHT(this_))
                 If (jexc <> 0) Then
                     Return 0
                 End If
@@ -348,7 +348,7 @@ Function InventoryUploadMediaUtil__m_saveFiles_3__pASO(ByVal this_ As LongInt, B
                 If (jexc <> 0) Then
                     Return 0
                 End If
-                jm_write_2__hOO(l_fileUtil, ByteArrayInputStream__new_1(l_byteArray), l_smallImageFile)
+                jm_write_2__hOO__xByteArrayInputStream_AbFile(l_fileUtil, ByteArrayInputStream__new_1(l_byteArray), l_smallImageFile)
                 If (jexc <> 0) Then
                     Return 0
                 End If
@@ -360,7 +360,7 @@ Function InventoryUploadMediaUtil__m_saveFiles_3__pASO(ByVal this_ As LongInt, B
                 If (jexc <> 0) Then
                     Return 0
                 End If
-                jm_write_2__hOO(l_fileUtil, ByteArrayInputStream__new_1(l_byteArray), l_mediumImageFile)
+                jm_write_2__hOO__xByteArrayInputStream_AbFile(l_fileUtil, ByteArrayInputStream__new_1(l_byteArray), l_mediumImageFile)
                 If (jexc <> 0) Then
                     Return 0
                 End If
@@ -372,7 +372,7 @@ Function InventoryUploadMediaUtil__m_saveFiles_3__pASO(ByVal this_ As LongInt, B
                 If (jexc <> 0) Then
                     Return 0
                 End If
-                jm_write_2__hOO(l_fileUtil, ByteArrayInputStream__new_1(l_byteArray), l_largeImageFile)
+                jm_write_2__hOO__xByteArrayInputStream_AbFile(l_fileUtil, ByteArrayInputStream__new_1(l_byteArray), l_largeImageFile)
                 If (jexc <> 0) Then
                     Return 0
                 End If

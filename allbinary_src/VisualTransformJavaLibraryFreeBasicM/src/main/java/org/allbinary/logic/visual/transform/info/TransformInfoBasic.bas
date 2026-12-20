@@ -57,7 +57,7 @@ Function TransformInfoBasic__m_log_0(ByVal this_ As LongInt) As LongInt
     Return jgetf_NOT_IMPLEMENTED(TransformInfoBasic__uget_commonStrings(this_))
     Return 0
 End Function
-Function TransformInfoBasic__m_override_1__pO(ByVal this_ As LongInt, ByVal p_hashMap As LongInt) As LongInt
+Function TransformInfoBasic__m_override_1__pO__xHashMap(ByVal this_ As LongInt, ByVal p_hashMap As LongInt) As LongInt
     Dim l_hashMap As LongInt = p_hashMap
     Return 0
 End Function
@@ -77,7 +77,7 @@ Function TransformInfoBasic__m_getObjectConfigInterface_0(ByVal this_ As LongInt
     Return 0
     Return 0
 End Function
-Function TransformInfoBasic__m_setObjectConfigInterface_1__pO(ByVal this_ As LongInt, ByVal p_transformInfoObjectConfigInterface As LongInt) As LongInt
+Function TransformInfoBasic__m_setObjectConfigInterface_1__pO__xTransformInfoObjectConfigInterface(ByVal this_ As LongInt, ByVal p_transformInfoObjectConfigInterface As LongInt) As LongInt
     Dim l_transformInfoObjectConfigInterface As LongInt = p_transformInfoObjectConfigInterface
     Return 0
 End Function
@@ -120,7 +120,7 @@ Function TransformInfoBasic__m_setObjectFile_1__pS(ByVal this_ As LongInt, ByVal
     Dim l_value As LongInt = p_value
     Return 0
 End Function
-Function TransformInfoBasic__m_setObject_1__pO(ByVal this_ As LongInt, ByVal p_anyType As LongInt) As LongInt
+Function TransformInfoBasic__m_setObject_1__pO__xAny(ByVal this_ As LongInt, ByVal p_anyType As LongInt) As LongInt
     Dim l_anyType As LongInt = p_anyType
     Return 0
 End Function

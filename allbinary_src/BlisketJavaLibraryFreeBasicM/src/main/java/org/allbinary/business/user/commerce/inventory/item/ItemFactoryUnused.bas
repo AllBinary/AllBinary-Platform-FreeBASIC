@@ -44,13 +44,13 @@ Function ItemFactoryUnused__new_0() As LongInt
     End If
     Return this_
 End Function
-Function ItemFactoryUnused__s_getInstance_1__pO(ByVal p_hashMap As LongInt) As LongInt
+Function ItemFactoryUnused__s_getInstance_1__pO__xHashMap(ByVal p_hashMap As LongInt) As LongInt
     ItemFactoryUnused__clinit()
     Dim l_hashMap As LongInt = p_hashMap
     Return Item__new_1(l_hashMap)
     Return 0
 End Function
-Function ItemFactoryUnused__s_getInstance_1__pO(ByVal p_request As LongInt) As LongInt
+Function ItemFactoryUnused__s_getInstance_1__pO__xHttpServletRequest(ByVal p_request As LongInt) As LongInt
     ItemFactoryUnused__clinit()
     Dim l_request As LongInt = p_request
     Return Item__new_1(jm_toHashMap_0(RequestParams__new_1(l_request)))

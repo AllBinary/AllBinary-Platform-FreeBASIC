@@ -85,12 +85,12 @@ Function NullAnimationFactory__m_getInstance_1__pI(ByVal this_ As LongInt, ByVal
     Return NullAnimationFactory__uget_NULL_ANIMATION(this_)
     Return 0
 End Function
-Function NullAnimationFactory__m_getInstanceAnimation_1__pO(ByVal this_ As LongInt, ByVal p_animationInterface As LongInt) As LongInt
+Function NullAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation(ByVal this_ As LongInt, ByVal p_animationInterface As LongInt) As LongInt
     Dim l_animationInterface As LongInt = p_animationInterface
     Return NullAnimationFactory__uget_NULL_ANIMATION(this_)
     Return 0
 End Function
-Function NullAnimationFactory__m_setInitialScale_1__pO(ByVal this_ As LongInt, ByVal p_scaleProperties As LongInt) As LongInt
+Function NullAnimationFactory__m_setInitialScale_1__pO__xScaleProperties(ByVal this_ As LongInt, ByVal p_scaleProperties As LongInt) As LongInt
     Dim l_scaleProperties As LongInt = p_scaleProperties
     Return 0
 End Function
@@ -116,7 +116,7 @@ Function NullAnimationFactory_1__new_1(ByVal p_jouter As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function NullAnimationFactory_1__m_paintXY_3__pOII(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
+Function NullAnimationFactory_1__m_paintXY_3__pOII__xGraphics_int_int(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_x As LongInt = p_x
     Dim l_y As LongInt = p_y

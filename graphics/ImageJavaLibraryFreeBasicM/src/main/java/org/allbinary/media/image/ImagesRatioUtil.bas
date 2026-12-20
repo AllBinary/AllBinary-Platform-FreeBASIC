@@ -69,7 +69,7 @@ Function ImagesRatioUtil__new_0() As LongInt
     End If
     Return this_
 End Function
-Function ImagesRatioUtil__m_isEqual_2__pAI(ByVal this_ As LongInt, ByVal p_bufferedImageArray As LongInt, ByVal p_totalImages As LongInt) As LongInt
+Function ImagesRatioUtil__m_isEqual_2__pAI__xBufferedImageA_int(ByVal this_ As LongInt, ByVal p_bufferedImageArray As LongInt, ByVal p_totalImages As LongInt) As LongInt
     Dim l_bufferedImageArray As LongInt = p_bufferedImageArray
     Dim l_totalImages As LongInt = p_totalImages
     Dim l_end As LongInt = l_totalImages
@@ -102,7 +102,7 @@ Function ImagesRatioUtil__m_isEqual_2__pAI(ByVal this_ As LongInt, ByVal p_buffe
     Return 1
     Return 0
 End Function
-Function ImagesRatioUtil__m_getAverage_2__pAI(ByVal this_ As LongInt, ByVal p_bufferedImageArray As LongInt, ByVal p_totalImages As LongInt) As LongInt
+Function ImagesRatioUtil__m_getAverage_2__pAI__xBufferedImageA_int(ByVal this_ As LongInt, ByVal p_bufferedImageArray As LongInt, ByVal p_totalImages As LongInt) As LongInt
     Dim l_bufferedImageArray As LongInt = p_bufferedImageArray
     Dim l_totalImages As LongInt = p_totalImages
     Dim l_ratio As LongInt = jd(0.0)
@@ -133,7 +133,7 @@ Function ImagesRatioUtil__m_getAverage_2__pAI(ByVal this_ As LongInt, ByVal p_bu
     Return (jd((jf(l_ratio) / jf(jl2d(l_end)))))
     Return 0
 End Function
-Function ImagesRatioUtil__m_fudge_2__pOD(ByVal this_ As LongInt, ByVal p_bufferedImage As LongInt, ByVal p_ratio As LongInt) As LongInt
+Function ImagesRatioUtil__m_fudge_2__pOD__xBufferedImage_double(ByVal this_ As LongInt, ByVal p_bufferedImage As LongInt, ByVal p_ratio As LongInt) As LongInt
     Dim l_bufferedImage As LongInt = p_bufferedImage
     Dim l_ratio As LongInt = p_ratio
     Dim l_imageRatio As LongInt = (jd((jf(jl2d(jm_getWidth_0(l_bufferedImage))) / jf(jl2d(jm_getHeight_0(l_bufferedImage))))))
@@ -270,7 +270,7 @@ Function ImagesRatioUtil__m_fudge_2__pOD(ByVal this_ As LongInt, ByVal p_buffere
     Return l_newBufferedImage
     Return 0
 End Function
-Function ImagesRatioUtil__m_fudge_3__pAID(ByVal this_ As LongInt, ByVal p_bufferedImageArray As LongInt, ByVal p_totalImages As LongInt, ByVal p_ratio As LongInt) As LongInt
+Function ImagesRatioUtil__m_fudge_3__pAID__xBufferedImageA_int_double(ByVal this_ As LongInt, ByVal p_bufferedImageArray As LongInt, ByVal p_totalImages As LongInt, ByVal p_ratio As LongInt) As LongInt
     Dim l_bufferedImageArray As LongInt = p_bufferedImageArray
     Dim l_totalImages As LongInt = p_totalImages
     Dim l_ratio As LongInt = p_ratio

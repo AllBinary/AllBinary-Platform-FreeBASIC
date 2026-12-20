@@ -46,7 +46,7 @@ Function MultiPlayerGameFeatureFactory__new_0() As LongInt
     End If
     Return this_
 End Function
-Function MultiPlayerGameFeatureFactory__m_addCommands_1__pO(ByVal this_ As LongInt, ByVal p_anyType As LongInt) As LongInt
+Function MultiPlayerGameFeatureFactory__m_addCommands_1__pO__xAny(ByVal this_ As LongInt, ByVal p_anyType As LongInt) As LongInt
     Dim l_anyType As LongInt = p_anyType
     Dim l_gameCommandsFactory As LongInt = GameCommandsFactory__s_getInstance_0()
     If (jexc <> 0) Then

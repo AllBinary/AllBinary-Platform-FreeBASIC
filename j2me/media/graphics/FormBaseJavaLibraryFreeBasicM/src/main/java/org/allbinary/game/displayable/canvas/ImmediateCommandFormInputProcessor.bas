@@ -54,10 +54,10 @@ Function ImmediateCommandFormInputProcessor__new_4(ByVal p_gameKeyEventList As L
     End If
     Return this_
 End Function
-Function ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO(ByVal this_ As LongInt, ByVal p_gameKeyEvent As LongInt) As LongInt
+Function ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO__xGameKeyEvent(ByVal this_ As LongInt, ByVal p_gameKeyEvent As LongInt) As LongInt
     Dim l_gameKeyEvent As LongInt = p_gameKeyEvent
     Do
-        CommandFormInputProcessor__m_onPressGameKeyEvent_1__hO(this_, l_gameKeyEvent)
+        CommandFormInputProcessor__m_onPressGameKeyEvent_1__hO__xGameKeyEvent(this_, l_gameKeyEvent)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -86,10 +86,10 @@ Function ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO(ByVal t
     End If
     Return 0
 End Function
-Function ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO(ByVal this_ As LongInt, ByVal p_gameKeyEvent As LongInt) As LongInt
+Function ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO__xGameKeyEvent(ByVal this_ As LongInt, ByVal p_gameKeyEvent As LongInt) As LongInt
     Dim l_gameKeyEvent As LongInt = p_gameKeyEvent
     Do
-        CommandFormInputProcessor__m_onDownGameKeyEvent_1__hO(this_, l_gameKeyEvent)
+        CommandFormInputProcessor__m_onDownGameKeyEvent_1__hO__xGameKeyEvent(this_, l_gameKeyEvent)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -118,10 +118,10 @@ Function ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO(ByVal th
     End If
     Return 0
 End Function
-Function ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO(ByVal this_ As LongInt, ByVal p_gameKeyEvent As LongInt) As LongInt
+Function ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO__xGameKeyEvent(ByVal this_ As LongInt, ByVal p_gameKeyEvent As LongInt) As LongInt
     Dim l_gameKeyEvent As LongInt = p_gameKeyEvent
     Do
-        CommandFormInputProcessor__m_onUpGameKeyEvent_1__hO(this_, l_gameKeyEvent)
+        CommandFormInputProcessor__m_onUpGameKeyEvent_1__hO__xGameKeyEvent(this_, l_gameKeyEvent)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -150,10 +150,10 @@ Function ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO(ByVal this
     End If
     Return 0
 End Function
-Function ImmediateCommandFormInputProcessor__m_onMotionGestureEvent_1__pO(ByVal this_ As LongInt, ByVal p_motionGestureEvent As LongInt) As LongInt
+Function ImmediateCommandFormInputProcessor__m_onMotionGestureEvent_1__pO__xMotionGestureEvent(ByVal this_ As LongInt, ByVal p_motionGestureEvent As LongInt) As LongInt
     Dim l_motionGestureEvent As LongInt = p_motionGestureEvent
     Do
-        CommandFormInputProcessor__m_onMotionGestureEvent_1__hO(this_, l_motionGestureEvent)
+        CommandFormInputProcessor__m_onMotionGestureEvent_1__hO__xMotionGestureEvent(this_, l_motionGestureEvent)
         If (jexc <> 0) Then
             Exit Do
         End If

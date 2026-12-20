@@ -83,7 +83,7 @@ Function SaveGameForm__init_4(ByVal this_ As LongInt, ByVal p_commandListener As
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_initCommands_1__hO(this_, l_commandListener)
+    jm_initCommands_1__hO__xCommandListener(this_, l_commandListener)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -98,7 +98,7 @@ Function SaveGameForm__new_4(ByVal p_commandListener As LongInt, ByVal p_title A
     End If
     Return this_
 End Function
-Function SaveGameForm__m_initCommands_1__pO(ByVal this_ As LongInt, ByVal p_cmdListener As LongInt) As LongInt
+Function SaveGameForm__m_initCommands_1__pO__xCommandListener(ByVal this_ As LongInt, ByVal p_cmdListener As LongInt) As LongInt
     Dim l_cmdListener As LongInt = p_cmdListener
     Dim l_gameCommandsFactory As LongInt = GameCommandsFactory__s_getInstance_0()
     If (jexc <> 0) Then
@@ -116,7 +116,7 @@ Function SaveGameForm__m_initCommands_1__pO(ByVal this_ As LongInt, ByVal p_cmdL
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setCommandListener_1__hO(this_, l_cmdListener)
+    jm_setCommandListener_1__hO__xCommandListener(this_, l_cmdListener)
     If (jexc <> 0) Then
         Return 0
     End If

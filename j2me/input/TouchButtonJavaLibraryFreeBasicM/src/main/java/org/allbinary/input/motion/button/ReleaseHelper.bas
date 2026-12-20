@@ -47,7 +47,7 @@ Function ReleaseHelper__new_1(ByVal p_touchButtonRecognizer As LongInt) As LongI
     End If
     Return this_
 End Function
-Function ReleaseHelper__m_release_2__pOI(ByVal this_ As LongInt, ByVal p_touchButtonInput As LongInt, ByVal p_deviceId As LongInt) As LongInt
+Function ReleaseHelper__m_release_2__pOI__xTouchButtonInput_int(ByVal this_ As LongInt, ByVal p_touchButtonInput As LongInt, ByVal p_deviceId As LongInt) As LongInt
     Dim l_touchButtonInput As LongInt = p_touchButtonInput
     Dim l_deviceId As LongInt = p_deviceId
     Dim l_nextTouchButtonInput As LongInt = 0
@@ -71,11 +71,11 @@ Function ReleaseHelper__m_release_2__pOI(ByVal this_ As LongInt, ByVal p_touchBu
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_fireEvent_1__hO(jgetf_upGameKeyEventHandler(ReleaseHelper__uget_touchButtonRecognizer(this_)), l_gameKeyEvent)
+            jm_fireEvent_1__hO__xGameKeyEvent(jgetf_upGameKeyEventHandler(ReleaseHelper__uget_touchButtonRecognizer(this_)), l_gameKeyEvent)
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_fireEvent_1__hO(jm_getInstanceForDevice_1__hI(jgetf_upGameKeyEventHandler(ReleaseHelper__uget_touchButtonRecognizer(this_)), l_deviceId), l_gameKeyEvent)
+            jm_fireEvent_1__hO__xGameKeyEvent(jm_getInstanceForDevice_1__hI(jgetf_upGameKeyEventHandler(ReleaseHelper__uget_touchButtonRecognizer(this_)), l_deviceId), l_gameKeyEvent)
             If (jexc <> 0) Then
                 Exit Do
             End If

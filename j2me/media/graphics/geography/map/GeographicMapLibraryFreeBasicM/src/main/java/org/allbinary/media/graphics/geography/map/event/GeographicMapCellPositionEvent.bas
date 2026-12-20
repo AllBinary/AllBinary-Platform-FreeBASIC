@@ -52,15 +52,15 @@ Function GeographicMapCellPositionEvent__new_2(ByVal p_anyType As LongInt, ByVal
     End If
     Return this_
 End Function
-Function GeographicMapCellPositionEvent__m_init_1__pO(ByVal this_ As LongInt, ByVal p_anyType As LongInt) As LongInt
+Function GeographicMapCellPositionEvent__m_init_1__pO__xAny(ByVal this_ As LongInt, ByVal p_anyType As LongInt) As LongInt
     Dim l_anyType As LongInt = p_anyType
-    jm_setSource_1__hO(this_, l_anyType)
+    jm_setSource_1__hO__xAny(this_, l_anyType)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function GeographicMapCellPositionEvent__m_setGeographicMapCellPosition_1__pO(ByVal this_ As LongInt, ByVal p_geographicMapCellPosition As LongInt) As LongInt
+Function GeographicMapCellPositionEvent__m_setGeographicMapCellPosition_1__pO__xGeographicMapCellPosition(ByVal this_ As LongInt, ByVal p_geographicMapCellPosition As LongInt) As LongInt
     Dim l_geographicMapCellPosition As LongInt = p_geographicMapCellPosition
     GeographicMapCellPositionEvent__uset_geographicMapCellPosition(this_, l_geographicMapCellPosition)
     Return 0

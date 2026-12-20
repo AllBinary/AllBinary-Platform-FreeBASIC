@@ -164,7 +164,7 @@ End Function
 Function OpenGLCapabilities__m_requireInitialization_0(ByVal this_ As LongInt) As LongInt
     Return 0
 End Function
-Function OpenGLCapabilities__m_initCapabilities_1__pO(ByVal this_ As LongInt, ByVal p_gl As LongInt) As LongInt
+Function OpenGLCapabilities__m_initCapabilities_1__pO__xGL10(ByVal this_ As LongInt, ByVal p_gl As LongInt) As LongInt
     Dim l_gl As LongInt = p_gl
     Dim l_METHOD_NAME As LongInt = jr_str(!"initGLCapabilities")
     Do
@@ -309,7 +309,7 @@ Function OpenGLCapabilities__m_initCapabilities_1__pO(ByVal this_ As LongInt, By
         End If
         If jt(jm_isDefault_1__hU(l_features, jgetf_OPENGL_AUTO_SELECT(l_openGLFeatureFactory))) Then
             If jt(OpenGLCapabilities__uget_vertexBufferObjectSupport(this_)) Then
-                jm_setImageFactory_1__hO(l_openGLImageSpecificFactory, OpenGLESGL11VBOImageFactory__new_0())
+                jm_setImageFactory_1__hO__xOpenGLESGL11VBOImageFactory(l_openGLImageSpecificFactory, OpenGLESGL11VBOImageFactory__new_0())
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -330,7 +330,7 @@ Function OpenGLCapabilities__m_initCapabilities_1__pO(ByVal this_ As LongInt, By
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                jm_setImageFactory_1__hO(l_openGLImageSpecificFactory, OpenGLESGL10ImageFactory__new_0())
+                jm_setImageFactory_1__hO__xOpenGLESGL10ImageFactory(l_openGLImageSpecificFactory, OpenGLESGL10ImageFactory__new_0())
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -348,7 +348,7 @@ Function OpenGLCapabilities__m_initCapabilities_1__pO(ByVal this_ As LongInt, By
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_setImageFactory_1__hO(l_openGLImageSpecificFactory, OpenGLESGL10ImageFactory__new_0())
+            jm_setImageFactory_1__hO__xOpenGLESGL10ImageFactory(l_openGLImageSpecificFactory, OpenGLESGL10ImageFactory__new_0())
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -357,7 +357,7 @@ Function OpenGLCapabilities__m_initCapabilities_1__pO(ByVal this_ As LongInt, By
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_glGetIntegerv_3__hIAI(l_gl, GL10__sget_GL_MAX_TEXTURE_SIZE(), l_maxTextureSizeArray, 0)
+        jm_glGetIntegerv_3__hIAI__xint_intA_int(l_gl, GL10__sget_GL_MAX_TEXTURE_SIZE(), l_maxTextureSizeArray, 0)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -385,7 +385,7 @@ Function OpenGLCapabilities__m_initCapabilities_1__pO(ByVal this_ As LongInt, By
     End If
     Return 0
 End Function
-Function OpenGLCapabilities__m_isExtension_1__pO(ByVal this_ As LongInt, ByVal p_gameFeature As LongInt) As LongInt
+Function OpenGLCapabilities__m_isExtension_1__pO__xOpenGLFeature(ByVal this_ As LongInt, ByVal p_gameFeature As LongInt) As LongInt
     Dim l_gameFeature As LongInt = p_gameFeature
     Dim l_index As LongInt = jm_indexOf_1__hS(OpenGLCapabilities__uget_glExtensions(this_), jm_getName_0(l_gameFeature))
     If (jexc <> 0) Then
@@ -568,7 +568,7 @@ Function OpenGLCapabilities__m_toString_0(ByVal this_ As LongInt) As LongInt
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_list As LongInt = jm_getTokensFromString_2__hSO(l_tokenizer, OpenGLCapabilities__uget_glExtensions(this_), BasicArrayListD__new_0())
+        Dim l_list As LongInt = jm_getTokensFromString_2__hSO__xString_BasicArrayListD(l_tokenizer, OpenGLCapabilities__uget_glExtensions(this_), BasicArrayListD__new_0())
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -578,12 +578,12 @@ Function OpenGLCapabilities__m_toString_0(ByVal this_ As LongInt) As LongInt
         End If
         Scope
             Dim l_index As LongInt = 0
-            Dim jfirst_N79144 As Boolean = True
+            Dim jfirst_N80327 As Boolean = True
             Do
-                If (Not jfirst_N79144) Then
+                If (Not jfirst_N80327) Then
                     l_index = ji((l_index + 1))
                 End If
-                jfirst_N79144 = False
+                jfirst_N80327 = False
                 If (Not jt(jb((l_index < l_size)))) Then
                     Exit Do
                 End If

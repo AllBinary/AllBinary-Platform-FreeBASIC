@@ -81,7 +81,7 @@ Function SelectionHudPaintable__new_0() As LongInt
     End If
     Return this_
 End Function
-Function SelectionHudPaintable__m_updateMeasurement_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function SelectionHudPaintable__m_updateMeasurement_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_commonButtons As LongInt = CommonButtons__s_getInstance_0()
     If (jexc <> 0) Then
@@ -143,7 +143,7 @@ Function SelectionHudPaintable__m_getPrimitiveLongUtil_0(ByVal this_ As LongInt)
     Return SelectionHudPaintable__uget_primitiveLongUtil(this_)
     Return 0
 End Function
-Function SelectionHudPaintable__m_setAnimationInterface_1__pO(ByVal this_ As LongInt, ByVal p_animationInterface As LongInt) As LongInt
+Function SelectionHudPaintable__m_setAnimationInterface_1__pO__xAnimation(ByVal this_ As LongInt, ByVal p_animationInterface As LongInt) As LongInt
     Dim l_animationInterface As LongInt = p_animationInterface
     SelectionHudPaintable__uset_animationInterface(this_, l_animationInterface)
     Return 0
@@ -161,7 +161,7 @@ Function SelectionHudPaintable__m_getName_0(ByVal this_ As LongInt) As LongInt
     Return SelectionHudPaintable__uget_name(this_)
     Return 0
 End Function
-Function SelectionHudPaintable__m_setBasicColorP_1__pO(ByVal this_ As LongInt, ByVal p_basicColor As LongInt) As LongInt
+Function SelectionHudPaintable__m_setBasicColorP_1__pO__xBasicColor(ByVal this_ As LongInt, ByVal p_basicColor As LongInt) As LongInt
     Dim l_basicColor As LongInt = p_basicColor
     SelectionHudPaintable__uset_basicColor(this_, l_basicColor)
     jm_setColor_1__hI(this_, jm_intValue_0(l_basicColor))
@@ -200,9 +200,9 @@ Function SelectionHudPaintable__m_getX_0(ByVal this_ As LongInt) As LongInt
     Return SelectionHudPaintable__uget_x(this_)
     Return 0
 End Function
-Function SelectionHudPaintable__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function SelectionHudPaintable__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
-    jm_process_1__hO(SelectionHudPaintable__uget_myFontProcessor(this_), l_graphics)
+    jm_process_1__hO__xGraphics(SelectionHudPaintable__uget_myFontProcessor(this_), l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If

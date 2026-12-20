@@ -80,7 +80,7 @@ Function ScreenCaptureImagesWorker__m_setRunning_1__pZ(ByVal this_ As LongInt, B
     ScreenCaptureImagesWorker__uset_running(this_, l_running)
     Return 0
 End Function
-Function ScreenCaptureImagesWorker__m_setThread_1__pO(ByVal this_ As LongInt, ByVal p_thread As LongInt) As LongInt
+Function ScreenCaptureImagesWorker__m_setThread_1__pO__xThread(ByVal this_ As LongInt, ByVal p_thread As LongInt) As LongInt
     Dim l_thread As LongInt = p_thread
     Return 0
 End Function
@@ -112,7 +112,7 @@ Function ScreenCaptureImagesWorker__m_run_0(ByVal this_ As LongInt) As LongInt
                 Exit Do
             End If
             ScreenCaptureImagesWorker__sset_index(jladd(ScreenCaptureImagesWorker__sget_index(), 1))
-            jm_add_1__hO(CapturedBufferedImagesCacheSingleton__s_getInstance_0(), BufferedImageFrameCacheable__new_2(l_bufferedImage, l_frame))
+            jm_add_1__hO__xBufferedImageFrameCacheable(CapturedBufferedImagesCacheSingleton__s_getInstance_0(), BufferedImageFrameCacheable__new_2(l_bufferedImage, l_frame))
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -120,7 +120,7 @@ Function ScreenCaptureImagesWorker__m_run_0(ByVal this_ As LongInt) As LongInt
             If (jexc <> 0) Then
                 Exit Do
             End If
-            ScreenCaptureImagesWorker__u_fireEvent_1__hO(this_, l_capturedImageEvent)
+            ScreenCaptureImagesWorker__u_fireEvent_1__hO__xCapturedImageWorkerResultsEvent(this_, l_capturedImageEvent)
             If (jexc <> 0) Then
                 Exit Do
             End If

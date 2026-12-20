@@ -35,7 +35,7 @@ Function InputAutomationRobotChangeEvent__init_1(ByVal this_ As LongInt, ByVal p
         Return 0
     End If
     InputAutomationRobotChangeEvent__initFields(this_)
-    jm_setInputAutomationRobotInterfaceWrapper_1__hO(this_, l_inputAutomationRobotInterfaceWrapper)
+    jm_setInputAutomationRobotInterfaceWrapper_1__hO__xInputAutomationRobotInterfaceWrapper(this_, l_inputAutomationRobotInterfaceWrapper)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -54,7 +54,7 @@ Function InputAutomationRobotChangeEvent__m_getInputAutomationRobotInterfaceWrap
     Return InputAutomationRobotChangeEvent__uget_inputAutomationRobotInterfaceWrapper(this_)
     Return 0
 End Function
-Function InputAutomationRobotChangeEvent__m_setInputAutomationRobotInterfaceWrapper_1__pO(ByVal this_ As LongInt, ByVal p_inputAutomationRobotInterfaceWrapper As LongInt) As LongInt
+Function InputAutomationRobotChangeEvent__m_setInputAutomationRobotInterfaceWrapper_1__pO__xInputAutomationRobotInterfaceWrapper(ByVal this_ As LongInt, ByVal p_inputAutomationRobotInterfaceWrapper As LongInt) As LongInt
     Dim l_inputAutomationRobotInterfaceWrapper As LongInt = p_inputAutomationRobotInterfaceWrapper
     InputAutomationRobotChangeEvent__uset_inputAutomationRobotInterfaceWrapper(this_, l_inputAutomationRobotInterfaceWrapper)
     Return 0

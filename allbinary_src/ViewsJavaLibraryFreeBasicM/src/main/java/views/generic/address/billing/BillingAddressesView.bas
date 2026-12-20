@@ -62,10 +62,10 @@ Function BillingAddressesView__m_getRequest_0(ByVal this_ As LongInt) As LongInt
     Return BillingAddressesView__uget_request(this_)
     Return 0
 End Function
-Function BillingAddressesView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function BillingAddressesView__m_toXmlNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Do
-        Dim l_billingAddressesNode As LongInt = jm_createElement_1__hS(l_document, BillingAddressData__sget_MULTIPLE())
+        Dim l_billingAddressesNode As LongInt = jm_createElement_1__hU(l_document, BillingAddressData__sget_MULTIPLE())
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -75,12 +75,12 @@ Function BillingAddressesView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p
         End If
         Scope
             Dim l_index As LongInt = 0
-            Dim jfirst_N71372 As Boolean = True
+            Dim jfirst_N72500 As Boolean = True
             Do
-                If (Not jfirst_N71372) Then
+                If (Not jfirst_N72500) Then
                     l_index = ji((l_index + 1))
                 End If
-                jfirst_N71372 = False
+                jfirst_N72500 = False
                 If (Not jt(jb((l_index < l_size)))) Then
                     Exit Do
                 End If
@@ -88,7 +88,7 @@ Function BillingAddressesView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                jm_appendChild_1__hU(l_billingAddressesNode, jm_toXmlNode_1__hO(l_streetAddress, l_document))
+                jm_appendChild_1__hU(l_billingAddressesNode, jm_toXmlNode_1__hO__xDocument(l_streetAddress, l_document))
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -97,7 +97,7 @@ Function BillingAddressesView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_appendChild_1__hU(l_billingAddressesNode, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, StreetAddressData__sget_NUMBEROFADDRESSES(), jm_toString_0(Integer__new_1(jm_size_0(BillingAddressesView__uget_streetAddresses(this_))))))
+        jm_appendChild_1__hU(l_billingAddressesNode, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, StreetAddressData__sget_NUMBEROFADDRESSES(), jm_toString_0(Integer__new_1(jm_size_0(BillingAddressesView__uget_streetAddresses(this_))))))
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -121,7 +121,7 @@ Function BillingAddressesView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p
     Return 0
 End Function
 Function BillingAddressesView__m_addDomNodeInterfaces_0(ByVal this_ As LongInt) As LongInt
-    jm_addDomNodeInterface_1__hO(this_, this_)
+    jm_addDomNodeInterface_1__hO__xDomNodeInterface(this_, this_)
     If (jexc <> 0) Then
         Return 0
     End If

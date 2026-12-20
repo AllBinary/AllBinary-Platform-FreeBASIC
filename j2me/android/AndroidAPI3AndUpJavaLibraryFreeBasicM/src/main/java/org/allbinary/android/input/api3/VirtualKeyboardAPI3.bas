@@ -89,7 +89,7 @@ Function VirtualKeyboardAPI3__new_1(ByVal p_activity As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function VirtualKeyboardAPI3__m_onEvent_1__pO(ByVal this_ As LongInt, ByVal p_eventObject As LongInt) As LongInt
+Function VirtualKeyboardAPI3__m_onEvent_1__pO__xAllBinaryEventObject(ByVal this_ As LongInt, ByVal p_eventObject As LongInt) As LongInt
     Dim l_eventObject As LongInt = p_eventObject
     ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this_)
     If (jexc <> 0) Then
@@ -97,7 +97,7 @@ Function VirtualKeyboardAPI3__m_onEvent_1__pO(ByVal this_ As LongInt, ByVal p_ev
     End If
     Return 0
 End Function
-Function VirtualKeyboardAPI3__m_onVirtualKeyboardEvent_1__pO(ByVal this_ As LongInt, ByVal p_virtualKeyboardEvent As LongInt) As LongInt
+Function VirtualKeyboardAPI3__m_onVirtualKeyboardEvent_1__pO__xVirtualKeyboardEvent(ByVal this_ As LongInt, ByVal p_virtualKeyboardEvent As LongInt) As LongInt
     Dim l_virtualKeyboardEvent As LongInt = p_virtualKeyboardEvent
     Dim l_isShow As LongInt = jm_getSource_0(l_virtualKeyboardEvent)
     If (jexc <> 0) Then

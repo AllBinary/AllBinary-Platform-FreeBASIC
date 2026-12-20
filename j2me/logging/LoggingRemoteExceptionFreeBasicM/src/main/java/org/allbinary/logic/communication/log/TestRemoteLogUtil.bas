@@ -56,7 +56,7 @@ Function TestRemoteLogUtil__init_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_put_4__hSSSO(l_logUtil, jgetf_EXCEPTION(l_commonStrings), jr_str(!"Test"), jr_str(!"TestClass"), Exception__new_1(jr_str(!"Pretend Exception")))
+    jm_put_4__hSSSO__xString_String_String_Exception(l_logUtil, jgetf_EXCEPTION(l_commonStrings), jr_str(!"Test"), jr_str(!"TestClass"), Exception__new_1(jr_str(!"Pretend Exception")))
     If (jexc <> 0) Then
         Return 0
     End If

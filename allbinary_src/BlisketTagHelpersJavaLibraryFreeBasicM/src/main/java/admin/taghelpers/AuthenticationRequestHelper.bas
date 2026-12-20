@@ -156,7 +156,7 @@ Function AuthenticationRequestHelper__m_newPassword_0(ByVal this_ As LongInt) As
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_update_2__hSO(UserEntityFactory__s_getInstance_0(), l_userName, l_newPasswordHashMap)
+        jm_update_2__hSO__xString_HashMap(UserEntityFactory__s_getInstance_0(), l_userName, l_newPasswordHashMap)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -262,7 +262,7 @@ Function AuthenticationRequestHelper__m_changePassword_0(ByVal this_ As LongInt)
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_update_2__hSO(UserEntityFactory__s_getInstance_0(), l_userName, l_newPasswordHashMap)
+            jm_update_2__hSO__xString_HashMap(UserEntityFactory__s_getInstance_0(), l_userName, l_newPasswordHashMap)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -297,7 +297,7 @@ Function AuthenticationRequestHelper__m_changePassword_0(ByVal this_ As LongInt)
     End If
     Return 0
 End Function
-Function AuthenticationRequestHelper__m_isRoleValid_3__pSSO(ByVal this_ As LongInt, ByVal p_userName As LongInt, ByVal p_password As LongInt, ByVal p_roles As LongInt) As LongInt
+Function AuthenticationRequestHelper__m_isRoleValid_3__pSSO__xString_String_BasicArrayList(ByVal this_ As LongInt, ByVal p_userName As LongInt, ByVal p_password As LongInt, ByVal p_roles As LongInt) As LongInt
     Dim l_userName As LongInt = p_userName
     Dim l_password As LongInt = p_password
     Dim l_roles As LongInt = p_roles
@@ -326,12 +326,12 @@ Function AuthenticationRequestHelper__m_isRoleValid_3__pSSO(ByVal this_ As LongI
         Dim l_size As LongInt = jr_alen(l_basicUserRoleArray)
         Scope
             Dim l_index As LongInt = 0
-            Dim jfirst_N76388 As Boolean = True
+            Dim jfirst_N76490 As Boolean = True
             Do
-                If (Not jfirst_N76388) Then
+                If (Not jfirst_N76490) Then
                     l_index = ji((l_index + 1))
                 End If
-                jfirst_N76388 = False
+                jfirst_N76490 = False
                 If (Not jt(jb((l_index < l_size)))) Then
                     Exit Do
                 End If
@@ -339,8 +339,8 @@ Function AuthenticationRequestHelper__m_isRoleValid_3__pSSO(ByVal this_ As LongI
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                If jt(jm_equals_1__hO(jm_getBasicUserRole_0(jm_getRole_0(l_userInterface)), l_nextRole)) Then
-                    jm_validateSession_1__hO(l_userInterface, AuthenticationRequestHelper__uget_weblisketSession(this_))
+                If jt(jm_equals_1__hO__xBasicUserRole(jm_getBasicUserRole_0(jm_getRole_0(l_userInterface)), l_nextRole)) Then
+                    jm_validateSession_1__hO__xWeblisketSessionInterface(l_userInterface, AuthenticationRequestHelper__uget_weblisketSession(this_))
                     If (jexc <> 0) Then
                         Exit Do
                     End If

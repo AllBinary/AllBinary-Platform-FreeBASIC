@@ -42,11 +42,11 @@ Function VectorBaseRotationAnimation__init_4(ByVal this_ As LongInt, ByVal p_ang
         Return 0
     End If
     VectorBaseRotationAnimation__initFields(this_)
-    jm_setPoints_1__hA(this_, l_currentPoints)
+    jm_setPoints_1__hA__xintAAA(this_, l_currentPoints)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setBasicColorP_1__hO(this_, l_basicColor)
+    jm_setBasicColorP_1__hO__xBasicColor(this_, l_basicColor)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -95,7 +95,7 @@ Function VectorBaseRotationAnimation__m_getSize_0(ByVal this_ As LongInt) As Lon
     Return jr_alen(VectorBaseRotationAnimation__uget_currentPoints(this_))
     Return 0
 End Function
-Function VectorBaseRotationAnimation__m_setSequence_1__pA(ByVal this_ As LongInt, ByVal p_sequence As LongInt) As LongInt
+Function VectorBaseRotationAnimation__m_setSequence_1__pA__xintA(ByVal this_ As LongInt, ByVal p_sequence As LongInt) As LongInt
     Dim l_sequence As LongInt = p_sequence
     Return 0
 End Function
@@ -103,7 +103,7 @@ Function VectorBaseRotationAnimation__m_getSequence_0(ByVal this_ As LongInt) As
     Return PrimitiveIntUtil__s_getArrayInstance_0()
     Return 0
 End Function
-Function VectorBaseRotationAnimation__m_paintXY_3__pOII(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
+Function VectorBaseRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_x As LongInt = p_x
     Dim l_y As LongInt = p_y
@@ -171,7 +171,7 @@ Function VectorBaseRotationAnimation__m_getPoints_1__pI(ByVal this_ As LongInt, 
     Return jr_aget(VectorBaseRotationAnimation__uget_currentPoints(this_), l_frame)
     Return 0
 End Function
-Function VectorBaseRotationAnimation__m_setPoints_1__pA(ByVal this_ As LongInt, ByVal p_currentPoints As LongInt) As LongInt
+Function VectorBaseRotationAnimation__m_setPoints_1__pA__xintAAA(ByVal this_ As LongInt, ByVal p_currentPoints As LongInt) As LongInt
     Dim l_currentPoints As LongInt = p_currentPoints
     VectorBaseRotationAnimation__uset_currentPoints(this_, l_currentPoints)
     VectorBaseRotationAnimation__uset_circularIndexUtil(this_, CircularIndexUtil__s_createInstance_1__hI(jr_alen(VectorBaseRotationAnimation__uget_currentPoints(this_))))
@@ -184,9 +184,9 @@ Function VectorBaseRotationAnimation__m_getBasicColorP_0(ByVal this_ As LongInt)
     Return RotationAnimation__m_getBasicColorP_0(this_)
     Return 0
 End Function
-Function VectorBaseRotationAnimation__m_setBasicColorP_1__pO(ByVal this_ As LongInt, ByVal p_basicColor As LongInt) As LongInt
+Function VectorBaseRotationAnimation__m_setBasicColorP_1__pO__xBasicColor(ByVal this_ As LongInt, ByVal p_basicColor As LongInt) As LongInt
     Dim l_basicColor As LongInt = p_basicColor
-    RotationAnimation__m_setBasicColorP_1__hO(this_, l_basicColor)
+    RotationAnimation__m_setBasicColorP_1__hO__xBasicColor(this_, l_basicColor)
     If (jexc <> 0) Then
         Return 0
     End If

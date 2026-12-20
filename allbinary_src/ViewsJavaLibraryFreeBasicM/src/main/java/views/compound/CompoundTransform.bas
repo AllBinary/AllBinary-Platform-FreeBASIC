@@ -43,7 +43,7 @@ Function CompoundTransform__init_1(ByVal this_ As LongInt, ByVal p_transformInfo
         Return 0
     End If
     CompoundTransform__initFields(this_)
-    jm_setURIResolver_1__hO(this_, StoreUriResolver__new_2(jm_getTransformInfoInterface_0(this_), jm_getURIResolver_0(this_)))
+    jm_setURIResolver_1__hO__xURIResolver(this_, StoreUriResolver__new_2(jm_getTransformInfoInterface_0(this_), jm_getURIResolver_0(this_)))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -61,7 +61,7 @@ Function CompoundTransform__init_1(ByVal this_ As LongInt, ByVal p_transformInfo
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setInputStream_1__hO(this_, l_templateInputStream)
+    jm_setInputStream_1__hO__xInputStream(this_, l_templateInputStream)
     If (jexc <> 0) Then
         Return 0
     End If

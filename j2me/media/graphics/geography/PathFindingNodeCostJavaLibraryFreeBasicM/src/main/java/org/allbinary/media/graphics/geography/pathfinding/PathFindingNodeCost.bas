@@ -80,12 +80,12 @@ Function PathFindingNodeCost__m_getPathFindingNodeCostInfo_0(ByVal this_ As Long
     Return PathFindingNodeCost__uget_pathFindingNodeCostInfoP(this_)
     Return 0
 End Function
-Function PathFindingNodeCost__m_setPathFindingNodeCostInfo_1__pO(ByVal this_ As LongInt, ByVal p_pathFindingNodeCostInfo As LongInt) As LongInt
+Function PathFindingNodeCost__m_setPathFindingNodeCostInfo_1__pO__xPathFindingNodeCostInfo(ByVal this_ As LongInt, ByVal p_pathFindingNodeCostInfo As LongInt) As LongInt
     Dim l_pathFindingNodeCostInfo As LongInt = p_pathFindingNodeCostInfo
     PathFindingNodeCost__uset_pathFindingNodeCostInfoP(this_, l_pathFindingNodeCostInfo)
     Return 0
 End Function
-Function PathFindingNodeCost__m_compareTo_1__pO(ByVal this_ As LongInt, ByVal p_pathFindingNodeCost As LongInt) As LongInt
+Function PathFindingNodeCost__m_compareTo_1__pO__xPathFindingNodeCost(ByVal this_ As LongInt, ByVal p_pathFindingNodeCost As LongInt) As LongInt
     Dim l_pathFindingNodeCost As LongInt = p_pathFindingNodeCost
     Return jm_compareTo_1__hU(PathFindingNodeCost__uget_pathFindingNodeCostInfoP(this_), jgetf_pathFindingNodeCostInfoP(l_pathFindingNodeCost))
     Return 0

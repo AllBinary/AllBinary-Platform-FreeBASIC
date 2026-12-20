@@ -59,7 +59,7 @@ Function LinePathRelativeAnimation__s_getInstance_0() As LongInt
     Return LinePathRelativeAnimation__sget_instanceC()
     Return 0
 End Function
-Function LinePathRelativeAnimation__m_paint_4__pOOOO(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_point As LongInt, ByVal p_nextPoint As LongInt, ByVal p_tiledLayer As LongInt) As LongInt
+Function LinePathRelativeAnimation__m_paint_4__pOOOO__xGraphics_GPoint_GPoint_Layer(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_point As LongInt, ByVal p_nextPoint As LongInt, ByVal p_tiledLayer As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_point As LongInt = p_point
     Dim l_nextPoint As LongInt = p_nextPoint

@@ -67,7 +67,7 @@ Function PaintableToImageUtil__s_getImage_3__pOII(ByVal p_paintableInterface As 
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_paint_1__hO(l_paintableInterface, l_graphics)
+    jm_paint_1__hO__xGraphics(l_paintableInterface, l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If

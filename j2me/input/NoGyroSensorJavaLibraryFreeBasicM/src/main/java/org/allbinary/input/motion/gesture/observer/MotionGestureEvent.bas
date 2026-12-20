@@ -76,7 +76,7 @@ Function MotionGestureEvent__init_3(ByVal this_ As LongInt, ByVal p_source As Lo
     End If
     MotionGestureEvent__initFields(this_)
     MotionGestureEvent__uset_id(this_, l_id)
-    jm_setMotionGesture_1__hO(this_, l_motionGesture)
+    jm_setMotionGesture_1__hO__xMotionGestureInput(this_, l_motionGesture)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -95,7 +95,7 @@ Function MotionGestureEvent__m_getMotionGesture_0(ByVal this_ As LongInt) As Lon
     Return MotionGestureEvent__uget_motionGesture(this_)
     Return 0
 End Function
-Function MotionGestureEvent__m_setMotionGesture_1__pO(ByVal this_ As LongInt, ByVal p_motionGesture As LongInt) As LongInt
+Function MotionGestureEvent__m_setMotionGesture_1__pO__xMotionGestureInput(ByVal this_ As LongInt, ByVal p_motionGesture As LongInt) As LongInt
     Dim l_motionGesture As LongInt = p_motionGesture
     MotionGestureEvent__uset_motionGesture(this_, l_motionGesture)
     Return 0
@@ -104,7 +104,7 @@ Function MotionGestureEvent__m_getPreviousPoint_0(ByVal this_ As LongInt) As Lon
     Return MotionGestureEvent__uget_previousPoint(this_)
     Return 0
 End Function
-Function MotionGestureEvent__m_setPreviousPoint_1__pO(ByVal this_ As LongInt, ByVal p_previousPoint As LongInt) As LongInt
+Function MotionGestureEvent__m_setPreviousPoint_1__pO__xGPoint(ByVal this_ As LongInt, ByVal p_previousPoint As LongInt) As LongInt
     Dim l_previousPoint As LongInt = p_previousPoint
     MotionGestureEvent__uset_previousPoint(this_, l_previousPoint)
     Return 0
@@ -113,7 +113,7 @@ Function MotionGestureEvent__m_getCurrentPoint_0(ByVal this_ As LongInt) As Long
     Return MotionGestureEvent__uget_currentPoint(this_)
     Return 0
 End Function
-Function MotionGestureEvent__m_setCurrentPoint_1__pO(ByVal this_ As LongInt, ByVal p_currentPoint As LongInt) As LongInt
+Function MotionGestureEvent__m_setCurrentPoint_1__pO__xGPoint(ByVal this_ As LongInt, ByVal p_currentPoint As LongInt) As LongInt
     Dim l_currentPoint As LongInt = p_currentPoint
     MotionGestureEvent__uset_currentPoint(this_, l_currentPoint)
     Return 0

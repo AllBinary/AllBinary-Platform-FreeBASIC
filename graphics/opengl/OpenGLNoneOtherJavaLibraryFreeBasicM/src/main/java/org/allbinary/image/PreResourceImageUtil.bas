@@ -59,17 +59,17 @@ Function PreResourceImageUtil__s_getInstance_0() As LongInt
     Return PreResourceImageUtil__sget_instance()
     Return 0
 End Function
-Function PreResourceImageUtil__m_encapsulate_1__pO(ByVal this_ As LongInt, ByVal p_image As LongInt) As LongInt
+Function PreResourceImageUtil__m_encapsulate_1__pO__xImage(ByVal this_ As LongInt, ByVal p_image As LongInt) As LongInt
     Dim l_image As LongInt = p_image
     Return l_image
     Return 0
 End Function
-Function PreResourceImageUtil__m_updateGL_2__pOO(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_image As LongInt) As LongInt
+Function PreResourceImageUtil__m_updateGL_2__pOO__xGL_Image(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_image As LongInt) As LongInt
     Dim l_gl As LongInt = p_gl
     Dim l_image As LongInt = p_image
     Return 0
 End Function
-Function PreResourceImageUtil__m_update_2__pOO(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_image As LongInt) As LongInt
+Function PreResourceImageUtil__m_update_2__pOO__xGraphics_Image(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_image As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_image As LongInt = p_image
     Return 0

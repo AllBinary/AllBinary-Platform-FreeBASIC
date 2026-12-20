@@ -64,7 +64,7 @@ Function ShaderInitializer__s_getInstance_0() As LongInt
     Return ShaderInitializer__sget_instance()
     Return 0
 End Function
-Function ShaderInitializer__m_init_3__pOAA(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_shader As LongInt, ByVal p_attributeArray As LongInt) As LongInt
+Function ShaderInitializer__m_init_3__pOAA__xGL10_ShaderA_StringA(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_shader As LongInt, ByVal p_attributeArray As LongInt) As LongInt
     Dim l_gl As LongInt = p_gl
     Dim l_shader As LongInt = p_shader
     Dim l_attributeArray As LongInt = p_attributeArray

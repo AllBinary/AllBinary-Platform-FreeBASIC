@@ -50,12 +50,12 @@ Function BasicProfileActionScriptCondition__init_2(ByVal this_ As LongInt, ByVal
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N72305 As Boolean = True
+        Dim jfirst_N73433 As Boolean = True
         Do
-            If (Not jfirst_N72305) Then
+            If (Not jfirst_N73433) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N72305 = False
+            jfirst_N73433 = False
             If (Not jt(jb((l_index < jm_getLength_0(l_nodeList))))) Then
                 Exit Do
             End If
@@ -65,17 +65,17 @@ Function BasicProfileActionScriptCondition__init_2(ByVal this_ As LongInt, ByVal
             End If
             If jt(jb((jm_getNodeType_0(l_actionItemNode) = Node__sget_ELEMENT_NODE()))) Then
                 If jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_actionItemNode), GenericProfileActionScriptConditionData__sget_NAME()) = 0))) Then
-                    jm_addCondition_1__hU(this_, ProfileActionScriptConditionFactory__s_getInstance_1__hO(l_actionItemNode))
+                    jm_addCondition_1__hU(this_, ProfileActionScriptConditionFactory__s_getInstance_1__hO__xNode(l_actionItemNode))
                     If (jexc <> 0) Then
                         Exit Do
                     End If
                 ElseIf jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_actionItemNode), GenericProfileActionScriptInputData__sget_NAME()) = 0))) Then
-                    jm_addProcessor_1__hU(this_, ProfileActionScriptInputFactory__s_getInstance_1__hO(l_actionItemNode))
+                    jm_addProcessor_1__hU(this_, ProfileActionScriptInputFactory__s_getInstance_1__hO__xNode(l_actionItemNode))
                     If (jexc <> 0) Then
                         Exit Do
                     End If
                 ElseIf jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_actionItemNode), GenericProfileActionScriptOutputData__sget_NAME()) = 0))) Then
-                    jm_addProcessor_1__hU(this_, ProfileActionScriptOutputFactory__s_getInstance_1__hO(l_actionItemNode))
+                    jm_addProcessor_1__hU(this_, ProfileActionScriptOutputFactory__s_getInstance_1__hO__xNode(l_actionItemNode))
                     If (jexc <> 0) Then
                         Exit Do
                     End If
@@ -97,7 +97,7 @@ Function BasicProfileActionScriptCondition__new_2(ByVal p_label As LongInt, ByVa
     End If
     Return this_
 End Function
-Function BasicProfileActionScriptCondition__m_addProcessorNodes_1__pO(ByVal this_ As LongInt, ByVal p_node As LongInt) As LongInt
+Function BasicProfileActionScriptCondition__m_addProcessorNodes_1__pO__xNode(ByVal this_ As LongInt, ByVal p_node As LongInt) As LongInt
     Dim l_node As LongInt = p_node
     Dim l_nodeList As LongInt = jm_getChildNodes_0(l_node)
     If (jexc <> 0) Then
@@ -105,12 +105,12 @@ Function BasicProfileActionScriptCondition__m_addProcessorNodes_1__pO(ByVal this
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N72930 As Boolean = True
+        Dim jfirst_N74058 As Boolean = True
         Do
-            If (Not jfirst_N72930) Then
+            If (Not jfirst_N74058) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N72930 = False
+            jfirst_N74058 = False
             If (Not jt(jb((l_index < jm_getLength_0(l_nodeList))))) Then
                 Exit Do
             End If
@@ -119,12 +119,12 @@ Function BasicProfileActionScriptCondition__m_addProcessorNodes_1__pO(ByVal this
                 Exit Do
             End If
             If jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_processorActionItemNode), GenericProfileActionScriptInputData__sget_NAME()) = 0))) Then
-                jm_addProcessor_1__hU(this_, ProfileActionScriptInputFactory__s_getInstance_1__hO(l_processorActionItemNode))
+                jm_addProcessor_1__hU(this_, ProfileActionScriptInputFactory__s_getInstance_1__hO__xNode(l_processorActionItemNode))
                 If (jexc <> 0) Then
                     Exit Do
                 End If
             ElseIf jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_processorActionItemNode), GenericProfileActionScriptOutputData__sget_NAME()) = 0))) Then
-                jm_addProcessor_1__hU(this_, ProfileActionScriptOutputFactory__s_getInstance_1__hO(l_processorActionItemNode))
+                jm_addProcessor_1__hU(this_, ProfileActionScriptOutputFactory__s_getInstance_1__hO__xNode(l_processorActionItemNode))
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -159,11 +159,11 @@ Function BasicProfileActionScriptCondition__new_1(ByVal p_label As LongInt) As L
     Return this_
 End Function
 Function BasicProfileActionScriptCondition__m_init_0(ByVal this_ As LongInt) As LongInt
-    jm_setProfileActionProcessorInterfaceVector_1__hO(this_, BasicArrayListD__new_0())
+    jm_setProfileActionProcessorInterfaceVector_1__hO__xBasicArrayListD(this_, BasicArrayListD__new_0())
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setProfileActionConditionInterfaceVector_1__hO(this_, BasicArrayListD__new_0())
+    jm_setProfileActionConditionInterfaceVector_1__hO__xBasicArrayListD(this_, BasicArrayListD__new_0())
     If (jexc <> 0) Then
         Return 0
     End If
@@ -210,15 +210,15 @@ Function BasicProfileActionScriptCondition__m_getConditionJPopupMenu_0(ByVal thi
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_add_1__hO(l_jMenu, l_jMenuItemColorAt)
+    jm_add_1__hO__xJMenuItem(l_jMenu, l_jMenuItemColorAt)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_add_1__hO(l_jMenu, l_jMenuItemAlways)
+    jm_add_1__hO__xJMenuItem(l_jMenu, l_jMenuItemAlways)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_add_1__hO(l_jMenu, l_jMenuItemTimeInterval)
+    jm_add_1__hO__xJMenuItem(l_jMenu, l_jMenuItemTimeInterval)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -254,15 +254,15 @@ Function BasicProfileActionScriptCondition__m_getInputJPopupMenu_0(ByVal this_ A
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_add_1__hO(l_jMenu, l_jMenuItemKey)
+    jm_add_1__hO__xJMenuItem(l_jMenu, l_jMenuItemKey)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_add_1__hO(l_jMenu, l_jMenuItemMouse)
+    jm_add_1__hO__xJMenuItem(l_jMenu, l_jMenuItemMouse)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_add_1__hO(l_jMenu, l_jMenuItemJoystick)
+    jm_add_1__hO__xJMenuItem(l_jMenu, l_jMenuItemJoystick)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -282,78 +282,78 @@ Function BasicProfileActionScriptCondition__m_getOutputJPopupMenu_0(ByVal this_ 
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_add_1__hO(l_jMenu, l_jMenuItemImage)
+    jm_add_1__hO__xJMenuItem(l_jMenu, l_jMenuItemImage)
     If (jexc <> 0) Then
         Return 0
     End If
     Return l_jMenu
     Return 0
 End Function
-Function BasicProfileActionScriptCondition__m_addProcessor_1__pO(ByVal this_ As LongInt, ByVal p_profileActionProcessorInterface As LongInt) As LongInt
+Function BasicProfileActionScriptCondition__m_addProcessor_1__pO__xProfileActionScriptProcessorInterface(ByVal this_ As LongInt, ByVal p_profileActionProcessorInterface As LongInt) As LongInt
     Dim l_profileActionProcessorInterface As LongInt = p_profileActionProcessorInterface
     jm_putF_3__hSOS(BasicProfileActionScriptCondition__uget_logUtil(this_), jgetf_START(BasicProfileActionScriptCondition__uget_commonStrings(this_)), this_, jr_str(!"addInput"))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_add_1__hO(jm_getProfileActionProcessorInterfaceVector_0(this_), l_profileActionProcessorInterface)
+    jm_add_1__hO__xProfileActionScriptProcessorInterface(jm_getProfileActionProcessorInterfaceVector_0(this_), l_profileActionProcessorInterface)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_add_1__hO(this_, l_profileActionProcessorInterface)
+    jm_add_1__hO__xProfileActionScriptProcessorInterface(this_, l_profileActionProcessorInterface)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function BasicProfileActionScriptCondition__m_removeProcessor_1__pO(ByVal this_ As LongInt, ByVal p_profileActionProcessorInterface As LongInt) As LongInt
+Function BasicProfileActionScriptCondition__m_removeProcessor_1__pO__xProfileActionScriptProcessorInterface(ByVal this_ As LongInt, ByVal p_profileActionProcessorInterface As LongInt) As LongInt
     Dim l_profileActionProcessorInterface As LongInt = p_profileActionProcessorInterface
     jm_putF_3__hSOS(BasicProfileActionScriptCondition__uget_logUtil(this_), jgetf_START(BasicProfileActionScriptCondition__uget_commonStrings(this_)), this_, jr_str(!"removeInput"))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_remove_1__hO(jm_getProfileActionProcessorInterfaceVector_0(this_), l_profileActionProcessorInterface)
+    jm_remove_1__hO__xProfileActionScriptProcessorInterface(jm_getProfileActionProcessorInterfaceVector_0(this_), l_profileActionProcessorInterface)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_remove_1__hO(this_, l_profileActionProcessorInterface)
+    jm_remove_1__hO__xProfileActionScriptProcessorInterface(this_, l_profileActionProcessorInterface)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function BasicProfileActionScriptCondition__m_removeCondition_1__pO(ByVal this_ As LongInt, ByVal p_profileActionScriptNodeInterface As LongInt) As LongInt
+Function BasicProfileActionScriptCondition__m_removeCondition_1__pO__xProfileActionScriptNodeInterface(ByVal this_ As LongInt, ByVal p_profileActionScriptNodeInterface As LongInt) As LongInt
     Dim l_profileActionScriptNodeInterface As LongInt = p_profileActionScriptNodeInterface
     jm_putF_3__hSOS(BasicProfileActionScriptCondition__uget_logUtil(this_), jgetf_START(BasicProfileActionScriptCondition__uget_commonStrings(this_)), this_, jr_str(!"removeCondition"))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_remove_1__hO(jm_getProfileActionConditionInterfaceVector_0(this_), l_profileActionScriptNodeInterface)
+    jm_remove_1__hO__xProfileActionScriptNodeInterface(jm_getProfileActionConditionInterfaceVector_0(this_), l_profileActionScriptNodeInterface)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_remove_1__hO(this_, l_profileActionScriptNodeInterface)
+    jm_remove_1__hO__xProfileActionScriptNodeInterface(this_, l_profileActionScriptNodeInterface)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function BasicProfileActionScriptCondition__m_addCondition_1__pO(ByVal this_ As LongInt, ByVal p_profileActionScriptNodeInterface As LongInt) As LongInt
+Function BasicProfileActionScriptCondition__m_addCondition_1__pO__xProfileActionScriptNodeInterface(ByVal this_ As LongInt, ByVal p_profileActionScriptNodeInterface As LongInt) As LongInt
     Dim l_profileActionScriptNodeInterface As LongInt = p_profileActionScriptNodeInterface
     jm_putF_3__hSOS(BasicProfileActionScriptCondition__uget_logUtil(this_), jgetf_START(BasicProfileActionScriptCondition__uget_commonStrings(this_)), this_, jr_str(!"addCondition"))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_add_1__hO(jm_getProfileActionConditionInterfaceVector_0(this_), l_profileActionScriptNodeInterface)
+    jm_add_1__hO__xProfileActionScriptNodeInterface(jm_getProfileActionConditionInterfaceVector_0(this_), l_profileActionScriptNodeInterface)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_add_1__hO(this_, l_profileActionScriptNodeInterface)
+    jm_add_1__hO__xProfileActionScriptNodeInterface(this_, l_profileActionScriptNodeInterface)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function BasicProfileActionScriptCondition__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function BasicProfileActionScriptCondition__m_toXmlNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Dim l_node As LongInt = jm_createElement_1__hS(l_document, GenericProfileActionScriptConditionData__sget_NAME())
     If (jexc <> 0) Then
@@ -369,12 +369,12 @@ Function BasicProfileActionScriptCondition__m_toXmlNode_1__pO(ByVal this_ As Lon
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N75417 As Boolean = True
+        Dim jfirst_N76545 As Boolean = True
         Do
-            If (Not jfirst_N75417) Then
+            If (Not jfirst_N76545) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N75417 = False
+            jfirst_N76545 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -382,7 +382,7 @@ Function BasicProfileActionScriptCondition__m_toXmlNode_1__pO(ByVal this_ As Lon
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_profileActionConditionInterface, l_document))
+            jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_profileActionConditionInterface, l_document))
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -401,12 +401,12 @@ Function BasicProfileActionScriptCondition__m_toXmlNode_1__pO(ByVal this_ As Lon
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N75698 As Boolean = True
+        Dim jfirst_N76826 As Boolean = True
         Do
-            If (Not jfirst_N75698) Then
+            If (Not jfirst_N76826) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N75698 = False
+            jfirst_N76826 = False
             If (Not jt(jb((l_index < l_size2)))) Then
                 Exit Do
             End If
@@ -414,7 +414,7 @@ Function BasicProfileActionScriptCondition__m_toXmlNode_1__pO(ByVal this_ As Lon
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_profileActionProcessorInterface, l_document))
+            jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_profileActionProcessorInterface, l_document))
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -430,15 +430,15 @@ Function BasicProfileActionScriptCondition__m_getProfileActionConditionInterface
     Return BasicProfileActionScriptCondition__uget_profileActionConditionInterfaceVector(this_)
     Return 0
 End Function
-Function BasicProfileActionScriptCondition__m_setProfileActionConditionInterfaceVector_1__pO(ByVal this_ As LongInt, ByVal p_profileActionConditionInterfaceVector As LongInt) As LongInt
+Function BasicProfileActionScriptCondition__m_setProfileActionConditionInterfaceVector_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_profileActionConditionInterfaceVector As LongInt) As LongInt
     Dim l_profileActionConditionInterfaceVector As LongInt = p_profileActionConditionInterfaceVector
     BasicProfileActionScriptCondition__uset_profileActionConditionInterfaceVector(this_, l_profileActionConditionInterfaceVector)
     Return 0
 End Function
-Function BasicProfileActionScriptCondition__m_actionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_actionEvent As LongInt) As LongInt
+Function BasicProfileActionScriptCondition__m_actionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_actionEvent As LongInt) As LongInt
     Dim l_actionEvent As LongInt = p_actionEvent
     Do
-        ProfileActionScriptItem__m_actionPerformed_1__hO(this_, l_actionEvent)
+        ProfileActionScriptItem__m_actionPerformed_1__hO__xActionEvent(this_, l_actionEvent)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -458,7 +458,7 @@ Function BasicProfileActionScriptCondition__m_actionPerformed_1__pO(ByVal this_ 
                 End If
             End If
         ElseIf jt(jb((jm_compareTo_1__hU(jm_getActionCommand_0(l_actionEvent), BasicProfileActionScriptCondition__uget_NEW_COLOR_AT(this_)) = 0))) Then
-            jm_addCondition_1__hO(this_, ColorAtActionScriptCondition__new_0())
+            jm_addCondition_1__hO__xColorAtActionScriptCondition(this_, ColorAtActionScriptCondition__new_0())
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -467,7 +467,7 @@ Function BasicProfileActionScriptCondition__m_actionPerformed_1__pO(ByVal this_ 
                 Exit Do
             End If
         ElseIf jt(jb((jm_compareTo_1__hU(jm_getActionCommand_0(l_actionEvent), BasicProfileActionScriptCondition__uget_NEW_ALWAYS(this_)) = 0))) Then
-            jm_addCondition_1__hO(this_, AlwaysActionScriptCondition__new_0())
+            jm_addCondition_1__hO__xAlwaysActionScriptCondition(this_, AlwaysActionScriptCondition__new_0())
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -476,7 +476,7 @@ Function BasicProfileActionScriptCondition__m_actionPerformed_1__pO(ByVal this_ 
                 Exit Do
             End If
         ElseIf jt(jb((jm_compareTo_1__hU(jm_getActionCommand_0(l_actionEvent), BasicProfileActionScriptCondition__uget_NEW_TIME_INTERVAL(this_)) = 0))) Then
-            jm_addCondition_1__hO(this_, TimeIntervalActionScriptCondition__new_0())
+            jm_addCondition_1__hO__xTimeIntervalActionScriptCondition(this_, TimeIntervalActionScriptCondition__new_0())
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -485,7 +485,7 @@ Function BasicProfileActionScriptCondition__m_actionPerformed_1__pO(ByVal this_ 
                 Exit Do
             End If
         ElseIf jt(jb((jm_compareTo_1__hU(jm_getActionCommand_0(l_actionEvent), BasicProfileActionScriptCondition__uget_NEW_KEY_INPUT(this_)) = 0))) Then
-            jm_addProcessor_1__hO(this_, KeyboardActionScriptInput__new_0())
+            jm_addProcessor_1__hO__xKeyboardActionScriptInput(this_, KeyboardActionScriptInput__new_0())
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -494,7 +494,7 @@ Function BasicProfileActionScriptCondition__m_actionPerformed_1__pO(ByVal this_ 
                 Exit Do
             End If
         ElseIf jt(jb((jm_compareTo_1__hU(jm_getActionCommand_0(l_actionEvent), BasicProfileActionScriptCondition__uget_NEW_MOUSE_INPUT(this_)) = 0))) Then
-            jm_addProcessor_1__hO(this_, MouseActionScriptInput__new_0())
+            jm_addProcessor_1__hO__xMouseActionScriptInput(this_, MouseActionScriptInput__new_0())
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -503,7 +503,7 @@ Function BasicProfileActionScriptCondition__m_actionPerformed_1__pO(ByVal this_ 
                 Exit Do
             End If
         ElseIf jt(jb((jm_compareTo_1__hU(jm_getActionCommand_0(l_actionEvent), BasicProfileActionScriptCondition__uget_NEW_IMAGE_OUTPUT(this_)) = 0))) Then
-            jm_addProcessor_1__hO(this_, ImageActionScriptOutput__new_0())
+            jm_addProcessor_1__hO__xImageActionScriptOutput(this_, ImageActionScriptOutput__new_0())
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -531,7 +531,7 @@ Function BasicProfileActionScriptCondition__m_getProfileActionProcessorInterface
     Return BasicProfileActionScriptCondition__uget_profileActionProcessorInterfaceVector(this_)
     Return 0
 End Function
-Function BasicProfileActionScriptCondition__m_setProfileActionProcessorInterfaceVector_1__pO(ByVal this_ As LongInt, ByVal p_profileActionProcessorInterfaceVector As LongInt) As LongInt
+Function BasicProfileActionScriptCondition__m_setProfileActionProcessorInterfaceVector_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_profileActionProcessorInterfaceVector As LongInt) As LongInt
     Dim l_profileActionProcessorInterfaceVector As LongInt = p_profileActionProcessorInterfaceVector
     BasicProfileActionScriptCondition__uset_profileActionProcessorInterfaceVector(this_, l_profileActionProcessorInterfaceVector)
     Return 0
@@ -545,13 +545,13 @@ Function BasicProfileActionScriptCondition__m_updateTree_0(ByVal this_ As LongIn
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_expandPath_1__hO(jm_getActionScriptJTree_0(jm_getJTreeInterface_0(JTreeInterfaceFactory__s_getInstance_0())), l_treePath)
+    jm_expandPath_1__hO__xTreePath(jm_getActionScriptJTree_0(jm_getJTreeInterface_0(JTreeInterfaceFactory__s_getInstance_0())), l_treePath)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function BasicProfileActionScriptCondition__m_shouldProcess_1__pO(ByVal this_ As LongInt, ByVal p_frame As LongInt) As LongInt
+Function BasicProfileActionScriptCondition__m_shouldProcess_1__pO__xLong(ByVal this_ As LongInt, ByVal p_frame As LongInt) As LongInt
     Dim l_frame As LongInt = p_frame
     Dim l_profileActionConditionInterfaceVector As LongInt = jm_getProfileActionConditionInterfaceVector_0(this_)
     If (jexc <> 0) Then
@@ -563,12 +563,12 @@ Function BasicProfileActionScriptCondition__m_shouldProcess_1__pO(ByVal this_ As
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N77408 As Boolean = True
+        Dim jfirst_N78536 As Boolean = True
         Do
-            If (Not jfirst_N77408) Then
+            If (Not jfirst_N78536) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N77408 = False
+            jfirst_N78536 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -576,7 +576,7 @@ Function BasicProfileActionScriptCondition__m_shouldProcess_1__pO(ByVal this_ As
             If (jexc <> 0) Then
                 Exit Do
             End If
-            If jt(jnot(jm_shouldProcess_1__hO(l_profileActionScriptConditionInterface, l_frame))) Then
+            If jt(jnot(jm_shouldProcess_1__hO__xLong(l_profileActionScriptConditionInterface, l_frame))) Then
                 Return 0
             End If
         Loop
@@ -587,7 +587,7 @@ Function BasicProfileActionScriptCondition__m_shouldProcess_1__pO(ByVal this_ As
     Return 1
     Return 0
 End Function
-Function BasicProfileActionScriptCondition__m_process_1__pO(ByVal this_ As LongInt, ByVal p_frame As LongInt) As LongInt
+Function BasicProfileActionScriptCondition__m_process_1__pO__xLong(ByVal this_ As LongInt, ByVal p_frame As LongInt) As LongInt
     Dim l_frame As LongInt = p_frame
     jm_putF_3__hSOS(BasicProfileActionScriptCondition__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(!"Start - Processing ")), jm_size_0(jm_getProfileActionProcessorInterfaceVector_0(this_))), jr_str(!" inputs"))), this_, jgetf_PROCESS(BasicProfileActionScriptCondition__uget_commonStrings(this_)))
     If (jexc <> 0) Then
@@ -603,12 +603,12 @@ Function BasicProfileActionScriptCondition__m_process_1__pO(ByVal this_ As LongI
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N77883 As Boolean = True
+        Dim jfirst_N79011 As Boolean = True
         Do
-            If (Not jfirst_N77883) Then
+            If (Not jfirst_N79011) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N77883 = False
+            jfirst_N79011 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -616,7 +616,7 @@ Function BasicProfileActionScriptCondition__m_process_1__pO(ByVal this_ As LongI
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_process_1__hO(l_profileActionScriptProcessorInterface, l_frame)
+            jm_process_1__hO__xLong(l_profileActionScriptProcessorInterface, l_frame)
             If (jexc <> 0) Then
                 Exit Do
             End If

@@ -60,7 +60,7 @@ Function SelectAdvancedRTSLayerVisitorFactory__new_0() As LongInt
     End If
     Return this_
 End Function
-Function SelectAdvancedRTSLayerVisitorFactory__m_create_1__pO(ByVal this_ As LongInt, ByVal p_selectedRTSLayersPlayerGameInput As LongInt) As LongInt
+Function SelectAdvancedRTSLayerVisitorFactory__m_create_1__pO__xSelectedRTSLayersPlayerGameInput(ByVal this_ As LongInt, ByVal p_selectedRTSLayersPlayerGameInput As LongInt) As LongInt
     Dim l_selectedRTSLayersPlayerGameInput As LongInt = p_selectedRTSLayersPlayerGameInput
     Return SelectAdvancedRTSLayerVisitor__new_1(l_selectedRTSLayersPlayerGameInput)
     Return 0

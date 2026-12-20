@@ -91,7 +91,7 @@ Function CompoundIndexedAnimation__m_previousFrame_0(ByVal this_ As LongInt) As 
     End If
     Return 0
 End Function
-Function CompoundIndexedAnimation__m_setSequence_1__pA(ByVal this_ As LongInt, ByVal p_sequence As LongInt) As LongInt
+Function CompoundIndexedAnimation__m_setSequence_1__pA__xintA(ByVal this_ As LongInt, ByVal p_sequence As LongInt) As LongInt
     Dim l_sequence As LongInt = p_sequence
     Return 0
 End Function
@@ -106,22 +106,22 @@ Function CompoundIndexedAnimation__m_nextFrame_0(ByVal this_ As LongInt) As Long
     End If
     Return 0
 End Function
-Function CompoundIndexedAnimation__m_paintXY_3__pOII(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
+Function CompoundIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_x As LongInt = p_x
     Dim l_y As LongInt = p_y
-    jm_paintXY_3__hOII(jr_aget(CompoundIndexedAnimation__uget_animationInterfaceArray(this_), jm_getIndex_0(CompoundIndexedAnimation__uget_circularIndexUtil(this_))), l_graphics, l_x, l_y)
+    jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(CompoundIndexedAnimation__uget_animationInterfaceArray(this_), jm_getIndex_0(CompoundIndexedAnimation__uget_circularIndexUtil(this_))), l_graphics, l_x, l_y)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function CompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt, ByVal p_z As LongInt) As LongInt
+Function CompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt, ByVal p_z As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_x As LongInt = p_x
     Dim l_y As LongInt = p_y
     Dim l_z As LongInt = p_z
-    jm_paintThreedXYZ_4__hOIII(jr_aget(CompoundIndexedAnimation__uget_animationInterfaceArray(this_), jm_getIndex_0(CompoundIndexedAnimation__uget_circularIndexUtil(this_))), l_graphics, l_x, l_y, l_z)
+    jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(jr_aget(CompoundIndexedAnimation__uget_animationInterfaceArray(this_), jm_getIndex_0(CompoundIndexedAnimation__uget_circularIndexUtil(this_))), l_graphics, l_x, l_y, l_z)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -181,12 +181,12 @@ Function CompoundIndexedAnimation__m_getAnimationInterfaceArray_0(ByVal this_ As
     Return CompoundIndexedAnimation__uget_animationInterfaceArray(this_)
     Return 0
 End Function
-Function CompoundIndexedAnimation__m_setAnimationInterfaceArray_1__pA(ByVal this_ As LongInt, ByVal p_animationInterfaceArray As LongInt) As LongInt
+Function CompoundIndexedAnimation__m_setAnimationInterfaceArray_1__pA__xAnimationA(ByVal this_ As LongInt, ByVal p_animationInterfaceArray As LongInt) As LongInt
     Dim l_animationInterfaceArray As LongInt = p_animationInterfaceArray
     CompoundIndexedAnimation__uset_animationInterfaceArray(this_, l_animationInterfaceArray)
     Return 0
 End Function
-Function CompoundIndexedAnimation__m_set_1__pO(ByVal this_ As LongInt, ByVal p_gl As LongInt) As LongInt
+Function CompoundIndexedAnimation__m_set_1__pO__xGL(ByVal this_ As LongInt, ByVal p_gl As LongInt) As LongInt
     Dim l_gl As LongInt = p_gl
     Scope
         Dim l_index As LongInt = jr_alen(CompoundIndexedAnimation__uget_animationInterfaceArray(this_))
@@ -196,7 +196,7 @@ Function CompoundIndexedAnimation__m_set_1__pO(ByVal this_ As LongInt, ByVal p_g
             If (Not jt(jb((jr_predec(l_index) >= 0)))) Then
                 Exit Do
             End If
-            jm_set_1__hO(jr_aget(CompoundIndexedAnimation__uget_animationInterfaceArray(this_), l_index), l_gl)
+            jm_set_1__hO__xGL(jr_aget(CompoundIndexedAnimation__uget_animationInterfaceArray(this_), l_index), l_gl)
             If (jexc <> 0) Then
                 Exit Do
             End If

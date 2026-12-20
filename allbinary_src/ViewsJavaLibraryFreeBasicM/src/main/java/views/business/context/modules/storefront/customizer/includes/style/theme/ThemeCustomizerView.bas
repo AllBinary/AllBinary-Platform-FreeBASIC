@@ -51,7 +51,7 @@ Function ThemeCustomizerView__new_1(ByVal p_transformInfoInterface As LongInt) A
     Return this_
 End Function
 Function ThemeCustomizerView__m_addDomNodeInterfaces_0(ByVal this_ As LongInt) As LongInt
-    jm_addDomNodeInterface_1__hO(this_, ThemeCustomizerView__uget_validationInterface(this_))
+    jm_addDomNodeInterface_1__hO__xDomNodeInterface(this_, ThemeCustomizerView__uget_validationInterface(this_))
     If (jexc <> 0) Then
         Return 0
     End If

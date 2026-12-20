@@ -37,11 +37,11 @@ Function CategoryHierarchy__init_2(ByVal this_ As LongInt, ByVal p_rootCategoryI
     End If
     CategoryHierarchy__initFields(this_)
     CategoryHierarchy__uset_level(this_, 0)
-    jm_setRoot_1__hO(this_, l_rootCategoryInterface)
+    jm_setRoot_1__hO__xCategoryInterface(this_, l_rootCategoryInterface)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setParent_1__hO(this_, l_parentCategoryInterface)
+    jm_setParent_1__hO__xCategoryInterface(this_, l_parentCategoryInterface)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -66,11 +66,11 @@ Function CategoryHierarchy__init_3(ByVal this_ As LongInt, ByVal p_rootCategoryI
     End If
     CategoryHierarchy__initFields(this_)
     CategoryHierarchy__uset_level(this_, l_level)
-    jm_setRoot_1__hO(this_, l_rootCategoryInterface)
+    jm_setRoot_1__hO__xCategoryInterface(this_, l_rootCategoryInterface)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setParent_1__hO(this_, l_parentCategoryInterface)
+    jm_setParent_1__hO__xCategoryInterface(this_, l_parentCategoryInterface)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -94,7 +94,7 @@ Function CategoryHierarchy__init_b_3(ByVal this_ As LongInt, ByVal p_rootCategor
         Return 0
     End If
     CategoryHierarchy__initFields(this_)
-    Dim l_levelString As LongInt = jm_getNonNull_1__hO(StringUtil__s_getInstance_0(), jm_get_1__hS(l_categoryPropertiesHashMap, jgetf_LEVEL(CategoryData__s_getInstance_0())))
+    Dim l_levelString As LongInt = jm_getNonNull_1__hO__xString(StringUtil__s_getInstance_0(), jm_get_1__hS(l_categoryPropertiesHashMap, jgetf_LEVEL(CategoryData__s_getInstance_0())))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -102,11 +102,11 @@ Function CategoryHierarchy__init_b_3(ByVal this_ As LongInt, ByVal p_rootCategor
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setRoot_1__hO(this_, l_rootCategoryInterface)
+    jm_setRoot_1__hO__xCategoryInterface(this_, l_rootCategoryInterface)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setParent_1__hO(this_, l_parentCategoryInterface)
+    jm_setParent_1__hO__xCategoryInterface(this_, l_parentCategoryInterface)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -134,12 +134,12 @@ Function CategoryHierarchy__m_setLevel_1__pI(ByVal this_ As LongInt, ByVal p_lev
     CategoryHierarchy__uset_level(this_, l_level)
     Return 0
 End Function
-Function CategoryHierarchy__m_setParent_1__pO(ByVal this_ As LongInt, ByVal p_categoryInterface As LongInt) As LongInt
+Function CategoryHierarchy__m_setParent_1__pO__xCategoryInterface(ByVal this_ As LongInt, ByVal p_categoryInterface As LongInt) As LongInt
     Dim l_categoryInterface As LongInt = p_categoryInterface
     CategoryHierarchy__uset_parentCategoryInterface(this_, l_categoryInterface)
     Return 0
 End Function
-Function CategoryHierarchy__m_setRoot_1__pO(ByVal this_ As LongInt, ByVal p_categoryInterface As LongInt) As LongInt
+Function CategoryHierarchy__m_setRoot_1__pO__xCategoryInterface(ByVal this_ As LongInt, ByVal p_categoryInterface As LongInt) As LongInt
     Dim l_categoryInterface As LongInt = p_categoryInterface
     CategoryHierarchy__uset_rootCategoryInterface(this_, l_categoryInterface)
     Return 0

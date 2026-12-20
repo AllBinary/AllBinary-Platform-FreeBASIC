@@ -57,7 +57,7 @@ Function LineReader__init_1(ByVal this_ As LongInt, ByVal p_fileName As LongInt)
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_read_1__hA(LineReader__uget_idFile(this_), l_bytes)
+        jm_read_1__hA__xbyteA(LineReader__uget_idFile(this_), l_bytes)
         If (jexc <> 0) Then
             Exit Do
         End If

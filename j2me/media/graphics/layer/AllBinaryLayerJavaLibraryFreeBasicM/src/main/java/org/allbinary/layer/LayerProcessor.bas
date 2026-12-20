@@ -51,7 +51,7 @@ Function LayerProcessor__new_1(ByVal p_layerManager As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function LayerProcessor__m_processAt_3__pOOI(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt, ByVal p_layerInterface As LongInt, ByVal p_index As LongInt) As LongInt
+Function LayerProcessor__m_processAt_3__pOOI__xAllBinaryLayerManager_AllBinaryLayer_int(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt, ByVal p_layerInterface As LongInt, ByVal p_index As LongInt) As LongInt
     Dim l_allBinaryLayerManager As LongInt = p_allBinaryLayerManager
     Dim l_layerInterface As LongInt = p_layerInterface
     Dim l_index As LongInt = p_index
@@ -61,7 +61,7 @@ Function LayerProcessor__m_processAt_3__pOOI(ByVal this_ As LongInt, ByVal p_all
     End If
     Return 0
 End Function
-Function LayerProcessor__m_isProcessorLayer_1__pO(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt) As LongInt
+Function LayerProcessor__m_isProcessorLayer_1__pO__xAllBinaryLayer(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt) As LongInt
     Dim l_layerInterface As LongInt = p_layerInterface
     jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(LayerProcessor__uget_commonStrings(this_))))
     If (jexc <> 0) Then
@@ -73,7 +73,7 @@ Function LayerProcessor__m_getLayerManager_0(ByVal this_ As LongInt) As LongInt
     Return LayerProcessor__uget_layerManager(this_)
     Return 0
 End Function
-Function LayerProcessor__m_process_1__pO(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt) As LongInt
+Function LayerProcessor__m_process_1__pO__xAllBinaryLayerManager(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt) As LongInt
     Dim l_allBinaryLayerManager As LongInt = p_allBinaryLayerManager
     Dim l_layerManager As LongInt = jm_getLayerManager_0(this_)
     If (jexc <> 0) Then
@@ -85,16 +85,16 @@ Function LayerProcessor__m_process_1__pO(ByVal this_ As LongInt, ByVal p_allBina
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N69925 As Boolean = True
+        Dim jfirst_N69940 As Boolean = True
         Do
-            If (Not jfirst_N69925) Then
+            If (Not jfirst_N69940) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N69925 = False
+            jfirst_N69940 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
-            jm_processAt_3__hOOI(this_, l_allBinaryLayerManager, jm_getLayerAt_1__hI(l_layerManager, l_index), l_index)
+            jm_processAt_3__hOOI__xAllBinaryLayerManager_AllBinaryLayer_int(this_, l_allBinaryLayerManager, jm_getLayerAt_1__hI(l_layerManager, l_index), l_index)
             If (jexc <> 0) Then
                 Exit Do
             End If

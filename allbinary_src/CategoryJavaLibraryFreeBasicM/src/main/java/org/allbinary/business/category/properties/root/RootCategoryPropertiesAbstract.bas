@@ -69,7 +69,7 @@ Function RootCategoryPropertiesAbstract__m_setValue_1__pS(ByVal this_ As LongInt
     End If
     Return 0
 End Function
-Function RootCategoryPropertiesAbstract__m_setRootFilePath_1__pO(ByVal this_ As LongInt, ByVal p_value As LongInt) As LongInt
+Function RootCategoryPropertiesAbstract__m_setRootFilePath_1__pO__xAbPath(ByVal this_ As LongInt, ByVal p_value As LongInt) As LongInt
     Dim l_value As LongInt = p_value
     jthrow(RuntimeException__new_0())
     If (jexc <> 0) Then
@@ -106,7 +106,7 @@ Function RootCategoryPropertiesAbstract__m_isRoot_0(ByVal this_ As LongInt) As L
     End If
     Return 0
 End Function
-Function RootCategoryPropertiesAbstract__m_getWebAppPath_1__pO(ByVal this_ As LongInt, ByVal p_categoryHierarchyInterface As LongInt) As LongInt
+Function RootCategoryPropertiesAbstract__m_getWebAppPath_1__pO__xCategoryHierarchyInterface(ByVal this_ As LongInt, ByVal p_categoryHierarchyInterface As LongInt) As LongInt
     Dim l_categoryHierarchyInterface As LongInt = p_categoryHierarchyInterface
     jthrow(Exception__new_1(jr_str(!"Not Root")))
     If (jexc <> 0) Then
@@ -114,7 +114,7 @@ Function RootCategoryPropertiesAbstract__m_getWebAppPath_1__pO(ByVal this_ As Lo
     End If
     Return 0
 End Function
-Function RootCategoryPropertiesAbstract__m_getPath_1__pO(ByVal this_ As LongInt, ByVal p_categoryHierarchyInterface As LongInt) As LongInt
+Function RootCategoryPropertiesAbstract__m_getPath_1__pO__xCategoryHierarchyInterface(ByVal this_ As LongInt, ByVal p_categoryHierarchyInterface As LongInt) As LongInt
     Dim l_categoryHierarchyInterface As LongInt = p_categoryHierarchyInterface
     Return AbPath__s_createAbPath_0()
     Return 0
@@ -155,7 +155,7 @@ Function RootCategoryPropertiesAbstract__m_toValidationInfoDoc_0(ByVal this_ As 
     Return 0
     Return 0
 End Function
-Function RootCategoryPropertiesAbstract__m_toValidationInfoNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function RootCategoryPropertiesAbstract__m_toValidationInfoNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Return 0
     Return 0

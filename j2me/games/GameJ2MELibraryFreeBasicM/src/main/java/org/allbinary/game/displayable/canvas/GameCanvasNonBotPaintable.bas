@@ -47,9 +47,9 @@ Function GameCanvasNonBotPaintable__new_1(ByVal p_gameCanvas As LongInt) As Long
     End If
     Return this_
 End Function
-Function GameCanvasNonBotPaintable__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function GameCanvasNonBotPaintable__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
-    jm_nonBotPaint_1__hO(GameCanvasNonBotPaintable__uget_gameCanvas(this_), l_graphics)
+    jm_nonBotPaint_1__hO__xGraphics(GameCanvasNonBotPaintable__uget_gameCanvas(this_), l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If

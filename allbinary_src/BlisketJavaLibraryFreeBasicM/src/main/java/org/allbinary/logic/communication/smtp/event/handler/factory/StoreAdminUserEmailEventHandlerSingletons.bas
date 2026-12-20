@@ -79,7 +79,7 @@ Function StoreAdminUserEmailEventHandlerSingletons__new_0() As LongInt
     End If
     Return this_
 End Function
-Function StoreAdminUserEmailEventHandlerSingletons__m_getInstance_3__pOOO(ByVal this_ As LongInt, ByVal p_userEmailEventNameData As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_storeFrontInterface As LongInt) As LongInt
+Function StoreAdminUserEmailEventHandlerSingletons__m_getInstance_3__pOOO__xUserEmailEventNameData_AbeClientInformationInterface_StoreFrontInterface(ByVal this_ As LongInt, ByVal p_userEmailEventNameData As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_storeFrontInterface As LongInt) As LongInt
     Dim l_userEmailEventNameData As LongInt = p_userEmailEventNameData
     Dim l_abeClientInformation As LongInt = p_abeClientInformation
     Dim l_storeFrontInterface As LongInt = p_storeFrontInterface
@@ -89,7 +89,7 @@ Function StoreAdminUserEmailEventHandlerSingletons__m_getInstance_3__pOOO(ByVal 
             Return 0
         End If
     End If
-    Dim l_userEmailEventHandler As LongInt = jm_get_1__hO(StoreAdminUserEmailEventHandlerSingletons__uget_userEmailEventHandlerHashMap(this_), l_userEmailEventNameData)
+    Dim l_userEmailEventHandler As LongInt = jm_get_1__hO__xUserEmailEventNameData(StoreAdminUserEmailEventHandlerSingletons__uget_userEmailEventHandlerHashMap(this_), l_userEmailEventNameData)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -100,15 +100,15 @@ Function StoreAdminUserEmailEventHandlerSingletons__m_getInstance_3__pOOO(ByVal 
                 Return 0
             End If
         End If
-        Dim l_userVector As LongInt = jm_getStoreManagers_1__hO(UserEntityFactory__s_getInstance_0(), l_storeFrontInterface)
+        Dim l_userVector As LongInt = jm_getStoreManagers_1__hO__xStoreFrontInterface(UserEntityFactory__s_getInstance_0(), l_storeFrontInterface)
         If (jexc <> 0) Then
             Return 0
         End If
-        Dim l_newUserEmailEventHandler As LongInt = jm_getEventHandler_3__hOOO(EmailEventHandlerUtil__s_getInstance_0(), l_abeClientInformation, l_userEmailEventNameData, l_userVector)
+        Dim l_newUserEmailEventHandler As LongInt = jm_getEventHandler_3__hOOO__xAbeClientInformationInterface_UserEmailEventNameData_BasicArrayList(EmailEventHandlerUtil__s_getInstance_0(), l_abeClientInformation, l_userEmailEventNameData, l_userVector)
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_put_2__hOO(StoreAdminUserEmailEventHandlerSingletons__uget_userEmailEventHandlerHashMap(this_), l_userEmailEventNameData, l_newUserEmailEventHandler)
+        jm_put_2__hOO__xUserEmailEventNameData_UserEmailEventHandler(StoreAdminUserEmailEventHandlerSingletons__uget_userEmailEventHandlerHashMap(this_), l_userEmailEventNameData, l_newUserEmailEventHandler)
         If (jexc <> 0) Then
             Return 0
         End If

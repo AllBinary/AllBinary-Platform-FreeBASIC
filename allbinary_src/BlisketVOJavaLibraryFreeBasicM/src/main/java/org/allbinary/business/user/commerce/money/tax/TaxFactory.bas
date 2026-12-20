@@ -73,7 +73,7 @@ Function TaxFactory__new_0() As LongInt
     End If
     Return this_
 End Function
-Function TaxFactory__m_getInstance_2__pOO(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_storeFrontInterface As LongInt) As LongInt
+Function TaxFactory__m_getInstance_2__pOO__xAbeClientInformationInterface_StoreFrontInterface(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_storeFrontInterface As LongInt) As LongInt
     Dim l_abeClientInformation As LongInt = p_abeClientInformation
     Dim l_storeFrontInterface As LongInt = p_storeFrontInterface
     Dim l_stringBuffer As LongInt = StringMaker__new_0()
@@ -120,7 +120,7 @@ Function TaxFactory__m_getInstance_2__pOO(ByVal this_ As LongInt, ByVal p_abeCli
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_data As LongInt = jm_get_1__hO(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(l_transformInfoObjectConfigData), jgetf_ENCRYPTED_EXTENSION(l_transformInfoObjectConfigData)), l_abPath)
+    Dim l_data As LongInt = jm_get_1__hO__xAbPath(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(l_transformInfoObjectConfigData), jgetf_ENCRYPTED_EXTENSION(l_transformInfoObjectConfigData)), l_abPath)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -134,12 +134,12 @@ Function TaxFactory__m_getInstance_2__pOO(ByVal this_ As LongInt, ByVal p_abeCli
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N73078 As Boolean = True
+        Dim jfirst_N74206 As Boolean = True
         Do
-            If (Not jfirst_N73078) Then
+            If (Not jfirst_N74206) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N73078 = False
+            jfirst_N74206 = False
             If (Not jt(jb((l_index < jm_getLength_0(l_taxNameNodeList))))) Then
                 Exit Do
             End If
@@ -152,16 +152,16 @@ Function TaxFactory__m_getInstance_2__pOO(ByVal this_ As LongInt, ByVal p_abeCli
                 Exit Do
             End If
             If jt(jb((l_nodeList <> 0))) Then
-                Dim l_classNameNode As LongInt = DomSearchHelper__s_getNode_2__hSO(DynamicObjectData__sget_NAME(), l_nodeList)
+                Dim l_classNameNode As LongInt = DomSearchHelper__s_getNode_2__hSO__xString_NodeList(DynamicObjectData__sget_NAME(), l_nodeList)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
                 If jt(jb((l_classNameNode <> 0))) Then
-                    Dim l_className As LongInt = DomNodeHelper__s_getTextNodeValue_1__hO(l_classNameNode)
+                    Dim l_className As LongInt = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_classNameNode)
                     If (jexc <> 0) Then
                         Exit Do
                     End If
-                    Return jm_getInstance_2__hOS(AbeFactory__s_getInstance_0(), l_abeClientInformation, l_className)
+                    Return jm_getInstance_2__hOS__xAbeClientInformationInterface_String(AbeFactory__s_getInstance_0(), l_abeClientInformation, l_className)
                 Else
                     If jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAX(LogConfigTypeFactory__s_getInstance_0()))) Then
                         jm_putF_3__hSOS(TaxFactory__uget_logUtil(this_), jr_str(!"Class Node Null"), this_, jgetf_GET_INSTANCE(TaxFactory__uget_commonStrings(this_)))

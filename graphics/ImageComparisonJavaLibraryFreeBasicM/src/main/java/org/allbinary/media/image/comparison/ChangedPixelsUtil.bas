@@ -130,7 +130,7 @@ Function ChangedPixelsUtil__s_generateBufferedImageChacheables_1__pO(ByVal p_ima
             If (Not jt(jb((l_index < jr_alen(l_bufferedImageCacheables))))) Then
                 Exit Do
             End If
-            Dim l_bufferedImageCacheable As LongInt = jm_remove_1__hO(l_poolInterface, l_bufferedImageInfo)
+            Dim l_bufferedImageCacheable As LongInt = jm_remove_1__hO__xBufferedImageInfo(l_poolInterface, l_bufferedImageInfo)
             If (jexc <> 0) Then
                 Exit Do
             End If

@@ -93,7 +93,7 @@ Function PaymentGatewayHelper__m_insert_0(ByVal this_ As LongInt) As LongInt
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_add_1__hO(PaymentGatewayEntityFactory__s_getInstance_0(), l_paymentGatewayInterface)
+        jm_add_1__hO__xPaymentGatewayInterface(PaymentGatewayEntityFactory__s_getInstance_0(), l_paymentGatewayInterface)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -160,7 +160,7 @@ Function PaymentGatewayHelper__m_update_0(ByVal this_ As LongInt) As LongInt
                 Exit Do
             End If
         End If
-        jm_update_1__hO(PaymentGatewayEntityFactory__s_getInstance_0(), l_paymentGatewayInterface)
+        jm_update_1__hO__xPaymentGatewayInterface(PaymentGatewayEntityFactory__s_getInstance_0(), l_paymentGatewayInterface)
         If (jexc <> 0) Then
             Exit Do
         End If

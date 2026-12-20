@@ -43,11 +43,11 @@ Function WaypointLayer__init_10(ByVal this_ As LongInt, ByVal p_remoteInfo As Lo
         Return 0
     End If
     WaypointLayer__initFields(this_)
-    jm_setCollidableInferface_1__hO(this_, CollidableWaypointBehavior__new_1(1))
+    jm_setCollidableInferface_1__hO__xCollidableWaypointBehavior(this_, CollidableWaypointBehavior__new_1(1))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setWaypoint_1__hO(jm_getWaypointBehavior_0(this_), Waypoint__new_2(this_, AttackSound__s_getInstance_0()))
+    jm_setWaypoint_1__hO__xWaypoint(jm_getWaypointBehavior_0(this_), Waypoint__new_2(this_, AttackSound__s_getInstance_0()))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -66,26 +66,26 @@ Function WaypointLayer__new_10(ByVal p_remoteInfo As LongInt, ByVal p_parentLaye
     End If
     Return this_
 End Function
-Function WaypointLayer__m_construct_1__pO(ByVal this_ As LongInt, ByVal p_rtsPlayerLayerInterface As LongInt) As LongInt
+Function WaypointLayer__m_construct_1__pO__xRTSPlayerLayerInterface(ByVal this_ As LongInt, ByVal p_rtsPlayerLayerInterface As LongInt) As LongInt
     Dim l_rtsPlayerLayerInterface As LongInt = p_rtsPlayerLayerInterface
     WaypointLayer__uset_percentCompleteP(this_, 100)
-    jm_initVisibility_1__hO(this_, l_rtsPlayerLayerInterface)
+    jm_initVisibility_1__hO__xRTSPlayerLayerInterface(this_, l_rtsPlayerLayerInterface)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function WaypointLayer__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function WaypointLayer__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     If jt(jm_isVisible_0(this_)) Then
-        AdvancedRTSGameLayer__m_paint_1__hO(this_, l_graphics)
+        AdvancedRTSGameLayer__m_paint_1__hO__xGraphics(this_, l_graphics)
         If (jexc <> 0) Then
             Return 0
         End If
     End If
     Return 0
 End Function
-Function WaypointLayer__m_processTick_1__pO(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt) As LongInt
+Function WaypointLayer__m_processTick_1__pO__xAllBinaryLayerManager(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt) As LongInt
     Dim l_allBinaryLayerManager As LongInt = p_allBinaryLayerManager
     Do
         jm_nextFrame_0(WaypointLayer__uget_indexedButShouldBeRotationAnimationInterface(this_))

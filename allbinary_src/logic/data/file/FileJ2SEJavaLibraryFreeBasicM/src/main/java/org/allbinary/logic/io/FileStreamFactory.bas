@@ -73,11 +73,11 @@ Function FileStreamFactory__m_getFileInputStreamInstance_2__pSS(ByVal this_ As L
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_file As LongInt = AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH)
+    Dim l_file As LongInt = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_FILEABPATH)
     If (jexc <> 0) Then
         Return 0
     End If
-    Return AbFileInputStream__s_createFromAbFile_1__hO(l_file)
+    Return AbFileInputStream__s_createFromAbFile_1__hO__xAbFile(l_file)
     Return 0
 End Function
 Function FileStreamFactory__m_getFileOutputStreamInstance_2__pSS(ByVal this_ As LongInt, ByVal p_path As LongInt, ByVal p_fileName As LongInt) As LongInt
@@ -87,7 +87,7 @@ Function FileStreamFactory__m_getFileOutputStreamInstance_2__pSS(ByVal this_ As 
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_file As LongInt = AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH)
+    Dim l_file As LongInt = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_FILEABPATH)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -101,7 +101,7 @@ Function FileStreamFactory__m_getFileOutputStreamInstance_2__pSS(ByVal this_ As 
             Return 0
         End If
     End If
-    Return AbFileOutputStream__s_createFromAbFile_1__hO(l_file)
+    Return AbFileOutputStream__s_createFromAbFile_1__hO__xAbFile(l_file)
     Return 0
 End Function
 Function FileStreamFactory__m_delete_2__pSS(ByVal this_ As LongInt, ByVal p_path As LongInt, ByVal p_fileName As LongInt) As LongInt
@@ -111,7 +111,7 @@ Function FileStreamFactory__m_delete_2__pSS(ByVal this_ As LongInt, ByVal p_path
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_file As LongInt = AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH)
+    Dim l_file As LongInt = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_FILEABPATH)
     If (jexc <> 0) Then
         Return 0
     End If

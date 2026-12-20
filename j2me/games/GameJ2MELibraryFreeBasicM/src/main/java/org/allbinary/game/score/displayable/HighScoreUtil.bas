@@ -84,7 +84,7 @@ Function HighScoreUtil__new_7(ByVal p_highScoresFactoryInterface As LongInt, ByV
     End If
     Return this_
 End Function
-Function HighScoreUtil__m_setHighScoresArray_1__pA(ByVal this_ As LongInt, ByVal p_highScoresArray As LongInt) As LongInt
+Function HighScoreUtil__m_setHighScoresArray_1__pA__xHighScoresA(ByVal this_ As LongInt, ByVal p_highScoresArray As LongInt) As LongInt
     Dim l_highScoresArray As LongInt = p_highScoresArray
     HighScoreUtil__uset_highScoresArray(this_, l_highScoresArray)
     HighScoreUtil__uset_firstTime(this_, 0)
@@ -127,12 +127,12 @@ Function HighScoreUtil__m_saveHighScore_0(ByVal this_ As LongInt) As LongInt
     Dim l_highScoresAsString As LongInt = 0
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N80081 As Boolean = True
+        Dim jfirst_N80167 As Boolean = True
         Do
-            If (Not jfirst_N80081) Then
+            If (Not jfirst_N80167) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N80081 = False
+            jfirst_N80167 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -163,7 +163,7 @@ Function HighScoreUtil__m_saveHighScore_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function HighScoreUtil__m_submit_1__pO(ByVal this_ As LongInt, ByVal p_myCanvas As LongInt) As LongInt
+Function HighScoreUtil__m_submit_1__pO__xMyCanvas(ByVal this_ As LongInt, ByVal p_myCanvas As LongInt) As LongInt
     Dim l_myCanvas As LongInt = p_myCanvas
     Dim l_commandListener As LongInt = jm_getCustomCommandListener_0(l_myCanvas)
     If (jexc <> 0) Then

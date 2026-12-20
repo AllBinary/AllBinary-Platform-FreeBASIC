@@ -64,7 +64,7 @@ Function LevelLayersFinder__s_getInstance_0() As LongInt
     Return LevelLayersFinder__sget_instance()
     Return 0
 End Function
-Function LevelLayersFinder__m_get_1__pO(ByVal this_ As LongInt, ByVal p_hashtable As LongInt) As LongInt
+Function LevelLayersFinder__m_get_1__pO__xABHashtable(ByVal this_ As LongInt, ByVal p_hashtable As LongInt) As LongInt
     Dim l_hashtable As LongInt = p_hashtable
     Dim l_smallIntegerSingletonFactory As LongInt = SmallIntegerSingletonFactory__s_getInstance_0()
     If (jexc <> 0) Then
@@ -81,12 +81,12 @@ Function LevelLayersFinder__m_get_1__pO(ByVal this_ As LongInt, ByVal p_hashtabl
     Dim l_layerHashtableCanBeNull As LongInt = 0
     Dim l_integerCanBeNull As LongInt = 0
     Dim l_cachedIntegerCanBeNull As LongInt = 0
-    Do While jt(jm_hasMoreElements_1__hO(LevelLayersFinder__uget_enumerationUtil(this_), l_enumeration))
-        l_layerHashtableCanBeNull = jm_get_1__hO(l_hashtable, jm_nextElement_1__hO(LevelLayersFinder__uget_enumerationUtil(this_), l_enumeration))
+    Do While jt(jm_hasMoreElements_1__hO__xEnumeration(LevelLayersFinder__uget_enumerationUtil(this_), l_enumeration))
+        l_layerHashtableCanBeNull = jm_get_1__hO__xAny(l_hashtable, jm_nextElement_1__hO__xEnumeration(LevelLayersFinder__uget_enumerationUtil(this_), l_enumeration))
         If (jexc <> 0) Then
             Exit Do
         End If
-        l_integerCanBeNull = jm_get_1__hO(l_layerHashtableCanBeNull, Layer__sget_ID())
+        l_integerCanBeNull = jm_get_1__hO__xAny(l_layerHashtableCanBeNull, Layer__sget_ID())
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -94,8 +94,8 @@ Function LevelLayersFinder__m_get_1__pO(ByVal this_ As LongInt, ByVal p_hashtabl
         If (jexc <> 0) Then
             Exit Do
         End If
-        If jt(jnot(jm_contains_1__hO(l_list, l_cachedIntegerCanBeNull))) Then
-            jm_add_1__hO(l_list, l_cachedIntegerCanBeNull)
+        If jt(jnot(jm_contains_1__hO__xInteger(l_list, l_cachedIntegerCanBeNull))) Then
+            jm_add_1__hO__xInteger(l_list, l_cachedIntegerCanBeNull)
             If (jexc <> 0) Then
                 Exit Do
             End If

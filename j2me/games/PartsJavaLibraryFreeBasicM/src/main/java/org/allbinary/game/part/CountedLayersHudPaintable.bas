@@ -74,7 +74,7 @@ Function CountedLayersHudPaintable__new_5(ByVal p_partInterfaceArray As LongInt,
     End If
     Return this_
 End Function
-Function CountedLayersHudPaintable__m_updateMeasurement_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function CountedLayersHudPaintable__m_updateMeasurement_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_font As LongInt = jm_getFont_0(l_graphics)
     If (jexc <> 0) Then
@@ -100,9 +100,9 @@ Function CountedLayersHudPaintable__m_updateMeasurement_1__pO(ByVal this_ As Lon
     End If
     Return 0
 End Function
-Function CountedLayersHudPaintable__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function CountedLayersHudPaintable__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
-    jm_process_1__hO(CountedLayersHudPaintable__uget_myFontProcessor(this_), l_graphics)
+    jm_process_1__hO__xGraphics(CountedLayersHudPaintable__uget_myFontProcessor(this_), l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -120,12 +120,12 @@ Function CountedLayersHudPaintable__m_paint_1__pO(ByVal this_ As LongInt, ByVal 
     Dim l_charArray As LongInt = 0
     Scope
         Dim l_index As LongInt = CountedLayersHudPaintable__uget_startIndex(this_)
-        Dim jfirst_N73070 As Boolean = True
+        Dim jfirst_N73085 As Boolean = True
         Do
-            If (Not jfirst_N73070) Then
+            If (Not jfirst_N73085) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N73070 = False
+            jfirst_N73085 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -147,7 +147,7 @@ Function CountedLayersHudPaintable__m_paint_1__pO(ByVal this_ As LongInt, ByVal 
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                jm_paint_1__hO(l_layerInterface, l_graphics)
+                jm_paint_1__hO__xGraphics(l_layerInterface, l_graphics)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -155,7 +155,7 @@ Function CountedLayersHudPaintable__m_paint_1__pO(ByVal this_ As LongInt, ByVal 
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                jm_paint_1__hO(l_countedLayerInterfaceFactory, l_graphics)
+                jm_paint_1__hO__xGraphics(l_countedLayerInterfaceFactory, l_graphics)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -163,7 +163,7 @@ Function CountedLayersHudPaintable__m_paint_1__pO(ByVal this_ As LongInt, ByVal 
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                jm_drawChars_6__hAIIIII(l_graphics, l_charArray, 0, jr_alen(l_charArray), ji((l_widthEdge - jm_getXOffset_0(l_countedLayerInterfaceFactory))), l_y, 0)
+                jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int(l_graphics, l_charArray, 0, jr_alen(l_charArray), ji((l_widthEdge - jm_getXOffset_0(l_countedLayerInterfaceFactory))), l_y, 0)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -186,7 +186,7 @@ Function CountedLayersHudPaintable__m_paint_1__pO(ByVal this_ As LongInt, ByVal 
     End If
     Return 0
 End Function
-Function CountedLayersHudPaintable__m_paintThreed_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function CountedLayersHudPaintable__m_paintThreed_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Return 0
 End Function

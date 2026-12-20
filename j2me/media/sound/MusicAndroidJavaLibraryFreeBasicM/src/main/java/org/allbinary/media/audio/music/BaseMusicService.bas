@@ -66,7 +66,7 @@ Function BaseMusicService__new_0() As LongInt
     End If
     Return this_
 End Function
-Function BaseMusicService__m_onBind_1__pO(ByVal this_ As LongInt, ByVal p_intent As LongInt) As LongInt
+Function BaseMusicService__m_onBind_1__pO__xIntent(ByVal this_ As LongInt, ByVal p_intent As LongInt) As LongInt
     Dim l_intent As LongInt = p_intent
     jm_putF_3__hSOS(BaseMusicService__uget_logUtil(this_), jgetf_START(BaseMusicService__uget_commonStrings(this_)), this_, jgetf_BIND(BaseMusicService__uget_commonStateStrings(this_)))
     If (jexc <> 0) Then
@@ -152,10 +152,10 @@ Function BaseMusicService__m_start_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function BaseMusicService__m_onStart_2__pOI(ByVal this_ As LongInt, ByVal p_intent As LongInt, ByVal p_startid As LongInt) As LongInt
+Function BaseMusicService__m_onStart_2__pOI__xIntent_int(ByVal this_ As LongInt, ByVal p_intent As LongInt, ByVal p_startid As LongInt) As LongInt
     Dim l_intent As LongInt = p_intent
     Dim l_startid As LongInt = p_startid
-    jm_onStartCommandIntent_1__hO(this_, l_intent)
+    jm_onStartCommandIntent_1__hO__xIntent(this_, l_intent)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -165,18 +165,18 @@ Function BaseMusicService__m_onStart_2__pOI(ByVal this_ As LongInt, ByVal p_inte
     End If
     Return 0
 End Function
-Function BaseMusicService__m_onStartCommand_3__pOII(ByVal this_ As LongInt, ByVal p_intent As LongInt, ByVal p_flags As LongInt, ByVal p_startId As LongInt) As LongInt
+Function BaseMusicService__m_onStartCommand_3__pOII__xIntent_int_int(ByVal this_ As LongInt, ByVal p_intent As LongInt, ByVal p_flags As LongInt, ByVal p_startId As LongInt) As LongInt
     Dim l_intent As LongInt = p_intent
     Dim l_flags As LongInt = p_flags
     Dim l_startId As LongInt = p_startId
-    jm_onStartCommandIntent_1__hO(this_, l_intent)
+    jm_onStartCommandIntent_1__hO__xIntent(this_, l_intent)
     If (jexc <> 0) Then
         Return 0
     End If
     Return Service__sget_START_STICKY()
     Return 0
 End Function
-Function BaseMusicService__m_onStartCommandIntent_1__pO(ByVal this_ As LongInt, ByVal p_intent As LongInt) As LongInt
+Function BaseMusicService__m_onStartCommandIntent_1__pO__xIntent(ByVal this_ As LongInt, ByVal p_intent As LongInt) As LongInt
     Dim l_intent As LongInt = p_intent
     jm_putF_3__hSOS(BaseMusicService__uget_logUtil(this_), jgetf_START(BaseMusicService__uget_commonStrings(this_)), this_, jgetf_ON_START_COMMAND(BaseMusicService__uget_commonStateStrings(this_)))
     If (jexc <> 0) Then
@@ -259,7 +259,7 @@ Function BaseMusicService__m_onStartCommandIntent_1__pO(ByVal this_ As LongInt, 
     End If
     Return 0
 End Function
-' jclass MusicRunnable extends Service
+' jclass MusicRunnable extends ARunnable
 ' jfield MusicRunnable baseMusicService player intent
 ' jouter MusicRunnable BaseMusicService
 Dim Shared MusicRunnable__sinit As LongInt = 0
@@ -268,36 +268,36 @@ Function MusicRunnable__clinit() As LongInt
         Return 0
     End If
     MusicRunnable__sinit = 1
-    Service__clinit()
+    ARunnable__clinit()
     Return 0
 End Function
 Function MusicRunnable__initFields(ByVal this_ As LongInt) As LongInt
     Return 0
 End Function
-Function BaseMusicService__init_3(ByVal this_ As LongInt, ByVal p_baseMusicService As LongInt, ByVal p_player As LongInt, ByVal p_intent As LongInt) As LongInt
+Function MusicRunnable__init_3(ByVal this_ As LongInt, ByVal p_baseMusicService As LongInt, ByVal p_player As LongInt, ByVal p_intent As LongInt) As LongInt
     Dim l_baseMusicService As LongInt = p_baseMusicService
     Dim l_player As LongInt = p_player
     Dim l_intent As LongInt = p_intent
-    Service__init_0(this_)
+    ARunnable__init_0(this_)
     If (jexc <> 0) Then
         Return 0
     End If
-    BaseMusicService__initFields(this_)
-    BaseMusicService__uset_baseMusicService(this_, l_baseMusicService)
-    BaseMusicService__uset_player(this_, l_player)
-    BaseMusicService__uset_intent(this_, l_intent)
+    MusicRunnable__initFields(this_)
+    MusicRunnable__uset_baseMusicService(this_, l_baseMusicService)
+    MusicRunnable__uset_player(this_, l_player)
+    MusicRunnable__uset_intent(this_, l_intent)
     Return 0
 End Function
-Function BaseMusicService__new_3(ByVal p_baseMusicService As LongInt, ByVal p_player As LongInt, ByVal p_intent As LongInt) As LongInt
-    BaseMusicService__clinit()
-    Dim this_ As LongInt = jnew(jcid_BaseMusicService, jsize_BaseMusicService)
-    BaseMusicService__init_3(this_, p_baseMusicService, p_player, p_intent)
+Function MusicRunnable__new_3(ByVal p_baseMusicService As LongInt, ByVal p_player As LongInt, ByVal p_intent As LongInt) As LongInt
+    MusicRunnable__clinit()
+    Dim this_ As LongInt = jnew(jcid_MusicRunnable, jsize_MusicRunnable)
+    MusicRunnable__init_3(this_, p_baseMusicService, p_player, p_intent)
     If (jexc <> 0) Then
         Return 0
     End If
     Return this_
 End Function
-Function BaseMusicService__m_run_0(ByVal this_ As LongInt) As LongInt
+Function MusicRunnable__m_run_0(ByVal this_ As LongInt) As LongInt
     Dim l_logUtil As LongInt = LogUtil__s_getInstance_0()
     If (jexc <> 0) Then
         Return 0
@@ -311,8 +311,8 @@ Function BaseMusicService__m_run_0(ByVal this_ As LongInt) As LongInt
         Return 0
     End If
     Do
-        Do While jt(jm_isPlaying_0(BaseMusicService__uget_player(this_)))
-            jm_putF_3__hSOS(l_logUtil, jgetf_WAITING_FOR_MUSIC_TO_END(BaseMusicService__uget_baseMusicService(this_)), this_, jgetf_ON_START_COMMAND(l_commonStateStrings))
+        Do While jt(jm_isPlaying_0(MusicRunnable__uget_player(this_)))
+            jm_putF_3__hSOS(l_logUtil, jgetf_WAITING_FOR_MUSIC_TO_END(MusicRunnable__uget_baseMusicService(this_)), this_, jgetf_ON_START_COMMAND(l_commonStateStrings))
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -324,7 +324,7 @@ Function BaseMusicService__m_run_0(ByVal this_ As LongInt) As LongInt
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_onStartCommandIntent_1__hO(BaseMusicService__uget_baseMusicService(this_), BaseMusicService__uget_intent(this_))
+        jm_onStartCommandIntent_1__hO(MusicRunnable__uget_baseMusicService(this_), MusicRunnable__uget_intent(this_))
         If (jexc <> 0) Then
             Exit Do
         End If

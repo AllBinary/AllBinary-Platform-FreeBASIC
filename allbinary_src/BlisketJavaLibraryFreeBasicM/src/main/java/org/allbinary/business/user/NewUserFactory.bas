@@ -69,7 +69,7 @@ Function NewUserFactory__s_getInstance_1__pO(ByVal p_transformInfoInterface As L
     If (jexc <> 0) Then
         Return 0
     End If
-    Return CreateUserFactory__s_getInstance_1__hO(l_hashMap)
+    Return CreateUserFactory__s_getInstance_1__hO__xHashMap(l_hashMap)
     Return 0
 End Function
 Function NewUserFactory__s_getInstance_2__pOO(ByVal p_httpServletRequest As LongInt, ByVal p_propertiesHashMap As LongInt) As LongInt
@@ -89,7 +89,7 @@ Function NewUserFactory__s_getInstance_2__pOO(ByVal p_httpServletRequest As Long
         If (jexc <> 0) Then
             Return 0
         End If
-        Return CreateUserFactory__s_getInstance_1__hO(l_requestHashMap)
+        Return CreateUserFactory__s_getInstance_1__hO__xHashMap(l_requestHashMap)
     Else
         jthrow(Exception__new_1(jr_str(!"Null HashMap")))
         If (jexc <> 0) Then

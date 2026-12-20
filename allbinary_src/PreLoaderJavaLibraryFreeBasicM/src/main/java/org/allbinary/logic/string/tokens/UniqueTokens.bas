@@ -145,7 +145,7 @@ Function UniqueTokens__new_0() As LongInt
     End If
     Return this_
 End Function
-Function UniqueTokens__m_getWhithoutDashesAndSkipNumberOnlyTokens_1__pO(ByVal this_ As LongInt, ByVal p_stringVector As LongInt) As LongInt
+Function UniqueTokens__m_getWhithoutDashesAndSkipNumberOnlyTokens_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_stringVector As LongInt) As LongInt
     Dim l_stringVector As LongInt = p_stringVector
     Do
         Dim l_hashSet As LongInt = HashSet__new_0()
@@ -166,18 +166,18 @@ Function UniqueTokens__m_getWhithoutDashesAndSkipNumberOnlyTokens_1__pO(ByVal th
             If (jexc <> 0) Then
                 Exit Do
             End If
-            Dim l_keywordVector As LongInt = jm_getTokensFromString_2__hSO(l_tokenizer, l_keywords, BasicArrayListD__new_0())
+            Dim l_keywordVector As LongInt = jm_getTokensFromString_2__hSO__xString_BasicArrayListD(l_tokenizer, l_keywords, BasicArrayListD__new_0())
             If (jexc <> 0) Then
                 Exit Do
             End If
             Scope
                 Dim l_forIndex As LongInt = 0
-                Dim jfirst_N68815 As Boolean = True
+                Dim jfirst_N69998 As Boolean = True
                 Do
-                    If (Not jfirst_N68815) Then
+                    If (Not jfirst_N69998) Then
                         l_forIndex = ji((l_forIndex + 1))
                     End If
-                    jfirst_N68815 = False
+                    jfirst_N69998 = False
                     If (Not jt(jb((l_forIndex < jm_size_0(l_keywordVector))))) Then
                         Exit Do
                     End If
@@ -204,18 +204,18 @@ Function UniqueTokens__m_getWhithoutDashesAndSkipNumberOnlyTokens_1__pO(ByVal th
                         If (jexc <> 0) Then
                             Exit Do
                         End If
-                        Dim l_subKeywordVector As LongInt = jm_getTokensFromString_2__hSO(l_spaceTokenizer, l_cleanString, BasicArrayListD__new_0())
+                        Dim l_subKeywordVector As LongInt = jm_getTokensFromString_2__hSO__xString_BasicArrayListD(l_spaceTokenizer, l_cleanString, BasicArrayListD__new_0())
                         If (jexc <> 0) Then
                             Exit Do
                         End If
                         Scope
                             Dim l_spaceIndex As LongInt = 0
-                            Dim jfirst_N69234 As Boolean = True
+                            Dim jfirst_N70417 As Boolean = True
                             Do
-                                If (Not jfirst_N69234) Then
+                                If (Not jfirst_N70417) Then
                                     l_spaceIndex = ji((l_spaceIndex + 1))
                                 End If
-                                jfirst_N69234 = False
+                                jfirst_N70417 = False
                                 If (Not jt(jb((l_spaceIndex < jm_size_0(l_subKeywordVector))))) Then
                                     Exit Do
                                 End If
@@ -285,16 +285,16 @@ Function UniqueTokens__m_isSpecialCharacter_1__pS(ByVal this_ As LongInt, ByVal 
     Dim l_subCleaningString As LongInt = p_subCleaningString
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N69864 As Boolean = True
+        Dim jfirst_N71047 As Boolean = True
         Do
-            If (Not jfirst_N69864) Then
+            If (Not jfirst_N71047) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N69864 = False
+            jfirst_N71047 = False
             If (Not jt(jb((l_index < jm_size_0(UniqueTokens__uget_specialCharacters(this_)))))) Then
                 Exit Do
             End If
-            If jt(jb((jm_compareTo_1__hO(l_subCleaningString, jm_get_1__hI(UniqueTokens__uget_specialCharacters(this_), l_index)) = 0))) Then
+            If jt(jb((jm_compareTo_1__hO__xString(l_subCleaningString, jm_get_1__hI(UniqueTokens__uget_specialCharacters(this_), l_index)) = 0))) Then
                 Return 1
             End If
         Loop

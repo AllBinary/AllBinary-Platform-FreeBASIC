@@ -46,7 +46,7 @@ Function StupidTimer__new_0() As LongInt
     End If
     Return this_
 End Function
-Function StupidTimer__m_visitBool_1__pO(ByVal this_ As LongInt, ByVal p_visitorInterface As LongInt) As LongInt
+Function StupidTimer__m_visitBool_1__pO__xVisitor(ByVal this_ As LongInt, ByVal p_visitorInterface As LongInt) As LongInt
     Dim l_visitorInterface As LongInt = p_visitorInterface
     Dim l_result As LongInt = jm_visit_1__hU(l_visitorInterface, jgetf_NULL_OBJECT(StupidTimer__uget_nullUtil(this_)))
     If (jexc <> 0) Then
@@ -59,17 +59,17 @@ Function StupidTimer__m_visitBool_1__pO(ByVal this_ As LongInt, ByVal p_visitorI
     Return l_result2
     Return 0
 End Function
-Function StupidTimer__m_visit_2__pOO(ByVal this_ As LongInt, ByVal p_visitorInterface As LongInt, ByVal p_timeDelayHelper As LongInt) As LongInt
+Function StupidTimer__m_visit_2__pOO__xVisitor_TimeDelayHelper(ByVal this_ As LongInt, ByVal p_visitorInterface As LongInt, ByVal p_timeDelayHelper As LongInt) As LongInt
     Dim l_visitorInterface As LongInt = p_visitorInterface
     Dim l_timeDelayHelper As LongInt = p_timeDelayHelper
     Dim l_tookTooLong As LongInt = 0
     Dim l_WAITING_FOR As LongInt = jr_str(!"Waiting for: ")
-    PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_WAITING_FOR), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_visitorInterface))), this_, jgetf_VISIT(StupidTimer__uget_commonStrings(this_)))
+    PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_WAITING_FOR), jm_toString_1__hO__xVisitor(StringUtil__s_getInstance_0(), l_visitorInterface))), this_, jgetf_VISIT(StupidTimer__uget_commonStrings(this_)))
     If (jexc <> 0) Then
         Return 0
     End If
     Dim l_index As LongInt = 0
-    Do While jt(jm_visitBool_1__hO(this_, l_visitorInterface))
+    Do While jt(jm_visitBool_1__hO__xVisitor(this_, l_visitorInterface))
         If jt(jb((jirem(l_index, 10) = 0))) Then
             PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), l_WAITING_FOR), l_index)), this_, jgetf_VISIT(StupidTimer__uget_commonStrings(this_)))
             If (jexc <> 0) Then
@@ -92,7 +92,7 @@ Function StupidTimer__m_visit_2__pOO(ByVal this_ As LongInt, ByVal p_visitorInte
         Return 0
     End If
     If jt(l_tookTooLong) Then
-        jm_put_4__hSOSO(StupidTimer__uget_logUtil(this_), jgetf_EXCEPTION(StupidTimer__uget_commonStrings(this_)), this_, jgetf_VISIT(StupidTimer__uget_commonStrings(this_)), Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(!"Took Too Long: ")), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_visitorInterface)))))
+        jm_put_4__hSOSO(StupidTimer__uget_logUtil(this_), jgetf_EXCEPTION(StupidTimer__uget_commonStrings(this_)), this_, jgetf_VISIT(StupidTimer__uget_commonStrings(this_)), Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(!"Took Too Long: ")), jm_toString_1__hO__xVisitor(StringUtil__s_getInstance_0(), l_visitorInterface)))))
         If (jexc <> 0) Then
             Return 0
         End If

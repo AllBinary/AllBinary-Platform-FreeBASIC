@@ -105,7 +105,7 @@ Function ColorRange__m_setMaxBlue_1__pI(ByVal this_ As LongInt, ByVal p_maxBlue 
     ColorRange__uset_maxBlue(this_, l_maxBlue)
     Return 0
 End Function
-Function ColorRange__m_isInRange_1__pO(ByVal this_ As LongInt, ByVal p_color As LongInt) As LongInt
+Function ColorRange__m_isInRange_1__pO__xColor(ByVal this_ As LongInt, ByVal p_color As LongInt) As LongInt
     Dim l_color As LongInt = p_color
     If jt(jb((jt(jb((jt(jb((jt(jb((jt(jb((jt(jb((jm_getRed_0(l_color) >= jm_getMinRed_0(this_)))) AndAlso jt(jb((jm_getRed_0(l_color) <= jm_getMaxRed_0(this_))))))) AndAlso jt(jb((jm_getGreen_0(l_color) >= jm_getMinGreen_0(this_))))))) AndAlso jt(jb((jm_getGreen_0(l_color) <= jm_getMaxGreen_0(this_))))))) AndAlso jt(jb((jm_getBlue_0(l_color) >= jm_getMinBlue_0(this_))))))) AndAlso jt(jb((jm_getBlue_0(l_color) <= jm_getMaxBlue_0(this_))))))) Then
         Return 1

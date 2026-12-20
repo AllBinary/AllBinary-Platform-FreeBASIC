@@ -36,7 +36,7 @@ Function RaceTrackGeographicMap__init_7(ByVal this_ As LongInt, ByVal p_raceTrac
     Dim l_geographicMapCellPositionBaseFactory As LongInt = p_geographicMapCellPositionBaseFactory
     Dim l_geographicMapCellTypeFactory As LongInt = p_geographicMapCellTypeFactory
     Dim l_customMapGeneratorBaseFactory As LongInt = p_customMapGeneratorBaseFactory
-    BaseRaceTrackGeographicMap__init_7(this_, l_raceTrackInfo, l_raceTrackData, jm_getInstance_2__hOO(l_tiledLayerFactoryInterface, l_raceTrackInfo, l_raceTrackData), jm_getInstance_5__hOOOOO(BasicGeographicMapFactory__new_0(), l_raceTrackInfo, l_raceTrackData, l_tiledLayerFactoryInterface, l_geographicMapCellPositionFactoryInterface, l_geographicMapCellTypeFactory), l_geographicMapCellPositionFactoryInterface, l_geographicMapCellPositionBaseFactory, l_geographicMapCellTypeFactory)
+    BaseRaceTrackGeographicMap__init_7(this_, l_raceTrackInfo, l_raceTrackData, jm_getInstance_2__hOO__xRaceTrackInfo_RaceTrackData(l_tiledLayerFactoryInterface, l_raceTrackInfo, l_raceTrackData), jm_getInstance_5__hOOOOO__xRaceTrackInfo_RaceTrackData_AllBinaryTiledLayerFactoryInterface_GeographicMapCellPositionFactoryInterface_GeographicMapCellTypeFactory(BasicGeographicMapFactory__new_0(), l_raceTrackInfo, l_raceTrackData, l_tiledLayerFactoryInterface, l_geographicMapCellPositionFactoryInterface, l_geographicMapCellTypeFactory), l_geographicMapCellPositionFactoryInterface, l_geographicMapCellPositionBaseFactory, l_geographicMapCellTypeFactory)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -60,7 +60,7 @@ Function RaceTrackGeographicMap__m_getCustomMapGenerator_0(ByVal this_ As LongIn
     Return RaceTrackGeographicMap__uget_customMapGenerator(this_)
     Return 0
 End Function
-Function RaceTrackGeographicMap__m_isValid_1__pO(ByVal this_ As LongInt, ByVal p_geographicMapCellPosition As LongInt) As LongInt
+Function RaceTrackGeographicMap__m_isValid_1__pO__xGeographicMapCellPosition(ByVal this_ As LongInt, ByVal p_geographicMapCellPosition As LongInt) As LongInt
     Dim l_geographicMapCellPosition As LongInt = p_geographicMapCellPosition
     Dim l_customMapArray As LongInt = jm_getCustomMapArray_0(RaceTrackGeographicMap__uget_customMapGenerator(this_))
     If (jexc <> 0) Then

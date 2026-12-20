@@ -66,11 +66,11 @@ Function PlayerQueue__new_1(ByVal p_max As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function PlayerQueue__m_add_1__pO(ByVal this_ As LongInt, ByVal p_sound As LongInt) As LongInt
+Function PlayerQueue__m_add_1__pO__xSound(ByVal this_ As LongInt, ByVal p_sound As LongInt) As LongInt
     Dim l_sound As LongInt = p_sound
     Do
-        If jt(jnot(jm_contains_1__hO(PlayerQueue__uget_list(this_), l_sound))) Then
-            jm_add_1__hO(PlayerQueue__uget_list(this_), l_sound)
+        If jt(jnot(jm_contains_1__hO__xSound(PlayerQueue__uget_list(this_), l_sound))) Then
+            jm_add_1__hO__xSound(PlayerQueue__uget_list(this_), l_sound)
             If (jexc <> 0) Then
                 Exit Do
             End If

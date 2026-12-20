@@ -51,16 +51,16 @@ Function HighScoreCommandsBaseFactory__new_1(ByVal p_HIGH_SCORE_COMMANDS As Long
     End If
     Return this_
 End Function
-Function HighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO(ByVal this_ As LongInt, ByVal p_command As LongInt) As LongInt
+Function HighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO__xCommand(ByVal this_ As LongInt, ByVal p_command As LongInt) As LongInt
     Dim l_command As LongInt = p_command
     Scope
         Dim l_index As LongInt = ji((jr_alen(HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(this_)) - 1))
-        Dim jfirst_N69092 As Boolean = True
+        Dim jfirst_N69178 As Boolean = True
         Do
-            If (Not jfirst_N69092) Then
+            If (Not jfirst_N69178) Then
                 l_index = ji((l_index - 1))
             End If
-            jfirst_N69092 = False
+            jfirst_N69178 = False
             If (Not jt(jb((l_index >= 0)))) Then
                 Exit Do
             End If
@@ -75,16 +75,16 @@ Function HighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO(ByVal this_ As
     Return 0
     Return 0
 End Function
-Function HighScoreCommandsBaseFactory__m_getIndex_1__pO(ByVal this_ As LongInt, ByVal p_command As LongInt) As LongInt
+Function HighScoreCommandsBaseFactory__m_getIndex_1__pO__xCommand(ByVal this_ As LongInt, ByVal p_command As LongInt) As LongInt
     Dim l_command As LongInt = p_command
     Scope
         Dim l_index As LongInt = ji((jr_alen(HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(this_)) - 1))
-        Dim jfirst_N69295 As Boolean = True
+        Dim jfirst_N69381 As Boolean = True
         Do
-            If (Not jfirst_N69295) Then
+            If (Not jfirst_N69381) Then
                 l_index = ji((l_index - 1))
             End If
-            jfirst_N69295 = False
+            jfirst_N69381 = False
             If (Not jt(jb((l_index >= 0)))) Then
                 Exit Do
             End If

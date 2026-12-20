@@ -110,23 +110,23 @@ End Function
 Function IndexedBasicArrayListCache__m_addDefault_0(ByVal this_ As LongInt) As LongInt
     Return 0
 End Function
-Function IndexedBasicArrayListCache__m_addObject_1__pO(ByVal this_ As LongInt, ByVal p_anyType As LongInt) As LongInt
+Function IndexedBasicArrayListCache__m_addObject_1__pO__xAny(ByVal this_ As LongInt, ByVal p_anyType As LongInt) As LongInt
     Dim l_anyType As LongInt = p_anyType
-    jm_add_1__hO(IndexedBasicArrayListCache__uget_list(this_), l_anyType)
+    jm_add_1__hO__xAny(IndexedBasicArrayListCache__uget_list(this_), l_anyType)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function IndexedBasicArrayListCache__m_add_1__pO(ByVal this_ As LongInt, ByVal p_cacheableInterface As LongInt) As LongInt
+Function IndexedBasicArrayListCache__m_add_1__pO__xCacheableInterface(ByVal this_ As LongInt, ByVal p_cacheableInterface As LongInt) As LongInt
     Dim l_cacheableInterface As LongInt = p_cacheableInterface
-    jm_add_1__hO(IndexedBasicArrayListCache__uget_list(this_), l_cacheableInterface)
+    jm_add_1__hO__xCacheableInterface(IndexedBasicArrayListCache__uget_list(this_), l_cacheableInterface)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function IndexedBasicArrayListCache__m_addArray_1__pA(ByVal this_ As LongInt, ByVal p_cacheableInterfaces As LongInt) As LongInt
+Function IndexedBasicArrayListCache__m_addArray_1__pA__xCacheableInterfaceA(ByVal this_ As LongInt, ByVal p_cacheableInterfaces As LongInt) As LongInt
     Dim l_cacheableInterfaces As LongInt = p_cacheableInterfaces
     jthrow(Exception__new_1(jr_str(!"No Imple")))
     If (jexc <> 0) Then

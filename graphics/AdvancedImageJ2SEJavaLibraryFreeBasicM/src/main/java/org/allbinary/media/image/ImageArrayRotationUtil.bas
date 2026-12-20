@@ -72,7 +72,7 @@ Function ImageArrayRotationUtil__s_getInstance_0() As LongInt
     Return ImageArrayRotationUtil__sget_instance()
     Return 0
 End Function
-Function ImageArrayRotationUtil__m_process_3__pOSO(ByVal this_ As LongInt, ByVal p_imageProcessorInput As LongInt, ByVal p_input As LongInt, ByVal p_visitor As LongInt) As LongInt
+Function ImageArrayRotationUtil__m_process_3__pOSO__xImageProcessorInput_String_ImageProcessedVisitor(ByVal this_ As LongInt, ByVal p_imageProcessorInput As LongInt, ByVal p_input As LongInt, ByVal p_visitor As LongInt) As LongInt
     Dim l_imageProcessorInput As LongInt = p_imageProcessorInput
     Dim l_input As LongInt = p_input
     Dim l_visitor As LongInt = p_visitor
@@ -117,7 +117,7 @@ Function ImageArrayRotationUtil__m_process_3__pOSO(ByVal this_ As LongInt, ByVal
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_visit_3__hOSI(l_visitor, l_generatedBufferedImage, l_input, l_index)
+            jm_visit_3__hOSI__xBufferedImage_String_int(l_visitor, l_generatedBufferedImage, l_input, l_index)
             If (jexc <> 0) Then
                 Exit Do
             End If

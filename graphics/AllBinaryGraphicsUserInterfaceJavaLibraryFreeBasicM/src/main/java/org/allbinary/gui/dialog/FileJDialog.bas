@@ -84,7 +84,7 @@ Function FileJDialog__new_2(ByVal p_parent As LongInt, ByVal p_modal As LongInt)
     End If
     Return this_
 End Function
-Function FileJDialog__m_addFinishedListener_1__pO(ByVal this_ As LongInt, ByVal p_finishedListenerInterface As LongInt) As LongInt
+Function FileJDialog__m_addFinishedListener_1__pO__xFileJDialogListenerInterface(ByVal this_ As LongInt, ByVal p_finishedListenerInterface As LongInt) As LongInt
     Dim l_finishedListenerInterface As LongInt = p_finishedListenerInterface
     FileJDialog__uset_finishedListenerInterface(this_, l_finishedListenerInterface)
     Return 0
@@ -98,7 +98,7 @@ Function FileJDialog__m_initComponents_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addActionListener_1__hO(FileJDialog__uget_jFileChooser1(this_), FileJDialog_1__new_1(this_))
+    jm_addActionListener_1__hO__xActionListener(FileJDialog__uget_jFileChooser1(this_), FileJDialog_1__new_1(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -106,7 +106,7 @@ Function FileJDialog__m_initComponents_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setLayout_1__hO(FileJDialog__u_getContentPane_0(this_), l_layout)
+    jm_setLayout_1__hO__xGroupLayout(FileJDialog__u_getContentPane_0(this_), l_layout)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -124,7 +124,7 @@ Function FileJDialog__m_initComponents_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function FileJDialog__m_jFileChooser1ActionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function FileJDialog__m_jFileChooser1ActionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     jm_putF_3__hSOS(FileJDialog__uget_logUtil(this_), jr_concat(jr_str(!"Starting Action Command: "), jr_strOf(jm_getActionCommand_0(l_evt))), this_, jr_str(!"ActionPerformed"))
     If (jexc <> 0) Then
@@ -142,7 +142,7 @@ Function FileJDialog__m_jFileChooser1ActionPerformed_1__pO(ByVal this_ As LongIn
     End If
     If jt(jb((jm_getActionCommand_0(l_evt) = jgetf_APPROVE_SELECTION(jm_getJFileChooser1_0(this_))))) Then
         If jt(jb((jt(jb((l_files <> 0))) AndAlso jt(jb((jr_alen(l_files) > 0)))))) Then
-            jm_onFiles_1__hA(FileJDialog__uget_finishedListenerInterface(this_), l_files)
+            jm_onFiles_1__hA__xFileA(FileJDialog__uget_finishedListenerInterface(this_), l_files)
             If (jexc <> 0) Then
                 Return 0
             End If
@@ -153,7 +153,7 @@ End Function
 Function FileJDialog__s_main_1__pA(ByVal p_args As LongInt) As LongInt
     FileJDialog__clinit()
     Dim l_args As LongInt = p_args
-    EventQueue__s_invokeLater_1__hO(FileJDialog_2__new_1(0))
+    EventQueue__s_invokeLater_1__hO__xARunnable(FileJDialog_2__new_1(0))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -163,7 +163,7 @@ Function FileJDialog__m_getJFileChooser1_0(ByVal this_ As LongInt) As LongInt
     Return FileJDialog__uget_jFileChooser1(this_)
     Return 0
 End Function
-Function FileJDialog__m_setJFileChooser1_1__pO(ByVal this_ As LongInt, ByVal p_jFileChooser1 As LongInt) As LongInt
+Function FileJDialog__m_setJFileChooser1_1__pO__xJFileChooser(ByVal this_ As LongInt, ByVal p_jFileChooser1 As LongInt) As LongInt
     Dim l_jFileChooser1 As LongInt = p_jFileChooser1
     FileJDialog__uset_jFileChooser1(this_, l_jFileChooser1)
     Return 0
@@ -190,9 +190,9 @@ Function FileJDialog_1__new_1(ByVal p_jouter As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function FileJDialog_1__m_actionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function FileJDialog_1__m_actionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
-    FileJDialog_1__u_jFileChooser1ActionPerformed_1__hU(this_, l_evt)
+    FileJDialog_1__u_jFileChooser1ActionPerformed_1__hU__xActionEvent(this_, l_evt)
     If (jexc <> 0) Then
         Return 0
     End If

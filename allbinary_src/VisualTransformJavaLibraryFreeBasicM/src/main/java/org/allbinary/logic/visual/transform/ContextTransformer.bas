@@ -35,7 +35,7 @@ Function ContextTransformer__init_2(ByVal this_ As LongInt, ByVal p_abeClientInf
         Return 0
     End If
     ContextTransformer__initFields(this_)
-    jm_setURIResolver_1__hO(this_, ContextUriResolver__new_1(jm_getURIResolver_0(this_)))
+    jm_setURIResolver_1__hO__xURIResolver(this_, ContextUriResolver__new_1(jm_getURIResolver_0(this_)))
     If (jexc <> 0) Then
         Return 0
     End If

@@ -43,7 +43,7 @@ Function OpenGLESStrings__new_0() As LongInt
     End If
     Return this_
 End Function
-Function OpenGLESStrings__m_set_1__pO(ByVal this_ As LongInt, ByVal p_gl As LongInt) As LongInt
+Function OpenGLESStrings__m_set_1__pO__xGL10(ByVal this_ As LongInt, ByVal p_gl As LongInt) As LongInt
     Dim l_gl As LongInt = p_gl
     jthrow(RuntimeException__new_0())
     If (jexc <> 0) Then
@@ -51,17 +51,7 @@ Function OpenGLESStrings__m_set_1__pO(ByVal this_ As LongInt, ByVal p_gl As Long
     End If
     Return 0
 End Function
-Function OpenGLESStrings__m_initFont_3__pOII(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_width As LongInt, ByVal p_height As LongInt) As LongInt
-    Dim l_gl As LongInt = p_gl
-    Dim l_width As LongInt = p_width
-    Dim l_height As LongInt = p_height
-    jthrow(RuntimeException__new_0())
-    If (jexc <> 0) Then
-        Return 0
-    End If
-    Return 0
-End Function
-Function OpenGLESStrings__m_update_3__pOII(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_width As LongInt, ByVal p_height As LongInt) As LongInt
+Function OpenGLESStrings__m_initFont_3__pOII__xGL10_int_int(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_width As LongInt, ByVal p_height As LongInt) As LongInt
     Dim l_gl As LongInt = p_gl
     Dim l_width As LongInt = p_width
     Dim l_height As LongInt = p_height
@@ -71,7 +61,17 @@ Function OpenGLESStrings__m_update_3__pOII(ByVal this_ As LongInt, ByVal p_gl As
     End If
     Return 0
 End Function
-Function OpenGLESStrings__m_drawChar_6__pOOCIII(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_graphics As LongInt, ByVal p_character As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt, ByVal p_anchor As LongInt) As LongInt
+Function OpenGLESStrings__m_update_3__pOII__xGL10_int_int(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_width As LongInt, ByVal p_height As LongInt) As LongInt
+    Dim l_gl As LongInt = p_gl
+    Dim l_width As LongInt = p_width
+    Dim l_height As LongInt = p_height
+    jthrow(RuntimeException__new_0())
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    Return 0
+End Function
+Function OpenGLESStrings__m_drawChar_6__pOOCIII__xGL10_Graphics_char_int_int_int(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_graphics As LongInt, ByVal p_character As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt, ByVal p_anchor As LongInt) As LongInt
     Dim l_gl As LongInt = p_gl
     Dim l_graphics As LongInt = p_graphics
     Dim l_character As LongInt = p_character
@@ -84,7 +84,7 @@ Function OpenGLESStrings__m_drawChar_6__pOOCIII(ByVal this_ As LongInt, ByVal p_
     End If
     Return 0
 End Function
-Function OpenGLESStrings__m_drawChars_8__pOOAIIIII(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_graphics As LongInt, ByVal p_data As LongInt, ByVal p_offset As LongInt, ByVal p_length As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt, ByVal p_anchor As LongInt) As LongInt
+Function OpenGLESStrings__m_drawChars_8__pOOAIIIII__xGL10_Graphics_charA_int_int_int_int_int(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_graphics As LongInt, ByVal p_data As LongInt, ByVal p_offset As LongInt, ByVal p_length As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt, ByVal p_anchor As LongInt) As LongInt
     Dim l_gl As LongInt = p_gl
     Dim l_graphics As LongInt = p_graphics
     Dim l_data As LongInt = p_data
@@ -99,7 +99,7 @@ Function OpenGLESStrings__m_drawChars_8__pOOAIIIII(ByVal this_ As LongInt, ByVal
     End If
     Return 0
 End Function
-Function OpenGLESStrings__m_drawString_6__pOOSIII(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_graphics As LongInt, ByVal p_string As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt, ByVal p_anchor As LongInt) As LongInt
+Function OpenGLESStrings__m_drawString_6__pOOSIII__xGL10_Graphics_String_int_int_int(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_graphics As LongInt, ByVal p_string As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt, ByVal p_anchor As LongInt) As LongInt
     Dim l_gl As LongInt = p_gl
     Dim l_graphics As LongInt = p_graphics
     Dim l_string As LongInt = p_string
@@ -112,7 +112,7 @@ Function OpenGLESStrings__m_drawString_6__pOOSIII(ByVal this_ As LongInt, ByVal 
     End If
     Return 0
 End Function
-Function OpenGLESStrings__m_drawSubstring_8__pOOSIIIII(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_graphics As LongInt, ByVal p_string As LongInt, ByVal p_offset As LongInt, ByVal p_len As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt, ByVal p_anchor As LongInt) As LongInt
+Function OpenGLESStrings__m_drawSubstring_8__pOOSIIIII__xGL10_Graphics_String_int_int_int_int_int(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_graphics As LongInt, ByVal p_string As LongInt, ByVal p_offset As LongInt, ByVal p_len As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt, ByVal p_anchor As LongInt) As LongInt
     Dim l_gl As LongInt = p_gl
     Dim l_graphics As LongInt = p_graphics
     Dim l_string As LongInt = p_string
@@ -135,7 +135,7 @@ Function OpenGLESStrings__m_charWidth_1__pC(ByVal this_ As LongInt, ByVal p_ch A
     End If
     Return 0
 End Function
-Function OpenGLESStrings__m_charsWidth_3__pAII(ByVal this_ As LongInt, ByVal p_ch As LongInt, ByVal p_offset As LongInt, ByVal p_length As LongInt) As LongInt
+Function OpenGLESStrings__m_charsWidth_3__pAII__xcharA_int_int(ByVal this_ As LongInt, ByVal p_ch As LongInt, ByVal p_offset As LongInt, ByVal p_length As LongInt) As LongInt
     Dim l_ch As LongInt = p_ch
     Dim l_offset As LongInt = p_offset
     Dim l_length As LongInt = p_length

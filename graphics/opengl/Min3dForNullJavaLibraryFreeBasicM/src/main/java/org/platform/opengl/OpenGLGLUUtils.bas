@@ -45,7 +45,7 @@ Function OpenGLGLUUtils__s_getInstance_0() As LongInt
     Return OpenGLGLUUtils__sget_instance()
     Return 0
 End Function
-Function OpenGLGLUUtils__m_makeByteBuffer_2__pOZ(ByVal this_ As LongInt, ByVal p_bmp As LongInt, ByVal p_flip As LongInt) As LongInt
+Function OpenGLGLUUtils__m_makeByteBuffer_2__pOZ__xOpenGLBitmap_boolean(ByVal this_ As LongInt, ByVal p_bmp As LongInt, ByVal p_flip As LongInt) As LongInt
     Dim l_bmp As LongInt = p_bmp
     Dim l_flip As LongInt = p_flip
     jthrow(RuntimeException__new_0())
@@ -54,7 +54,7 @@ Function OpenGLGLUUtils__m_makeByteBuffer_2__pOZ(ByVal this_ As LongInt, ByVal p
     End If
     Return 0
 End Function
-Function OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_glVersion As LongInt, ByVal p_target As LongInt, ByVal p_level As LongInt, ByVal p_generateMipMap As LongInt, ByVal p_openGLESImage As LongInt, ByVal p_border As LongInt, ByVal p_flip As LongInt) As LongInt
+Function OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ__xGL10_String_int_int_boolean_OpenGLESImage_int_boolean(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_glVersion As LongInt, ByVal p_target As LongInt, ByVal p_level As LongInt, ByVal p_generateMipMap As LongInt, ByVal p_openGLESImage As LongInt, ByVal p_border As LongInt, ByVal p_flip As LongInt) As LongInt
     Dim l_gl As LongInt = p_gl
     Dim l_glVersion As LongInt = p_glVersion
     Dim l_target As LongInt = p_target
@@ -69,7 +69,7 @@ Function OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ(ByVal this_ As LongInt, ByVal
     End If
     Return 0
 End Function
-Function OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_glVersion As LongInt, ByVal p_target As LongInt, ByVal p_level As LongInt, ByVal p_generateMipMap As LongInt, ByVal p_bitmap As LongInt, ByVal p_border As LongInt, ByVal p_flip As LongInt) As LongInt
+Function OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ__xGL10_String_int_int_boolean_OpenGLBitmap_int_boolean(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_glVersion As LongInt, ByVal p_target As LongInt, ByVal p_level As LongInt, ByVal p_generateMipMap As LongInt, ByVal p_bitmap As LongInt, ByVal p_border As LongInt, ByVal p_flip As LongInt) As LongInt
     Dim l_gl As LongInt = p_gl
     Dim l_glVersion As LongInt = p_glVersion
     Dim l_target As LongInt = p_target

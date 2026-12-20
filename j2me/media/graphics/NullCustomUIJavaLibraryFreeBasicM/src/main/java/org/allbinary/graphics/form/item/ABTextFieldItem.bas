@@ -66,11 +66,11 @@ Function ABTextFieldItem__m_getFontHeight_0(ByVal this_ As LongInt) As LongInt
     Return jm_getHeight_0(ABTextFieldItem__uget_font(this_))
     Return 0
 End Function
-Function ABTextFieldItem__m_setBackgroundBasicColorP_1__pO(ByVal this_ As LongInt, ByVal p_basicColor As LongInt) As LongInt
+Function ABTextFieldItem__m_setBackgroundBasicColorP_1__pO__xBasicColor(ByVal this_ As LongInt, ByVal p_basicColor As LongInt) As LongInt
     Dim l_basicColor As LongInt = p_basicColor
     Return 0
 End Function
-Function ABTextFieldItem__m_setForegroundBasicColorP_1__pO(ByVal this_ As LongInt, ByVal p_basicColor As LongInt) As LongInt
+Function ABTextFieldItem__m_setForegroundBasicColorP_1__pO__xBasicColor(ByVal this_ As LongInt, ByVal p_basicColor As LongInt) As LongInt
     Dim l_basicColor As LongInt = p_basicColor
     Return 0
 End Function

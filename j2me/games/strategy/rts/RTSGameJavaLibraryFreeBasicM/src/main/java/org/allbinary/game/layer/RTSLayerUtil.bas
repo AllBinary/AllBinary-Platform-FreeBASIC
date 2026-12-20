@@ -72,7 +72,7 @@ Function RTSLayerUtil__s_getInstance_0() As LongInt
     Return RTSLayerUtil__sget_instance()
     Return 0
 End Function
-Function RTSLayerUtil__m_createWeaponProperties_3__pOII(ByVal this_ As LongInt, ByVal p_weaponProperties As LongInt, ByVal p_currentLevel As LongInt, ByVal p_lastLevel As LongInt) As LongInt
+Function RTSLayerUtil__m_createWeaponProperties_3__pOII__xWeaponProperties_int_int(ByVal this_ As LongInt, ByVal p_weaponProperties As LongInt, ByVal p_currentLevel As LongInt, ByVal p_lastLevel As LongInt) As LongInt
     Dim l_weaponProperties As LongInt = p_weaponProperties
     Dim l_currentLevel As LongInt = p_currentLevel
     Dim l_lastLevel As LongInt = p_lastLevel
@@ -92,7 +92,7 @@ Function RTSLayerUtil__m_createWeaponProperties_3__pOII(ByVal this_ As LongInt, 
     Return l_newWeaponProperties
     Return 0
 End Function
-Function RTSLayerUtil__m_downgrade_1__pO(ByVal this_ As LongInt, ByVal p_rtsLayer As LongInt) As LongInt
+Function RTSLayerUtil__m_downgrade_1__pO__xRTSLayer(ByVal this_ As LongInt, ByVal p_rtsLayer As LongInt) As LongInt
     Dim l_rtsLayer As LongInt = p_rtsLayer
     jm_setLevel_1__hI(l_rtsLayer, ji((jm_getLevel_0(l_rtsLayer) - 1)))
     If (jexc <> 0) Then
@@ -106,9 +106,9 @@ Function RTSLayerUtil__m_downgrade_1__pO(ByVal this_ As LongInt, ByVal p_rtsLaye
     Dim l_partInterface As LongInt = 0
     Scope
         Dim l_index As LongInt = l_size
-        Dim jfirst_N80758 As Boolean = True
+        Dim jfirst_N80816 As Boolean = True
         Do
-            jfirst_N80758 = False
+            jfirst_N80816 = False
             If (Not jt(jb((jr_predec(l_index) >= 0)))) Then
                 Exit Do
             End If
@@ -131,7 +131,7 @@ Function RTSLayerUtil__m_downgrade_1__pO(ByVal this_ As LongInt, ByVal p_rtsLaye
     End If
     Return 0
 End Function
-Function RTSLayerUtil__m_upgrade_1__pO(ByVal this_ As LongInt, ByVal p_rtsLayer As LongInt) As LongInt
+Function RTSLayerUtil__m_upgrade_1__pO__xRTSLayer(ByVal this_ As LongInt, ByVal p_rtsLayer As LongInt) As LongInt
     Dim l_rtsLayer As LongInt = p_rtsLayer
     jm_setLevel_1__hI(l_rtsLayer, ji((jm_getLevel_0(l_rtsLayer) + 1)))
     If (jexc <> 0) Then
@@ -145,9 +145,9 @@ Function RTSLayerUtil__m_upgrade_1__pO(ByVal this_ As LongInt, ByVal p_rtsLayer 
     Dim l_partInterface As LongInt = 0
     Scope
         Dim l_index As LongInt = l_size
-        Dim jfirst_N81212 As Boolean = True
+        Dim jfirst_N81270 As Boolean = True
         Do
-            jfirst_N81212 = False
+            jfirst_N81270 = False
             If (Not jt(jb((jr_predec(l_index) >= 0)))) Then
                 Exit Do
             End If
@@ -175,7 +175,7 @@ Function RTSLayerUtil__m_getCostExponential_1__pL(ByVal this_ As LongInt, ByVal 
     Return (jldiv((jlmul(jlmul(l_cost, l_cost), l_cost)), (jlmul(l_cost, 1000))))
     Return 0
 End Function
-Function RTSLayerUtil__m_getWeaponPropertiesCost_1__pO(ByVal this_ As LongInt, ByVal p_weaponProperties As LongInt) As LongInt
+Function RTSLayerUtil__m_getWeaponPropertiesCost_1__pO__xWeaponProperties(ByVal this_ As LongInt, ByVal p_weaponProperties As LongInt) As LongInt
     Dim l_weaponProperties As LongInt = p_weaponProperties
     Dim l_cost As LongInt = (jladd(ji((jm_getDamage_0(l_weaponProperties) + jm_getRange_0(l_weaponProperties))), (jlshr((jldiv(RTSLayerUtil__uget_MAX_RELOAD_TIME(this_), jm_getReloadTime_0(l_weaponProperties))), 1))))
     If (jexc <> 0) Then
@@ -188,7 +188,7 @@ Function RTSLayerUtil__m_getWeaponPropertiesCost_1__pO(ByVal this_ As LongInt, B
     Return ji(l_cost)
     Return 0
 End Function
-Function RTSLayerUtil__m_getCost_1__pO(ByVal this_ As LongInt, ByVal p_rtsLayer As LongInt) As LongInt
+Function RTSLayerUtil__m_getCost_1__pO__xRTSLayer(ByVal this_ As LongInt, ByVal p_rtsLayer As LongInt) As LongInt
     Dim l_rtsLayer As LongInt = p_rtsLayer
     Dim l_total As LongInt = 0
     Dim l_partInterfaceArray As LongInt = jm_getPartInterfaceArray_0(l_rtsLayer)
@@ -200,12 +200,12 @@ Function RTSLayerUtil__m_getCost_1__pO(ByVal this_ As LongInt, ByVal p_rtsLayer 
     Dim l_weaponProperties As LongInt = 0
     Scope
         Dim l_index As LongInt = ji((l_size - 1))
-        Dim jfirst_N82102 As Boolean = True
+        Dim jfirst_N82160 As Boolean = True
         Do
-            If (Not jfirst_N82102) Then
+            If (Not jfirst_N82160) Then
                 l_index = ji((l_index - 1))
             End If
-            jfirst_N82102 = False
+            jfirst_N82160 = False
             If (Not jt(jb((l_index >= 0)))) Then
                 Exit Do
             End If
@@ -217,7 +217,7 @@ Function RTSLayerUtil__m_getCost_1__pO(ByVal this_ As LongInt, ByVal p_rtsLayer 
             If (jexc <> 0) Then
                 Exit Do
             End If
-            l_total = ji((l_total + jm_getWeaponPropertiesCost_1__hO(this_, l_weaponProperties)))
+            l_total = ji((l_total + jm_getWeaponPropertiesCost_1__hO__xWeaponProperties(this_, l_weaponProperties)))
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -229,7 +229,7 @@ Function RTSLayerUtil__m_getCost_1__pO(ByVal this_ As LongInt, ByVal p_rtsLayer 
     Return l_total
     Return 0
 End Function
-Function RTSLayerUtil__m_getDowngradeCost_1__pO(ByVal this_ As LongInt, ByVal p_rtsLayer As LongInt) As LongInt
+Function RTSLayerUtil__m_getDowngradeCost_1__pO__xRTSLayer(ByVal this_ As LongInt, ByVal p_rtsLayer As LongInt) As LongInt
     Dim l_rtsLayer As LongInt = p_rtsLayer
     Dim l_partInterfaceArray As LongInt = jm_getPartInterfaceArray_0(l_rtsLayer)
     If (jexc <> 0) Then
@@ -243,12 +243,12 @@ Function RTSLayerUtil__m_getDowngradeCost_1__pO(ByVal this_ As LongInt, ByVal p_
     Dim l_currentWeaponCost As LongInt = 0
     Scope
         Dim l_index As LongInt = ji((l_size - 1))
-        Dim jfirst_N82592 As Boolean = True
+        Dim jfirst_N82650 As Boolean = True
         Do
-            If (Not jfirst_N82592) Then
+            If (Not jfirst_N82650) Then
                 l_index = ji((l_index - 1))
             End If
-            jfirst_N82592 = False
+            jfirst_N82650 = False
             If (Not jt(jb((l_index >= 0)))) Then
                 Exit Do
             End If
@@ -260,11 +260,11 @@ Function RTSLayerUtil__m_getDowngradeCost_1__pO(ByVal this_ As LongInt, ByVal p_
             If (jexc <> 0) Then
                 Exit Do
             End If
-            l_downgradeWeaponCost = jm_getWeaponPropertiesCost_1__hO(this_, jm_createWeaponProperties_3__hOII(this_, l_weaponProperties, ji((jm_getLevel_0(l_rtsLayer) - 1)), jm_getLevel_0(l_rtsLayer)))
+            l_downgradeWeaponCost = jm_getWeaponPropertiesCost_1__hO(this_, jm_createWeaponProperties_3__hOII__xWeaponProperties_int_int(this_, l_weaponProperties, ji((jm_getLevel_0(l_rtsLayer) - 1)), jm_getLevel_0(l_rtsLayer)))
             If (jexc <> 0) Then
                 Exit Do
             End If
-            l_currentWeaponCost = jm_getWeaponPropertiesCost_1__hO(this_, l_weaponProperties)
+            l_currentWeaponCost = jm_getWeaponPropertiesCost_1__hO__xWeaponProperties(this_, l_weaponProperties)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -282,7 +282,7 @@ Function RTSLayerUtil__m_getDowngradeCost_1__pO(ByVal this_ As LongInt, ByVal p_
     Return l_downgradeCost
     Return 0
 End Function
-Function RTSLayerUtil__m_getUpgradeCost_1__pO(ByVal this_ As LongInt, ByVal p_rtsLayer As LongInt) As LongInt
+Function RTSLayerUtil__m_getUpgradeCost_1__pO__xRTSLayer(ByVal this_ As LongInt, ByVal p_rtsLayer As LongInt) As LongInt
     Dim l_rtsLayer As LongInt = p_rtsLayer
     Dim l_upgradeCost As LongInt = 0
     Dim l_partInterfaceArray As LongInt = jm_getPartInterfaceArray_0(l_rtsLayer)
@@ -296,12 +296,12 @@ Function RTSLayerUtil__m_getUpgradeCost_1__pO(ByVal this_ As LongInt, ByVal p_rt
     Dim l_currentWeaponCost As LongInt = 0
     Scope
         Dim l_index As LongInt = ji((l_size - 1))
-        Dim jfirst_N83355 As Boolean = True
+        Dim jfirst_N83413 As Boolean = True
         Do
-            If (Not jfirst_N83355) Then
+            If (Not jfirst_N83413) Then
                 l_index = ji((l_index - 1))
             End If
-            jfirst_N83355 = False
+            jfirst_N83413 = False
             If (Not jt(jb((l_index >= 0)))) Then
                 Exit Do
             End If
@@ -313,11 +313,11 @@ Function RTSLayerUtil__m_getUpgradeCost_1__pO(ByVal this_ As LongInt, ByVal p_rt
             If (jexc <> 0) Then
                 Exit Do
             End If
-            l_upgradedWeaponCost = jm_getWeaponPropertiesCost_1__hO(this_, jm_createWeaponProperties_3__hOII(this_, l_weaponProperties, ji((jm_getLevel_0(l_rtsLayer) + 1)), jm_getLevel_0(l_rtsLayer)))
+            l_upgradedWeaponCost = jm_getWeaponPropertiesCost_1__hO(this_, jm_createWeaponProperties_3__hOII__xWeaponProperties_int_int(this_, l_weaponProperties, ji((jm_getLevel_0(l_rtsLayer) + 1)), jm_getLevel_0(l_rtsLayer)))
             If (jexc <> 0) Then
                 Exit Do
             End If
-            l_currentWeaponCost = jm_getWeaponPropertiesCost_1__hO(this_, l_weaponProperties)
+            l_currentWeaponCost = jm_getWeaponPropertiesCost_1__hO__xWeaponProperties(this_, l_weaponProperties)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -334,17 +334,17 @@ Function RTSLayerUtil__m_getUpgradeCost_1__pO(ByVal this_ As LongInt, ByVal p_rt
     Return l_upgradeCost
     Return 0
 End Function
-Function RTSLayerUtil__m_destroyAndClear_1__pO(ByVal this_ As LongInt, ByVal p_list As LongInt) As LongInt
+Function RTSLayerUtil__m_destroyAndClear_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_list As LongInt) As LongInt
     Dim l_list As LongInt = p_list
     Dim l_rtsLayer As LongInt = 0
     Scope
         Dim l_index As LongInt = ji((jm_size_0(l_list) - 1))
-        Dim jfirst_N83874 As Boolean = True
+        Dim jfirst_N83932 As Boolean = True
         Do
-            If (Not jfirst_N83874) Then
+            If (Not jfirst_N83932) Then
                 l_index = ji((l_index - 1))
             End If
-            jfirst_N83874 = False
+            jfirst_N83932 = False
             If (Not jt(jb((l_index >= 0)))) Then
                 Exit Do
             End If
@@ -367,7 +367,7 @@ Function RTSLayerUtil__m_destroyAndClear_1__pO(ByVal this_ As LongInt, ByVal p_l
     End If
     Return 0
 End Function
-Function RTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO(ByVal this_ As LongInt, ByVal p_baseRaceTrackGeographicMap As LongInt) As LongInt
+Function RTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO__xBaseRaceTrackGeographicMap(ByVal this_ As LongInt, ByVal p_baseRaceTrackGeographicMap As LongInt) As LongInt
     Dim l_baseRaceTrackGeographicMap As LongInt = p_baseRaceTrackGeographicMap
     Dim l_hashtable As LongInt = jm_createHashtable_0(StdUtil__s_getInstance_0())
     If (jexc <> 0) Then
@@ -377,7 +377,7 @@ Function RTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO(ByVal this_ As LongIn
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setGeographicMapInterface_1__hA(l_layerManager, jr_arrayOfN(1, CLngInt(l_baseRaceTrackGeographicMap)))
+    jm_setGeographicMapInterface_1__hA__xBasicGeographicMapA(l_layerManager, jr_arrayOfN(1, CLngInt(l_baseRaceTrackGeographicMap)))
     If (jexc <> 0) Then
         Return 0
     End If

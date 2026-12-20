@@ -105,7 +105,7 @@ Function WeakCrypt__m_encrypt_1__pS(ByVal this_ As LongInt, ByVal p_value As Lon
         If (jexc <> 0) Then
             Exit Do
         End If
-        Return DatabaseEncoder__s_encode_1__hA(l_crypted)
+        Return DatabaseEncoder__s_encode_1__hA__xbyteA(l_crypted)
         Exit Do
     Loop
     If ((jexc <> 0) AndAlso (jr_catch(jcid_Exception))) Then

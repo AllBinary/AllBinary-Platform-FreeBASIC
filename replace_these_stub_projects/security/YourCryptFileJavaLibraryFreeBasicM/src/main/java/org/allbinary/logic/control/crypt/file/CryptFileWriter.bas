@@ -32,7 +32,7 @@ Function CryptFileWriter__new_2(ByVal p_decryptedExtension As LongInt, ByVal p_e
     End If
     Return this_
 End Function
-Function CryptFileWriter__m_write_2__pOO(ByVal this_ As LongInt, ByVal p_fileAbPath As LongInt, ByVal p_document As LongInt) As LongInt
+Function CryptFileWriter__m_write_2__pOO__xAbPath_Document(ByVal this_ As LongInt, ByVal p_fileAbPath As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_fileAbPath As LongInt = p_fileAbPath
     Dim l_document As LongInt = p_document
     Return 0

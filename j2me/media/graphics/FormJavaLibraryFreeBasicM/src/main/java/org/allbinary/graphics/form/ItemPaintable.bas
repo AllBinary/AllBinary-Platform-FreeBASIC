@@ -43,7 +43,7 @@ Function ItemPaintable__new_0() As LongInt
     End If
     Return this_
 End Function
-Function ItemPaintable__m_paint_4__pOIII(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_currentIndex As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
+Function ItemPaintable__m_paint_4__pOIII__xGraphics_int_int_int(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_currentIndex As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_currentIndex As LongInt = p_currentIndex
     Dim l_x As LongInt = p_x

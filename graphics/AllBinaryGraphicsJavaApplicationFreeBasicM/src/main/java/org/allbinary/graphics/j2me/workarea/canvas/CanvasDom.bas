@@ -306,7 +306,7 @@ Function CanvasDom__init_1(ByVal this_ As LongInt, ByVal p_canvasNode As LongInt
             Return 0
         End If
         If jt(jb((l_graphicItemNodeList <> 0))) Then
-            CanvasDom__uset_graphicItemHashMap(this_, jm_getInstance_1__hO(GraphicItemFactory__s_getInstance_0(), l_graphicItemNodeList))
+            CanvasDom__uset_graphicItemHashMap(this_, jm_getInstance_1__hO__xBasicArrayList(GraphicItemFactory__s_getInstance_0(), l_graphicItemNodeList))
             If (jexc <> 0) Then
                 Return 0
             End If
@@ -382,7 +382,7 @@ End Function
 Function CanvasDom__m_setWorkArea_2__pII(ByVal this_ As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
     Dim l_x As LongInt = p_x
     Dim l_y As LongInt = p_y
-    jm_setDimension_1__hO(this_, IntegerDimension__new_2(l_x, l_y))
+    jm_setDimension_1__hO__xIntegerDimension(this_, IntegerDimension__new_2(l_x, l_y))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -397,7 +397,7 @@ Function CanvasDom__m_setGrid_2__pII(ByVal this_ As LongInt, ByVal p_gridX As Lo
     End If
     Return 0
 End Function
-Function CanvasDom__m_getPointNode_2__pOS(ByVal this_ As LongInt, ByVal p_point As LongInt, ByVal p_pointName As LongInt) As LongInt
+Function CanvasDom__m_getPointNode_2__pOS__xGPoint_String(ByVal this_ As LongInt, ByVal p_point As LongInt, ByVal p_pointName As LongInt) As LongInt
     Dim l_point As LongInt = p_point
     Dim l_pointName As LongInt = p_pointName
     Dim l_document As LongInt = WorkAreaJPanel__s_getDocument_0()
@@ -416,7 +416,7 @@ Function CanvasDom__m_getPointNode_2__pOS(ByVal this_ As LongInt, ByVal p_point 
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_appendChild_1__hO(l_xNode, l_xTextNode)
+    jm_appendChild_1__hO__xNode(l_xNode, l_xTextNode)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -428,15 +428,15 @@ Function CanvasDom__m_getPointNode_2__pOS(ByVal this_ As LongInt, ByVal p_point 
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_appendChild_1__hO(l_yNode, l_yTextNode)
+    jm_appendChild_1__hO__xNode(l_yNode, l_yTextNode)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_appendChild_1__hO(l_pointNode, l_xNode)
+    jm_appendChild_1__hO__xNode(l_pointNode, l_xNode)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_appendChild_1__hO(l_pointNode, l_yNode)
+    jm_appendChild_1__hO__xNode(l_pointNode, l_yNode)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -460,7 +460,7 @@ Function CanvasDom__m_toDom_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_appendChild_1__hO(l_angleNode, l_angleTextNode)
+    jm_appendChild_1__hO__xNode(l_angleNode, l_angleTextNode)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -476,7 +476,7 @@ Function CanvasDom__m_toDom_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_appendChild_1__hO(l_zoomNode, l_zoomTextNode)
+    jm_appendChild_1__hO__xNode(l_zoomNode, l_zoomTextNode)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -488,7 +488,7 @@ Function CanvasDom__m_toDom_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_appendChild_1__hO(l_gridNode, l_gridSizeNode)
+    jm_appendChild_1__hO__xNode(l_gridNode, l_gridSizeNode)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -500,11 +500,11 @@ Function CanvasDom__m_toDom_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_appendChild_1__hO(l_enableNode, l_enableTextNode)
+    jm_appendChild_1__hO__xNode(l_enableNode, l_enableTextNode)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_appendChild_1__hO(l_gridNode, l_enableNode)
+    jm_appendChild_1__hO__xNode(l_gridNode, l_enableNode)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -516,11 +516,11 @@ Function CanvasDom__m_toDom_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_appendChild_1__hO(l_possibleNode, l_possibleTextNode)
+    jm_appendChild_1__hO__xNode(l_possibleNode, l_possibleTextNode)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_appendChild_1__hO(l_gridNode, l_possibleNode)
+    jm_appendChild_1__hO__xNode(l_gridNode, l_possibleNode)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -544,11 +544,11 @@ Function CanvasDom__m_toDom_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_appendChild_1__hO(l_widthNode, l_widthTextNode)
+    jm_appendChild_1__hO__xNode(l_widthNode, l_widthTextNode)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_appendChild_1__hO(l_realSizeNode, l_widthNode)
+    jm_appendChild_1__hO__xNode(l_realSizeNode, l_widthNode)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -560,31 +560,31 @@ Function CanvasDom__m_toDom_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_appendChild_1__hO(l_heightNode, l_heightTextNode)
+    jm_appendChild_1__hO__xNode(l_heightNode, l_heightTextNode)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_appendChild_1__hO(l_realSizeNode, l_heightNode)
+    jm_appendChild_1__hO__xNode(l_realSizeNode, l_heightNode)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_appendChild_1__hO(l_frameNode, l_angleNode)
+    jm_appendChild_1__hO__xNode(l_frameNode, l_angleNode)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_appendChild_1__hO(l_frameNode, l_sizeNode)
+    jm_appendChild_1__hO__xNode(l_frameNode, l_sizeNode)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_appendChild_1__hO(l_frameNode, l_zoomNode)
+    jm_appendChild_1__hO__xNode(l_frameNode, l_zoomNode)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_appendChild_1__hO(l_frameNode, l_gridNode)
+    jm_appendChild_1__hO__xNode(l_frameNode, l_gridNode)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_appendChild_1__hO(l_frameNode, l_realSizeNode)
+    jm_appendChild_1__hO__xNode(l_frameNode, l_realSizeNode)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -599,12 +599,12 @@ Function CanvasDom__m_toDom_0(ByVal this_ As LongInt) As LongInt
     Dim l_size As LongInt = jr_alen(l_graphicItemArray)
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N78430 As Boolean = True
+        Dim jfirst_N79764 As Boolean = True
         Do
-            If (Not jfirst_N78430) Then
+            If (Not jfirst_N79764) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N78430 = False
+            jfirst_N79764 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -625,7 +625,7 @@ Function CanvasDom__m_toDom_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_appendChild_1__hO(l_frameNode, l_graphicItemNode)
+    jm_appendChild_1__hO__xNode(l_frameNode, l_graphicItemNode)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -636,7 +636,7 @@ Function CanvasDom__m_getDimension_0(ByVal this_ As LongInt) As LongInt
     Return CanvasDom__uget_dimension(this_)
     Return 0
 End Function
-Function CanvasDom__m_setDimension_1__pO(ByVal this_ As LongInt, ByVal p_dimension As LongInt) As LongInt
+Function CanvasDom__m_setDimension_1__pO__xIntegerDimension(ByVal this_ As LongInt, ByVal p_dimension As LongInt) As LongInt
     Dim l_dimension As LongInt = p_dimension
     CanvasDom__uset_dimension(this_, l_dimension)
     Return 0

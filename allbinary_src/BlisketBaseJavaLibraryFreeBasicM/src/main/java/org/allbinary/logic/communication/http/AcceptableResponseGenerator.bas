@@ -65,7 +65,7 @@ Function AcceptableResponseGenerator__new_0() As LongInt
     End If
     Return this_
 End Function
-Function AcceptableResponseGenerator__m_get_1__pO(ByVal this_ As LongInt, ByVal p_httpServletRequest As LongInt) As LongInt
+Function AcceptableResponseGenerator__m_get_1__pO__xHttpServletRequest(ByVal this_ As LongInt, ByVal p_httpServletRequest As LongInt) As LongInt
     Dim l_httpServletRequest As LongInt = p_httpServletRequest
     Dim l_commonStrings As LongInt = CommonStrings__s_getInstance_0()
     If (jexc <> 0) Then

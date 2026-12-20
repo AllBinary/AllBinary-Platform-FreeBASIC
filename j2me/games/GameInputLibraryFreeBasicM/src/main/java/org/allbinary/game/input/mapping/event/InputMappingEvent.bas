@@ -50,7 +50,7 @@ Function InputMappingEvent__new_1(ByVal p_anyType As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function InputMappingEvent__m_setInputToGameKeyMapping_1__pO(ByVal this_ As LongInt, ByVal p_inputToGameKeyMapping As LongInt) As LongInt
+Function InputMappingEvent__m_setInputToGameKeyMapping_1__pO__xInputToGameKeyMapping(ByVal this_ As LongInt, ByVal p_inputToGameKeyMapping As LongInt) As LongInt
     Dim l_inputToGameKeyMapping As LongInt = p_inputToGameKeyMapping
     InputMappingEvent__uset_inputToGameKeyMapping(this_, l_inputToGameKeyMapping)
     Return 0

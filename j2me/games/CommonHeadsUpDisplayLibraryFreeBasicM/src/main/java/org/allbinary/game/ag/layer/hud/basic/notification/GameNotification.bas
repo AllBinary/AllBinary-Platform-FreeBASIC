@@ -67,7 +67,7 @@ Function GameNotification__new_0() As LongInt
     End If
     Return this_
 End Function
-Function GameNotification__m_add_3__pSOO(ByVal this_ As LongInt, ByVal p_string As LongInt, ByVal p_seconds As LongInt, ByVal p_basicColor As LongInt) As LongInt
+Function GameNotification__m_add_3__pSOO__xString_Integer_BasicColor(ByVal this_ As LongInt, ByVal p_string As LongInt, ByVal p_seconds As LongInt, ByVal p_basicColor As LongInt) As LongInt
     Dim l_string As LongInt = p_string
     Dim l_seconds As LongInt = p_seconds
     Dim l_basicColor As LongInt = p_basicColor
@@ -76,11 +76,11 @@ Function GameNotification__m_add_3__pSOO(ByVal this_ As LongInt, ByVal p_string 
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_add_1__hO(GameNotification__uget_timeList(this_), l_seconds)
+        jm_add_1__hO__xInteger(GameNotification__uget_timeList(this_), l_seconds)
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_add_1__hO(GameNotification__uget_colorList(this_), l_basicColor)
+        jm_add_1__hO__xBasicColor(GameNotification__uget_colorList(this_), l_basicColor)
         If (jexc <> 0) Then
             Return 0
         End If

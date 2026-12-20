@@ -71,7 +71,7 @@ Function ArtificialIntelligence__new_0() As LongInt
     End If
     Return this_
 End Function
-Function ArtificialIntelligence__m_processAI_1__pO(ByVal this_ As LongInt, ByVal p_layerManager As LongInt) As LongInt
+Function ArtificialIntelligence__m_processAI_1__pO__xAllBinaryLayerManager(ByVal this_ As LongInt, ByVal p_layerManager As LongInt) As LongInt
     Dim l_layerManager As LongInt = p_layerManager
     Return 0
 End Function

@@ -59,9 +59,9 @@ Function GameMidletStateFactory__m_getCurrentGameState_0(ByVal this_ As LongInt)
     Return GameMidletStateFactory__uget_currentGameState(this_)
     Return 0
 End Function
-Function GameMidletStateFactory__m_setCurrentGameState_1__pO(ByVal this_ As LongInt, ByVal p_currentGameState As LongInt) As LongInt
+Function GameMidletStateFactory__m_setCurrentGameState_1__pO__xGameState(ByVal this_ As LongInt, ByVal p_currentGameState As LongInt) As LongInt
     Dim l_currentGameState As LongInt = p_currentGameState
-    jm_putF_3__hSOS(GameMidletStateFactory__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_CURRENT(CommonLabels__s_getInstance_0())), jr_str(!" GameState: ")), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_currentGameState))), this_, jr_str(!"setCurrentGameState"))
+    jm_putF_3__hSOS(GameMidletStateFactory__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_CURRENT(CommonLabels__s_getInstance_0())), jr_str(!" GameState: ")), jm_toString_1__hO__xGameState(StringUtil__s_getInstance_0(), l_currentGameState))), this_, jr_str(!"setCurrentGameState"))
     If (jexc <> 0) Then
         Return 0
     End If

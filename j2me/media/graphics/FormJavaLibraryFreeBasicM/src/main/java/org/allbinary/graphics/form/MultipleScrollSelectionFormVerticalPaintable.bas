@@ -47,13 +47,13 @@ Function MultipleScrollSelectionFormVerticalPaintable__new_1(ByVal p_multipleScr
     End If
     Return this_
 End Function
-Function MultipleScrollSelectionFormVerticalPaintable__m_paint_5__pOIOII(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_index As LongInt, ByVal p_item As LongInt, ByVal p_dx As LongInt, ByVal p_dy As LongInt) As LongInt
+Function MultipleScrollSelectionFormVerticalPaintable__m_paint_5__pOIOII__xGraphics_int_ABCustomItem_int_int(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_index As LongInt, ByVal p_item As LongInt, ByVal p_dx As LongInt, ByVal p_dy As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_index As LongInt = p_index
     Dim l_item As LongInt = p_item
     Dim l_dx As LongInt = p_dx
     Dim l_dy As LongInt = p_dy
-    Return jm_paintVertical_5__hOIOII(MultipleScrollSelectionFormVerticalPaintable__uget_multipleScrollSelectionForm(this_), l_graphics, l_index, l_item, l_dx, l_dy)
+    Return jm_paintVertical_5__hOIOII__xGraphics_int_ABCustomItem_int_int(MultipleScrollSelectionFormVerticalPaintable__uget_multipleScrollSelectionForm(this_), l_graphics, l_index, l_item, l_dx, l_dy)
     Return 0
 End Function
 

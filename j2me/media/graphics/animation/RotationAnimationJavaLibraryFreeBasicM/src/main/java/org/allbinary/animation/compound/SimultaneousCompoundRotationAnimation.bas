@@ -161,7 +161,7 @@ Function SimultaneousCompoundRotationAnimation__m_nextRotation_0(ByVal this_ As 
     End If
     Return 0
 End Function
-Function SimultaneousCompoundRotationAnimation__m_setSequence_1__pA(ByVal this_ As LongInt, ByVal p_sequence As LongInt) As LongInt
+Function SimultaneousCompoundRotationAnimation__m_setSequence_1__pA__xintA(ByVal this_ As LongInt, ByVal p_sequence As LongInt) As LongInt
     Dim l_sequence As LongInt = p_sequence
     Return 0
 End Function
@@ -169,7 +169,7 @@ Function SimultaneousCompoundRotationAnimation__m_getSequence_0(ByVal this_ As L
     Return PrimitiveIntUtil__s_getArrayInstance_0()
     Return 0
 End Function
-Function SimultaneousCompoundRotationAnimation__m_paintXY_3__pOII(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
+Function SimultaneousCompoundRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_x As LongInt = p_x
     Dim l_y As LongInt = p_y
@@ -181,7 +181,7 @@ Function SimultaneousCompoundRotationAnimation__m_paintXY_3__pOII(ByVal this_ As
             If (Not jt(jb((jr_predec(l_index) >= 0)))) Then
                 Exit Do
             End If
-            jm_paintXY_3__hOII(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this_), l_index), l_graphics, l_x, l_y)
+            jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this_), l_index), l_graphics, l_x, l_y)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -192,7 +192,7 @@ Function SimultaneousCompoundRotationAnimation__m_paintXY_3__pOII(ByVal this_ As
     End If
     Return 0
 End Function
-Function SimultaneousCompoundRotationAnimation__m_paintThreedXYZ_4__pOIII(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt, ByVal p_z As LongInt) As LongInt
+Function SimultaneousCompoundRotationAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt, ByVal p_z As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_x As LongInt = p_x
     Dim l_y As LongInt = p_y
@@ -205,7 +205,7 @@ Function SimultaneousCompoundRotationAnimation__m_paintThreedXYZ_4__pOIII(ByVal 
             If (Not jt(jb((jr_predec(l_index) >= 0)))) Then
                 Exit Do
             End If
-            jm_paintThreedXYZ_4__hOIII(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this_), l_index), l_graphics, l_x, l_y, l_z)
+            jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this_), l_index), l_graphics, l_x, l_y, l_z)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -216,7 +216,7 @@ Function SimultaneousCompoundRotationAnimation__m_paintThreedXYZ_4__pOIII(ByVal 
     End If
     Return 0
 End Function
-Function SimultaneousCompoundRotationAnimation__m_setFrameByDirection_1__pO(ByVal this_ As LongInt, ByVal p_direction As LongInt) As LongInt
+Function SimultaneousCompoundRotationAnimation__m_setFrameByDirection_1__pO__xDirection(ByVal this_ As LongInt, ByVal p_direction As LongInt) As LongInt
     Dim l_direction As LongInt = p_direction
     Scope
         Dim l_index As LongInt = jr_alen(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this_))
@@ -226,7 +226,7 @@ Function SimultaneousCompoundRotationAnimation__m_setFrameByDirection_1__pO(ByVa
             If (Not jt(jb((jr_predec(l_index) >= 0)))) Then
                 Exit Do
             End If
-            jm_setFrameByDirection_1__hO(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this_), l_index), l_direction)
+            jm_setFrameByDirection_1__hO__xDirection(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this_), l_index), l_direction)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -237,7 +237,7 @@ Function SimultaneousCompoundRotationAnimation__m_setFrameByDirection_1__pO(ByVa
     End If
     Return 0
 End Function
-Function SimultaneousCompoundRotationAnimation__m_setFrameToAngle_1__pO(ByVal this_ As LongInt, ByVal p_angle As LongInt) As LongInt
+Function SimultaneousCompoundRotationAnimation__m_setFrameToAngle_1__pO__xAngle(ByVal this_ As LongInt, ByVal p_angle As LongInt) As LongInt
     Dim l_angle As LongInt = p_angle
     Scope
         Dim l_index As LongInt = jr_alen(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this_))
@@ -247,7 +247,7 @@ Function SimultaneousCompoundRotationAnimation__m_setFrameToAngle_1__pO(ByVal th
             If (Not jt(jb((jr_predec(l_index) >= 0)))) Then
                 Exit Do
             End If
-            jm_setFrameToAngle_1__hO(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this_), l_index), l_angle)
+            jm_setFrameToAngle_1__hO__xAngle(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this_), l_index), l_angle)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -258,7 +258,7 @@ Function SimultaneousCompoundRotationAnimation__m_setFrameToAngle_1__pO(ByVal th
     End If
     Return 0
 End Function
-Function SimultaneousCompoundRotationAnimation__m_adjustFrameToAngle_1__pO(ByVal this_ As LongInt, ByVal p_newAngle As LongInt) As LongInt
+Function SimultaneousCompoundRotationAnimation__m_adjustFrameToAngle_1__pO__xAngle(ByVal this_ As LongInt, ByVal p_newAngle As LongInt) As LongInt
     Dim l_newAngle As LongInt = p_newAngle
     jm_adjustFrame_1__hI(this_, jm_getValue_0(l_newAngle))
     If (jexc <> 0) Then
@@ -295,12 +295,12 @@ Function SimultaneousCompoundRotationAnimation__m_getAnimationInterfaceArray_0(B
     Return SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this_)
     Return 0
 End Function
-Function SimultaneousCompoundRotationAnimation__m_setAnimationInterfaceArray_1__pA(ByVal this_ As LongInt, ByVal p_animationInterfaceArray As LongInt) As LongInt
+Function SimultaneousCompoundRotationAnimation__m_setAnimationInterfaceArray_1__pA__xRotationAnimationA(ByVal this_ As LongInt, ByVal p_animationInterfaceArray As LongInt) As LongInt
     Dim l_animationInterfaceArray As LongInt = p_animationInterfaceArray
     SimultaneousCompoundRotationAnimation__uset_animationInterfaceArray(this_, l_animationInterfaceArray)
     Return 0
 End Function
-Function SimultaneousCompoundRotationAnimation__m_set_1__pO(ByVal this_ As LongInt, ByVal p_gl As LongInt) As LongInt
+Function SimultaneousCompoundRotationAnimation__m_set_1__pO__xGL(ByVal this_ As LongInt, ByVal p_gl As LongInt) As LongInt
     Dim l_gl As LongInt = p_gl
     Scope
         Dim l_index As LongInt = jr_alen(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this_))
@@ -310,7 +310,7 @@ Function SimultaneousCompoundRotationAnimation__m_set_1__pO(ByVal this_ As LongI
             If (Not jt(jb((jr_predec(l_index) >= 0)))) Then
                 Exit Do
             End If
-            jm_set_1__hO(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this_), l_index), l_gl)
+            jm_set_1__hO__xGL(jr_aget(SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this_), l_index), l_gl)
             If (jexc <> 0) Then
                 Exit Do
             End If

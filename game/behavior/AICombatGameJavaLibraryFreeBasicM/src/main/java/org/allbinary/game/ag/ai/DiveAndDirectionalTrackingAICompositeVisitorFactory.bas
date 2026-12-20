@@ -43,7 +43,7 @@ Function DiveAndDirectionalTrackingAICompositeVisitorFactory__new_0() As LongInt
     End If
     Return this_
 End Function
-Function DiveAndDirectionalTrackingAICompositeVisitorFactory__m_getInstance_1__pO(ByVal this_ As LongInt, ByVal p_diveBombAI As LongInt) As LongInt
+Function DiveAndDirectionalTrackingAICompositeVisitorFactory__m_getInstance_1__pO__xDiveAndDirectionalTrackingAI(ByVal this_ As LongInt, ByVal p_diveBombAI As LongInt) As LongInt
     Dim l_diveBombAI As LongInt = p_diveBombAI
     Return Visitor__s_getInstance_0()
     Return 0

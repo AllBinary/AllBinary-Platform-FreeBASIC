@@ -57,7 +57,7 @@ Function BaseGameInputMotionEventProcessor__new_0() As LongInt
     End If
     Return this_
 End Function
-Function BaseGameInputMotionEventProcessor__m_process_1__pO(ByVal this_ As LongInt, ByVal p_motionEvent As LongInt) As LongInt
+Function BaseGameInputMotionEventProcessor__m_process_1__pO__xMotionEvent(ByVal this_ As LongInt, ByVal p_motionEvent As LongInt) As LongInt
     Dim l_motionEvent As LongInt = p_motionEvent
     Return 0
 End Function

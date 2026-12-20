@@ -60,7 +60,7 @@ Function WithNormalAttributePointerOpenGLProcessor__new_0() As LongInt
     End If
     Return this_
 End Function
-Function WithNormalAttributePointerOpenGLProcessor__m_process_2__pOO(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_aObject3d As LongInt) As LongInt
+Function WithNormalAttributePointerOpenGLProcessor__m_process_2__pOO__xGL10_Any(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_aObject3d As LongInt) As LongInt
     Dim l_gl As LongInt = p_gl
     Dim l_aObject3d As LongInt = p_aObject3d
     jthrow(RuntimeException__new_0())

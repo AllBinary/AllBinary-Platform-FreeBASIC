@@ -65,7 +65,7 @@ Function ValidationOnlyTempUtil__new_0() As LongInt
     End If
     Return this_
 End Function
-Function ValidationOnlyTempUtil__m_view_1__pO(ByVal this_ As LongInt, ByVal p_validationComponentInterface As LongInt) As LongInt
+Function ValidationOnlyTempUtil__m_view_1__pO__xValidationComponentInterface(ByVal this_ As LongInt, ByVal p_validationComponentInterface As LongInt) As LongInt
     Dim l_validationComponentInterface As LongInt = p_validationComponentInterface
     Dim l_commonStrings As LongInt = CommonStrings__s_getInstance_0()
     If (jexc <> 0) Then

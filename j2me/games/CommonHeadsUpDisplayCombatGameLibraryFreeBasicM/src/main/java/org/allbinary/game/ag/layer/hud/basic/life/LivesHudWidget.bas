@@ -64,9 +64,9 @@ Function LivesHudWidget__new_4(ByVal p_animationInterface As LongInt, ByVal p_li
     End If
     Return this_
 End Function
-Function LivesHudWidget__m_updateMeasurement_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function LivesHudWidget__m_updateMeasurement_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
-    BasicHud__m_updateMeasurement_1__hO(this_, l_graphics)
+    BasicHud__m_updateMeasurement_1__hO__xGraphics(this_, l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -96,9 +96,9 @@ Function LivesHudWidget__m_updateMeasurement_1__pO(ByVal this_ As LongInt, ByVal
     End If
     Return 0
 End Function
-Function LivesHudWidget__m_onDisplayChangeEvent_1__pO(ByVal this_ As LongInt, ByVal p_displayChangeEvent As LongInt) As LongInt
+Function LivesHudWidget__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent(ByVal this_ As LongInt, ByVal p_displayChangeEvent As LongInt) As LongInt
     Dim l_displayChangeEvent As LongInt = p_displayChangeEvent
-    BasicHud__m_onDisplayChangeEvent_1__hO(this_, l_displayChangeEvent)
+    BasicHud__m_onDisplayChangeEvent_1__hO__xDisplayChangeEvent(this_, l_displayChangeEvent)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -114,9 +114,9 @@ Function LivesHudWidget__m_setX_1__pI(ByVal this_ As LongInt, ByVal p_x As LongI
     LivesHudWidget__uset_myFontProcessor(this_, LivesHudWidget__uget_updateMyFontProcessor(this_))
     Return 0
 End Function
-Function LivesHudWidget__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function LivesHudWidget__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
-    jm_process_1__hO(LivesHudWidget__uget_myFontProcessor(this_), l_graphics)
+    jm_process_1__hO__xGraphics(LivesHudWidget__uget_myFontProcessor(this_), l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -128,7 +128,7 @@ Function LivesHudWidget__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics 
             If (Not jt(jb((jr_predec(l_index) >= 0)))) Then
                 Exit Do
             End If
-            jm_paintXY_3__hOII(LivesHudWidget__uget_animationInterface(this_), l_graphics, jr_aget(LivesHudWidget__uget_xArray(this_), l_index), jm_getY_0(this_))
+            jm_paintXY_3__hOII__xGraphics_int_int(LivesHudWidget__uget_animationInterface(this_), l_graphics, jr_aget(LivesHudWidget__uget_xArray(this_), l_index), jm_getY_0(this_))
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -139,7 +139,7 @@ Function LivesHudWidget__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics 
     End If
     Return 0
 End Function
-Function LivesHudWidget__m_paintThreed_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function LivesHudWidget__m_paintThreed_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Return 0
 End Function

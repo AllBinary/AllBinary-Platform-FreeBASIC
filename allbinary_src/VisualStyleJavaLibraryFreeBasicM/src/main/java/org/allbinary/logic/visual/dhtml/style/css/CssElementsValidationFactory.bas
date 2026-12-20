@@ -44,7 +44,7 @@ Function CssElementsValidationFactory__new_0() As LongInt
     End If
     Return this_
 End Function
-Function CssElementsValidationFactory__s_getInstance_1__pO(ByVal p_cssElementStyleNodeList As LongInt) As LongInt
+Function CssElementsValidationFactory__s_getInstance_1__pO__xBasicArrayList(ByVal p_cssElementStyleNodeList As LongInt) As LongInt
     CssElementsValidationFactory__clinit()
     Dim l_cssElementStyleNodeList As LongInt = p_cssElementStyleNodeList
     Dim l_styles As LongInt = BasicArrayListD__new_0()
@@ -59,12 +59,12 @@ Function CssElementsValidationFactory__s_getInstance_1__pO(ByVal p_cssElementSty
     Dim l_cssValidationInterface As LongInt = 0
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N68173 As Boolean = True
+        Dim jfirst_N69471 As Boolean = True
         Do
-            If (Not jfirst_N68173) Then
+            If (Not jfirst_N69471) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N68173 = False
+            jfirst_N69471 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -72,11 +72,11 @@ Function CssElementsValidationFactory__s_getInstance_1__pO(ByVal p_cssElementSty
             If (jexc <> 0) Then
                 Exit Do
             End If
-            l_cssValidationInterface = CssElementValidationFactory__s_getInstance_1__hO(l_cssElementStyleNode)
+            l_cssValidationInterface = CssElementValidationFactory__s_getInstance_1__hO__xNode(l_cssElementStyleNode)
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_add_1__hO(l_styles, l_cssValidationInterface)
+            jm_add_1__hO__xValidationInterface(l_styles, l_cssValidationInterface)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -88,7 +88,7 @@ Function CssElementsValidationFactory__s_getInstance_1__pO(ByVal p_cssElementSty
     Return l_styles
     Return 0
 End Function
-Function CssElementsValidationFactory__s_getInstance_1__pO(ByVal p_hashMap As LongInt) As LongInt
+Function CssElementsValidationFactory__s_getInstance_1__pO__xHashMap(ByVal p_hashMap As LongInt) As LongInt
     CssElementsValidationFactory__clinit()
     Dim l_hashMap As LongInt = p_hashMap
     Dim l_styles As LongInt = BasicArrayListD__new_0()

@@ -37,7 +37,7 @@ Function BufferedImageFrameCacheable__init_2(ByVal this_ As LongInt, ByVal p_buf
     End If
     BufferedImageFrameCacheable__initFields(this_)
     BufferedImageFrameCacheable__uset_frame(this_, l_frame)
-    jm_setBufferedImage_1__hO(this_, l_bufferedImage)
+    jm_setBufferedImage_1__hO__xBufferedImage(this_, l_bufferedImage)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -60,7 +60,7 @@ Function BufferedImageFrameCacheable__m_getBufferedImage_0(ByVal this_ As LongIn
     Return BufferedImageFrameCacheable__uget_bufferedImage(this_)
     Return 0
 End Function
-Function BufferedImageFrameCacheable__m_setBufferedImage_1__pO(ByVal this_ As LongInt, ByVal p_bufferedImage As LongInt) As LongInt
+Function BufferedImageFrameCacheable__m_setBufferedImage_1__pO__xBufferedImage(ByVal this_ As LongInt, ByVal p_bufferedImage As LongInt) As LongInt
     Dim l_bufferedImage As LongInt = p_bufferedImage
     BufferedImageFrameCacheable__uset_bufferedImage(this_, l_bufferedImage)
     Return 0
@@ -69,7 +69,7 @@ Function BufferedImageFrameCacheable__m_getFrame_0(ByVal this_ As LongInt) As Lo
     Return BufferedImageFrameCacheable__uget_frame(this_)
     Return 0
 End Function
-Function BufferedImageFrameCacheable__m_setFrame_1__pO(ByVal this_ As LongInt, ByVal p_frame As LongInt) As LongInt
+Function BufferedImageFrameCacheable__m_setFrame_1__pO__xLong(ByVal this_ As LongInt, ByVal p_frame As LongInt) As LongInt
     Dim l_frame As LongInt = p_frame
     BufferedImageFrameCacheable__uset_frame(this_, l_frame)
     Return 0

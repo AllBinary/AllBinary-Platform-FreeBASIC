@@ -57,7 +57,7 @@ Function BasicComponentView__init_1(ByVal this_ As LongInt, ByVal p_transformInf
             Return 0
         End If
     End If
-    jm_setTransformInfoInterface_1__hO(this_, l_transformInfoInterface)
+    jm_setTransformInfoInterface_1__hO__xTransformInfoInterface(this_, l_transformInfoInterface)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -84,7 +84,7 @@ Function BasicComponentView__m_getTransformDocumentInterface_0(ByVal this_ As Lo
     Return BasicComponentView__uget_transformDocumentInterface(this_)
     Return 0
 End Function
-Function BasicComponentView__m_setTransformDocumentInterface_1__pO(ByVal this_ As LongInt, ByVal p_transformDocumentInterface As LongInt) As LongInt
+Function BasicComponentView__m_setTransformDocumentInterface_1__pO__xTransformDocumentInterface(ByVal this_ As LongInt, ByVal p_transformDocumentInterface As LongInt) As LongInt
     Dim l_transformDocumentInterface As LongInt = p_transformDocumentInterface
     BasicComponentView__uset_transformDocumentInterface(this_, l_transformDocumentInterface)
     Return 0
@@ -93,7 +93,7 @@ Function BasicComponentView__m_getTransformInfoInterface_0(ByVal this_ As LongIn
     Return BasicComponentView__uget_transformInfoInterface(this_)
     Return 0
 End Function
-Function BasicComponentView__m_setTransformInfoInterface_1__pO(ByVal this_ As LongInt, ByVal p_transformInfoInterface As LongInt) As LongInt
+Function BasicComponentView__m_setTransformInfoInterface_1__pO__xTransformInfoInterface(ByVal this_ As LongInt, ByVal p_transformInfoInterface As LongInt) As LongInt
     Dim l_transformInfoInterface As LongInt = p_transformInfoInterface
     BasicComponentView__uset_transformInfoInterface(this_, l_transformInfoInterface)
     Return 0
@@ -112,7 +112,7 @@ Function BasicComponentView__m_getDoc_0(ByVal this_ As LongInt) As LongInt
         Return 0
     End If
     If jt(jb((l_dataNode <> 0))) Then
-        jm_appendChild_1__hO(jm_getBaseNode_0(jm_getTransformDocumentInterface_0(this_)), l_dataNode)
+        jm_appendChild_1__hO__xNode(jm_getBaseNode_0(jm_getTransformDocumentInterface_0(this_)), l_dataNode)
         If (jexc <> 0) Then
             Return 0
         End If

@@ -65,10 +65,10 @@ Function CompleteMotionGestureInputEventHandler__new_0() As LongInt
     End If
     Return this_
 End Function
-Function CompleteMotionGestureInputEventHandler__m_addListener_1__pO(ByVal this_ As LongInt, ByVal p_completeMotionGestureInputEventListener As LongInt) As LongInt
+Function CompleteMotionGestureInputEventHandler__m_addListener_1__pO__xCompleteMotionGestureInputEventListener(ByVal this_ As LongInt, ByVal p_completeMotionGestureInputEventListener As LongInt) As LongInt
     Dim l_completeMotionGestureInputEventListener As LongInt = p_completeMotionGestureInputEventListener
-    If jt(jnot(jm_contains_1__hO(CompleteMotionGestureInputEventHandler__uget_list(this_), l_completeMotionGestureInputEventListener))) Then
-        jm_add_1__hO(CompleteMotionGestureInputEventHandler__uget_list(this_), l_completeMotionGestureInputEventListener)
+    If jt(jnot(jm_contains_1__hO__xCompleteMotionGestureInputEventListener(CompleteMotionGestureInputEventHandler__uget_list(this_), l_completeMotionGestureInputEventListener))) Then
+        jm_add_1__hO__xCompleteMotionGestureInputEventListener(CompleteMotionGestureInputEventHandler__uget_list(this_), l_completeMotionGestureInputEventListener)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -86,19 +86,19 @@ Function CompleteMotionGestureInputEventHandler__m_removeAllListeners_0(ByVal th
     End If
     Return 0
 End Function
-Function CompleteMotionGestureInputEventHandler__m_removeListener_1__pO(ByVal this_ As LongInt, ByVal p_eventListenerInterface As LongInt) As LongInt
+Function CompleteMotionGestureInputEventHandler__m_removeListener_1__pO__xEventListenerInterface(ByVal this_ As LongInt, ByVal p_eventListenerInterface As LongInt) As LongInt
     Dim l_eventListenerInterface As LongInt = p_eventListenerInterface
-    jm_remove_1__hO(CompleteMotionGestureInputEventHandler__uget_list(this_), l_eventListenerInterface)
+    jm_remove_1__hO__xEventListenerInterface(CompleteMotionGestureInputEventHandler__uget_list(this_), l_eventListenerInterface)
     If (jexc <> 0) Then
         Return 0
     End If
-    BasicEventHandler__m_removeListener_1__hO(this_, l_eventListenerInterface)
+    BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this_, l_eventListenerInterface)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function CompleteMotionGestureInputEventHandler__m_fireEvent_1__pO(ByVal this_ As LongInt, ByVal p_eventObject As LongInt) As LongInt
+Function CompleteMotionGestureInputEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject(ByVal this_ As LongInt, ByVal p_eventObject As LongInt) As LongInt
     Dim l_eventObject As LongInt = p_eventObject
     Scope
         Dim l_index As LongInt = jm_size_0(CompleteMotionGestureInputEventHandler__uget_list(this_))
@@ -113,7 +113,7 @@ Function CompleteMotionGestureInputEventHandler__m_fireEvent_1__pO(ByVal this_ A
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                jm_onCompleteMotionGestureInputEvent_1__hO(l_completeMotionGestureInputEventListener, l_eventObject)
+                jm_onCompleteMotionGestureInputEvent_1__hO__xCompleteMotionGestureInputEvent(l_completeMotionGestureInputEventListener, l_eventObject)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -135,17 +135,17 @@ Function CompleteMotionGestureInputEventHandler__m_fireEvent_1__pO(ByVal this_ A
     If (jexc <> 0) Then
         Return 0
     End If
-    BasicEventHandler__m_fireEvent_1__hO(this_, l_eventObject)
+    BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(this_, l_eventObject)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function CompleteMotionGestureInputEventHandler__m_process_2__pOO(ByVal this_ As LongInt, ByVal p_eventObject As LongInt, ByVal p_eventListenerInterface As LongInt) As LongInt
+Function CompleteMotionGestureInputEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface(ByVal this_ As LongInt, ByVal p_eventObject As LongInt, ByVal p_eventListenerInterface As LongInt) As LongInt
     Dim l_eventObject As LongInt = p_eventObject
     Dim l_eventListenerInterface As LongInt = p_eventListenerInterface
     Dim l_completeMotionGestureInputEventListenerInterface As LongInt = l_eventListenerInterface
-    jm_onCompleteMotionGestureInputEvent_1__hO(l_completeMotionGestureInputEventListenerInterface, l_eventObject)
+    jm_onCompleteMotionGestureInputEvent_1__hO__xCompleteMotionGestureInputEvent(l_completeMotionGestureInputEventListenerInterface, l_eventObject)
     If (jexc <> 0) Then
         Return 0
     End If

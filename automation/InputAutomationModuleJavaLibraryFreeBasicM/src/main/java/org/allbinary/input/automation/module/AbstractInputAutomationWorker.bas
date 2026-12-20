@@ -54,7 +54,7 @@ Function AbstractInputAutomationWorker__new_1(ByVal p_inputAutomationActionInter
     End If
     Return this_
 End Function
-Function AbstractInputAutomationWorker__m_setThread_1__pO(ByVal this_ As LongInt, ByVal p_thread As LongInt) As LongInt
+Function AbstractInputAutomationWorker__m_setThread_1__pO__xThread(ByVal this_ As LongInt, ByVal p_thread As LongInt) As LongInt
     Dim l_thread As LongInt = p_thread
     Return 0
 End Function
@@ -184,7 +184,7 @@ Function AbstractInputAutomationWorker__m_getInputAutomationActionInterface_0(By
     Return AbstractInputAutomationWorker__uget_inputAutomationActionInterface(this_)
     Return 0
 End Function
-Function AbstractInputAutomationWorker__m_setInputAutomationActionInterface_1__pO(ByVal this_ As LongInt, ByVal p_inputAutomationActionInterface As LongInt) As LongInt
+Function AbstractInputAutomationWorker__m_setInputAutomationActionInterface_1__pO__xInputAutomationActionInterface(ByVal this_ As LongInt, ByVal p_inputAutomationActionInterface As LongInt) As LongInt
     Dim l_inputAutomationActionInterface As LongInt = p_inputAutomationActionInterface
     AbstractInputAutomationWorker__uset_inputAutomationActionInterface(this_, l_inputAutomationActionInterface)
     Return 0
@@ -193,7 +193,7 @@ Function AbstractInputAutomationWorker__m_getCaptureWorker_0(ByVal this_ As Long
     Return AbstractInputAutomationWorker__uget_captureWorkerInterface(this_)
     Return 0
 End Function
-Function AbstractInputAutomationWorker__m_setCaptureWorker_1__pO(ByVal this_ As LongInt, ByVal p_captureWorkerInterface As LongInt) As LongInt
+Function AbstractInputAutomationWorker__m_setCaptureWorker_1__pO__xCaptureWorkerInterface(ByVal this_ As LongInt, ByVal p_captureWorkerInterface As LongInt) As LongInt
     Dim l_captureWorkerInterface As LongInt = p_captureWorkerInterface
     AbstractInputAutomationWorker__uset_captureWorkerInterface(this_, l_captureWorkerInterface)
     Return 0
@@ -202,7 +202,7 @@ Function AbstractInputAutomationWorker__m_getImageComparisonWorker_0(ByVal this_
     Return AbstractInputAutomationWorker__uget_imageComparisonWorker(this_)
     Return 0
 End Function
-Function AbstractInputAutomationWorker__m_setImageComparisonWorker_1__pO(ByVal this_ As LongInt, ByVal p_imageComparisonWorker As LongInt) As LongInt
+Function AbstractInputAutomationWorker__m_setImageComparisonWorker_1__pO__xImageComparisonWorker(ByVal this_ As LongInt, ByVal p_imageComparisonWorker As LongInt) As LongInt
     Dim l_imageComparisonWorker As LongInt = p_imageComparisonWorker
     AbstractInputAutomationWorker__uset_imageComparisonWorker(this_, l_imageComparisonWorker)
     Return 0
@@ -211,7 +211,7 @@ Function AbstractInputAutomationWorker__m_getMotionRectanglesWorker_0(ByVal this
     Return AbstractInputAutomationWorker__uget_motionRectanglesWorker(this_)
     Return 0
 End Function
-Function AbstractInputAutomationWorker__m_setMotionRectanglesWorker_1__pO(ByVal this_ As LongInt, ByVal p_motionRectanglesWorker As LongInt) As LongInt
+Function AbstractInputAutomationWorker__m_setMotionRectanglesWorker_1__pO__xMotionRectanglesWorker(ByVal this_ As LongInt, ByVal p_motionRectanglesWorker As LongInt) As LongInt
     Dim l_motionRectanglesWorker As LongInt = p_motionRectanglesWorker
     AbstractInputAutomationWorker__uset_motionRectanglesWorker(this_, l_motionRectanglesWorker)
     Return 0

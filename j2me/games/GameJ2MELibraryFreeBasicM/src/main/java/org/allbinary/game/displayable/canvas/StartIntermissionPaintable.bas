@@ -84,7 +84,7 @@ Function StartIntermissionPaintable__init_4(ByVal this_ As LongInt, ByVal p_game
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setBasicColorP_1__hO(this_, l_basicColor)
+    jm_setBasicColorP_1__hO__xBasicColor(this_, l_basicColor)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -108,7 +108,7 @@ Function StartIntermissionPaintable__new_4(ByVal p_gameCanvas As LongInt, ByVal 
     End If
     Return this_
 End Function
-Function StartIntermissionPaintable__m_updateMeasurement_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function StartIntermissionPaintable__m_updateMeasurement_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_font As LongInt = jm_getFont_0(l_graphics)
     If (jexc <> 0) Then
@@ -124,9 +124,9 @@ Function StartIntermissionPaintable__m_updateMeasurement_1__pO(ByVal this_ As Lo
     End If
     Return 0
 End Function
-Function StartIntermissionPaintable__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function StartIntermissionPaintable__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
-    jm_process_1__hO(StartIntermissionPaintable__uget_myFontProcessor(this_), l_graphics)
+    jm_process_1__hO__xGraphics(StartIntermissionPaintable__uget_myFontProcessor(this_), l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -149,12 +149,12 @@ Function StartIntermissionPaintable__m_paint_1__pO(ByVal this_ As LongInt, ByVal
     Dim l_beginWidth As LongInt = 0
     Scope
         Dim l_index As LongInt = ji((jr_alen(StartIntermissionPaintable__uget_lineYOffsetArray(this_)) - 1))
-        Dim jfirst_N83722 As Boolean = True
+        Dim jfirst_N83800 As Boolean = True
         Do
-            If (Not jfirst_N83722) Then
+            If (Not jfirst_N83800) Then
                 l_index = ji((l_index - 1))
             End If
-            jfirst_N83722 = False
+            jfirst_N83800 = False
             If (Not jt(jb((l_index >= 0)))) Then
                 Exit Do
             End If
@@ -178,7 +178,7 @@ Function StartIntermissionPaintable__m_paint_1__pO(ByVal this_ As LongInt, ByVal
         Return 0
     End If
     StartIntermissionPaintable__uset_hasChanged(this_, 0)
-    jm_setFont_2__hOO(StartIntermissionPaintable__uget_fontDebugFactory(this_), l_existingFont, l_graphics)
+    jm_setFont_2__hOO__xFont_Graphics(StartIntermissionPaintable__uget_fontDebugFactory(this_), l_existingFont, l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -195,12 +195,12 @@ Function StartIntermissionPaintable__m_update_0(ByVal this_ As LongInt) As LongI
     End If
     Scope
         Dim l_index As LongInt = ji((jr_alen(StartIntermissionPaintable__uget_stringArray(this_)) - 1))
-        Dim jfirst_N84468 As Boolean = True
+        Dim jfirst_N84546 As Boolean = True
         Do
-            If (Not jfirst_N84468) Then
+            If (Not jfirst_N84546) Then
                 l_index = ji((l_index - 1))
             End If
-            jfirst_N84468 = False
+            jfirst_N84546 = False
             If (Not jt(jb((l_index >= 1)))) Then
                 Exit Do
             End If
@@ -215,7 +215,7 @@ Function StartIntermissionPaintable__m_update_0(ByVal this_ As LongInt) As LongI
     End If
     Return 0
 End Function
-Function StartIntermissionPaintable__m_setBasicColorP_1__pO(ByVal this_ As LongInt, ByVal p_basicColor As LongInt) As LongInt
+Function StartIntermissionPaintable__m_setBasicColorP_1__pO__xBasicColor(ByVal this_ As LongInt, ByVal p_basicColor As LongInt) As LongInt
     Dim l_basicColor As LongInt = p_basicColor
     StartIntermissionPaintable__uset_basicColor(this_, l_basicColor)
     Return 0

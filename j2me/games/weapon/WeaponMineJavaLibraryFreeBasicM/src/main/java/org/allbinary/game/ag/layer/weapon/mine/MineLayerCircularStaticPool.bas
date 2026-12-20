@@ -61,7 +61,7 @@ Function MineLayerCircularStaticPool__s_init_1__pO(ByVal p_viewPositionFactoryIn
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_initAllBinaryLayerCircularPool_2__hOI(MineLayerCircularStaticPool__sget_WEAPON_LAYER_CIRCULAR_STATIC_POOL(), MineLayerFactory__new_1(l_viewPositionFactoryInterface), 20)
+    jm_initAllBinaryLayerCircularPool_2__hOI__xMineLayerFactory_int(MineLayerCircularStaticPool__sget_WEAPON_LAYER_CIRCULAR_STATIC_POOL(), MineLayerFactory__new_1(l_viewPositionFactoryInterface), 20)
     If (jexc <> 0) Then
         Return 0
     End If

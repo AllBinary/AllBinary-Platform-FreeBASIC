@@ -61,7 +61,7 @@ Function PreLogUtil__s_put_3__pSOS(ByVal p_specialMessage As LongInt, ByVal p_an
     Dim l_specialMessage As LongInt = p_specialMessage
     Dim l_anyType As LongInt = p_anyType
     Dim l_functionName As LongInt = p_functionName
-    Dim l_className As LongInt = PreLogUtil__s_getClassName_1__hO(l_anyType)
+    Dim l_className As LongInt = PreLogUtil__s_getClassName_1__hO__xAny(l_anyType)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -71,7 +71,7 @@ Function PreLogUtil__s_put_3__pSOS(ByVal p_specialMessage As LongInt, ByVal p_an
             Return 0
         End If
     End If
-    l_className = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_className), jgetf_FORWARD_SLASH(CommonSeps__s_getInstance_0())), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_anyType)))
+    l_className = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_className), jgetf_FORWARD_SLASH(CommonSeps__s_getInstance_0())), jm_toString_1__hO__xAny(StringUtil__s_getInstance_0(), l_anyType)))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -91,7 +91,7 @@ Function PreLogUtil__s_putOE_4__pSOSO(ByVal p_specialMessage As LongInt, ByVal p
     Dim l_anyType As LongInt = p_anyType
     Dim l_functionName As LongInt = p_functionName
     Dim l_exception As LongInt = p_exception
-    Dim l_className As LongInt = PreLogUtil__s_getClassName_1__hO(l_anyType)
+    Dim l_className As LongInt = PreLogUtil__s_getClassName_1__hO__xAny(l_anyType)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -101,15 +101,15 @@ Function PreLogUtil__s_putOE_4__pSOSO(ByVal p_specialMessage As LongInt, ByVal p
             Return 0
         End If
     End If
-    l_className = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_className), jgetf_FORWARD_SLASH(CommonSeps__s_getInstance_0())), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_anyType)))
+    l_className = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_className), jgetf_FORWARD_SLASH(CommonSeps__s_getInstance_0())), jm_toString_1__hO__xAny(StringUtil__s_getInstance_0(), l_anyType)))
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_message As LongInt = jm_get_4__hSSSO(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception)
+    Dim l_message As LongInt = jm_get_4__hSSSO__xString_String_String_Any(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_error_2__hSO(jm_log_0(PlayN__s_getInstance_0()), jr_concat(PreLogUtil__sget_LOG_SUCCESS(), l_message), l_exception)
+    jm_error_2__hSO__xString_Throwable(jm_log_0(PlayN__s_getInstance_0()), jr_concat(PreLogUtil__sget_LOG_SUCCESS(), l_message), l_exception)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -136,11 +136,11 @@ Function PreLogUtil__s_putSE_4__pSSSO(ByVal p_specialMessage As LongInt, ByVal p
     Dim l_className As LongInt = p_className
     Dim l_functionName As LongInt = p_functionName
     Dim l_exception As LongInt = p_exception
-    Dim l_message As LongInt = jm_get_4__hSSSO(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception)
+    Dim l_message As LongInt = jm_get_4__hSSSO__xString_String_String_Any(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_error_2__hSO(jm_log_0(PlayN__s_getInstance_0()), jr_concat(PreLogUtil__sget_LOG_SUCCESS(), l_message), l_exception)
+    jm_error_2__hSO__xString_Throwable(jm_log_0(PlayN__s_getInstance_0()), jr_concat(PreLogUtil__sget_LOG_SUCCESS(), l_message), l_exception)
     If (jexc <> 0) Then
         Return 0
     End If

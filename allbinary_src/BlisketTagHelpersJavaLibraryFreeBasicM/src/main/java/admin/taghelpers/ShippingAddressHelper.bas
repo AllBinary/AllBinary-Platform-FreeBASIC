@@ -155,7 +155,7 @@ End Function
 Function ShippingAddressHelper__m_restore_0(ByVal this_ As LongInt) As LongInt
     Do
         Dim l_success As LongInt = jr_str(!"Restore Successful")
-        Dim l_result As LongInt = jm_restoreTable_2__hOO(AbSqlTableUtil__s_getInstance_0(), ShippingAddressesEntity__new_1(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())), ShippingAddressHelper__uget_portion(this_))
+        Dim l_result As LongInt = jm_restoreTable_2__hOO__xShippingAddressesEntity_Portion(AbSqlTableUtil__s_getInstance_0(), ShippingAddressesEntity__new_1(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())), ShippingAddressHelper__uget_portion(this_))
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -188,7 +188,7 @@ End Function
 Function ShippingAddressHelper__m_backup_0(ByVal this_ As LongInt) As LongInt
     Do
         Dim l_success As LongInt = jr_str(!"Backup Successful")
-        Dim l_result As LongInt = jm_backupTable_1__hO(AbSqlTableUtil__s_getInstance_0(), ShippingAddressesEntity__new_1(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())))
+        Dim l_result As LongInt = jm_backupTable_1__hO__xShippingAddressesEntity(AbSqlTableUtil__s_getInstance_0(), ShippingAddressesEntity__new_1(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())))
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -291,7 +291,7 @@ Function ShippingAddressHelper__m_setToBillingAddress_0(ByVal this_ As LongInt) 
             Exit Do
         End If
         If jt(jb((l_streetAddress <> 0))) Then
-            jm_add_1__hO(jm_getInstance_1__hS(ShippingAddressesEntityFactory__s_getInstance_0(), jm_getUserName_0(ShippingAddressHelper__uget_weblisketSession(this_))), l_streetAddress)
+            jm_add_1__hO__xStreetAddress(jm_getInstance_1__hS(ShippingAddressesEntityFactory__s_getInstance_0(), jm_getUserName_0(ShippingAddressHelper__uget_weblisketSession(this_))), l_streetAddress)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -321,7 +321,7 @@ End Function
 Function ShippingAddressHelper__m_delete_0(ByVal this_ As LongInt) As LongInt
     Do
         Dim l_success As LongInt = jr_str(!"Successfully Removed Shipping Address")
-        jm_remove_1__hO(jm_getInstance_1__hS(ShippingAddressesEntityFactory__s_getInstance_0(), jm_getUserName_0(ShippingAddressHelper__uget_weblisketSession(this_))), Integer__new_1(jm_getId_0(ShippingAddressHelper__uget_streetAddress(this_))))
+        jm_remove_1__hO__xInteger(jm_getInstance_1__hS(ShippingAddressesEntityFactory__s_getInstance_0(), jm_getUserName_0(ShippingAddressHelper__uget_weblisketSession(this_))), Integer__new_1(jm_getId_0(ShippingAddressHelper__uget_streetAddress(this_))))
         If (jexc <> 0) Then
             Exit Do
         End If

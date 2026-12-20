@@ -121,7 +121,7 @@ Function NullGL10__m_glColorMask_4__pZZZZ(ByVal this_ As LongInt, ByVal p_red As
     Return 0
     Return 0
 End Function
-Function NullGL10__m_glColorPointer_4__pIIIO(ByVal this_ As LongInt, ByVal p_size As LongInt, ByVal p_type As LongInt, ByVal p_stride As LongInt, ByVal p_pointer As LongInt) As LongInt
+Function NullGL10__m_glColorPointer_4__pIIIO__xint_int_int_Buffer(ByVal this_ As LongInt, ByVal p_size As LongInt, ByVal p_type As LongInt, ByVal p_stride As LongInt, ByVal p_pointer As LongInt) As LongInt
     Dim l_size As LongInt = p_size
     Dim l_type As LongInt = p_type
     Dim l_stride As LongInt = p_stride
@@ -129,7 +129,7 @@ Function NullGL10__m_glColorPointer_4__pIIIO(ByVal this_ As LongInt, ByVal p_siz
     Return 0
     Return 0
 End Function
-Function NullGL10__m_glCompressedTexImage2D_8__pIIIIIIIO(ByVal this_ As LongInt, ByVal p_target As LongInt, ByVal p_level As LongInt, ByVal p_internalformat As LongInt, ByVal p_width As LongInt, ByVal p_height As LongInt, ByVal p_border As LongInt, ByVal p_imageSize As LongInt, ByVal p_data As LongInt) As LongInt
+Function NullGL10__m_glCompressedTexImage2D_8__pIIIIIIIO__xint_int_int_int_int_int_int_Buffer(ByVal this_ As LongInt, ByVal p_target As LongInt, ByVal p_level As LongInt, ByVal p_internalformat As LongInt, ByVal p_width As LongInt, ByVal p_height As LongInt, ByVal p_border As LongInt, ByVal p_imageSize As LongInt, ByVal p_data As LongInt) As LongInt
     Dim l_target As LongInt = p_target
     Dim l_level As LongInt = p_level
     Dim l_internalformat As LongInt = p_internalformat
@@ -141,7 +141,7 @@ Function NullGL10__m_glCompressedTexImage2D_8__pIIIIIIIO(ByVal this_ As LongInt,
     Return 0
     Return 0
 End Function
-Function NullGL10__m_glCompressedTexSubImage2D_9__pIIIIIIIIO(ByVal this_ As LongInt, ByVal p_target As LongInt, ByVal p_level As LongInt, ByVal p_xoffset As LongInt, ByVal p_yoffset As LongInt, ByVal p_width As LongInt, ByVal p_height As LongInt, ByVal p_format As LongInt, ByVal p_imageSize As LongInt, ByVal p_data As LongInt) As LongInt
+Function NullGL10__m_glCompressedTexSubImage2D_9__pIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer(ByVal this_ As LongInt, ByVal p_target As LongInt, ByVal p_level As LongInt, ByVal p_xoffset As LongInt, ByVal p_yoffset As LongInt, ByVal p_width As LongInt, ByVal p_height As LongInt, ByVal p_format As LongInt, ByVal p_imageSize As LongInt, ByVal p_data As LongInt) As LongInt
     Dim l_target As LongInt = p_target
     Dim l_level As LongInt = p_level
     Dim l_xoffset As LongInt = p_xoffset
@@ -183,14 +183,14 @@ Function NullGL10__m_glCullFace_1__pI(ByVal this_ As LongInt, ByVal p_mode As Lo
     Return 0
     Return 0
 End Function
-Function NullGL10__m_glDeleteTextures_3__pIAI(ByVal this_ As LongInt, ByVal p_n As LongInt, ByVal p_textures As LongInt, ByVal p_offset As LongInt) As LongInt
+Function NullGL10__m_glDeleteTextures_3__pIAI__xint_intA_int(ByVal this_ As LongInt, ByVal p_n As LongInt, ByVal p_textures As LongInt, ByVal p_offset As LongInt) As LongInt
     Dim l_n As LongInt = p_n
     Dim l_textures As LongInt = p_textures
     Dim l_offset As LongInt = p_offset
     Return 0
     Return 0
 End Function
-Function NullGL10__m_glDeleteTextures_2__pIO(ByVal this_ As LongInt, ByVal p_n As LongInt, ByVal p_textures As LongInt) As LongInt
+Function NullGL10__m_glDeleteTextures_2__pIO__xint_IntBuffer(ByVal this_ As LongInt, ByVal p_n As LongInt, ByVal p_textures As LongInt) As LongInt
     Dim l_n As LongInt = p_n
     Dim l_textures As LongInt = p_textures
     Return 0
@@ -229,7 +229,7 @@ Function NullGL10__m_glDrawArrays_3__pIII(ByVal this_ As LongInt, ByVal p_mode A
     Return 0
     Return 0
 End Function
-Function NullGL10__m_glDrawElements_4__pIIIO(ByVal this_ As LongInt, ByVal p_mode As LongInt, ByVal p_count As LongInt, ByVal p_type As LongInt, ByVal p_indices As LongInt) As LongInt
+Function NullGL10__m_glDrawElements_4__pIIIO__xint_int_int_Buffer(ByVal this_ As LongInt, ByVal p_mode As LongInt, ByVal p_count As LongInt, ByVal p_type As LongInt, ByVal p_indices As LongInt) As LongInt
     Dim l_mode As LongInt = p_mode
     Dim l_count As LongInt = p_count
     Dim l_type As LongInt = p_type
@@ -261,14 +261,14 @@ Function NullGL10__m_glFogf_2__pID(ByVal this_ As LongInt, ByVal p_pname As Long
     Return 0
     Return 0
 End Function
-Function NullGL10__m_glFogfv_3__pIAI(ByVal this_ As LongInt, ByVal p_pname As LongInt, ByVal p_params As LongInt, ByVal p_offset As LongInt) As LongInt
+Function NullGL10__m_glFogfv_3__pIAI__xint_floatA_int(ByVal this_ As LongInt, ByVal p_pname As LongInt, ByVal p_params As LongInt, ByVal p_offset As LongInt) As LongInt
     Dim l_pname As LongInt = p_pname
     Dim l_params As LongInt = p_params
     Dim l_offset As LongInt = p_offset
     Return 0
     Return 0
 End Function
-Function NullGL10__m_glFogfv_2__pIO(ByVal this_ As LongInt, ByVal p_pname As LongInt, ByVal p_params As LongInt) As LongInt
+Function NullGL10__m_glFogfv_2__pIO__xint_FloatBuffer(ByVal this_ As LongInt, ByVal p_pname As LongInt, ByVal p_params As LongInt) As LongInt
     Dim l_pname As LongInt = p_pname
     Dim l_params As LongInt = p_params
     Return 0
@@ -289,14 +289,14 @@ Function NullGL10__m_glFrustumf_6__pDDDDDD(ByVal this_ As LongInt, ByVal p_left 
     Return 0
     Return 0
 End Function
-Function NullGL10__m_glGenTextures_3__pIAI(ByVal this_ As LongInt, ByVal p_n As LongInt, ByVal p_textures As LongInt, ByVal p_offset As LongInt) As LongInt
+Function NullGL10__m_glGenTextures_3__pIAI__xint_intA_int(ByVal this_ As LongInt, ByVal p_n As LongInt, ByVal p_textures As LongInt, ByVal p_offset As LongInt) As LongInt
     Dim l_n As LongInt = p_n
     Dim l_textures As LongInt = p_textures
     Dim l_offset As LongInt = p_offset
     Return 0
     Return 0
 End Function
-Function NullGL10__m_glGenTextures_2__pIO(ByVal this_ As LongInt, ByVal p_n As LongInt, ByVal p_textures As LongInt) As LongInt
+Function NullGL10__m_glGenTextures_2__pIO__xint_IntBuffer(ByVal this_ As LongInt, ByVal p_n As LongInt, ByVal p_textures As LongInt) As LongInt
     Dim l_n As LongInt = p_n
     Dim l_textures As LongInt = p_textures
     Return 0
@@ -306,14 +306,14 @@ Function NullGL10__m_glGetError_0(ByVal this_ As LongInt) As LongInt
     Return 0
     Return 0
 End Function
-Function NullGL10__m_glGetIntegerv_3__pIAI(ByVal this_ As LongInt, ByVal p_pname As LongInt, ByVal p_params As LongInt, ByVal p_offset As LongInt) As LongInt
+Function NullGL10__m_glGetIntegerv_3__pIAI__xint_intA_int(ByVal this_ As LongInt, ByVal p_pname As LongInt, ByVal p_params As LongInt, ByVal p_offset As LongInt) As LongInt
     Dim l_pname As LongInt = p_pname
     Dim l_params As LongInt = p_params
     Dim l_offset As LongInt = p_offset
     Return 0
     Return 0
 End Function
-Function NullGL10__m_glGetIntegerv_2__pIO(ByVal this_ As LongInt, ByVal p_pname As LongInt, ByVal p_params As LongInt) As LongInt
+Function NullGL10__m_glGetIntegerv_2__pIO__xint_IntBuffer(ByVal this_ As LongInt, ByVal p_pname As LongInt, ByVal p_params As LongInt) As LongInt
     Dim l_pname As LongInt = p_pname
     Dim l_params As LongInt = p_params
     Return 0
@@ -336,14 +336,14 @@ Function NullGL10__m_glLightModelf_2__pID(ByVal this_ As LongInt, ByVal p_pname 
     Return 0
     Return 0
 End Function
-Function NullGL10__m_glLightModelfv_3__pIAI(ByVal this_ As LongInt, ByVal p_pname As LongInt, ByVal p_params As LongInt, ByVal p_offset As LongInt) As LongInt
+Function NullGL10__m_glLightModelfv_3__pIAI__xint_floatA_int(ByVal this_ As LongInt, ByVal p_pname As LongInt, ByVal p_params As LongInt, ByVal p_offset As LongInt) As LongInt
     Dim l_pname As LongInt = p_pname
     Dim l_params As LongInt = p_params
     Dim l_offset As LongInt = p_offset
     Return 0
     Return 0
 End Function
-Function NullGL10__m_glLightModelfv_2__pIO(ByVal this_ As LongInt, ByVal p_pname As LongInt, ByVal p_params As LongInt) As LongInt
+Function NullGL10__m_glLightModelfv_2__pIO__xint_FloatBuffer(ByVal this_ As LongInt, ByVal p_pname As LongInt, ByVal p_params As LongInt) As LongInt
     Dim l_pname As LongInt = p_pname
     Dim l_params As LongInt = p_params
     Return 0
@@ -356,7 +356,7 @@ Function NullGL10__m_glLightf_3__pIID(ByVal this_ As LongInt, ByVal p_light As L
     Return 0
     Return 0
 End Function
-Function NullGL10__m_glLightfv_4__pIIAI(ByVal this_ As LongInt, ByVal p_light As LongInt, ByVal p_pname As LongInt, ByVal p_params As LongInt, ByVal p_offset As LongInt) As LongInt
+Function NullGL10__m_glLightfv_4__pIIAI__xint_int_floatA_int(ByVal this_ As LongInt, ByVal p_light As LongInt, ByVal p_pname As LongInt, ByVal p_params As LongInt, ByVal p_offset As LongInt) As LongInt
     Dim l_light As LongInt = p_light
     Dim l_pname As LongInt = p_pname
     Dim l_params As LongInt = p_params
@@ -364,7 +364,7 @@ Function NullGL10__m_glLightfv_4__pIIAI(ByVal this_ As LongInt, ByVal p_light As
     Return 0
     Return 0
 End Function
-Function NullGL10__m_glLightfv_3__pIIO(ByVal this_ As LongInt, ByVal p_light As LongInt, ByVal p_pname As LongInt, ByVal p_params As LongInt) As LongInt
+Function NullGL10__m_glLightfv_3__pIIO__xint_int_FloatBuffer(ByVal this_ As LongInt, ByVal p_light As LongInt, ByVal p_pname As LongInt, ByVal p_params As LongInt) As LongInt
     Dim l_light As LongInt = p_light
     Dim l_pname As LongInt = p_pname
     Dim l_params As LongInt = p_params
@@ -380,13 +380,13 @@ Function NullGL10__m_glLoadIdentity_0(ByVal this_ As LongInt) As LongInt
     Return 0
     Return 0
 End Function
-Function NullGL10__m_glLoadMatrixf_2__pAI(ByVal this_ As LongInt, ByVal p_m As LongInt, ByVal p_offset As LongInt) As LongInt
+Function NullGL10__m_glLoadMatrixf_2__pAI__xfloatA_int(ByVal this_ As LongInt, ByVal p_m As LongInt, ByVal p_offset As LongInt) As LongInt
     Dim l_m As LongInt = p_m
     Dim l_offset As LongInt = p_offset
     Return 0
     Return 0
 End Function
-Function NullGL10__m_glLoadMatrixf_1__pO(ByVal this_ As LongInt, ByVal p_m As LongInt) As LongInt
+Function NullGL10__m_glLoadMatrixf_1__pO__xFloatBuffer(ByVal this_ As LongInt, ByVal p_m As LongInt) As LongInt
     Dim l_m As LongInt = p_m
     Return 0
     Return 0
@@ -403,7 +403,7 @@ Function NullGL10__m_glMaterialf_3__pIID(ByVal this_ As LongInt, ByVal p_face As
     Return 0
     Return 0
 End Function
-Function NullGL10__m_glMaterialfv_4__pIIAI(ByVal this_ As LongInt, ByVal p_face As LongInt, ByVal p_pname As LongInt, ByVal p_params As LongInt, ByVal p_offset As LongInt) As LongInt
+Function NullGL10__m_glMaterialfv_4__pIIAI__xint_int_floatA_int(ByVal this_ As LongInt, ByVal p_face As LongInt, ByVal p_pname As LongInt, ByVal p_params As LongInt, ByVal p_offset As LongInt) As LongInt
     Dim l_face As LongInt = p_face
     Dim l_pname As LongInt = p_pname
     Dim l_params As LongInt = p_params
@@ -411,7 +411,7 @@ Function NullGL10__m_glMaterialfv_4__pIIAI(ByVal this_ As LongInt, ByVal p_face 
     Return 0
     Return 0
 End Function
-Function NullGL10__m_glMaterialfv_3__pIIO(ByVal this_ As LongInt, ByVal p_face As LongInt, ByVal p_pname As LongInt, ByVal p_params As LongInt) As LongInt
+Function NullGL10__m_glMaterialfv_3__pIIO__xint_int_FloatBuffer(ByVal this_ As LongInt, ByVal p_face As LongInt, ByVal p_pname As LongInt, ByVal p_params As LongInt) As LongInt
     Dim l_face As LongInt = p_face
     Dim l_pname As LongInt = p_pname
     Dim l_params As LongInt = p_params
@@ -423,13 +423,13 @@ Function NullGL10__m_glMatrixMode_1__pI(ByVal this_ As LongInt, ByVal p_mode As 
     Return 0
     Return 0
 End Function
-Function NullGL10__m_glMultMatrixf_2__pAI(ByVal this_ As LongInt, ByVal p_m As LongInt, ByVal p_offset As LongInt) As LongInt
+Function NullGL10__m_glMultMatrixf_2__pAI__xfloatA_int(ByVal this_ As LongInt, ByVal p_m As LongInt, ByVal p_offset As LongInt) As LongInt
     Dim l_m As LongInt = p_m
     Dim l_offset As LongInt = p_offset
     Return 0
     Return 0
 End Function
-Function NullGL10__m_glMultMatrixf_1__pO(ByVal this_ As LongInt, ByVal p_m As LongInt) As LongInt
+Function NullGL10__m_glMultMatrixf_1__pO__xFloatBuffer(ByVal this_ As LongInt, ByVal p_m As LongInt) As LongInt
     Dim l_m As LongInt = p_m
     Return 0
     Return 0
@@ -450,7 +450,7 @@ Function NullGL10__m_glNormal3f_3__pDDD(ByVal this_ As LongInt, ByVal p_nx As Lo
     Return 0
     Return 0
 End Function
-Function NullGL10__m_glNormalPointer_3__pIIO(ByVal this_ As LongInt, ByVal p_type As LongInt, ByVal p_stride As LongInt, ByVal p_pointer As LongInt) As LongInt
+Function NullGL10__m_glNormalPointer_3__pIIO__xint_int_Buffer(ByVal this_ As LongInt, ByVal p_type As LongInt, ByVal p_stride As LongInt, ByVal p_pointer As LongInt) As LongInt
     Dim l_type As LongInt = p_type
     Dim l_stride As LongInt = p_stride
     Dim l_pointer As LongInt = p_pointer
@@ -492,7 +492,7 @@ Function NullGL10__m_glPushMatrix_0(ByVal this_ As LongInt) As LongInt
     Return 0
     Return 0
 End Function
-Function NullGL10__m_glReadPixels_7__pIIIIIIO(ByVal this_ As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt, ByVal p_width As LongInt, ByVal p_height As LongInt, ByVal p_format As LongInt, ByVal p_type As LongInt, ByVal p_pixels As LongInt) As LongInt
+Function NullGL10__m_glReadPixels_7__pIIIIIIO__xint_int_int_int_int_int_Buffer(ByVal this_ As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt, ByVal p_width As LongInt, ByVal p_height As LongInt, ByVal p_format As LongInt, ByVal p_type As LongInt, ByVal p_pixels As LongInt) As LongInt
     Dim l_x As LongInt = p_x
     Dim l_y As LongInt = p_y
     Dim l_width As LongInt = p_width
@@ -571,7 +571,7 @@ Function NullGL10__m_glStencilOp_3__pIII(ByVal this_ As LongInt, ByVal p_fail As
     Return 0
     Return 0
 End Function
-Function NullGL10__m_glTexCoordPointer_4__pIIIO(ByVal this_ As LongInt, ByVal p_size As LongInt, ByVal p_type As LongInt, ByVal p_stride As LongInt, ByVal p_pointer As LongInt) As LongInt
+Function NullGL10__m_glTexCoordPointer_4__pIIIO__xint_int_int_Buffer(ByVal this_ As LongInt, ByVal p_size As LongInt, ByVal p_type As LongInt, ByVal p_stride As LongInt, ByVal p_pointer As LongInt) As LongInt
     Dim l_size As LongInt = p_size
     Dim l_type As LongInt = p_type
     Dim l_stride As LongInt = p_stride
@@ -586,7 +586,7 @@ Function NullGL10__m_glTexEnvf_3__pIID(ByVal this_ As LongInt, ByVal p_target As
     Return 0
     Return 0
 End Function
-Function NullGL10__m_glTexEnvfv_4__pIIAI(ByVal this_ As LongInt, ByVal p_target As LongInt, ByVal p_pname As LongInt, ByVal p_params As LongInt, ByVal p_offset As LongInt) As LongInt
+Function NullGL10__m_glTexEnvfv_4__pIIAI__xint_int_floatA_int(ByVal this_ As LongInt, ByVal p_target As LongInt, ByVal p_pname As LongInt, ByVal p_params As LongInt, ByVal p_offset As LongInt) As LongInt
     Dim l_target As LongInt = p_target
     Dim l_pname As LongInt = p_pname
     Dim l_params As LongInt = p_params
@@ -594,14 +594,14 @@ Function NullGL10__m_glTexEnvfv_4__pIIAI(ByVal this_ As LongInt, ByVal p_target 
     Return 0
     Return 0
 End Function
-Function NullGL10__m_glTexEnvfv_3__pIIO(ByVal this_ As LongInt, ByVal p_target As LongInt, ByVal p_pname As LongInt, ByVal p_params As LongInt) As LongInt
+Function NullGL10__m_glTexEnvfv_3__pIIO__xint_int_FloatBuffer(ByVal this_ As LongInt, ByVal p_target As LongInt, ByVal p_pname As LongInt, ByVal p_params As LongInt) As LongInt
     Dim l_target As LongInt = p_target
     Dim l_pname As LongInt = p_pname
     Dim l_params As LongInt = p_params
     Return 0
     Return 0
 End Function
-Function NullGL10__m_glTexImage2D_9__pIIIIIIIIO(ByVal this_ As LongInt, ByVal p_target As LongInt, ByVal p_level As LongInt, ByVal p_internalformat As LongInt, ByVal p_width As LongInt, ByVal p_height As LongInt, ByVal p_border As LongInt, ByVal p_format As LongInt, ByVal p_type As LongInt, ByVal p_pixels As LongInt) As LongInt
+Function NullGL10__m_glTexImage2D_9__pIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer(ByVal this_ As LongInt, ByVal p_target As LongInt, ByVal p_level As LongInt, ByVal p_internalformat As LongInt, ByVal p_width As LongInt, ByVal p_height As LongInt, ByVal p_border As LongInt, ByVal p_format As LongInt, ByVal p_type As LongInt, ByVal p_pixels As LongInt) As LongInt
     Dim l_target As LongInt = p_target
     Dim l_level As LongInt = p_level
     Dim l_internalformat As LongInt = p_internalformat
@@ -628,7 +628,7 @@ Function NullGL10__m_glTexParameteri_3__pIII(ByVal this_ As LongInt, ByVal p_tar
     Return 0
     Return 0
 End Function
-Function NullGL10__m_glTexSubImage2D_9__pIIIIIIIIO(ByVal this_ As LongInt, ByVal p_target As LongInt, ByVal p_level As LongInt, ByVal p_xoffset As LongInt, ByVal p_yoffset As LongInt, ByVal p_width As LongInt, ByVal p_height As LongInt, ByVal p_format As LongInt, ByVal p_type As LongInt, ByVal p_pixels As LongInt) As LongInt
+Function NullGL10__m_glTexSubImage2D_9__pIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer(ByVal this_ As LongInt, ByVal p_target As LongInt, ByVal p_level As LongInt, ByVal p_xoffset As LongInt, ByVal p_yoffset As LongInt, ByVal p_width As LongInt, ByVal p_height As LongInt, ByVal p_format As LongInt, ByVal p_type As LongInt, ByVal p_pixels As LongInt) As LongInt
     Dim l_target As LongInt = p_target
     Dim l_level As LongInt = p_level
     Dim l_xoffset As LongInt = p_xoffset
@@ -648,7 +648,7 @@ Function NullGL10__m_glTranslatef_3__pDDD(ByVal this_ As LongInt, ByVal p_x As L
     Return 0
     Return 0
 End Function
-Function NullGL10__m_glVertexPointer_4__pIIIO(ByVal this_ As LongInt, ByVal p_size As LongInt, ByVal p_type As LongInt, ByVal p_stride As LongInt, ByVal p_pointer As LongInt) As LongInt
+Function NullGL10__m_glVertexPointer_4__pIIIO__xint_int_int_Buffer(ByVal this_ As LongInt, ByVal p_size As LongInt, ByVal p_type As LongInt, ByVal p_stride As LongInt, ByVal p_pointer As LongInt) As LongInt
     Dim l_size As LongInt = p_size
     Dim l_type As LongInt = p_type
     Dim l_stride As LongInt = p_stride

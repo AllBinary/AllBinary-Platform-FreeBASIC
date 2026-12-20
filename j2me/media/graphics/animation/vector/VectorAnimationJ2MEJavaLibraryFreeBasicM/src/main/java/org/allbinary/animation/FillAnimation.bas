@@ -38,13 +38,13 @@ Function FillAnimation__new_4(ByVal p_pixelBuffer As LongInt, ByVal p_width As L
     End If
     Return this_
 End Function
-Function FillAnimation__m_setBasicColorP_1__pO(ByVal this_ As LongInt, ByVal p_basicColor As LongInt) As LongInt
+Function FillAnimation__m_setBasicColorP_1__pO__xBasicColor(ByVal this_ As LongInt, ByVal p_basicColor As LongInt) As LongInt
     Dim l_basicColor As LongInt = p_basicColor
     Dim l_changed As LongInt = 0
     If jt(jb((jt(jb((jm_getBasicColorP_0(this_) = 0))) OrElse jt(jb((jm_intValue_0(jm_getBasicColorP_0(this_)) <> jm_intValue_0(l_basicColor))))))) Then
         l_changed = 1
     End If
-    IndexedAnimation__m_setBasicColorP_1__hO(this_, l_basicColor)
+    IndexedAnimation__m_setBasicColorP_1__hO__xBasicColor(this_, l_basicColor)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -56,13 +56,13 @@ Function FillAnimation__m_setBasicColorP_1__pO(ByVal this_ As LongInt, ByVal p_b
     End If
     Return 0
 End Function
-Function FillAnimation__m_changeBasicColor_1__pO(ByVal this_ As LongInt, ByVal p_basicColor As LongInt) As LongInt
+Function FillAnimation__m_changeBasicColor_1__pO__xBasicColor(ByVal this_ As LongInt, ByVal p_basicColor As LongInt) As LongInt
     Dim l_basicColor As LongInt = p_basicColor
     Dim l_changed As LongInt = 0
     If jt(jb((jt(jb((jm_getChangeBasicColor_0(this_) = 0))) OrElse jt(jb((jm_intValue_0(jm_getChangeBasicColor_0(this_)) <> jm_intValue_0(l_basicColor))))))) Then
         l_changed = 1
     End If
-    IndexedAnimation__m_changeBasicColor_1__hO(this_, l_basicColor)
+    IndexedAnimation__m_changeBasicColor_1__hO__xBasicColor(this_, l_basicColor)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -105,9 +105,9 @@ End Function
 Function FillAnimation__m_updateModifiers_0(ByVal this_ As LongInt) As LongInt
     Return 0
 End Function
-Function FillAnimation__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_g As LongInt) As LongInt
+Function FillAnimation__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_g As LongInt) As LongInt
     Dim l_g As LongInt = p_g
-    jm_drawRGB_8__hAIIIIIIZ(l_g, FillAnimation__uget_pixelBuffer(this_), 0, FillAnimation__uget_width(this_), 0, 0, FillAnimation__uget_width(this_), FillAnimation__uget_height(this_), 1)
+    jm_drawRGB_8__hAIIIIIIZ__xintA_int_int_int_int_int_int_boolean(l_g, FillAnimation__uget_pixelBuffer(this_), 0, FillAnimation__uget_width(this_), 0, 0, FillAnimation__uget_width(this_), FillAnimation__uget_height(this_), 1)
     If (jexc <> 0) Then
         Return 0
     End If

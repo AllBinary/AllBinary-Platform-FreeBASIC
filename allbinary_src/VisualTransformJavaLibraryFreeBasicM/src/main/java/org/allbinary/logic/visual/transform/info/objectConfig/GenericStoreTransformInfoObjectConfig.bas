@@ -103,7 +103,7 @@ Function GenericStoreTransformInfoObjectConfig__new_4(ByVal p_abeClientInformati
     End If
     Return this_
 End Function
-Function GenericStoreTransformInfoObjectConfig__m_generate_1__pO(ByVal this_ As LongInt, ByVal p_objectConfigDocument As LongInt) As LongInt
+Function GenericStoreTransformInfoObjectConfig__m_generate_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_objectConfigDocument As LongInt) As LongInt
     Dim l_objectConfigDocument As LongInt = p_objectConfigDocument
     If jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) Then
         Dim l_stringBuffer As LongInt = StringMaker__new_0()
@@ -134,25 +134,25 @@ Function GenericStoreTransformInfoObjectConfig__m_generate_1__pO(ByVal this_ As 
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_objectConfigDocumentString As LongInt = XmlDocumentHelper__s_toString_1__hO(l_objectConfigDocument)
+    Dim l_objectConfigDocumentString As LongInt = XmlDocumentHelper__s_toString_1__hO__xDocument(l_objectConfigDocument)
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_replaceHashMap As LongInt = jm_createReplaceHashMap_2__hOS(this_, l_transformInfoHttpStoreInterface, l_objectConfigDocumentString)
+    Dim l_replaceHashMap As LongInt = jm_createReplaceHashMap_2__hOS__xTransformInfoHttp_String(this_, l_transformInfoHttpStoreInterface, l_objectConfigDocumentString)
     If (jexc <> 0) Then
         Return 0
     End If
-    Return jm_generate_2__hSO(this_, l_objectConfigDocumentString, l_replaceHashMap)
+    Return jm_generate_2__hSO__xString_HashMap(this_, l_objectConfigDocumentString, l_replaceHashMap)
     Return 0
 End Function
-Function GenericStoreTransformInfoObjectConfig__m_createReplaceHashMap_2__pOS(ByVal this_ As LongInt, ByVal p_transformInfoHttpStoreInterface As LongInt, ByVal p_objectConfigDocumentString As LongInt) As LongInt
+Function GenericStoreTransformInfoObjectConfig__m_createReplaceHashMap_2__pOS__xTransformInfoHttp_String(ByVal this_ As LongInt, ByVal p_transformInfoHttpStoreInterface As LongInt, ByVal p_objectConfigDocumentString As LongInt) As LongInt
     Dim l_transformInfoHttpStoreInterface As LongInt = p_transformInfoHttpStoreInterface
     Dim l_objectConfigDocumentString As LongInt = p_objectConfigDocumentString
     Dim l_storeName As LongInt = jm_getStoreName_0(l_transformInfoHttpStoreInterface)
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_hashMap As LongInt = jm_createHashMap_2__hOS(this_, l_transformInfoHttpStoreInterface, l_objectConfigDocumentString)
+    Dim l_hashMap As LongInt = jm_createHashMap_2__hOS__xTransformInfoHttp_String(this_, l_transformInfoHttpStoreInterface, l_objectConfigDocumentString)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -175,7 +175,7 @@ Function GenericStoreTransformInfoObjectConfig__m_createReplaceHashMap_2__pOS(By
     Return l_hashMap
     Return 0
 End Function
-Function GenericStoreTransformInfoObjectConfig__m_createHashMap_2__pOS(ByVal this_ As LongInt, ByVal p_transformInfoHttpStoreInterface As LongInt, ByVal p_objectConfigDocumentString As LongInt) As LongInt
+Function GenericStoreTransformInfoObjectConfig__m_createHashMap_2__pOS__xTransformInfoHttp_String(ByVal this_ As LongInt, ByVal p_transformInfoHttpStoreInterface As LongInt, ByVal p_objectConfigDocumentString As LongInt) As LongInt
     Dim l_transformInfoHttpStoreInterface As LongInt = p_transformInfoHttpStoreInterface
     Dim l_objectConfigDocumentString As LongInt = p_objectConfigDocumentString
     Dim l_hashMap As LongInt = jm_createHashMap_0(StdUtil__s_getInstance_0())
@@ -190,7 +190,7 @@ Function GenericStoreTransformInfoObjectConfig__m_createHashMap_2__pOS(ByVal thi
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_templateNameOverride As LongInt = jm_getNonNull_1__hO(StringUtil__s_getInstance_0(), jm_get_1__hS(l_propertiesHashMap, jgetf_PARTIAL(TransformInfoData__s_getInstance_0())))
+    Dim l_templateNameOverride As LongInt = jm_getNonNull_1__hO__xString(StringUtil__s_getInstance_0(), jm_get_1__hS(l_propertiesHashMap, jgetf_PARTIAL(TransformInfoData__s_getInstance_0())))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -241,7 +241,7 @@ Function GenericStoreTransformInfoObjectConfig__m_createHashMap_2__pOS(ByVal thi
     Return l_hashMap
     Return 0
 End Function
-Function GenericStoreTransformInfoObjectConfig__m_generate_2__pSO(ByVal this_ As LongInt, ByVal p_objectConfigDocumentString As LongInt, ByVal p_hashMap As LongInt) As LongInt
+Function GenericStoreTransformInfoObjectConfig__m_generate_2__pSO__xString_HashMap(ByVal this_ As LongInt, ByVal p_objectConfigDocumentString As LongInt, ByVal p_hashMap As LongInt) As LongInt
     Dim l_objectConfigDocumentString As LongInt = p_objectConfigDocumentString
     Dim l_hashMap As LongInt = p_hashMap
     Dim l_replace As LongInt = Replace__new_1(l_hashMap)
@@ -253,7 +253,7 @@ Function GenericStoreTransformInfoObjectConfig__m_generate_2__pSO(ByVal this_ As
         Return 0
     End If
     If jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) Then
-        jm_putF_3__hSOS(GenericStoreTransformInfoObjectConfig__uget_logUtil(this_), jr_concat(jr_str(!"Final ObjectConfig: "), XmlDocumentHelper__s_toString_1__hO(l_newObjectConfigDocument)), this_, jr_str(!"generate()"))
+        jm_putF_3__hSOS(GenericStoreTransformInfoObjectConfig__uget_logUtil(this_), jr_concat(jr_str(!"Final ObjectConfig: "), XmlDocumentHelper__s_toString_1__hO__xDocument(l_newObjectConfigDocument)), this_, jr_str(!"generate()"))
         If (jexc <> 0) Then
             Return 0
         End If

@@ -43,6 +43,7 @@ Function ShippingMethodsFactory__clinit() As LongInt
     End If
     ShippingMethodsFactory__sinit = 1
     Object__clinit()
+    Scope
     Dim l_stringBuffer As LongInt = StringMaker__new_0()
     If (jexc <> 0) Then
         Return 0
@@ -75,6 +76,7 @@ Function ShippingMethodsFactory__clinit() As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
+    End Scope
     ShippingMethodsFactory__sv_SHIPPINGMETHODSFILENAME = jr_str(!"shippingMethods.xml")
     Return 0
 End Function
@@ -121,7 +123,7 @@ Function ShippingMethodsFactory__init_2(ByVal this_ As LongInt, ByVal p_abeClien
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_data As LongInt = jm_get_1__hO(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoObjectConfigData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoObjectConfigData__s_getInstance_0())), l_abPath)
+    Dim l_data As LongInt = jm_get_1__hO__xAbPath(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoObjectConfigData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoObjectConfigData__s_getInstance_0())), l_abPath)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -139,12 +141,12 @@ Function ShippingMethodsFactory__init_2(ByVal this_ As LongInt, ByVal p_abeClien
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N72554 As Boolean = True
+        Dim jfirst_N73852 As Boolean = True
         Do
-            If (Not jfirst_N72554) Then
+            If (Not jfirst_N73852) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N72554 = False
+            jfirst_N73852 = False
             If (Not jt(jb((l_index < jm_getLength_0(l_nodeList))))) Then
                 Exit Do
             End If
@@ -156,7 +158,7 @@ Function ShippingMethodsFactory__init_2(ByVal this_ As LongInt, ByVal p_abeClien
             If (jexc <> 0) Then
                 Exit Do
             End If
-            Dim l_shippingMethodNameNode As LongInt = DomSearchHelper__s_getNode_2__hSO(ShippingMethodData__sget_NAME(), l_shippingMethodNodeChildren)
+            Dim l_shippingMethodNameNode As LongInt = DomSearchHelper__s_getNode_2__hSO__xString_NodeList(ShippingMethodData__sget_NAME(), l_shippingMethodNodeChildren)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -164,15 +166,15 @@ Function ShippingMethodsFactory__init_2(ByVal this_ As LongInt, ByVal p_abeClien
             If (jexc <> 0) Then
                 Exit Do
             End If
-            Dim l_shippingMethodClassName As LongInt = DomNodeHelper__s_getTextNodeValue_1__hO(l_classNameNode)
+            Dim l_shippingMethodClassName As LongInt = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_classNameNode)
             If (jexc <> 0) Then
                 Exit Do
             End If
-            Dim l_shippingMethodInterface As LongInt = jm_getInstance_2__hOS(AbeFactory__s_getInstance_0(), l_abeClientInformation, l_shippingMethodClassName)
+            Dim l_shippingMethodInterface As LongInt = jm_getInstance_2__hOS__xAbeClientInformationInterface_String(AbeFactory__s_getInstance_0(), l_abeClientInformation, l_shippingMethodClassName)
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_add_1__hO(ShippingMethodsFactory__uget_shippingVector(this_), l_shippingMethodInterface)
+            jm_add_1__hO__xShippingInterface(ShippingMethodsFactory__uget_shippingVector(this_), l_shippingMethodInterface)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -180,7 +182,7 @@ Function ShippingMethodsFactory__init_2(ByVal this_ As LongInt, ByVal p_abeClien
             If (jexc <> 0) Then
                 Exit Do
             End If
-            Dim l_defaultShippingMethodNameNodeValue As LongInt = DomNodeHelper__s_getTextNodeValue_1__hO(l_defaultShippingMethodNameNode)
+            Dim l_defaultShippingMethodNameNodeValue As LongInt = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_defaultShippingMethodNameNode)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -201,7 +203,7 @@ Function ShippingMethodsFactory__init_2(ByVal this_ As LongInt, ByVal p_abeClien
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_add_1__hO(ShippingMethodsFactory__uget_shippingVector(this_), NoShippingModuleView__new_0())
+        jm_add_1__hO__xNoShippingModuleView(ShippingMethodsFactory__uget_shippingVector(this_), NoShippingModuleView__new_0())
         If (jexc <> 0) Then
             Return 0
         End If

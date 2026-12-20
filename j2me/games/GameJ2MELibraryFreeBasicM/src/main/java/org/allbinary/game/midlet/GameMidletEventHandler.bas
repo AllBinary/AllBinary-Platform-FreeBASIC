@@ -60,11 +60,11 @@ Function GameMidletEventHandler__s_getInstance_0() As LongInt
     Return GameMidletEventHandler__sget_gameKeyEventHandler()
     Return 0
 End Function
-Function GameMidletEventHandler__m_process_2__pOO(ByVal this_ As LongInt, ByVal p_eventObject As LongInt, ByVal p_eventListenerInterface As LongInt) As LongInt
+Function GameMidletEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface(ByVal this_ As LongInt, ByVal p_eventObject As LongInt, ByVal p_eventListenerInterface As LongInt) As LongInt
     Dim l_eventObject As LongInt = p_eventObject
     Dim l_eventListenerInterface As LongInt = p_eventListenerInterface
     Dim l_gameMidletEventListener As LongInt = l_eventListenerInterface
-    jm_onGameEnd_1__hO(l_gameMidletEventListener, l_eventObject)
+    jm_onGameEnd_1__hO__xAllBinaryEventObject(l_gameMidletEventListener, l_eventObject)
     If (jexc <> 0) Then
         Return 0
     End If

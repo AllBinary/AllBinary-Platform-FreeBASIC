@@ -59,7 +59,7 @@ Function ItemIndexDx__s_getInstance_0() As LongInt
     Return ItemIndexDx__sget_instance()
     Return 0
 End Function
-Function ItemIndexDx__m_getDx_4__pIOII(ByVal this_ As LongInt, ByVal p_index As LongInt, ByVal p_item As LongInt, ByVal p_dx As LongInt, ByVal p_dy As LongInt) As LongInt
+Function ItemIndexDx__m_getDx_4__pIOII__xint_ABCustomItem_int_int(ByVal this_ As LongInt, ByVal p_index As LongInt, ByVal p_item As LongInt, ByVal p_dx As LongInt, ByVal p_dy As LongInt) As LongInt
     Dim l_index As LongInt = p_index
     Dim l_item As LongInt = p_item
     Dim l_dx As LongInt = p_dx

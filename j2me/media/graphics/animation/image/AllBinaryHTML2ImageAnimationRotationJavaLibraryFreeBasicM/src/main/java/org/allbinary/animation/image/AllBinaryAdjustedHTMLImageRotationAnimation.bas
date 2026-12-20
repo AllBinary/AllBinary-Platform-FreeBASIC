@@ -81,11 +81,11 @@ Function AllBinaryAdjustedHTMLImageRotationAnimation__m_getDy_0(ByVal this_ As L
     Return AllBinaryAdjustedHTMLImageRotationAnimation__uget_dy(this_)
     Return 0
 End Function
-Function AllBinaryAdjustedHTMLImageRotationAnimation__m_paintXY_3__pOII(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
+Function AllBinaryAdjustedHTMLImageRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_x As LongInt = p_x
     Dim l_y As LongInt = p_y
-    AllBinaryHTMLImageRotationAnimation__m_paintXY_3__hOII(this_, l_graphics, ji((l_x + AllBinaryAdjustedHTMLImageRotationAnimation__uget_dx(this_))), ji((l_y + AllBinaryAdjustedHTMLImageRotationAnimation__uget_dy(this_))))
+    AllBinaryHTMLImageRotationAnimation__m_paintXY_3__hOII__xGraphics_int_int(this_, l_graphics, ji((l_x + AllBinaryAdjustedHTMLImageRotationAnimation__uget_dx(this_))), ji((l_y + AllBinaryAdjustedHTMLImageRotationAnimation__uget_dy(this_))))
     If (jexc <> 0) Then
         Return 0
     End If

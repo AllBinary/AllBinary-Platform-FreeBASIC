@@ -65,7 +65,7 @@ Function StraightMultiProjectileWeaponPart__new_7(ByVal p_animationInterface As 
     End If
     Return this_
 End Function
-Function StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO(ByVal this_ As LongInt, ByVal p_allbinaryLayerManager As LongInt, ByVal p_angle As LongInt, ByVal p_otherAngle As LongInt, ByVal p_weaponProperties As LongInt, ByVal p_scoreableInterface As LongInt) As LongInt
+Function StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface(ByVal this_ As LongInt, ByVal p_allbinaryLayerManager As LongInt, ByVal p_angle As LongInt, ByVal p_otherAngle As LongInt, ByVal p_weaponProperties As LongInt, ByVal p_scoreableInterface As LongInt) As LongInt
     Dim l_allbinaryLayerManager As LongInt = p_allbinaryLayerManager
     Dim l_angle As LongInt = p_angle
     Dim l_otherAngle As LongInt = p_otherAngle
@@ -97,12 +97,12 @@ Function StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO(ByVal this_
     Dim l_next As LongInt = ji((0 - l_halfWidth))
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N74354 As Boolean = True
+        Dim jfirst_N74369 As Boolean = True
         Do
-            If (Not jfirst_N74354) Then
+            If (Not jfirst_N74369) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N74354 = False
+            jfirst_N74369 = False
             If (Not jt(jb((l_index < StraightMultiProjectileWeaponPart__uget_total(this_))))) Then
                 Exit Do
             End If
@@ -116,7 +116,7 @@ Function StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO(ByVal this_
                 Exit Do
             End If
             l_beamY = ji((0 - ji((jldiv(l_cosine, jgetf_SCALE(StraightMultiProjectileWeaponPart__uget_noDecimalTrigTable(this_)))))))
-            l_weaponLayer = jm_getInstanceWeaponLayer_8__hOIIIIIOO(StraightMultiProjectileWeaponPart__uget_weaponLayerCircularStaticPool(this_), l_sourceLayerInterface, ji((l_x + l_beamX)), ji((l_y + l_beamY)), 0, l_angle, l_otherAngle, l_weaponProperties, l_scoreableInterface)
+            l_weaponLayer = jm_getInstanceWeaponLayer_8__hOIIIIIOO__xAllBinaryLayer_int_int_int_int_int_WeaponProperties_ScoreableInterface(StraightMultiProjectileWeaponPart__uget_weaponLayerCircularStaticPool(this_), l_sourceLayerInterface, ji((l_x + l_beamX)), ji((l_y + l_beamY)), 0, l_angle, l_otherAngle, l_weaponProperties, l_scoreableInterface)
             If (jexc <> 0) Then
                 Exit Do
             End If

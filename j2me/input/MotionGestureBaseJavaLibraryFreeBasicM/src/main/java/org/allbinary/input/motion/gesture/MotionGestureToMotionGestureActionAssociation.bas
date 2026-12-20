@@ -53,7 +53,7 @@ Function MotionGestureToMotionGestureActionAssociation__m_getMotionGesture_0(ByV
     Return MotionGestureToMotionGestureActionAssociation__uget_list(this_)
     Return 0
 End Function
-Function MotionGestureToMotionGestureActionAssociation__m_setMotionGestures_1__pO(ByVal this_ As LongInt, ByVal p_list As LongInt) As LongInt
+Function MotionGestureToMotionGestureActionAssociation__m_setMotionGestures_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_list As LongInt) As LongInt
     Dim l_list As LongInt = p_list
     MotionGestureToMotionGestureActionAssociation__uset_list(this_, l_list)
     Return 0
@@ -62,12 +62,12 @@ Function MotionGestureToMotionGestureActionAssociation__m_getCommandAction_0(ByV
     Return MotionGestureToMotionGestureActionAssociation__uget_motionGestureAction(this_)
     Return 0
 End Function
-Function MotionGestureToMotionGestureActionAssociation__m_setMotionGestureAction_1__pO(ByVal this_ As LongInt, ByVal p_commandAction As LongInt) As LongInt
+Function MotionGestureToMotionGestureActionAssociation__m_setMotionGestureAction_1__pO__xCompleteMotionGestureInputEvent(ByVal this_ As LongInt, ByVal p_commandAction As LongInt) As LongInt
     Dim l_commandAction As LongInt = p_commandAction
     MotionGestureToMotionGestureActionAssociation__uset_motionGestureAction(this_, l_commandAction)
     Return 0
 End Function
-Function MotionGestureToMotionGestureActionAssociation__m_isMotionGestureArrayEquals_1__pO(ByVal this_ As LongInt, ByVal p_aList As LongInt) As LongInt
+Function MotionGestureToMotionGestureActionAssociation__m_isMotionGestureArrayEquals_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_aList As LongInt) As LongInt
     Dim l_aList As LongInt = p_aList
     Dim l_size As LongInt = jm_size_0(l_aList)
     If (jexc <> 0) Then

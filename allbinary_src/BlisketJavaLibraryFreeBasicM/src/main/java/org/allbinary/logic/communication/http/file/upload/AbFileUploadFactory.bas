@@ -65,14 +65,14 @@ Function AbFileUploadFactory__new_0() As LongInt
     End If
     Return this_
 End Function
-Function AbFileUploadFactory__m_getFileItemStreamList_1__pO(ByVal this_ As LongInt, ByVal p_httpServletRequest As LongInt) As LongInt
+Function AbFileUploadFactory__m_getFileItemStreamList_1__pO__xHttpServletRequest(ByVal this_ As LongInt, ByVal p_httpServletRequest As LongInt) As LongInt
     Dim l_httpServletRequest As LongInt = p_httpServletRequest
     Do
         Dim l_fileUpload As LongInt = AbFileUpload__new_1(AbFileItemFactory__new_0())
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_iterator As LongInt = jm_getItemIterator_1__hO(l_fileUpload, l_httpServletRequest)
+        Dim l_iterator As LongInt = jm_getItemIterator_1__hO__xHttpServletRequest(l_fileUpload, l_httpServletRequest)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -85,15 +85,15 @@ Function AbFileUploadFactory__m_getFileItemStreamList_1__pO(ByVal this_ As LongI
             If (jexc <> 0) Then
                 Exit Do
             End If
-            HttpFileUploadUtil__s_log_1__hO(l_fileItemStream)
+            HttpFileUploadUtil__s_log_1__hO__xFileItemStream(l_fileItemStream)
             If (jexc <> 0) Then
                 Exit Do
             End If
-            Dim l_fileItem As LongInt = AbFileItem__new_3(jm_getName_0(l_fileItemStream), jm_getFieldName_0(l_fileItemStream), jm_getBytes_1__hO(FileItemUtil__s_getInstance_0(), l_fileItemStream))
+            Dim l_fileItem As LongInt = AbFileItem__new_3(jm_getName_0(l_fileItemStream), jm_getFieldName_0(l_fileItemStream), jm_getBytes_1__hO__xFileItemStream(FileItemUtil__s_getInstance_0(), l_fileItemStream))
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_add_1__hO(l_items, l_fileItem)
+            jm_add_1__hO__xAbFileItem(l_items, l_fileItem)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -127,14 +127,14 @@ Function AbFileUploadFactory__m_getFileItemStreamList_1__pO(ByVal this_ As LongI
     End If
     Return 0
 End Function
-Function AbFileUploadFactory__m_getFileItemList_1__pO(ByVal this_ As LongInt, ByVal p_httpServletRequest As LongInt) As LongInt
+Function AbFileUploadFactory__m_getFileItemList_1__pO__xHttpServletRequest(ByVal this_ As LongInt, ByVal p_httpServletRequest As LongInt) As LongInt
     Dim l_httpServletRequest As LongInt = p_httpServletRequest
     Do
         Dim l_abFileUpload As LongInt = AbFileUpload__new_1(AbFileItemFactory__new_0())
         If (jexc <> 0) Then
             Exit Do
         End If
-        Return jm_parseRequest_1__hO(l_abFileUpload, l_httpServletRequest)
+        Return jm_parseRequest_1__hO__xHttpServletRequest(l_abFileUpload, l_httpServletRequest)
         Exit Do
     Loop
     If ((jexc <> 0) AndAlso (jr_catch(jcid_Exception))) Then

@@ -105,12 +105,12 @@ Function AndroidBasicTitleProgressBar__init_3(ByVal this_ As LongInt, ByVal p_ti
     Dim l_size As LongInt = jr_alen(AndroidBasicTitleProgressBar__uget_IMAGE(this_))
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N86435 As Boolean = True
+        Dim jfirst_N86668 As Boolean = True
         Do
-            If (Not jfirst_N86435) Then
+            If (Not jfirst_N86668) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N86435 = False
+            jfirst_N86668 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -137,7 +137,7 @@ End Function
 Function AndroidBasicTitleProgressBar__m_init_0(ByVal this_ As LongInt) As LongInt
     Do
         If jt(jb((AndroidBasicTitleProgressBar__sget_background() <> 0))) Then
-            jm_addResource_2__hSO(ResourceUtil__s_getInstance_0(), AndroidBasicTitleProgressBar__sget_RESOURCE(), Integer__new_1(AndroidBasicTitleProgressBar__sget_background()))
+            jm_addResource_2__hSO__xString_Integer(ResourceUtil__s_getInstance_0(), AndroidBasicTitleProgressBar__sget_RESOURCE(), Integer__new_1(AndroidBasicTitleProgressBar__sget_background()))
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -165,7 +165,7 @@ Function AndroidBasicTitleProgressBar__m_init_0(ByVal this_ As LongInt) As LongI
     End If
     Return 0
 End Function
-Function AndroidBasicTitleProgressBar__m_initActivity_1__pO(ByVal this_ As LongInt, ByVal p_activity As LongInt) As LongInt
+Function AndroidBasicTitleProgressBar__m_initActivity_1__pO__xActivity(ByVal this_ As LongInt, ByVal p_activity As LongInt) As LongInt
     Dim l_activity As LongInt = p_activity
     Do
         If jt(jb((AndroidBasicTitleProgressBar__uget_midletActivity(this_) <> l_activity))) Then
@@ -261,7 +261,7 @@ Function AndroidBasicTitleProgressBar__m_updateCurrent_0(ByVal this_ As LongInt)
     End If
     Return 0
 End Function
-Function AndroidBasicTitleProgressBar__m_onEvent_1__pO(ByVal this_ As LongInt, ByVal p_eventObject As LongInt) As LongInt
+Function AndroidBasicTitleProgressBar__m_onEvent_1__pO__xAllBinaryEventObject(ByVal this_ As LongInt, ByVal p_eventObject As LongInt) As LongInt
     Dim l_eventObject As LongInt = p_eventObject
     ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this_)
     If (jexc <> 0) Then
@@ -269,7 +269,7 @@ Function AndroidBasicTitleProgressBar__m_onEvent_1__pO(ByVal this_ As LongInt, B
     End If
     Return 0
 End Function
-Function AndroidBasicTitleProgressBar__m_onDisplayChangeEvent_1__pO(ByVal this_ As LongInt, ByVal p_displayChangeEvent As LongInt) As LongInt
+Function AndroidBasicTitleProgressBar__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent(ByVal this_ As LongInt, ByVal p_displayChangeEvent As LongInt) As LongInt
     Dim l_displayChangeEvent As LongInt = p_displayChangeEvent
     Do
         jm_loadProgressImages_0(this_)
@@ -562,7 +562,7 @@ Function AndroidBasicTitleProgressBar__m_setImages_3__pIII(ByVal this_ As LongIn
     End If
     Return 0
 End Function
-Function AndroidBasicTitleProgressBar__m_initOpenGL_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function AndroidBasicTitleProgressBar__m_initOpenGL_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     jm_putF_3__hSOS(AndroidBasicTitleProgressBar__uget_logUtil(this_), jgetf_START(AndroidBasicTitleProgressBar__uget_commonStrings(this_)), this_, jgetf_INIT(AndroidBasicTitleProgressBar__uget_commonStrings(this_)))
     If (jexc <> 0) Then
@@ -579,12 +579,12 @@ Function AndroidBasicTitleProgressBar__m_initOpenGL_1__pO(ByVal this_ As LongInt
     Dim l_size As LongInt = jr_alen(AndroidBasicTitleProgressBar__uget_IMAGE(this_))
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N91761 As Boolean = True
+        Dim jfirst_N91994 As Boolean = True
         Do
-            If (Not jfirst_N91761) Then
+            If (Not jfirst_N91994) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N91761 = False
+            jfirst_N91994 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -605,13 +605,13 @@ Function AndroidBasicTitleProgressBar__m_initOpenGL_1__pO(ByVal this_ As LongInt
     End If
     Return 0
 End Function
-Function AndroidBasicTitleProgressBar__m_update_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function AndroidBasicTitleProgressBar__m_update_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     jm_putF_3__hSOS(AndroidBasicTitleProgressBar__uget_logUtil(this_), jgetf_START(AndroidBasicTitleProgressBar__uget_commonStrings(this_)), this_, jgetf_UPDATE(AndroidBasicTitleProgressBar__uget_commonStrings(this_)))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_initOpenGL_1__hO(this_, l_graphics)
+    jm_initOpenGL_1__hO__xGraphics(this_, l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -626,12 +626,12 @@ Function AndroidBasicTitleProgressBar__m_update_1__pO(ByVal this_ As LongInt, By
     Dim l_size As LongInt = jr_alen(AndroidBasicTitleProgressBar__uget_IMAGE(this_))
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N92276 As Boolean = True
+        Dim jfirst_N92509 As Boolean = True
         Do
-            If (Not jfirst_N92276) Then
+            If (Not jfirst_N92509) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N92276 = False
+            jfirst_N92509 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -665,14 +665,14 @@ Function AndroidBasicTitleProgressBar__m_getImage_1__pI(ByVal this_ As LongInt, 
     Return l_image
     Return 0
 End Function
-Function AndroidBasicTitleProgressBar__m_paint2_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function AndroidBasicTitleProgressBar__m_paint2_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Do
-        jm_paintXY_3__hOII(AndroidBasicTitleProgressBar__uget_animation(this_), l_graphics, 0, 20)
+        jm_paintXY_3__hOII__xGraphics_int_int(AndroidBasicTitleProgressBar__uget_animation(this_), l_graphics, 0, 20)
         If (jexc <> 0) Then
             Exit Do
         End If
-        ProgressCanvas__m_paint2_1__hO(this_, l_graphics)
+        ProgressCanvas__m_paint2_1__hO__xGraphics(this_, l_graphics)
         If (jexc <> 0) Then
             Exit Do
         End If

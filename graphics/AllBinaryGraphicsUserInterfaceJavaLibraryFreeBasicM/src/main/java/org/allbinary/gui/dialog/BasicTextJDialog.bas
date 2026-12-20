@@ -64,7 +64,7 @@ Function BasicTextJDialog__m_setText_1__pS(ByVal this_ As LongInt, ByVal p_text 
     End If
     Return 0
 End Function
-Function BasicTextJDialog__m_addCloseListener_1__pO(ByVal this_ As LongInt, ByVal p_closeListenerInterface As LongInt) As LongInt
+Function BasicTextJDialog__m_addCloseListener_1__pO__xCloseJDialogListenerInterface(ByVal this_ As LongInt, ByVal p_closeListenerInterface As LongInt) As LongInt
     Dim l_closeListenerInterface As LongInt = p_closeListenerInterface
     BasicTextJDialog__uset_closeListenerInterface(this_, l_closeListenerInterface)
     Return 0
@@ -112,7 +112,7 @@ Function BasicTextJDialog__m_initComponents_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addActionListener_1__hO(BasicTextJDialog__uget_jButton1(this_), BasicTextJDialog_1__new_1(this_))
+    jm_addActionListener_1__hO__xActionListener(BasicTextJDialog__uget_jButton1(this_), BasicTextJDialog_1__new_1(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -124,15 +124,15 @@ Function BasicTextJDialog__m_initComponents_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setLayout_1__hO(BasicTextJDialog__u_getContentPane_0(this_), l_layout)
+    jm_setLayout_1__hO__xGroupLayout(BasicTextJDialog__u_getContentPane_0(this_), l_layout)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setHorizontalGroup_1__hU(l_layout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addContainerGap_0(jm_addGroup_1__hU(jm_createSequentialGroup_0(l_layout), jm_addGroup_1__hU(jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addComponent_1__hO(jm_addGap_3__hIII(jm_createSequentialGroup_0(l_layout), 80, 80, 80), BasicTextJDialog__uget_jButton1(this_))), jm_addComponent_4__hOUII(jm_addContainerGap_0(jm_createSequentialGroup_0(l_layout)), BasicTextJDialog__uget_textJLabel(this_), GroupLayout__sget_DEFAULT_SIZE(), 184, Short__sget_MAX_VALUE()))))))
+    jm_setHorizontalGroup_1__hU(l_layout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addContainerGap_0(jm_addGroup_1__hU(jm_createSequentialGroup_0(l_layout), jm_addGroup_1__hU(jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addComponent_1__hO__xJButton(jm_addGap_3__hIII(jm_createSequentialGroup_0(l_layout), 80, 80, 80), BasicTextJDialog__uget_jButton1(this_))), jm_addComponent_4__hOUII(jm_addContainerGap_0(jm_createSequentialGroup_0(l_layout)), BasicTextJDialog__uget_textJLabel(this_), GroupLayout__sget_DEFAULT_SIZE(), 184, Short__sget_MAX_VALUE()))))))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setVerticalGroup_1__hU(l_layout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addComponent_1__hO(jm_addGap_3__hIII(jm_addComponent_4__hOUIU(jm_addGap_3__hIII(jm_createSequentialGroup_0(l_layout), 20, 20, 20), BasicTextJDialog__uget_textJLabel(this_), GroupLayout__sget_PREFERRED_SIZE(), 20, GroupLayout__sget_PREFERRED_SIZE()), 30, 30, 30), BasicTextJDialog__uget_jButton1(this_))))
+    jm_setVerticalGroup_1__hU(l_layout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addComponent_1__hO__xJButton(jm_addGap_3__hIII(jm_addComponent_4__hOUIU(jm_addGap_3__hIII(jm_createSequentialGroup_0(l_layout), 20, 20, 20), BasicTextJDialog__uget_textJLabel(this_), GroupLayout__sget_PREFERRED_SIZE(), 20, GroupLayout__sget_PREFERRED_SIZE()), 30, 30, 30), BasicTextJDialog__uget_jButton1(this_))))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -142,7 +142,7 @@ Function BasicTextJDialog__m_initComponents_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function BasicTextJDialog__m_jButton1ActionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function BasicTextJDialog__m_jButton1ActionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     jm_setVisible_1__hZ(this_, 0)
     If (jexc <> 0) Then
@@ -159,7 +159,7 @@ End Function
 Function BasicTextJDialog__s_main_1__pA(ByVal p_args As LongInt) As LongInt
     BasicTextJDialog__clinit()
     Dim l_args As LongInt = p_args
-    EventQueue__s_invokeLater_1__hO(BasicTextJDialog_2__new_1(0))
+    EventQueue__s_invokeLater_1__hO__xARunnable(BasicTextJDialog_2__new_1(0))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -187,9 +187,9 @@ Function BasicTextJDialog_1__new_1(ByVal p_jouter As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function BasicTextJDialog_1__m_actionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function BasicTextJDialog_1__m_actionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
-    BasicTextJDialog_1__u_jButton1ActionPerformed_1__hU(this_, l_evt)
+    BasicTextJDialog_1__u_jButton1ActionPerformed_1__hU__xActionEvent(this_, l_evt)
     If (jexc <> 0) Then
         Return 0
     End If

@@ -43,7 +43,7 @@ Function OpenGLImageUtilBase__new_0() As LongInt
     End If
     Return this_
 End Function
-Function OpenGLImageUtilBase__m_paint_3__pOOI(ByVal this_ As LongInt, ByVal p_alphaBitmap As LongInt, ByVal p_originalBitmap As LongInt, ByVal p_index As LongInt) As LongInt
+Function OpenGLImageUtilBase__m_paint_3__pOOI__xOpenGLBitmap_OpenGLBitmap_int(ByVal this_ As LongInt, ByVal p_alphaBitmap As LongInt, ByVal p_originalBitmap As LongInt, ByVal p_index As LongInt) As LongInt
     Dim l_alphaBitmap As LongInt = p_alphaBitmap
     Dim l_originalBitmap As LongInt = p_originalBitmap
     Dim l_index As LongInt = p_index
@@ -53,7 +53,7 @@ Function OpenGLImageUtilBase__m_paint_3__pOOI(ByVal this_ As LongInt, ByVal p_al
     End If
     Return 0
 End Function
-Function OpenGLImageUtilBase__m_paint_4__pOOIO(ByVal this_ As LongInt, ByVal p_colorBitmap As LongInt, ByVal p_originalBitmap As LongInt, ByVal p_alpha As LongInt, ByVal p_basicColor As LongInt) As LongInt
+Function OpenGLImageUtilBase__m_paint_4__pOOIO__xOpenGLBitmap_OpenGLBitmap_int_BasicColor(ByVal this_ As LongInt, ByVal p_colorBitmap As LongInt, ByVal p_originalBitmap As LongInt, ByVal p_alpha As LongInt, ByVal p_basicColor As LongInt) As LongInt
     Dim l_colorBitmap As LongInt = p_colorBitmap
     Dim l_originalBitmap As LongInt = p_originalBitmap
     Dim l_alpha As LongInt = p_alpha
@@ -72,7 +72,7 @@ Function OpenGLImageUtilBase__m_createImage_1__pS(ByVal this_ As LongInt, ByVal 
     End If
     Return 0
 End Function
-Function OpenGLImageUtilBase__m_createImageFromInputStream_1__pO(ByVal this_ As LongInt, ByVal p_inputStream As LongInt) As LongInt
+Function OpenGLImageUtilBase__m_createImageFromInputStream_1__pO__xInputStream(ByVal this_ As LongInt, ByVal p_inputStream As LongInt) As LongInt
     Dim l_inputStream As LongInt = p_inputStream
     jthrow(RuntimeException__new_0())
     If (jexc <> 0) Then

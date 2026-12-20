@@ -93,12 +93,12 @@ Function AngleFactory__init_0(ByVal this_ As LongInt) As LongInt
     End If
     Scope
         Dim l_index As LongInt = 1
-        Dim jfirst_N68543 As Boolean = True
+        Dim jfirst_N68529 As Boolean = True
         Do
-            If (Not jfirst_N68543) Then
+            If (Not jfirst_N68529) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N68543 = False
+            jfirst_N68529 = False
             If (Not jt(jb((l_index < 90)))) Then
                 Exit Do
             End If
@@ -121,12 +121,12 @@ Function AngleFactory__init_0(ByVal this_ As LongInt) As LongInt
     End If
     Scope
         Dim l_index As LongInt = 91
-        Dim jfirst_N68778 As Boolean = True
+        Dim jfirst_N68764 As Boolean = True
         Do
-            If (Not jfirst_N68778) Then
+            If (Not jfirst_N68764) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N68778 = False
+            jfirst_N68764 = False
             If (Not jt(jb((l_index < 180)))) Then
                 Exit Do
             End If
@@ -149,12 +149,12 @@ Function AngleFactory__init_0(ByVal this_ As LongInt) As LongInt
     End If
     Scope
         Dim l_index As LongInt = 181
-        Dim jfirst_N69013 As Boolean = True
+        Dim jfirst_N68999 As Boolean = True
         Do
-            If (Not jfirst_N69013) Then
+            If (Not jfirst_N68999) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N69013 = False
+            jfirst_N68999 = False
             If (Not jt(jb((l_index < 270)))) Then
                 Exit Do
             End If
@@ -177,12 +177,12 @@ Function AngleFactory__init_0(ByVal this_ As LongInt) As LongInt
     End If
     Scope
         Dim l_index As LongInt = 271
-        Dim jfirst_N69248 As Boolean = True
+        Dim jfirst_N69234 As Boolean = True
         Do
-            If (Not jfirst_N69248) Then
+            If (Not jfirst_N69234) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N69248 = False
+            jfirst_N69234 = False
             If (Not jt(jb((l_index < l_total)))) Then
                 Exit Do
             End If
@@ -249,12 +249,12 @@ Function AngleFactory__s_main_1__pA(ByVal p_args As LongInt) As LongInt
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N70164 As Boolean = True
+        Dim jfirst_N70150 As Boolean = True
         Do
-            If (Not jfirst_N70164) Then
+            If (Not jfirst_N70150) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N70164 = False
+            jfirst_N70150 = False
             If (Not jt(jb((l_index < 360)))) Then
                 Exit Do
             End If

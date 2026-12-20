@@ -48,7 +48,7 @@ Function DynamicRaceTracksPathPrinter__new_0() As LongInt
     End If
     Return this_
 End Function
-Function DynamicRaceTracksPathPrinter__m_printAllPaths_3__pOOI(ByVal this_ As LongInt, ByVal p_raceTrackGeographicMapInterfaceFactoryInterface As LongInt, ByVal p_pathFindingInfo As LongInt, ByVal p_size As LongInt) As LongInt
+Function DynamicRaceTracksPathPrinter__m_printAllPaths_3__pOOI__xRaceTrackGeographicMapInterfaceFactoryInterface_PathFindingInfo_int(ByVal this_ As LongInt, ByVal p_raceTrackGeographicMapInterfaceFactoryInterface As LongInt, ByVal p_pathFindingInfo As LongInt, ByVal p_size As LongInt) As LongInt
     Dim l_raceTrackGeographicMapInterfaceFactoryInterface As LongInt = p_raceTrackGeographicMapInterfaceFactoryInterface
     Dim l_pathFindingInfo As LongInt = p_pathFindingInfo
     Dim l_size As LongInt = p_size
@@ -76,7 +76,7 @@ Function DynamicRaceTracksPathPrinter__m_printAllPaths_3__pOOI(ByVal this_ As Lo
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                jm_printPaths_1__hO(this_, l_list)
+                jm_printPaths_1__hO__xBasicArrayList(this_, l_list)
                 If (jexc <> 0) Then
                     Exit Do
                 End If

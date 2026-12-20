@@ -98,7 +98,7 @@ Function GeographicMapCellTypeFactory__m_getEmptyType_0(ByVal this_ As LongInt) 
     End If
     Return 0
 End Function
-Function GeographicMapCellTypeFactory__m_isPath_1__pO(ByVal this_ As LongInt, ByVal p_cellType As LongInt) As LongInt
+Function GeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType(ByVal this_ As LongInt, ByVal p_cellType As LongInt) As LongInt
     Dim l_cellType As LongInt = p_cellType
     jthrow(RuntimeException__new_0())
     If (jexc <> 0) Then

@@ -87,7 +87,7 @@ Function InitDb__new_1(ByVal p_dbConnectionInfo As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function InitDb__m_setHelper_1__pO(ByVal this_ As LongInt, ByVal p_anyType As LongInt) As LongInt
+Function InitDb__m_setHelper_1__pO__xAny(ByVal this_ As LongInt, ByVal p_anyType As LongInt) As LongInt
     Dim l_anyType As LongInt = p_anyType
     InitDb__uset_anyType(this_, l_anyType)
     Return 0

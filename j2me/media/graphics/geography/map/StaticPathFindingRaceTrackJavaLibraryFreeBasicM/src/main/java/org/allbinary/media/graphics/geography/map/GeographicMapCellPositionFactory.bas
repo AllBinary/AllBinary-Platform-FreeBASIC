@@ -59,7 +59,7 @@ Function GeographicMapCellPositionFactory__new_0() As LongInt
     End If
     Return this_
 End Function
-Function GeographicMapCellPositionFactory__m_getInstance_1__pO(ByVal this_ As LongInt, ByVal p_geographicMapInterface As LongInt) As LongInt
+Function GeographicMapCellPositionFactory__m_getInstance_1__pO__xBasicGeographicMap(ByVal this_ As LongInt, ByVal p_geographicMapInterface As LongInt) As LongInt
     Dim l_geographicMapInterface As LongInt = p_geographicMapInterface
     Dim l_commonStrings As LongInt = CommonStrings__s_getInstance_0()
     If (jexc <> 0) Then

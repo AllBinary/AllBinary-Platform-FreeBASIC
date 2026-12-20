@@ -76,129 +76,129 @@ Function AdvancedPlayerOwnedRTSLayers__new_0() As LongInt
     End If
     Return this_
 End Function
-Function AdvancedPlayerOwnedRTSLayers__m_addUnit_1__pO(ByVal this_ As LongInt, ByVal p_rtsLayer As LongInt) As LongInt
+Function AdvancedPlayerOwnedRTSLayers__m_addUnit_1__pO__xRTSLayer(ByVal this_ As LongInt, ByVal p_rtsLayer As LongInt) As LongInt
     Dim l_rtsLayer As LongInt = p_rtsLayer
-    jm_add_1__hO(AdvancedPlayerOwnedRTSLayers__uget_unitsList(this_), l_rtsLayer)
+    jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_unitsList(this_), l_rtsLayer)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_add_1__hO(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this_), l_rtsLayer)
+    jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this_), l_rtsLayer)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function AdvancedPlayerOwnedRTSLayers__m_addWaypoint_1__pO(ByVal this_ As LongInt, ByVal p_rtsLayer As LongInt) As LongInt
+Function AdvancedPlayerOwnedRTSLayers__m_addWaypoint_1__pO__xRTSLayer(ByVal this_ As LongInt, ByVal p_rtsLayer As LongInt) As LongInt
     Dim l_rtsLayer As LongInt = p_rtsLayer
-    jm_add_1__hO(AdvancedPlayerOwnedRTSLayers__uget_waypointsList(this_), l_rtsLayer)
+    jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_waypointsList(this_), l_rtsLayer)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_add_1__hO(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this_), l_rtsLayer)
+    jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this_), l_rtsLayer)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function AdvancedPlayerOwnedRTSLayers__m_addBase_1__pO(ByVal this_ As LongInt, ByVal p_rtsLayer As LongInt) As LongInt
+Function AdvancedPlayerOwnedRTSLayers__m_addBase_1__pO__xRTSLayer(ByVal this_ As LongInt, ByVal p_rtsLayer As LongInt) As LongInt
     Dim l_rtsLayer As LongInt = p_rtsLayer
-    jm_add_1__hO(AdvancedPlayerOwnedRTSLayers__uget_baseList(this_), l_rtsLayer)
+    jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_baseList(this_), l_rtsLayer)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_add_1__hO(AdvancedPlayerOwnedRTSLayers__uget_buildingList(this_), l_rtsLayer)
+    jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_buildingList(this_), l_rtsLayer)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_add_1__hO(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this_), l_rtsLayer)
+    jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this_), l_rtsLayer)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function AdvancedPlayerOwnedRTSLayers__m_addGarrison_1__pO(ByVal this_ As LongInt, ByVal p_rtsLayer As LongInt) As LongInt
+Function AdvancedPlayerOwnedRTSLayers__m_addGarrison_1__pO__xRTSLayer(ByVal this_ As LongInt, ByVal p_rtsLayer As LongInt) As LongInt
     Dim l_rtsLayer As LongInt = p_rtsLayer
-    jm_add_1__hO(AdvancedPlayerOwnedRTSLayers__uget_garrisonList(this_), l_rtsLayer)
+    jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_garrisonList(this_), l_rtsLayer)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_add_1__hO(AdvancedPlayerOwnedRTSLayers__uget_buildingList(this_), l_rtsLayer)
+    jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_buildingList(this_), l_rtsLayer)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_add_1__hO(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this_), l_rtsLayer)
+    jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this_), l_rtsLayer)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function AdvancedPlayerOwnedRTSLayers__m_addHouse_1__pO(ByVal this_ As LongInt, ByVal p_rtsLayer As LongInt) As LongInt
+Function AdvancedPlayerOwnedRTSLayers__m_addHouse_1__pO__xRTSLayer(ByVal this_ As LongInt, ByVal p_rtsLayer As LongInt) As LongInt
     Dim l_rtsLayer As LongInt = p_rtsLayer
-    jm_add_1__hO(AdvancedPlayerOwnedRTSLayers__uget_houseList(this_), l_rtsLayer)
+    jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_houseList(this_), l_rtsLayer)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_add_1__hO(AdvancedPlayerOwnedRTSLayers__uget_buildingList(this_), l_rtsLayer)
+    jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_buildingList(this_), l_rtsLayer)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_add_1__hO(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this_), l_rtsLayer)
+    jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this_), l_rtsLayer)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function AdvancedPlayerOwnedRTSLayers__m_addLab_1__pO(ByVal this_ As LongInt, ByVal p_rtsLayer As LongInt) As LongInt
+Function AdvancedPlayerOwnedRTSLayers__m_addLab_1__pO__xRTSLayer(ByVal this_ As LongInt, ByVal p_rtsLayer As LongInt) As LongInt
     Dim l_rtsLayer As LongInt = p_rtsLayer
-    jm_add_1__hO(AdvancedPlayerOwnedRTSLayers__uget_labList(this_), l_rtsLayer)
+    jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_labList(this_), l_rtsLayer)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_add_1__hO(AdvancedPlayerOwnedRTSLayers__uget_buildingList(this_), l_rtsLayer)
+    jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_buildingList(this_), l_rtsLayer)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_add_1__hO(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this_), l_rtsLayer)
+    jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this_), l_rtsLayer)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function AdvancedPlayerOwnedRTSLayers__m_addFactory_1__pO(ByVal this_ As LongInt, ByVal p_rtsLayer As LongInt) As LongInt
+Function AdvancedPlayerOwnedRTSLayers__m_addFactory_1__pO__xRTSLayer(ByVal this_ As LongInt, ByVal p_rtsLayer As LongInt) As LongInt
     Dim l_rtsLayer As LongInt = p_rtsLayer
-    jm_add_1__hO(AdvancedPlayerOwnedRTSLayers__uget_factoryList(this_), l_rtsLayer)
+    jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_factoryList(this_), l_rtsLayer)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_add_1__hO(AdvancedPlayerOwnedRTSLayers__uget_buildingList(this_), l_rtsLayer)
+    jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_buildingList(this_), l_rtsLayer)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_add_1__hO(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this_), l_rtsLayer)
+    jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this_), l_rtsLayer)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function AdvancedPlayerOwnedRTSLayers__m_removeUnit_1__pO(ByVal this_ As LongInt, ByVal p_gameLayer As LongInt) As LongInt
+Function AdvancedPlayerOwnedRTSLayers__m_removeUnit_1__pO__xAllBinaryGameLayer(ByVal this_ As LongInt, ByVal p_gameLayer As LongInt) As LongInt
     Dim l_gameLayer As LongInt = p_gameLayer
-    jm_remove_1__hO(AdvancedPlayerOwnedRTSLayers__uget_unitsList(this_), l_gameLayer)
+    jm_remove_1__hO__xAllBinaryGameLayer(AdvancedPlayerOwnedRTSLayers__uget_unitsList(this_), l_gameLayer)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_remove_1__hO(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this_), l_gameLayer)
+    jm_remove_1__hO__xAllBinaryGameLayer(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this_), l_gameLayer)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function AdvancedPlayerOwnedRTSLayers__m_removeWaypoint_1__pO(ByVal this_ As LongInt, ByVal p_gameLayer As LongInt) As LongInt
+Function AdvancedPlayerOwnedRTSLayers__m_removeWaypoint_1__pO__xAllBinaryGameLayer(ByVal this_ As LongInt, ByVal p_gameLayer As LongInt) As LongInt
     Dim l_gameLayer As LongInt = p_gameLayer
-    jm_remove_1__hO(AdvancedPlayerOwnedRTSLayers__uget_waypointsList(this_), l_gameLayer)
+    jm_remove_1__hO__xAllBinaryGameLayer(AdvancedPlayerOwnedRTSLayers__uget_waypointsList(this_), l_gameLayer)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_remove_1__hO(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this_), l_gameLayer)
+    jm_remove_1__hO__xAllBinaryGameLayer(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this_), l_gameLayer)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -236,34 +236,34 @@ Function AdvancedPlayerOwnedRTSLayers__m_getTotalBuildings_0(ByVal this_ As Long
     Return ji((ji((ji((ji((jm_size_0(AdvancedPlayerOwnedRTSLayers__uget_baseList(this_)) + jm_size_0(AdvancedPlayerOwnedRTSLayers__uget_garrisonList(this_)))) + jm_size_0(AdvancedPlayerOwnedRTSLayers__uget_houseList(this_)))) + jm_size_0(AdvancedPlayerOwnedRTSLayers__uget_labList(this_)))) + jm_size_0(AdvancedPlayerOwnedRTSLayers__uget_factoryList(this_))))
     Return 0
 End Function
-Function AdvancedPlayerOwnedRTSLayers__m_removeBuilding_1__pO(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt) As LongInt
+Function AdvancedPlayerOwnedRTSLayers__m_removeBuilding_1__pO__xAllBinaryGameLayer(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt) As LongInt
     Dim l_layerInterface As LongInt = p_layerInterface
-    jm_add_1__hO(AdvancedPlayerOwnedRTSLayers__uget_buildingList(this_), l_layerInterface)
+    jm_add_1__hO__xAllBinaryGameLayer(AdvancedPlayerOwnedRTSLayers__uget_buildingList(this_), l_layerInterface)
     If (jexc <> 0) Then
         Return 0
     End If
-    If jt(jm_remove_1__hO(jm_getBaseList_0(this_), l_layerInterface)) Then
-        jm_remove_1__hO(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this_), l_layerInterface)
+    If jt(jm_remove_1__hO__xAllBinaryGameLayer(jm_getBaseList_0(this_), l_layerInterface)) Then
+        jm_remove_1__hO__xAllBinaryGameLayer(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this_), l_layerInterface)
         If (jexc <> 0) Then
             Return 0
         End If
-    ElseIf jt(jm_remove_1__hO(jm_getFactoryList_0(this_), l_layerInterface)) Then
-        jm_remove_1__hO(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this_), l_layerInterface)
+    ElseIf jt(jm_remove_1__hO__xAllBinaryGameLayer(jm_getFactoryList_0(this_), l_layerInterface)) Then
+        jm_remove_1__hO__xAllBinaryGameLayer(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this_), l_layerInterface)
         If (jexc <> 0) Then
             Return 0
         End If
-    ElseIf jt(jm_remove_1__hO(jm_getGarrisonList_0(this_), l_layerInterface)) Then
-        jm_remove_1__hO(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this_), l_layerInterface)
+    ElseIf jt(jm_remove_1__hO__xAllBinaryGameLayer(jm_getGarrisonList_0(this_), l_layerInterface)) Then
+        jm_remove_1__hO__xAllBinaryGameLayer(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this_), l_layerInterface)
         If (jexc <> 0) Then
             Return 0
         End If
-    ElseIf jt(jm_remove_1__hO(jm_getLabList_0(this_), l_layerInterface)) Then
-        jm_remove_1__hO(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this_), l_layerInterface)
+    ElseIf jt(jm_remove_1__hO__xAllBinaryGameLayer(jm_getLabList_0(this_), l_layerInterface)) Then
+        jm_remove_1__hO__xAllBinaryGameLayer(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this_), l_layerInterface)
         If (jexc <> 0) Then
             Return 0
         End If
-    ElseIf jt(jm_remove_1__hO(jm_getHouseList_0(this_), l_layerInterface)) Then
-        jm_remove_1__hO(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this_), l_layerInterface)
+    ElseIf jt(jm_remove_1__hO__xAllBinaryGameLayer(jm_getHouseList_0(this_), l_layerInterface)) Then
+        jm_remove_1__hO__xAllBinaryGameLayer(AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this_), l_layerInterface)
         If (jexc <> 0) Then
             Return 0
         End If

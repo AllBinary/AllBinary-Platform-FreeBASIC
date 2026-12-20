@@ -43,11 +43,11 @@ Function ComparableObject__new_0() As LongInt
     End If
     Return this_
 End Function
-Function ComparableObject__m_compareTo_1__pO(ByVal this_ As LongInt, ByVal p_anyType As LongInt) As LongInt
+Function ComparableObject__m_compareTo_1__pO__xAny(ByVal this_ As LongInt, ByVal p_anyType As LongInt) As LongInt
     Dim l_anyType As LongInt = p_anyType
-    If jt(jb((jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this_) < jm_hashCode_1__hO(TsUtil__s_getInstance_0(), l_anyType)))) Then
+    If jt(jb((jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this_) < jm_hashCode_1__hO__xAny(TsUtil__s_getInstance_0(), l_anyType)))) Then
         Return ((-1))
-    ElseIf jt(jb((jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this_) > jm_hashCode_1__hO(TsUtil__s_getInstance_0(), l_anyType)))) Then
+    ElseIf jt(jb((jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this_) > jm_hashCode_1__hO__xAny(TsUtil__s_getInstance_0(), l_anyType)))) Then
         Return 1
     End If
     Return 0

@@ -97,7 +97,7 @@ Function AdvertisementCampaignInternalEntity__m_getCampaignsInStore_1__pS(ByVal 
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_hashMapVector As LongInt = AbSqlBean__m_getRows_1__hO(this_, l_keysAndValues)
+    Dim l_hashMapVector As LongInt = AbSqlBean__m_getRows_1__hO__xHashMap(this_, l_keysAndValues)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -125,7 +125,7 @@ Function AdvertisementCampaignInternalEntity__m_getCampaignsInStore_1__pS(ByVal 
                 Exit Do
             End If
             If jt(jb((l_hashMap <> 0))) Then
-                jm_add_1__hO(l_vector, AdvertisementCampaign__new_1(l_hashMap))
+                jm_add_1__hO__xAdvertisementCampaignInterface(l_vector, AdvertisementCampaign__new_1(l_hashMap))
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -153,7 +153,7 @@ Function AdvertisementCampaignInternalEntity__m_get_2__pSS(ByVal this_ As LongIn
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_hashMap As LongInt = AbSqlBean__m_getRow_1__hO(this_, l_keysAndValues)
+    Dim l_hashMap As LongInt = AbSqlBean__m_getRow_1__hO__xHashMap(this_, l_keysAndValues)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -164,9 +164,9 @@ Function AdvertisementCampaignInternalEntity__m_get_2__pSS(ByVal this_ As LongIn
     End If
     Return 0
 End Function
-Function AdvertisementCampaignInternalEntity__m_update_1__pO(ByVal this_ As LongInt, ByVal p_updatedValues As LongInt) As LongInt
+Function AdvertisementCampaignInternalEntity__m_update_1__pO__xHashMap(ByVal this_ As LongInt, ByVal p_updatedValues As LongInt) As LongInt
     Dim l_updatedValues As LongInt = p_updatedValues
-    AbSqlBean__m_updateWhere_3__hSOO(this_, jgetf_ID(jm_getInstance_0(EntryData__s_getInstance_0())), jm_get_1__hS(l_updatedValues, jgetf_ID(jm_getInstance_0(EntryData__s_getInstance_0()))), l_updatedValues)
+    AbSqlBean__m_updateWhere_3__hSOO__xString_String_HashMap(this_, jgetf_ID(jm_getInstance_0(EntryData__s_getInstance_0())), jm_get_1__hS(l_updatedValues, jgetf_ID(jm_getInstance_0(EntryData__s_getInstance_0()))), l_updatedValues)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -216,9 +216,9 @@ Function AdvertisementCampaignInternalEntity__m_dropTable_0(ByVal this_ As LongI
     Return AbSqlBean__m_dropTable_0(this_)
     Return 0
 End Function
-Function AdvertisementCampaignInternalEntity__m_insert_1__pO(ByVal this_ As LongInt, ByVal p_values As LongInt) As LongInt
+Function AdvertisementCampaignInternalEntity__m_insert_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_values As LongInt) As LongInt
     Dim l_values As LongInt = p_values
-    AbSqlBean__m_insert_1__hO(this_, l_values)
+    AbSqlBean__m_insert_1__hO__xBasicArrayList(this_, l_values)
     If (jexc <> 0) Then
         Return 0
     End If

@@ -80,7 +80,7 @@ Function AbSqlTableUtil__s_getInstance_0() As LongInt
     Return AbSqlTableUtil__sget_instance()
     Return 0
 End Function
-Function AbSqlTableUtil__m_backupTable_1__pO(ByVal this_ As LongInt, ByVal p_abSqlTable As LongInt) As LongInt
+Function AbSqlTableUtil__m_backupTable_1__pO__xAbSqlTable(ByVal this_ As LongInt, ByVal p_abSqlTable As LongInt) As LongInt
     Dim l_abSqlTable As LongInt = p_abSqlTable
     Dim l_tableName As LongInt = jm_getTableName_0(l_abSqlTable)
     If (jexc <> 0) Then
@@ -89,7 +89,7 @@ Function AbSqlTableUtil__m_backupTable_1__pO(ByVal this_ As LongInt, ByVal p_abS
     Return jr_concat(jr_concat(AbSqlTableUtil__uget_TABLE_LABEL(this_), l_tableName), jr_str(!" Backup Failed"))
     Return 0
 End Function
-Function AbSqlTableUtil__m_restoreTable_2__pOO(ByVal this_ As LongInt, ByVal p_abSqlTable As LongInt, ByVal p_portion As LongInt) As LongInt
+Function AbSqlTableUtil__m_restoreTable_2__pOO__xAbSqlTable_Portion(ByVal this_ As LongInt, ByVal p_abSqlTable As LongInt, ByVal p_portion As LongInt) As LongInt
     Dim l_abSqlTable As LongInt = p_abSqlTable
     Dim l_portion As LongInt = p_portion
     Dim l_tableName As LongInt = jm_getTableName_0(l_abSqlTable)

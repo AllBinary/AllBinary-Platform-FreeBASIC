@@ -59,7 +59,7 @@ Function Visitor__new_0() As LongInt
     End If
     Return this_
 End Function
-Function Visitor__m_visit_1__pO(ByVal this_ As LongInt, ByVal p_anyType As LongInt) As LongInt
+Function Visitor__m_visit_1__pO__xAny(ByVal this_ As LongInt, ByVal p_anyType As LongInt) As LongInt
     Dim l_anyType As LongInt = p_anyType
     Return jgetf_NULL_OBJECT(Visitor__uget_nullUtil(this_))
     Return 0

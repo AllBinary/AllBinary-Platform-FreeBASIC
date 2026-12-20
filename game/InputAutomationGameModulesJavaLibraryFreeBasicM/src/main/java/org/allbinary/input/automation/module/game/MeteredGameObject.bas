@@ -58,19 +58,19 @@ Function MeteredGameObject__init_4(ByVal this_ As LongInt, ByVal p_bufferedImage
         Return 0
     End If
     MeteredGameObject__initFields(this_)
-    jm_setRatios_1__hA(this_, jr_newArray(jr_alen(l_bufferedImage)))
+    jm_setRatios_1__hA__xDoubleA(this_, jr_newArray(jr_alen(l_bufferedImage)))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setMinX_1__hO(this_, l_minX)
+    jm_setMinX_1__hO__xInteger(this_, l_minX)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setMaxX_1__hO(this_, l_maxX)
+    jm_setMaxX_1__hO__xInteger(this_, l_maxX)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setY_1__hO(this_, l_y)
+    jm_setY_1__hO__xInteger(this_, l_y)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -227,7 +227,7 @@ Function MeteredGameObject__m_toString_0(ByVal this_ As LongInt) As LongInt
     Return jm_toString_0(l_stringBuffer)
     Return 0
 End Function
-Function MeteredGameObject__m_setRatios_1__pA(ByVal this_ As LongInt, ByVal p_ratios As LongInt) As LongInt
+Function MeteredGameObject__m_setRatios_1__pA__xDoubleA(ByVal this_ As LongInt, ByVal p_ratios As LongInt) As LongInt
     Dim l_ratios As LongInt = p_ratios
     MeteredGameObject__uset_ratios(this_, l_ratios)
     Return 0
@@ -236,7 +236,7 @@ Function MeteredGameObject__m_getMinX_0(ByVal this_ As LongInt) As LongInt
     Return MeteredGameObject__uget_minX(this_)
     Return 0
 End Function
-Function MeteredGameObject__m_setMinX_1__pO(ByVal this_ As LongInt, ByVal p_minX As LongInt) As LongInt
+Function MeteredGameObject__m_setMinX_1__pO__xInteger(ByVal this_ As LongInt, ByVal p_minX As LongInt) As LongInt
     Dim l_minX As LongInt = p_minX
     MeteredGameObject__uset_minX(this_, l_minX)
     Return 0
@@ -245,7 +245,7 @@ Function MeteredGameObject__m_getMaxX_0(ByVal this_ As LongInt) As LongInt
     Return MeteredGameObject__uget_maxX(this_)
     Return 0
 End Function
-Function MeteredGameObject__m_setMaxX_1__pO(ByVal this_ As LongInt, ByVal p_maxX As LongInt) As LongInt
+Function MeteredGameObject__m_setMaxX_1__pO__xInteger(ByVal this_ As LongInt, ByVal p_maxX As LongInt) As LongInt
     Dim l_maxX As LongInt = p_maxX
     MeteredGameObject__uset_maxX(this_, l_maxX)
     Return 0
@@ -254,7 +254,7 @@ Function MeteredGameObject__m_getY_0(ByVal this_ As LongInt) As LongInt
     Return MeteredGameObject__uget_y(this_)
     Return 0
 End Function
-Function MeteredGameObject__m_setY_1__pO(ByVal this_ As LongInt, ByVal p_y As LongInt) As LongInt
+Function MeteredGameObject__m_setY_1__pO__xInteger(ByVal this_ As LongInt, ByVal p_y As LongInt) As LongInt
     Dim l_y As LongInt = p_y
     MeteredGameObject__uset_y(this_, l_y)
     Return 0
@@ -263,7 +263,7 @@ Function MeteredGameObject__m_getSize_0(ByVal this_ As LongInt) As LongInt
     Return MeteredGameObject__uget_size(this_)
     Return 0
 End Function
-Function MeteredGameObject__m_setSize_1__pO(ByVal this_ As LongInt, ByVal p_size As LongInt) As LongInt
+Function MeteredGameObject__m_setSize_1__pO__xInteger(ByVal this_ As LongInt, ByVal p_size As LongInt) As LongInt
     Dim l_size As LongInt = p_size
     MeteredGameObject__uset_size(this_, l_size)
     Return 0

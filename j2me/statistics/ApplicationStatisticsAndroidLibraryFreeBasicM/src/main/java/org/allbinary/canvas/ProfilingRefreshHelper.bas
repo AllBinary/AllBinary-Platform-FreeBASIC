@@ -65,9 +65,9 @@ Function ProfilingRefreshHelper__new_0() As LongInt
     End If
     Return this_
 End Function
-Function ProfilingRefreshHelper__m_initView_1__pO(ByVal this_ As LongInt, ByVal p_view As LongInt) As LongInt
+Function ProfilingRefreshHelper__m_initView_1__pO__xView(ByVal this_ As LongInt, ByVal p_view As LongInt) As LongInt
     Dim l_view As LongInt = p_view
-    AndroidGameStatistics__m_initView_1__hO(this_, l_view)
+    AndroidGameStatistics__m_initView_1__hO__xView(this_, l_view)
     If (jexc <> 0) Then
         Return 0
     End If

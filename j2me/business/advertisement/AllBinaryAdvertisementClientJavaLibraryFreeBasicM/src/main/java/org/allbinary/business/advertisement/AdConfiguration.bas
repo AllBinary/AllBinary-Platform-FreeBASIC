@@ -62,7 +62,7 @@ Function AdConfiguration__m_getValidAdSpots_0(ByVal this_ As LongInt) As LongInt
     Return jr_newArray(0)
     Return 0
 End Function
-Function AdConfiguration__m_process_1__pO(ByVal this_ As LongInt, ByVal p_gameState As LongInt) As LongInt
+Function AdConfiguration__m_process_1__pO__xGameState(ByVal this_ As LongInt, ByVal p_gameState As LongInt) As LongInt
     Dim l_gameState As LongInt = p_gameState
     Return 0
 End Function

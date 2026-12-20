@@ -131,9 +131,9 @@ Function CollidableDestroyableDamageableLayer__m_initPositionXYZ_3__pIII(ByVal t
     CollidableDestroyableDamageableLayer__uset_initZ(this_, l_z)
     Return 0
 End Function
-Function CollidableDestroyableDamageableLayer__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function CollidableDestroyableDamageableLayer__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
-    CollidableCompositeLayer__m_paint_1__hO(this_, l_graphics)
+    CollidableCompositeLayer__m_paint_1__hO__xGraphics(this_, l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -167,12 +167,12 @@ Function CollidableDestroyableDamageableLayer__m_getGroupInterface_0(ByVal this_
     Return CollidableDestroyableDamageableLayer__uget_groupInterface(this_)
     Return 0
 End Function
-Function CollidableDestroyableDamageableLayer__m_setGroupInterface_1__pA(ByVal this_ As LongInt, ByVal p_teamInterface As LongInt) As LongInt
+Function CollidableDestroyableDamageableLayer__m_setGroupInterface_1__pA__xGroupA(ByVal this_ As LongInt, ByVal p_teamInterface As LongInt) As LongInt
     Dim l_teamInterface As LongInt = p_teamInterface
     CollidableDestroyableDamageableLayer__uset_groupInterface(this_, l_teamInterface)
     Return 0
 End Function
-Function CollidableDestroyableDamageableLayer__m_setAllBinaryGameLayerManager_1__pO(ByVal this_ As LongInt, ByVal p_allBinaryGameLayerManager As LongInt) As LongInt
+Function CollidableDestroyableDamageableLayer__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager(ByVal this_ As LongInt, ByVal p_allBinaryGameLayerManager As LongInt) As LongInt
     Dim l_allBinaryGameLayerManager As LongInt = p_allBinaryGameLayerManager
     CollidableDestroyableDamageableLayer__uset_allBinaryGameLayerManagerP(this_, l_allBinaryGameLayerManager)
     If jt(jb((CollidableDestroyableDamageableLayer__uget_allBinaryGameLayerManagerP(this_) = 0))) Then
@@ -226,32 +226,32 @@ End Function
 Function CollidableDestroyableDamageableLayer__m_strafeRight_0(ByVal this_ As LongInt) As LongInt
     Return 0
 End Function
-Function CollidableDestroyableDamageableLayer__m_fire_2__pOO(ByVal this_ As LongInt, ByVal p_layerManager As LongInt, ByVal p_gameKeyEvent As LongInt) As LongInt
+Function CollidableDestroyableDamageableLayer__m_fire_2__pOO__xAllBinaryLayerManager_GameKeyEvent(ByVal this_ As LongInt, ByVal p_layerManager As LongInt, ByVal p_gameKeyEvent As LongInt) As LongInt
     Dim l_layerManager As LongInt = p_layerManager
     Dim l_gameKeyEvent As LongInt = p_gameKeyEvent
     Return 0
 End Function
-Function CollidableDestroyableDamageableLayer__m_special1_2__pOO(ByVal this_ As LongInt, ByVal p_layerManager As LongInt, ByVal p_gameKeyEvent As LongInt) As LongInt
+Function CollidableDestroyableDamageableLayer__m_special1_2__pOO__xAllBinaryLayerManager_GameKeyEvent(ByVal this_ As LongInt, ByVal p_layerManager As LongInt, ByVal p_gameKeyEvent As LongInt) As LongInt
     Dim l_layerManager As LongInt = p_layerManager
     Dim l_gameKeyEvent As LongInt = p_gameKeyEvent
     Return 0
 End Function
-Function CollidableDestroyableDamageableLayer__m_special2_2__pOO(ByVal this_ As LongInt, ByVal p_layerManager As LongInt, ByVal p_gameKeyEvent As LongInt) As LongInt
+Function CollidableDestroyableDamageableLayer__m_special2_2__pOO__xAllBinaryLayerManager_GameKeyEvent(ByVal this_ As LongInt, ByVal p_layerManager As LongInt, ByVal p_gameKeyEvent As LongInt) As LongInt
     Dim l_layerManager As LongInt = p_layerManager
     Dim l_gameKeyEvent As LongInt = p_gameKeyEvent
     Return 0
 End Function
-Function CollidableDestroyableDamageableLayer__m_special3_2__pOO(ByVal this_ As LongInt, ByVal p_layerManager As LongInt, ByVal p_gameKeyEvent As LongInt) As LongInt
+Function CollidableDestroyableDamageableLayer__m_special3_2__pOO__xAllBinaryLayerManager_GameKeyEvent(ByVal this_ As LongInt, ByVal p_layerManager As LongInt, ByVal p_gameKeyEvent As LongInt) As LongInt
     Dim l_layerManager As LongInt = p_layerManager
     Dim l_gameKeyEvent As LongInt = p_gameKeyEvent
     Return 0
 End Function
-Function CollidableDestroyableDamageableLayer__m_special4_2__pOO(ByVal this_ As LongInt, ByVal p_layerManager As LongInt, ByVal p_gameKeyEvent As LongInt) As LongInt
+Function CollidableDestroyableDamageableLayer__m_special4_2__pOO__xAllBinaryLayerManager_GameKeyEvent(ByVal this_ As LongInt, ByVal p_layerManager As LongInt, ByVal p_gameKeyEvent As LongInt) As LongInt
     Dim l_layerManager As LongInt = p_layerManager
     Dim l_gameKeyEvent As LongInt = p_gameKeyEvent
     Return 0
 End Function
-Function CollidableDestroyableDamageableLayer__m_special5_2__pOO(ByVal this_ As LongInt, ByVal p_layerManager As LongInt, ByVal p_gameKeyEvent As LongInt) As LongInt
+Function CollidableDestroyableDamageableLayer__m_special5_2__pOO__xAllBinaryLayerManager_GameKeyEvent(ByVal this_ As LongInt, ByVal p_layerManager As LongInt, ByVal p_gameKeyEvent As LongInt) As LongInt
     Dim l_layerManager As LongInt = p_layerManager
     Dim l_gameKeyEvent As LongInt = p_gameKeyEvent
     Return 0
@@ -272,19 +272,19 @@ Function CollidableDestroyableDamageableLayer__m_leftAnalog_1__pI(ByVal this_ As
     Dim l_xAnalogValue As LongInt = p_xAnalogValue
     Return 0
 End Function
-Function CollidableDestroyableDamageableLayer__m_rightTrigger_3__pOOI(ByVal this_ As LongInt, ByVal p_layerManager As LongInt, ByVal p_gameKeyEvent As LongInt, ByVal p_xAnalogValue As LongInt) As LongInt
+Function CollidableDestroyableDamageableLayer__m_rightTrigger_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int(ByVal this_ As LongInt, ByVal p_layerManager As LongInt, ByVal p_gameKeyEvent As LongInt, ByVal p_xAnalogValue As LongInt) As LongInt
     Dim l_layerManager As LongInt = p_layerManager
     Dim l_gameKeyEvent As LongInt = p_gameKeyEvent
     Dim l_xAnalogValue As LongInt = p_xAnalogValue
     Return 0
 End Function
-Function CollidableDestroyableDamageableLayer__m_leftTrigger_3__pOOI(ByVal this_ As LongInt, ByVal p_layerManager As LongInt, ByVal p_gameKeyEvent As LongInt, ByVal p_xAnalogValue As LongInt) As LongInt
+Function CollidableDestroyableDamageableLayer__m_leftTrigger_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int(ByVal this_ As LongInt, ByVal p_layerManager As LongInt, ByVal p_gameKeyEvent As LongInt, ByVal p_xAnalogValue As LongInt) As LongInt
     Dim l_layerManager As LongInt = p_layerManager
     Dim l_gameKeyEvent As LongInt = p_gameKeyEvent
     Dim l_xAnalogValue As LongInt = p_xAnalogValue
     Return 0
 End Function
-Function CollidableDestroyableDamageableLayer__m_onDestroyed_1__pO(ByVal this_ As LongInt, ByVal p_destroyedEvent As LongInt) As LongInt
+Function CollidableDestroyableDamageableLayer__m_onDestroyed_1__pO__xDestroyedEvent(ByVal this_ As LongInt, ByVal p_destroyedEvent As LongInt) As LongInt
     Dim l_destroyedEvent As LongInt = p_destroyedEvent
     Return 0
 End Function
@@ -292,16 +292,16 @@ Function CollidableDestroyableDamageableLayer__m_getPickupBehavior_0(ByVal this_
     Return CollidableDestroyableDamageableLayer__uget_pickupBehavior(this_)
     Return 0
 End Function
-Function CollidableDestroyableDamageableLayer__m_setPickupBehavior_1__pO(ByVal this_ As LongInt, ByVal p_pickupBehavior As LongInt) As LongInt
+Function CollidableDestroyableDamageableLayer__m_setPickupBehavior_1__pO__xPickupBehavior(ByVal this_ As LongInt, ByVal p_pickupBehavior As LongInt) As LongInt
     Dim l_pickupBehavior As LongInt = p_pickupBehavior
     CollidableDestroyableDamageableLayer__uset_pickupBehavior(this_, l_pickupBehavior)
     Return 0
 End Function
-Function CollidableDestroyableDamageableLayer__m_addPart_1__pO(ByVal this_ As LongInt, ByVal p_pickedUpLayerInterfaceFactoryInterface As LongInt) As LongInt
+Function CollidableDestroyableDamageableLayer__m_addPart_1__pO__xPickedUpLayerInterfaceFactoryInterface(ByVal this_ As LongInt, ByVal p_pickedUpLayerInterfaceFactoryInterface As LongInt) As LongInt
     Dim l_pickedUpLayerInterfaceFactoryInterface As LongInt = p_pickedUpLayerInterfaceFactoryInterface
     Return 0
 End Function
-Function CollidableDestroyableDamageableLayer__m_setPartInterfaceArray_1__pA(ByVal this_ As LongInt, ByVal p_partInterfaceArray As LongInt) As LongInt
+Function CollidableDestroyableDamageableLayer__m_setPartInterfaceArray_1__pA__xPartInterfaceA(ByVal this_ As LongInt, ByVal p_partInterfaceArray As LongInt) As LongInt
     Dim l_partInterfaceArray As LongInt = p_partInterfaceArray
     CollidableDestroyableDamageableLayer__uset_partInterfaceArrayP(this_, l_partInterfaceArray)
     Return 0
@@ -310,7 +310,7 @@ Function CollidableDestroyableDamageableLayer__m_getPartInterfaceArray_0(ByVal t
     Return CollidableDestroyableDamageableLayer__uget_partInterfaceArrayP(this_)
     Return 0
 End Function
-Function CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO(ByVal this_ As LongInt, ByVal p_stringBuffer As LongInt) As LongInt
+Function CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO__xStringMaker(ByVal this_ As LongInt, ByVal p_stringBuffer As LongInt) As LongInt
     Dim l_stringBuffer As LongInt = p_stringBuffer
     Dim l_commonSeps As LongInt = CommonSeps__s_getInstance_0()
     If (jexc <> 0) Then
@@ -320,7 +320,7 @@ Function CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO(ByVal this
     If (jexc <> 0) Then
         Return 0
     End If
-    CollidableCompositeLayer__m_toStringAppend_1__hO(this_, l_stringBuffer)
+    CollidableCompositeLayer__m_toStringAppend_1__hO__xStringMaker(this_, l_stringBuffer)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -335,12 +335,12 @@ Function CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO(ByVal this
     Dim l_size As LongInt = jr_alen(l_groupInterfaceArray)
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N81261 As Boolean = True
+        Dim jfirst_N82082 As Boolean = True
         Do
-            If (Not jfirst_N81261) Then
+            If (Not jfirst_N82082) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N81261 = False
+            jfirst_N82082 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -426,7 +426,7 @@ Function CollidableDestroyableDamageableLayer__m_toString_0(ByVal this_ As LongI
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_toStringAppend_1__hO(this_, l_stringBuffer)
+    jm_toStringAppend_1__hO__xStringMaker(this_, l_stringBuffer)
     If (jexc <> 0) Then
         Return 0
     End If

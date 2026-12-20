@@ -50,7 +50,7 @@ Function ColorChangeEvent__new_1(ByVal p_anyType As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function ColorChangeEvent__m_setBasicColorP_1__pO(ByVal this_ As LongInt, ByVal p_basicColor As LongInt) As LongInt
+Function ColorChangeEvent__m_setBasicColorP_1__pO__xBasicColor(ByVal this_ As LongInt, ByVal p_basicColor As LongInt) As LongInt
     Dim l_basicColor As LongInt = p_basicColor
     ColorChangeEvent__uset_basicColor(this_, l_basicColor)
     Return 0

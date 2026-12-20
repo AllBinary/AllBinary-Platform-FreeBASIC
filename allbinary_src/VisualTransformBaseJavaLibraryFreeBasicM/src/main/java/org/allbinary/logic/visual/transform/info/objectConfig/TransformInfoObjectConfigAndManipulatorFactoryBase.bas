@@ -48,7 +48,7 @@ Function TransformInfoObjectConfigAndManipulatorFactoryBase__new_0() As LongInt
     End If
     Return this_
 End Function
-Function TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_3__pOOO(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_transformInfoInterface As LongInt, ByVal p_objectConfigFileAbPath As LongInt) As LongInt
+Function TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_3__pOOO__xAbeClientInformationInterface_TransformInfoInterface_AbPath(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_transformInfoInterface As LongInt, ByVal p_objectConfigFileAbPath As LongInt) As LongInt
     Dim l_abeClientInformation As LongInt = p_abeClientInformation
     Dim l_transformInfoInterface As LongInt = p_transformInfoInterface
     Dim l_objectConfigFileAbPath As LongInt = p_objectConfigFileAbPath
@@ -58,7 +58,7 @@ Function TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_3__pO
     End If
     Return 0
 End Function
-Function TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_2__pOO(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_transformInfoInterface As LongInt) As LongInt
+Function TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_2__pOO__xAbeClientInformationInterface_TransformInfoInterface(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_transformInfoInterface As LongInt) As LongInt
     Dim l_abeClientInformation As LongInt = p_abeClientInformation
     Dim l_transformInfoInterface As LongInt = p_transformInfoInterface
     jthrow(RuntimeException__new_0())
@@ -67,7 +67,7 @@ Function TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_2__pO
     End If
     Return 0
 End Function
-Function TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_3__pOOO(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_transformInfoInterface As LongInt, ByVal p_document As LongInt) As LongInt
+Function TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_3__pOOO__xAbeClientInformationInterface_TransformInfoInterface_Document(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_transformInfoInterface As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_abeClientInformation As LongInt = p_abeClientInformation
     Dim l_transformInfoInterface As LongInt = p_transformInfoInterface
     Dim l_document As LongInt = p_document

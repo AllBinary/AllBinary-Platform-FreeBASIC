@@ -107,7 +107,7 @@ Function GameConfigurationTextInput__s_update_1__pO(ByVal p_textField As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_gameConfigurationTextInput As LongInt = jm_get_1__hO(GameConfigurationTextInput__sget_hashtable(), l_anyType)
+    Dim l_gameConfigurationTextInput As LongInt = jm_get_1__hO__xAny(GameConfigurationTextInput__sget_hashtable(), l_anyType)
     If (jexc <> 0) Then
         Return 0
     End If

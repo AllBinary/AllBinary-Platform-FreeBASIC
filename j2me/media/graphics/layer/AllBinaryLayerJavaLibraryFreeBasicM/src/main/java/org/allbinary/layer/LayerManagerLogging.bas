@@ -111,7 +111,7 @@ Function LayerManagerLogging__s_getInstance_0() As LongInt
     Return LayerManagerLogging__sget_instance()
     Return 0
 End Function
-Function LayerManagerLogging__m_append_1__pO(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt) As LongInt
+Function LayerManagerLogging__m_append_1__pO__xAllBinaryLayer(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt) As LongInt
     Dim l_layerInterface As LongInt = p_layerInterface
     jm_delete_2__hII(LayerManagerLogging__uget_stringBuilder(this_), 0, jm_length_0(LayerManagerLogging__uget_stringBuilder(this_)))
     If (jexc <> 0) Then
@@ -123,7 +123,7 @@ Function LayerManagerLogging__m_append_1__pO(ByVal this_ As LongInt, ByVal p_lay
     End If
     Return 0
 End Function
-Function LayerManagerLogging__m_appendAt_2__pOI(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt, ByVal p_index As LongInt) As LongInt
+Function LayerManagerLogging__m_appendAt_2__pOI__xAllBinaryLayer_int(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt, ByVal p_index As LongInt) As LongInt
     Dim l_layerInterface As LongInt = p_layerInterface
     Dim l_index As LongInt = p_index
     jm_delete_2__hII(LayerManagerLogging__uget_stringBuilder(this_), 0, jm_length_0(LayerManagerLogging__uget_stringBuilder(this_)))
@@ -136,14 +136,14 @@ Function LayerManagerLogging__m_appendAt_2__pOI(ByVal this_ As LongInt, ByVal p_
     End If
     Return 0
 End Function
-Function LayerManagerLogging__m_remove_1__pO(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt) As LongInt
+Function LayerManagerLogging__m_remove_1__pO__xAllBinaryLayer(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt) As LongInt
     Dim l_layerInterface As LongInt = p_layerInterface
     If jt(jb((l_layerInterface = 0))) Then
         jm_delete_2__hII(LayerManagerLogging__uget_stringBuilder(this_), 0, jm_length_0(LayerManagerLogging__uget_stringBuilder(this_)))
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_putF_3__hSOS(LayerManagerLogging__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(LayerManagerLogging__uget_stringBuilder(this_), jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this_)), LayerManagerLogging__uget_ATTEMPT_REMOVE_(this_)), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_layerInterface))), this_, LayerManagerLogging__uget_REMOVE(this_))
+        jm_putF_3__hSOS(LayerManagerLogging__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(LayerManagerLogging__uget_stringBuilder(this_), jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this_)), LayerManagerLogging__uget_ATTEMPT_REMOVE_(this_)), jm_toString_1__hO__xAllBinaryLayer(StringUtil__s_getInstance_0(), l_layerInterface))), this_, LayerManagerLogging__uget_REMOVE(this_))
         If (jexc <> 0) Then
             Return 0
         End If
@@ -159,7 +159,7 @@ Function LayerManagerLogging__m_remove_1__pO(ByVal this_ As LongInt, ByVal p_lay
     End If
     Return 0
 End Function
-Function LayerManagerLogging__m_removeResult_3__pOOZ(ByVal this_ As LongInt, ByVal p_layerManager As LongInt, ByVal p_layerInterface As LongInt, ByVal p_result As LongInt) As LongInt
+Function LayerManagerLogging__m_removeResult_3__pOOZ__xLayerManager_AllBinaryLayer_boolean(ByVal this_ As LongInt, ByVal p_layerManager As LongInt, ByVal p_layerInterface As LongInt, ByVal p_result As LongInt) As LongInt
     Dim l_layerManager As LongInt = p_layerManager
     Dim l_layerInterface As LongInt = p_layerInterface
     Dim l_result As LongInt = p_result
@@ -168,7 +168,7 @@ Function LayerManagerLogging__m_removeResult_3__pOOZ(ByVal this_ As LongInt, ByV
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_putF_3__hSOS(LayerManagerLogging__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(LayerManagerLogging__uget_stringBuilder(this_), jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this_)), LayerManagerLogging__uget_REMOVE_(this_)), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_layerInterface))), this_, LayerManagerLogging__uget_REMOVE(this_))
+        jm_putF_3__hSOS(LayerManagerLogging__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(LayerManagerLogging__uget_stringBuilder(this_), jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this_)), LayerManagerLogging__uget_REMOVE_(this_)), jm_toString_1__hO__xAllBinaryLayer(StringUtil__s_getInstance_0(), l_layerInterface))), this_, LayerManagerLogging__uget_REMOVE(this_))
         If (jexc <> 0) Then
             Return 0
         End If
@@ -196,7 +196,7 @@ Function LayerManagerLogging__m_removeResult_3__pOOZ(ByVal this_ As LongInt, ByV
     End If
     Return 0
 End Function
-Function LayerManagerLogging__m_log_1__pO(ByVal this_ As LongInt, ByVal p_layerManager As LongInt) As LongInt
+Function LayerManagerLogging__m_log_1__pO__xLayerManager(ByVal this_ As LongInt, ByVal p_layerManager As LongInt) As LongInt
     Dim l_layerManager As LongInt = p_layerManager
     jm_delete_2__hII(LayerManagerLogging__uget_stringBuilder(this_), 0, jm_length_0(LayerManagerLogging__uget_stringBuilder(this_)))
     If (jexc <> 0) Then
@@ -210,7 +210,7 @@ Function LayerManagerLogging__m_log_1__pO(ByVal this_ As LongInt, ByVal p_layerM
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_append_1__hS(jm_append_1__hS(LayerManagerLogging__uget_stringBuilder(this_), Integer__s_toHexString_1__hI(jm_hashCode_1__hO(TsUtil__s_getInstance_0(), l_layerManager))), jgetf_COLON_SEP(l_commonSeps))
+    jm_append_1__hS(jm_append_1__hS(LayerManagerLogging__uget_stringBuilder(this_), Integer__s_toHexString_1__hI(jm_hashCode_1__hO__xLayerManager(TsUtil__s_getInstance_0(), l_layerManager))), jgetf_COLON_SEP(l_commonSeps))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -221,12 +221,12 @@ Function LayerManagerLogging__m_log_1__pO(ByVal this_ As LongInt, ByVal p_layerM
     Dim l_allBinaryLayer As LongInt = 0
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N72931 As Boolean = True
+        Dim jfirst_N72946 As Boolean = True
         Do
-            If (Not jfirst_N72931) Then
+            If (Not jfirst_N72946) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N72931 = False
+            jfirst_N72946 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If

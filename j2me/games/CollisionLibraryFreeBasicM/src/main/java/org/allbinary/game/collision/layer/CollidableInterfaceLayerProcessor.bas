@@ -44,12 +44,12 @@ Function CollidableInterfaceLayerProcessor__new_0() As LongInt
     End If
     Return this_
 End Function
-Function CollidableInterfaceLayerProcessor__m_processAt_3__pOOI(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt, ByVal p_layerInterface As LongInt, ByVal p_index As LongInt) As LongInt
+Function CollidableInterfaceLayerProcessor__m_processAt_3__pOOI__xAllBinaryLayerManager_AllBinaryLayer_int(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt, ByVal p_layerInterface As LongInt, ByVal p_index As LongInt) As LongInt
     Dim l_allBinaryLayerManager As LongInt = p_allBinaryLayerManager
     Dim l_layerInterface As LongInt = p_layerInterface
     Dim l_index As LongInt = p_index
     Dim l_collidableInterfaceCompositeInterface As LongInt = l_layerInterface
-    If jt(jm_isCollidable_1__hO(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface), l_collidableInterfaceCompositeInterface)) Then
+    If jt(jm_isCollidable_1__hO__xCollidableCompositeLayer(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface), l_collidableInterfaceCompositeInterface)) Then
         jm_process_3__hUOI(AllBinaryCollisionManager__s_getInstance_0(), jm_getLayerManager_0(this_), l_collidableInterfaceCompositeInterface, l_index)
         If (jexc <> 0) Then
             Return 0
@@ -57,7 +57,7 @@ Function CollidableInterfaceLayerProcessor__m_processAt_3__pOOI(ByVal this_ As L
     End If
     Return 0
 End Function
-Function CollidableInterfaceLayerProcessor__m_isProcessorLayer_1__pO(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt) As LongInt
+Function CollidableInterfaceLayerProcessor__m_isProcessorLayer_1__pO__xAllBinaryLayer(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt) As LongInt
     Dim l_layerInterface As LongInt = p_layerInterface
     If jt(jm_implmentsCollidableInterface_0(l_layerInterface)) Then
         Return 1

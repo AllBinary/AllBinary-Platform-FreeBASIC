@@ -84,23 +84,23 @@ Function CustomMapGenerator__m_copyMapIntoCustomMap_0(ByVal this_ As LongInt) As
     End If
     Scope
         Dim l_index As LongInt = ji((jr_alen(l_mapArray) - 1))
-        Dim jfirst_N77438 As Boolean = True
+        Dim jfirst_N77453 As Boolean = True
         Do
-            If (Not jfirst_N77438) Then
+            If (Not jfirst_N77453) Then
                 l_index = ji((l_index - 1))
             End If
-            jfirst_N77438 = False
+            jfirst_N77453 = False
             If (Not jt(jb((l_index >= 0)))) Then
                 Exit Do
             End If
             Scope
                 Dim l_index2 As LongInt = l_startIndex2
-                Dim jfirst_N77446 As Boolean = True
+                Dim jfirst_N77461 As Boolean = True
                 Do
-                    If (Not jfirst_N77446) Then
+                    If (Not jfirst_N77461) Then
                         l_index2 = ji((l_index2 - 1))
                     End If
-                    jfirst_N77446 = False
+                    jfirst_N77461 = False
                     If (Not jt(jb((l_index2 >= 0)))) Then
                         Exit Do
                     End If
@@ -136,8 +136,8 @@ Function CustomMapGenerator__m_getCustomType_3__pIII(ByVal this_ As LongInt, ByV
     If (jexc <> 0) Then
         Return 0
     End If
-    If jt(jm_isCellPositionWithDrop_1__hO(CustomMapGenerator__uget_dropCellPositionHistory(this_), l_cellPosition)) Then
-        Dim l_layer As LongInt = jm_getLayerInterface_1__hO(CustomMapGenerator__uget_dropCellPositionHistory(this_), l_cellPosition)
+    If jt(jm_isCellPositionWithDrop_1__hO__xCellPosition(CustomMapGenerator__uget_dropCellPositionHistory(this_), l_cellPosition)) Then
+        Dim l_layer As LongInt = jm_getLayerInterface_1__hO__xCellPosition(CustomMapGenerator__uget_dropCellPositionHistory(this_), l_cellPosition)
         If (jexc <> 0) Then
             Return 0
         End If

@@ -35,7 +35,7 @@ Function TimeLastModifiedView__init_1(ByVal this_ As LongInt, ByVal p_timeLastMo
         Return 0
     End If
     TimeLastModifiedView__initFields(this_)
-    jm_setTimeLastModified_1__hO(this_, l_timeLastModified)
+    jm_setTimeLastModified_1__hO__xTimeLastModified(this_, l_timeLastModified)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -57,7 +57,7 @@ Function TimeLastModifiedView__init_b_1(ByVal this_ As LongInt, ByVal p_node As 
         Return 0
     End If
     TimeLastModifiedView__initFields(this_)
-    jm_setTimeLastModified_1__hO(this_, TimeLastModified__new_1(DomNodeHelper__s_getTextNodeValue_1__hO(l_node)))
+    jm_setTimeLastModified_1__hO__xTimeLastModified(this_, TimeLastModified__new_1(DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_node)))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -72,16 +72,16 @@ Function TimeLastModifiedView__new_b_1(ByVal p_node As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function TimeLastModifiedView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function TimeLastModifiedView__m_toXmlNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
-    Return ModDomHelper__s_createTextNode_3__hOSS(l_document, jgetf_TIMECREATED(EntryData__s_getInstance_0()), jm_toString_0(jm_getTimeLastModified_0(this_)))
+    Return ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String(l_document, jgetf_TIMECREATED(EntryData__s_getInstance_0()), jm_toString_0(jm_getTimeLastModified_0(this_)))
     Return 0
 End Function
 Function TimeLastModifiedView__m_getTimeLastModified_0(ByVal this_ As LongInt) As LongInt
     Return TimeLastModifiedView__uget_timeLastModified(this_)
     Return 0
 End Function
-Function TimeLastModifiedView__m_setTimeLastModified_1__pO(ByVal this_ As LongInt, ByVal p_timeLastModified As LongInt) As LongInt
+Function TimeLastModifiedView__m_setTimeLastModified_1__pO__xTimeLastModified(ByVal this_ As LongInt, ByVal p_timeLastModified As LongInt) As LongInt
     Dim l_timeLastModified As LongInt = p_timeLastModified
     TimeLastModifiedView__uset_timeLastModified(this_, l_timeLastModified)
     Return 0

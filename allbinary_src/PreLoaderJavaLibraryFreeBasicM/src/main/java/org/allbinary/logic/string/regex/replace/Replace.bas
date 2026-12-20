@@ -60,7 +60,7 @@ Function Replace__init_2(ByVal this_ As LongInt, ByVal p_key As LongInt, ByVal p
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_put_2__hAA(Replace__uget_hashMap(this_), jr_arrayOfN(1, CLngInt(l_key)), jr_arrayOfN(1, CLngInt(l_value)))
+    jm_put_2__hAA__xStringA_StringA(Replace__uget_hashMap(this_), jr_arrayOfN(1, CLngInt(l_key)), jr_arrayOfN(1, CLngInt(l_value)))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -87,7 +87,7 @@ Function Replace__init_b_2(ByVal this_ As LongInt, ByVal p_keys As LongInt, ByVa
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_put_2__hAA(Replace__uget_hashMap(this_), l_keys, l_values)
+    jm_put_2__hAA__xStringA_StringA(Replace__uget_hashMap(this_), l_keys, l_values)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -143,12 +143,12 @@ Function Replace__m_upTo_2__pSI(ByVal this_ As LongInt, ByVal p_replace As LongI
     Dim l_size As LongInt = jr_alen(l_keyArray)
     Scope
         Dim l_index2 As LongInt = 0
-        Dim jfirst_N70836 As Boolean = True
+        Dim jfirst_N70822 As Boolean = True
         Do
-            If (Not jfirst_N70836) Then
+            If (Not jfirst_N70822) Then
                 l_index2 = ji((l_index2 + 1))
             End If
-            jfirst_N70836 = False
+            jfirst_N70822 = False
             If (Not jt(jb((l_index2 < l_size)))) Then
                 Exit Do
             End If
@@ -156,7 +156,7 @@ Function Replace__m_upTo_2__pSI(ByVal this_ As LongInt, ByVal p_replace As LongI
             If (jexc <> 0) Then
                 Exit Do
             End If
-            l_values = jm_get_1__hA(Replace__uget_hashMap(this_), l_keys)
+            l_values = jm_get_1__hA__xStringA(Replace__uget_hashMap(this_), l_keys)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -294,12 +294,12 @@ Function Replace__m_line_1__pS(ByVal this_ As LongInt, ByVal p_replace As LongIn
     Dim l_size As LongInt = jr_alen(l_keyArray)
     Scope
         Dim l_index2 As LongInt = 0
-        Dim jfirst_N72844 As Boolean = True
+        Dim jfirst_N72830 As Boolean = True
         Do
-            If (Not jfirst_N72844) Then
+            If (Not jfirst_N72830) Then
                 l_index2 = ji((l_index2 + 1))
             End If
-            jfirst_N72844 = False
+            jfirst_N72830 = False
             If (Not jt(jb((l_index2 < l_size)))) Then
                 Exit Do
             End If
@@ -386,7 +386,7 @@ Function Replace__s_main_1__pA(ByVal p_args As LongInt) As LongInt
         If (jexc <> 0) Then
             Exit Do
         End If
-        URLGLOBALS__s_init_1__hO(l_appUrlGlobals)
+        URLGLOBALS__s_init_1__hO__xAppUrlGlobals(l_appUrlGlobals)
         If (jexc <> 0) Then
             Exit Do
         End If

@@ -59,7 +59,7 @@ Function AnalogInputBuilder__s_getInstance_0() As LongInt
     Return AnalogInputBuilder__sget_instance()
     Return 0
 End Function
-Function AnalogInputBuilder__m_disable_2__pAO(ByVal this_ As LongInt, ByVal p_inputProcessorArray As LongInt, ByVal p_collidableDestroyableDamageableLayer As LongInt) As LongInt
+Function AnalogInputBuilder__m_disable_2__pAO__xGameInputProcessorA_CollidableDestroyableDamageableLayer(ByVal this_ As LongInt, ByVal p_inputProcessorArray As LongInt, ByVal p_collidableDestroyableDamageableLayer As LongInt) As LongInt
     Dim l_inputProcessorArray As LongInt = p_inputProcessorArray
     Dim l_collidableDestroyableDamageableLayer As LongInt = p_collidableDestroyableDamageableLayer
     jr_aset(l_inputProcessorArray, Canvas__sget_UP(), SpecialUpGameInputProcessor__new_1(l_collidableDestroyableDamageableLayer))
@@ -88,7 +88,7 @@ Function AnalogInputBuilder__m_disable_2__pAO(ByVal this_ As LongInt, ByVal p_in
     End If
     Return 0
 End Function
-Function AnalogInputBuilder__m_enable_2__pAO(ByVal this_ As LongInt, ByVal p_inputProcessorArray As LongInt, ByVal p_collidableDestroyableDamageableLayer As LongInt) As LongInt
+Function AnalogInputBuilder__m_enable_2__pAO__xGameInputProcessorA_CollidableDestroyableDamageableLayer(ByVal this_ As LongInt, ByVal p_inputProcessorArray As LongInt, ByVal p_collidableDestroyableDamageableLayer As LongInt) As LongInt
     Dim l_inputProcessorArray As LongInt = p_inputProcessorArray
     Dim l_collidableDestroyableDamageableLayer As LongInt = p_collidableDestroyableDamageableLayer
     jr_aset(l_inputProcessorArray, Canvas__sget_UP(), SpecialAnalogUpGameInputProcessor__new_1(l_collidableDestroyableDamageableLayer))

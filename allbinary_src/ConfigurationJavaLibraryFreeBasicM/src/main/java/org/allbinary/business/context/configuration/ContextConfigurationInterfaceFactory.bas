@@ -60,7 +60,7 @@ Function ContextConfigurationInterfaceFactory__new_0() As LongInt
     End If
     Return this_
 End Function
-Function ContextConfigurationInterfaceFactory__m_getInstance_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function ContextConfigurationInterfaceFactory__m_getInstance_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Dim l_contextConfigurationData As LongInt = ContextConfigurationData__s_getInstance_0()
     If (jexc <> 0) Then
@@ -83,7 +83,7 @@ Function ContextConfigurationInterfaceFactory__m_getInstance_1__pS(ByVal this_ A
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_documentString As LongInt = jm_get_1__hO(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(l_contextConfigurationData), jgetf_ENCRYPTED_EXTENSION(l_contextConfigurationData)), l_abPath)
+    Dim l_documentString As LongInt = jm_get_1__hO__xAbPath(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(l_contextConfigurationData), jgetf_ENCRYPTED_EXTENSION(l_contextConfigurationData)), l_abPath)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -91,7 +91,7 @@ Function ContextConfigurationInterfaceFactory__m_getInstance_1__pS(ByVal this_ A
     If (jexc <> 0) Then
         Return 0
     End If
-    Return jm_getInstance_1__hO(this_, l_document)
+    Return jm_getInstance_1__hO__xDocument(this_, l_document)
     Return 0
 End Function
 

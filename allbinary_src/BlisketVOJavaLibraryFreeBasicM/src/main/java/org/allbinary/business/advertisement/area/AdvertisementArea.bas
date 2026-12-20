@@ -109,7 +109,7 @@ Function AdvertisementArea__m_setDescription_1__pS(ByVal this_ As LongInt, ByVal
     AdvertisementArea__uset_description(this_, l_description)
     Return 0
 End Function
-Function AdvertisementArea__m_setConstraints_1__pO(ByVal this_ As LongInt, ByVal p_advertisementConstraintsInterface As LongInt) As LongInt
+Function AdvertisementArea__m_setConstraints_1__pO__xAdvertisementAreaConstraintsInterface(ByVal this_ As LongInt, ByVal p_advertisementConstraintsInterface As LongInt) As LongInt
     Dim l_advertisementConstraintsInterface As LongInt = p_advertisementConstraintsInterface
     AdvertisementArea__uset_advertisementAreaConstraintsInterface(this_, AdvertisementArea__uget_advertisementAreaConstraintsInterface(this_))
     Return 0

@@ -59,14 +59,14 @@ Function OpenGLESImageTranslate__s_getInstance_0() As LongInt
     Return OpenGLESImageTranslate__sget_instance()
     Return 0
 End Function
-Function OpenGLESImageTranslate__m_translate_4__pOODD(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_openGLESImage As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
+Function OpenGLESImageTranslate__m_translate_4__pOODD__xGL10_OpenGLESImage_float_float(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_openGLESImage As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
     Dim l_gl As LongInt = p_gl
     Dim l_openGLESImage As LongInt = p_openGLESImage
     Dim l_x As LongInt = p_x
     Dim l_y As LongInt = p_y
     Return 0
 End Function
-Function OpenGLESImageTranslate__m_translate2_2__pOO(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_openGLESImage As LongInt) As LongInt
+Function OpenGLESImageTranslate__m_translate2_2__pOO__xGL10_OpenGLESImage(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_openGLESImage As LongInt) As LongInt
     Dim l_gl As LongInt = p_gl
     Dim l_openGLESImage As LongInt = p_openGLESImage
     Return 0

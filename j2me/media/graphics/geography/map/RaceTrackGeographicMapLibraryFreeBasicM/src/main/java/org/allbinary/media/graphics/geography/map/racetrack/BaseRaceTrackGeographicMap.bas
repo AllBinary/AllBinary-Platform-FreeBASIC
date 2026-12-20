@@ -100,12 +100,12 @@ Function BaseRaceTrackGeographicMap__m_getRaceTrackInfo_0(ByVal this_ As LongInt
     Return BaseRaceTrackGeographicMap__uget_raceTrackInfo(this_)
     Return 0
 End Function
-Function BaseRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO(ByVal this_ As LongInt, ByVal p_aRaceTrackInfo As LongInt) As LongInt
+Function BaseRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO__xRaceTrackInfo(ByVal this_ As LongInt, ByVal p_aRaceTrackInfo As LongInt) As LongInt
     Dim l_aRaceTrackInfo As LongInt = p_aRaceTrackInfo
     BaseRaceTrackGeographicMap__uset_raceTrackInfo(this_, l_aRaceTrackInfo)
     Return 0
 End Function
-Function BaseRaceTrackGeographicMap__m_setMiniBasicGeographicMap_1__pO(ByVal this_ As LongInt, ByVal p_miniBasicGeographicMap As LongInt) As LongInt
+Function BaseRaceTrackGeographicMap__m_setMiniBasicGeographicMap_1__pO__xBasicGeographicMap(ByVal this_ As LongInt, ByVal p_miniBasicGeographicMap As LongInt) As LongInt
     Dim l_miniBasicGeographicMap As LongInt = p_miniBasicGeographicMap
     BaseRaceTrackGeographicMap__uset_miniGeographicMap(this_, l_miniBasicGeographicMap)
     Return 0
@@ -118,7 +118,7 @@ Function BaseRaceTrackGeographicMap__m_getRaceTrackData_0(ByVal this_ As LongInt
     Return BaseRaceTrackGeographicMap__uget_raceTrackData(this_)
     Return 0
 End Function
-Function BaseRaceTrackGeographicMap__m_setRaceTrackData_1__pO(ByVal this_ As LongInt, ByVal p_raceTrackData As LongInt) As LongInt
+Function BaseRaceTrackGeographicMap__m_setRaceTrackData_1__pO__xRaceTrackData(ByVal this_ As LongInt, ByVal p_raceTrackData As LongInt) As LongInt
     Dim l_raceTrackData As LongInt = p_raceTrackData
     BaseRaceTrackGeographicMap__uset_raceTrackData(this_, l_raceTrackData)
     Return 0
@@ -147,9 +147,9 @@ Function BaseRaceTrackGeographicMap__m_getCellTypeFromMapCellTypeInt_1__pI(ByVal
     Return BasicGeographicMap__m_getCellTypeFromMapCellTypeInt_1__hI(this_, l_cellTypeId)
     Return 0
 End Function
-Function BaseRaceTrackGeographicMap__m_getCellTypeAt_1__pO(ByVal this_ As LongInt, ByVal p_cellPosition As LongInt) As LongInt
+Function BaseRaceTrackGeographicMap__m_getCellTypeAt_1__pO__xGeographicMapCellPosition(ByVal this_ As LongInt, ByVal p_cellPosition As LongInt) As LongInt
     Dim l_cellPosition As LongInt = p_cellPosition
-    Return BasicGeographicMap__m_getCellTypeAt_1__hO(this_, l_cellPosition)
+    Return BasicGeographicMap__m_getCellTypeAt_1__hO__xGeographicMapCellPosition(this_, l_cellPosition)
     Return 0
 End Function
 Function BaseRaceTrackGeographicMap__m_getForegroundBasicColor_0(ByVal this_ As LongInt) As LongInt

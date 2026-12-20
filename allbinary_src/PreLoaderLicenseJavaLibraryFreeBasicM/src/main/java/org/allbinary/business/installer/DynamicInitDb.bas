@@ -34,7 +34,7 @@ Function DynamicInitDb__init_1(ByVal this_ As LongInt, ByVal p_abeClientInformat
         Return 0
     End If
     DynamicInitDb__initFields(this_)
-    jm_setHelper_1__hU(this_, InitDbHelperFactory__s_getInstance_1__hO(l_abeClientInformation))
+    jm_setHelper_1__hU(this_, InitDbHelperFactory__s_getInstance_1__hO__xAbeClientInformationInterface(l_abeClientInformation))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -57,7 +57,7 @@ Function DynamicInitDb__init_2(ByVal this_ As LongInt, ByVal p_abeClientInformat
         Return 0
     End If
     DynamicInitDb__initFields(this_)
-    jm_setHelper_1__hU(this_, InitDbHelperFactory__s_getInstance_2__hOO(l_abeClientInformation, l_databaseConnectionInfoInterface))
+    jm_setHelper_1__hU(this_, InitDbHelperFactory__s_getInstance_2__hOO__xAbeClientInformationInterface_DatabaseConnectionInfoInterface(l_abeClientInformation, l_databaseConnectionInfoInterface))
     If (jexc <> 0) Then
         Return 0
     End If

@@ -65,10 +65,10 @@ Function PressGameKeyEventHandler__new_0() As LongInt
     End If
     Return this_
 End Function
-Function PressGameKeyEventHandler__m_addListener_1__pO(ByVal this_ As LongInt, ByVal p_playerGameInput As LongInt) As LongInt
+Function PressGameKeyEventHandler__m_addListener_1__pO__xPlayerGameInput(ByVal this_ As LongInt, ByVal p_playerGameInput As LongInt) As LongInt
     Dim l_playerGameInput As LongInt = p_playerGameInput
-    If jt(jnot(jm_contains_1__hO(PressGameKeyEventHandler__uget_list(this_), l_playerGameInput))) Then
-        jm_add_1__hO(PressGameKeyEventHandler__uget_list(this_), l_playerGameInput)
+    If jt(jnot(jm_contains_1__hO__xPlayerGameInput(PressGameKeyEventHandler__uget_list(this_), l_playerGameInput))) Then
+        jm_add_1__hO__xPlayerGameInput(PressGameKeyEventHandler__uget_list(this_), l_playerGameInput)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -86,19 +86,19 @@ Function PressGameKeyEventHandler__m_removeAllListeners_0(ByVal this_ As LongInt
     End If
     Return 0
 End Function
-Function PressGameKeyEventHandler__m_removeListener_1__pO(ByVal this_ As LongInt, ByVal p_eventListenerInterface As LongInt) As LongInt
+Function PressGameKeyEventHandler__m_removeListener_1__pO__xEventListenerInterface(ByVal this_ As LongInt, ByVal p_eventListenerInterface As LongInt) As LongInt
     Dim l_eventListenerInterface As LongInt = p_eventListenerInterface
-    jm_remove_1__hO(PressGameKeyEventHandler__uget_list(this_), l_eventListenerInterface)
+    jm_remove_1__hO__xEventListenerInterface(PressGameKeyEventHandler__uget_list(this_), l_eventListenerInterface)
     If (jexc <> 0) Then
         Return 0
     End If
-    BasicEventHandler__m_removeListener_1__hO(this_, l_eventListenerInterface)
+    BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this_, l_eventListenerInterface)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function PressGameKeyEventHandler__m_fireEvent_1__pO(ByVal this_ As LongInt, ByVal p_eventObject As LongInt) As LongInt
+Function PressGameKeyEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject(ByVal this_ As LongInt, ByVal p_eventObject As LongInt) As LongInt
     Dim l_eventObject As LongInt = p_eventObject
     Scope
         Dim l_index As LongInt = jm_size_0(PressGameKeyEventHandler__uget_list(this_))
@@ -113,7 +113,7 @@ Function PressGameKeyEventHandler__m_fireEvent_1__pO(ByVal this_ As LongInt, ByV
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                jm_onPressGameKeyEvent_1__hO(l_playerGameInput, l_eventObject)
+                jm_onPressGameKeyEvent_1__hO__xGameKeyEvent(l_playerGameInput, l_eventObject)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -135,17 +135,17 @@ Function PressGameKeyEventHandler__m_fireEvent_1__pO(ByVal this_ As LongInt, ByV
     If (jexc <> 0) Then
         Return 0
     End If
-    BasicEventHandler__m_fireEvent_1__hO(this_, l_eventObject)
+    BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(this_, l_eventObject)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function PressGameKeyEventHandler__m_process_2__pOO(ByVal this_ As LongInt, ByVal p_eventObject As LongInt, ByVal p_eventListenerInterface As LongInt) As LongInt
+Function PressGameKeyEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface(ByVal this_ As LongInt, ByVal p_eventObject As LongInt, ByVal p_eventListenerInterface As LongInt) As LongInt
     Dim l_eventObject As LongInt = p_eventObject
     Dim l_eventListenerInterface As LongInt = p_eventListenerInterface
     Dim l_pressGameKeyEventListenerInterface As LongInt = (l_eventListenerInterface)
-    jm_onPressGameKeyEvent_1__hO(l_pressGameKeyEventListenerInterface, l_eventObject)
+    jm_onPressGameKeyEvent_1__hO__xGameKeyEvent(l_pressGameKeyEventListenerInterface, l_eventObject)
     If (jexc <> 0) Then
         Return 0
     End If

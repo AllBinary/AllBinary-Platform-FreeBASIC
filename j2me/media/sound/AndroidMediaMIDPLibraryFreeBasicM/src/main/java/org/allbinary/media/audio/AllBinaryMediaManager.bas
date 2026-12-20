@@ -96,7 +96,7 @@ Function AllBinaryMediaManager__s_init_1__pO(ByVal p_soundsFactoryInterface As L
     If (jexc <> 0) Then
         Return 0
     End If
-    AllBinaryMediaManager__s_shutdown_1__hO(l_soundsFactoryInterface)
+    AllBinaryMediaManager__s_shutdown_1__hO__xSoundsFactoryInterface(l_soundsFactoryInterface)
     If (jexc <> 0) Then
         Return 0
     End If

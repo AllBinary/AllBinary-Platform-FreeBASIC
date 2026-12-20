@@ -64,7 +64,7 @@ Function StreetAddress__init_1(ByVal this_ As LongInt, ByVal p_node As LongInt) 
     If (jexc <> 0) Then
         Return 0
     End If
-    StreetAddress__uset_name(this_, DomNodeHelper__s_getTextNodeValue_1__hO(l_nameNode))
+    StreetAddress__uset_name(this_, DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_nameNode))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -72,7 +72,7 @@ Function StreetAddress__init_1(ByVal this_ As LongInt, ByVal p_node As LongInt) 
     If (jexc <> 0) Then
         Return 0
     End If
-    StreetAddress__uset_street(this_, DomNodeHelper__s_getTextNodeValue_1__hO(l_streetNode))
+    StreetAddress__uset_street(this_, DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_streetNode))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -80,7 +80,7 @@ Function StreetAddress__init_1(ByVal this_ As LongInt, ByVal p_node As LongInt) 
     If (jexc <> 0) Then
         Return 0
     End If
-    StreetAddress__uset_city(this_, DomNodeHelper__s_getTextNodeValue_1__hO(l_cityNode))
+    StreetAddress__uset_city(this_, DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_cityNode))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -88,7 +88,7 @@ Function StreetAddress__init_1(ByVal this_ As LongInt, ByVal p_node As LongInt) 
     If (jexc <> 0) Then
         Return 0
     End If
-    StreetAddress__uset_state(this_, DomNodeHelper__s_getTextNodeValue_1__hO(l_stateNode))
+    StreetAddress__uset_state(this_, DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_stateNode))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -96,7 +96,7 @@ Function StreetAddress__init_1(ByVal this_ As LongInt, ByVal p_node As LongInt) 
     If (jexc <> 0) Then
         Return 0
     End If
-    StreetAddress__uset_code(this_, DomNodeHelper__s_getTextNodeValue_1__hO(l_codeNode))
+    StreetAddress__uset_code(this_, DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_codeNode))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -104,7 +104,7 @@ Function StreetAddress__init_1(ByVal this_ As LongInt, ByVal p_node As LongInt) 
     If (jexc <> 0) Then
         Return 0
     End If
-    StreetAddress__uset_country(this_, DomNodeHelper__s_getTextNodeValue_1__hO(l_countryNode))
+    StreetAddress__uset_country(this_, DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_countryNode))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -497,14 +497,14 @@ Function StreetAddress__m_toValidationInfoDoc_0(ByVal this_ As LongInt) As LongI
     Return 0
     Return 0
 End Function
-Function StreetAddress__m_toValidationInfoNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function StreetAddress__m_toValidationInfoNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Do
         Dim l_node As LongInt = jm_createElement_1__hS(l_document, StreetAddressData__sget_FORM())
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_appendChild_1__hO(l_node, jm_toXmlNode_1__hO(this_, l_document))
+        jm_appendChild_1__hO(l_node, jm_toXmlNode_1__hO__xDocument(this_, l_document))
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -567,7 +567,7 @@ Function StreetAddress__m_toHashMap_0(ByVal this_ As LongInt) As LongInt
     Return l_hashMap
     Return 0
 End Function
-Function StreetAddress__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function StreetAddress__m_toXmlNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Dim l_stringUtil As LongInt = StringUtil__s_getInstance_0()
     If (jexc <> 0) Then
@@ -592,12 +592,12 @@ Function StreetAddress__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_docume
     End If
     Scope
         Dim l_i As LongInt = 0
-        Dim jfirst_N77957 As Boolean = True
+        Dim jfirst_N79255 As Boolean = True
         Do
-            If (Not jfirst_N77957) Then
+            If (Not jfirst_N79255) Then
                 l_i = ji((l_i + 1))
             End If
-            jfirst_N77957 = False
+            jfirst_N79255 = False
             If (Not jt(jb((l_i < l_size)))) Then
                 Exit Do
             End If
@@ -605,11 +605,11 @@ Function StreetAddress__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_docume
             If (jexc <> 0) Then
                 Exit Do
             End If
-            Dim l_value As LongInt = jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_hashMap, l_name))
+            Dim l_value As LongInt = jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_hashMap, l_name))
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, l_name, l_value))
+            jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, l_name, l_value))
             If (jexc <> 0) Then
                 Exit Do
             End If

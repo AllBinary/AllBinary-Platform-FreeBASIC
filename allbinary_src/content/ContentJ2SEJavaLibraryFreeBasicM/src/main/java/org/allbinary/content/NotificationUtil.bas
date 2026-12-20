@@ -64,7 +64,7 @@ Function NotificationUtil__s_getInstance_0() As LongInt
     Return NotificationUtil__sget_SINGLETON()
     Return 0
 End Function
-Function NotificationUtil__m_notify_3__pOSS(ByVal this_ As LongInt, ByVal p_command As LongInt, ByVal p_resource As LongInt, ByVal p_message As LongInt) As LongInt
+Function NotificationUtil__m_notify_3__pOSS__xCommand_String_String(ByVal this_ As LongInt, ByVal p_command As LongInt, ByVal p_resource As LongInt, ByVal p_message As LongInt) As LongInt
     Dim l_command As LongInt = p_command
     Dim l_resource As LongInt = p_resource
     Dim l_message As LongInt = p_message
@@ -72,7 +72,7 @@ Function NotificationUtil__m_notify_3__pOSS(ByVal this_ As LongInt, ByVal p_comm
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_intent As LongInt = jm_getIntent_1__hO(CommandUriAction__s_getInstance_0(), l_command)
+    Dim l_intent As LongInt = jm_getIntent_1__hO__xCommand(CommandUriAction__s_getInstance_0(), l_command)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -84,15 +84,15 @@ Function NotificationUtil__m_notify_3__pOSS(ByVal this_ As LongInt, ByVal p_comm
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_pendingIntent As LongInt = PendingIntent__s_getActivity_4__hOIOI(l_context, 0, l_intent, 0)
+    Dim l_pendingIntent As LongInt = PendingIntent__s_getActivity_4__hOIOI__xContext_int_Intent_int(l_context, 0, l_intent, 0)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setLatestEventInfo_4__hOSSO(l_notification, l_context, jm_getLabel_0(l_command), l_message, l_pendingIntent)
+    jm_setLatestEventInfo_4__hOSSO__xContext_String_String_PendingIntent(l_notification, l_context, jm_getLabel_0(l_command), l_message, l_pendingIntent)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_notify_2__hIO(NotificationUtil__uget_notificationManager(this_), jm_hashCode_1__hO(TsUtil__s_getInstance_0(), l_command), l_notification)
+    jm_notify_2__hIO__xint_Notification(NotificationUtil__uget_notificationManager(this_), jm_hashCode_1__hO__xCommand(TsUtil__s_getInstance_0(), l_command), l_notification)
     If (jexc <> 0) Then
         Return 0
     End If

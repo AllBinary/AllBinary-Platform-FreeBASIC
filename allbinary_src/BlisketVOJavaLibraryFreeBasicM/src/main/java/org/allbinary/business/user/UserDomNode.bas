@@ -47,7 +47,7 @@ Function UserDomNode__new_1(ByVal p_dataMappingInterface As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function UserDomNode__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function UserDomNode__m_toXmlNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Dim l_EMPTY_STRING As LongInt = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
     If (jexc <> 0) Then
@@ -69,7 +69,7 @@ Function UserDomNode__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document
     If (jexc <> 0) Then
         Return 0
     End If
-    Return ModDomHelper__s_createNameValueNodes_3__hOSO(l_document, UserData__sget_NAME(), l_hashMap)
+    Return ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap(l_document, UserData__sget_NAME(), l_hashMap)
     Return 0
 End Function
 Function UserDomNode__m_toXmlDoc_0(ByVal this_ As LongInt) As LongInt

@@ -58,14 +58,14 @@ Function BillingAddressView__m_getRequest_0(ByVal this_ As LongInt) As LongInt
     Return BillingAddressView__uget_request(this_)
     Return 0
 End Function
-Function BillingAddressView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function BillingAddressView__m_toXmlNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Do
         Dim l_formNode As LongInt = jm_createElement_1__hS(l_document, StreetAddressData__sget_FORM())
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_appendChild_1__hU(l_formNode, jm_toXmlNode_1__hO(BillingAddressView__uget_streetAddress(this_), l_document))
+        jm_appendChild_1__hU(l_formNode, jm_toXmlNode_1__hO__xDocument(BillingAddressView__uget_streetAddress(this_), l_document))
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -92,11 +92,11 @@ Function BillingAddressView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_d
     Return 0
 End Function
 Function BillingAddressView__m_addDomNodeInterfaces_0(ByVal this_ As LongInt) As LongInt
-    jm_addDomNodeInterface_1__hO(this_, this_)
+    jm_addDomNodeInterface_1__hO__xDomNodeInterface(this_, this_)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addDomNodeInterface_1__hO(this_, StatesView__new_0())
+    jm_addDomNodeInterface_1__hO__xDomNodeInterface(this_, StatesView__new_0())
     If (jexc <> 0) Then
         Return 0
     End If

@@ -105,7 +105,7 @@ Function AllMotionRecognizer__m_processStartMotionEvent_4__pIIII(ByVal this_ As 
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_processPressedMotionEvent_3__hOII(AllMotionRecognizer__uget_motionGestureRecognizer(this_), l_point, l_deviceId, l_modifiers)
+        jm_processPressedMotionEvent_3__hOII__xCustomGPoint_int_int(AllMotionRecognizer__uget_motionGestureRecognizer(this_), l_point, l_deviceId, l_modifiers)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -132,7 +132,7 @@ Function AllMotionRecognizer__m_processEndMotionEvent_4__pIIII(ByVal this_ As Lo
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_processReleasedMotionEvent_3__hOII(AllMotionRecognizer__uget_motionGestureRecognizer(this_), l_point, l_deviceId, l_modifiers)
+        jm_processReleasedMotionEvent_3__hOII__xCustomGPoint_int_int(AllMotionRecognizer__uget_motionGestureRecognizer(this_), l_point, l_deviceId, l_modifiers)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -166,7 +166,7 @@ Function AllMotionRecognizer__m_processDraggedMotionEvent_4__pIIII(ByVal this_ A
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_processDraggedMotionEvent_3__hOII(AllMotionRecognizer__uget_motionGestureRecognizer(this_), l_point, l_deviceId, l_modifiers)
+        jm_processDraggedMotionEvent_3__hOII__xCustomGPoint_int_int(AllMotionRecognizer__uget_motionGestureRecognizer(this_), l_point, l_deviceId, l_modifiers)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -193,7 +193,7 @@ Function AllMotionRecognizer__m_processMovedMotionEvent_4__pIIII(ByVal this_ As 
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_processMovedMotionEvent_3__hOII(AllMotionRecognizer__uget_motionGestureRecognizer(this_), l_point, l_deviceId, l_modifiers)
+        jm_processMovedMotionEvent_3__hOII__xCustomGPoint_int_int(AllMotionRecognizer__uget_motionGestureRecognizer(this_), l_point, l_deviceId, l_modifiers)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -217,7 +217,7 @@ Function AllMotionRecognizer__m_processScrolledMotionEvent_4__pIIII(ByVal this_ 
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_processScrolledMotionEvent_3__hOII(AllMotionRecognizer__uget_motionGestureRecognizer(this_), l_point, l_deviceId, l_modifiers)
+    jm_processScrolledMotionEvent_3__hOII__xCustomGPoint_int_int(AllMotionRecognizer__uget_motionGestureRecognizer(this_), l_point, l_deviceId, l_modifiers)
     If (jexc <> 0) Then
         Return 0
     End If

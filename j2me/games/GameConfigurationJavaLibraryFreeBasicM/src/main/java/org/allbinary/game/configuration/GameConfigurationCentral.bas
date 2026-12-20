@@ -139,7 +139,7 @@ Function GameConfigurationCentral__new_0() As LongInt
     End If
     Return this_
 End Function
-Function GameConfigurationCentral__m_load_1__pO(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt) As LongInt
+Function GameConfigurationCentral__m_load_1__pO__xAbeClientInformationInterface(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt) As LongInt
     Dim l_abeClientInformation As LongInt = p_abeClientInformation
     Dim l_commonStrings As LongInt = CommonStrings__s_getInstance_0()
     If (jexc <> 0) Then
@@ -158,7 +158,7 @@ Function GameConfigurationCentral__m_load_1__pO(ByVal this_ As LongInt, ByVal p_
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_loadAll_1__hO(l_keyValuePersistance, l_abeClientInformation)
+        jm_loadAll_1__hO__xAbeClientInformationInterface(l_keyValuePersistance, l_abeClientInformation)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -175,7 +175,7 @@ Function GameConfigurationCentral__m_load_1__pO(ByVal this_ As LongInt, ByVal p_
             If (jexc <> 0) Then
                 Exit Do
             End If
-            Dim l_value As LongInt = jm_get_1__hO(l_hashtable, l_anyType)
+            Dim l_value As LongInt = jm_get_1__hO__xAny(l_hashtable, l_anyType)
             If (jexc <> 0) Then
                 Exit Do
             End If

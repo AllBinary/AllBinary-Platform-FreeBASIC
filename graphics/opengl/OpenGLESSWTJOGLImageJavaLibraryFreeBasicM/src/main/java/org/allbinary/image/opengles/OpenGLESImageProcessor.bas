@@ -59,7 +59,7 @@ Function OpenGLESImageProcessor__s_getInstance_0() As LongInt
     Return OpenGLESImageProcessor__sget_instance()
     Return 0
 End Function
-Function OpenGLESImageProcessor__m_translate_3__pODD(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_translateX As LongInt, ByVal p_translateY As LongInt) As LongInt
+Function OpenGLESImageProcessor__m_translate_3__pODD__xGL10_float_float(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_translateX As LongInt, ByVal p_translateY As LongInt) As LongInt
     Dim l_gl As LongInt = p_gl
     Dim l_translateX As LongInt = p_translateX
     Dim l_translateY As LongInt = p_translateY
@@ -69,7 +69,7 @@ Function OpenGLESImageProcessor__m_translate_3__pODD(ByVal this_ As LongInt, ByV
     End If
     Return 0
 End Function
-Function OpenGLESImageProcessor__m_rotate_2__pOD(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_angle As LongInt) As LongInt
+Function OpenGLESImageProcessor__m_rotate_2__pOD__xGL10_float(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_angle As LongInt) As LongInt
     Dim l_gl As LongInt = p_gl
     Dim l_angle As LongInt = p_angle
     jm_glRotatef_4__hDIII(l_gl, jd((0.0 - jf(l_angle))), 0, 0, 1)
@@ -78,7 +78,7 @@ Function OpenGLESImageProcessor__m_rotate_2__pOD(ByVal this_ As LongInt, ByVal p
     End If
     Return 0
 End Function
-Function OpenGLESImageProcessor__m_scale_3__pODD(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_scaleX As LongInt, ByVal p_scaleY As LongInt) As LongInt
+Function OpenGLESImageProcessor__m_scale_3__pODD__xGL10_float_float(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_scaleX As LongInt, ByVal p_scaleY As LongInt) As LongInt
     Dim l_gl As LongInt = p_gl
     Dim l_scaleX As LongInt = p_scaleX
     Dim l_scaleY As LongInt = p_scaleY
@@ -88,7 +88,7 @@ Function OpenGLESImageProcessor__m_scale_3__pODD(ByVal this_ As LongInt, ByVal p
     End If
     Return 0
 End Function
-Function OpenGLESImageProcessor__m_colorMask_5__pODDDD(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_red As LongInt, ByVal p_green As LongInt, ByVal p_blue As LongInt, ByVal p_alpha As LongInt) As LongInt
+Function OpenGLESImageProcessor__m_colorMask_5__pODDDD__xGL10_float_float_float_float(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_red As LongInt, ByVal p_green As LongInt, ByVal p_blue As LongInt, ByVal p_alpha As LongInt) As LongInt
     Dim l_gl As LongInt = p_gl
     Dim l_red As LongInt = p_red
     Dim l_green As LongInt = p_green

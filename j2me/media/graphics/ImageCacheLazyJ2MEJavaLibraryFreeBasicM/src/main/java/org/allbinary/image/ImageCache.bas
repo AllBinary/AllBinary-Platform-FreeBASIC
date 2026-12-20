@@ -180,7 +180,7 @@ Function ImageCache__m_firstProcess_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function ImageCache__m_addListener_1__pO(ByVal this_ As LongInt, ByVal p_renderer As LongInt) As LongInt
+Function ImageCache__m_addListener_1__pO__xAny(ByVal this_ As LongInt, ByVal p_renderer As LongInt) As LongInt
     Dim l_renderer As LongInt = p_renderer
     Return 0
 End Function
@@ -228,8 +228,8 @@ Function ImageCache__m_loadImageForAnimation_0(ByVal this_ As LongInt) As LongIn
                     If (jexc <> 0) Then
                         Return 0
                     End If
-                    If jt(jm_loadImageForLazyAnimation_1__hO(this_, l_lazyImageRotationAnimation)) Then
-                        jm_remove_1__hO(ImageCache__uget_loadAfterList(this_), l_lazyImageRotationAnimation)
+                    If jt(jm_loadImageForLazyAnimation_1__hO__xLazyImageRotationAnimation(this_, l_lazyImageRotationAnimation)) Then
+                        jm_remove_1__hO__xLazyImageRotationAnimation(ImageCache__uget_loadAfterList(this_), l_lazyImageRotationAnimation)
                         If (jexc <> 0) Then
                             Return 0
                         End If
@@ -240,8 +240,8 @@ Function ImageCache__m_loadImageForAnimation_0(ByVal this_ As LongInt) As LongIn
                 If (jexc <> 0) Then
                     Return 0
                 End If
-                If jt(jm_loadImageForLazyAnimation_1__hO(this_, l_lazyImageRotationAnimation)) Then
-                    jm_remove_1__hO(ImageCache__uget_loadSoonList(this_), l_lazyImageRotationAnimation)
+                If jt(jm_loadImageForLazyAnimation_1__hO__xLazyImageRotationAnimation(this_, l_lazyImageRotationAnimation)) Then
+                    jm_remove_1__hO__xLazyImageRotationAnimation(ImageCache__uget_loadSoonList(this_), l_lazyImageRotationAnimation)
                     If (jexc <> 0) Then
                         Return 0
                     End If
@@ -254,15 +254,15 @@ Function ImageCache__m_loadImageForAnimation_0(ByVal this_ As LongInt) As LongIn
             Return 0
         End If
     End Scope
-    If jt(jm_loadImageForLazyAnimation_1__hO(this_, l_lazyImageRotationAnimation)) Then
+    If jt(jm_loadImageForLazyAnimation_1__hO__xLazyImageRotationAnimation(this_, l_lazyImageRotationAnimation)) Then
         Scope
-            jm_remove_1__hO(ImageCache__uget_loadNowList(this_), l_lazyImageRotationAnimation)
+            jm_remove_1__hO__xLazyImageRotationAnimation(ImageCache__uget_loadNowList(this_), l_lazyImageRotationAnimation)
             If (jexc <> 0) Then
                 Return 0
             End If
         End Scope
         If jt(jb((jgetf_layoutIndex(l_lazyImageRotationAnimation) <> 0))) Then
-            Dim l_list As LongInt = jm_getAssociated_1__hO(this_, l_lazyImageRotationAnimation)
+            Dim l_list As LongInt = jm_getAssociated_1__hO__xLazyImageRotationAnimation(this_, l_lazyImageRotationAnimation)
             If (jexc <> 0) Then
                 Return 0
             End If
@@ -272,7 +272,7 @@ Function ImageCache__m_loadImageForAnimation_0(ByVal this_ As LongInt) As LongIn
                     Return 0
                 End If
                 If jt(jb((l_size > 0))) Then
-                    jm_addAllList_1__hO(ImageCache__uget_loadSoonList(this_), l_list)
+                    jm_addAllList_1__hO__xBasicArrayList(ImageCache__uget_loadSoonList(this_), l_list)
                     If (jexc <> 0) Then
                         Return 0
                     End If
@@ -352,7 +352,7 @@ Function ImageCache__m_loadRemainingAnimations_0(ByVal this_ As LongInt) As Long
             End If
         End Scope
         If jt(jb((l_lazyImageRotationAnimation <> 0))) Then
-            jm_loadImageForLazyAnimation_1__hO(this_, l_lazyImageRotationAnimation)
+            jm_loadImageForLazyAnimation_1__hO__xLazyImageRotationAnimation(this_, l_lazyImageRotationAnimation)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -363,13 +363,13 @@ Function ImageCache__m_loadRemainingAnimations_0(ByVal this_ As LongInt) As Long
     End If
     Return 0
 End Function
-Function ImageCache__m_loadImageForLazyAnimation_1__pO(ByVal this_ As LongInt, ByVal p_lazyImageRotationAnimation As LongInt) As LongInt
+Function ImageCache__m_loadImageForLazyAnimation_1__pO__xLazyImageRotationAnimation(ByVal this_ As LongInt, ByVal p_lazyImageRotationAnimation As LongInt) As LongInt
     Dim l_lazyImageRotationAnimation As LongInt = p_lazyImageRotationAnimation
     Dim l_image As LongInt = jm_getImage_0(jgetf_animationInterfaceFactoryInterface(l_lazyImageRotationAnimation))
     If (jexc <> 0) Then
         Return 0
     End If
-    If jt(jm_loadImage_1__hO(this_, l_image)) Then
+    If jt(jm_loadImage_1__hO__xImage(this_, l_image)) Then
         jm_setRealAnimation_0(l_lazyImageRotationAnimation)
         If (jexc <> 0) Then
             Return 0
@@ -390,13 +390,13 @@ Function ImageCache__m_loadNextImage_0(ByVal this_ As LongInt) As LongInt
             Return 0
         End If
     End Scope
-    jm_loadImage_1__hO(this_, l_image)
+    jm_loadImage_1__hO__xImage(this_, l_image)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function ImageCache__m_loadImage_1__pO(ByVal this_ As LongInt, ByVal p_image As LongInt) As LongInt
+Function ImageCache__m_loadImage_1__pO__xImage(ByVal this_ As LongInt, ByVal p_image As LongInt) As LongInt
     Dim l_image As LongInt = p_image
     If jt(jm_isReady_0(l_image)) Then
         Return 1
@@ -418,7 +418,7 @@ Function ImageCache__m_loadImage_1__pO(ByVal this_ As LongInt, ByVal p_image As 
                 Return 0
             End If
             If jt(jm_isReady_0(l_image2)) Then
-                jm_init_2__hOO(this_, l_image, l_image2)
+                jm_init_2__hOO__xImage_Image(this_, l_image, l_image2)
                 If (jexc <> 0) Then
                     Return 0
                 End If
@@ -434,7 +434,7 @@ Function ImageCache__m_loadImage_1__pO(ByVal this_ As LongInt, ByVal p_image As 
     Return 0
     Return 0
 End Function
-Function ImageCache__m_init_2__pOO(ByVal this_ As LongInt, ByVal p_image As LongInt, ByVal p_image2 As LongInt) As LongInt
+Function ImageCache__m_init_2__pOO__xImage_Image(ByVal this_ As LongInt, ByVal p_image As LongInt, ByVal p_image2 As LongInt) As LongInt
     Dim l_image As LongInt = p_image
     Dim l_image2 As LongInt = p_image2
     jm_init_1__hU(l_image, jm_getImage_0(l_image2))
@@ -449,7 +449,7 @@ Function ImageCache__m_creatImage_1__pS(ByVal this_ As LongInt, ByVal p_key As L
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_image As LongInt = jm_createImageFromInputStream_1__hO(ImageFactory__s_getInstance_0(), l_inputStream)
+    Dim l_image As LongInt = jm_createImageFromInputStream_1__hO__xInputStream(ImageFactory__s_getInstance_0(), l_inputStream)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -498,7 +498,7 @@ Function ImageCache__m_get_3__pSII(ByVal this_ As LongInt, ByVal p_caller As Lon
                 End If
                 ImageCache__uset_nextIndex(this_, ji((ImageCache__uget_nextIndex(this_) + 1)))
             End If
-            jm_add_1__hO(jr_aget(ImageCache__uget_listOfList(this_), l_foundIndex), l_image)
+            jm_add_1__hO__xImage(jr_aget(ImageCache__uget_listOfList(this_), l_foundIndex), l_image)
             If (jexc <> 0) Then
                 Return 0
             End If
@@ -507,16 +507,16 @@ Function ImageCache__m_get_3__pSII(ByVal this_ As LongInt, ByVal p_caller As Lon
     Return l_image
     Return 0
 End Function
-Function ImageCache__m_getWithKey_1__pO(ByVal this_ As LongInt, ByVal p_key As LongInt) As LongInt
+Function ImageCache__m_getWithKey_1__pO__xAny(ByVal this_ As LongInt, ByVal p_key As LongInt) As LongInt
     Dim l_key As LongInt = p_key
-    Dim l_image As LongInt = jm_getImage_1__hO(this_, l_key)
+    Dim l_image As LongInt = jm_getImage_1__hO__xAny(this_, l_key)
     If (jexc <> 0) Then
         Return 0
     End If
     If jt(jb((l_image = NullImage__sget_NULL_IMAGE()))) Then
         Dim l_inputStream As LongInt = 0
         Do
-            l_image = jm_createImageFromInputStream_2__hOO(this_, l_key, l_inputStream)
+            l_image = jm_createImageFromInputStream_2__hOO__xAny_InputStream(this_, l_key, l_inputStream)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -529,7 +529,7 @@ Function ImageCache__m_getWithKey_1__pO(ByVal this_ As LongInt, ByVal p_key As L
             If (jexc <> 0) Then
                 Return 0
             End If
-            jm_putF_3__hSOS(ImageCache__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(!"InputStream: ")), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_inputStream))), this_, jgetf_GET(ImageCache__uget_commonStrings(this_)))
+            jm_putF_3__hSOS(ImageCache__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(!"InputStream: ")), jm_toString_1__hO__xInputStream(StringUtil__s_getInstance_0(), l_inputStream))), this_, jgetf_GET(ImageCache__uget_commonStrings(this_)))
             If (jexc <> 0) Then
                 Return 0
             End If
@@ -549,7 +549,7 @@ Function ImageCache__m_getWithKey_1__pO(ByVal this_ As LongInt, ByVal p_key As L
             If (jexc <> 0) Then
                 Return 0
             End If
-            l_image = jm_createImageFromInputStream_2__hOO(this_, l_key, l_inputStream)
+            l_image = jm_createImageFromInputStream_2__hOO__xAny_InputStream(this_, l_key, l_inputStream)
             If (jexc <> 0) Then
                 Return 0
             End If
@@ -557,7 +557,7 @@ Function ImageCache__m_getWithKey_1__pO(ByVal this_ As LongInt, ByVal p_key As L
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_put_2__hOO(ImageCache__uget_hashtable(this_), l_key, l_image)
+        jm_put_2__hOO__xAny_Image(ImageCache__uget_hashtable(this_), l_key, l_image)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -565,7 +565,7 @@ Function ImageCache__m_getWithKey_1__pO(ByVal this_ As LongInt, ByVal p_key As L
     Return l_image
     Return 0
 End Function
-Function ImageCache__m_getIndex_1__pO(ByVal this_ As LongInt, ByVal p_key As LongInt) As LongInt
+Function ImageCache__m_getIndex_1__pO__xAny(ByVal this_ As LongInt, ByVal p_key As LongInt) As LongInt
     Dim l_key As LongInt = p_key
     Dim l_gdResources As LongInt = GDResources__s_getInstance_0()
     If (jexc <> 0) Then
@@ -575,12 +575,12 @@ Function ImageCache__m_getIndex_1__pO(ByVal this_ As LongInt, ByVal p_key As Lon
     Dim l_size As LongInt = jr_alen(l_resourceStringArray)
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N99331 As Boolean = True
+        Dim jfirst_N99486 As Boolean = True
         Do
-            If (Not jfirst_N99331) Then
+            If (Not jfirst_N99486) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N99331 = False
+            jfirst_N99486 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -592,7 +592,7 @@ Function ImageCache__m_getIndex_1__pO(ByVal this_ As LongInt, ByVal p_key As Lon
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_putF_3__hSOS(ImageCache__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(!"unable to find key: ")), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_key))), this_, jgetf_RUN(ImageCache__uget_commonStrings(this_)))
+    jm_putF_3__hSOS(ImageCache__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(!"unable to find key: ")), jm_toString_1__hO__xAny(StringUtil__s_getInstance_0(), l_key))), this_, jgetf_RUN(ImageCache__uget_commonStrings(this_)))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -602,7 +602,7 @@ Function ImageCache__m_getIndex_1__pO(ByVal this_ As LongInt, ByVal p_key As Lon
     End If
     Return 0
 End Function
-Function ImageCache__m_createImageFromInputStream_2__pOO(ByVal this_ As LongInt, ByVal p_key As LongInt, ByVal p_inputStream As LongInt) As LongInt
+Function ImageCache__m_createImageFromInputStream_2__pOO__xAny_InputStream(ByVal this_ As LongInt, ByVal p_key As LongInt, ByVal p_inputStream As LongInt) As LongInt
     Dim l_key As LongInt = p_key
     Dim l_inputStream As LongInt = p_inputStream
     Dim l_gdLazyResources As LongInt = GDLazyResources__s_getInstance_0()
@@ -613,17 +613,17 @@ Function ImageCache__m_createImageFromInputStream_2__pOO(ByVal this_ As LongInt,
     Dim l_size As LongInt = jr_alen(l_resourceStringArray)
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N99803 As Boolean = True
+        Dim jfirst_N99958 As Boolean = True
         Do
-            If (Not jfirst_N99803) Then
+            If (Not jfirst_N99958) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N99803 = False
+            jfirst_N99958 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
             If jt(jb((l_key = jr_aget(l_resourceStringArray, l_index)))) Then
-                Return jm_creatImage_1__hO(this_, l_key)
+                Return jm_creatImage_1__hO__xString(this_, l_key)
             End If
         Loop
     End Scope
@@ -634,7 +634,7 @@ Function ImageCache__m_createImageFromInputStream_2__pOO(ByVal this_ As LongInt,
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_index As LongInt = jm_getIndex_1__hO(this_, l_key)
+    Dim l_index As LongInt = jm_getIndex_1__hO__xAny(this_, l_key)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -646,12 +646,12 @@ Function ImageCache__m_createImageFromInputStream_2__pOO(ByVal this_ As LongInt,
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_image As LongInt = jm_createImageLater_3__hOII(this_, l_key, l_width, l_height)
+    Dim l_image As LongInt = jm_createImageLater_3__hOII__xString_int_int(this_, l_key, l_width, l_height)
     If (jexc <> 0) Then
         Return 0
     End If
     Scope
-        jm_add_1__hO(ImageCache__uget_loadList(this_), l_image)
+        jm_add_1__hO__xImage(ImageCache__uget_loadList(this_), l_image)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -666,7 +666,7 @@ Function ImageCache__m_createImageLater_3__pSII(ByVal this_ As LongInt, ByVal p_
     Return Image__s_createImageLater_3__hSII(l_key, l_width, l_height)
     Return 0
 End Function
-Function ImageCache__m_getAssociated_1__pO(ByVal this_ As LongInt, ByVal p_lazyImageRotationAnimation As LongInt) As LongInt
+Function ImageCache__m_getAssociated_1__pO__xLazyImageRotationAnimation(ByVal this_ As LongInt, ByVal p_lazyImageRotationAnimation As LongInt) As LongInt
     Dim l_lazyImageRotationAnimation As LongInt = p_lazyImageRotationAnimation
     Dim l_list As LongInt = BasicArrayListD__new_0()
     If (jexc <> 0) Then
@@ -680,12 +680,12 @@ Function ImageCache__m_getAssociated_1__pO(ByVal this_ As LongInt, ByVal p_lazyI
         End If
         Scope
             Dim l_index As LongInt = 0
-            Dim jfirst_N100697 As Boolean = True
+            Dim jfirst_N100852 As Boolean = True
             Do
-                If (Not jfirst_N100697) Then
+                If (Not jfirst_N100852) Then
                     l_index = ji((l_index + 1))
                 End If
-                jfirst_N100697 = False
+                jfirst_N100852 = False
                 If (Not jt(jb((l_index < l_size)))) Then
                     Exit Do
                 End If
@@ -694,7 +694,7 @@ Function ImageCache__m_getAssociated_1__pO(ByVal this_ As LongInt, ByVal p_lazyI
                     Exit Do
                 End If
                 If jt(jb((jgetf_instanceId(l_lazyImageRotationAnimation2) = jgetf_instanceId(l_lazyImageRotationAnimation)))) Then
-                    jm_add_1__hO(l_list, l_lazyImageRotationAnimation2)
+                    jm_add_1__hO__xLazyImageRotationAnimation(l_list, l_lazyImageRotationAnimation2)
                     If (jexc <> 0) Then
                         Exit Do
                     End If
@@ -710,12 +710,12 @@ Function ImageCache__m_getAssociated_1__pO(ByVal this_ As LongInt, ByVal p_lazyI
         End If
         Scope
             Dim l_index As LongInt = 0
-            Dim jfirst_N100955 As Boolean = True
+            Dim jfirst_N101110 As Boolean = True
             Do
-                If (Not jfirst_N100955) Then
+                If (Not jfirst_N101110) Then
                     l_index = ji((l_index + 1))
                 End If
-                jfirst_N100955 = False
+                jfirst_N101110 = False
                 If (Not jt(jb((l_index < l_size2)))) Then
                     Exit Do
                 End If
@@ -732,26 +732,26 @@ Function ImageCache__m_getAssociated_1__pO(ByVal this_ As LongInt, ByVal p_lazyI
     Return l_list
     Return 0
 End Function
-Function ImageCache__m_add_1__pO(ByVal this_ As LongInt, ByVal p_lazyImageRotationAnimation As LongInt) As LongInt
+Function ImageCache__m_add_1__pO__xLazyImageRotationAnimation(ByVal this_ As LongInt, ByVal p_lazyImageRotationAnimation As LongInt) As LongInt
     Dim l_lazyImageRotationAnimation As LongInt = p_lazyImageRotationAnimation
     Scope
-        jm_add_1__hO(ImageCache__uget_loadAfterList(this_), l_lazyImageRotationAnimation)
+        jm_add_1__hO__xLazyImageRotationAnimation(ImageCache__uget_loadAfterList(this_), l_lazyImageRotationAnimation)
         If (jexc <> 0) Then
             Return 0
         End If
     End Scope
     Return 0
 End Function
-Function ImageCache__m_insertFirst_1__pO(ByVal this_ As LongInt, ByVal p_lazyImageRotationAnimation As LongInt) As LongInt
+Function ImageCache__m_insertFirst_1__pO__xLazyImageRotationAnimation(ByVal this_ As LongInt, ByVal p_lazyImageRotationAnimation As LongInt) As LongInt
     Dim l_lazyImageRotationAnimation As LongInt = p_lazyImageRotationAnimation
-    If jt(jm_contains_1__hO(ImageCache__uget_loadNowList(this_), l_lazyImageRotationAnimation)) Then
+    If jt(jm_contains_1__hO__xLazyImageRotationAnimation(ImageCache__uget_loadNowList(this_), l_lazyImageRotationAnimation)) Then
     Else
         Scope
-            jm_add_1__hO(ImageCache__uget_loadNowList(this_), l_lazyImageRotationAnimation)
+            jm_add_1__hO__xLazyImageRotationAnimation(ImageCache__uget_loadNowList(this_), l_lazyImageRotationAnimation)
             If (jexc <> 0) Then
                 Return 0
             End If
-            jm_remove_1__hO(ImageCache__uget_loadAfterList(this_), l_lazyImageRotationAnimation)
+            jm_remove_1__hO__xLazyImageRotationAnimation(ImageCache__uget_loadAfterList(this_), l_lazyImageRotationAnimation)
             If (jexc <> 0) Then
                 Return 0
             End If
@@ -784,7 +784,7 @@ Function ImageCache__m_isLazy_0(ByVal this_ As LongInt) As LongInt
     Return 1
     Return 0
 End Function
-' jclass NotHTMLProcessor extends ImageCacheBase
+' jclass NotHTMLProcessor extends Processor
 ' jfield NotHTMLProcessor jouter
 ' jouter NotHTMLProcessor ImageCache
 Dim Shared NotHTMLProcessor__sinit As LongInt = 0
@@ -793,7 +793,7 @@ Function NotHTMLProcessor__clinit() As LongInt
         Return 0
     End If
     NotHTMLProcessor__sinit = 1
-    ImageCacheBase__clinit()
+    Processor__clinit()
     Return 0
 End Function
 Function NotHTMLProcessor__initFields(ByVal this_ As LongInt) As LongInt
@@ -801,7 +801,7 @@ Function NotHTMLProcessor__initFields(ByVal this_ As LongInt) As LongInt
 End Function
 Function NotHTMLProcessor__init_1(ByVal this_ As LongInt, ByVal p_jouter As LongInt) As LongInt
     NotHTMLProcessor__uset_jouter(this_, p_jouter)
-    ImageCacheBase__init_0(this_)
+    Processor__init_0(this_)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -816,14 +816,14 @@ Function NotHTMLProcessor__new_1(ByVal p_jouter As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function ImageCache__m_process_0(ByVal this_ As LongInt) As LongInt
-    jm_runTask_0(ImageCache__uget_concurrentImageLoadingProcessor(this_))
+Function NotHTMLProcessor__m_process_0(ByVal this_ As LongInt) As LongInt
+    jm_runTask_0(NotHTMLProcessor__uget_concurrentImageLoadingProcessor(this_))
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-' jclass NotHTMLEndProcessor extends ImageCacheBase
+' jclass NotHTMLEndProcessor extends Processor
 ' jfield NotHTMLEndProcessor jouter
 ' jouter NotHTMLEndProcessor ImageCache
 Dim Shared NotHTMLEndProcessor__sinit As LongInt = 0
@@ -832,7 +832,7 @@ Function NotHTMLEndProcessor__clinit() As LongInt
         Return 0
     End If
     NotHTMLEndProcessor__sinit = 1
-    ImageCacheBase__clinit()
+    Processor__clinit()
     Return 0
 End Function
 Function NotHTMLEndProcessor__initFields(ByVal this_ As LongInt) As LongInt
@@ -840,7 +840,7 @@ Function NotHTMLEndProcessor__initFields(ByVal this_ As LongInt) As LongInt
 End Function
 Function NotHTMLEndProcessor__init_1(ByVal this_ As LongInt, ByVal p_jouter As LongInt) As LongInt
     NotHTMLEndProcessor__uset_jouter(this_, p_jouter)
-    ImageCacheBase__init_0(this_)
+    Processor__init_0(this_)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -855,7 +855,7 @@ Function NotHTMLEndProcessor__new_1(ByVal p_jouter As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function ImageCache__m_process_0(ByVal this_ As LongInt) As LongInt
+Function NotHTMLEndProcessor__m_process_0(ByVal this_ As LongInt) As LongInt
     Dim l_progressCanvas As LongInt = ProgressCanvasFactory__s_getInstance_0()
     If (jexc <> 0) Then
         Return 0
@@ -866,7 +866,7 @@ Function ImageCache__m_process_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-' jclass HTMLEndProcessor extends ImageCacheBase
+' jclass HTMLEndProcessor extends Processor
 ' jfield HTMLEndProcessor jouter
 ' jouter HTMLEndProcessor ImageCache
 Dim Shared HTMLEndProcessor__sinit As LongInt = 0
@@ -875,7 +875,7 @@ Function HTMLEndProcessor__clinit() As LongInt
         Return 0
     End If
     HTMLEndProcessor__sinit = 1
-    ImageCacheBase__clinit()
+    Processor__clinit()
     Return 0
 End Function
 Function HTMLEndProcessor__initFields(ByVal this_ As LongInt) As LongInt
@@ -883,7 +883,7 @@ Function HTMLEndProcessor__initFields(ByVal this_ As LongInt) As LongInt
 End Function
 Function HTMLEndProcessor__init_1(ByVal this_ As LongInt, ByVal p_jouter As LongInt) As LongInt
     HTMLEndProcessor__uset_jouter(this_, p_jouter)
-    ImageCacheBase__init_0(this_)
+    Processor__init_0(this_)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -898,8 +898,8 @@ Function HTMLEndProcessor__new_1(ByVal p_jouter As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function ImageCache__m_process_0(ByVal this_ As LongInt) As LongInt
-    Dim l_size As LongInt = jgetf_currentLayoutRequiredTotal(ImageCache__uget_gdResources(this_))
+Function HTMLEndProcessor__m_process_0(ByVal this_ As LongInt) As LongInt
+    Dim l_size As LongInt = jgetf_currentLayoutRequiredTotal(HTMLEndProcessor__uget_gdResources(this_))
     If jt(jb((l_size = 0))) Then
         Dim l_progressCanvas As LongInt = ProgressCanvasFactory__s_getInstance_0()
         If (jexc <> 0) Then
@@ -909,7 +909,7 @@ Function ImageCache__m_process_0(ByVal this_ As LongInt) As LongInt
         If (jexc <> 0) Then
             Return 0
         End If
-    ElseIf jt(jb((ImageCache__uget_totalLoaded(this_) > jidiv(l_size, 12)))) Then
+    ElseIf jt(jb((HTMLEndProcessor__uget_totalLoaded(this_) > jidiv(l_size, 12)))) Then
         Dim l_progressCanvas As LongInt = ProgressCanvasFactory__s_getInstance_0()
         If (jexc <> 0) Then
             Return 0
@@ -918,14 +918,14 @@ Function ImageCache__m_process_0(ByVal this_ As LongInt) As LongInt
         If (jexc <> 0) Then
             Return 0
         End If
-        ImageCache__uset_endProcessor(this_, NotHTMLEndProcessor__new_1(this_))
+        HTMLEndProcessor__uset_endProcessor(this_, NotHTMLEndProcessor__new_1(this_))
         If (jexc <> 0) Then
             Return 0
         End If
     End If
     Return 0
 End Function
-' jclass FirstProcessor extends ImageCacheBase
+' jclass FirstProcessor extends Processor
 ' jfield FirstProcessor jouter
 ' jouter FirstProcessor ImageCache
 Dim Shared FirstProcessor__sinit As LongInt = 0
@@ -934,7 +934,7 @@ Function FirstProcessor__clinit() As LongInt
         Return 0
     End If
     FirstProcessor__sinit = 1
-    ImageCacheBase__clinit()
+    Processor__clinit()
     Return 0
 End Function
 Function FirstProcessor__initFields(ByVal this_ As LongInt) As LongInt
@@ -942,7 +942,7 @@ Function FirstProcessor__initFields(ByVal this_ As LongInt) As LongInt
 End Function
 Function FirstProcessor__init_1(ByVal this_ As LongInt, ByVal p_jouter As LongInt) As LongInt
     FirstProcessor__uset_jouter(this_, p_jouter)
-    ImageCacheBase__init_0(this_)
+    Processor__init_0(this_)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -957,8 +957,8 @@ Function FirstProcessor__new_1(ByVal p_jouter As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function ImageCache__m_process_0(ByVal this_ As LongInt) As LongInt
-    jm_firstProcess_0(this_)
+Function FirstProcessor__m_process_0(ByVal this_ As LongInt) As LongInt
+    jm_firstProcess_0(FirstProcessor__uget_jouter(this_))
     If (jexc <> 0) Then
         Return 0
     End If

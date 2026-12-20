@@ -58,7 +58,7 @@ Function InputAutomationGenericModuleServiceFactory__init_0(ByVal this_ As LongI
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_setInputAutomationModuleInterfaceArray_1__hA(this_, l_inputAutomationModuleInterfaceArray)
+        jm_setInputAutomationModuleInterfaceArray_1__hA__xInputAutomationModuleFactoryInterfaceA(this_, l_inputAutomationModuleInterfaceArray)
         If (jexc <> 0) Then
             Exit Do
         End If

@@ -80,15 +80,15 @@ Function EmailServerConfiguration__init_1(ByVal this_ As LongInt, ByVal p_hashMa
             Return 0
         End If
     End If
-    jm_setAccountName_1__hO(this_, jm_get_1__hS(l_hashMap, EmailServerConfigurationData__sget_ACCOUNT()))
+    jm_setAccountName_1__hO__xString(this_, jm_get_1__hS(l_hashMap, EmailServerConfigurationData__sget_ACCOUNT()))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setPassword_1__hO(this_, jm_get_1__hS(l_hashMap, EmailServerConfigurationData__sget_PASSWORD()))
+    jm_setPassword_1__hO__xString(this_, jm_get_1__hS(l_hashMap, EmailServerConfigurationData__sget_PASSWORD()))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setSmtpServer_1__hO(this_, jm_get_1__hS(l_hashMap, EmailServerConfigurationData__sget_SERVER()))
+    jm_setSmtpServer_1__hO__xString(this_, jm_get_1__hS(l_hashMap, EmailServerConfigurationData__sget_SERVER()))
     If (jexc <> 0) Then
         Return 0
     End If

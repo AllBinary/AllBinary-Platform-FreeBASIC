@@ -87,9 +87,9 @@ Function HealthBarThreedAnimation__m_updateColor_0(ByVal this_ As LongInt) As Lo
     End If
     Scope
         Dim l_index As LongInt = l_size
-        Dim jfirst_N73483 As Boolean = True
+        Dim jfirst_N73510 As Boolean = True
         Do
-            jfirst_N73483 = False
+            jfirst_N73510 = False
             If (Not jt(jb((jr_predec(l_index) >= 0)))) Then
                 Exit Do
             End If
@@ -122,23 +122,23 @@ Function HealthBarThreedAnimation__m_updateSize_0(ByVal this_ As LongInt) As Lon
     Dim l_index As LongInt = 0
     Scope
         l_row = 0
-        Dim jfirst_N74046 As Boolean = True
+        Dim jfirst_N74073 As Boolean = True
         Do
-            If (Not jfirst_N74046) Then
+            If (Not jfirst_N74073) Then
                 l_row = ji((l_row + 1))
             End If
-            jfirst_N74046 = False
+            jfirst_N74073 = False
             If (Not jt(jb((l_row <= l_segsH)))) Then
                 Exit Do
             End If
             Scope
                 l_col = 0
-                Dim jfirst_N74054 As Boolean = True
+                Dim jfirst_N74081 As Boolean = True
                 Do
-                    If (Not jfirst_N74054) Then
+                    If (Not jfirst_N74081) Then
                         l_col = ji((l_col + 1))
                     End If
-                    jfirst_N74054 = False
+                    jfirst_N74081 = False
                     If (Not jt(jb((l_col <= l_segsW)))) Then
                         Exit Do
                     End If
@@ -174,7 +174,7 @@ Function HealthBarThreedAnimation__m_onHealthChange_1__pI(ByVal this_ As LongInt
     End If
     Return 0
 End Function
-Function HealthBarThreedAnimation__m_paintThreedXYZ_4__pOIII(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt, ByVal p_z As LongInt) As LongInt
+Function HealthBarThreedAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt, ByVal p_z As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_x As LongInt = p_x
     Dim l_y As LongInt = p_y

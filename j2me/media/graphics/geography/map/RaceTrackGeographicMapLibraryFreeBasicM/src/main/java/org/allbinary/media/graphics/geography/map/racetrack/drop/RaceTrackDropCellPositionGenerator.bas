@@ -76,9 +76,9 @@ Function RaceTrackDropCellPositionGenerator__m_init_0(ByVal this_ As LongInt) As
     End If
     Return 0
 End Function
-Function RaceTrackDropCellPositionGenerator__m_isDropAllowedAt_1__pO(ByVal this_ As LongInt, ByVal p_geographicMapCellPosition As LongInt) As LongInt
+Function RaceTrackDropCellPositionGenerator__m_isDropAllowedAt_1__pO__xGeographicMapCellPosition(ByVal this_ As LongInt, ByVal p_geographicMapCellPosition As LongInt) As LongInt
     Dim l_geographicMapCellPosition As LongInt = p_geographicMapCellPosition
-    Dim l_raceTrackGeographicMapCellType As LongInt = jm_getCellTypeAt_1__hO(RaceTrackDropCellPositionGenerator__uget_raceTrackGeographicMap(this_), l_geographicMapCellPosition)
+    Dim l_raceTrackGeographicMapCellType As LongInt = jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(RaceTrackDropCellPositionGenerator__uget_raceTrackGeographicMap(this_), l_geographicMapCellPosition)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -89,7 +89,7 @@ Function RaceTrackDropCellPositionGenerator__m_isDropAllowedAt_1__pO(ByVal this_
     Return 0
     Return 0
 End Function
-Function RaceTrackDropCellPositionGenerator__m_update_2__pOO(ByVal this_ As LongInt, ByVal p_allBinaryGameLayerManager As LongInt, ByVal p_geographicMapInterface As LongInt) As LongInt
+Function RaceTrackDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap(ByVal this_ As LongInt, ByVal p_allBinaryGameLayerManager As LongInt, ByVal p_geographicMapInterface As LongInt) As LongInt
     Dim l_allBinaryGameLayerManager As LongInt = p_allBinaryGameLayerManager
     Dim l_geographicMapInterface As LongInt = p_geographicMapInterface
     jm_init_0(this_)
@@ -134,10 +134,10 @@ Function RaceTrackDropCellPositionGenerator__m_update_2__pOO(ByVal this_ As Long
             End If
             l_total = 0
             l_ahead = l_index
-            Do While jt(jm_isDropAllowedAt_1__hO(this_, jm_get_1__hI(l_trackedList, l_ahead)))
+            Do While jt(jm_isDropAllowedAt_1__hO__xGeographicMapCellPosition(this_, jm_get_1__hI(l_trackedList, l_ahead)))
                 l_total = ji((l_total + 1))
                 If jt(jb((l_total > RaceTrackDropCellPositionGenerator__uget_STRAIGHTAWAY(this_)))) Then
-                    jm_add_1__hO(RaceTrackDropCellPositionGenerator__uget_list(this_), l_geographicMapCellPosition)
+                    jm_add_1__hO__xGeographicMapCellPosition(RaceTrackDropCellPositionGenerator__uget_list(this_), l_geographicMapCellPosition)
                     If (jexc <> 0) Then
                         Exit Do
                     End If
@@ -171,7 +171,7 @@ Function RaceTrackDropCellPositionGenerator__m_update_2__pOO(ByVal this_ As Long
             If (Not jt(jb((l_index >= 0)))) Then
                 Exit Do
             End If
-            jm_drop_2__hOI(this_, l_allBinaryGameLayerManager, l_index)
+            jm_drop_2__hOI__xAllBinaryGameLayerManager_int(this_, l_allBinaryGameLayerManager, l_index)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -182,21 +182,21 @@ Function RaceTrackDropCellPositionGenerator__m_update_2__pOO(ByVal this_ As Long
     End If
     Return 0
 End Function
-Function RaceTrackDropCellPositionGenerator__m_processTick_1__pO(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt) As LongInt
+Function RaceTrackDropCellPositionGenerator__m_processTick_1__pO__xAllBinaryLayerManager(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt) As LongInt
     Dim l_allBinaryLayerManager As LongInt = p_allBinaryLayerManager
     If jt(jm_isTime_1__hL(RaceTrackDropCellPositionGenerator__uget_timeDelayHelper(this_), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0()))) Then
         Dim l_index As LongInt = jm_getRandomIndex_1__hO(RaceTrackDropCellPositionGenerator__uget_basicArrayListUtil(this_), RaceTrackDropCellPositionGenerator__uget_list(this_))
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_drop_2__hOI(this_, l_allBinaryLayerManager, l_index)
+        jm_drop_2__hOI__xAllBinaryLayerManager_int(this_, l_allBinaryLayerManager, l_index)
         If (jexc <> 0) Then
             Return 0
         End If
     End If
     Return 0
 End Function
-Function RaceTrackDropCellPositionGenerator__m_drop_2__pOI(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt, ByVal p_index As LongInt) As LongInt
+Function RaceTrackDropCellPositionGenerator__m_drop_2__pOI__xAllBinaryLayerManager_int(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt, ByVal p_index As LongInt) As LongInt
     Dim l_allBinaryLayerManager As LongInt = p_allBinaryLayerManager
     Dim l_index As LongInt = p_index
     jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(CommonStrings__s_getInstance_0())))

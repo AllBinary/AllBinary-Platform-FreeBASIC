@@ -53,12 +53,12 @@ Function NumberTextFieldItemValidator__new_4(ByVal p_textFieldItem As LongInt, B
     End If
     Return this_
 End Function
-Function NumberTextFieldItemValidator__m_isNumberValid_1__pO(ByVal this_ As LongInt, ByVal p_value As LongInt) As LongInt
+Function NumberTextFieldItemValidator__m_isNumberValid_1__pO__xInteger(ByVal this_ As LongInt, ByVal p_value As LongInt) As LongInt
     Dim l_value As LongInt = p_value
     Return jgetf_TRUE(BooleanFactory__s_getInstance_0())
     Return 0
 End Function
-Function NumberTextFieldItemValidator__m_toNumberVector_1__pO(ByVal this_ As LongInt, ByVal p_value As LongInt) As LongInt
+Function NumberTextFieldItemValidator__m_toNumberVector_1__pO__xInteger(ByVal this_ As LongInt, ByVal p_value As LongInt) As LongInt
     Dim l_value As LongInt = p_value
     Return BasicArrayListD__new_0()
     Return 0

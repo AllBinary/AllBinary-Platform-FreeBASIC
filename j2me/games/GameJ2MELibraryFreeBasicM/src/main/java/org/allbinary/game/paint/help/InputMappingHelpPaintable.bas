@@ -135,7 +135,7 @@ Function InputMappingHelpPaintable__new_3(ByVal p_gameInputMappingArray As LongI
     End If
     Return this_
 End Function
-Function InputMappingHelpPaintable__m_updateMeasurement_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function InputMappingHelpPaintable__m_updateMeasurement_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_font As LongInt = jm_getFont_0(l_graphics)
     If (jexc <> 0) Then
@@ -199,7 +199,7 @@ Function InputMappingHelpPaintable__m_updateMeasurement_1__pO(ByVal this_ As Lon
             If (jexc <> 0) Then
                 Exit Do
             End If
-            l_keyMappings = jm_get_1__hO(this_, l_list)
+            l_keyMappings = jm_get_1__hO__xBasicArrayList(this_, l_list)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -303,20 +303,20 @@ Function InputMappingHelpPaintable__m_updateMeasurement_1__pO(ByVal this_ As Lon
         Return 0
     End If
     InputMappingHelpPaintable__uset_updateMyFontProperties(this_, l_updateMyFontProperties)
-    HelpPaintable__m_updateMeasurement_1__hO(this_, l_graphics)
+    HelpPaintable__m_updateMeasurement_1__hO__xGraphics(this_, l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function InputMappingHelpPaintable__m_update_2__pOO(ByVal this_ As LongInt, ByVal p_selectedGameKey As LongInt, ByVal p_selectedInput As LongInt) As LongInt
+Function InputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input(ByVal this_ As LongInt, ByVal p_selectedGameKey As LongInt, ByVal p_selectedInput As LongInt) As LongInt
     Dim l_selectedGameKey As LongInt = p_selectedGameKey
     Dim l_selectedInput As LongInt = p_selectedInput
     Dim l_stringMaker As LongInt = StringMaker__new_0()
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_putF_3__hSOS(InputMappingHelpPaintable__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jr_str(!"selected GameKey: ")), jm_toString_1__hO(InputMappingHelpPaintable__uget_stringUtil(this_), l_selectedGameKey)), jr_str(!" Input: ")), jm_toString_1__hO(InputMappingHelpPaintable__uget_stringUtil(this_), l_selectedInput))), this_, jgetf_UPDATE(InputMappingHelpPaintable__uget_commonStrings(this_)))
+    jm_putF_3__hSOS(InputMappingHelpPaintable__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jr_str(!"selected GameKey: ")), jm_toString_1__hO__xGameKey(InputMappingHelpPaintable__uget_stringUtil(this_), l_selectedGameKey)), jr_str(!" Input: ")), jm_toString_1__hO__xInput(InputMappingHelpPaintable__uget_stringUtil(this_), l_selectedInput))), this_, jgetf_UPDATE(InputMappingHelpPaintable__uget_commonStrings(this_)))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -363,7 +363,7 @@ Function InputMappingHelpPaintable__m_update_2__pOO(ByVal this_ As LongInt, ByVa
             If (jexc <> 0) Then
                 Exit Do
             End If
-            l_list = jm_getMappedInput_1__hO(jm_getInputMapping_0(l_gameKeyMapping), l_gameKey)
+            l_list = jm_getMappedInput_1__hO__xGameKey(jm_getInputMapping_0(l_gameKeyMapping), l_gameKey)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -400,7 +400,7 @@ Function InputMappingHelpPaintable__m_update_2__pOO(ByVal this_ As LongInt, ByVa
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                jm_putF_3__hSOS(InputMappingHelpPaintable__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jr_str(!"Found: selected GameKey: ")), jm_toString_1__hO(InputMappingHelpPaintable__uget_stringUtil(this_), l_selectedGameKey))), this_, jgetf_UPDATE(InputMappingHelpPaintable__uget_commonStrings(this_)))
+                jm_putF_3__hSOS(InputMappingHelpPaintable__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jr_str(!"Found: selected GameKey: ")), jm_toString_1__hO__xGameKey(InputMappingHelpPaintable__uget_stringUtil(this_), l_selectedGameKey))), this_, jgetf_UPDATE(InputMappingHelpPaintable__uget_commonStrings(this_)))
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -408,7 +408,7 @@ Function InputMappingHelpPaintable__m_update_2__pOO(ByVal this_ As LongInt, ByVa
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                Dim l_indexOfSelectedInput As LongInt = jm_indexOf_1__hO(l_list, l_selectedInput)
+                Dim l_indexOfSelectedInput As LongInt = jm_indexOf_1__hO__xInput(l_list, l_selectedInput)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -417,7 +417,7 @@ Function InputMappingHelpPaintable__m_update_2__pOO(ByVal this_ As LongInt, ByVa
                     If (jexc <> 0) Then
                         Exit Do
                     End If
-                    jm_putF_3__hSOS(InputMappingHelpPaintable__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jr_str(!"Found: selected Input: ")), jm_toString_1__hO(InputMappingHelpPaintable__uget_stringUtil(this_), l_selectedInput))), this_, jgetf_UPDATE(InputMappingHelpPaintable__uget_commonStrings(this_)))
+                    jm_putF_3__hSOS(InputMappingHelpPaintable__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jr_str(!"Found: selected Input: ")), jm_toString_1__hO__xInput(InputMappingHelpPaintable__uget_stringUtil(this_), l_selectedInput))), this_, jgetf_UPDATE(InputMappingHelpPaintable__uget_commonStrings(this_)))
                     If (jexc <> 0) Then
                         Exit Do
                     End If
@@ -448,14 +448,14 @@ Function InputMappingHelpPaintable__m_update_2__pOO(ByVal this_ As LongInt, ByVa
     InputMappingHelpPaintable__uset_keyMappingArray(this_, l_keyMappingArray)
     InputMappingHelpPaintable__uset_actionBasicColor(this_, l_actionBasicColor)
     InputMappingHelpPaintable__uset_inputBasicColorArray(this_, l_inputBasicColorArray)
-    HelpPaintable__m_setInputInfoP_1__hA(this_, l_keyInfo)
+    HelpPaintable__m_setInputInfoP_1__hA__xStringA(this_, l_keyInfo)
     If (jexc <> 0) Then
         Return 0
     End If
     InputMappingHelpPaintable__uset_myFontProcessor(this_, InputMappingHelpPaintable__uget_updateMyFontProcessor(this_))
     Return 0
 End Function
-Function InputMappingHelpPaintable__m_get_1__pO(ByVal this_ As LongInt, ByVal p_keyList As LongInt) As LongInt
+Function InputMappingHelpPaintable__m_get_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_keyList As LongInt) As LongInt
     Dim l_keyList As LongInt = p_keyList
     Dim l_stringBuffer As LongInt = StringMaker__new_0()
     If (jexc <> 0) Then
@@ -513,9 +513,9 @@ Function InputMappingHelpPaintable__m_get_1__pO(ByVal this_ As LongInt, ByVal p_
     Return jm_toString_0(l_stringBuffer)
     Return 0
 End Function
-Function InputMappingHelpPaintable__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function InputMappingHelpPaintable__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
-    jm_process_1__hO(InputMappingHelpPaintable__uget_myFontProcessor(this_), l_graphics)
+    jm_process_1__hO__xGraphics(InputMappingHelpPaintable__uget_myFontProcessor(this_), l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If

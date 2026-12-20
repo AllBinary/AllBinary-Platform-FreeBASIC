@@ -43,7 +43,7 @@ Function LinesGraphicItemFactory__new_0() As LongInt
     End If
     Return this_
 End Function
-Function LinesGraphicItemFactory__m_getInstance_1__pO(ByVal this_ As LongInt, ByVal p_canvasJPanel As LongInt) As LongInt
+Function LinesGraphicItemFactory__m_getInstance_1__pO__xCanvasJPanel(ByVal this_ As LongInt, ByVal p_canvasJPanel As LongInt) As LongInt
     Dim l_canvasJPanel As LongInt = p_canvasJPanel
     Return LinesGraphicItem__new_0()
     Return 0

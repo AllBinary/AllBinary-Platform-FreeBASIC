@@ -77,9 +77,9 @@ Function Points30kPickedUpLayerInterfaceFactory__s_getInstance_0() As LongInt
     Return Points30kPickedUpLayerInterfaceFactory__sget_pickedUpLayerInterfaceFactoryInterface()
     Return 0
 End Function
-Function Points30kPickedUpLayerInterfaceFactory__m_process_1__pO(ByVal this_ As LongInt, ByVal p_sourceLayerInterface As LongInt) As LongInt
+Function Points30kPickedUpLayerInterfaceFactory__m_process_1__pO__xAllBinaryLayer(ByVal this_ As LongInt, ByVal p_sourceLayerInterface As LongInt) As LongInt
     Dim l_sourceLayerInterface As LongInt = p_sourceLayerInterface
-    jm_visit_1__hO(Points30kPickedUpLayerInterfaceFactory__uget_pool(this_), l_sourceLayerInterface)
+    jm_visit_1__hO__xAllBinaryLayer(Points30kPickedUpLayerInterfaceFactory__uget_pool(this_), l_sourceLayerInterface)
     If (jexc <> 0) Then
         Return 0
     End If

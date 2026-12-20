@@ -249,14 +249,14 @@ Function ApplicationConfiguration__m_write_0(ByVal this_ As LongInt) As LongInt
         End If
     End If
     Scope
-        Dim jsave_N73076 As LongInt = jexc
+        Dim jsave_N73196 As LongInt = jexc
         jexc = 0
-        jm_close_1__hO(StreamUtil__s_getInstance_0(), l_closeable)
+        jm_close_1__hO__xCloseable(StreamUtil__s_getInstance_0(), l_closeable)
         If (jexc <> 0) Then
             Return 0
         End If
         If (jexc = 0) Then
-            jexc = jsave_N73076
+            jexc = jsave_N73196
         End If
     End Scope
     If (jexc <> 0) Then
@@ -264,14 +264,14 @@ Function ApplicationConfiguration__m_write_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function ApplicationConfiguration__m_update_1__pO(ByVal this_ As LongInt, ByVal p_gameFeature As LongInt) As LongInt
+Function ApplicationConfiguration__m_update_1__pO__xFeature(ByVal this_ As LongInt, ByVal p_gameFeature As LongInt) As LongInt
     Dim l_gameFeature As LongInt = p_gameFeature
     If jt(jb((l_gameFeature = jgetf_FULL_SCREEN(MainFeatureFactory__s_getInstance_0())))) Then
         Dim l_features As LongInt = Features__s_getInstance_0()
         If (jexc <> 0) Then
             Return 0
         End If
-        If jt(jm_isFeature_1__hO(l_features, l_gameFeature)) Then
+        If jt(jm_isFeature_1__hO__xFeature(l_features, l_gameFeature)) Then
             If jt(jnot(jm_isFullscreen_0(this_))) Then
                 jm_setFullscreen_1__hZ(this_, 1)
                 If (jexc <> 0) Then

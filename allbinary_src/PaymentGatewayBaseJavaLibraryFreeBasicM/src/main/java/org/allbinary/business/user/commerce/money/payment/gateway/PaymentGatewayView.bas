@@ -67,7 +67,7 @@ Function PaymentGatewayView__m_toHashMap_0(ByVal this_ As LongInt) As LongInt
     Return l_hashMap
     Return 0
 End Function
-Function PaymentGatewayView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function PaymentGatewayView__m_toXmlNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Do
         If jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) Then
@@ -84,7 +84,7 @@ Function PaymentGatewayView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_d
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_paymentGatewayNode As LongInt = ModDomHelper__s_createNodeWithValueNodes_3__hOSO(l_document, jm_toString_0(PaymentGatewayData__sget_NAME()), l_hashMap)
+        Dim l_paymentGatewayNode As LongInt = ModDomHelper__s_createNodeWithValueNodes_3__hOSO__xDocument_String_HashMap(l_document, jm_toString_0(PaymentGatewayData__sget_NAME()), l_hashMap)
         If (jexc <> 0) Then
             Exit Do
         End If

@@ -89,7 +89,7 @@ Function NullPathFindingLayer__m_getHudPaintable_0(ByVal this_ As LongInt) As Lo
     End If
     Return 0
 End Function
-Function NullPathFindingLayer__m_handleCost_1__pO(ByVal this_ As LongInt, ByVal p_ownerLayer As LongInt) As LongInt
+Function NullPathFindingLayer__m_handleCost_1__pO__xPathFindingLayerInterface(ByVal this_ As LongInt, ByVal p_ownerLayer As LongInt) As LongInt
     Dim l_ownerLayer As LongInt = p_ownerLayer
     jthrow(RuntimeException__new_0())
     If (jexc <> 0) Then
@@ -111,7 +111,7 @@ Function NullPathFindingLayer__m_getRTSLayer2LogHelper_0(ByVal this_ As LongInt)
     End If
     Return 0
 End Function
-Function NullPathFindingLayer__m_setTarget_1__pO(ByVal this_ As LongInt, ByVal p_targetGameLayer As LongInt) As LongInt
+Function NullPathFindingLayer__m_setTarget_1__pO__xPathFindingLayerInterface(ByVal this_ As LongInt, ByVal p_targetGameLayer As LongInt) As LongInt
     Dim l_targetGameLayer As LongInt = p_targetGameLayer
     jthrow(RuntimeException__new_0())
     If (jexc <> 0) Then
@@ -119,7 +119,7 @@ Function NullPathFindingLayer__m_setTarget_1__pO(ByVal this_ As LongInt, ByVal p
     End If
     Return 0
 End Function
-Function NullPathFindingLayer__m_init_2__pOO(ByVal this_ As LongInt, ByVal p_geographicMapCellHistory As LongInt, ByVal p_geographicMapCellPositionBasicArrayList As LongInt) As LongInt
+Function NullPathFindingLayer__m_init_2__pOO__xGeographicMapCellHistory_BasicArrayList(ByVal this_ As LongInt, ByVal p_geographicMapCellHistory As LongInt, ByVal p_geographicMapCellPositionBasicArrayList As LongInt) As LongInt
     Dim l_geographicMapCellHistory As LongInt = p_geographicMapCellHistory
     Dim l_geographicMapCellPositionBasicArrayList As LongInt = p_geographicMapCellPositionBasicArrayList
     jthrow(RuntimeException__new_0())
@@ -128,7 +128,7 @@ Function NullPathFindingLayer__m_init_2__pOO(ByVal this_ As LongInt, ByVal p_geo
     End If
     Return 0
 End Function
-Function NullPathFindingLayer__m_getMoveOutOfBuildAreaPath_1__pO(ByVal this_ As LongInt, ByVal p_geographicMapCellPosition As LongInt) As LongInt
+Function NullPathFindingLayer__m_getMoveOutOfBuildAreaPath_1__pO__xGeographicMapCellPosition(ByVal this_ As LongInt, ByVal p_geographicMapCellPosition As LongInt) As LongInt
     Dim l_geographicMapCellPosition As LongInt = p_geographicMapCellPosition
     jthrow(RuntimeException__new_0())
     If (jexc <> 0) Then
@@ -136,7 +136,7 @@ Function NullPathFindingLayer__m_getMoveOutOfBuildAreaPath_1__pO(ByVal this_ As 
     End If
     Return 0
 End Function
-Function NullPathFindingLayer__m_setClosestGeographicMapCellHistory_1__pO(ByVal this_ As LongInt, ByVal p_pathsList As LongInt) As LongInt
+Function NullPathFindingLayer__m_setClosestGeographicMapCellHistory_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_pathsList As LongInt) As LongInt
     Dim l_pathsList As LongInt = p_pathsList
     jthrow(RuntimeException__new_0())
     If (jexc <> 0) Then
@@ -144,7 +144,7 @@ Function NullPathFindingLayer__m_setClosestGeographicMapCellHistory_1__pO(ByVal 
     End If
     Return 0
 End Function
-Function NullPathFindingLayer__m_teleportTo_1__pO(ByVal this_ As LongInt, ByVal p_geographicMapCellPosition As LongInt) As LongInt
+Function NullPathFindingLayer__m_teleportTo_1__pO__xGeographicMapCellPosition(ByVal this_ As LongInt, ByVal p_geographicMapCellPosition As LongInt) As LongInt
     Dim l_geographicMapCellPosition As LongInt = p_geographicMapCellPosition
     jthrow(RuntimeException__new_0())
     If (jexc <> 0) Then
@@ -205,7 +205,7 @@ Function NullPathFindingLayer__m_trackToDXY_2__pII(ByVal this_ As LongInt, ByVal
     End If
     Return 0
 End Function
-Function NullPathFindingLayer__m_buildingChase_2__pOO(ByVal this_ As LongInt, ByVal p_allbinaryLayer As LongInt, ByVal p_cellPosition As LongInt) As LongInt
+Function NullPathFindingLayer__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellPosition(ByVal this_ As LongInt, ByVal p_allbinaryLayer As LongInt, ByVal p_cellPosition As LongInt) As LongInt
     Dim l_allbinaryLayer As LongInt = p_allbinaryLayer
     Dim l_cellPosition As LongInt = p_cellPosition
     jthrow(RuntimeException__new_0())

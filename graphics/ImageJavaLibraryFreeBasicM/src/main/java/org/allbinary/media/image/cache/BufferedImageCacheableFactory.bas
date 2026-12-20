@@ -44,7 +44,7 @@ Function BufferedImageCacheableFactory__new_0() As LongInt
     End If
     Return this_
 End Function
-Function BufferedImageCacheableFactory__m_getInstance_1__pO(ByVal this_ As LongInt, ByVal p_key As LongInt) As LongInt
+Function BufferedImageCacheableFactory__m_getInstance_1__pO__xAny(ByVal this_ As LongInt, ByVal p_key As LongInt) As LongInt
     Dim l_key As LongInt = p_key
     Return BufferedImageCacheable__new_1(l_key)
     Return 0

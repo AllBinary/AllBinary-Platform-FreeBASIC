@@ -56,7 +56,7 @@ Function EmulatorCustomRenderer__new_0() As LongInt
     End If
     Return this_
 End Function
-Function EmulatorCustomRenderer__m_onSurfaceCreated_2__pOO(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_eglConfig As LongInt) As LongInt
+Function EmulatorCustomRenderer__m_onSurfaceCreated_2__pOO__xGL10_EGLConfig(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_eglConfig As LongInt) As LongInt
     Dim l_gl As LongInt = p_gl
     Dim l_eglConfig As LongInt = p_eglConfig
     jm_putF_3__hSOS(EmulatorCustomRenderer__uget_logUtil(this_), jgetf_START(EmulatorCustomRenderer__uget_commonStrings(this_)), this_, jgetf_ON_SURFACE_CREATED(EmulatorCustomRenderer__uget_renderStrings(this_)))

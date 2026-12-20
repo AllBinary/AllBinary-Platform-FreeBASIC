@@ -96,11 +96,11 @@ Function GameCanvasInputProcessor__m_keyPressedByDevice_2__pII(ByVal this_ As Lo
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_fireEvent_1__hO(GameCanvasInputProcessor__uget_downGameKeyEventHandler(this_), l_gameKeyEvent)
+            jm_fireEvent_1__hO__xGameKeyEvent(GameCanvasInputProcessor__uget_downGameKeyEventHandler(this_), l_gameKeyEvent)
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_fireEvent_1__hO(jm_getInstanceForDevice_1__hI(GameCanvasInputProcessor__uget_downGameKeyEventHandler(this_), l_deviceId), l_gameKeyEvent)
+            jm_fireEvent_1__hO__xGameKeyEvent(jm_getInstanceForDevice_1__hI(GameCanvasInputProcessor__uget_downGameKeyEventHandler(this_), l_deviceId), l_gameKeyEvent)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -114,11 +114,11 @@ Function GameCanvasInputProcessor__m_keyPressedByDevice_2__pII(ByVal this_ As Lo
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_fireEventI_1__hO(GameCanvasInputProcessor__uget_downKeyEventHandler(this_), l_keyCodeAsInteger)
+        jm_fireEventI_1__hO__xInteger(GameCanvasInputProcessor__uget_downKeyEventHandler(this_), l_keyCodeAsInteger)
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_fireEventI_1__hO(jm_getInstanceForDevice_1__hI(GameCanvasInputProcessor__uget_downKeyEventHandler(this_), l_deviceId), l_keyCodeAsInteger)
+        jm_fireEventI_1__hO__xInteger(jm_getInstanceForDevice_1__hI(GameCanvasInputProcessor__uget_downKeyEventHandler(this_), l_deviceId), l_keyCodeAsInteger)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -137,37 +137,37 @@ Function GameCanvasInputProcessor__m_keyPressedByDevice_2__pII(ByVal this_ As Lo
     End If
     Return 0
 End Function
-Function GameCanvasInputProcessor__m_keyReleasedByDevice_3__pOII(ByVal this_ As LongInt, ByVal p_canvas As LongInt, ByVal p_keyCode As LongInt, ByVal p_deviceId As LongInt) As LongInt
+Function GameCanvasInputProcessor__m_keyReleasedByDevice_3__pOII__xCanvas_int_int(ByVal this_ As LongInt, ByVal p_canvas As LongInt, ByVal p_keyCode As LongInt, ByVal p_deviceId As LongInt) As LongInt
     Dim l_canvas As LongInt = p_canvas
     Dim l_keyCode As LongInt = p_keyCode
     Dim l_deviceId As LongInt = p_deviceId
-    jm_removeGameKeyEvent_4__hOIIZ(this_, l_canvas, l_keyCode, l_deviceId, 0)
+    jm_removeGameKeyEvent_4__hOIIZ__xCanvas_int_int_boolean(this_, l_canvas, l_keyCode, l_deviceId, 0)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function GameCanvasInputProcessor__m_removeGameKeyEvent_4__pOIIZ(ByVal this_ As LongInt, ByVal p_canvas As LongInt, ByVal p_keyCode As LongInt, ByVal p_deviceId As LongInt, ByVal p_repeated As LongInt) As LongInt
+Function GameCanvasInputProcessor__m_removeGameKeyEvent_4__pOIIZ__xCanvas_int_int_boolean(ByVal this_ As LongInt, ByVal p_canvas As LongInt, ByVal p_keyCode As LongInt, ByVal p_deviceId As LongInt, ByVal p_repeated As LongInt) As LongInt
     Dim l_canvas As LongInt = p_canvas
     Dim l_keyCode As LongInt = p_keyCode
     Dim l_deviceId As LongInt = p_deviceId
     Dim l_repeated As LongInt = p_repeated
     Do
-        Dim l_gameKey As LongInt = jm_getInstanceForCanvas_2__hOI(GameCanvasInputProcessor__uget_inputToGameKeyMapping(this_), l_canvas, l_keyCode)
+        Dim l_gameKey As LongInt = jm_getInstanceForCanvas_2__hOI__xCanvas_int(GameCanvasInputProcessor__uget_inputToGameKeyMapping(this_), l_canvas, l_keyCode)
         If (jexc <> 0) Then
             Exit Do
         End If
         If jt(jb((l_gameKey <> GameCanvasInputProcessor__uget_NONE(this_)))) Then
             Dim l_gameKeyEventSourceInterface As LongInt = l_canvas
-            Dim l_gameKeyEvent As LongInt = jm_getInstanceForInput_2__hOO(GameCanvasInputProcessor__uget_gameKeyEventFactory(this_), l_gameKeyEventSourceInterface, l_gameKey)
+            Dim l_gameKeyEvent As LongInt = jm_getInstanceForInput_2__hOO__xGameKeyEventSourceInterface_GameKey(GameCanvasInputProcessor__uget_gameKeyEventFactory(this_), l_gameKeyEventSourceInterface, l_gameKey)
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_fireEvent_1__hO(GameCanvasInputProcessor__uget_upGameKeyEventHandler(this_), l_gameKeyEvent)
+            jm_fireEvent_1__hO__xGameKeyEvent(GameCanvasInputProcessor__uget_upGameKeyEventHandler(this_), l_gameKeyEvent)
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_fireEvent_1__hO(jm_getInstanceForDevice_1__hI(GameCanvasInputProcessor__uget_upGameKeyEventHandler(this_), l_deviceId), l_gameKeyEvent)
+            jm_fireEvent_1__hO__xGameKeyEvent(jm_getInstanceForDevice_1__hI(GameCanvasInputProcessor__uget_upGameKeyEventHandler(this_), l_deviceId), l_gameKeyEvent)
             If (jexc <> 0) Then
                 Exit Do
             End If

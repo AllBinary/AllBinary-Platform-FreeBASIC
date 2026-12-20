@@ -66,9 +66,9 @@ Function SaveCapturedImageWorker__m_setRunning_1__pZ(ByVal this_ As LongInt, ByV
     SaveCapturedImageWorker__uset_running(this_, l_running)
     Return 0
 End Function
-Function SaveCapturedImageWorker__m_onCaptureEvent_1__pO(ByVal this_ As LongInt, ByVal p_capturedImageEvent As LongInt) As LongInt
+Function SaveCapturedImageWorker__m_onCaptureEvent_1__pO__xCapturedImageWorkerResultsEvent(ByVal this_ As LongInt, ByVal p_capturedImageEvent As LongInt) As LongInt
     Dim l_capturedImageEvent As LongInt = p_capturedImageEvent
-    jm_add_1__hO(SaveCapturedImageWorker__uget_capturedImageWorkerResultsEventVector(this_), l_capturedImageEvent)
+    jm_add_1__hO__xCapturedImageWorkerResultsEvent(SaveCapturedImageWorker__uget_capturedImageWorkerResultsEventVector(this_), l_capturedImageEvent)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -78,9 +78,9 @@ Function SaveCapturedImageWorker__m_onCaptureEvent_1__pO(ByVal this_ As LongInt,
     End If
     Return 0
 End Function
-Function SaveCapturedImageWorker__m_onEvent_1__pO(ByVal this_ As LongInt, ByVal p_allBinaryEventObject As LongInt) As LongInt
+Function SaveCapturedImageWorker__m_onEvent_1__pO__xAllBinaryEventObject(ByVal this_ As LongInt, ByVal p_allBinaryEventObject As LongInt) As LongInt
     Dim l_allBinaryEventObject As LongInt = p_allBinaryEventObject
-    jm_onCaptureEvent_1__hO(this_, l_allBinaryEventObject)
+    jm_onCaptureEvent_1__hO__xCapturedImageWorkerResultsEvent(this_, l_allBinaryEventObject)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -116,7 +116,7 @@ Function SaveCapturedImageWorker__m_run_0(ByVal this_ As LongInt) As LongInt
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_remove_1__hO(SaveCapturedImageWorker__uget_capturedImageWorkerResultsEventVector(this_), l_capturedImageWorkerResultsEvent)
+        jm_remove_1__hO__xCapturedImageWorkerResultsEvent(SaveCapturedImageWorker__uget_capturedImageWorkerResultsEventVector(this_), l_capturedImageWorkerResultsEvent)
         If (jexc <> 0) Then
             Exit Do
         End If

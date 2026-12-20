@@ -58,7 +58,7 @@ Function CommandCurrentSelectionFormFactory__s_getInstance_8__pSAOOIZOO(ByVal p_
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_init_2__hOO(l_scrollSelectionForm, l_rectangle, l_formType)
+        jm_init_2__hOO__xRectangle_FormType(l_scrollSelectionForm, l_rectangle, l_formType)
         If (jexc <> 0) Then
             Return 0
         End If

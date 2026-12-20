@@ -65,7 +65,7 @@ Function SimpleStateTaxModule__new_0() As LongInt
     End If
     Return this_
 End Function
-Function SimpleStateTaxModule__m_getTaxRate_2__pOO(ByVal this_ As LongInt, ByVal p_streetAddress As LongInt, ByVal p_storeFrontInterface As LongInt) As LongInt
+Function SimpleStateTaxModule__m_getTaxRate_2__pOO__xStreetAddress_StoreFrontInterface(ByVal this_ As LongInt, ByVal p_streetAddress As LongInt, ByVal p_storeFrontInterface As LongInt) As LongInt
     Dim l_streetAddress As LongInt = p_streetAddress
     Dim l_storeFrontInterface As LongInt = p_storeFrontInterface
     SimpleStateTaxModule__uset_streetAddress(this_, l_streetAddress)
@@ -74,7 +74,7 @@ Function SimpleStateTaxModule__m_getTaxRate_2__pOO(ByVal this_ As LongInt, ByVal
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_data As LongInt = jm_get_1__hO(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoObjectConfigData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoObjectConfigData__s_getInstance_0())), l_fileAbPath)
+    Dim l_data As LongInt = jm_get_1__hO__xAbPath(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoObjectConfigData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoObjectConfigData__s_getInstance_0())), l_fileAbPath)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -106,12 +106,12 @@ Function SimpleStateTaxModule__m_getTaxRate_2__pOO(ByVal this_ As LongInt, ByVal
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N72908 As Boolean = True
+        Dim jfirst_N74036 As Boolean = True
         Do
-            If (Not jfirst_N72908) Then
+            If (Not jfirst_N74036) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N72908 = False
+            jfirst_N74036 = False
             If (Not jt(jb((l_index < jm_getLength_0(l_nodeList))))) Then
                 Exit Do
             End If
@@ -123,7 +123,7 @@ Function SimpleStateTaxModule__m_getTaxRate_2__pOO(ByVal this_ As LongInt, ByVal
             If (jexc <> 0) Then
                 Exit Do
             End If
-            Dim l_streetAddressNode As LongInt = DomSearchHelper__s_getNode_2__hSO(StreetAddressData__sget_NAME(), l_taxNodeChildren)
+            Dim l_streetAddressNode As LongInt = DomSearchHelper__s_getNode_2__hSO__xString_NodeList(StreetAddressData__sget_NAME(), l_taxNodeChildren)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -137,11 +137,11 @@ Function SimpleStateTaxModule__m_getTaxRate_2__pOO(ByVal this_ As LongInt, ByVal
             End If
             If jt(jb((jt(jb((jt(jnot(jm_isEmpty_1__hS(l_stringValidationUtil, l_country))) AndAlso jt(jnot(jm_isEmpty_1__hS(l_stringValidationUtil, jm_getCountry_0(l_taxableStreetAddress))))))) AndAlso jt(jb((jm_compareTo_1__hS(l_country, jm_getCountry_0(l_taxableStreetAddress)) = 0)))))) Then
                 If jt(jb((jt(jb((jt(jb((l_state <> 0))) AndAlso jt(jb((jm_getState_0(l_taxableStreetAddress) <> 0)))))) AndAlso jt(jb((jm_compareTo_1__hS(l_state, jm_getState_0(l_taxableStreetAddress)) = 0)))))) Then
-                    Dim l_rateNode As LongInt = DomSearchHelper__s_getNode_2__hSO(TaxData__sget_RATE(), l_taxNodeChildren)
+                    Dim l_rateNode As LongInt = DomSearchHelper__s_getNode_2__hSO__xString_NodeList(TaxData__sget_RATE(), l_taxNodeChildren)
                     If (jexc <> 0) Then
                         Exit Do
                     End If
-                    Dim l_taxRate As LongInt = DomNodeHelper__s_getTextNodeValue_1__hO(l_rateNode)
+                    Dim l_taxRate As LongInt = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_rateNode)
                     If (jexc <> 0) Then
                         Exit Do
                     End If
@@ -160,7 +160,7 @@ Function SimpleStateTaxModule__m_getTaxRate_2__pOO(ByVal this_ As LongInt, ByVal
     Return Float__new_1(0)
     Return 0
 End Function
-Function SimpleStateTaxModule__m_isValid_2__pOO(ByVal this_ As LongInt, ByVal p_streetAddress As LongInt, ByVal p_storeFrontInterface As LongInt) As LongInt
+Function SimpleStateTaxModule__m_isValid_2__pOO__xStreetAddress_StoreFrontInterface(ByVal this_ As LongInt, ByVal p_streetAddress As LongInt, ByVal p_storeFrontInterface As LongInt) As LongInt
     Dim l_streetAddress As LongInt = p_streetAddress
     Dim l_storeFrontInterface As LongInt = p_storeFrontInterface
     Do
@@ -170,7 +170,7 @@ Function SimpleStateTaxModule__m_isValid_2__pOO(ByVal this_ As LongInt, ByVal p_
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_data As LongInt = jm_get_1__hO(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoObjectConfigData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoObjectConfigData__s_getInstance_0())), l_fileAbPath)
+        Dim l_data As LongInt = jm_get_1__hO__xAbPath(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoObjectConfigData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoObjectConfigData__s_getInstance_0())), l_fileAbPath)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -198,12 +198,12 @@ Function SimpleStateTaxModule__m_isValid_2__pOO(ByVal this_ As LongInt, ByVal p_
         End If
         Scope
             Dim l_index As LongInt = 0
-            Dim jfirst_N74525 As Boolean = True
+            Dim jfirst_N75653 As Boolean = True
             Do
-                If (Not jfirst_N74525) Then
+                If (Not jfirst_N75653) Then
                     l_index = ji((l_index + 1))
                 End If
-                jfirst_N74525 = False
+                jfirst_N75653 = False
                 If (Not jt(jb((l_index < jm_getLength_0(l_nodeList))))) Then
                     Exit Do
                 End If
@@ -215,7 +215,7 @@ Function SimpleStateTaxModule__m_isValid_2__pOO(ByVal this_ As LongInt, ByVal p_
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                Dim l_streetAddressNode As LongInt = DomSearchHelper__s_getNode_2__hSO(StreetAddressData__sget_NAME(), l_taxNodeChildren)
+                Dim l_streetAddressNode As LongInt = DomSearchHelper__s_getNode_2__hSO__xString_NodeList(StreetAddressData__sget_NAME(), l_taxNodeChildren)
                 If (jexc <> 0) Then
                     Exit Do
                 End If

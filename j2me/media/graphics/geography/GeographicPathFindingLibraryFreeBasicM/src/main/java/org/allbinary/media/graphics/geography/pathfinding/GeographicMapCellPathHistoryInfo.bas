@@ -68,7 +68,7 @@ Function GeographicMapCellPathHistoryInfo__m_getPreviousGeographicMapCellPositio
     Return GeographicMapCellPathHistoryInfo__uget_previousGeographicMapCellPosition(this_)
     Return 0
 End Function
-Function GeographicMapCellPathHistoryInfo__m_setPreviousGeographicMapCellPosition_1__pO(ByVal this_ As LongInt, ByVal p_previousGeographicMapCellPosition As LongInt) As LongInt
+Function GeographicMapCellPathHistoryInfo__m_setPreviousGeographicMapCellPosition_1__pO__xGeographicMapCellPosition(ByVal this_ As LongInt, ByVal p_previousGeographicMapCellPosition As LongInt) As LongInt
     Dim l_previousGeographicMapCellPosition As LongInt = p_previousGeographicMapCellPosition
     GeographicMapCellPathHistoryInfo__uset_previousGeographicMapCellPosition(this_, l_previousGeographicMapCellPosition)
     Return 0
@@ -77,7 +77,7 @@ Function GeographicMapCellPathHistoryInfo__m_getPreviousOnPathGeographicMapCellP
     Return GeographicMapCellPathHistoryInfo__uget_previousOnPathGeographicMapCellPosition(this_)
     Return 0
 End Function
-Function GeographicMapCellPathHistoryInfo__m_setPreviousOnPathGeographicMapCellPosition_1__pO(ByVal this_ As LongInt, ByVal p_previousOnPathGeographicMapCellPosition As LongInt) As LongInt
+Function GeographicMapCellPathHistoryInfo__m_setPreviousOnPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition(ByVal this_ As LongInt, ByVal p_previousOnPathGeographicMapCellPosition As LongInt) As LongInt
     Dim l_previousOnPathGeographicMapCellPosition As LongInt = p_previousOnPathGeographicMapCellPosition
     GeographicMapCellPathHistoryInfo__uset_previousOnPathGeographicMapCellPosition(this_, l_previousOnPathGeographicMapCellPosition)
     Return 0
@@ -86,7 +86,7 @@ Function GeographicMapCellPathHistoryInfo__m_getNextUnvisitedOnPathGeographicMap
     Return GeographicMapCellPathHistoryInfo__uget_nextUnvisitedOnPathGeographicMapCellPosition(this_)
     Return 0
 End Function
-Function GeographicMapCellPathHistoryInfo__m_setNextUnvisitedOnPathGeographicMapCellPosition_1__pO(ByVal this_ As LongInt, ByVal p_nextUnvisitedOnPathGeographicMapCellPosition As LongInt) As LongInt
+Function GeographicMapCellPathHistoryInfo__m_setNextUnvisitedOnPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition(ByVal this_ As LongInt, ByVal p_nextUnvisitedOnPathGeographicMapCellPosition As LongInt) As LongInt
     Dim l_nextUnvisitedOnPathGeographicMapCellPosition As LongInt = p_nextUnvisitedOnPathGeographicMapCellPosition
     GeographicMapCellPathHistoryInfo__uset_nextUnvisitedOnPathGeographicMapCellPosition(this_, l_nextUnvisitedOnPathGeographicMapCellPosition)
     Return 0
@@ -95,7 +95,7 @@ Function GeographicMapCellPathHistoryInfo__m_getNextOnPathGeographicMapCellPosit
     Return GeographicMapCellPathHistoryInfo__uget_nextOnPathGeographicMapCellPosition(this_)
     Return 0
 End Function
-Function GeographicMapCellPathHistoryInfo__m_setNextOnPathGeographicMapCellPosition_1__pO(ByVal this_ As LongInt, ByVal p_nextOnPathGeographicMapCellPosition As LongInt) As LongInt
+Function GeographicMapCellPathHistoryInfo__m_setNextOnPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition(ByVal this_ As LongInt, ByVal p_nextOnPathGeographicMapCellPosition As LongInt) As LongInt
     Dim l_nextOnPathGeographicMapCellPosition As LongInt = p_nextOnPathGeographicMapCellPosition
     GeographicMapCellPathHistoryInfo__uset_nextOnPathGeographicMapCellPosition(this_, l_nextOnPathGeographicMapCellPosition)
     Return 0
@@ -104,7 +104,7 @@ Function GeographicMapCellPathHistoryInfo__m_getNextChosenOnPathGeographicMapCel
     Return GeographicMapCellPathHistoryInfo__uget_nextChosenOnPathGeographicMapCellPosition(this_)
     Return 0
 End Function
-Function GeographicMapCellPathHistoryInfo__m_setNextChosenOnPathGeographicMapCellPosition_1__pO(ByVal this_ As LongInt, ByVal p_nextChosenOnPathGeographicMapCellPosition As LongInt) As LongInt
+Function GeographicMapCellPathHistoryInfo__m_setNextChosenOnPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition(ByVal this_ As LongInt, ByVal p_nextChosenOnPathGeographicMapCellPosition As LongInt) As LongInt
     Dim l_nextChosenOnPathGeographicMapCellPosition As LongInt = p_nextChosenOnPathGeographicMapCellPosition
     GeographicMapCellPathHistoryInfo__uset_nextChosenOnPathGeographicMapCellPosition(this_, l_nextChosenOnPathGeographicMapCellPosition)
     Return 0

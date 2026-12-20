@@ -59,7 +59,7 @@ Function TableSearchRequest__m_setKeywords_1__pS(ByVal this_ As LongInt, ByVal p
     TableSearchRequest__uset_keywords(this_, l_value)
     Return 0
 End Function
-Function TableSearchRequest__m_setParams_1__pO(ByVal this_ As LongInt, ByVal p_searchParams As LongInt) As LongInt
+Function TableSearchRequest__m_setParams_1__pO__xSearchParams(ByVal this_ As LongInt, ByVal p_searchParams As LongInt) As LongInt
     Dim l_searchParams As LongInt = p_searchParams
     TableSearchRequest__uset_searchParams(this_, l_searchParams)
     Return 0
@@ -103,7 +103,7 @@ Function TableSearchRequest__m_getContentType_0(ByVal this_ As LongInt) As LongI
     Return TableSearchRequest__uget_contentType(this_)
     Return 0
 End Function
-Function TableSearchRequest__m_getFileBaseNameNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function TableSearchRequest__m_getFileBaseNameNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Return ModDomHelper__s_createNameValueNodes_3__hOSO(l_document, SearchData__sget_FILENAME(), jm_getFileBaseName_0(this_))
     Return 0

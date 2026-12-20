@@ -44,10 +44,12 @@ Function LogConfigTypes__clinit() As LongInt
     Object__clinit()
     LogConfigTypes__sv_JSP_ERROR_NO_FUNCTION = jr_str(!"in JSP Not In Function")
     LogConfigTypes__sv_LOGGING = BasicArrayListD__new_0()
+    Scope
     LogConfigTypes__s_init_0()
     If (jexc <> 0) Then
         Return 0
     End If
+    End Scope
     Return 0
 End Function
 Function LogConfigTypes__initFields(ByVal this_ As LongInt) As LongInt
@@ -97,7 +99,7 @@ Function LogConfigTypes__s_init_0() As LongInt
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_addAllList_1__hO(LogConfigTypes__sget_LOGGING(), l_logConfigTypeVector)
+        jm_addAllList_1__hO__xBasicArrayList(LogConfigTypes__sget_LOGGING(), l_logConfigTypeVector)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -127,7 +129,7 @@ Function LogConfigTypes__s_getInstance_1__pO(ByVal p_node As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_name As LongInt = DomNodeHelper__s_getTextNodeValue_1__hO(l_nameValueNode)
+    Dim l_name As LongInt = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_nameValueNode)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -136,7 +138,7 @@ Function LogConfigTypes__s_getInstance_1__pO(ByVal p_node As LongInt) As LongInt
         Return 0
     End If
     If jt(jb((l_descriptionValueNode <> 0))) Then
-        Dim l_description As LongInt = DomNodeHelper__s_getTextNodeValue_1__hO(l_descriptionValueNode)
+        Dim l_description As LongInt = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_descriptionValueNode)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -149,12 +151,12 @@ Function LogConfigTypes__s_getInstance_1__pO(ByVal p_node As LongInt) As LongInt
     Dim l_logConfigType As LongInt = 0
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N69269 As Boolean = True
+        Dim jfirst_N70397 As Boolean = True
         Do
-            If (Not jfirst_N69269) Then
+            If (Not jfirst_N70397) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N69269 = False
+            jfirst_N70397 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If

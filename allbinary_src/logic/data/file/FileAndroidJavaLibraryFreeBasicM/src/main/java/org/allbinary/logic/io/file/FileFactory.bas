@@ -92,10 +92,10 @@ Function FileFactory__m_getFile_1__pS(ByVal this_ As LongInt, ByVal p_filePath A
     Return AbFile__s_createAbFileFromRawPath_1__hS(l_filePath)
     Return 0
 End Function
-Function FileFactory__m_getInstance_2__pOS(ByVal this_ As LongInt, ByVal p_file As LongInt, ByVal p_childFilePath As LongInt) As LongInt
+Function FileFactory__m_getInstance_2__pOS__xAbFile_String(ByVal this_ As LongInt, ByVal p_file As LongInt, ByVal p_childFilePath As LongInt) As LongInt
     Dim l_file As LongInt = p_file
     Dim l_childFilePath As LongInt = p_childFilePath
-    Return AbFile__s_createAbFileWithChild_2__hOS(l_file, l_childFilePath)
+    Return AbFile__s_createAbFileWithChild_2__hOS__xAbFile_String(l_file, l_childFilePath)
     Return 0
 End Function
 

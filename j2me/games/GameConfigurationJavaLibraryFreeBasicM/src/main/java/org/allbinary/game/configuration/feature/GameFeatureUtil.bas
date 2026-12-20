@@ -80,7 +80,7 @@ Function GameFeatureUtil__s_getInstance_0() As LongInt
     Return GameFeatureUtil__sget_instance()
     Return 0
 End Function
-Function GameFeatureUtil__m_setDefault_1__pO(ByVal this_ As LongInt, ByVal p_choiceGroup As LongInt) As LongInt
+Function GameFeatureUtil__m_setDefault_1__pO__xChoiceGroup(ByVal this_ As LongInt, ByVal p_choiceGroup As LongInt) As LongInt
     Dim l_choiceGroup As LongInt = p_choiceGroup
     Dim l_stringBuffer As LongInt = StringMaker__new_0()
     If (jexc <> 0) Then
@@ -93,7 +93,7 @@ Function GameFeatureUtil__m_setDefault_1__pO(ByVal this_ As LongInt, ByVal p_cho
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_total As LongInt = jm_getSelectedFlags_1__hA(l_choiceGroup, l_selectedArray_return)
+    Dim l_total As LongInt = jm_getSelectedFlags_1__hA__xbooleanA(l_choiceGroup, l_selectedArray_return)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -115,12 +115,12 @@ Function GameFeatureUtil__m_setDefault_1__pO(ByVal this_ As LongInt, ByVal p_cho
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N75207 As Boolean = True
+        Dim jfirst_N75258 As Boolean = True
         Do
-            If (Not jfirst_N75207) Then
+            If (Not jfirst_N75258) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N75207 = False
+            jfirst_N75258 = False
             If (Not jt(jb((l_index < jr_alen(l_selectedArray_return))))) Then
                 Exit Do
             End If
@@ -160,8 +160,8 @@ Function GameFeatureUtil__m_setDefault_1__pO(ByVal this_ As LongInt, ByVal p_cho
             If (jexc <> 0) Then
                 Exit Do
             End If
-            If jt(jm_isDefault_1__hO(l_features, l_gameFeature)) Then
-                jm_add_1__hO(l_features, l_gameFeature)
+            If jt(jm_isDefault_1__hO__xFeature(l_features, l_gameFeature)) Then
+                jm_add_1__hO__xFeature(l_features, l_gameFeature)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -170,7 +170,7 @@ Function GameFeatureUtil__m_setDefault_1__pO(ByVal this_ As LongInt, ByVal p_cho
                     Exit Do
                 End If
             Else
-                jm_remove_1__hO(l_features, l_gameFeature)
+                jm_remove_1__hO__xFeature(l_features, l_gameFeature)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -186,7 +186,7 @@ Function GameFeatureUtil__m_setDefault_1__pO(ByVal this_ As LongInt, ByVal p_cho
     End If
     Return 0
 End Function
-Function GameFeatureUtil__m_updateMultiple_1__pO(ByVal this_ As LongInt, ByVal p_choiceGroup As LongInt) As LongInt
+Function GameFeatureUtil__m_updateMultiple_1__pO__xChoiceGroup(ByVal this_ As LongInt, ByVal p_choiceGroup As LongInt) As LongInt
     Dim l_choiceGroup As LongInt = p_choiceGroup
     Dim l_stringBuffer As LongInt = StringMaker__new_0()
     If (jexc <> 0) Then
@@ -199,7 +199,7 @@ Function GameFeatureUtil__m_updateMultiple_1__pO(ByVal this_ As LongInt, ByVal p
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_total As LongInt = jm_getSelectedFlags_1__hA(l_choiceGroup, l_selectedArray_return)
+    Dim l_total As LongInt = jm_getSelectedFlags_1__hA__xbooleanA(l_choiceGroup, l_selectedArray_return)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -221,12 +221,12 @@ Function GameFeatureUtil__m_updateMultiple_1__pO(ByVal this_ As LongInt, ByVal p
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N76309 As Boolean = True
+        Dim jfirst_N76360 As Boolean = True
         Do
-            If (Not jfirst_N76309) Then
+            If (Not jfirst_N76360) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N76309 = False
+            jfirst_N76360 = False
             If (Not jt(jb((l_index < jr_alen(l_selectedArray_return))))) Then
                 Exit Do
             End If
@@ -266,13 +266,13 @@ Function GameFeatureUtil__m_updateMultiple_1__pO(ByVal this_ As LongInt, ByVal p
             If (jexc <> 0) Then
                 Exit Do
             End If
-            If jt(jb((jt(jnot(l_isSelected)) AndAlso jt(jm_isFeature_1__hO(l_features, l_gameFeature))))) Then
-                jm_remove_1__hO(l_features, l_gameFeature)
+            If jt(jb((jt(jnot(l_isSelected)) AndAlso jt(jm_isFeature_1__hO__xFeature(l_features, l_gameFeature))))) Then
+                jm_remove_1__hO__xFeature(l_features, l_gameFeature)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-            ElseIf jt(jb((jt(l_isSelected) AndAlso jt(jnot(jm_isFeature_1__hO(l_features, l_gameFeature)))))) Then
-                jm_add_1__hO(l_features, l_gameFeature)
+            ElseIf jt(jb((jt(l_isSelected) AndAlso jt(jnot(jm_isFeature_1__hO__xFeature(l_features, l_gameFeature)))))) Then
+                jm_add_1__hO__xFeature(l_features, l_gameFeature)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -284,7 +284,7 @@ Function GameFeatureUtil__m_updateMultiple_1__pO(ByVal this_ As LongInt, ByVal p
     End If
     Return 0
 End Function
-Function GameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO(ByVal this_ As LongInt, ByVal p_choiceGroup As LongInt) As LongInt
+Function GameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO__xChoiceGroup(ByVal this_ As LongInt, ByVal p_choiceGroup As LongInt) As LongInt
     Dim l_choiceGroup As LongInt = p_choiceGroup
     Dim l_stringBuffer As LongInt = StringMaker__new_0()
     If (jexc <> 0) Then
@@ -297,7 +297,7 @@ Function GameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO(ByVal this_ As L
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_total As LongInt = jm_getSelectedFlags_1__hA(l_choiceGroup, l_selectedArray_return)
+    Dim l_total As LongInt = jm_getSelectedFlags_1__hA__xbooleanA(l_choiceGroup, l_selectedArray_return)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -315,12 +315,12 @@ Function GameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO(ByVal this_ As L
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N77365 As Boolean = True
+        Dim jfirst_N77416 As Boolean = True
         Do
-            If (Not jfirst_N77365) Then
+            If (Not jfirst_N77416) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N77365 = False
+            jfirst_N77416 = False
             If (Not jt(jb((l_index < jr_alen(l_selectedArray_return))))) Then
                 Exit Do
             End If
@@ -376,8 +376,8 @@ Function GameFeatureUtil__m_isExclusive_1__pS(ByVal this_ As LongInt, ByVal p_it
         Return 0
     End If
     Dim l_name As LongInt = 0
-    Do While jt(jm_hasMoreElements_1__hO(GameFeatureUtil__uget_enumerationUtil(this_), l_enumeration))
-        l_name = jm_nextElement_1__hO(GameFeatureUtil__uget_enumerationUtil(this_), l_enumeration)
+    Do While jt(jm_hasMoreElements_1__hO__xEnumeration(GameFeatureUtil__uget_enumerationUtil(this_), l_enumeration))
+        l_name = jm_nextElement_1__hO__xEnumeration(GameFeatureUtil__uget_enumerationUtil(this_), l_enumeration)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -405,7 +405,7 @@ Function GameFeatureUtil__m_updateExclusive_1__pS(ByVal this_ As LongInt, ByVal 
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_objectArray As LongInt = jm_getKeysAsArray_1__hO(HashtableUtil__s_getInstance_0(), l_hashtable)
+    Dim l_objectArray As LongInt = jm_getKeysAsArray_1__hO__xABHashtable(HashtableUtil__s_getInstance_0(), l_hashtable)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -414,12 +414,12 @@ Function GameFeatureUtil__m_updateExclusive_1__pS(ByVal this_ As LongInt, ByVal 
     Dim l_size As LongInt = jr_alen(l_objectArray)
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N78590 As Boolean = True
+        Dim jfirst_N78641 As Boolean = True
         Do
-            If (Not jfirst_N78590) Then
+            If (Not jfirst_N78641) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N78590 = False
+            jfirst_N78641 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -427,11 +427,11 @@ Function GameFeatureUtil__m_updateExclusive_1__pS(ByVal this_ As LongInt, ByVal 
             If (jexc <> 0) Then
                 Exit Do
             End If
-            l_basicArrayList = jm_get_1__hO(l_hashtable, l_anyType)
+            l_basicArrayList = jm_get_1__hO__xAny(l_hashtable, l_anyType)
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_updateExclusiveList_2__hOO(this_, l_gameFeature, l_basicArrayList)
+            jm_updateExclusiveList_2__hOO__xFeature_BasicArrayList(this_, l_gameFeature, l_basicArrayList)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -442,15 +442,15 @@ Function GameFeatureUtil__m_updateExclusive_1__pS(ByVal this_ As LongInt, ByVal 
     End If
     Return 0
 End Function
-Function GameFeatureUtil__m_updateExclusiveList_2__pOO(ByVal this_ As LongInt, ByVal p_gameFeature As LongInt, ByVal p_list As LongInt) As LongInt
+Function GameFeatureUtil__m_updateExclusiveList_2__pOO__xFeature_BasicArrayList(ByVal this_ As LongInt, ByVal p_gameFeature As LongInt, ByVal p_list As LongInt) As LongInt
     Dim l_gameFeature As LongInt = p_gameFeature
     Dim l_list As LongInt = p_list
-    If jt(jm_contains_1__hO(l_list, l_gameFeature)) Then
+    If jt(jm_contains_1__hO__xFeature(l_list, l_gameFeature)) Then
         Dim l_features As LongInt = Features__s_getInstance_0()
         If (jexc <> 0) Then
             Return 0
         End If
-        Dim l_addIndex As LongInt = jm_indexOf_1__hO(l_list, l_gameFeature)
+        Dim l_addIndex As LongInt = jm_indexOf_1__hO__xFeature(l_list, l_gameFeature)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -460,22 +460,22 @@ Function GameFeatureUtil__m_updateExclusiveList_2__pOO(ByVal this_ As LongInt, B
         End If
         Scope
             Dim l_index As LongInt = 0
-            Dim jfirst_N79033 As Boolean = True
+            Dim jfirst_N79084 As Boolean = True
             Do
-                If (Not jfirst_N79033) Then
+                If (Not jfirst_N79084) Then
                     l_index = ji((l_index + 1))
                 End If
-                jfirst_N79033 = False
+                jfirst_N79084 = False
                 If (Not jt(jb((l_index < l_size)))) Then
                     Exit Do
                 End If
                 If jt(jb((l_addIndex <> l_index))) Then
-                    jm_remove_1__hO(l_features, jr_aget(jgetf_objectArray(l_list), l_index))
+                    jm_remove_1__hO__xFeature(l_features, jr_aget(jgetf_objectArray(l_list), l_index))
                     If (jexc <> 0) Then
                         Exit Do
                     End If
                 Else
-                    jm_add_1__hO(l_features, jr_aget(jgetf_objectArray(l_list), l_index))
+                    jm_add_1__hO__xFeature(l_features, jr_aget(jgetf_objectArray(l_list), l_index))
                     If (jexc <> 0) Then
                         Exit Do
                     End If

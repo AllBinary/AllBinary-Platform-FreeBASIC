@@ -64,7 +64,7 @@ Function AuthenticationHelperUtil__s_getInstance_0() As LongInt
     Return AuthenticationHelperUtil__sget_instance()
     Return 0
 End Function
-Function AuthenticationHelperUtil__m_isAuthorized_2__pOS(ByVal this_ As LongInt, ByVal p_authenticationHelper As LongInt, ByVal p_filePath As LongInt) As LongInt
+Function AuthenticationHelperUtil__m_isAuthorized_2__pOS__xAuthenticationHelper_String(ByVal this_ As LongInt, ByVal p_authenticationHelper As LongInt, ByVal p_filePath As LongInt) As LongInt
     Dim l_authenticationHelper As LongInt = p_authenticationHelper
     Dim l_filePath As LongInt = p_filePath
     If jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) Then
@@ -97,7 +97,7 @@ Function AuthenticationHelperUtil__m_isAuthorized_2__pOS(ByVal this_ As LongInt,
     If (jexc <> 0) Then
         Return 0
     End If
-    If jt(jm_contains_1__hO(l_userRoles, l_basicUserRole)) Then
+    If jt(jm_contains_1__hO__xBasicUserRole(l_userRoles, l_basicUserRole)) Then
         If jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) Then
             jm_putF_3__hSOS(AuthenticationHelperUtil__uget_logUtil(this_), jr_str(!"Authorized"), this_, jr_str(!"isAuthorized()"))
             If (jexc <> 0) Then

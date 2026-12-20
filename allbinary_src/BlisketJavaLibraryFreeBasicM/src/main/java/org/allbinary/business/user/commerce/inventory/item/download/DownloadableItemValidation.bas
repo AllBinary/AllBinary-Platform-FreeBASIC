@@ -320,7 +320,7 @@ Function DownloadableItemValidation__m_toValidationInfoDoc_0(ByVal this_ As Long
     Return 0
     Return 0
 End Function
-Function DownloadableItemValidation__m_toValidationInfoNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function DownloadableItemValidation__m_toValidationInfoNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Return 0
     Return 0

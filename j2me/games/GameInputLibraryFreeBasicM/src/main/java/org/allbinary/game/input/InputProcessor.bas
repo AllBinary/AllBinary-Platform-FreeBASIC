@@ -53,7 +53,7 @@ Function InputProcessor__m_keyPressedByDevice_2__pII(ByVal this_ As LongInt, ByV
     Dim l_deviceId As LongInt = p_deviceId
     Return 0
 End Function
-Function InputProcessor__m_keyReleasedByDevice_3__pOII(ByVal this_ As LongInt, ByVal p_canvas As LongInt, ByVal p_keyCode As LongInt, ByVal p_deviceId As LongInt) As LongInt
+Function InputProcessor__m_keyReleasedByDevice_3__pOII__xCanvas_int_int(ByVal this_ As LongInt, ByVal p_canvas As LongInt, ByVal p_keyCode As LongInt, ByVal p_deviceId As LongInt) As LongInt
     Dim l_canvas As LongInt = p_canvas
     Dim l_keyCode As LongInt = p_keyCode
     Dim l_deviceId As LongInt = p_deviceId

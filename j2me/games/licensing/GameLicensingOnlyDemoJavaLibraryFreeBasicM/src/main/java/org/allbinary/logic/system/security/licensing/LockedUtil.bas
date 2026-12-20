@@ -63,7 +63,7 @@ Function LockedUtil__m_isLocked_0(ByVal this_ As LongInt) As LongInt
     Return 1
     Return 0
 End Function
-Function LockedUtil__m_isLockedFeature_1__pO(ByVal this_ As LongInt, ByVal p_lockableFeatrue As LongInt) As LongInt
+Function LockedUtil__m_isLockedFeature_1__pO__xLockableFeature(ByVal this_ As LongInt, ByVal p_lockableFeatrue As LongInt) As LongInt
     Dim l_lockableFeatrue As LongInt = p_lockableFeatrue
     Return 1
     Return 0

@@ -75,13 +75,13 @@ Function LockedFeatureNotificationUtil__m_fire_0(ByVal this_ As LongInt) As Long
     End If
     Return 0
 End Function
-Function LockedFeatureNotificationUtil__m_fireWithColor_1__pO(ByVal this_ As LongInt, ByVal p_basicColor As LongInt) As LongInt
+Function LockedFeatureNotificationUtil__m_fireWithColor_1__pO__xBasicColor(ByVal this_ As LongInt, ByVal p_basicColor As LongInt) As LongInt
     Dim l_basicColor As LongInt = p_basicColor
     jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), ErrorSound__s_getInstance_0())
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setBasicColorP_1__hO(LockedFeatureNotificationUtil__uget_gameNotificationEvent(this_), l_basicColor)
+    jm_setBasicColorP_1__hO__xBasicColor(LockedFeatureNotificationUtil__uget_gameNotificationEvent(this_), l_basicColor)
     If (jexc <> 0) Then
         Return 0
     End If

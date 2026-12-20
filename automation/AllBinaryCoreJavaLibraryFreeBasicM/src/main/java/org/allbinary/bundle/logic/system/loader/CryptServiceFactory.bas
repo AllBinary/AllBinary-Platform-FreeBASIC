@@ -57,7 +57,7 @@ Function CryptServiceFactory__new_0() As LongInt
     End If
     Return this_
 End Function
-Function CryptServiceFactory__m_getService_2__pOO(ByVal this_ As LongInt, ByVal p_bundle As LongInt, ByVal p_registration As LongInt) As LongInt
+Function CryptServiceFactory__m_getService_2__pOO__xBundle_ServiceRegistration(ByVal this_ As LongInt, ByVal p_bundle As LongInt, ByVal p_registration As LongInt) As LongInt
     Dim l_bundle As LongInt = p_bundle
     Dim l_registration As LongInt = p_registration
     jm_putF_3__hSOS(CryptServiceFactory__uget_logUtil(this_), jgetf_START(CryptServiceFactory__uget_commonStrings(this_)), this_, jr_str(!"getService"))
@@ -67,7 +67,7 @@ Function CryptServiceFactory__m_getService_2__pOO(ByVal this_ As LongInt, ByVal 
     Return CryptServiceFactory__uget_cryptService(this_)
     Return 0
 End Function
-Function CryptServiceFactory__m_ungetService_3__pOOO(ByVal this_ As LongInt, ByVal p_bundle As LongInt, ByVal p_registration As LongInt, ByVal p_service As LongInt) As LongInt
+Function CryptServiceFactory__m_ungetService_3__pOOO__xBundle_ServiceRegistration_Any(ByVal this_ As LongInt, ByVal p_bundle As LongInt, ByVal p_registration As LongInt, ByVal p_service As LongInt) As LongInt
     Dim l_bundle As LongInt = p_bundle
     Dim l_registration As LongInt = p_registration
     Dim l_service As LongInt = p_service

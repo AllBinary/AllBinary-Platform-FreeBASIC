@@ -68,7 +68,7 @@ Function MakeCountedPartsSingletonArrayFactory__s_getInstance_0() As LongInt
     Return MakeCountedPartsSingletonArrayFactory__sget_instance()
     Return 0
 End Function
-Function MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA(ByVal this_ As LongInt, ByVal p_partInterfaceArray As LongInt) As LongInt
+Function MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA__xPartInterfaceA(ByVal this_ As LongInt, ByVal p_partInterfaceArray As LongInt) As LongInt
     Dim l_partInterfaceArray As LongInt = p_partInterfaceArray
     MakeCountedPartsSingletonArrayFactory__uset_list(this_, BasicArrayListD__new_0())
     If (jexc <> 0) Then
@@ -118,7 +118,7 @@ Function MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA(ByVal this_ A
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_add_1__hO(MakeCountedPartsSingletonArrayFactory__uget_list(this_), CountedLayerInterfaceFactoryPart__new_2(0, l_layerInterfaceFactoryInterface))
+            jm_add_1__hO__xCountedLayerInterfaceFactoryPart(MakeCountedPartsSingletonArrayFactory__uget_list(this_), CountedLayerInterfaceFactoryPart__new_2(0, l_layerInterfaceFactoryInterface))
             If (jexc <> 0) Then
                 Exit Do
             End If

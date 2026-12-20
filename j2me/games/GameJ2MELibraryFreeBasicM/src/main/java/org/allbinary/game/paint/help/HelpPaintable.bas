@@ -74,7 +74,7 @@ Function HelpPaintable__new_3(ByVal p_title As LongInt, ByVal p_backgroundBasicC
     End If
     Return this_
 End Function
-Function HelpPaintable__m_updateMeasurement_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function HelpPaintable__m_updateMeasurement_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_font As LongInt = jm_getFont_0(l_graphics)
     If (jexc <> 0) Then
@@ -115,7 +115,7 @@ Function HelpPaintable__m_updateMeasurement_1__pO(ByVal this_ As LongInt, ByVal 
     End If
     Return 0
 End Function
-Function HelpPaintable__m_setInputInfoP_1__pA(ByVal this_ As LongInt, ByVal p_inputInfo As LongInt) As LongInt
+Function HelpPaintable__m_setInputInfoP_1__pA__xStringA(ByVal this_ As LongInt, ByVal p_inputInfo As LongInt) As LongInt
     Dim l_inputInfo As LongInt = p_inputInfo
     HelpPaintable__uset_inputInfo(this_, l_inputInfo)
     HelpPaintable__uset_beginWidthArray(this_, jr_newArray(jr_alen(HelpPaintable__uget_inputInfo(this_))))
@@ -125,9 +125,9 @@ Function HelpPaintable__m_setInputInfoP_1__pA(ByVal this_ As LongInt, ByVal p_in
     HelpPaintable__uset_myFontProcessor(this_, HelpPaintable__uget_updateMyFontProcessor(this_))
     Return 0
 End Function
-Function HelpPaintable__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function HelpPaintable__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
-    jm_process_1__hO(HelpPaintable__uget_myFontProcessor(this_), l_graphics)
+    jm_process_1__hO__xGraphics(HelpPaintable__uget_myFontProcessor(this_), l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If

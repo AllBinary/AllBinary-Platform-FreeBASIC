@@ -120,7 +120,7 @@ Function InitializerDatabase__init_2(ByVal this_ As LongInt, ByVal p_abeClientIn
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_put_2__hOO(l_hashMap, jr_newString1(l_key), jr_newString1(jr_aget(l_values, 0)))
+            jm_put_2__hOO__xString_String(l_hashMap, jr_newString1(l_key), jr_newString1(jr_aget(l_values, 0)))
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -153,7 +153,7 @@ Function InitializerDatabase__init_2(ByVal this_ As LongInt, ByVal p_abeClientIn
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_getFormData_2__hOO(this_, l_abeClientInformation, l_hashMap)
+    jm_getFormData_2__hOO__xAbeClientInformationInterface_HashMap(this_, l_abeClientInformation, l_hashMap)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -176,7 +176,7 @@ Function InitializerDatabase__init_b_2(ByVal this_ As LongInt, ByVal p_abeClient
         Return 0
     End If
     InitializerDatabase__initFields(this_)
-    jm_getFormData_2__hOO(this_, l_abeClientInformation, l_initHashMap)
+    jm_getFormData_2__hOO__xAbeClientInformationInterface_HashMap(this_, l_abeClientInformation, l_initHashMap)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -191,7 +191,7 @@ Function InitializerDatabase__new_b_2(ByVal p_abeClientInformation As LongInt, B
     End If
     Return this_
 End Function
-Function InitializerDatabase__m_getFormData_2__pOO(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_hashMap As LongInt) As LongInt
+Function InitializerDatabase__m_getFormData_2__pOO__xAbeClientInformationInterface_HashMap(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_hashMap As LongInt) As LongInt
     Dim l_abeClientInformation As LongInt = p_abeClientInformation
     Dim l_hashMap As LongInt = p_hashMap
     Do
@@ -199,27 +199,27 @@ Function InitializerDatabase__m_getFormData_2__pOO(ByVal this_ As LongInt, ByVal
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_setAdminDbUserName_1__hO(this_, jm_get_1__hS(l_hashMap, jgetf_DBUSER(l_initializerData)))
+        jm_setAdminDbUserName_1__hO__xString(this_, jm_get_1__hS(l_hashMap, jgetf_DBUSER(l_initializerData)))
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_setAdminDbPassword_1__hO(this_, jm_get_1__hS(l_hashMap, jgetf_DBPASSWORD(l_initializerData)))
+        jm_setAdminDbPassword_1__hO__xString(this_, jm_get_1__hS(l_hashMap, jgetf_DBPASSWORD(l_initializerData)))
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_setAdminJdbcDriver_1__hO(this_, jm_get_1__hS(l_hashMap, jgetf_ADMINJDBCDRIVER(l_initializerData)))
+        jm_setAdminJdbcDriver_1__hO__xString(this_, jm_get_1__hS(l_hashMap, jgetf_ADMINJDBCDRIVER(l_initializerData)))
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_setAdminSchema_1__hO(this_, jm_get_1__hS(l_hashMap, jgetf_ADMINSCHEMA(l_initializerData)))
+        jm_setAdminSchema_1__hO__xString(this_, jm_get_1__hS(l_hashMap, jgetf_ADMINSCHEMA(l_initializerData)))
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_setAdminServer_1__hO(this_, jm_get_1__hS(l_hashMap, jgetf_ADMINSERVER(l_initializerData)))
+        jm_setAdminServer_1__hO__xString(this_, jm_get_1__hS(l_hashMap, jgetf_ADMINSERVER(l_initializerData)))
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_setAdminPort_1__hO(this_, jm_get_1__hS(l_hashMap, jgetf_ADMINPORT(l_initializerData)))
+        jm_setAdminPort_1__hO__xString(this_, jm_get_1__hS(l_hashMap, jgetf_ADMINPORT(l_initializerData)))
         If (jexc <> 0) Then
             Exit Do
         End If

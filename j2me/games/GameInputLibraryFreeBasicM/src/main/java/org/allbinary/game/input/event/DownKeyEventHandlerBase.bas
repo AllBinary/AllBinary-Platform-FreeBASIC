@@ -71,10 +71,10 @@ Function DownKeyEventHandlerBase__new_0() As LongInt
     End If
     Return this_
 End Function
-Function DownKeyEventHandlerBase__m_addListener_1__pO(ByVal this_ As LongInt, ByVal p_playerGameInput As LongInt) As LongInt
+Function DownKeyEventHandlerBase__m_addListener_1__pO__xPlayerGameInput(ByVal this_ As LongInt, ByVal p_playerGameInput As LongInt) As LongInt
     Dim l_playerGameInput As LongInt = p_playerGameInput
-    If jt(jnot(jm_contains_1__hO(DownKeyEventHandlerBase__uget_list(this_), l_playerGameInput))) Then
-        jm_add_1__hO(DownKeyEventHandlerBase__uget_list(this_), l_playerGameInput)
+    If jt(jnot(jm_contains_1__hO__xPlayerGameInput(DownKeyEventHandlerBase__uget_list(this_), l_playerGameInput))) Then
+        jm_add_1__hO__xPlayerGameInput(DownKeyEventHandlerBase__uget_list(this_), l_playerGameInput)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -92,31 +92,31 @@ Function DownKeyEventHandlerBase__m_removeAllListeners_0(ByVal this_ As LongInt)
     End If
     Return 0
 End Function
-Function DownKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO(ByVal this_ As LongInt, ByVal p_eventListenerInterface As LongInt) As LongInt
+Function DownKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface(ByVal this_ As LongInt, ByVal p_eventListenerInterface As LongInt) As LongInt
     Dim l_eventListenerInterface As LongInt = p_eventListenerInterface
-    jm_remove_1__hO(DownKeyEventHandlerBase__uget_list(this_), l_eventListenerInterface)
+    jm_remove_1__hO__xEventListenerInterface(DownKeyEventHandlerBase__uget_list(this_), l_eventListenerInterface)
     If (jexc <> 0) Then
         Return 0
     End If
-    BasicEventHandler__m_removeListenerSingleThreaded_1__hO(this_, l_eventListenerInterface)
+    BasicEventHandler__m_removeListenerSingleThreaded_1__hO__xEventListenerInterface(this_, l_eventListenerInterface)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function DownKeyEventHandlerBase__m_removeListener_1__pO(ByVal this_ As LongInt, ByVal p_eventListenerInterface As LongInt) As LongInt
+Function DownKeyEventHandlerBase__m_removeListener_1__pO__xEventListenerInterface(ByVal this_ As LongInt, ByVal p_eventListenerInterface As LongInt) As LongInt
     Dim l_eventListenerInterface As LongInt = p_eventListenerInterface
-    jm_remove_1__hO(DownKeyEventHandlerBase__uget_list(this_), l_eventListenerInterface)
+    jm_remove_1__hO__xEventListenerInterface(DownKeyEventHandlerBase__uget_list(this_), l_eventListenerInterface)
     If (jexc <> 0) Then
         Return 0
     End If
-    BasicEventHandler__m_removeListener_1__hO(this_, l_eventListenerInterface)
+    BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this_, l_eventListenerInterface)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function DownKeyEventHandlerBase__m_fireEventI_1__pO(ByVal this_ As LongInt, ByVal p_eventObject As LongInt) As LongInt
+Function DownKeyEventHandlerBase__m_fireEventI_1__pO__xInteger(ByVal this_ As LongInt, ByVal p_eventObject As LongInt) As LongInt
     Dim l_eventObject As LongInt = p_eventObject
     Scope
         Dim l_index As LongInt = jm_size_0(DownKeyEventHandlerBase__uget_list(this_))
@@ -131,7 +131,7 @@ Function DownKeyEventHandlerBase__m_fireEventI_1__pO(ByVal this_ As LongInt, ByV
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                jm_onDownKey_1__hO(l_playerGameInput, l_eventObject)
+                jm_onDownKey_1__hO__xInteger(l_playerGameInput, l_eventObject)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -161,7 +161,7 @@ Function DownKeyEventHandlerBase__m_fireEventI_1__pO(ByVal this_ As LongInt, ByV
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_processI_2__hOO(this_, l_eventObject, l_eventListenerInterface)
+            jm_processI_2__hOO__xInteger_EventListenerInterface(this_, l_eventObject, l_eventListenerInterface)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -185,7 +185,7 @@ Function DownKeyEventHandlerBase__m_fireEventI_1__pO(ByVal this_ As LongInt, ByV
     End If
     Return 0
 End Function
-Function DownKeyEventHandlerBase__m_fireEventForGameKeyEvent_1__pO(ByVal this_ As LongInt, ByVal p_eventObject As LongInt) As LongInt
+Function DownKeyEventHandlerBase__m_fireEventForGameKeyEvent_1__pO__xGameKeyEvent(ByVal this_ As LongInt, ByVal p_eventObject As LongInt) As LongInt
     Dim l_eventObject As LongInt = p_eventObject
     Dim l_size As LongInt = jm_size_0(DownKeyEventHandlerBase__uget_list(this_))
     If (jexc <> 0) Then
@@ -204,7 +204,7 @@ Function DownKeyEventHandlerBase__m_fireEventForGameKeyEvent_1__pO(ByVal this_ A
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                jm_onDownKeyEvent_1__hO(l_playerGameInput, l_eventObject)
+                jm_onDownKeyEvent_1__hO__xGameKeyEvent(l_playerGameInput, l_eventObject)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -234,7 +234,7 @@ Function DownKeyEventHandlerBase__m_fireEventForGameKeyEvent_1__pO(ByVal this_ A
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_processEvent_2__hOO(this_, l_eventObject, l_eventListenerInterface)
+            jm_processEvent_2__hOO__xGameKeyEvent_EventListenerInterface(this_, l_eventObject, l_eventListenerInterface)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -258,21 +258,21 @@ Function DownKeyEventHandlerBase__m_fireEventForGameKeyEvent_1__pO(ByVal this_ A
     End If
     Return 0
 End Function
-Function DownKeyEventHandlerBase__m_processI_2__pOO(ByVal this_ As LongInt, ByVal p_eventObject As LongInt, ByVal p_eventListenerInterface As LongInt) As LongInt
+Function DownKeyEventHandlerBase__m_processI_2__pOO__xInteger_EventListenerInterface(ByVal this_ As LongInt, ByVal p_eventObject As LongInt, ByVal p_eventListenerInterface As LongInt) As LongInt
     Dim l_eventObject As LongInt = p_eventObject
     Dim l_eventListenerInterface As LongInt = p_eventListenerInterface
     Dim l_downKeyEventListenerInterface As LongInt = l_eventListenerInterface
-    jm_onDownKey_1__hO(l_downKeyEventListenerInterface, l_eventObject)
+    jm_onDownKey_1__hO__xInteger(l_downKeyEventListenerInterface, l_eventObject)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function DownKeyEventHandlerBase__m_processEvent_2__pOO(ByVal this_ As LongInt, ByVal p_eventObject As LongInt, ByVal p_eventListenerInterface As LongInt) As LongInt
+Function DownKeyEventHandlerBase__m_processEvent_2__pOO__xGameKeyEvent_EventListenerInterface(ByVal this_ As LongInt, ByVal p_eventObject As LongInt, ByVal p_eventListenerInterface As LongInt) As LongInt
     Dim l_eventObject As LongInt = p_eventObject
     Dim l_eventListenerInterface As LongInt = p_eventListenerInterface
     Dim l_downKeyEventListenerInterface As LongInt = l_eventListenerInterface
-    jm_onDownKeyEvent_1__hO(l_downKeyEventListenerInterface, l_eventObject)
+    jm_onDownKeyEvent_1__hO__xGameKeyEvent(l_downKeyEventListenerInterface, l_eventObject)
     If (jexc <> 0) Then
         Return 0
     End If

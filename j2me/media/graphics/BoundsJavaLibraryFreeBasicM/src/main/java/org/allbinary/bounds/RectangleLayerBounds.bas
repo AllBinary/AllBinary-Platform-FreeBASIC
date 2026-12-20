@@ -45,7 +45,7 @@ Function RectangleLayerBounds__new_1(ByVal p_rectangle As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function RectangleLayerBounds__m_visit_1__pO(ByVal this_ As LongInt, ByVal p_boundsVisitorInterface As LongInt) As LongInt
+Function RectangleLayerBounds__m_visit_1__pO__xBoundsVisitorInterface(ByVal this_ As LongInt, ByVal p_boundsVisitorInterface As LongInt) As LongInt
     Dim l_boundsVisitorInterface As LongInt = p_boundsVisitorInterface
     If jt(jb((jm_getX_0(l_boundsVisitorInterface) > jm_getMaxX_0(RectangleLayerBounds__uget_rectangle(this_))))) Then
         jm_maxX_0(l_boundsVisitorInterface)

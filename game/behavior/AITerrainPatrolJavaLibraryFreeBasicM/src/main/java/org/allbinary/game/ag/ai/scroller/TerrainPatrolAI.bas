@@ -49,7 +49,7 @@ Function TerrainPatrolAI__init_3(ByVal this_ As LongInt, ByVal p_hashtable As Lo
         Return 0
     End If
     TerrainPatrolAI__initFields(this_)
-    jm_addListener_1__hO(TerrainEventHandler__s_getInstance_1__hO(l_ownerLayerInterface), TerrainPatrolAI__uget_terrainEventListener(this_))
+    jm_addListener_1__hO(TerrainEventHandler__s_getInstance_1__hO__xAllBinaryLayer(l_ownerLayerInterface), TerrainPatrolAI__uget_terrainEventListener(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -90,12 +90,12 @@ Function TerrainPatrolAI__m_changeDirectionIfCliffReached_0(ByVal this_ As LongI
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N71593 As Boolean = True
+        Dim jfirst_N71651 As Boolean = True
         Do
-            If (Not jfirst_N71593) Then
+            If (Not jfirst_N71651) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N71593 = False
+            jfirst_N71651 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If

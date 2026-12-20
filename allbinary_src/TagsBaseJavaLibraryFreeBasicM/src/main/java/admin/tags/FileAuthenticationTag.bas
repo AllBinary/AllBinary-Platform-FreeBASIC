@@ -69,19 +69,19 @@ Function FileAuthenticationTag__m_setNewPassword_1__pS(ByVal this_ As LongInt, B
     FileAuthenticationTag__uset_newPassword(this_, l_value)
     Return 0
 End Function
-Function FileAuthenticationTag__m_setRoles_1__pO(ByVal this_ As LongInt, ByVal p_values As LongInt) As LongInt
+Function FileAuthenticationTag__m_setRoles_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_values As LongInt) As LongInt
     Dim l_values As LongInt = p_values
     FileAuthenticationTag__uset_roles(this_, l_values)
     Return 0
 End Function
-Function FileAuthenticationTag__m_makeSessionValid_2__pOS(ByVal this_ As LongInt, ByVal p_storedRole As LongInt, ByVal p_userName As LongInt) As LongInt
+Function FileAuthenticationTag__m_makeSessionValid_2__pOS__xBasicUserRole_String(ByVal this_ As LongInt, ByVal p_storedRole As LongInt, ByVal p_userName As LongInt) As LongInt
     Dim l_storedRole As LongInt = p_storedRole
     Dim l_userName As LongInt = p_userName
     jm_setAuthenticated_0(FileAuthenticationTag__uget_weblisketSession(this_))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setRole_1__hO(FileAuthenticationTag__uget_weblisketSession(this_), l_storedRole)
+    jm_setRole_1__hO__xBasicUserRole(FileAuthenticationTag__uget_weblisketSession(this_), l_storedRole)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -124,12 +124,12 @@ Function FileAuthenticationTag__m_getFormData_0(ByVal this_ As LongInt) As LongI
 End Function
 Function FileAuthenticationTag__m_nextAttempt_0(ByVal this_ As LongInt) As LongInt
     If jt(jb((jt(jb((FileAuthenticationTag__uget_attemptsInteger(this_) <> 0))) AndAlso jt(jb((jm_intValue_0(FileAuthenticationTag__uget_attemptsInteger(this_)) > 0)))))) Then
-        jm_setAttempts_1__hO(FileAuthenticationTag__uget_weblisketSession(this_), Integer__new_1(ji((jm_intValue_0(FileAuthenticationTag__uget_attemptsInteger(this_)) + 1))))
+        jm_setAttempts_1__hO__xInteger(FileAuthenticationTag__uget_weblisketSession(this_), Integer__new_1(ji((jm_intValue_0(FileAuthenticationTag__uget_attemptsInteger(this_)) + 1))))
         If (jexc <> 0) Then
             Return 0
         End If
     Else
-        jm_setAttempts_1__hO(FileAuthenticationTag__uget_weblisketSession(this_), Integer__new_1(1))
+        jm_setAttempts_1__hO__xInteger(FileAuthenticationTag__uget_weblisketSession(this_), Integer__new_1(1))
         If (jexc <> 0) Then
             Return 0
         End If
@@ -496,7 +496,7 @@ Function FileAuthenticationTag__m_isAuthenticationSessionValid_0(ByVal this_ As 
                     If (jexc <> 0) Then
                         Exit Do
                     End If
-                    If jt(jb((jt(jb((FileAuthenticationTag__uget_sessionUserName(this_) <> 0))) AndAlso jt(jm_equals_1__hO(FileAuthenticationTag__uget_role(this_), l_mustBeOfRole))))) Then
+                    If jt(jb((jt(jb((FileAuthenticationTag__uget_sessionUserName(this_) <> 0))) AndAlso jt(jm_equals_1__hO__xBasicUserRole(FileAuthenticationTag__uget_role(this_), l_mustBeOfRole))))) Then
                         Return jm_booleanValue_0(1)
                     End If
                 Loop
@@ -545,7 +545,7 @@ Function FileAuthenticationTag__m_processIfNewLogin_0(ByVal this_ As LongInt) As
                 l_login = GLOBALS2__sget_LOGINFAILED()
             End If
             If jt(jb((jm_compareTo_1__hS(l_login, GLOBALS2__sget_LOGINSUCCESS()) = 0))) Then
-                jm_setAttempts_1__hO(FileAuthenticationTag__uget_weblisketSession(this_), Integer__new_1(0))
+                jm_setAttempts_1__hO__xInteger(FileAuthenticationTag__uget_weblisketSession(this_), Integer__new_1(0))
                 If (jexc <> 0) Then
                     Exit Do
                 End If

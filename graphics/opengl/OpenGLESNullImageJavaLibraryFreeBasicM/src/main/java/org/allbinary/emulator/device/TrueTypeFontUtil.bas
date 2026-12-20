@@ -81,7 +81,7 @@ Function TrueTypeFontUtil__m_getCellSize_1__pI(ByVal this_ As LongInt, ByVal p_c
     End If
     Return 0
 End Function
-Function TrueTypeFontUtil__m_getFontBitmap_4__pSIIO(ByVal this_ As LongInt, ByVal p_filename As LongInt, ByVal p_fontSize As LongInt, ByVal p_cellSize As LongInt, ByVal p_basicColor As LongInt) As LongInt
+Function TrueTypeFontUtil__m_getFontBitmap_4__pSIIO__xString_int_int_BasicColor(ByVal this_ As LongInt, ByVal p_filename As LongInt, ByVal p_fontSize As LongInt, ByVal p_cellSize As LongInt, ByVal p_basicColor As LongInt) As LongInt
     Dim l_filename As LongInt = p_filename
     Dim l_fontSize As LongInt = p_fontSize
     Dim l_cellSize As LongInt = p_cellSize
@@ -95,7 +95,7 @@ End Function
 Function TrueTypeFontUtil__m_saveFontAtlasAsFile_0(ByVal this_ As LongInt) As LongInt
     Return 0
 End Function
-Function TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_filename As LongInt, ByVal p_cellSize As LongInt, ByVal p_basicColor As LongInt) As LongInt
+Function TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO__xGL10_String_int_BasicColor(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_filename As LongInt, ByVal p_cellSize As LongInt, ByVal p_basicColor As LongInt) As LongInt
     Dim l_gl As LongInt = p_gl
     Dim l_filename As LongInt = p_filename
     Dim l_cellSize As LongInt = p_cellSize

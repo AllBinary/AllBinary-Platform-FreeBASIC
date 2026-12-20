@@ -150,7 +150,7 @@ Function SVGAsJSONSimpleLoader__m_load_1__pS(ByVal this_ As LongInt, ByVal p_svg
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_svg As LongInt = IIf(jt(jb((l_svgValue = 0))), l_root, jm_asObject_2__hOS(this_, l_svgValue, SVGAsJSONSimpleLoader__uget_KEY_SVG(this_)))
+        Dim l_svg As LongInt = IIf(jt(jb((l_svgValue = 0))), l_root, jm_asObject_2__hOS__xAny_String(this_, l_svgValue, SVGAsJSONSimpleLoader__uget_KEY_SVG(this_)))
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -165,12 +165,12 @@ Function SVGAsJSONSimpleLoader__m_load_1__pS(ByVal this_ As LongInt, ByVal p_svg
         Dim l_size As LongInt = jr_alen(l_objectArray)
         Scope
             Dim l_index As LongInt = 0
-            Dim jfirst_N70533 As Boolean = True
+            Dim jfirst_N71140 As Boolean = True
             Do
-                If (Not jfirst_N70533) Then
+                If (Not jfirst_N71140) Then
                     l_index = ji((l_index + 1))
                 End If
-                jfirst_N70533 = False
+                jfirst_N71140 = False
                 If (Not jt(jb((l_index < l_size)))) Then
                     Exit Do
                 End If
@@ -203,7 +203,7 @@ Function SVGAsJSONSimpleLoader__m_load_1__pS(ByVal this_ As LongInt, ByVal p_svg
         If (jexc <> 0) Then
             Exit Do
         End If
-        Return jm_toPoints_1__hO(this_, l_pointVector)
+        Return jm_toPoints_1__hO__xBasicArrayList(this_, l_pointVector)
         Exit Do
     Loop
     If ((jexc <> 0) AndAlso (jr_catch(jcid_JSONException))) Then
@@ -219,7 +219,7 @@ Function SVGAsJSONSimpleLoader__m_load_1__pS(ByVal this_ As LongInt, ByVal p_svg
     End If
     Return 0
 End Function
-Function SVGAsJSONSimpleLoader__m_addShapes_3__pOOO(ByVal this_ As LongInt, ByVal p_pointVector As LongInt, ByVal p_value As LongInt, ByVal p_shapeType As LongInt) As LongInt
+Function SVGAsJSONSimpleLoader__m_addShapes_3__pOOO__xBasicArrayList_Any_ShapeType(ByVal this_ As LongInt, ByVal p_pointVector As LongInt, ByVal p_value As LongInt, ByVal p_shapeType As LongInt) As LongInt
     Dim l_pointVector As LongInt = p_pointVector
     Dim l_value As LongInt = p_value
     Dim l_shapeType As LongInt = p_shapeType
@@ -231,12 +231,12 @@ Function SVGAsJSONSimpleLoader__m_addShapes_3__pOOO(ByVal this_ As LongInt, ByVa
         End If
         Scope
             Dim l_index As LongInt = 0
-            Dim jfirst_N71428 As Boolean = True
+            Dim jfirst_N72035 As Boolean = True
             Do
-                If (Not jfirst_N71428) Then
+                If (Not jfirst_N72035) Then
                     l_index = ji((l_index + 1))
                 End If
-                jfirst_N71428 = False
+                jfirst_N72035 = False
                 If (Not jt(jb((l_index < l_size)))) Then
                     Exit Do
                 End If
@@ -250,79 +250,79 @@ Function SVGAsJSONSimpleLoader__m_addShapes_3__pOOO(ByVal this_ As LongInt, ByVa
             Return 0
         End If
     Else
-        jm_addShape_3__hOOO(this_, l_pointVector, l_value, l_shapeType)
+        jm_addShape_3__hOOO__xBasicArrayList_Any_ShapeType(this_, l_pointVector, l_value, l_shapeType)
         If (jexc <> 0) Then
             Return 0
         End If
     End If
     Return 0
 End Function
-Function SVGAsJSONSimpleLoader__m_addShape_3__pOOO(ByVal this_ As LongInt, ByVal p_pointVector As LongInt, ByVal p_value As LongInt, ByVal p_shapeType As LongInt) As LongInt
+Function SVGAsJSONSimpleLoader__m_addShape_3__pOOO__xBasicArrayList_Any_ShapeType(ByVal this_ As LongInt, ByVal p_pointVector As LongInt, ByVal p_value As LongInt, ByVal p_shapeType As LongInt) As LongInt
     Dim l_pointVector As LongInt = p_pointVector
     Dim l_value As LongInt = p_value
     Dim l_shapeType As LongInt = p_shapeType
-    Dim l_shape As LongInt = jm_asObject_2__hOS(this_, l_value, jm_getName_0(l_shapeType))
+    Dim l_shape As LongInt = jm_asObject_2__hOS__xAny_String(this_, l_value, jm_getName_0(l_shapeType))
     If (jexc <> 0) Then
         Return 0
     End If
     If jt(jb((l_shapeType = jgetf_LINE(SVGAsJSONSimpleLoader__uget_shapeTypeFactory(this_))))) Then
-        jm_addLine_2__hOO(this_, l_pointVector, l_shape)
+        jm_addLine_2__hOO__xBasicArrayList_JSONObject(this_, l_pointVector, l_shape)
         If (jexc <> 0) Then
             Return 0
         End If
     ElseIf jt(jb((l_shapeType = jgetf_CIRCLE(SVGAsJSONSimpleLoader__uget_shapeTypeFactory(this_))))) Then
-        jm_addCircle_2__hOO(this_, l_pointVector, l_shape)
+        jm_addCircle_2__hOO__xBasicArrayList_JSONObject(this_, l_pointVector, l_shape)
         If (jexc <> 0) Then
             Return 0
         End If
     Else
-        jm_addRectangle_2__hOO(this_, l_pointVector, l_shape)
+        jm_addRectangle_2__hOO__xBasicArrayList_JSONObject(this_, l_pointVector, l_shape)
         If (jexc <> 0) Then
             Return 0
         End If
     End If
     Return 0
 End Function
-Function SVGAsJSONSimpleLoader__m_addLine_2__pOO(ByVal this_ As LongInt, ByVal p_pointVector As LongInt, ByVal p_line As LongInt) As LongInt
+Function SVGAsJSONSimpleLoader__m_addLine_2__pOO__xBasicArrayList_JSONObject(ByVal this_ As LongInt, ByVal p_pointVector As LongInt, ByVal p_line As LongInt) As LongInt
     Dim l_pointVector As LongInt = p_pointVector
     Dim l_line As LongInt = p_line
-    jm_addPoint_3__hOII(this_, l_pointVector, jm_readInt_2__hOS(this_, l_line, SVGAsJSONSimpleLoader__uget_KEY_X1(this_)), jm_readInt_2__hOS(this_, l_line, SVGAsJSONSimpleLoader__uget_KEY_Y1(this_)))
+    jm_addPoint_3__hOII__xBasicArrayList_int_int(this_, l_pointVector, jm_readInt_2__hOS__xJSONObject_String(this_, l_line, SVGAsJSONSimpleLoader__uget_KEY_X1(this_)), jm_readInt_2__hOS__xJSONObject_String(this_, l_line, SVGAsJSONSimpleLoader__uget_KEY_Y1(this_)))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addPoint_3__hOII(this_, l_pointVector, jm_readInt_2__hOS(this_, l_line, SVGAsJSONSimpleLoader__uget_KEY_X2(this_)), jm_readInt_2__hOS(this_, l_line, SVGAsJSONSimpleLoader__uget_KEY_Y2(this_)))
+    jm_addPoint_3__hOII__xBasicArrayList_int_int(this_, l_pointVector, jm_readInt_2__hOS__xJSONObject_String(this_, l_line, SVGAsJSONSimpleLoader__uget_KEY_X2(this_)), jm_readInt_2__hOS__xJSONObject_String(this_, l_line, SVGAsJSONSimpleLoader__uget_KEY_Y2(this_)))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addSeparator_1__hO(this_, l_pointVector)
+    jm_addSeparator_1__hO__xBasicArrayList(this_, l_pointVector)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function SVGAsJSONSimpleLoader__m_addCircle_2__pOO(ByVal this_ As LongInt, ByVal p_pointVector As LongInt, ByVal p_circle As LongInt) As LongInt
+Function SVGAsJSONSimpleLoader__m_addCircle_2__pOO__xBasicArrayList_JSONObject(ByVal this_ As LongInt, ByVal p_pointVector As LongInt, ByVal p_circle As LongInt) As LongInt
     Dim l_pointVector As LongInt = p_pointVector
     Dim l_circle As LongInt = p_circle
-    Dim l_cx As LongInt = jm_readInt_2__hOS(this_, l_circle, SVGAsJSONSimpleLoader__uget_KEY_CX(this_))
+    Dim l_cx As LongInt = jm_readInt_2__hOS__xJSONObject_String(this_, l_circle, SVGAsJSONSimpleLoader__uget_KEY_CX(this_))
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_cy As LongInt = jm_readInt_2__hOS(this_, l_circle, SVGAsJSONSimpleLoader__uget_KEY_CY(this_))
+    Dim l_cy As LongInt = jm_readInt_2__hOS__xJSONObject_String(this_, l_circle, SVGAsJSONSimpleLoader__uget_KEY_CY(this_))
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_radius As LongInt = jm_readInt_2__hOS(this_, l_circle, SVGAsJSONSimpleLoader__uget_KEY_R(this_))
+    Dim l_radius As LongInt = jm_readInt_2__hOS__xJSONObject_String(this_, l_circle, SVGAsJSONSimpleLoader__uget_KEY_R(this_))
     If (jexc <> 0) Then
         Return 0
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N72520 As Boolean = True
+        Dim jfirst_N73127 As Boolean = True
         Do
-            If (Not jfirst_N72520) Then
+            If (Not jfirst_N73127) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N72520 = False
+            jfirst_N73127 = False
             If (Not jt(jb((l_index <= SVGAsJSONSimpleLoader__uget_CIRCLE_SEGMENTS(this_))))) Then
                 Exit Do
             End If
@@ -335,7 +335,7 @@ Function SVGAsJSONSimpleLoader__m_addCircle_2__pOO(ByVal this_ As LongInt, ByVal
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_addPoint_3__hOII(this_, l_pointVector, l_x, l_y)
+            jm_addPoint_3__hOII__xBasicArrayList_int_int(this_, l_pointVector, l_x, l_y)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -344,76 +344,76 @@ Function SVGAsJSONSimpleLoader__m_addCircle_2__pOO(ByVal this_ As LongInt, ByVal
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addSeparator_1__hO(this_, l_pointVector)
+    jm_addSeparator_1__hO__xBasicArrayList(this_, l_pointVector)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function SVGAsJSONSimpleLoader__m_addRectangle_2__pOO(ByVal this_ As LongInt, ByVal p_pointVector As LongInt, ByVal p_rectangle As LongInt) As LongInt
+Function SVGAsJSONSimpleLoader__m_addRectangle_2__pOO__xBasicArrayList_JSONObject(ByVal this_ As LongInt, ByVal p_pointVector As LongInt, ByVal p_rectangle As LongInt) As LongInt
     Dim l_pointVector As LongInt = p_pointVector
     Dim l_rectangle As LongInt = p_rectangle
-    Dim l_x As LongInt = jm_readInt_3__hOSI(this_, l_rectangle, SVGAsJSONSimpleLoader__uget_KEY_X(this_), 0)
+    Dim l_x As LongInt = jm_readInt_3__hOSI__xJSONObject_String_int(this_, l_rectangle, SVGAsJSONSimpleLoader__uget_KEY_X(this_), 0)
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_y As LongInt = jm_readInt_3__hOSI(this_, l_rectangle, SVGAsJSONSimpleLoader__uget_KEY_Y(this_), 0)
+    Dim l_y As LongInt = jm_readInt_3__hOSI__xJSONObject_String_int(this_, l_rectangle, SVGAsJSONSimpleLoader__uget_KEY_Y(this_), 0)
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_width As LongInt = jm_readInt_2__hOS(this_, l_rectangle, jgetf_WIDTH(SVGAsJSONSimpleLoader__uget_graphicsStrings(this_)))
+    Dim l_width As LongInt = jm_readInt_2__hOS__xJSONObject_String(this_, l_rectangle, jgetf_WIDTH(SVGAsJSONSimpleLoader__uget_graphicsStrings(this_)))
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_height As LongInt = jm_readInt_2__hOS(this_, l_rectangle, jgetf_HEIGHT(SVGAsJSONSimpleLoader__uget_graphicsStrings(this_)))
+    Dim l_height As LongInt = jm_readInt_2__hOS__xJSONObject_String(this_, l_rectangle, jgetf_HEIGHT(SVGAsJSONSimpleLoader__uget_graphicsStrings(this_)))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addPoint_3__hOII(this_, l_pointVector, l_x, l_y)
+    jm_addPoint_3__hOII__xBasicArrayList_int_int(this_, l_pointVector, l_x, l_y)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addPoint_3__hOII(this_, l_pointVector, ji((l_x + l_width)), l_y)
+    jm_addPoint_3__hOII__xBasicArrayList_int_int(this_, l_pointVector, ji((l_x + l_width)), l_y)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addPoint_3__hOII(this_, l_pointVector, ji((l_x + l_width)), ji((l_y + l_height)))
+    jm_addPoint_3__hOII__xBasicArrayList_int_int(this_, l_pointVector, ji((l_x + l_width)), ji((l_y + l_height)))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addPoint_3__hOII(this_, l_pointVector, l_x, ji((l_y + l_height)))
+    jm_addPoint_3__hOII__xBasicArrayList_int_int(this_, l_pointVector, l_x, ji((l_y + l_height)))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addPoint_3__hOII(this_, l_pointVector, l_x, l_y)
+    jm_addPoint_3__hOII__xBasicArrayList_int_int(this_, l_pointVector, l_x, l_y)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addSeparator_1__hO(this_, l_pointVector)
+    jm_addSeparator_1__hO__xBasicArrayList(this_, l_pointVector)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function SVGAsJSONSimpleLoader__m_addPoint_3__pOII(ByVal this_ As LongInt, ByVal p_pointVector As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
+Function SVGAsJSONSimpleLoader__m_addPoint_3__pOII__xBasicArrayList_int_int(ByVal this_ As LongInt, ByVal p_pointVector As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
     Dim l_pointVector As LongInt = p_pointVector
     Dim l_x As LongInt = p_x
     Dim l_y As LongInt = p_y
-    jm_add_1__hA(l_pointVector, jr_arrayOfN(2, CLngInt(l_x), CLngInt(l_y)))
+    jm_add_1__hA__xintA(l_pointVector, jr_arrayOfN(2, CLngInt(l_x), CLngInt(l_y)))
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function SVGAsJSONSimpleLoader__m_addSeparator_1__pO(ByVal this_ As LongInt, ByVal p_pointVector As LongInt) As LongInt
+Function SVGAsJSONSimpleLoader__m_addSeparator_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_pointVector As LongInt) As LongInt
     Dim l_pointVector As LongInt = p_pointVector
-    jm_add_1__hA(l_pointVector, jr_arrayOfN(2, CLngInt(jr_aget(SVGAsJSONSimpleLoader__uget_SHAPE_SEPARATOR(this_), 0)), CLngInt(jr_aget(SVGAsJSONSimpleLoader__uget_SHAPE_SEPARATOR(this_), 1))))
+    jm_add_1__hA__xintA(l_pointVector, jr_arrayOfN(2, CLngInt(jr_aget(SVGAsJSONSimpleLoader__uget_SHAPE_SEPARATOR(this_), 0)), CLngInt(jr_aget(SVGAsJSONSimpleLoader__uget_SHAPE_SEPARATOR(this_), 1))))
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function SVGAsJSONSimpleLoader__m_readInt_2__pOS(ByVal this_ As LongInt, ByVal p_anyType As LongInt, ByVal p_key As LongInt) As LongInt
+Function SVGAsJSONSimpleLoader__m_readInt_2__pOS__xJSONObject_String(ByVal this_ As LongInt, ByVal p_anyType As LongInt, ByVal p_key As LongInt) As LongInt
     Dim l_anyType As LongInt = p_anyType
     Dim l_key As LongInt = p_key
     Dim l_value As LongInt = jm_get_1__hS(l_anyType, l_key)
@@ -426,10 +426,10 @@ Function SVGAsJSONSimpleLoader__m_readInt_2__pOS(ByVal this_ As LongInt, ByVal p
             Return 0
         End If
     End If
-    Return jm_toInt_2__hOS(this_, l_value, l_key)
+    Return jm_toInt_2__hOS__xAny_String(this_, l_value, l_key)
     Return 0
 End Function
-Function SVGAsJSONSimpleLoader__m_readInt_3__pOSI(ByVal this_ As LongInt, ByVal p_anyType As LongInt, ByVal p_key As LongInt, ByVal p_defaultValue As LongInt) As LongInt
+Function SVGAsJSONSimpleLoader__m_readInt_3__pOSI__xJSONObject_String_int(ByVal this_ As LongInt, ByVal p_anyType As LongInt, ByVal p_key As LongInt, ByVal p_defaultValue As LongInt) As LongInt
     Dim l_anyType As LongInt = p_anyType
     Dim l_key As LongInt = p_key
     Dim l_defaultValue As LongInt = p_defaultValue
@@ -439,7 +439,7 @@ Function SVGAsJSONSimpleLoader__m_readInt_3__pOSI(ByVal this_ As LongInt, ByVal 
             If (jexc <> 0) Then
                 Exit Do
             End If
-            Return jm_toInt_2__hOS(this_, l_value, l_key)
+            Return jm_toInt_2__hOS__xAny_String(this_, l_value, l_key)
         End If
         Exit Do
     Loop
@@ -457,14 +457,14 @@ Function SVGAsJSONSimpleLoader__m_readInt_3__pOSI(ByVal this_ As LongInt, ByVal 
     Return l_defaultValue
     Return 0
 End Function
-Function SVGAsJSONSimpleLoader__m_toInt_2__pOS(ByVal this_ As LongInt, ByVal p_value As LongInt, ByVal p_key As LongInt) As LongInt
+Function SVGAsJSONSimpleLoader__m_toInt_2__pOS__xAny_String(ByVal this_ As LongInt, ByVal p_value As LongInt, ByVal p_key As LongInt) As LongInt
     Dim l_value As LongInt = p_value
     Dim l_key As LongInt = p_key
     If jt(jb(jisa(jclass(l_value), jcid_Number))) Then
         Return ji(Math__s_round_1(jm_doubleValue_0((l_value))))
     End If
     If jt(jb(jisa(jclass(l_value), jcid_String))) Then
-        Return ji(Math__s_round_1(Double__s_parseDouble_1__hO(l_value)))
+        Return ji(Math__s_round_1(Double__s_parseDouble_1__hO__xString(l_value)))
     End If
     jthrow(IllegalArgumentException__new_1(jr_concat(SVGAsJSONSimpleLoader__uget_ERROR_INVALID_NUMBER_PREFIX(this_), l_key)))
     If (jexc <> 0) Then
@@ -472,7 +472,7 @@ Function SVGAsJSONSimpleLoader__m_toInt_2__pOS(ByVal this_ As LongInt, ByVal p_v
     End If
     Return 0
 End Function
-Function SVGAsJSONSimpleLoader__m_asObject_2__pOS(ByVal this_ As LongInt, ByVal p_value As LongInt, ByVal p_name As LongInt) As LongInt
+Function SVGAsJSONSimpleLoader__m_asObject_2__pOS__xAny_String(ByVal this_ As LongInt, ByVal p_value As LongInt, ByVal p_name As LongInt) As LongInt
     Dim l_value As LongInt = p_value
     Dim l_name As LongInt = p_name
     If jt(jb(jisa(jclass(l_value), jcid_JSONObject))) Then
@@ -484,7 +484,7 @@ Function SVGAsJSONSimpleLoader__m_asObject_2__pOS(ByVal this_ As LongInt, ByVal 
     End If
     Return 0
 End Function
-Function SVGAsJSONSimpleLoader__m_toPoints_1__pO(ByVal this_ As LongInt, ByVal p_pointVector As LongInt) As LongInt
+Function SVGAsJSONSimpleLoader__m_toPoints_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_pointVector As LongInt) As LongInt
     Dim l_pointVector As LongInt = p_pointVector
     If jt(jb((jm_size_0(l_pointVector) = 0))) Then
         Return SVGAsJSONSimpleLoader__uget_EMPTY_POINTS(this_)
@@ -495,12 +495,12 @@ Function SVGAsJSONSimpleLoader__m_toPoints_1__pO(ByVal this_ As LongInt, ByVal p
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N75150 As Boolean = True
+        Dim jfirst_N75757 As Boolean = True
         Do
-            If (Not jfirst_N75150) Then
+            If (Not jfirst_N75757) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N75150 = False
+            jfirst_N75757 = False
             If (Not jt(jb((l_index < jm_size_0(l_pointVector))))) Then
                 Exit Do
             End If
@@ -535,12 +535,12 @@ Function SVGAsJSONSimpleLoader__s_main_1__pA(ByVal p_args As LongInt) As LongInt
     Dim l_size As LongInt = jr_alen(l_points)
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N75709 As Boolean = True
+        Dim jfirst_N76316 As Boolean = True
         Do
-            If (Not jfirst_N75709) Then
+            If (Not jfirst_N76316) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N75709 = False
+            jfirst_N76316 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -550,12 +550,12 @@ Function SVGAsJSONSimpleLoader__s_main_1__pA(ByVal p_args As LongInt) As LongInt
             End If
             Scope
                 Dim l_index2 As LongInt = 0
-                Dim jfirst_N75775 As Boolean = True
+                Dim jfirst_N76382 As Boolean = True
                 Do
-                    If (Not jfirst_N75775) Then
+                    If (Not jfirst_N76382) Then
                         l_index2 = ji((l_index2 + 1))
                     End If
-                    jfirst_N75775 = False
+                    jfirst_N76382 = False
                     If (Not jt(jb((l_index2 < l_size2)))) Then
                         Exit Do
                     End If

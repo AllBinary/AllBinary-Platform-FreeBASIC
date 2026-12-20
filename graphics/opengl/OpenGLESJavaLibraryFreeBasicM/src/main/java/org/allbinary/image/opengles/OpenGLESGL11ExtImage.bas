@@ -60,7 +60,7 @@ Function OpenGLESGL11ExtImage__new_3(ByVal p_image As LongInt, ByVal p_bitmapFac
     End If
     Return this_
 End Function
-Function OpenGLESGL11ExtImage__m_onDisplayChangeEvent_1__pO(ByVal this_ As LongInt, ByVal p_displayChangeEvent As LongInt) As LongInt
+Function OpenGLESGL11ExtImage__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent(ByVal this_ As LongInt, ByVal p_displayChangeEvent As LongInt) As LongInt
     Dim l_displayChangeEvent As LongInt = p_displayChangeEvent
     Do
         jm_putF_3__hSOS(OpenGLESGL11ExtImage__uget_logUtil(this_), jgetf_START(OpenGLESGL11ExtImage__uget_commonStrings(this_)), this_, jr_str(!"onResize"))
@@ -86,14 +86,14 @@ Function OpenGLESGL11ExtImage__m_onDisplayChangeEvent_1__pO(ByVal this_ As LongI
     End If
     Return 0
 End Function
-Function OpenGLESGL11ExtImage__m_set_1__pO(ByVal this_ As LongInt, ByVal p_gl As LongInt) As LongInt
+Function OpenGLESGL11ExtImage__m_set_1__pO__xGL(ByVal this_ As LongInt, ByVal p_gl As LongInt) As LongInt
     Dim l_gl As LongInt = p_gl
     jm_onDisplayChangeEvent_1__hU(this_, jgetf_displayChangeEvent(DisplayInfoSingleton__s_getInstance_0()))
     If (jexc <> 0) Then
         Return 0
     End If
     Dim l_gl11 As LongInt = l_gl
-    If jt(OpenGLESImage__m_initTexture_1__hO(this_, l_gl11)) Then
+    If jt(OpenGLESImage__m_initTexture_1__hO__xGL11(this_, l_gl11)) Then
         jm_load_6__hOIIOIZ(OpenGLESGL11ExtImage__uget_textureFactory(this_), l_gl11, GL10__sget_GL_TEXTURE_2D(), 0, this_, 0, 1)
         If (jexc <> 0) Then
             Return 0
@@ -113,7 +113,7 @@ Function OpenGLESGL11ExtImage__m_set_1__pO(ByVal this_ As LongInt, ByVal p_gl As
     End If
     Return 0
 End Function
-Function OpenGLESGL11ExtImage__m_draw_4__pOIII(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt, ByVal p_z As LongInt) As LongInt
+Function OpenGLESGL11ExtImage__m_draw_4__pOIII__xGL10_int_int_int(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt, ByVal p_z As LongInt) As LongInt
     Dim l_gl As LongInt = p_gl
     Dim l_x As LongInt = p_x
     Dim l_y As LongInt = p_y

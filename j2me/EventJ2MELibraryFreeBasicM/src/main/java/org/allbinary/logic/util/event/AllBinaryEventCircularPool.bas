@@ -53,7 +53,7 @@ Function AllBinaryEventCircularPool__new_1(ByVal p_max As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function AllBinaryEventCircularPool__m_initAllBinaryEventCircularPool_1__pO(ByVal this_ As LongInt, ByVal p_allBinaryEventObjectFactoryInterface As LongInt) As LongInt
+Function AllBinaryEventCircularPool__m_initAllBinaryEventCircularPool_1__pO__xAllBinaryEventObjectFactoryInterface(ByVal this_ As LongInt, ByVal p_allBinaryEventObjectFactoryInterface As LongInt) As LongInt
     Dim l_allBinaryEventObjectFactoryInterface As LongInt = p_allBinaryEventObjectFactoryInterface
     jm_setIndex_1__hI(AllBinaryEventCircularPool__uget_circularIndexUtil(this_), 0)
     If (jexc <> 0) Then

@@ -54,7 +54,7 @@ Function GeographicMapCellPositionEventUtil__new_1(ByVal p_anyType As LongInt) A
     End If
     Return this_
 End Function
-Function GeographicMapCellPositionEventUtil__m_update_1__pO(ByVal this_ As LongInt, ByVal p_geographicMapCellPositionTracking As LongInt) As LongInt
+Function GeographicMapCellPositionEventUtil__m_update_1__pO__xGeographicMapCellPositionTracking(ByVal this_ As LongInt, ByVal p_geographicMapCellPositionTracking As LongInt) As LongInt
     Dim l_geographicMapCellPositionTracking As LongInt = p_geographicMapCellPositionTracking
     jm_setGeographicMapCellPosition_1__hU(GeographicMapCellPositionEventUtil__uget_geographicMapCellPositionEvent(this_), jm_getCurrentGeographicMapCellPosition_0(l_geographicMapCellPositionTracking))
     If (jexc <> 0) Then
@@ -66,7 +66,7 @@ Function GeographicMapCellPositionEventUtil__m_update_1__pO(ByVal this_ As LongI
     End If
     Return 0
 End Function
-Function GeographicMapCellPositionEventUtil__m_remove_1__pO(ByVal this_ As LongInt, ByVal p_geographicMapCellPositionTracking As LongInt) As LongInt
+Function GeographicMapCellPositionEventUtil__m_remove_1__pO__xGeographicMapCellPositionTracking(ByVal this_ As LongInt, ByVal p_geographicMapCellPositionTracking As LongInt) As LongInt
     Dim l_geographicMapCellPositionTracking As LongInt = p_geographicMapCellPositionTracking
     jm_setGeographicMapCellPosition_1__hU(GeographicMapCellPositionEventUtil__uget_geographicMapCellPositionEvent(this_), jm_getCurrentGeographicMapCellPosition_0(l_geographicMapCellPositionTracking))
     If (jexc <> 0) Then

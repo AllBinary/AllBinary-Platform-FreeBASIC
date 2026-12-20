@@ -72,7 +72,7 @@ Function CanvasDrawLineString__new_2(ByVal p_x As LongInt, ByVal p_y As LongInt)
     End If
     Return this_
 End Function
-Function CanvasDrawLineString__m_updateMeasurement_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function CanvasDrawLineString__m_updateMeasurement_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_font As LongInt = jm_getFont_0(l_graphics)
     If (jexc <> 0) Then
@@ -88,15 +88,15 @@ Function CanvasDrawLineString__m_updateMeasurement_1__pO(ByVal this_ As LongInt,
     End If
     Return 0
 End Function
-Function CanvasDrawLineString__m_paint_3__pOSI(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_string As LongInt, ByVal p_line As LongInt) As LongInt
+Function CanvasDrawLineString__m_paint_3__pOSI__xGraphics_String_int(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_string As LongInt, ByVal p_line As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_string As LongInt = p_string
     Dim l_line As LongInt = p_line
-    jm_process_1__hO(CanvasDrawLineString__uget_myFontProcessor(this_), l_graphics)
+    jm_process_1__hO__xGraphics(CanvasDrawLineString__uget_myFontProcessor(this_), l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_drawCenterString_6__hOSIIII(CanvasDrawLineString__uget_drawStringUtil(this_), l_graphics, l_string, 0, jm_length_0(l_string), CanvasDrawLineString__uget_x(this_), ji((CanvasDrawLineString__uget_y(this_) + (ji((l_line * CanvasDrawLineString__uget_fontHeight(this_)))))))
+    jm_drawCenterString_6__hOSIIII__xGraphics_String_int_int_int_int(CanvasDrawLineString__uget_drawStringUtil(this_), l_graphics, l_string, 0, jm_length_0(l_string), CanvasDrawLineString__uget_x(this_), ji((CanvasDrawLineString__uget_y(this_) + (ji((l_line * CanvasDrawLineString__uget_fontHeight(this_)))))))
     If (jexc <> 0) Then
         Return 0
     End If

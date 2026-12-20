@@ -72,7 +72,7 @@ Function RTSLayer2SelectedLogHelper__s_getInstance_0() As LongInt
     Return RTSLayer2SelectedLogHelper__sget_instanceC()
     Return 0
 End Function
-Function RTSLayer2SelectedLogHelper__m_steeringUp_1__pO(ByVal this_ As LongInt, ByVal p_pathFindingLayerInterface As LongInt) As LongInt
+Function RTSLayer2SelectedLogHelper__m_steeringUp_1__pO__xPathFindingLayerInterface(ByVal this_ As LongInt, ByVal p_pathFindingLayerInterface As LongInt) As LongInt
     Dim l_pathFindingLayerInterface As LongInt = p_pathFindingLayerInterface
     jm_putF_3__hSOS(RTSLayer2SelectedLogHelper__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_pathFindingLayerInterface)), jr_str(!" steering - Up"))), this_, RTSLayer2SelectedLogHelper__uget_TRACK_TO_FIRE_OR_MOVE(this_))
     If (jexc <> 0) Then
@@ -80,7 +80,7 @@ Function RTSLayer2SelectedLogHelper__m_steeringUp_1__pO(ByVal this_ As LongInt, 
     End If
     Return 0
 End Function
-Function RTSLayer2SelectedLogHelper__m_steeringFireOrStop_1__pO(ByVal this_ As LongInt, ByVal p_pathFindingLayerInterface As LongInt) As LongInt
+Function RTSLayer2SelectedLogHelper__m_steeringFireOrStop_1__pO__xPathFindingLayerInterface(ByVal this_ As LongInt, ByVal p_pathFindingLayerInterface As LongInt) As LongInt
     Dim l_pathFindingLayerInterface As LongInt = p_pathFindingLayerInterface
     jm_putF_3__hSOS(RTSLayer2SelectedLogHelper__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_pathFindingLayerInterface)), jr_str(!" steering - Fire/All Stop"))), this_, RTSLayer2SelectedLogHelper__uget_TRACK_TO_FIRE_OR_MOVE(this_))
     If (jexc <> 0) Then
@@ -88,7 +88,7 @@ Function RTSLayer2SelectedLogHelper__m_steeringFireOrStop_1__pO(ByVal this_ As L
     End If
     Return 0
 End Function
-Function RTSLayer2SelectedLogHelper__m_buildingAbove_1__pO(ByVal this_ As LongInt, ByVal p_pathFindingLayerInterface As LongInt) As LongInt
+Function RTSLayer2SelectedLogHelper__m_buildingAbove_1__pO__xPathFindingLayerInterface(ByVal this_ As LongInt, ByVal p_pathFindingLayerInterface As LongInt) As LongInt
     Dim l_pathFindingLayerInterface As LongInt = p_pathFindingLayerInterface
     jm_putF_3__hSOS(RTSLayer2SelectedLogHelper__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_pathFindingLayerInterface)), jr_str(!" Building Above"))), this_, RTSLayer2SelectedLogHelper__uget_BUILDING_CHASE(this_))
     If (jexc <> 0) Then
@@ -96,7 +96,7 @@ Function RTSLayer2SelectedLogHelper__m_buildingAbove_1__pO(ByVal this_ As LongIn
     End If
     Return 0
 End Function
-Function RTSLayer2SelectedLogHelper__m_buildingChaseLeft_2__pOI(ByVal this_ As LongInt, ByVal p_pathFindingLayerInterface As LongInt, ByVal p_angle As LongInt) As LongInt
+Function RTSLayer2SelectedLogHelper__m_buildingChaseLeft_2__pOI__xPathFindingLayerInterface_int(ByVal this_ As LongInt, ByVal p_pathFindingLayerInterface As LongInt, ByVal p_angle As LongInt) As LongInt
     Dim l_pathFindingLayerInterface As LongInt = p_pathFindingLayerInterface
     Dim l_angle As LongInt = p_angle
     jm_putF_3__hSOS(RTSLayer2SelectedLogHelper__uget_logUtil(this_), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_pathFindingLayerInterface)), jr_str(!" steering - Going Left: ")), l_angle)), this_, RTSLayer2SelectedLogHelper__uget_BUILDING_CHASE(this_))
@@ -105,7 +105,7 @@ Function RTSLayer2SelectedLogHelper__m_buildingChaseLeft_2__pOI(ByVal this_ As L
     End If
     Return 0
 End Function
-Function RTSLayer2SelectedLogHelper__m_buildingChaseRight_2__pOI(ByVal this_ As LongInt, ByVal p_pathFindingLayerInterface As LongInt, ByVal p_angle As LongInt) As LongInt
+Function RTSLayer2SelectedLogHelper__m_buildingChaseRight_2__pOI__xPathFindingLayerInterface_int(ByVal this_ As LongInt, ByVal p_pathFindingLayerInterface As LongInt, ByVal p_angle As LongInt) As LongInt
     Dim l_pathFindingLayerInterface As LongInt = p_pathFindingLayerInterface
     Dim l_angle As LongInt = p_angle
     jm_putF_3__hSOS(RTSLayer2SelectedLogHelper__uget_logUtil(this_), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_pathFindingLayerInterface)), jr_str(!" steering - Going Right: ")), l_angle)), this_, RTSLayer2SelectedLogHelper__uget_BUILDING_CHASE(this_))
@@ -114,7 +114,7 @@ Function RTSLayer2SelectedLogHelper__m_buildingChaseRight_2__pOI(ByVal this_ As 
     End If
     Return 0
 End Function
-Function RTSLayer2SelectedLogHelper__m_buildingDown_1__pO(ByVal this_ As LongInt, ByVal p_pathFindingLayerInterface As LongInt) As LongInt
+Function RTSLayer2SelectedLogHelper__m_buildingDown_1__pO__xPathFindingLayerInterface(ByVal this_ As LongInt, ByVal p_pathFindingLayerInterface As LongInt) As LongInt
     Dim l_pathFindingLayerInterface As LongInt = p_pathFindingLayerInterface
     jm_putF_3__hSOS(RTSLayer2SelectedLogHelper__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_pathFindingLayerInterface)), jr_str(!" Building Below"))), this_, RTSLayer2SelectedLogHelper__uget_BUILDING_CHASE(this_))
     If (jexc <> 0) Then
@@ -122,7 +122,7 @@ Function RTSLayer2SelectedLogHelper__m_buildingDown_1__pO(ByVal this_ As LongInt
     End If
     Return 0
 End Function
-Function RTSLayer2SelectedLogHelper__m_buildingChaseDown_2__pOI(ByVal this_ As LongInt, ByVal p_pathFindingLayerInterface As LongInt, ByVal p_angle As LongInt) As LongInt
+Function RTSLayer2SelectedLogHelper__m_buildingChaseDown_2__pOI__xPathFindingLayerInterface_int(ByVal this_ As LongInt, ByVal p_pathFindingLayerInterface As LongInt, ByVal p_angle As LongInt) As LongInt
     Dim l_pathFindingLayerInterface As LongInt = p_pathFindingLayerInterface
     Dim l_angle As LongInt = p_angle
     jm_putF_3__hSOS(RTSLayer2SelectedLogHelper__uget_logUtil(this_), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_pathFindingLayerInterface)), jr_str(!" steering - Going Down: ")), l_angle)), this_, RTSLayer2SelectedLogHelper__uget_BUILDING_CHASE(this_))
@@ -131,7 +131,7 @@ Function RTSLayer2SelectedLogHelper__m_buildingChaseDown_2__pOI(ByVal this_ As L
     End If
     Return 0
 End Function
-Function RTSLayer2SelectedLogHelper__m_buildingChaseUp_2__pOI(ByVal this_ As LongInt, ByVal p_pathFindingLayerInterface As LongInt, ByVal p_angle As LongInt) As LongInt
+Function RTSLayer2SelectedLogHelper__m_buildingChaseUp_2__pOI__xPathFindingLayerInterface_int(ByVal this_ As LongInt, ByVal p_pathFindingLayerInterface As LongInt, ByVal p_angle As LongInt) As LongInt
     Dim l_pathFindingLayerInterface As LongInt = p_pathFindingLayerInterface
     Dim l_angle As LongInt = p_angle
     jm_putF_3__hSOS(RTSLayer2SelectedLogHelper__uget_logUtil(this_), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_pathFindingLayerInterface)), jr_str(!" steering - Going Up: ")), l_angle)), this_, RTSLayer2SelectedLogHelper__uget_BUILDING_CHASE(this_))
@@ -140,7 +140,7 @@ Function RTSLayer2SelectedLogHelper__m_buildingChaseUp_2__pOI(ByVal this_ As Lon
     End If
     Return 0
 End Function
-Function RTSLayer2SelectedLogHelper__m_buildingLeft_1__pO(ByVal this_ As LongInt, ByVal p_pathFindingLayerInterface As LongInt) As LongInt
+Function RTSLayer2SelectedLogHelper__m_buildingLeft_1__pO__xPathFindingLayerInterface(ByVal this_ As LongInt, ByVal p_pathFindingLayerInterface As LongInt) As LongInt
     Dim l_pathFindingLayerInterface As LongInt = p_pathFindingLayerInterface
     jm_putF_3__hSOS(RTSLayer2SelectedLogHelper__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_pathFindingLayerInterface)), jr_str(!" Building Left"))), this_, RTSLayer2SelectedLogHelper__uget_BUILDING_CHASE(this_))
     If (jexc <> 0) Then
@@ -148,7 +148,7 @@ Function RTSLayer2SelectedLogHelper__m_buildingLeft_1__pO(ByVal this_ As LongInt
     End If
     Return 0
 End Function
-Function RTSLayer2SelectedLogHelper__m_buildingRight_1__pO(ByVal this_ As LongInt, ByVal p_pathFindingLayerInterface As LongInt) As LongInt
+Function RTSLayer2SelectedLogHelper__m_buildingRight_1__pO__xPathFindingLayerInterface(ByVal this_ As LongInt, ByVal p_pathFindingLayerInterface As LongInt) As LongInt
     Dim l_pathFindingLayerInterface As LongInt = p_pathFindingLayerInterface
     jm_putF_3__hSOS(RTSLayer2SelectedLogHelper__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_pathFindingLayerInterface)), jr_str(!" Building Right"))), this_, RTSLayer2SelectedLogHelper__uget_BUILDING_CHASE(this_))
     If (jexc <> 0) Then

@@ -65,7 +65,7 @@ Function StoreCustomizerComponentUtil__new_0() As LongInt
     End If
     Return this_
 End Function
-Function StoreCustomizerComponentUtil__m_generate_2__pOO(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_transformInfoInterface As LongInt) As LongInt
+Function StoreCustomizerComponentUtil__m_generate_2__pOO__xAbeClientInformationInterface_TransformInfoInterface(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_transformInfoInterface As LongInt) As LongInt
     Dim l_abeClientInformation As LongInt = p_abeClientInformation
     Dim l_transformInfoInterface As LongInt = p_transformInfoInterface
     If jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) Then
@@ -78,7 +78,7 @@ Function StoreCustomizerComponentUtil__m_generate_2__pOO(ByVal this_ As LongInt,
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_allCustomizedViews As LongInt = jm_getTransformInfoObjectConfigGroupComponentNodes_1__hO(l_customizerUtil, l_transformInfoInterface)
+    Dim l_allCustomizedViews As LongInt = jm_getTransformInfoObjectConfigGroupComponentNodes_1__hO__xTransformInfoInterface(l_customizerUtil, l_transformInfoInterface)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -88,12 +88,12 @@ Function StoreCustomizerComponentUtil__m_generate_2__pOO(ByVal this_ As LongInt,
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N70557 As Boolean = True
+        Dim jfirst_N70659 As Boolean = True
         Do
-            If (Not jfirst_N70557) Then
+            If (Not jfirst_N70659) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N70557 = False
+            jfirst_N70659 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -101,7 +101,7 @@ Function StoreCustomizerComponentUtil__m_generate_2__pOO(ByVal this_ As LongInt,
             If (jexc <> 0) Then
                 Exit Do
             End If
-            Dim l_allViewsToBeModified As LongInt = jm_getTransformInfoObjectConfigComponentNodesToCustomize_2__hOO(l_customizerUtil, l_transformInfoInterface, l_nextTransformInfoInterface)
+            Dim l_allViewsToBeModified As LongInt = jm_getTransformInfoObjectConfigComponentNodesToCustomize_2__hOO__xTransformInfoInterface_TransformInfo(l_customizerUtil, l_transformInfoInterface, l_nextTransformInfoInterface)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -111,7 +111,7 @@ Function StoreCustomizerComponentUtil__m_generate_2__pOO(ByVal this_ As LongInt,
                     Exit Do
                 End If
             End If
-            jm_generate_3__hOOO(this_, l_abeClientInformation, l_transformInfoInterface, l_allViewsToBeModified)
+            jm_generate_3__hOOO__xAbeClientInformationInterface_TransformInfoInterface_BasicArrayList(this_, l_abeClientInformation, l_transformInfoInterface, l_allViewsToBeModified)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -123,7 +123,7 @@ Function StoreCustomizerComponentUtil__m_generate_2__pOO(ByVal this_ As LongInt,
     Return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
     Return 0
 End Function
-Function StoreCustomizerComponentUtil__m_generate_3__pOOO(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_transformInfoInterface As LongInt, ByVal p_allViewsToBeModifiedVector As LongInt) As LongInt
+Function StoreCustomizerComponentUtil__m_generate_3__pOOO__xAbeClientInformationInterface_TransformInfoInterface_BasicArrayList(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_transformInfoInterface As LongInt, ByVal p_allViewsToBeModifiedVector As LongInt) As LongInt
     Dim l_abeClientInformation As LongInt = p_abeClientInformation
     Dim l_transformInfoInterface As LongInt = p_transformInfoInterface
     Dim l_allViewsToBeModifiedVector As LongInt = p_allViewsToBeModifiedVector
@@ -137,12 +137,12 @@ Function StoreCustomizerComponentUtil__m_generate_3__pOOO(ByVal this_ As LongInt
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N71134 As Boolean = True
+        Dim jfirst_N71236 As Boolean = True
         Do
-            If (Not jfirst_N71134) Then
+            If (Not jfirst_N71236) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N71134 = False
+            jfirst_N71236 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -150,7 +150,7 @@ Function StoreCustomizerComponentUtil__m_generate_3__pOOO(ByVal this_ As LongInt
             If (jexc <> 0) Then
                 Exit Do
             End If
-            Dim l_specifiedTransformInfoInterface As LongInt = jm_getTransformInfoInterfaceToCustomize_2__hOO(l_customizerUtil, l_transformInfoInterface, l_nextTransformInfoInterface)
+            Dim l_specifiedTransformInfoInterface As LongInt = jm_getTransformInfoInterfaceToCustomize_2__hOO__xTransformInfoInterface_TransformInfo(l_customizerUtil, l_transformInfoInterface, l_nextTransformInfoInterface)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -160,7 +160,7 @@ Function StoreCustomizerComponentUtil__m_generate_3__pOOO(ByVal this_ As LongInt
                     Exit Do
                 End If
             End If
-            jm_generate_3__hOOO(TransformGeneratorUtil__s_getInstance_0(), l_abeClientInformation, l_nextTransformInfoInterface, l_specifiedTransformInfoInterface)
+            jm_generate_3__hOOO__xAbeClientInformationInterface_TransformInfo_TransformInfoInterface(TransformGeneratorUtil__s_getInstance_0(), l_abeClientInformation, l_nextTransformInfoInterface, l_specifiedTransformInfoInterface)
             If (jexc <> 0) Then
                 Exit Do
             End If

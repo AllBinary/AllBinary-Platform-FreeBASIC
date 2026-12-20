@@ -94,7 +94,7 @@ Function BasicDecimal__m_setlong_1__pL(ByVal this_ As LongInt, ByVal p_value As 
     End If
     Return 0
 End Function
-Function BasicDecimal__m_set_1__pO(ByVal this_ As LongInt, ByVal p_bigDecimal As LongInt) As LongInt
+Function BasicDecimal__m_set_1__pO__xBasicDecimal(ByVal this_ As LongInt, ByVal p_bigDecimal As LongInt) As LongInt
     Dim l_bigDecimal As LongInt = p_bigDecimal
     BasicDecimal__uset_units(this_, jm_getUnscaled_0(l_bigDecimal))
     If (jexc <> 0) Then
@@ -124,7 +124,7 @@ Function BasicDecimal__m_addlong_1__pL(ByVal this_ As LongInt, ByVal p_value As 
     End If
     Return 0
 End Function
-Function BasicDecimal__m_add_1__pO(ByVal this_ As LongInt, ByVal p_bigDecimal As LongInt) As LongInt
+Function BasicDecimal__m_add_1__pO__xBasicDecimal(ByVal this_ As LongInt, ByVal p_bigDecimal As LongInt) As LongInt
     Dim l_bigDecimal As LongInt = p_bigDecimal
     BasicDecimal__uset_units(this_, jladd(BasicDecimal__uget_units(this_), jm_getUnscaled_0(l_bigDecimal)))
     If (jexc <> 0) Then
@@ -154,7 +154,7 @@ Function BasicDecimal__m_subtractlong_1__pL(ByVal this_ As LongInt, ByVal p_valu
     End If
     Return 0
 End Function
-Function BasicDecimal__m_subtract_1__pO(ByVal this_ As LongInt, ByVal p_bigDecimal As LongInt) As LongInt
+Function BasicDecimal__m_subtract_1__pO__xBasicDecimal(ByVal this_ As LongInt, ByVal p_bigDecimal As LongInt) As LongInt
     Dim l_bigDecimal As LongInt = p_bigDecimal
     BasicDecimal__uset_units(this_, jlsub(BasicDecimal__uget_units(this_), jm_getUnscaled_0(l_bigDecimal)))
     If (jexc <> 0) Then
@@ -184,7 +184,7 @@ Function BasicDecimal__m_multiplylong_1__pL(ByVal this_ As LongInt, ByVal p_valu
     End If
     Return 0
 End Function
-Function BasicDecimal__m_multiply_1__pO(ByVal this_ As LongInt, ByVal p_bigDecimal As LongInt) As LongInt
+Function BasicDecimal__m_multiply_1__pO__xBasicDecimal(ByVal this_ As LongInt, ByVal p_bigDecimal As LongInt) As LongInt
     Dim l_bigDecimal As LongInt = p_bigDecimal
     BasicDecimal__uset_units(this_, jlmul(BasicDecimal__uget_units(this_), jm_getUnscaled_0(l_bigDecimal)))
     If (jexc <> 0) Then
@@ -214,7 +214,7 @@ Function BasicDecimal__m_dividelong_1__pL(ByVal this_ As LongInt, ByVal p_value 
     End If
     Return 0
 End Function
-Function BasicDecimal__m_divide_1__pO(ByVal this_ As LongInt, ByVal p_bigDecimal As LongInt) As LongInt
+Function BasicDecimal__m_divide_1__pO__xBasicDecimal(ByVal this_ As LongInt, ByVal p_bigDecimal As LongInt) As LongInt
     Dim l_bigDecimal As LongInt = p_bigDecimal
     BasicDecimal__uset_units(this_, jldiv(BasicDecimal__uget_units(this_), jm_getUnscaled_0(l_bigDecimal)))
     If (jexc <> 0) Then

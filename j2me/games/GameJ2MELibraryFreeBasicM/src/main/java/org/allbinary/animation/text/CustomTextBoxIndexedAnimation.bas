@@ -59,23 +59,23 @@ Function CustomTextBoxIndexedAnimation__new_1(ByVal p_customTextBox As LongInt) 
     End If
     Return this_
 End Function
-Function CustomTextBoxIndexedAnimation__m_setBasicColorP_1__pO(ByVal this_ As LongInt, ByVal p_basicColor As LongInt) As LongInt
+Function CustomTextBoxIndexedAnimation__m_setBasicColorP_1__pO__xBasicColor(ByVal this_ As LongInt, ByVal p_basicColor As LongInt) As LongInt
     Dim l_basicColor As LongInt = p_basicColor
-    jm_setForegroundBasicColorP_1__hO(jm_getTextFieldItem_0(CustomTextBoxIndexedAnimation__uget_customTextBox(this_)), l_basicColor)
+    jm_setForegroundBasicColorP_1__hO__xBasicColor(jm_getTextFieldItem_0(CustomTextBoxIndexedAnimation__uget_customTextBox(this_)), l_basicColor)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function CustomTextBoxIndexedAnimation__m_setBackgroundBasicColorP_1__pO(ByVal this_ As LongInt, ByVal p_basicColor As LongInt) As LongInt
+Function CustomTextBoxIndexedAnimation__m_setBackgroundBasicColorP_1__pO__xBasicColor(ByVal this_ As LongInt, ByVal p_basicColor As LongInt) As LongInt
     Dim l_basicColor As LongInt = p_basicColor
-    jm_setBackgroundBasicColorP_1__hO(jm_getTextFieldItem_0(CustomTextBoxIndexedAnimation__uget_customTextBox(this_)), l_basicColor)
+    jm_setBackgroundBasicColorP_1__hO__xBasicColor(jm_getTextFieldItem_0(CustomTextBoxIndexedAnimation__uget_customTextBox(this_)), l_basicColor)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function CustomTextBoxIndexedAnimation__m_setTextWithOnMeasure_2__pSO(ByVal this_ As LongInt, ByVal p_text As LongInt, ByVal p_textChangeListener As LongInt) As LongInt
+Function CustomTextBoxIndexedAnimation__m_setTextWithOnMeasure_2__pSO__xString_TextChangeListener(ByVal this_ As LongInt, ByVal p_text As LongInt, ByVal p_textChangeListener As LongInt) As LongInt
     Dim l_text As LongInt = p_text
     Dim l_textChangeListener As LongInt = p_textChangeListener
     jm_setText_1__hS(this_, l_text)
@@ -85,7 +85,7 @@ Function CustomTextBoxIndexedAnimation__m_setTextWithOnMeasure_2__pSO(ByVal this
     CustomTextBoxIndexedAnimation__uset_textChangeListener(this_, l_textChangeListener)
     Return 0
 End Function
-Function CustomTextBoxIndexedAnimation__m_updateMeasurement_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function CustomTextBoxIndexedAnimation__m_updateMeasurement_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_font As LongInt = jm_getFont_0(l_graphics)
     If (jexc <> 0) Then
@@ -131,17 +131,17 @@ Function CustomTextBoxIndexedAnimation__m_getFontHeight_0(ByVal this_ As LongInt
     Return jm_getFontHeight_0(jm_getTextFieldItem_0(CustomTextBoxIndexedAnimation__uget_customTextBox(this_)))
     Return 0
 End Function
-Function CustomTextBoxIndexedAnimation__m_paintXY_3__pOII(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
+Function CustomTextBoxIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_x As LongInt = p_x
     Dim l_y As LongInt = p_y
-    jm_paintXY_3__hOII(CustomTextBoxIndexedAnimation__uget_customTextBox(this_), l_graphics, l_x, l_y)
+    jm_paintXY_3__hOII__xGraphics_int_int(CustomTextBoxIndexedAnimation__uget_customTextBox(this_), l_graphics, l_x, l_y)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function CustomTextBoxIndexedAnimation__m_paintThreedXYZ_4__pOIII(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt, ByVal p_z As LongInt) As LongInt
+Function CustomTextBoxIndexedAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt, ByVal p_z As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_x As LongInt = p_x
     Dim l_y As LongInt = p_y

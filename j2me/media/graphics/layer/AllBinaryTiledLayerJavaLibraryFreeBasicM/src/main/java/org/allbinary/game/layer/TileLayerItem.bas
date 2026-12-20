@@ -52,7 +52,7 @@ Function TileLayerItem__new_6(ByVal p_label As LongInt, ByVal p_tiledLayer As Lo
     End If
     Return this_
 End Function
-Function TileLayerItem__m_setOwner_1__pO(ByVal this_ As LongInt, ByVal p_owner As LongInt) As LongInt
+Function TileLayerItem__m_setOwner_1__pO__xScreen(ByVal this_ As LongInt, ByVal p_owner As LongInt) As LongInt
     Dim l_owner As LongInt = p_owner
     Return 0
 End Function
@@ -82,7 +82,7 @@ Function TileLayerItem__m_getPrefContentWidth_1__pI(ByVal this_ As LongInt, ByVa
     Return jm_getWidth_0(TileLayerItem__uget_tiledLayer(this_))
     Return 0
 End Function
-Function TileLayerItem__m_paintXY_3__pOII(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
+Function TileLayerItem__m_paintXY_3__pOII__xGraphics_int_int(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_x As LongInt = p_x
     Dim l_y As LongInt = p_y
@@ -90,13 +90,13 @@ Function TileLayerItem__m_paintXY_3__pOII(ByVal this_ As LongInt, ByVal p_graphi
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_paint_1__hO(TileLayerItem__uget_tiledLayer(this_), l_graphics)
+    jm_paint_1__hO__xGraphics(TileLayerItem__uget_tiledLayer(this_), l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function TileLayerItem__m_paintUnselected_3__pOII(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
+Function TileLayerItem__m_paintUnselected_3__pOII__xGraphics_int_int(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_x As LongInt = p_x
     Dim l_y As LongInt = p_y

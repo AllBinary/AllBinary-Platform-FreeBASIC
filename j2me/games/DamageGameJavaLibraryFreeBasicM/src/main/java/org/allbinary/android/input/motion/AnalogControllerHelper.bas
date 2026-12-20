@@ -67,7 +67,7 @@ Function AnalogControllerHelper__new_1(ByVal p_reduceTimeFactor As LongInt) As L
     End If
     Return this_
 End Function
-Function AnalogControllerHelper__m_right_2__pOI(ByVal this_ As LongInt, ByVal p_collidableDestroyableDamageableLayer As LongInt, ByVal p_xAnalogValue As LongInt) As LongInt
+Function AnalogControllerHelper__m_right_2__pOI__xCollidableDestroyableDamageableLayer_int(ByVal this_ As LongInt, ByVal p_collidableDestroyableDamageableLayer As LongInt, ByVal p_xAnalogValue As LongInt) As LongInt
     Dim l_collidableDestroyableDamageableLayer As LongInt = p_collidableDestroyableDamageableLayer
     Dim l_xAnalogValue As LongInt = p_xAnalogValue
     jsetf_delay(AnalogControllerHelper__uget_rightTimeElapsedHelper(this_), (jishr((ji((AnalogControllerHelper__uget_SCALE_VALUE(this_) - l_xAnalogValue))), AnalogControllerHelper__uget_reduceTimeFactor(this_))))
@@ -79,7 +79,7 @@ Function AnalogControllerHelper__m_right_2__pOI(ByVal this_ As LongInt, ByVal p_
     End If
     Return 0
 End Function
-Function AnalogControllerHelper__m_left_2__pOI(ByVal this_ As LongInt, ByVal p_collidableDestroyableDamageableLayer As LongInt, ByVal p_xAnalogValue As LongInt) As LongInt
+Function AnalogControllerHelper__m_left_2__pOI__xCollidableDestroyableDamageableLayer_int(ByVal this_ As LongInt, ByVal p_collidableDestroyableDamageableLayer As LongInt, ByVal p_xAnalogValue As LongInt) As LongInt
     Dim l_collidableDestroyableDamageableLayer As LongInt = p_collidableDestroyableDamageableLayer
     Dim l_xAnalogValue As LongInt = p_xAnalogValue
     jsetf_delay(AnalogControllerHelper__uget_leftTimeElapsedHelper(this_), (jishr((ji((AnalogControllerHelper__uget_SCALE_VALUE(this_) + l_xAnalogValue))), AnalogControllerHelper__uget_reduceTimeFactor(this_))))
@@ -91,7 +91,7 @@ Function AnalogControllerHelper__m_left_2__pOI(ByVal this_ As LongInt, ByVal p_c
     End If
     Return 0
 End Function
-Function AnalogControllerHelper__m_up_2__pOI(ByVal this_ As LongInt, ByVal p_collidableDestroyableDamageableLayer As LongInt, ByVal p_xAnalogValue As LongInt) As LongInt
+Function AnalogControllerHelper__m_up_2__pOI__xCollidableDestroyableDamageableLayer_int(ByVal this_ As LongInt, ByVal p_collidableDestroyableDamageableLayer As LongInt, ByVal p_xAnalogValue As LongInt) As LongInt
     Dim l_collidableDestroyableDamageableLayer As LongInt = p_collidableDestroyableDamageableLayer
     Dim l_xAnalogValue As LongInt = p_xAnalogValue
     jsetf_delay(AnalogControllerHelper__uget_upTimeElapsedHelper(this_), (jishr((ji((AnalogControllerHelper__uget_SCALE_VALUE(this_) - l_xAnalogValue))), AnalogControllerHelper__uget_reduceTimeFactor(this_))))
@@ -103,7 +103,7 @@ Function AnalogControllerHelper__m_up_2__pOI(ByVal this_ As LongInt, ByVal p_col
     End If
     Return 0
 End Function
-Function AnalogControllerHelper__m_down_2__pOI(ByVal this_ As LongInt, ByVal p_collidableDestroyableDamageableLayer As LongInt, ByVal p_xAnalogValue As LongInt) As LongInt
+Function AnalogControllerHelper__m_down_2__pOI__xCollidableDestroyableDamageableLayer_int(ByVal this_ As LongInt, ByVal p_collidableDestroyableDamageableLayer As LongInt, ByVal p_xAnalogValue As LongInt) As LongInt
     Dim l_collidableDestroyableDamageableLayer As LongInt = p_collidableDestroyableDamageableLayer
     Dim l_xAnalogValue As LongInt = p_xAnalogValue
     jsetf_delay(AnalogControllerHelper__uget_downTimeElapsedHelper(this_), (jishr((ji((AnalogControllerHelper__uget_SCALE_VALUE(this_) + l_xAnalogValue))), AnalogControllerHelper__uget_reduceTimeFactor(this_))))

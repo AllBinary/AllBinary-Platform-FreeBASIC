@@ -47,7 +47,7 @@ Function GeologicalGeographicMapCellPositionFactory__new_1(ByVal p_resourcePerMa
     End If
     Return this_
 End Function
-Function GeologicalGeographicMapCellPositionFactory__m_getInstance_7__pOIIIIII(ByVal this_ As LongInt, ByVal p_geographicMapInterface As LongInt, ByVal p_i_column As LongInt, ByVal p_i_row As LongInt, ByVal p_columns As LongInt, ByVal p_rows As LongInt, ByVal p_width As LongInt, ByVal p_height As LongInt) As LongInt
+Function GeologicalGeographicMapCellPositionFactory__m_getInstance_7__pOIIIIII__xBasicGeographicMap_int_int_int_int_int_int(ByVal this_ As LongInt, ByVal p_geographicMapInterface As LongInt, ByVal p_i_column As LongInt, ByVal p_i_row As LongInt, ByVal p_columns As LongInt, ByVal p_rows As LongInt, ByVal p_width As LongInt, ByVal p_height As LongInt) As LongInt
     Dim l_geographicMapInterface As LongInt = p_geographicMapInterface
     Dim l_i_column As LongInt = p_i_column
     Dim l_i_row As LongInt = p_i_row

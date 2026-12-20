@@ -84,7 +84,7 @@ Function PressStartMenuPaintable__new_0() As LongInt
     End If
     Return this_
 End Function
-Function PressStartMenuPaintable__m_updateMeasurement_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function PressStartMenuPaintable__m_updateMeasurement_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_font As LongInt = jm_getFont_0(l_graphics)
     If (jexc <> 0) Then
@@ -94,7 +94,7 @@ Function PressStartMenuPaintable__m_updateMeasurement_1__pO(ByVal this_ As LongI
     If (jexc <> 0) Then
         Return 0
     End If
-    PressStartMenuPaintable__uset_line(this_, ji(((ji((4 * MyFontProcessor__s_defaultCharWidth_1__hO(l_font)))) + (jishr(jm_getHeight_0(l_font), 1)))))
+    PressStartMenuPaintable__uset_line(this_, ji(((ji((4 * MyFontProcessor__s_defaultCharWidth_1__hO__xFont(l_font)))) + (jishr(jm_getHeight_0(l_font), 1)))))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -104,7 +104,7 @@ Function PressStartMenuPaintable__m_updateMeasurement_1__pO(ByVal this_ As LongI
     End If
     Return 0
 End Function
-Function PressStartMenuPaintable__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function PressStartMenuPaintable__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     If jt(jm_isTimeTNT_0(PressStartMenuPaintable__uget_timeDelayHelper(this_))) Then
         If jt(jm_isFlash_0(this_)) Then
@@ -120,7 +120,7 @@ Function PressStartMenuPaintable__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_
         End If
     End If
     If jt(jm_isFlash_0(this_)) Then
-        jm_process_1__hO(PressStartMenuPaintable__uget_myFontProcessor(this_), l_graphics)
+        jm_process_1__hO__xGraphics(PressStartMenuPaintable__uget_myFontProcessor(this_), l_graphics)
         If (jexc <> 0) Then
             Return 0
         End If

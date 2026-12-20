@@ -68,12 +68,12 @@ Function ImageCompleteUtil__s_getInstance_0() As LongInt
     Return ImageCompleteUtil__sget_instance()
     Return 0
 End Function
-Function ImageCompleteUtil__m_waitForImage_2__pOS(ByVal this_ As LongInt, ByVal p_image As LongInt, ByVal p_name As LongInt) As LongInt
+Function ImageCompleteUtil__m_waitForImage_2__pOS__xImage_String(ByVal this_ As LongInt, ByVal p_image As LongInt, ByVal p_name As LongInt) As LongInt
     Dim l_image As LongInt = p_image
     Dim l_name As LongInt = p_name
     Return 0
 End Function
-Function ImageCompleteUtil__m_isReady_3__pOSO(ByVal this_ As LongInt, ByVal p_image As LongInt, ByVal p_name As LongInt, ByVal p_timeDelayHelper As LongInt) As LongInt
+Function ImageCompleteUtil__m_isReady_3__pOSO__xImage_String_TimeDelayHelper(ByVal this_ As LongInt, ByVal p_image As LongInt, ByVal p_name As LongInt, ByVal p_timeDelayHelper As LongInt) As LongInt
     Dim l_image As LongInt = p_image
     Dim l_name As LongInt = p_name
     Dim l_timeDelayHelper As LongInt = p_timeDelayHelper

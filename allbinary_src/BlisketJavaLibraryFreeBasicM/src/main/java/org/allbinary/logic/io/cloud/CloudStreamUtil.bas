@@ -64,9 +64,9 @@ Function CloudStreamUtil__s_getInstance_0() As LongInt
     Return CloudStreamUtil__sget_instance()
     Return 0
 End Function
-Function CloudStreamUtil__m_getFile_1__pO(ByVal this_ As LongInt, ByVal p_file As LongInt) As LongInt
+Function CloudStreamUtil__m_getFile_1__pO__xAbFile(ByVal this_ As LongInt, ByVal p_file As LongInt) As LongInt
     Dim l_file As LongInt = p_file
-    Dim l_inputStream As LongInt = AbFileInputStream__s_createFromAbFile_1__hO(l_file)
+    Dim l_inputStream As LongInt = AbFileInputStream__s_createFromAbFile_1__hO__xAbFile(l_file)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -85,7 +85,7 @@ Function CloudStreamUtil__m_getFile_1__pO(ByVal this_ As LongInt, ByVal p_file A
     Return l_inputStream
     Return 0
 End Function
-Function CloudStreamUtil__m_getFileAnyWhere_1__pO(ByVal this_ As LongInt, ByVal p_file As LongInt) As LongInt
+Function CloudStreamUtil__m_getFileAnyWhere_1__pO__xAbFile(ByVal this_ As LongInt, ByVal p_file As LongInt) As LongInt
     Dim l_file As LongInt = p_file
     Dim l_inputStream As LongInt = AbFileLocalInputStream__new_1(l_file)
     If (jexc <> 0) Then
@@ -103,7 +103,7 @@ Function CloudStreamUtil__m_getFileAnyWhere_1__pO(ByVal this_ As LongInt, ByVal 
             End If
         End If
     Else
-        l_inputStream = AbFileInputStream__s_createFromAbFile_1__hO(l_file)
+        l_inputStream = AbFileInputStream__s_createFromAbFile_1__hO__xAbFile(l_file)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -123,7 +123,7 @@ Function CloudStreamUtil__m_getFileAnyWhere_1__pO(ByVal this_ As LongInt, ByVal 
     Return l_inputStream
     Return 0
 End Function
-Function CloudStreamUtil__m_getFileLocal_1__pO(ByVal this_ As LongInt, ByVal p_file As LongInt) As LongInt
+Function CloudStreamUtil__m_getFileLocal_1__pO__xAbFile(ByVal this_ As LongInt, ByVal p_file As LongInt) As LongInt
     Dim l_file As LongInt = p_file
     Dim l_inputStream As LongInt = AbFileLocalInputStream__new_1(l_file)
     If (jexc <> 0) Then

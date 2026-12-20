@@ -62,12 +62,12 @@ Function RTSFormInput__init_1(ByVal this_ As LongInt, ByVal p_groupInterfaceArra
     Dim l_size As LongInt = jr_alen(RTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray(this_))
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N83598 As Boolean = True
+        Dim jfirst_N84405 As Boolean = True
         Do
-            If (Not jfirst_N83598) Then
+            If (Not jfirst_N84405) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N83598 = False
+            jfirst_N84405 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -102,16 +102,16 @@ Function RTSFormInput__new_1(ByVal p_groupInterfaceArray As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function RTSFormInput__m_setAllBinaryGameLayerManager_1__pO(ByVal this_ As LongInt, ByVal p_allBinaryGameLayerManager As LongInt) As LongInt
+Function RTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager(ByVal this_ As LongInt, ByVal p_allBinaryGameLayerManager As LongInt) As LongInt
     Dim l_allBinaryGameLayerManager As LongInt = p_allBinaryGameLayerManager
     Return 0
 End Function
-Function RTSFormInput__m_processAtPoint_4__pOOOO(ByVal this_ As LongInt, ByVal p_associatedRtsLayer As LongInt, ByVal p_rtsPlayerLayerInterface As LongInt, ByVal p_layerManager As LongInt, ByVal p_point As LongInt) As LongInt
+Function RTSFormInput__m_processAtPoint_4__pOOOO__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_GPoint(ByVal this_ As LongInt, ByVal p_associatedRtsLayer As LongInt, ByVal p_rtsPlayerLayerInterface As LongInt, ByVal p_layerManager As LongInt, ByVal p_point As LongInt) As LongInt
     Dim l_associatedRtsLayer As LongInt = p_associatedRtsLayer
     Dim l_rtsPlayerLayerInterface As LongInt = p_rtsPlayerLayerInterface
     Dim l_layerManager As LongInt = p_layerManager
     Dim l_point As LongInt = p_point
-    Dim l_index As LongInt = jm_getIndexAt_2__hOO(this_, l_rtsPlayerLayerInterface, l_point)
+    Dim l_index As LongInt = jm_getIndexAt_2__hOO__xRTSPlayerLayerInterface_GPoint(this_, l_rtsPlayerLayerInterface, l_point)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -129,21 +129,21 @@ Function RTSFormInput__m_processAtPoint_4__pOOOO(ByVal this_ As LongInt, ByVal p
     If jt(jb((l_item = 0))) Then
         Return 0
     End If
-    jm_processGameSpecific_5__hOOOOI(this_, l_associatedRtsLayer, l_rtsPlayerLayerInterface, l_layerManager, l_item, l_index)
+    jm_processGameSpecific_5__hOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int(this_, l_associatedRtsLayer, l_rtsPlayerLayerInterface, l_layerManager, l_item, l_index)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function RTSFormInput__m_process_1__pO(ByVal this_ As LongInt, ByVal p_layerManager As LongInt) As LongInt
+Function RTSFormInput__m_process_1__pO__xAllBinaryLayerManager(ByVal this_ As LongInt, ByVal p_layerManager As LongInt) As LongInt
     Dim l_layerManager As LongInt = p_layerManager
-    jm_setAllBinaryGameLayerManager_1__hO(this_, l_layerManager)
+    jm_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this_, l_layerManager)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function RTSFormInput__m_processGameSpecific_5__pOOOOI(ByVal this_ As LongInt, ByVal p_associatedRtsLayer As LongInt, ByVal p_rtsPlayerLayerInterface As LongInt, ByVal p_layerManager As LongInt, ByVal p_item As LongInt, ByVal p_index As LongInt) As LongInt
+Function RTSFormInput__m_processGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int(ByVal this_ As LongInt, ByVal p_associatedRtsLayer As LongInt, ByVal p_rtsPlayerLayerInterface As LongInt, ByVal p_layerManager As LongInt, ByVal p_item As LongInt, ByVal p_index As LongInt) As LongInt
     Dim l_associatedRtsLayer As LongInt = p_associatedRtsLayer
     Dim l_rtsPlayerLayerInterface As LongInt = p_rtsPlayerLayerInterface
     Dim l_layerManager As LongInt = p_layerManager
@@ -151,12 +151,12 @@ Function RTSFormInput__m_processGameSpecific_5__pOOOOI(ByVal this_ As LongInt, B
     Dim l_index As LongInt = p_index
     Return 0
 End Function
-Function RTSFormInput__m_processSticky_4__pOOOO(ByVal this_ As LongInt, ByVal p_associatedRtsLayer As LongInt, ByVal p_rtsPlayerLayerInterface As LongInt, ByVal p_layerManager As LongInt, ByVal p_point As LongInt) As LongInt
+Function RTSFormInput__m_processSticky_4__pOOOO__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_GPoint(ByVal this_ As LongInt, ByVal p_associatedRtsLayer As LongInt, ByVal p_rtsPlayerLayerInterface As LongInt, ByVal p_layerManager As LongInt, ByVal p_point As LongInt) As LongInt
     Dim l_associatedRtsLayer As LongInt = p_associatedRtsLayer
     Dim l_rtsPlayerLayerInterface As LongInt = p_rtsPlayerLayerInterface
     Dim l_layerManager As LongInt = p_layerManager
     Dim l_point As LongInt = p_point
-    Dim l_index As LongInt = jm_getIndexAt_2__hOO(this_, l_rtsPlayerLayerInterface, l_point)
+    Dim l_index As LongInt = jm_getIndexAt_2__hOO__xRTSPlayerLayerInterface_GPoint(this_, l_rtsPlayerLayerInterface, l_point)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -174,14 +174,14 @@ Function RTSFormInput__m_processSticky_4__pOOOO(ByVal this_ As LongInt, ByVal p_
     If jt(jb((l_item = 0))) Then
         Return 0
     End If
-    jm_processStickyGameSpecific_5__hOOOOI(this_, l_associatedRtsLayer, l_rtsPlayerLayerInterface, l_layerManager, l_item, l_index)
+    jm_processStickyGameSpecific_5__hOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int(this_, l_associatedRtsLayer, l_rtsPlayerLayerInterface, l_layerManager, l_item, l_index)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 1
     Return 0
 End Function
-Function RTSFormInput__m_processStickyGameSpecific_5__pOOOOI(ByVal this_ As LongInt, ByVal p_associatedRtsLayer As LongInt, ByVal p_rtsPlayerLayerInterface As LongInt, ByVal p_layerManager As LongInt, ByVal p_item As LongInt, ByVal p_index As LongInt) As LongInt
+Function RTSFormInput__m_processStickyGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int(ByVal this_ As LongInt, ByVal p_associatedRtsLayer As LongInt, ByVal p_rtsPlayerLayerInterface As LongInt, ByVal p_layerManager As LongInt, ByVal p_item As LongInt, ByVal p_index As LongInt) As LongInt
     Dim l_associatedRtsLayer As LongInt = p_associatedRtsLayer
     Dim l_rtsPlayerLayerInterface As LongInt = p_rtsPlayerLayerInterface
     Dim l_layerManager As LongInt = p_layerManager
@@ -189,10 +189,10 @@ Function RTSFormInput__m_processStickyGameSpecific_5__pOOOOI(ByVal this_ As Long
     Dim l_index As LongInt = p_index
     Return 0
 End Function
-Function RTSFormInput__m_getItemAt_2__pOO(ByVal this_ As LongInt, ByVal p_rtsPlayerLayerInterface As LongInt, ByVal p_point As LongInt) As LongInt
+Function RTSFormInput__m_getItemAt_2__pOO__xRTSPlayerLayerInterface_GPoint(ByVal this_ As LongInt, ByVal p_rtsPlayerLayerInterface As LongInt, ByVal p_point As LongInt) As LongInt
     Dim l_rtsPlayerLayerInterface As LongInt = p_rtsPlayerLayerInterface
     Dim l_point As LongInt = p_point
-    jm_putF_3__hSOS(RTSFormInput__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(!"Point: ")), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_point))), this_, jr_str(!"getItemAt"))
+    jm_putF_3__hSOS(RTSFormInput__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(!"Point: ")), jm_toString_1__hO__xGPoint(StringUtil__s_getInstance_0(), l_point))), this_, jr_str(!"getItemAt"))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -200,13 +200,13 @@ Function RTSFormInput__m_getItemAt_2__pOO(ByVal this_ As LongInt, ByVal p_rtsPla
     If (jexc <> 0) Then
         Return 0
     End If
-    Return jm_getSelectedItem_1__hO(l_scrollSelectionForm, l_point)
+    Return jm_getSelectedItem_1__hO__xGPoint(l_scrollSelectionForm, l_point)
     Return 0
 End Function
-Function RTSFormInput__m_getIndexAt_2__pOO(ByVal this_ As LongInt, ByVal p_rtsPlayerLayerInterface As LongInt, ByVal p_point As LongInt) As LongInt
+Function RTSFormInput__m_getIndexAt_2__pOO__xRTSPlayerLayerInterface_GPoint(ByVal this_ As LongInt, ByVal p_rtsPlayerLayerInterface As LongInt, ByVal p_point As LongInt) As LongInt
     Dim l_rtsPlayerLayerInterface As LongInt = p_rtsPlayerLayerInterface
     Dim l_point As LongInt = p_point
-    jm_putF_3__hSOS(RTSFormInput__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(!"Point: ")), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_point))), this_, jr_str(!"getItemAt"))
+    jm_putF_3__hSOS(RTSFormInput__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(!"Point: ")), jm_toString_1__hO__xGPoint(StringUtil__s_getInstance_0(), l_point))), this_, jr_str(!"getItemAt"))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -214,10 +214,10 @@ Function RTSFormInput__m_getIndexAt_2__pOO(ByVal this_ As LongInt, ByVal p_rtsPl
     If (jexc <> 0) Then
         Return 0
     End If
-    Return jm_getSelectedIndexForPoint_1__hO(l_scrollSelectionForm, l_point)
+    Return jm_getSelectedIndexForPoint_1__hO__xGPoint(l_scrollSelectionForm, l_point)
     Return 0
 End Function
-Function RTSFormInput__m_getInstance_3__pOOO(ByVal this_ As LongInt, ByVal p_layerManager As LongInt, ByVal p_aItem As LongInt, ByVal p_geographicMapCellPosition As LongInt) As LongInt
+Function RTSFormInput__m_getInstance_3__pOOO__xAllBinaryLayerManager_ABCustomItem_GeographicMapCellPosition(ByVal this_ As LongInt, ByVal p_layerManager As LongInt, ByVal p_aItem As LongInt, ByVal p_geographicMapCellPosition As LongInt) As LongInt
     Dim l_layerManager As LongInt = p_layerManager
     Dim l_aItem As LongInt = p_aItem
     Dim l_geographicMapCellPosition As LongInt = p_geographicMapCellPosition
@@ -244,7 +244,7 @@ Function RTSFormInput__m_getSelectedGeographicCellPosition_0(ByVal this_ As Long
     Return RTSFormInput__uget_selectedGeographicCellPosition(this_)
     Return 0
 End Function
-Function RTSFormInput__m_setSelectedGeographicCellPosition_1__pO(ByVal this_ As LongInt, ByVal p_selectedGeographicCellPosition As LongInt) As LongInt
+Function RTSFormInput__m_setSelectedGeographicCellPosition_1__pO__xGeographicMapCellPosition(ByVal this_ As LongInt, ByVal p_selectedGeographicCellPosition As LongInt) As LongInt
     Dim l_selectedGeographicCellPosition As LongInt = p_selectedGeographicCellPosition
     jm_putF_3__hSOS(RTSFormInput__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(!"Selected GeographicMapCellPosition: ")), jm_toString_0(l_selectedGeographicCellPosition))), this_, jr_str(!"setSelectedGeographicCellPosition"))
     If (jexc <> 0) Then
@@ -266,7 +266,7 @@ Function RTSFormInput__m_getSelectedStickyItem_0(ByVal this_ As LongInt) As Long
     Return RTSFormInput__uget_selectedStickyItem(this_)
     Return 0
 End Function
-Function RTSFormInput__m_setSelectedStickyItem_1__pO(ByVal this_ As LongInt, ByVal p_selectedStickyItem As LongInt) As LongInt
+Function RTSFormInput__m_setSelectedStickyItem_1__pO__xABCustomItem(ByVal this_ As LongInt, ByVal p_selectedStickyItem As LongInt) As LongInt
     Dim l_selectedStickyItem As LongInt = p_selectedStickyItem
     RTSFormInput__uset_selectedStickyItem(this_, l_selectedStickyItem)
     Return 0

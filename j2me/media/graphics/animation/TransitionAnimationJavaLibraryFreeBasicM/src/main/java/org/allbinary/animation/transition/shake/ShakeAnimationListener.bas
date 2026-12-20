@@ -52,7 +52,7 @@ End Function
 Function ShakeAnimationListener__m_onLargeShakeEvent_0(ByVal this_ As LongInt) As LongInt
     Return 0
 End Function
-Function ShakeAnimationListener__m_onShakeEvent_1__pO(ByVal this_ As LongInt, ByVal p_shakeEvent As LongInt) As LongInt
+Function ShakeAnimationListener__m_onShakeEvent_1__pO__xShakeEvent(ByVal this_ As LongInt, ByVal p_shakeEvent As LongInt) As LongInt
     Dim l_shakeEvent As LongInt = p_shakeEvent
     Return 0
 End Function

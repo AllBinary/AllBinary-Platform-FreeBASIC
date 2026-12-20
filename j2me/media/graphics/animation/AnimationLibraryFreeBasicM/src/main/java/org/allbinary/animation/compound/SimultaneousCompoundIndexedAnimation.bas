@@ -115,7 +115,7 @@ Function SimultaneousCompoundIndexedAnimation__m_previousFrame_0(ByVal this_ As 
     End If
     Return 0
 End Function
-Function SimultaneousCompoundIndexedAnimation__m_setSequence_1__pA(ByVal this_ As LongInt, ByVal p_sequence As LongInt) As LongInt
+Function SimultaneousCompoundIndexedAnimation__m_setSequence_1__pA__xintA(ByVal this_ As LongInt, ByVal p_sequence As LongInt) As LongInt
     Dim l_sequence As LongInt = p_sequence
     Return 0
 End Function
@@ -143,7 +143,7 @@ Function SimultaneousCompoundIndexedAnimation__m_nextFrame_0(ByVal this_ As Long
     End If
     Return 0
 End Function
-Function SimultaneousCompoundIndexedAnimation__m_paintXY_3__pOII(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
+Function SimultaneousCompoundIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_x As LongInt = p_x
     Dim l_y As LongInt = p_y
@@ -159,7 +159,7 @@ Function SimultaneousCompoundIndexedAnimation__m_paintXY_3__pOII(ByVal this_ As 
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
-            jm_paintXY_3__hOII(jr_aget(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this_), l_index), l_graphics, l_x, l_y)
+            jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this_), l_index), l_graphics, l_x, l_y)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -170,7 +170,7 @@ Function SimultaneousCompoundIndexedAnimation__m_paintXY_3__pOII(ByVal this_ As 
     End If
     Return 0
 End Function
-Function SimultaneousCompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt, ByVal p_z As LongInt) As LongInt
+Function SimultaneousCompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt, ByVal p_z As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_x As LongInt = p_x
     Dim l_y As LongInt = p_y
@@ -187,7 +187,7 @@ Function SimultaneousCompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII(ByVal t
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
-            jm_paintThreedXYZ_4__hOIII(jr_aget(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this_), l_index), l_graphics, l_x, l_y, l_z)
+            jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(jr_aget(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this_), l_index), l_graphics, l_x, l_y, l_z)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -202,7 +202,7 @@ Function SimultaneousCompoundIndexedAnimation__m_getAnimationInterfaceArray_0(By
     Return SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this_)
     Return 0
 End Function
-Function SimultaneousCompoundIndexedAnimation__m_setAnimationInterfaceArray_1__pA(ByVal this_ As LongInt, ByVal p_animationInterfaceArray As LongInt) As LongInt
+Function SimultaneousCompoundIndexedAnimation__m_setAnimationInterfaceArray_1__pA__xAnimationA(ByVal this_ As LongInt, ByVal p_animationInterfaceArray As LongInt) As LongInt
     Dim l_animationInterfaceArray As LongInt = p_animationInterfaceArray
     SimultaneousCompoundIndexedAnimation__uset_animationInterfaceArray(this_, l_animationInterfaceArray)
     Return 0

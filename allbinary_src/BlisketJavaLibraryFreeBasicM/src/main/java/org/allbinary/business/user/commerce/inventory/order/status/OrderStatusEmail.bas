@@ -124,11 +124,11 @@ Function OrderStatusEmail__m_notifyStoreAdmin_0(ByVal this_ As LongInt) As LongI
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_receiveEmailInfo_2__hOO(l_storeAdminUserEmailEventHandler, l_userEmailEventNameData, l_storeAdminEmailInfo)
+        jm_receiveEmailInfo_2__hOO__xUserEmailEventNameData_EmailInfo(l_storeAdminUserEmailEventHandler, l_userEmailEventNameData, l_storeAdminEmailInfo)
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_receiveEmailInfo_2__hOO(l_adminUserEmailEventHandler, l_userEmailEventNameData, l_adminEmailInfo)
+        jm_receiveEmailInfo_2__hOO__xUserEmailEventNameData_EmailInfo(l_adminUserEmailEventHandler, l_userEmailEventNameData, l_adminEmailInfo)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -181,7 +181,7 @@ Function OrderStatusEmail__m_notifyUser_0(ByVal this_ As LongInt) As LongInt
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_receiveEmailInfo_2__hOO(l_userEmailEventHandler, l_userEmailEventNameData, l_emailInfo)
+        jm_receiveEmailInfo_2__hOO__xUserEmailEventNameData_EmailInfo(l_userEmailEventHandler, l_userEmailEventNameData, l_emailInfo)
         If (jexc <> 0) Then
             Exit Do
         End If

@@ -83,12 +83,12 @@ End Function
 Function WeaponLayerArrayLayerCircularStaticPool__m_init_0(ByVal this_ As LongInt) As LongInt
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N72117 As Boolean = True
+        Dim jfirst_N72132 As Boolean = True
         Do
-            If (Not jfirst_N72117) Then
+            If (Not jfirst_N72132) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N72117 = False
+            jfirst_N72132 = False
             If (Not jt(jb((l_index < WeaponLayerArrayLayerCircularStaticPool__uget_MAX(this_))))) Then
                 Exit Do
             End If

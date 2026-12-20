@@ -34,6 +34,8 @@ Function PaymentTypeUtil__clinit() As LongInt
     PaymentTypeUtil__sinit = 1
     Object__clinit()
     PaymentTypeUtil__sv_instance = PaymentTypeUtil__new_0()
+    Scope
+    End Scope
     Return 0
 End Function
 Function PaymentTypeUtil__initFields(ByVal this_ As LongInt) As LongInt
@@ -145,9 +147,9 @@ Function PaymentTypeUtil__new_0() As LongInt
     End If
     Return this_
 End Function
-Function PaymentTypeUtil__m_add_1__pO(ByVal this_ As LongInt, ByVal p_paymentType As LongInt) As LongInt
+Function PaymentTypeUtil__m_add_1__pO__xPaymentType(ByVal this_ As LongInt, ByVal p_paymentType As LongInt) As LongInt
     Dim l_paymentType As LongInt = p_paymentType
-    jm_add_1__hO(PaymentTypeUtil__uget_paymentTypeVector(this_), l_paymentType)
+    jm_add_1__hO__xPaymentType(PaymentTypeUtil__uget_paymentTypeVector(this_), l_paymentType)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -161,12 +163,12 @@ Function PaymentTypeUtil__m_get_1__pS(ByVal this_ As LongInt, ByVal p_paymentTyp
     End If
     Scope
         Dim l_i As LongInt = 0
-        Dim jfirst_N72947 As Boolean = True
+        Dim jfirst_N74245 As Boolean = True
         Do
-            If (Not jfirst_N72947) Then
+            If (Not jfirst_N74245) Then
                 l_i = ji((l_i + 1))
             End If
-            jfirst_N72947 = False
+            jfirst_N74245 = False
             If (Not jt(jb((l_i < l_size)))) Then
                 Exit Do
             End If
@@ -225,7 +227,7 @@ Function PaymentTypeUtil__m_initDefault_1__pS(ByVal this_ As LongInt, ByVal p_st
         If (jexc <> 0) Then
             Return 0
         End If
-        Dim l_data As LongInt = jm_get_1__hO(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoObjectConfigData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoObjectConfigData__s_getInstance_0())), l_abPath)
+        Dim l_data As LongInt = jm_get_1__hO__xAbPath(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoObjectConfigData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoObjectConfigData__s_getInstance_0())), l_abPath)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -239,12 +241,12 @@ Function PaymentTypeUtil__m_initDefault_1__pS(ByVal this_ As LongInt, ByVal p_st
         End If
         Scope
             Dim l_index As LongInt = 0
-            Dim jfirst_N73966 As Boolean = True
+            Dim jfirst_N75264 As Boolean = True
             Do
-                If (Not jfirst_N73966) Then
+                If (Not jfirst_N75264) Then
                     l_index = ji((l_index + 1))
                 End If
-                jfirst_N73966 = False
+                jfirst_N75264 = False
                 If (Not jt(jb((l_index < jm_getLength_0(l_nodeList))))) Then
                     Exit Do
                 End If
@@ -256,7 +258,7 @@ Function PaymentTypeUtil__m_initDefault_1__pS(ByVal this_ As LongInt, ByVal p_st
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                Dim l_defaultPaymentGatewayNodeValue As LongInt = DomNodeHelper__s_getTextNodeValue_1__hO(l_defaultPaymentGatewayNode)
+                Dim l_defaultPaymentGatewayNodeValue As LongInt = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_defaultPaymentGatewayNode)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -298,12 +300,12 @@ Function PaymentTypeUtil__m_getDefault_1__pS(ByVal this_ As LongInt, ByVal p_sto
     End If
     Return 0
 End Function
-Function PaymentTypeUtil__m_isContain_1__pO(ByVal this_ As LongInt, ByVal p_paymentType As LongInt) As LongInt
+Function PaymentTypeUtil__m_isContain_1__pO__xPaymentType(ByVal this_ As LongInt, ByVal p_paymentType As LongInt) As LongInt
     Dim l_paymentType As LongInt = p_paymentType
-    Return jm_contains_1__hO(PaymentTypeUtil__uget_paymentTypeVector(this_), l_paymentType)
+    Return jm_contains_1__hO__xPaymentType(PaymentTypeUtil__uget_paymentTypeVector(this_), l_paymentType)
     Return 0
 End Function
-Function PaymentTypeUtil__m_difference_1__pO(ByVal this_ As LongInt, ByVal p_a_PaymentTypeVector As LongInt) As LongInt
+Function PaymentTypeUtil__m_difference_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_a_PaymentTypeVector As LongInt) As LongInt
     Dim l_a_PaymentTypeVector As LongInt = p_a_PaymentTypeVector
     Dim l_diff As LongInt = BasicArrayListD__new_0()
     If (jexc <> 0) Then
@@ -315,12 +317,12 @@ Function PaymentTypeUtil__m_difference_1__pO(ByVal this_ As LongInt, ByVal p_a_P
     End If
     Scope
         Dim l_i As LongInt = 0
-        Dim jfirst_N74984 As Boolean = True
+        Dim jfirst_N76282 As Boolean = True
         Do
-            If (Not jfirst_N74984) Then
+            If (Not jfirst_N76282) Then
                 l_i = ji((l_i + 1))
             End If
-            jfirst_N74984 = False
+            jfirst_N76282 = False
             If (Not jt(jb((l_i < l_size)))) Then
                 Exit Do
             End If
@@ -328,8 +330,8 @@ Function PaymentTypeUtil__m_difference_1__pO(ByVal this_ As LongInt, ByVal p_a_P
             If (jexc <> 0) Then
                 Exit Do
             End If
-            If jt(jnot(jm_contains_1__hO(l_a_PaymentTypeVector, l_paymentType))) Then
-                jm_add_1__hO(l_diff, l_paymentType)
+            If jt(jnot(jm_contains_1__hO__xPaymentType(l_a_PaymentTypeVector, l_paymentType))) Then
+                jm_add_1__hO__xPaymentType(l_diff, l_paymentType)
                 If (jexc <> 0) Then
                     Exit Do
                 End If

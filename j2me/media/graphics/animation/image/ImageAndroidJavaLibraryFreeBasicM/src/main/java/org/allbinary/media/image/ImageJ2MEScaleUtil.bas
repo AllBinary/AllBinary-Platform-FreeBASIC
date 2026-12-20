@@ -60,18 +60,18 @@ Function ImageJ2MEScaleUtil__new_0() As LongInt
     End If
     Return this_
 End Function
-Function ImageJ2MEScaleUtil__m_scaleArray_3__pAII(ByVal this_ As LongInt, ByVal p_images As LongInt, ByVal p_width As LongInt, ByVal p_height As LongInt) As LongInt
+Function ImageJ2MEScaleUtil__m_scaleArray_3__pAII__xImageA_int_int(ByVal this_ As LongInt, ByVal p_images As LongInt, ByVal p_width As LongInt, ByVal p_height As LongInt) As LongInt
     Dim l_images As LongInt = p_images
     Dim l_width As LongInt = p_width
     Dim l_height As LongInt = p_height
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N71834 As Boolean = True
+        Dim jfirst_N71861 As Boolean = True
         Do
-            If (Not jfirst_N71834) Then
+            If (Not jfirst_N71861) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N71834 = False
+            jfirst_N71861 = False
             If (Not jt(jb((l_index < jr_alen(l_images))))) Then
                 Exit Do
             End If
@@ -91,7 +91,7 @@ Function ImageJ2MEScaleUtil__m_scaleArray_3__pAII(ByVal this_ As LongInt, ByVal 
     Return l_images
     Return 0
 End Function
-Function ImageJ2MEScaleUtil__m_scale_3__pOII(ByVal this_ As LongInt, ByVal p_image As LongInt, ByVal p_width As LongInt, ByVal p_height As LongInt) As LongInt
+Function ImageJ2MEScaleUtil__m_scale_3__pOII__xImage_int_int(ByVal this_ As LongInt, ByVal p_image As LongInt, ByVal p_width As LongInt, ByVal p_height As LongInt) As LongInt
     Dim l_image As LongInt = p_image
     Dim l_width As LongInt = p_width
     Dim l_height As LongInt = p_height

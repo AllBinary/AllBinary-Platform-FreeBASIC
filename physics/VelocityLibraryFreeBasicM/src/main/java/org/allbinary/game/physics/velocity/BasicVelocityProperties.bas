@@ -96,79 +96,79 @@ Function BasicVelocityProperties__m_getVelocityZBasicDecimalP_0(ByVal this_ As L
     Return BasicVelocityProperties__uget_velocityZBasicDecimal(this_)
     Return 0
 End Function
-Function BasicVelocityProperties__m_setVelocityWithBigDecimalAndDirection_3__pOOO(ByVal this_ As LongInt, ByVal p_magnitudeBasicDecimal As LongInt, ByVal p_direction As LongInt, ByVal p_otherDirection As LongInt) As LongInt
+Function BasicVelocityProperties__m_setVelocityWithBigDecimalAndDirection_3__pOOO__xBasicDecimal_Direction_Direction(ByVal this_ As LongInt, ByVal p_magnitudeBasicDecimal As LongInt, ByVal p_direction As LongInt, ByVal p_otherDirection As LongInt) As LongInt
     Dim l_magnitudeBasicDecimal As LongInt = p_magnitudeBasicDecimal
     Dim l_direction As LongInt = p_direction
     Dim l_otherDirection As LongInt = p_otherDirection
-    Dim l_angle As LongInt = jm_getAngle_1__hO(BasicVelocityProperties__uget_directionUtil(this_), l_direction)
+    Dim l_angle As LongInt = jm_getAngle_1__hO__xDirection(BasicVelocityProperties__uget_directionUtil(this_), l_direction)
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_otherAngle As LongInt = jm_getAngle_1__hO(BasicVelocityProperties__uget_directionUtil(this_), l_otherDirection)
+    Dim l_otherAngle As LongInt = jm_getAngle_1__hO__xDirection(BasicVelocityProperties__uget_directionUtil(this_), l_otherDirection)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setVelocityWithBigDecimal_3__hOOO(this_, l_magnitudeBasicDecimal, l_angle, l_otherAngle)
+    jm_setVelocityWithBigDecimal_3__hOOO__xBasicDecimal_Angle_Angle(this_, l_magnitudeBasicDecimal, l_angle, l_otherAngle)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function BasicVelocityProperties__m_setVelocityWithDirection_3__pLOO(ByVal this_ As LongInt, ByVal p_magnitude As LongInt, ByVal p_direction As LongInt, ByVal p_otherDirection As LongInt) As LongInt
+Function BasicVelocityProperties__m_setVelocityWithDirection_3__pLOO__xlong_Direction_Direction(ByVal this_ As LongInt, ByVal p_magnitude As LongInt, ByVal p_direction As LongInt, ByVal p_otherDirection As LongInt) As LongInt
     Dim l_magnitude As LongInt = p_magnitude
     Dim l_direction As LongInt = p_direction
     Dim l_otherDirection As LongInt = p_otherDirection
-    Dim l_angle As LongInt = jm_getAngle_1__hO(BasicVelocityProperties__uget_directionUtil(this_), l_direction)
+    Dim l_angle As LongInt = jm_getAngle_1__hO__xDirection(BasicVelocityProperties__uget_directionUtil(this_), l_direction)
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_otherAngle As LongInt = jm_getAngle_1__hO(BasicVelocityProperties__uget_directionUtil(this_), l_otherDirection)
+    Dim l_otherAngle As LongInt = jm_getAngle_1__hO__xDirection(BasicVelocityProperties__uget_directionUtil(this_), l_otherDirection)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setVelocity_3__hLOO(this_, l_magnitude, l_angle, l_otherAngle)
+    jm_setVelocity_3__hLOO__xlong_Angle_Angle(this_, l_magnitude, l_angle, l_otherAngle)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function BasicVelocityProperties__m_addVelocityWithBigDecimalAndDirection_3__pOOO(ByVal this_ As LongInt, ByVal p_magnitudeBasicDecimal As LongInt, ByVal p_direction As LongInt, ByVal p_otherDirection As LongInt) As LongInt
+Function BasicVelocityProperties__m_addVelocityWithBigDecimalAndDirection_3__pOOO__xBasicDecimal_Direction_Direction(ByVal this_ As LongInt, ByVal p_magnitudeBasicDecimal As LongInt, ByVal p_direction As LongInt, ByVal p_otherDirection As LongInt) As LongInt
     Dim l_magnitudeBasicDecimal As LongInt = p_magnitudeBasicDecimal
     Dim l_direction As LongInt = p_direction
     Dim l_otherDirection As LongInt = p_otherDirection
-    Dim l_angle As LongInt = jm_getAngle_1__hO(BasicVelocityProperties__uget_directionUtil(this_), l_direction)
+    Dim l_angle As LongInt = jm_getAngle_1__hO__xDirection(BasicVelocityProperties__uget_directionUtil(this_), l_direction)
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_otherAngle As LongInt = jm_getAngle_1__hO(BasicVelocityProperties__uget_directionUtil(this_), l_otherDirection)
+    Dim l_otherAngle As LongInt = jm_getAngle_1__hO__xDirection(BasicVelocityProperties__uget_directionUtil(this_), l_otherDirection)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addVelocityWithBigDecimal_3__hOOO(this_, l_magnitudeBasicDecimal, l_angle, l_otherAngle)
+    jm_addVelocityWithBigDecimal_3__hOOO__xBasicDecimal_Angle_Angle(this_, l_magnitudeBasicDecimal, l_angle, l_otherAngle)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function BasicVelocityProperties__m_addVelocityWithDirection_3__pLOO(ByVal this_ As LongInt, ByVal p_magnitude As LongInt, ByVal p_direction As LongInt, ByVal p_otherDirection As LongInt) As LongInt
+Function BasicVelocityProperties__m_addVelocityWithDirection_3__pLOO__xlong_Direction_Direction(ByVal this_ As LongInt, ByVal p_magnitude As LongInt, ByVal p_direction As LongInt, ByVal p_otherDirection As LongInt) As LongInt
     Dim l_magnitude As LongInt = p_magnitude
     Dim l_direction As LongInt = p_direction
     Dim l_otherDirection As LongInt = p_otherDirection
-    Dim l_angle As LongInt = jm_getAngle_1__hO(BasicVelocityProperties__uget_directionUtil(this_), l_direction)
+    Dim l_angle As LongInt = jm_getAngle_1__hO__xDirection(BasicVelocityProperties__uget_directionUtil(this_), l_direction)
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_otherAngle As LongInt = jm_getAngle_1__hO(BasicVelocityProperties__uget_directionUtil(this_), l_otherDirection)
+    Dim l_otherAngle As LongInt = jm_getAngle_1__hO__xDirection(BasicVelocityProperties__uget_directionUtil(this_), l_otherDirection)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addVelocity_3__hLOO(this_, l_magnitude, l_angle, l_otherAngle)
+    jm_addVelocity_3__hLOO__xlong_Angle_Angle(this_, l_magnitude, l_angle, l_otherAngle)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function BasicVelocityProperties__m_setVelocityWithBigDecimal_3__pOOO(ByVal this_ As LongInt, ByVal p_magnitudeBasicDecimal As LongInt, ByVal p_angle As LongInt, ByVal p_otherAngle As LongInt) As LongInt
+Function BasicVelocityProperties__m_setVelocityWithBigDecimal_3__pOOO__xBasicDecimal_Angle_Angle(ByVal this_ As LongInt, ByVal p_magnitudeBasicDecimal As LongInt, ByVal p_angle As LongInt, ByVal p_otherAngle As LongInt) As LongInt
     Dim l_magnitudeBasicDecimal As LongInt = p_magnitudeBasicDecimal
     Dim l_angle As LongInt = p_angle
     Dim l_otherAngle As LongInt = p_otherAngle
@@ -176,13 +176,13 @@ Function BasicVelocityProperties__m_setVelocityWithBigDecimal_3__pOOO(ByVal this
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setVelocity_3__hLOO(this_, l_magnitude, l_angle, l_otherAngle)
+    jm_setVelocity_3__hLOO__xlong_Angle_Angle(this_, l_magnitude, l_angle, l_otherAngle)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function BasicVelocityProperties__m_addVelocityWithBigDecimal_3__pOOO(ByVal this_ As LongInt, ByVal p_magnitudeBasicDecimal As LongInt, ByVal p_angle As LongInt, ByVal p_otherAngle As LongInt) As LongInt
+Function BasicVelocityProperties__m_addVelocityWithBigDecimal_3__pOOO__xBasicDecimal_Angle_Angle(ByVal this_ As LongInt, ByVal p_magnitudeBasicDecimal As LongInt, ByVal p_angle As LongInt, ByVal p_otherAngle As LongInt) As LongInt
     Dim l_magnitudeBasicDecimal As LongInt = p_magnitudeBasicDecimal
     Dim l_angle As LongInt = p_angle
     Dim l_otherAngle As LongInt = p_otherAngle
@@ -190,13 +190,13 @@ Function BasicVelocityProperties__m_addVelocityWithBigDecimal_3__pOOO(ByVal this
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addVelocity_3__hLOO(this_, l_magnitude, l_angle, l_otherAngle)
+    jm_addVelocity_3__hLOO__xlong_Angle_Angle(this_, l_magnitude, l_angle, l_otherAngle)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function BasicVelocityProperties__m_setVelocity_3__pLOO(ByVal this_ As LongInt, ByVal p_magnitude As LongInt, ByVal p_angle As LongInt, ByVal p_otherAngle As LongInt) As LongInt
+Function BasicVelocityProperties__m_setVelocity_3__pLOO__xlong_Angle_Angle(ByVal this_ As LongInt, ByVal p_magnitude As LongInt, ByVal p_angle As LongInt, ByVal p_otherAngle As LongInt) As LongInt
     Dim l_magnitude As LongInt = p_magnitude
     Dim l_angle As LongInt = p_angle
     Dim l_otherAngle As LongInt = p_otherAngle
@@ -206,7 +206,7 @@ Function BasicVelocityProperties__m_setVelocity_3__pLOO(ByVal this_ As LongInt, 
     End If
     Return 0
 End Function
-Function BasicVelocityProperties__m_addVelocity_3__pLOO(ByVal this_ As LongInt, ByVal p_magnitude As LongInt, ByVal p_angle As LongInt, ByVal p_otherAngle As LongInt) As LongInt
+Function BasicVelocityProperties__m_addVelocity_3__pLOO__xlong_Angle_Angle(ByVal this_ As LongInt, ByVal p_magnitude As LongInt, ByVal p_angle As LongInt, ByVal p_otherAngle As LongInt) As LongInt
     Dim l_magnitude As LongInt = p_magnitude
     Dim l_angle As LongInt = p_angle
     Dim l_otherAngle As LongInt = p_otherAngle

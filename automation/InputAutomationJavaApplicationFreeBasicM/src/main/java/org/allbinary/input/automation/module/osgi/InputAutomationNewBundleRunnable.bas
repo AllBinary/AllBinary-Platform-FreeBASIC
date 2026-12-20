@@ -103,7 +103,7 @@ Function InputAutomationNewBundleRunnable__new_1(ByVal p_inputAutomationBundleAc
     End If
     Return this_
 End Function
-Function InputAutomationNewBundleRunnable__m_setThread_1__pO(ByVal this_ As LongInt, ByVal p_thread As LongInt) As LongInt
+Function InputAutomationNewBundleRunnable__m_setThread_1__pO__xThread(ByVal this_ As LongInt, ByVal p_thread As LongInt) As LongInt
     Dim l_thread As LongInt = p_thread
     Return 0
 End Function
@@ -141,7 +141,7 @@ Function InputAutomationNewBundleRunnable__m_updateModules_0(ByVal this_ As Long
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
-            l_bundle = jm_install_1__hO(this_, jm_get_1__hI(l_list, l_index))
+            l_bundle = jm_install_1__hO__xURL(this_, jm_get_1__hI(l_list, l_index))
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -215,7 +215,7 @@ Function InputAutomationNewBundleRunnable__m_getAllJarSymbolicNameHashMap_0(ByVa
                         Exit Do
                     End If
                     If jt(jb((l_symbolicName <> 0))) Then
-                        jm_put_2__hSO(l_hashMap, l_symbolicName, URL__new_1(jr_concat(InputAutomationNewBundleRunnable__sget_FILE(), jm_getAbsolutePath_0(l_file))))
+                        jm_put_2__hSO__xString_URL(l_hashMap, l_symbolicName, URL__new_1(jr_concat(InputAutomationNewBundleRunnable__sget_FILE(), jm_getAbsolutePath_0(l_file))))
                         If (jexc <> 0) Then
                             Exit Do
                         End If
@@ -262,7 +262,7 @@ Function InputAutomationNewBundleRunnable__m_getJarModuleFileBasicArrayList_0(By
     If (jexc <> 0) Then
         Return 0
     End If
-    Return jm_search_2__hOU(SubDirectory__s_getInstance_0(), l_jarFileFilter, FileWrapperUtil__s_wrapFile_1__hO(l_file))
+    Return jm_search_2__hOU(SubDirectory__s_getInstance_0(), l_jarFileFilter, FileWrapperUtil__s_wrapFile_1__hO__xFile(l_file))
     Return 0
 End Function
 Function InputAutomationNewBundleRunnable__m_getInstalledJarSymbolicNameBasicArrayList_0(ByVal this_ As LongInt) As LongInt
@@ -411,7 +411,7 @@ Function InputAutomationNewBundleRunnable__m_findNewModules_0(ByVal this_ As Lon
     Return l_vector
     Return 0
 End Function
-Function InputAutomationNewBundleRunnable__m_install_1__pO(ByVal this_ As LongInt, ByVal p_url As LongInt) As LongInt
+Function InputAutomationNewBundleRunnable__m_install_1__pO__xURL(ByVal this_ As LongInt, ByVal p_url As LongInt) As LongInt
     Dim l_url As LongInt = p_url
     jm_putF_3__hSOS(InputAutomationNewBundleRunnable__uget_logUtil(this_), jr_concat(jgetf_START(CommonLabels__s_getInstance_0()), jr_strOf(l_url)), this_, jr_str(!"install"))
     If (jexc <> 0) Then

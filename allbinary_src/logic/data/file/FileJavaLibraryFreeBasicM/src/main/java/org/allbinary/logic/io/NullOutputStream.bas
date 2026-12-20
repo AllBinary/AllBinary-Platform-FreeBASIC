@@ -58,7 +58,7 @@ Function NullOutputStream__m_write_1__pI(ByVal this_ As LongInt, ByVal p_b As Lo
     Dim l_b As LongInt = p_b
     Return 0
 End Function
-Function NullOutputStream__m_write_3__pAII(ByVal this_ As LongInt, ByVal p_b As LongInt, ByVal p_off As LongInt, ByVal p_len As LongInt) As LongInt
+Function NullOutputStream__m_write_3__pAII__xbyteA_int_int(ByVal this_ As LongInt, ByVal p_b As LongInt, ByVal p_off As LongInt, ByVal p_len As LongInt) As LongInt
     Dim l_b As LongInt = p_b
     Dim l_off As LongInt = p_off
     Dim l_len As LongInt = p_len

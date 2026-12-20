@@ -72,21 +72,21 @@ Function BasicArrayListUtil__s_getInstance_0() As LongInt
     Return BasicArrayListUtil__sget_instance()
     Return 0
 End Function
-Function BasicArrayListUtil__m_getRandom_1__pO(ByVal this_ As LongInt, ByVal p_list As LongInt) As LongInt
+Function BasicArrayListUtil__m_getRandom_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_list As LongInt) As LongInt
     Dim l_list As LongInt = p_list
-    Dim l_i_random As LongInt = jm_getRandomIndex_1__hO(this_, l_list)
+    Dim l_i_random As LongInt = jm_getRandomIndex_1__hO__xBasicArrayList(this_, l_list)
     If (jexc <> 0) Then
         Return 0
     End If
     Return jr_aget(jgetf_objectArray(l_list), l_i_random)
     Return 0
 End Function
-Function BasicArrayListUtil__m_getRandomIndex_1__pO(ByVal this_ As LongInt, ByVal p_list As LongInt) As LongInt
+Function BasicArrayListUtil__m_getRandomIndex_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_list As LongInt) As LongInt
     Dim l_list As LongInt = p_list
     Return jm_getAbsoluteNextInt_1__hI(BasicArrayListUtil__uget_myRandomFactory(this_), jm_size_0(l_list))
     Return 0
 End Function
-Function BasicArrayListUtil__m_reverse_1__pO(ByVal this_ As LongInt, ByVal p_list As LongInt) As LongInt
+Function BasicArrayListUtil__m_reverse_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_list As LongInt) As LongInt
     Dim l_list As LongInt = p_list
     Dim l_lastMinusOneIndex As LongInt = ji((jm_size_0(l_list) - 2))
     If (jexc <> 0) Then
@@ -97,12 +97,12 @@ Function BasicArrayListUtil__m_reverse_1__pO(ByVal this_ As LongInt, ByVal p_lis
     Dim l_secondSwapIndex As LongInt = 0
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N68128 As Boolean = True
+        Dim jfirst_N68114 As Boolean = True
         Do
-            If (Not jfirst_N68128) Then
+            If (Not jfirst_N68114) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N68128 = False
+            jfirst_N68114 = False
             If (Not jt(jb((l_index <= l_size)))) Then
                 Exit Do
             End If
@@ -115,7 +115,7 @@ Function BasicArrayListUtil__m_reverse_1__pO(ByVal this_ As LongInt, ByVal p_lis
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_addAt_2__hIO(l_list, ji((l_secondSwapIndex + 1)), l_temp)
+            jm_addAt_2__hIO__xint_Any(l_list, ji((l_secondSwapIndex + 1)), l_temp)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -126,7 +126,7 @@ Function BasicArrayListUtil__m_reverse_1__pO(ByVal this_ As LongInt, ByVal p_lis
     End If
     Return 0
 End Function
-Function BasicArrayListUtil__m_log_1__pO(ByVal this_ As LongInt, ByVal p_list As LongInt) As LongInt
+Function BasicArrayListUtil__m_log_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_list As LongInt) As LongInt
     Dim l_list As LongInt = p_list
     Dim l_S_LABEL As LongInt = jr_str(!" s: ")
     Dim l_size As LongInt = jm_size_0(l_list)
@@ -147,12 +147,12 @@ Function BasicArrayListUtil__m_log_1__pO(ByVal this_ As LongInt, ByVal p_list As
     End If
     Scope
         Dim l_index As LongInt = ji((l_size - 1))
-        Dim jfirst_N68654 As Boolean = True
+        Dim jfirst_N68640 As Boolean = True
         Do
-            If (Not jfirst_N68654) Then
+            If (Not jfirst_N68640) Then
                 l_index = ji((l_index - 1))
             End If
-            jfirst_N68654 = False
+            jfirst_N68640 = False
             If (Not jt(jb((l_index >= 0)))) Then
                 Exit Do
             End If
@@ -227,7 +227,7 @@ Function BasicArrayListUtil__s_main_1__pA(ByVal p_args As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_reverse_1__hO(BasicArrayListUtil__s_getInstance_0(), l_list)
+    jm_reverse_1__hO__xBasicArrayList(BasicArrayListUtil__s_getInstance_0(), l_list)
     If (jexc <> 0) Then
         Return 0
     End If

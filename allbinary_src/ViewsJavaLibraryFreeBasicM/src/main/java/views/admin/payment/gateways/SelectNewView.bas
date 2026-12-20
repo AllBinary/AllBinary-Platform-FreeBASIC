@@ -60,7 +60,7 @@ Function SelectNewView__m_view_0(ByVal this_ As LongInt) As LongInt
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_allGatewaysLessExisting As LongInt = jm_difference_1__hO(BasicPaymentTypeUtil__s_getInstance_0(), l_existingGateways)
+        Dim l_allGatewaysLessExisting As LongInt = jm_difference_1__hO__xBasicArrayList(BasicPaymentTypeUtil__s_getInstance_0(), l_existingGateways)
         If (jexc <> 0) Then
             Exit Do
         End If

@@ -59,9 +59,9 @@ Function ChangedGameFeatureListener__s_getInstance_0() As LongInt
     Return ChangedGameFeatureListener__sget_gameFeatureListener()
     Return 0
 End Function
-Function ChangedGameFeatureListener__m_isChangedGameConfiguration_1__pO(ByVal this_ As LongInt, ByVal p_gameConfiguration As LongInt) As LongInt
+Function ChangedGameFeatureListener__m_isChangedGameConfiguration_1__pO__xGameConfiguration(ByVal this_ As LongInt, ByVal p_gameConfiguration As LongInt) As LongInt
     Dim l_gameConfiguration As LongInt = p_gameConfiguration
-    Return jm_contains_1__hO(ChangedGameFeatureListener__uget_list(this_), l_gameConfiguration)
+    Return jm_contains_1__hO__xGameConfiguration(ChangedGameFeatureListener__uget_list(this_), l_gameConfiguration)
     Return 0
 End Function
 

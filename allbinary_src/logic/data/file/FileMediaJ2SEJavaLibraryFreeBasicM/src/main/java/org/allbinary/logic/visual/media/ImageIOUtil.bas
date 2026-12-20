@@ -32,7 +32,7 @@ End Function
 Function ImageIOUtil__s_read_1__pO(ByVal p_file As LongInt) As LongInt
     ImageIOUtil__clinit()
     Dim l_file As LongInt = p_file
-    Return ImageIO__s_read_1__hU(AbFileNativeUtil__s_get_1__hO(l_file))
+    Return ImageIO__s_read_1__hU(AbFileNativeUtil__s_get_1__hO__xAbFile(l_file))
     Return 0
 End Function
 Function ImageIOUtil__s_write_3__pOSO(ByVal p_renderedImage As LongInt, ByVal p_name As LongInt, ByVal p_file As LongInt) As LongInt
@@ -40,7 +40,7 @@ Function ImageIOUtil__s_write_3__pOSO(ByVal p_renderedImage As LongInt, ByVal p_
     Dim l_renderedImage As LongInt = p_renderedImage
     Dim l_name As LongInt = p_name
     Dim l_file As LongInt = p_file
-    Return ImageIO__s_write_3__hOSU(l_renderedImage, l_name, AbFileNativeUtil__s_get_1__hO(l_file))
+    Return ImageIO__s_write_3__hOSU(l_renderedImage, l_name, AbFileNativeUtil__s_get_1__hO__xAbFile(l_file))
     Return 0
 End Function
 

@@ -103,7 +103,7 @@ Function MusicManager__new_2(ByVal p_musicServiceClass As LongInt, ByVal p_songL
     End If
     Return this_
 End Function
-Function MusicManager__m_nextSong_3__pOII(ByVal this_ As LongInt, ByVal p_nextSongSound As LongInt, ByVal p_leftVolume As LongInt, ByVal p_rightVolume As LongInt) As LongInt
+Function MusicManager__m_nextSong_3__pOII__xSound_int_int(ByVal this_ As LongInt, ByVal p_nextSongSound As LongInt, ByVal p_leftVolume As LongInt, ByVal p_rightVolume As LongInt) As LongInt
     Dim l_nextSongSound As LongInt = p_nextSongSound
     Dim l_leftVolume As LongInt = p_leftVolume
     Dim l_rightVolume As LongInt = p_rightVolume
@@ -151,9 +151,9 @@ End Function
 Function MusicManager__m_show_0(ByVal this_ As LongInt) As LongInt
     Scope
         Dim l_index As LongInt = jm_size_0(MusicManager__uget_songList(this_))
-        Dim jfirst_N71307 As Boolean = True
+        Dim jfirst_N72810 As Boolean = True
         Do
-            jfirst_N71307 = False
+            jfirst_N72810 = False
             If (Not jt(jb((jr_predec(l_index) >= 0)))) Then
                 Exit Do
             End If
@@ -267,7 +267,7 @@ Function MusicManager__s_pause_2__pOO(ByVal p_activity As LongInt, ByVal p_music
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_startService_1__hO(l_activity, l_musicPauseIntent)
+    jm_startService_1__hO__xIntent(l_activity, l_musicPauseIntent)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -290,7 +290,7 @@ Function MusicManager__s_resume_2__pOO(ByVal p_activity As LongInt, ByVal p_musi
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_startService_1__hO(l_activity, l_musicResumeIntent)
+        jm_startService_1__hO__xIntent(l_activity, l_musicResumeIntent)
         If (jexc <> 0) Then
             Return 0
         End If

@@ -51,7 +51,7 @@ Function UserView__new_1(ByVal p_transformInfoInterface As LongInt) As LongInt
     Return this_
 End Function
 Function UserView__m_addDomNodeInterfaces_0(ByVal this_ As LongInt) As LongInt
-    jm_addDomNodeInterface_1__hO(this_, UserDomNode__new_1(UserView__uget_user(this_)))
+    jm_addDomNodeInterface_1__hO__xDomNodeInterface(this_, UserDomNode__new_1(UserView__uget_user(this_)))
     If (jexc <> 0) Then
         Return 0
     End If

@@ -79,12 +79,12 @@ Function ImageActionScriptOutputProcessor__s_process_2__pOO(ByVal p_imageActionS
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N68658 As Boolean = True
+        Dim jfirst_N68760 As Boolean = True
         Do
-            If (Not jfirst_N68658) Then
+            If (Not jfirst_N68760) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N68658 = False
+            jfirst_N68760 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -92,11 +92,11 @@ Function ImageActionScriptOutputProcessor__s_process_2__pOO(ByVal p_imageActionS
             If (jexc <> 0) Then
                 Exit Do
             End If
-            Dim l_imageIOInterface As LongInt = InputImageIOInterfaceFactory__s_getInstance_1__hO(l_imageType)
+            Dim l_imageIOInterface As LongInt = InputImageIOInterfaceFactory__s_getInstance_1__hO__xInputImageType(l_imageType)
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_save_1__hO(l_imageIOInterface, l_frame)
+            jm_save_1__hO__xLong(l_imageIOInterface, l_frame)
             If (jexc <> 0) Then
                 Exit Do
             End If

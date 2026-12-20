@@ -79,7 +79,7 @@ Function MediaData__m_getExtension_0(ByVal this_ As LongInt) As LongInt
     Return MediaData__uget_extension(this_)
     Return 0
 End Function
-Function MediaData__m_isConvertableTo_1__pO(ByVal this_ As LongInt, ByVal p_mediaData As LongInt) As LongInt
+Function MediaData__m_isConvertableTo_1__pO__xMediaData(ByVal this_ As LongInt, ByVal p_mediaData As LongInt) As LongInt
     Dim l_mediaData As LongInt = p_mediaData
     If jt(jb((jt(jb((this_ = jgetf_GIF(MediaDataFactory__s_getInstance_0())))) AndAlso jt(jb((l_mediaData = jgetf_JPG(MediaDataFactory__s_getInstance_0()))))))) Then
         Return 1

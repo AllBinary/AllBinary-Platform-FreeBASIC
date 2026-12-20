@@ -107,7 +107,7 @@ Function BasicPlatormGeographicMapCellType__new_1(ByVal p_types As LongInt) As L
     End If
     Return this_
 End Function
-Function BasicPlatormGeographicMapCellType__m_isType_1__pO(ByVal this_ As LongInt, ByVal p_type As LongInt) As LongInt
+Function BasicPlatormGeographicMapCellType__m_isType_1__pO__xGeographicMapCellType(ByVal this_ As LongInt, ByVal p_type As LongInt) As LongInt
     Dim l_type As LongInt = p_type
     Return jm_hasType_1__hI(this_, jm_getType_0(l_type))
     Return 0

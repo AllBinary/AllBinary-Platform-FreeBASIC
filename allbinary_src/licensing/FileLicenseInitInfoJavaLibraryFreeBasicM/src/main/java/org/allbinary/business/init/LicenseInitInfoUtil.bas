@@ -89,7 +89,7 @@ Function LicenseInitInfoUtil__m_setFilePath_1__pS(ByVal this_ As LongInt, ByVal 
     LicenseInitInfoUtil__uset_filePath(this_, l_filePath)
     Return 0
 End Function
-Function LicenseInitInfoUtil__m_write_1__pO(ByVal this_ As LongInt, ByVal p_initData As LongInt) As LongInt
+Function LicenseInitInfoUtil__m_write_1__pO__xLicenseInitInfo(ByVal this_ As LongInt, ByVal p_initData As LongInt) As LongInt
     Dim l_initData As LongInt = p_initData
     If jt(jb((LicenseInitInfoUtil__uget_filePath(this_) = jgetf_EMPTY_STRING(LicenseInitInfoUtil__uget_stringUtil(this_))))) Then
         LicenseInitInfoUtil__uset_filePath(this_, jr_concat(URLGLOBALS__s_getMainPath_0(), jgetf_INIT_PATH(PATH_GLOBALS__s_getInstance_0())))
@@ -110,7 +110,7 @@ Function LicenseInitInfoUtil__m_write_1__pO(ByVal this_ As LongInt, ByVal p_init
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA(l_licenseIdCrypted))
+        jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA__xbyteA(l_licenseIdCrypted))
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -125,12 +125,12 @@ Function LicenseInitInfoUtil__m_write_1__pO(ByVal this_ As LongInt, ByVal p_init
         Dim l_licenseServerCrypted As LongInt = 0
         Scope
             Dim l_index As LongInt = 0
-            Dim jfirst_N71528 As Boolean = True
+            Dim jfirst_N71648 As Boolean = True
             Do
-                If (Not jfirst_N71528) Then
+                If (Not jfirst_N71648) Then
                     l_index = ji((l_index + 1))
                 End If
-                jfirst_N71528 = False
+                jfirst_N71648 = False
                 If (Not jt(jb((l_index < l_numberOfLicenseServers)))) Then
                     Exit Do
                 End If
@@ -138,7 +138,7 @@ Function LicenseInitInfoUtil__m_write_1__pO(ByVal this_ As LongInt, ByVal p_init
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA(l_licenseServerCrypted))
+                jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA__xbyteA(l_licenseServerCrypted))
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -228,12 +228,12 @@ Function LicenseInitInfoUtil__m_readAgain_1__pI(ByVal this_ As LongInt, ByVal p_
             Dim l_licenseServerDecoded As LongInt = 0
             Scope
                 Dim l_index As LongInt = 0
-                Dim jfirst_N72911 As Boolean = True
+                Dim jfirst_N73031 As Boolean = True
                 Do
-                    If (Not jfirst_N72911) Then
+                    If (Not jfirst_N73031) Then
                         l_index = ji((l_index + 1))
                     End If
-                    jfirst_N72911 = False
+                    jfirst_N73031 = False
                     If (Not jt(jb((l_index < l_numberOfLicenseServers)))) Then
                         Exit Do
                     End If

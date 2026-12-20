@@ -98,7 +98,7 @@ Function AdminConfiguration__init_b_1(ByVal this_ As LongInt, ByVal p_storeHashM
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_getFormData_1__hO(this_, l_storeHashMap)
+    jm_getFormData_1__hO__xHashMap(this_, l_storeHashMap)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -113,13 +113,13 @@ Function AdminConfiguration__new_b_1(ByVal p_storeHashMap As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function AdminConfiguration__m_getFormData_1__pO(ByVal this_ As LongInt, ByVal p_storeHashMap As LongInt) As LongInt
+Function AdminConfiguration__m_getFormData_1__pO__xHashMap(ByVal this_ As LongInt, ByVal p_storeHashMap As LongInt) As LongInt
     Dim l_storeHashMap As LongInt = p_storeHashMap
     jm_putF_3__hSOS(AdminConfiguration__uget_logUtil(this_), jgetf_START(AdminConfiguration__uget_commonStrings(this_)), this_, jr_str(!"getFormData"))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setContextConfigurationInterface_1__hO(this_, ContextConfiguration__new_1(l_storeHashMap))
+    jm_setContextConfigurationInterface_1__hO__xContextConfigurationInterface(this_, ContextConfiguration__new_1(l_storeHashMap))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -144,7 +144,7 @@ Function AdminConfiguration__m_getContextConfigurationInterface_0(ByVal this_ As
     Return AdminConfiguration__uget_contextConfigurationInterface(this_)
     Return 0
 End Function
-Function AdminConfiguration__m_setContextConfigurationInterface_1__pO(ByVal this_ As LongInt, ByVal p_contextConfigurationInterface As LongInt) As LongInt
+Function AdminConfiguration__m_setContextConfigurationInterface_1__pO__xContextConfigurationInterface(ByVal this_ As LongInt, ByVal p_contextConfigurationInterface As LongInt) As LongInt
     Dim l_contextConfigurationInterface As LongInt = p_contextConfigurationInterface
     AdminConfiguration__uset_contextConfigurationInterface(this_, l_contextConfigurationInterface)
     Return 0

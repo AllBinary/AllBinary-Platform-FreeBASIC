@@ -63,15 +63,15 @@ Function MetasValidation__init_1(ByVal this_ As LongInt, ByVal p_storeName As Lo
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_add_1__hO(MetasValidation__uget_metaValidationVector(this_), l_keywordsMetaValidation)
+    jm_add_1__hO__xMetaValidation(MetasValidation__uget_metaValidationVector(this_), l_keywordsMetaValidation)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_add_1__hO(MetasValidation__uget_metaValidationVector(this_), l_abstractMetaValidation)
+    jm_add_1__hO__xMetaValidation(MetasValidation__uget_metaValidationVector(this_), l_abstractMetaValidation)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_add_1__hO(MetasValidation__uget_metaValidationVector(this_), l_descriptionMetaValidation)
+    jm_add_1__hO__xMetaValidation(MetasValidation__uget_metaValidationVector(this_), l_descriptionMetaValidation)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -159,30 +159,30 @@ Function MetasValidation__m_toValidationInfoDoc_0(ByVal this_ As LongInt) As Lon
     Return 0
     Return 0
 End Function
-Function MetasValidation__m_toValidationInfoNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function MetasValidation__m_toValidationInfoNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Return 0
     Return 0
 End Function
-Function MetasValidation__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function MetasValidation__m_toXmlNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
-    Dim l_node As LongInt = jm_createElement_1__hU(l_document, jgetf_NAME(HtmlMetasData__s_getInstance_0()))
+    Dim l_node As LongInt = jm_createElement_1__hS(l_document, jgetf_NAME(HtmlMetasData__s_getInstance_0()))
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_metaArray As LongInt = jm_toArrayType_1__hA(MetasValidation__uget_metaValidationVector(this_), jr_newArray(jm_size_0(MetasValidation__uget_metaValidationVector(this_))))
+    Dim l_metaArray As LongInt = jm_toArrayType_1__hA__xMetaValidationA(MetasValidation__uget_metaValidationVector(this_), jr_newArray(jm_size_0(MetasValidation__uget_metaValidationVector(this_))))
     If (jexc <> 0) Then
         Return 0
     End If
     Dim l_size As LongInt = jr_alen(l_metaArray)
     Scope
         Dim l_i As LongInt = 0
-        Dim jfirst_N73285 As Boolean = True
+        Dim jfirst_N74583 As Boolean = True
         Do
-            If (Not jfirst_N73285) Then
+            If (Not jfirst_N74583) Then
                 l_i = ji((l_i + 1))
             End If
-            jfirst_N73285 = False
+            jfirst_N74583 = False
             If (Not jt(jb((l_i < l_size)))) Then
                 Exit Do
             End If
@@ -190,7 +190,7 @@ Function MetasValidation__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_docu
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_metaValidation, l_document))
+            jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_metaValidation, l_document))
             If (jexc <> 0) Then
                 Exit Do
             End If

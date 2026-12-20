@@ -29,7 +29,7 @@ Function CollisionThreedProcessor__new_0() As LongInt
     End If
     Return this_
 End Function
-Function CollisionThreedProcessor__m_isCollision_2__pOO(ByVal this_ As LongInt, ByVal p_myLayer As LongInt, ByVal p_myLayer2 As LongInt) As LongInt
+Function CollisionThreedProcessor__m_isCollision_2__pOO__xAllBinaryLayer_AllBinaryLayer(ByVal this_ As LongInt, ByVal p_myLayer As LongInt, ByVal p_myLayer2 As LongInt) As LongInt
     Dim l_myLayer As LongInt = p_myLayer
     Dim l_myLayer2 As LongInt = p_myLayer2
     If jt(jb((jt(jb((jt(jb((jt(jb((jt(jb((jt(jb((jm_getXP_0(l_myLayer2) >= jm_getX2_0(l_myLayer)))) OrElse jt(jb((jm_getYP_0(l_myLayer2) >= jm_getY2_0(l_myLayer))))))) OrElse jt(jb((jm_getX2_0(l_myLayer2) <= jm_getXP_0(l_myLayer))))))) OrElse jt(jb((jm_getY2_0(l_myLayer2) <= jm_getYP_0(l_myLayer))))))) OrElse jt(jb((jm_getZP_0(l_myLayer2) < jm_getZ2_0(l_myLayer))))))) OrElse jt(jb((jm_getZ2_0(l_myLayer2) > jm_getZP_0(l_myLayer))))))) Then

@@ -62,7 +62,7 @@ Function PopupMenuInputProcessor__new_4(ByVal p_gameKeyEventList As LongInt, ByV
     End If
     Return this_
 End Function
-Function PopupMenuInputProcessor__m_init_1__pO(ByVal this_ As LongInt, ByVal p_rectangle As LongInt) As LongInt
+Function PopupMenuInputProcessor__m_init_1__pO__xRectangle(ByVal this_ As LongInt, ByVal p_rectangle As LongInt) As LongInt
     Dim l_rectangle As LongInt = p_rectangle
     PopupMenuInputProcessor__uset_rectangle(this_, l_rectangle)
     Return 0
@@ -101,12 +101,12 @@ Function PopupMenuInputProcessor__m_processInputList_0(ByVal this_ As LongInt) A
         Dim l_gameKeyEvent As LongInt = 0
         Scope
             Dim l_index As LongInt = 0
-            Dim jfirst_N82819 As Boolean = True
+            Dim jfirst_N82909 As Boolean = True
             Do
-                If (Not jfirst_N82819) Then
+                If (Not jfirst_N82909) Then
                     l_index = ji((l_index + 1))
                 End If
-                jfirst_N82819 = False
+                jfirst_N82909 = False
                 If (Not jt(jb((l_index < l_size)))) Then
                     Exit Do
                 End If
@@ -163,7 +163,7 @@ Function PopupMenuInputProcessor__m_processMotionInputs_0(ByVal this_ As LongInt
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_processMotionInput_1__hO(this_, l_motionGestureEvent)
+        jm_processMotionInput_1__hO__xMotionGestureEvent(this_, l_motionGestureEvent)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -175,7 +175,7 @@ Function PopupMenuInputProcessor__m_processMotionInputs_0(ByVal this_ As LongInt
     Return l_lastIndex
     Return 0
 End Function
-Function PopupMenuInputProcessor__m_processMotionInput_1__pO(ByVal this_ As LongInt, ByVal p_motionGestureEvent As LongInt) As LongInt
+Function PopupMenuInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent(ByVal this_ As LongInt, ByVal p_motionGestureEvent As LongInt) As LongInt
     Dim l_motionGestureEvent As LongInt = p_motionGestureEvent
     If jt(jb((l_motionGestureEvent = 0))) Then
         jm_putF_3__hSOS(PopupMenuInputProcessor__uget_logUtil(this_), jr_str(!"Exception: Bug"), this_, jgetf_PROCESS_MOTION_INPUT(PopupMenuInputProcessor__uget_gameInputStrings(this_)))

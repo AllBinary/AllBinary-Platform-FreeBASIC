@@ -71,7 +71,7 @@ Function CountedLayerInterfaceFactoryPart__init_2(ByVal this_ As LongInt, ByVal 
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_init_2__hIO(this_, l_total, l_countedPickedUpLayerInterfaceFactory)
+    jm_init_2__hIO__xint_CountedPickedUpLayerInterfaceFactory(this_, l_total, l_countedPickedUpLayerInterfaceFactory)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -86,7 +86,7 @@ Function CountedLayerInterfaceFactoryPart__new_2(ByVal p_total As LongInt, ByVal
     End If
     Return this_
 End Function
-Function CountedLayerInterfaceFactoryPart__m_updateMeasurement_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function CountedLayerInterfaceFactoryPart__m_updateMeasurement_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_font As LongInt = jm_getFont_0(l_graphics)
     If (jexc <> 0) Then
@@ -102,17 +102,17 @@ Function CountedLayerInterfaceFactoryPart__m_updateMeasurement_1__pO(ByVal this_
     End If
     Return 0
 End Function
-Function CountedLayerInterfaceFactoryPart__m_init_2__pIO(ByVal this_ As LongInt, ByVal p_total As LongInt, ByVal p_countedPickedUpLayerInterfaceFactory As LongInt) As LongInt
+Function CountedLayerInterfaceFactoryPart__m_init_2__pIO__xint_CountedPickedUpLayerInterfaceFactory(ByVal this_ As LongInt, ByVal p_total As LongInt, ByVal p_countedPickedUpLayerInterfaceFactory As LongInt) As LongInt
     Dim l_total As LongInt = p_total
     Dim l_countedPickedUpLayerInterfaceFactory As LongInt = p_countedPickedUpLayerInterfaceFactory
-    jm_setCountedPickedUpLayerInterfaceFactory_1__hO(this_, l_countedPickedUpLayerInterfaceFactory)
+    jm_setCountedPickedUpLayerInterfaceFactory_1__hO__xCountedPickedUpLayerInterfaceFactory(this_, l_countedPickedUpLayerInterfaceFactory)
     If (jexc <> 0) Then
         Return 0
     End If
     CountedLayerInterfaceFactoryPart__uset_total(this_, l_total)
     Return 0
 End Function
-Function CountedLayerInterfaceFactoryPart__m_getInstance_4__pOIII(ByVal this_ As LongInt, ByVal p_hashtable As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt, ByVal p_z As LongInt) As LongInt
+Function CountedLayerInterfaceFactoryPart__m_getInstance_4__pOIII__xABHashtable_int_int_int(ByVal this_ As LongInt, ByVal p_hashtable As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt, ByVal p_z As LongInt) As LongInt
     Dim l_hashtable As LongInt = p_hashtable
     Dim l_x As LongInt = p_x
     Dim l_y As LongInt = p_y
@@ -122,7 +122,7 @@ Function CountedLayerInterfaceFactoryPart__m_getInstance_4__pOIII(ByVal this_ As
         If (jexc <> 0) Then
             Return 0
         End If
-        Return jm_getNextInstance_4__hOIII(jm_getCountedPickedUpLayerInterfaceFactory_0(this_), l_hashtable, l_x, l_y, l_z)
+        Return jm_getNextInstance_4__hOIII__xABHashtable_int_int_int(jm_getCountedPickedUpLayerInterfaceFactory_0(this_), l_hashtable, l_x, l_y, l_z)
     Else
         jthrow(Exception__new_1(jr_str(!"No more left. Could use a listener to automatically remove")))
         If (jexc <> 0) Then
@@ -145,15 +145,15 @@ Function CountedLayerInterfaceFactoryPart__m_setTotal_1__pI(ByVal this_ As LongI
     CountedLayerInterfaceFactoryPart__uset_myFontProcessor(this_, CountedLayerInterfaceFactoryPart__uget_updateMyFontProcessor(this_))
     Return 0
 End Function
-Function CountedLayerInterfaceFactoryPart__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function CountedLayerInterfaceFactoryPart__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
-    jm_process_1__hO(CountedLayerInterfaceFactoryPart__uget_myFontProcessor(this_), l_graphics)
+    jm_process_1__hO__xGraphics(CountedLayerInterfaceFactoryPart__uget_myFontProcessor(this_), l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function CountedLayerInterfaceFactoryPart__m_paintThreed_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function CountedLayerInterfaceFactoryPart__m_paintThreed_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Return 0
 End Function
@@ -161,7 +161,7 @@ Function CountedLayerInterfaceFactoryPart__m_getAnimationInterface_0(ByVal this_
     Return CountedLayerInterfaceFactoryPart__uget_animationInterface(this_)
     Return 0
 End Function
-Function CountedLayerInterfaceFactoryPart__m_setAnimationInterface_1__pO(ByVal this_ As LongInt, ByVal p_animationInterface As LongInt) As LongInt
+Function CountedLayerInterfaceFactoryPart__m_setAnimationInterface_1__pO__xAnimation(ByVal this_ As LongInt, ByVal p_animationInterface As LongInt) As LongInt
     Dim l_animationInterface As LongInt = p_animationInterface
     CountedLayerInterfaceFactoryPart__uset_animationInterface(this_, l_animationInterface)
     Return 0
@@ -183,7 +183,7 @@ Function CountedLayerInterfaceFactoryPart__m_getCountedPickedUpLayerInterfaceFac
     Return CountedLayerInterfaceFactoryPart__uget_countedPickedUpLayerInterfaceFactory(this_)
     Return 0
 End Function
-Function CountedLayerInterfaceFactoryPart__m_setCountedPickedUpLayerInterfaceFactory_1__pO(ByVal this_ As LongInt, ByVal p_countedPickedUpLayerInterfaceFactory As LongInt) As LongInt
+Function CountedLayerInterfaceFactoryPart__m_setCountedPickedUpLayerInterfaceFactory_1__pO__xCountedPickedUpLayerInterfaceFactory(ByVal this_ As LongInt, ByVal p_countedPickedUpLayerInterfaceFactory As LongInt) As LongInt
     Dim l_countedPickedUpLayerInterfaceFactory As LongInt = p_countedPickedUpLayerInterfaceFactory
     CountedLayerInterfaceFactoryPart__uset_countedPickedUpLayerInterfaceFactory(this_, l_countedPickedUpLayerInterfaceFactory)
     Return 0

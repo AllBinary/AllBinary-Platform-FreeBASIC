@@ -61,7 +61,7 @@ Function InputAutomationModuleConfiguration__init_2(ByVal this_ As LongInt, ByVa
         Return 0
     End If
     InputAutomationModuleConfiguration__initFields(this_)
-    jm_init_2__hOO(this_, l_abeClientInformation, l_node)
+    jm_init_2__hOO__xAbeClientInformationInterface_Node(this_, l_abeClientInformation, l_node)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -93,7 +93,7 @@ Function InputAutomationModuleConfiguration__init_3(ByVal this_ As LongInt, ByVa
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_init_1__hO(this_, l_abeClientInformation)
+    jm_init_1__hO__xAbeClientInformationInterface(this_, l_abeClientInformation)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -115,7 +115,7 @@ Function InputAutomationModuleConfiguration__init_1(ByVal this_ As LongInt, ByVa
         Return 0
     End If
     InputAutomationModuleConfiguration__initFields(this_)
-    jm_setInputAutomationModuleInterface_1__hO(this_, l_inputAutomationModuleInterface)
+    jm_setInputAutomationModuleInterface_1__hO__xInputAutomationModuleFactoryInterface(this_, l_inputAutomationModuleInterface)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -134,7 +134,7 @@ Function InputAutomationModuleConfiguration__new_1(ByVal p_inputAutomationModule
     End If
     Return this_
 End Function
-Function InputAutomationModuleConfiguration__m_init_2__pOO(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_node As LongInt) As LongInt
+Function InputAutomationModuleConfiguration__m_init_2__pOO__xAbeClientInformationInterface_Node(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_node As LongInt) As LongInt
     Dim l_abeClientInformation As LongInt = p_abeClientInformation
     Dim l_node As LongInt = p_node
     Dim l_nodeList As LongInt = jm_getChildNodes_0(l_node)
@@ -142,16 +142,16 @@ Function InputAutomationModuleConfiguration__m_init_2__pOO(ByVal this_ As LongIn
         Return 0
     End If
     If jt(jb((l_nodeList <> 0))) Then
-        Dim l_classNameNode As LongInt = DomSearchHelper__s_getNode_2__hSO(DynamicObjectData__sget_NAME(), l_nodeList)
+        Dim l_classNameNode As LongInt = DomSearchHelper__s_getNode_2__hSO__xString_NodeList(DynamicObjectData__sget_NAME(), l_nodeList)
         If (jexc <> 0) Then
             Return 0
         End If
         If jt(jb((l_classNameNode <> 0))) Then
-            jm_setClassName_1__hS(this_, DomNodeHelper__s_getTextNodeValue_1__hO(l_classNameNode))
+            jm_setClassName_1__hS(this_, DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_classNameNode))
             If (jexc <> 0) Then
                 Return 0
             End If
-            jm_init_1__hO(this_, l_abeClientInformation)
+            jm_init_1__hO__xAbeClientInformationInterface(this_, l_abeClientInformation)
             If (jexc <> 0) Then
                 Return 0
             End If
@@ -169,7 +169,7 @@ Function InputAutomationModuleConfiguration__m_init_2__pOO(ByVal this_ As LongIn
     End If
     Return 0
 End Function
-Function InputAutomationModuleConfiguration__m_init_1__pO(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt) As LongInt
+Function InputAutomationModuleConfiguration__m_init_1__pO__xAbeClientInformationInterface(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt) As LongInt
     Dim l_abeClientInformation As LongInt = p_abeClientInformation
     Do
         jm_putF_3__hSOS(InputAutomationModuleConfiguration__uget_logUtil(this_), jr_concat(jr_str(!"Name: "), InputAutomationModuleConfiguration__u_getName_0(this_)), this_, jgetf_INIT(InputAutomationModuleConfiguration__uget_commonStrings(this_)))
@@ -180,7 +180,7 @@ Function InputAutomationModuleConfiguration__m_init_1__pO(ByVal this_ As LongInt
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_setInputAutomationModuleInterface_1__hO(this_, jm_getInstance_2__hOO(jm_getInstance_0(AbeFactory__s_getInstance_0()), l_abeClientInformation, InputAutomationModuleConfiguration__u_getClassName_0(this_)))
+        jm_setInputAutomationModuleInterface_1__hO__xInputAutomationModuleFactoryInterface(this_, jm_getInstance_2__hOO(jm_getInstance_0(AbeFactory__s_getInstance_0()), l_abeClientInformation, InputAutomationModuleConfiguration__u_getClassName_0(this_)))
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -203,7 +203,7 @@ Function InputAutomationModuleConfiguration__m_init_1__pO(ByVal this_ As LongInt
     End If
     Return 0
 End Function
-Function InputAutomationModuleConfiguration__m_toDomNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function InputAutomationModuleConfiguration__m_toDomNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Dim l_node As LongInt = jm_createElement_1__hS(l_document, InputAutomationModuleData__sget_NAME())
     If (jexc <> 0) Then
@@ -213,7 +213,7 @@ Function InputAutomationModuleConfiguration__m_toDomNode_1__pO(ByVal this_ As Lo
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_appendChild_1__hO(l_node, l_classNameNode)
+    jm_appendChild_1__hO__xNode(l_node, l_classNameNode)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -250,7 +250,7 @@ Function InputAutomationModuleConfiguration__m_getInputAutomationModuleInterface
     Return InputAutomationModuleConfiguration__uget_inputAutomationModuleInterface(this_)
     Return 0
 End Function
-Function InputAutomationModuleConfiguration__m_setInputAutomationModuleInterface_1__pO(ByVal this_ As LongInt, ByVal p_inputAutomationModuleInterface As LongInt) As LongInt
+Function InputAutomationModuleConfiguration__m_setInputAutomationModuleInterface_1__pO__xInputAutomationModuleFactoryInterface(ByVal this_ As LongInt, ByVal p_inputAutomationModuleInterface As LongInt) As LongInt
     Dim l_inputAutomationModuleInterface As LongInt = p_inputAutomationModuleInterface
     jm_putF_3__hSOS(InputAutomationModuleConfiguration__uget_logUtil(this_), jr_concat(jr_str(!"InputAutomationModuleFactoryInterface : "), jr_strOf(l_inputAutomationModuleInterface)), this_, jr_str(!"setInputAutomationModuleInterface"))
     If (jexc <> 0) Then

@@ -36,7 +36,7 @@ Function PaymentProcessHelper__init_2(ByVal this_ As LongInt, ByVal p_properties
         Return 0
     End If
     PaymentProcessHelper__initFields(this_)
-    Dim l_transformInfoInterface As LongInt = TransformInfoHttpFactory__s_getInstance_2__hOO(l_propertiesHashMap, l_pageContext)
+    Dim l_transformInfoInterface As LongInt = TransformInfoHttpFactory__s_getInstance_2__hOO__xHashMap_PageContext(l_propertiesHashMap, l_pageContext)
     If (jexc <> 0) Then
         Return 0
     End If

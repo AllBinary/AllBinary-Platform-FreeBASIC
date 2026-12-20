@@ -65,11 +65,11 @@ End Function
 Function PlayerGameInputGameLayer__m_initInputProcessors_0(ByVal this_ As LongInt) As LongInt
     Return 0
 End Function
-Function PlayerGameInputGameLayer__m_processInput_1__pO(ByVal this_ As LongInt, ByVal p_myManager As LongInt) As LongInt
+Function PlayerGameInputGameLayer__m_processInput_1__pO__xAllBinaryLayerManager(ByVal this_ As LongInt, ByVal p_myManager As LongInt) As LongInt
     Dim l_myManager As LongInt = p_myManager
     Return 0
 End Function
-Function PlayerGameInputGameLayer__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function PlayerGameInputGameLayer__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Return 0
 End Function

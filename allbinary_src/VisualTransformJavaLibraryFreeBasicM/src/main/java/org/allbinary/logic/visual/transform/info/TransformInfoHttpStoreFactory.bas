@@ -60,7 +60,7 @@ Function TransformInfoHttpStoreFactory__new_0() As LongInt
     End If
     Return this_
 End Function
-Function TransformInfoHttpStoreFactory__m_getInstance_3__pOOO(ByVal this_ As LongInt, ByVal p_databaseHashMap As LongInt, ByVal p_propertiesHashMap As LongInt, ByVal p_pageContext As LongInt) As LongInt
+Function TransformInfoHttpStoreFactory__m_getInstance_3__pOOO__xHashMap_HashMap_PageContext(ByVal this_ As LongInt, ByVal p_databaseHashMap As LongInt, ByVal p_propertiesHashMap As LongInt, ByVal p_pageContext As LongInt) As LongInt
     Dim l_databaseHashMap As LongInt = p_databaseHashMap
     Dim l_propertiesHashMap As LongInt = p_propertiesHashMap
     Dim l_pageContext As LongInt = p_pageContext

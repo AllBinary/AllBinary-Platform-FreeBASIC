@@ -50,7 +50,7 @@ Function GenericModuleConfigurationJPanel__init_0(ByVal this_ As LongInt) As Lon
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setGenericProfiles_1__hO(this_, GenericProfiles__new_1(GenericProfiles__sget_DEFAULT_FILE()))
+    jm_setGenericProfiles_1__hO__xGenericProfiles(this_, GenericProfiles__new_1(GenericProfiles__sget_DEFAULT_FILE()))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -150,7 +150,7 @@ Function GenericModuleConfigurationJPanel__m_initComponents_0(ByVal this_ As Lon
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setMinimumSize_1__hO(GenericModuleConfigurationJPanel__uget_newProfileJDialog(this_), Dimension__new_2(250, 150))
+    jm_setMinimumSize_1__hO__xDimension(GenericModuleConfigurationJPanel__uget_newProfileJDialog(this_), Dimension__new_2(250, 150))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -162,7 +162,7 @@ Function GenericModuleConfigurationJPanel__m_initComponents_0(ByVal this_ As Lon
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addActionListener_1__hO(GenericModuleConfigurationJPanel__uget_okNewProfileJButton(this_), GenericModuleConfigurationJPanel_1__new_1(this_))
+    jm_addActionListener_1__hO__xActionListener(GenericModuleConfigurationJPanel__uget_okNewProfileJButton(this_), GenericModuleConfigurationJPanel_1__new_1(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -174,27 +174,27 @@ Function GenericModuleConfigurationJPanel__m_initComponents_0(ByVal this_ As Lon
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setLayout_1__hO(jm_getContentPane_0(GenericModuleConfigurationJPanel__uget_newProfileJDialog(this_)), l_newProfileJDialogLayout)
+    jm_setLayout_1__hO__xGroupLayout(jm_getContentPane_0(GenericModuleConfigurationJPanel__uget_newProfileJDialog(this_)), l_newProfileJDialogLayout)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setHorizontalGroup_1__hU(l_newProfileJDialogLayout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_newProfileJDialogLayout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addContainerGap_2__hII(jm_addGroup_1__hU(jm_createSequentialGroup_0(l_newProfileJDialogLayout), jm_addGroup_1__hU(jm_addGroup_1__hU(jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_newProfileJDialogLayout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addComponent_1__hO(jm_addGap_3__hIII(jm_createSequentialGroup_0(l_newProfileJDialogLayout), 80, 80, 80), GenericModuleConfigurationJPanel__uget_newProfileNameJLabel(this_))), jm_addComponent_4__hOUIU(jm_addGap_3__hIII(jm_createSequentialGroup_0(l_newProfileJDialogLayout), 30, 30, 30), GenericModuleConfigurationJPanel__uget_newProfileNameJTextField(this_), GroupLayout__sget_PREFERRED_SIZE(), 180, GroupLayout__sget_PREFERRED_SIZE())), jm_addComponent_1__hO(jm_addGap_3__hIII(jm_createSequentialGroup_0(l_newProfileJDialogLayout), 100, 100, 100), GenericModuleConfigurationJPanel__uget_okNewProfileJButton(this_)))), 35, Short__sget_MAX_VALUE())))
+    jm_setHorizontalGroup_1__hU(l_newProfileJDialogLayout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_newProfileJDialogLayout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addContainerGap_2__hII(jm_addGroup_1__hU(jm_createSequentialGroup_0(l_newProfileJDialogLayout), jm_addGroup_1__hU(jm_addGroup_1__hU(jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_newProfileJDialogLayout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addComponent_1__hO__xJLabel(jm_addGap_3__hIII(jm_createSequentialGroup_0(l_newProfileJDialogLayout), 80, 80, 80), GenericModuleConfigurationJPanel__uget_newProfileNameJLabel(this_))), jm_addComponent_4__hOUIU(jm_addGap_3__hIII(jm_createSequentialGroup_0(l_newProfileJDialogLayout), 30, 30, 30), GenericModuleConfigurationJPanel__uget_newProfileNameJTextField(this_), GroupLayout__sget_PREFERRED_SIZE(), 180, GroupLayout__sget_PREFERRED_SIZE())), jm_addComponent_1__hO__xJButton(jm_addGap_3__hIII(jm_createSequentialGroup_0(l_newProfileJDialogLayout), 100, 100, 100), GenericModuleConfigurationJPanel__uget_okNewProfileJButton(this_)))), 35, Short__sget_MAX_VALUE())))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setVerticalGroup_1__hU(l_newProfileJDialogLayout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_newProfileJDialogLayout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addComponent_1__hO(jm_addGap_3__hIII(jm_addComponent_4__hOUUU(jm_addGap_3__hIII(jm_addComponent_1__hO(jm_addGap_3__hIII(jm_createSequentialGroup_0(l_newProfileJDialogLayout), 10, 10, 10), GenericModuleConfigurationJPanel__uget_newProfileNameJLabel(this_)), 16, 16, 16), GenericModuleConfigurationJPanel__uget_newProfileNameJTextField(this_), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE()), 20, 20, 20), GenericModuleConfigurationJPanel__uget_okNewProfileJButton(this_))))
+    jm_setVerticalGroup_1__hU(l_newProfileJDialogLayout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_newProfileJDialogLayout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addComponent_1__hO__xJButton(jm_addGap_3__hIII(jm_addComponent_4__hOUUU(jm_addGap_3__hIII(jm_addComponent_1__hO__xJLabel(jm_addGap_3__hIII(jm_createSequentialGroup_0(l_newProfileJDialogLayout), 10, 10, 10), GenericModuleConfigurationJPanel__uget_newProfileNameJLabel(this_)), 16, 16, 16), GenericModuleConfigurationJPanel__uget_newProfileNameJTextField(this_), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE()), 20, 20, 20), GenericModuleConfigurationJPanel__uget_okNewProfileJButton(this_))))
     If (jexc <> 0) Then
         Return 0
     End If
-    GenericModuleConfigurationJPanel__u_setLayout_1__hO(this_, GridLayout__new_2(1, 0))
+    GenericModuleConfigurationJPanel__u_setLayout_1__hO__xGridLayout(this_, GridLayout__new_2(1, 0))
     If (jexc <> 0) Then
         Return 0
     End If
-    GenericModuleConfigurationJPanel__u_setMinimumSize_1__hO(this_, Dimension__new_2(400, 300))
+    GenericModuleConfigurationJPanel__u_setMinimumSize_1__hO__xDimension(this_, Dimension__new_2(400, 300))
     If (jexc <> 0) Then
         Return 0
     End If
-    GenericModuleConfigurationJPanel__u_setPreferredSize_1__hO(this_, Dimension__new_2(700, 700))
+    GenericModuleConfigurationJPanel__u_setPreferredSize_1__hO__xDimension(this_, Dimension__new_2(700, 700))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -202,19 +202,19 @@ Function GenericModuleConfigurationJPanel__m_initComponents_0(ByVal this_ As Lon
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setMinimumSize_1__hO(GenericModuleConfigurationJPanel__uget_genericJTabbedPane(this_), Dimension__new_2(800, 600))
+    jm_setMinimumSize_1__hO__xDimension(GenericModuleConfigurationJPanel__uget_genericJTabbedPane(this_), Dimension__new_2(800, 600))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setMinimumSize_1__hO(GenericModuleConfigurationJPanel__uget_genericProfilesJPanel(this_), Dimension__new_2(400, 300))
+    jm_setMinimumSize_1__hO__xDimension(GenericModuleConfigurationJPanel__uget_genericProfilesJPanel(this_), Dimension__new_2(400, 300))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setPreferredSize_1__hO(GenericModuleConfigurationJPanel__uget_genericProfilesJPanel(this_), Dimension__new_2(0, 0))
+    jm_setPreferredSize_1__hO__xDimension(GenericModuleConfigurationJPanel__uget_genericProfilesJPanel(this_), Dimension__new_2(0, 0))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addListSelectionListener_1__hO(GenericModuleConfigurationJPanel__uget_genericProfilesJList(this_), GenericModuleConfigurationJPanel_2__new_1(this_))
+    jm_addListSelectionListener_1__hO__xListSelectionListener(GenericModuleConfigurationJPanel__uget_genericProfilesJList(this_), GenericModuleConfigurationJPanel_2__new_1(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -230,7 +230,7 @@ Function GenericModuleConfigurationJPanel__m_initComponents_0(ByVal this_ As Lon
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addActionListener_1__hO(GenericModuleConfigurationJPanel__uget_newProfileJButton(this_), GenericModuleConfigurationJPanel_3__new_1(this_))
+    jm_addActionListener_1__hO__xActionListener(GenericModuleConfigurationJPanel__uget_newProfileJButton(this_), GenericModuleConfigurationJPanel_3__new_1(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -242,11 +242,11 @@ Function GenericModuleConfigurationJPanel__m_initComponents_0(ByVal this_ As Lon
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addActionListener_1__hO(GenericModuleConfigurationJPanel__uget_deleteProfileJButton(this_), GenericModuleConfigurationJPanel_4__new_1(this_))
+    jm_addActionListener_1__hO__xActionListener(GenericModuleConfigurationJPanel__uget_deleteProfileJButton(this_), GenericModuleConfigurationJPanel_4__new_1(this_))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setPreferredSize_1__hO(GenericModuleConfigurationJPanel__uget_jPanel1(this_), Dimension__new_2(1000, 100))
+    jm_setPreferredSize_1__hO__xDimension(GenericModuleConfigurationJPanel__uget_jPanel1(this_), Dimension__new_2(1000, 100))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -262,11 +262,11 @@ Function GenericModuleConfigurationJPanel__m_initComponents_0(ByVal this_ As Lon
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setMargin_1__hO(GenericModuleConfigurationJPanel__uget_screenCaptureJRadioButton(this_), Insets__new_4(0, 0, 0, 0))
+    jm_setMargin_1__hO__xInsets(GenericModuleConfigurationJPanel__uget_screenCaptureJRadioButton(this_), Insets__new_4(0, 0, 0, 0))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addActionListener_1__hO(GenericModuleConfigurationJPanel__uget_screenCaptureJRadioButton(this_), GenericModuleConfigurationJPanel_5__new_1(this_))
+    jm_addActionListener_1__hO__xActionListener(GenericModuleConfigurationJPanel__uget_screenCaptureJRadioButton(this_), GenericModuleConfigurationJPanel_5__new_1(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -290,11 +290,11 @@ Function GenericModuleConfigurationJPanel__m_initComponents_0(ByVal this_ As Lon
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setMargin_1__hO(GenericModuleConfigurationJPanel__uget_savedCaptureJRadioButton(this_), Insets__new_4(0, 0, 0, 0))
+    jm_setMargin_1__hO__xInsets(GenericModuleConfigurationJPanel__uget_savedCaptureJRadioButton(this_), Insets__new_4(0, 0, 0, 0))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addActionListener_1__hO(GenericModuleConfigurationJPanel__uget_savedCaptureJRadioButton(this_), GenericModuleConfigurationJPanel_6__new_1(this_))
+    jm_addActionListener_1__hO__xActionListener(GenericModuleConfigurationJPanel__uget_savedCaptureJRadioButton(this_), GenericModuleConfigurationJPanel_6__new_1(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -310,11 +310,11 @@ Function GenericModuleConfigurationJPanel__m_initComponents_0(ByVal this_ As Lon
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setMargin_1__hO(GenericModuleConfigurationJPanel__uget_captureMotionAnalysisJCheckBox(this_), Insets__new_4(0, 0, 0, 0))
+    jm_setMargin_1__hO__xInsets(GenericModuleConfigurationJPanel__uget_captureMotionAnalysisJCheckBox(this_), Insets__new_4(0, 0, 0, 0))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addActionListener_1__hO(GenericModuleConfigurationJPanel__uget_captureMotionAnalysisJCheckBox(this_), GenericModuleConfigurationJPanel_7__new_1(this_))
+    jm_addActionListener_1__hO__xActionListener(GenericModuleConfigurationJPanel__uget_captureMotionAnalysisJCheckBox(this_), GenericModuleConfigurationJPanel_7__new_1(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -330,11 +330,11 @@ Function GenericModuleConfigurationJPanel__m_initComponents_0(ByVal this_ As Lon
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setMargin_1__hO(GenericModuleConfigurationJPanel__uget_captureComparisonJCheckBox(this_), Insets__new_4(0, 0, 0, 0))
+    jm_setMargin_1__hO__xInsets(GenericModuleConfigurationJPanel__uget_captureComparisonJCheckBox(this_), Insets__new_4(0, 0, 0, 0))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addActionListener_1__hO(GenericModuleConfigurationJPanel__uget_captureComparisonJCheckBox(this_), GenericModuleConfigurationJPanel_8__new_1(this_))
+    jm_addActionListener_1__hO__xActionListener(GenericModuleConfigurationJPanel__uget_captureComparisonJCheckBox(this_), GenericModuleConfigurationJPanel_8__new_1(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -350,15 +350,15 @@ Function GenericModuleConfigurationJPanel__m_initComponents_0(ByVal this_ As Lon
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setLayout_1__hO(GenericModuleConfigurationJPanel__uget_jPanel1(this_), l_jPanel1Layout)
+    jm_setLayout_1__hO__xGroupLayout(GenericModuleConfigurationJPanel__uget_jPanel1(this_), l_jPanel1Layout)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setHorizontalGroup_1__hU(l_jPanel1Layout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_jPanel1Layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addContainerGap_2__hII(jm_addGroup_1__hU(jm_createSequentialGroup_0(l_jPanel1Layout), jm_addComponent_1__hO(jm_addComponent_1__hO(jm_addComponent_1__hO(jm_addComponent_1__hO(jm_addComponent_1__hO(jm_addComponent_1__hO(jm_addComponent_1__hO(jm_createParallelGroup_1__hU(l_jPanel1Layout, jgetf_LEADING(GroupLayout__sget_Alignment())), GenericModuleConfigurationJPanel__uget_screenCaptureJRadioButton(this_)), GenericModuleConfigurationJPanel__uget_jLabel1(this_)), GenericModuleConfigurationJPanel__uget_jLabel2(this_)), GenericModuleConfigurationJPanel__uget_savedCaptureJRadioButton(this_)), GenericModuleConfigurationJPanel__uget_captureMotionAnalysisJCheckBox(this_)), GenericModuleConfigurationJPanel__uget_captureComparisonJCheckBox(this_)), GenericModuleConfigurationJPanel__uget_jLabel3(this_))), 22, Short__sget_MAX_VALUE())))
+    jm_setHorizontalGroup_1__hU(l_jPanel1Layout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_jPanel1Layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addContainerGap_2__hII(jm_addGroup_1__hU(jm_createSequentialGroup_0(l_jPanel1Layout), jm_addComponent_1__hO__xJLabel(jm_addComponent_1__hO__xJCheckBox(jm_addComponent_1__hO__xJCheckBox(jm_addComponent_1__hO__xJRadioButton(jm_addComponent_1__hO__xJLabel(jm_addComponent_1__hO__xJLabel(jm_addComponent_1__hO__xJRadioButton(jm_createParallelGroup_1__hU(l_jPanel1Layout, jgetf_LEADING(GroupLayout__sget_Alignment())), GenericModuleConfigurationJPanel__uget_screenCaptureJRadioButton(this_)), GenericModuleConfigurationJPanel__uget_jLabel1(this_)), GenericModuleConfigurationJPanel__uget_jLabel2(this_)), GenericModuleConfigurationJPanel__uget_savedCaptureJRadioButton(this_)), GenericModuleConfigurationJPanel__uget_captureMotionAnalysisJCheckBox(this_)), GenericModuleConfigurationJPanel__uget_captureComparisonJCheckBox(this_)), GenericModuleConfigurationJPanel__uget_jLabel3(this_))), 22, Short__sget_MAX_VALUE())))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setVerticalGroup_1__hU(l_jPanel1Layout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_jPanel1Layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addContainerGap_2__hII(jm_addComponent_1__hO(jm_addPreferredGap_1__hU(jm_addComponent_1__hO(jm_addGap_3__hIII(jm_addComponent_1__hO(jm_addPreferredGap_1__hU(jm_addComponent_1__hO(jm_addPreferredGap_1__hU(jm_addComponent_1__hO(jm_addGap_3__hIII(jm_addComponent_1__hO(jm_addPreferredGap_1__hU(jm_addComponent_1__hO(jm_createSequentialGroup_0(l_jPanel1Layout), GenericModuleConfigurationJPanel__uget_jLabel1(this_)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), GenericModuleConfigurationJPanel__uget_jLabel2(this_)), 7, 7, 7), GenericModuleConfigurationJPanel__uget_screenCaptureJRadioButton(this_)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), GenericModuleConfigurationJPanel__uget_savedCaptureJRadioButton(this_)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), GenericModuleConfigurationJPanel__uget_jLabel3(this_)), 7, 7, 7), GenericModuleConfigurationJPanel__uget_captureComparisonJCheckBox(this_)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), GenericModuleConfigurationJPanel__uget_captureMotionAnalysisJCheckBox(this_)), 106, Short__sget_MAX_VALUE())))
+    jm_setVerticalGroup_1__hU(l_jPanel1Layout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_jPanel1Layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addContainerGap_2__hII(jm_addComponent_1__hO__xJCheckBox(jm_addPreferredGap_1__hU(jm_addComponent_1__hO__xJCheckBox(jm_addGap_3__hIII(jm_addComponent_1__hO__xJLabel(jm_addPreferredGap_1__hU(jm_addComponent_1__hO__xJRadioButton(jm_addPreferredGap_1__hU(jm_addComponent_1__hO__xJRadioButton(jm_addGap_3__hIII(jm_addComponent_1__hO__xJLabel(jm_addPreferredGap_1__hU(jm_addComponent_1__hO__xJLabel(jm_createSequentialGroup_0(l_jPanel1Layout), GenericModuleConfigurationJPanel__uget_jLabel1(this_)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), GenericModuleConfigurationJPanel__uget_jLabel2(this_)), 7, 7, 7), GenericModuleConfigurationJPanel__uget_screenCaptureJRadioButton(this_)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), GenericModuleConfigurationJPanel__uget_savedCaptureJRadioButton(this_)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), GenericModuleConfigurationJPanel__uget_jLabel3(this_)), 7, 7, 7), GenericModuleConfigurationJPanel__uget_captureComparisonJCheckBox(this_)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), GenericModuleConfigurationJPanel__uget_captureMotionAnalysisJCheckBox(this_)), 106, Short__sget_MAX_VALUE())))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -366,19 +366,19 @@ Function GenericModuleConfigurationJPanel__m_initComponents_0(ByVal this_ As Lon
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setLayout_1__hO(GenericModuleConfigurationJPanel__uget_genericProfilesJPanel(this_), l_genericProfilesJPanelLayout)
+    jm_setLayout_1__hO__xGroupLayout(GenericModuleConfigurationJPanel__uget_genericProfilesJPanel(this_), l_genericProfilesJPanelLayout)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setHorizontalGroup_1__hU(l_genericProfilesJPanelLayout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_genericProfilesJPanelLayout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addContainerGap_0(jm_addGroup_1__hU(jm_createSequentialGroup_0(l_genericProfilesJPanelLayout), jm_addGroup_1__hU(jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_genericProfilesJPanelLayout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addComponent_1__hO(jm_addPreferredGap_1__hU(jm_addComponent_1__hO(jm_createSequentialGroup_0(l_genericProfilesJPanelLayout), GenericModuleConfigurationJPanel__uget_newProfileJButton(this_)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), GenericModuleConfigurationJPanel__uget_deleteProfileJButton(this_))), jm_addComponent_4__hOUII(jm_addPreferredGap_1__hU(jm_addComponent_4__hOUUU(jm_createSequentialGroup_0(l_genericProfilesJPanelLayout), GenericModuleConfigurationJPanel__uget_genericProfilesJScrollPane(this_), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE()), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), GenericModuleConfigurationJPanel__uget_jPanel1(this_), GroupLayout__sget_DEFAULT_SIZE(), 119, Short__sget_MAX_VALUE()))))))
+    jm_setHorizontalGroup_1__hU(l_genericProfilesJPanelLayout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_genericProfilesJPanelLayout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addContainerGap_0(jm_addGroup_1__hU(jm_createSequentialGroup_0(l_genericProfilesJPanelLayout), jm_addGroup_1__hU(jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_genericProfilesJPanelLayout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addComponent_1__hO__xJButton(jm_addPreferredGap_1__hU(jm_addComponent_1__hO__xJButton(jm_createSequentialGroup_0(l_genericProfilesJPanelLayout), GenericModuleConfigurationJPanel__uget_newProfileJButton(this_)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), GenericModuleConfigurationJPanel__uget_deleteProfileJButton(this_))), jm_addComponent_4__hOUII(jm_addPreferredGap_1__hU(jm_addComponent_4__hOUUU(jm_createSequentialGroup_0(l_genericProfilesJPanelLayout), GenericModuleConfigurationJPanel__uget_genericProfilesJScrollPane(this_), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE()), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), GenericModuleConfigurationJPanel__uget_jPanel1(this_), GroupLayout__sget_DEFAULT_SIZE(), 119, Short__sget_MAX_VALUE()))))))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setVerticalGroup_1__hU(l_genericProfilesJPanelLayout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_genericProfilesJPanelLayout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addGroup_1__hU(jm_addPreferredGap_1__hU(jm_addGroup_1__hU(jm_createSequentialGroup_0(l_genericProfilesJPanelLayout), jm_addComponent_1__hO(jm_addComponent_1__hO(jm_createParallelGroup_1__hU(l_genericProfilesJPanelLayout, jgetf_BASELINE(GroupLayout__sget_Alignment())), GenericModuleConfigurationJPanel__uget_newProfileJButton(this_)), GenericModuleConfigurationJPanel__uget_deleteProfileJButton(this_))), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), jm_addComponent_4__hOUII(jm_addComponent_4__hOUII(jm_createParallelGroup_1__hU(l_genericProfilesJPanelLayout, jgetf_LEADING(GroupLayout__sget_Alignment())), GenericModuleConfigurationJPanel__uget_jPanel1(this_), GroupLayout__sget_DEFAULT_SIZE(), 246, Short__sget_MAX_VALUE()), GenericModuleConfigurationJPanel__uget_genericProfilesJScrollPane(this_), GroupLayout__sget_DEFAULT_SIZE(), 246, Short__sget_MAX_VALUE()))))
+    jm_setVerticalGroup_1__hU(l_genericProfilesJPanelLayout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_genericProfilesJPanelLayout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addGroup_1__hU(jm_addPreferredGap_1__hU(jm_addGroup_1__hU(jm_createSequentialGroup_0(l_genericProfilesJPanelLayout), jm_addComponent_1__hO__xJButton(jm_addComponent_1__hO__xJButton(jm_createParallelGroup_1__hU(l_genericProfilesJPanelLayout, jgetf_BASELINE(GroupLayout__sget_Alignment())), GenericModuleConfigurationJPanel__uget_newProfileJButton(this_)), GenericModuleConfigurationJPanel__uget_deleteProfileJButton(this_))), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), jm_addComponent_4__hOUII(jm_addComponent_4__hOUII(jm_createParallelGroup_1__hU(l_genericProfilesJPanelLayout, jgetf_LEADING(GroupLayout__sget_Alignment())), GenericModuleConfigurationJPanel__uget_jPanel1(this_), GroupLayout__sget_DEFAULT_SIZE(), 246, Short__sget_MAX_VALUE()), GenericModuleConfigurationJPanel__uget_genericProfilesJScrollPane(this_), GroupLayout__sget_DEFAULT_SIZE(), 246, Short__sget_MAX_VALUE()))))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addTab_2__hSO(GenericModuleConfigurationJPanel__uget_genericJTabbedPane(this_), jr_str(!"Profiles"), GenericModuleConfigurationJPanel__uget_genericProfilesJPanel(this_))
+    jm_addTab_2__hSO__xString_JPanel(GenericModuleConfigurationJPanel__uget_genericJTabbedPane(this_), jr_str(!"Profiles"), GenericModuleConfigurationJPanel__uget_genericProfilesJPanel(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -386,7 +386,7 @@ Function GenericModuleConfigurationJPanel__m_initComponents_0(ByVal this_ As Lon
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setLayout_1__hO(GenericModuleConfigurationJPanel__uget_blankGenericProfileActionsJPanel(this_), l_blankGenericProfileActionsJPanelLayout)
+    jm_setLayout_1__hO__xGroupLayout(GenericModuleConfigurationJPanel__uget_blankGenericProfileActionsJPanel(this_), l_blankGenericProfileActionsJPanelLayout)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -398,7 +398,7 @@ Function GenericModuleConfigurationJPanel__m_initComponents_0(ByVal this_ As Lon
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addTab_2__hSO(GenericModuleConfigurationJPanel__uget_genericJTabbedPane(this_), jr_str(!"Actions"), GenericModuleConfigurationJPanel__uget_blankGenericProfileActionsJPanel(this_))
+    jm_addTab_2__hSO__xString_JPanel(GenericModuleConfigurationJPanel__uget_genericJTabbedPane(this_), jr_str(!"Actions"), GenericModuleConfigurationJPanel__uget_blankGenericProfileActionsJPanel(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -408,7 +408,7 @@ Function GenericModuleConfigurationJPanel__m_initComponents_0(ByVal this_ As Lon
     End If
     Return 0
 End Function
-Function GenericModuleConfigurationJPanel__m_savedCaptureJRadioButtonActionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function GenericModuleConfigurationJPanel__m_savedCaptureJRadioButtonActionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     Do
         If jt(jm_isSelected_0(GenericModuleConfigurationJPanel__uget_savedCaptureJRadioButton(this_))) Then
@@ -448,7 +448,7 @@ Function GenericModuleConfigurationJPanel__m_savedCaptureJRadioButtonActionPerfo
     End If
     Return 0
 End Function
-Function GenericModuleConfigurationJPanel__m_screenCaptureJRadioButtonActionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function GenericModuleConfigurationJPanel__m_screenCaptureJRadioButtonActionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     Do
         If jt(jm_isSelected_0(GenericModuleConfigurationJPanel__uget_screenCaptureJRadioButton(this_))) Then
@@ -488,7 +488,7 @@ Function GenericModuleConfigurationJPanel__m_screenCaptureJRadioButtonActionPerf
     End If
     Return 0
 End Function
-Function GenericModuleConfigurationJPanel__m_captureMotionAnalysisJCheckBoxActionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function GenericModuleConfigurationJPanel__m_captureMotionAnalysisJCheckBoxActionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     Do
         If jt(jm_isSelected_0(GenericModuleConfigurationJPanel__uget_captureMotionAnalysisJCheckBox(this_))) Then
@@ -521,7 +521,7 @@ Function GenericModuleConfigurationJPanel__m_captureMotionAnalysisJCheckBoxActio
     End If
     Return 0
 End Function
-Function GenericModuleConfigurationJPanel__m_captureComparisonJCheckBoxActionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function GenericModuleConfigurationJPanel__m_captureComparisonJCheckBoxActionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     Do
         If jt(jm_isSelected_0(GenericModuleConfigurationJPanel__uget_captureComparisonJCheckBox(this_))) Then
@@ -569,7 +569,7 @@ Function GenericModuleConfigurationJPanel__m_updateProfileUI_1__pS(ByVal this_ A
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_setGenericProfileActions_1__hO(jm_getSelectedGenericProfile_0(this_), GenericProfileActions__new_2(l_genericProfileActionsJPanel, l_profileNameString))
+        jm_setGenericProfileActions_1__hO__xGenericProfileActions(jm_getSelectedGenericProfile_0(this_), GenericProfileActions__new_2(l_genericProfileActionsJPanel, l_profileNameString))
         If (jexc <> 0) Then
             Return 0
         End If
@@ -619,7 +619,7 @@ Function GenericModuleConfigurationJPanel__m_selectFirstElement_0(ByVal this_ As
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_updateProfileUI_1__hO(this_, jm_getElementAt_1__hI(jm_getModel_0(GenericModuleConfigurationJPanel__uget_genericProfilesJList(this_)), 0))
+        jm_updateProfileUI_1__hO__xString(this_, jm_getElementAt_1__hI(jm_getModel_0(GenericModuleConfigurationJPanel__uget_genericProfilesJList(this_)), 0))
         If (jexc <> 0) Then
             Return 0
         End If
@@ -661,12 +661,12 @@ Function GenericModuleConfigurationJPanel__m_updateProfileOptions_0(ByVal this_ 
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N80495 As Boolean = True
+        Dim jfirst_N80597 As Boolean = True
         Do
-            If (Not jfirst_N80495) Then
+            If (Not jfirst_N80597) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N80495 = False
+            jfirst_N80597 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -740,7 +740,7 @@ Function GenericModuleConfigurationJPanel__m_getBlankGenericProfileActionsJPanel
     Return GenericModuleConfigurationJPanel__uget_blankGenericProfileActionsJPanel(this_)
     Return 0
 End Function
-Function GenericModuleConfigurationJPanel__m_setBlankGenericProfileActionsJPanel_1__pO(ByVal this_ As LongInt, ByVal p_blankGenericProfileActionsJPanel As LongInt) As LongInt
+Function GenericModuleConfigurationJPanel__m_setBlankGenericProfileActionsJPanel_1__pO__xJPanel(ByVal this_ As LongInt, ByVal p_blankGenericProfileActionsJPanel As LongInt) As LongInt
     Dim l_blankGenericProfileActionsJPanel As LongInt = p_blankGenericProfileActionsJPanel
     GenericModuleConfigurationJPanel__uset_blankGenericProfileActionsJPanel(this_, l_blankGenericProfileActionsJPanel)
     Return 0
@@ -749,7 +749,7 @@ Function GenericModuleConfigurationJPanel__m_getGenericProfiles_0(ByVal this_ As
     Return GenericModuleConfigurationJPanel__uget_genericProfiles(this_)
     Return 0
 End Function
-Function GenericModuleConfigurationJPanel__m_setGenericProfiles_1__pO(ByVal this_ As LongInt, ByVal p_genericProfiles As LongInt) As LongInt
+Function GenericModuleConfigurationJPanel__m_setGenericProfiles_1__pO__xGenericProfiles(ByVal this_ As LongInt, ByVal p_genericProfiles As LongInt) As LongInt
     Dim l_genericProfiles As LongInt = p_genericProfiles
     GenericModuleConfigurationJPanel__uset_genericProfiles(this_, l_genericProfiles)
     Return 0
@@ -758,12 +758,12 @@ Function GenericModuleConfigurationJPanel__m_getSelectedGenericProfile_0(ByVal t
     Return GenericModuleConfigurationJPanel__uget_selectedGenericProfile(this_)
     Return 0
 End Function
-Function GenericModuleConfigurationJPanel__m_setSelectedGenericProfile_1__pO(ByVal this_ As LongInt, ByVal p_selectedGenericProfile As LongInt) As LongInt
+Function GenericModuleConfigurationJPanel__m_setSelectedGenericProfile_1__pO__xGenericProfile(ByVal this_ As LongInt, ByVal p_selectedGenericProfile As LongInt) As LongInt
     Dim l_selectedGenericProfile As LongInt = p_selectedGenericProfile
     GenericModuleConfigurationJPanel__uset_selectedGenericProfile(this_, l_selectedGenericProfile)
     Return 0
 End Function
-Function GenericModuleConfigurationJPanel__m_genericProfilesJListValueChanged_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function GenericModuleConfigurationJPanel__m_genericProfilesJListValueChanged_1__pO__xListSelectionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     Do
         Dim l_profileNameString As LongInt = jm_getSelectedValue_0(GenericModuleConfigurationJPanel__uget_genericProfilesJList(this_))
@@ -789,7 +789,7 @@ Function GenericModuleConfigurationJPanel__m_genericProfilesJListValueChanged_1_
     End If
     Return 0
 End Function
-Function GenericModuleConfigurationJPanel__m_deleteProfileJButtonActionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function GenericModuleConfigurationJPanel__m_deleteProfileJButtonActionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     Do
         Dim l_anyType As LongInt = jm_getSelectedValues_0(GenericModuleConfigurationJPanel__uget_genericProfilesJList(this_))
@@ -798,12 +798,12 @@ Function GenericModuleConfigurationJPanel__m_deleteProfileJButtonActionPerformed
         End If
         Scope
             Dim l_index As LongInt = 0
-            Dim jfirst_N82028 As Boolean = True
+            Dim jfirst_N82130 As Boolean = True
             Do
-                If (Not jfirst_N82028) Then
+                If (Not jfirst_N82130) Then
                     l_index = ji((l_index + 1))
                 End If
-                jfirst_N82028 = False
+                jfirst_N82130 = False
                 If (Not jt(jb((l_index < jr_alen(l_anyType))))) Then
                     Exit Do
                 End If
@@ -839,7 +839,7 @@ Function GenericModuleConfigurationJPanel__m_deleteProfileJButtonActionPerformed
     End If
     Return 0
 End Function
-Function GenericModuleConfigurationJPanel__m_okNewProfileJButtonActionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function GenericModuleConfigurationJPanel__m_okNewProfileJButtonActionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     Do
         Dim l_newProfileName As LongInt = jm_getText_0(GenericModuleConfigurationJPanel__uget_newProfileNameJTextField(this_))
@@ -881,7 +881,7 @@ Function GenericModuleConfigurationJPanel__m_okNewProfileJButtonActionPerformed_
     End If
     Return 0
 End Function
-Function GenericModuleConfigurationJPanel__m_newProfileJButtonActionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function GenericModuleConfigurationJPanel__m_newProfileJButtonActionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     jm_setVisible_1__hZ(GenericModuleConfigurationJPanel__uget_newProfileJDialog(this_), 1)
     If (jexc <> 0) Then
@@ -911,9 +911,9 @@ Function GenericModuleConfigurationJPanel_1__new_1(ByVal p_jouter As LongInt) As
     End If
     Return this_
 End Function
-Function GenericModuleConfigurationJPanel_1__m_actionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function GenericModuleConfigurationJPanel_1__m_actionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
-    GenericModuleConfigurationJPanel_1__u_okNewProfileJButtonActionPerformed_1__hU(this_, l_evt)
+    GenericModuleConfigurationJPanel_1__u_okNewProfileJButtonActionPerformed_1__hU__xActionEvent(this_, l_evt)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -941,9 +941,9 @@ Function GenericModuleConfigurationJPanel_2__new_1(ByVal p_jouter As LongInt) As
     End If
     Return this_
 End Function
-Function GenericModuleConfigurationJPanel_2__m_valueChanged_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function GenericModuleConfigurationJPanel_2__m_valueChanged_1__pO__xListSelectionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
-    GenericModuleConfigurationJPanel_2__u_genericProfilesJListValueChanged_1__hU(this_, l_evt)
+    GenericModuleConfigurationJPanel_2__u_genericProfilesJListValueChanged_1__hU__xActionEvent(this_, l_evt)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -971,9 +971,9 @@ Function GenericModuleConfigurationJPanel_3__new_1(ByVal p_jouter As LongInt) As
     End If
     Return this_
 End Function
-Function GenericModuleConfigurationJPanel_3__m_actionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function GenericModuleConfigurationJPanel_3__m_actionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
-    GenericModuleConfigurationJPanel_3__u_newProfileJButtonActionPerformed_1__hU(this_, l_evt)
+    GenericModuleConfigurationJPanel_3__u_newProfileJButtonActionPerformed_1__hU__xActionEvent(this_, l_evt)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -1001,9 +1001,9 @@ Function GenericModuleConfigurationJPanel_4__new_1(ByVal p_jouter As LongInt) As
     End If
     Return this_
 End Function
-Function GenericModuleConfigurationJPanel_4__m_actionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function GenericModuleConfigurationJPanel_4__m_actionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
-    GenericModuleConfigurationJPanel_4__u_deleteProfileJButtonActionPerformed_1__hU(this_, l_evt)
+    GenericModuleConfigurationJPanel_4__u_deleteProfileJButtonActionPerformed_1__hU__xActionEvent(this_, l_evt)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -1031,9 +1031,9 @@ Function GenericModuleConfigurationJPanel_5__new_1(ByVal p_jouter As LongInt) As
     End If
     Return this_
 End Function
-Function GenericModuleConfigurationJPanel_5__m_actionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function GenericModuleConfigurationJPanel_5__m_actionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
-    GenericModuleConfigurationJPanel_5__u_screenCaptureJRadioButtonActionPerformed_1__hU(this_, l_evt)
+    GenericModuleConfigurationJPanel_5__u_screenCaptureJRadioButtonActionPerformed_1__hU__xActionEvent(this_, l_evt)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -1061,9 +1061,9 @@ Function GenericModuleConfigurationJPanel_6__new_1(ByVal p_jouter As LongInt) As
     End If
     Return this_
 End Function
-Function GenericModuleConfigurationJPanel_6__m_actionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function GenericModuleConfigurationJPanel_6__m_actionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
-    GenericModuleConfigurationJPanel_6__u_savedCaptureJRadioButtonActionPerformed_1__hU(this_, l_evt)
+    GenericModuleConfigurationJPanel_6__u_savedCaptureJRadioButtonActionPerformed_1__hU__xActionEvent(this_, l_evt)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -1091,9 +1091,9 @@ Function GenericModuleConfigurationJPanel_7__new_1(ByVal p_jouter As LongInt) As
     End If
     Return this_
 End Function
-Function GenericModuleConfigurationJPanel_7__m_actionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function GenericModuleConfigurationJPanel_7__m_actionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
-    GenericModuleConfigurationJPanel_7__u_captureMotionAnalysisJCheckBoxActionPerformed_1__hU(this_, l_evt)
+    GenericModuleConfigurationJPanel_7__u_captureMotionAnalysisJCheckBoxActionPerformed_1__hU__xActionEvent(this_, l_evt)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -1121,9 +1121,9 @@ Function GenericModuleConfigurationJPanel_8__new_1(ByVal p_jouter As LongInt) As
     End If
     Return this_
 End Function
-Function GenericModuleConfigurationJPanel_8__m_actionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function GenericModuleConfigurationJPanel_8__m_actionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
-    GenericModuleConfigurationJPanel_8__u_captureComparisonJCheckBoxActionPerformed_1__hU(this_, l_evt)
+    GenericModuleConfigurationJPanel_8__u_captureComparisonJCheckBoxActionPerformed_1__hU__xActionEvent(this_, l_evt)
     If (jexc <> 0) Then
         Return 0
     End If

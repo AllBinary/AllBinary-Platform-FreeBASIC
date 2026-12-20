@@ -47,9 +47,9 @@ Function UpdateMyFontProcessor__new_1(ByVal p_keyValueDrawCharArray As LongInt) 
     End If
     Return this_
 End Function
-Function UpdateMyFontProcessor__m_process_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function UpdateMyFontProcessor__m_process_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
-    jm_updateMeasurement_1__hO(UpdateMyFontProcessor__uget_updateMeasurementProcessor(this_), l_graphics)
+    jm_updateMeasurement_1__hO__xGraphics(UpdateMyFontProcessor__uget_updateMeasurementProcessor(this_), l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If

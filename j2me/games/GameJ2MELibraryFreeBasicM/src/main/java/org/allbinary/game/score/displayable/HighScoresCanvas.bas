@@ -117,7 +117,7 @@ Function HighScoresCanvas__init_6(ByVal this_ As LongInt, ByVal p_commandListene
             Return 0
         End If
     End If
-    jm_runTask_1__hO(SecondaryThreadPool__s_getInstance_0(), HighScoreRunnable__new_1(this_))
+    jm_runTask_1__hO__xHighScoreRunnable(SecondaryThreadPool__s_getInstance_0(), HighScoreRunnable__new_1(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -132,7 +132,7 @@ Function HighScoresCanvas__new_6(ByVal p_commandListener As LongInt, ByVal p_all
     End If
     Return this_
 End Function
-Function HighScoresCanvas__m_initCommands_1__pO(ByVal this_ As LongInt, ByVal p_cmdListener As LongInt) As LongInt
+Function HighScoresCanvas__m_initCommands_1__pO__xCommandListener(ByVal this_ As LongInt, ByVal p_cmdListener As LongInt) As LongInt
     Dim l_cmdListener As LongInt = p_cmdListener
     jm_removeAllCommands_0(this_)
     If (jexc <> 0) Then
@@ -142,7 +142,7 @@ Function HighScoresCanvas__m_initCommands_1__pO(ByVal this_ As LongInt, ByVal p_
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setCommandListener_1__hO(this_, l_cmdListener)
+    jm_setCommandListener_1__hO__xCommandListener(this_, l_cmdListener)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -170,23 +170,23 @@ Function HighScoresCanvas__m_close_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function HighScoresCanvas__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function HighScoresCanvas__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
-    jm_paint_1__hO(HighScoresCanvas__uget_colorFillPaintable(this_), l_graphics)
+    jm_paint_1__hO__xGraphics(HighScoresCanvas__uget_colorFillPaintable(this_), l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_paint_1__hO(HighScoresCanvas__uget_paintable(this_), l_graphics)
+    jm_paint_1__hO__xGraphics(HighScoresCanvas__uget_paintable(this_), l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If
     If jt(jb((HighScoresCanvas__uget_waitPaintable(this_) <> HighScoresCanvas__uget_paintable(this_)))) Then
-        jm_paint_1__hO(HighScoresCanvas__uget_highScoresCanvasInputProcessor(this_), l_graphics)
+        jm_paint_1__hO__xGraphics(HighScoresCanvas__uget_highScoresCanvasInputProcessor(this_), l_graphics)
         If (jexc <> 0) Then
             Return 0
         End If
     End If
-    GameCommandCanvas__m_paint_1__hO(this_, l_graphics)
+    GameCommandCanvas__m_paint_1__hO__xGraphics(this_, l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -218,7 +218,7 @@ Function HighScoresCanvas__m_getHighScoresPaintable_0(ByVal this_ As LongInt) As
     Return HighScoresCanvas__uget_highScoresPaintable(this_)
     Return 0
 End Function
-Function HighScoresCanvas__m_setHighScoresArray_1__pA(ByVal this_ As LongInt, ByVal p_highScoresArray As LongInt) As LongInt
+Function HighScoresCanvas__m_setHighScoresArray_1__pA__xHighScoresA(ByVal this_ As LongInt, ByVal p_highScoresArray As LongInt) As LongInt
     Dim l_highScoresArray As LongInt = p_highScoresArray
     Do
         If jt(jb((l_highScoresArray <> 0))) Then
@@ -232,7 +232,7 @@ Function HighScoresCanvas__m_setHighScoresArray_1__pA(ByVal this_ As LongInt, By
                 Exit Do
             End If
         End If
-        jm_setHighScoresArray_1__hA(HighScoresCanvas__uget_highScoresHelper(this_), l_highScoresArray)
+        jm_setHighScoresArray_1__hA__xHighScoresA(HighScoresCanvas__uget_highScoresHelper(this_), l_highScoresArray)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -259,9 +259,9 @@ Function HighScoresCanvas__m_setHighScoresArray_1__pA(ByVal this_ As LongInt, By
     End If
     Return 0
 End Function
-Function HighScoresCanvas__m_updateCommand_1__pO(ByVal this_ As LongInt, ByVal p_command As LongInt) As LongInt
+Function HighScoresCanvas__m_updateCommand_1__pO__xCommand(ByVal this_ As LongInt, ByVal p_command As LongInt) As LongInt
     Dim l_command As LongInt = p_command
-    jm_putF_3__hSOS(HighScoresCanvas__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START(HighScoresCanvas__uget_commonStrings(this_))), jm_toString_1__hO(HighScoresCanvas__uget_stringUtil(this_), l_command))), this_, jgetf_UPDATE(HighScoresCanvas__uget_commonStrings(this_)))
+    jm_putF_3__hSOS(HighScoresCanvas__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START(HighScoresCanvas__uget_commonStrings(this_))), jm_toString_1__hO__xCommand(HighScoresCanvas__uget_stringUtil(this_), l_command))), this_, jgetf_UPDATE(HighScoresCanvas__uget_commonStrings(this_)))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -269,8 +269,8 @@ Function HighScoresCanvas__m_updateCommand_1__pO(ByVal this_ As LongInt, ByVal p
     If (jexc <> 0) Then
         Return 0
     End If
-    If jt(jm_isHighScoreCommand_1__hO(HighScoresCanvas__uget_highScoreCommandsFactory(this_), l_command)) Then
-        Dim l_index As LongInt = jm_getIndex_1__hO(HighScoresCanvas__uget_highScoreCommandsFactory(this_), l_command)
+    If jt(jm_isHighScoreCommand_1__hO__xCommand(HighScoresCanvas__uget_highScoreCommandsFactory(this_), l_command)) Then
+        Dim l_index As LongInt = jm_getIndex_1__hO__xCommand(HighScoresCanvas__uget_highScoreCommandsFactory(this_), l_command)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -331,7 +331,7 @@ Function HighScoresCanvas__m_getGameInfo_0(ByVal this_ As LongInt) As LongInt
     Return HighScoresCanvas__uget_gameInfo(this_)
     Return 0
 End Function
-Function HighScoresCanvas__m_setPaintable_1__pO(ByVal this_ As LongInt, ByVal p_paintable As LongInt) As LongInt
+Function HighScoresCanvas__m_setPaintable_1__pO__xPaintable(ByVal this_ As LongInt, ByVal p_paintable As LongInt) As LongInt
     Dim l_paintable As LongInt = p_paintable
     HighScoresCanvas__uset_paintable(this_, l_paintable)
     jm_onChangeRepaint_1__hO(HighScoresCanvas__uget_repaintBehavior(this_), this_)

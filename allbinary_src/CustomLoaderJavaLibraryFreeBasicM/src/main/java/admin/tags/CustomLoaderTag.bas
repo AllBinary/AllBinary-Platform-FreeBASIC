@@ -74,11 +74,11 @@ Function CustomLoaderTag__m_setCustomLoaderWebappPath_0(ByVal this_ As LongInt) 
             Exit Do
         End If
         Dim l_methodArgs As LongInt = jr_arrayOfN(1, CLngInt(CustomLoaderTag__uget_webappPath(this_)))
-        Dim l_setMethod As LongInt = jm_getMethod_2__hSA(l_helperClass, jr_str(!"setWebappPath"), l_methodParams)
+        Dim l_setMethod As LongInt = jm_getMethod_2__hSA__xString_ClassA(l_helperClass, jr_str(!"setWebappPath"), l_methodParams)
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_invoke_2__hOA(l_setMethod, l_anyType, l_methodArgs)
+        jm_invoke_2__hOA__xAny_AnyA(l_setMethod, l_anyType, l_methodArgs)
         If (jexc <> 0) Then
             Exit Do
         End If

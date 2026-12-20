@@ -73,7 +73,7 @@ Function CategoryUtil__s_getNameFromNode_1__pO(ByVal p_node As LongInt) As LongI
             Return 0
         End If
         If jt(jb((l_labelNode <> 0))) Then
-            Return DomNodeHelper__s_getTextNodeValue_1__hO(l_labelNode)
+            Return DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_labelNode)
         End If
     End If
     Return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())

@@ -52,7 +52,7 @@ Function CommandCurrentSelectionForm__init_6(ByVal this_ As LongInt, ByVal p_tit
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addAll_1__hA(this_, l_items)
+    jm_addAll_1__hA__xABCustomItemA(this_, l_items)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -67,13 +67,13 @@ Function CommandCurrentSelectionForm__new_6(ByVal p_title As LongInt, ByVal p_it
     End If
     Return this_
 End Function
-Function CommandCurrentSelectionForm__m_updateMeasurement_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function CommandCurrentSelectionForm__m_updateMeasurement_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     jm_updateAll_2__hOU(this_, l_graphics, jm_getAllitems_0(this_))
     If (jexc <> 0) Then
         Return 0
     End If
-    ScrollCurrentSelectionForm__m_updateMeasurement_1__hO(this_, l_graphics)
+    ScrollCurrentSelectionForm__m_updateMeasurement_1__hO__xGraphics(this_, l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -86,9 +86,9 @@ Function CommandCurrentSelectionForm__m_initAnimations_0(ByVal this_ As LongInt)
     End If
     Scope
         Dim l_index As LongInt = jr_alen(CommandCurrentSelectionForm__uget_selectedAnimationArray(this_))
-        Dim jfirst_N75324 As Boolean = True
+        Dim jfirst_N75437 As Boolean = True
         Do
-            jfirst_N75324 = False
+            jfirst_N75437 = False
             If (Not jt(jb((jr_predec(l_index) >= 0)))) Then
                 Exit Do
             End If
@@ -103,9 +103,9 @@ Function CommandCurrentSelectionForm__m_initAnimations_0(ByVal this_ As LongInt)
     End If
     Scope
         Dim l_index As LongInt = jr_alen(CommandCurrentSelectionForm__uget_unSelectedAnimationArray(this_))
-        Dim jfirst_N75438 As Boolean = True
+        Dim jfirst_N75551 As Boolean = True
         Do
-            jfirst_N75438 = False
+            jfirst_N75551 = False
             If (Not jt(jb((jr_predec(l_index) >= 0)))) Then
                 Exit Do
             End If
@@ -120,13 +120,13 @@ Function CommandCurrentSelectionForm__m_initAnimations_0(ByVal this_ As LongInt)
     End If
     Return 0
 End Function
-Function CommandCurrentSelectionForm__m_addAll_1__pA(ByVal this_ As LongInt, ByVal p_items As LongInt) As LongInt
+Function CommandCurrentSelectionForm__m_addAll_1__pA__xABCustomItemA(ByVal this_ As LongInt, ByVal p_items As LongInt) As LongInt
     Dim l_items As LongInt = p_items
     Scope
         Dim l_index As LongInt = jr_alen(l_items)
-        Dim jfirst_N75577 As Boolean = True
+        Dim jfirst_N75690 As Boolean = True
         Do
-            jfirst_N75577 = False
+            jfirst_N75690 = False
             If (Not jt(jb((jr_predec(l_index) >= 0)))) Then
                 Exit Do
             End If
@@ -141,7 +141,7 @@ Function CommandCurrentSelectionForm__m_addAll_1__pA(ByVal this_ As LongInt, ByV
     End If
     Return 0
 End Function
-Function CommandCurrentSelectionForm__m_addAt_2__pIO(ByVal this_ As LongInt, ByVal p_index As LongInt, ByVal p_item As LongInt) As LongInt
+Function CommandCurrentSelectionForm__m_addAt_2__pIO__xint_ABCustomItem(ByVal this_ As LongInt, ByVal p_index As LongInt, ByVal p_item As LongInt) As LongInt
     Dim l_index As LongInt = p_index
     Dim l_item As LongInt = p_item
     Dim l_basicColorFactory As LongInt = BasicColorFactory__s_getInstance_0()
@@ -187,18 +187,18 @@ Function CommandCurrentSelectionForm__m_addAt_2__pIO(ByVal this_ As LongInt, ByV
     End If
     Return 0
 End Function
-Function CommandCurrentSelectionForm__m_updateAll_2__pOA(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_items As LongInt) As LongInt
+Function CommandCurrentSelectionForm__m_updateAll_2__pOA__xGraphics_ABCustomItemA(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_items As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_items As LongInt = p_items
     Scope
         Dim l_index As LongInt = jr_alen(l_items)
-        Dim jfirst_N76762 As Boolean = True
+        Dim jfirst_N76875 As Boolean = True
         Do
-            jfirst_N76762 = False
+            jfirst_N76875 = False
             If (Not jt(jb((jr_predec(l_index) >= 0)))) Then
                 Exit Do
             End If
-            jm_preMeasurement_1__hO(jr_aget(l_items, l_index), l_graphics)
+            jm_preMeasurement_1__hO__xGraphics(jr_aget(l_items, l_index), l_graphics)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -213,7 +213,7 @@ Function CommandCurrentSelectionForm__m_updateAll_2__pOA(ByVal this_ As LongInt,
     End If
     Return 0
 End Function
-Function CommandCurrentSelectionForm__m_updateAt_2__pIO(ByVal this_ As LongInt, ByVal p_index As LongInt, ByVal p_item As LongInt) As LongInt
+Function CommandCurrentSelectionForm__m_updateAt_2__pIO__xint_ABCustomItem(ByVal this_ As LongInt, ByVal p_index As LongInt, ByVal p_item As LongInt) As LongInt
     Dim l_index As LongInt = p_index
     Dim l_item As LongInt = p_item
     Dim l_basicColorFactory As LongInt = BasicColorFactory__s_getInstance_0()
@@ -255,7 +255,7 @@ Function CommandCurrentSelectionForm__m_updateAt_2__pIO(ByVal this_ As LongInt, 
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_setBasicColorP_1__hO(l_rectangleAdjustedAnimation, l_selectedButtonColor)
+        jm_setBasicColorP_1__hO__xBasicColor(l_rectangleAdjustedAnimation, l_selectedButtonColor)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -280,7 +280,7 @@ Function CommandCurrentSelectionForm__m_updateAt_2__pIO(ByVal this_ As LongInt, 
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_setBasicColorP_1__hO(l_rectangleAdjustedAnimation, l_selectedButtonColor)
+        jm_setBasicColorP_1__hO__xBasicColor(l_rectangleAdjustedAnimation, l_selectedButtonColor)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -307,7 +307,7 @@ Function CommandCurrentSelectionForm__m_updateAt_2__pIO(ByVal this_ As LongInt, 
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_setBasicColorP_1__hO(l_rectangleAdjustedAnimation, l_buttonColor)
+        jm_setBasicColorP_1__hO__xBasicColor(l_rectangleAdjustedAnimation, l_buttonColor)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -332,7 +332,7 @@ Function CommandCurrentSelectionForm__m_updateAt_2__pIO(ByVal this_ As LongInt, 
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_setBasicColorP_1__hO(l_rectangleAdjustedAnimation, l_buttonColor)
+        jm_setBasicColorP_1__hO__xBasicColor(l_rectangleAdjustedAnimation, l_buttonColor)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -351,13 +351,13 @@ Function CommandCurrentSelectionForm__m_getSelectedCommand_0(ByVal this_ As Long
     Return jm_getCommand_0(l_commandTextItem)
     Return 0
 End Function
-Function CommandCurrentSelectionForm__m_append_1__pO(ByVal this_ As LongInt, ByVal p_item As LongInt) As LongInt
+Function CommandCurrentSelectionForm__m_append_1__pO__xABCustomItem(ByVal this_ As LongInt, ByVal p_item As LongInt) As LongInt
     Dim l_item As LongInt = p_item
-    Dim l_result As LongInt = ScrollCurrentSelectionForm__m_append_1__hO(this_, l_item)
+    Dim l_result As LongInt = ScrollCurrentSelectionForm__m_append_1__hO__xABCustomItem(this_, l_item)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addAt_2__hIO(this_, l_result, l_item)
+    jm_addAt_2__hIO__xint_ABCustomItem(this_, l_result, l_item)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -383,60 +383,60 @@ Function CommandCurrentSelectionForm__m_deleteAll_0(ByVal this_ As LongInt) As L
     End If
     Return 0
 End Function
-Function CommandCurrentSelectionForm__m_insert_2__pIO(ByVal this_ As LongInt, ByVal p_itemNum As LongInt, ByVal p_item As LongInt) As LongInt
+Function CommandCurrentSelectionForm__m_insert_2__pIO__xint_ABCustomItem(ByVal this_ As LongInt, ByVal p_itemNum As LongInt, ByVal p_item As LongInt) As LongInt
     Dim l_itemNum As LongInt = p_itemNum
     Dim l_item As LongInt = p_item
-    ScrollCurrentSelectionForm__m_insert_2__hIO(this_, l_itemNum, l_item)
+    ScrollCurrentSelectionForm__m_insert_2__hIO__xint_ABCustomItem(this_, l_itemNum, l_item)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function CommandCurrentSelectionForm__m_set_2__pIO(ByVal this_ As LongInt, ByVal p_itemNum As LongInt, ByVal p_item As LongInt) As LongInt
+Function CommandCurrentSelectionForm__m_set_2__pIO__xint_ABCustomItem(ByVal this_ As LongInt, ByVal p_itemNum As LongInt, ByVal p_item As LongInt) As LongInt
     Dim l_itemNum As LongInt = p_itemNum
     Dim l_item As LongInt = p_item
-    ScrollCurrentSelectionForm__m_set_2__hIO(this_, l_itemNum, l_item)
+    ScrollCurrentSelectionForm__m_set_2__hIO__xint_ABCustomItem(this_, l_itemNum, l_item)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function CommandCurrentSelectionForm__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function CommandCurrentSelectionForm__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
-    jm_process_1__hO(CommandCurrentSelectionForm__uget_myFontProcessor(this_), l_graphics)
+    jm_process_1__hO__xGraphics(CommandCurrentSelectionForm__uget_myFontProcessor(this_), l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If
-    ScrollCurrentSelectionForm__m_paint_1__hO(this_, l_graphics)
+    ScrollCurrentSelectionForm__m_paint_1__hO__xGraphics(this_, l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function CommandCurrentSelectionForm__m_paintItem_5__pOIOII(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_index As LongInt, ByVal p_item As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
+Function CommandCurrentSelectionForm__m_paintItem_5__pOIOII__xGraphics_int_ABCustomItem_int_int(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_index As LongInt, ByVal p_item As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_index As LongInt = p_index
     Dim l_item As LongInt = p_item
     Dim l_x As LongInt = p_x
     Dim l_y As LongInt = p_y
-    jm_paintXY_3__hOII(jr_aget(CommandCurrentSelectionForm__uget_selectedAnimationArray(this_), l_index), l_graphics, l_x, l_y)
+    jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(CommandCurrentSelectionForm__uget_selectedAnimationArray(this_), l_index), l_graphics, l_x, l_y)
     If (jexc <> 0) Then
         Return 0
     End If
-    Return ScrollCurrentSelectionForm__m_paintItem_5__hOIOII(this_, l_graphics, l_index, l_item, l_x, l_y)
+    Return ScrollCurrentSelectionForm__m_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int(this_, l_graphics, l_index, l_item, l_x, l_y)
     Return 0
 End Function
-Function CommandCurrentSelectionForm__m_paintUnselectedItem_5__pOIOII(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_index As LongInt, ByVal p_item As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
+Function CommandCurrentSelectionForm__m_paintUnselectedItem_5__pOIOII__xGraphics_int_ABCustomItem_int_int(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_index As LongInt, ByVal p_item As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_index As LongInt = p_index
     Dim l_item As LongInt = p_item
     Dim l_x As LongInt = p_x
     Dim l_y As LongInt = p_y
-    jm_paintXY_3__hOII(jr_aget(CommandCurrentSelectionForm__uget_unSelectedAnimationArray(this_), l_index), l_graphics, l_x, l_y)
+    jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(CommandCurrentSelectionForm__uget_unSelectedAnimationArray(this_), l_index), l_graphics, l_x, l_y)
     If (jexc <> 0) Then
         Return 0
     End If
-    Return ScrollCurrentSelectionForm__m_paintUnselectedItem_5__hOIOII(this_, l_graphics, l_index, l_item, l_x, l_y)
+    Return ScrollCurrentSelectionForm__m_paintUnselectedItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int(this_, l_graphics, l_index, l_item, l_x, l_y)
     Return 0
 End Function
 

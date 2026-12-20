@@ -91,11 +91,11 @@ Function InputAutomationConfiguration__m_save_0(ByVal this_ As LongInt) As LongI
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_copy_2__hOO(FileUtil__s_getInstance_0(), AbPath__new_2(jm_getAbsolutePath_0(l_file), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())), AbPath__new_2(jr_concat(jm_getAbsolutePath_0(l_file), jr_str(!".bak.xml")), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())))
+    jm_copy_2__hOO__xAbPath_AbPath(FileUtil__s_getInstance_0(), AbPath__new_2(jm_getAbsolutePath_0(l_file), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())), AbPath__new_2(jr_concat(jm_getAbsolutePath_0(l_file), jr_str(!".bak.xml")), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())))
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_jaxbContext As LongInt = JAXBContext__s_newInstance_1__hU(jr_str(!"InputAutomationConfiguration"))
+    Dim l_jaxbContext As LongInt = JAXBContext__s_newInstance_1__hU__xClass(jr_str(!"InputAutomationConfiguration"))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -111,7 +111,7 @@ Function InputAutomationConfiguration__m_save_0(ByVal this_ As LongInt) As LongI
     If (jexc <> 0) Then
         Return 0
     End If
-    DomDocumentFileHelper__s_save_2__hUO(FileWrapperUtil__s_wrapFile_1__hO(l_file), l_document)
+    DomDocumentFileHelper__s_save_2__hUO(FileWrapperUtil__s_wrapFile_1__hO__xFile(l_file), l_document)
     If (jexc <> 0) Then
         Return 0
     End If

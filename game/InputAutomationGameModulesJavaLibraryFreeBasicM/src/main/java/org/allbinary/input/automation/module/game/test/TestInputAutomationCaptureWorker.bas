@@ -62,7 +62,7 @@ Function TestInputAutomationCaptureWorker__init_4(ByVal this_ As LongInt, ByVal 
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setGenericProfileActions_1__hO(this_, l_genericProfileActions)
+    jm_setGenericProfileActions_1__hO__xGenericProfileActions(this_, l_genericProfileActions)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -106,12 +106,12 @@ Function TestInputAutomationCaptureWorker__m_processDataWorkerResults_0(ByVal th
         Dim l_size As LongInt = jr_alen(l_actionNameArray)
         Scope
             Dim l_index As LongInt = 0
-            Dim jfirst_N71987 As Boolean = True
+            Dim jfirst_N72089 As Boolean = True
             Do
-                If (Not jfirst_N71987) Then
+                If (Not jfirst_N72089) Then
                     l_index = ji((l_index + 1))
                 End If
-                jfirst_N71987 = False
+                jfirst_N72089 = False
                 If (Not jt(jb((l_index < l_size)))) Then
                     Exit Do
                 End If
@@ -136,7 +136,7 @@ Function TestInputAutomationCaptureWorker__m_processDataWorkerResults_0(ByVal th
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_get_1__hO(l_cacheInterface, l_anyType)
+        jm_get_1__hO__xAny(l_cacheInterface, l_anyType)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -167,7 +167,7 @@ Function TestInputAutomationCaptureWorker__m_getGenericProfileActions_0(ByVal th
     Return TestInputAutomationCaptureWorker__uget_genericProfileActions(this_)
     Return 0
 End Function
-Function TestInputAutomationCaptureWorker__m_setGenericProfileActions_1__pO(ByVal this_ As LongInt, ByVal p_genericProfileActions As LongInt) As LongInt
+Function TestInputAutomationCaptureWorker__m_setGenericProfileActions_1__pO__xGenericProfileActions(ByVal this_ As LongInt, ByVal p_genericProfileActions As LongInt) As LongInt
     Dim l_genericProfileActions As LongInt = p_genericProfileActions
     TestInputAutomationCaptureWorker__uset_genericProfileActions(this_, l_genericProfileActions)
     Return 0

@@ -54,7 +54,7 @@ Function MultipartRequestParamForwardTag__m_setCommand_1__pS(ByVal this_ As Long
     MultipartRequestParamForwardTag__uset_command(this_, l_command)
     Return 0
 End Function
-Function MultipartRequestParamForwardTag__m_setParamVector_1__pO(ByVal this_ As LongInt, ByVal p_paramVector As LongInt) As LongInt
+Function MultipartRequestParamForwardTag__m_setParamVector_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_paramVector As LongInt) As LongInt
     Dim l_paramVector As LongInt = p_paramVector
     MultipartRequestParamForwardTag__uset_paramVector(this_, l_paramVector)
     Return 0
@@ -73,7 +73,7 @@ Function MultipartRequestParamForwardTag__m_doStartTag_0(ByVal this_ As LongInt)
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_put_2__hSO(l_hashMap, AbTagData__sget_PARENT(), l_parentTag)
+        jm_put_2__hSO__xString_HelperTag(l_hashMap, AbTagData__sget_PARENT(), l_parentTag)
         If (jexc <> 0) Then
             Exit Do
         End If

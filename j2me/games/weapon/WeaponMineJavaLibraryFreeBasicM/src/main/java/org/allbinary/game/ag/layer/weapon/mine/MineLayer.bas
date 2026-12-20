@@ -69,7 +69,7 @@ Function MineLayer__m_initXYZ_3__pIII(ByVal this_ As LongInt, ByVal p_x As LongI
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addListener_1__hO(MineLayer__uget_viewPositionEventHandler(this_), this_)
+    jm_addListener_1__hO__xAllBinaryLayer(MineLayer__uget_viewPositionEventHandler(this_), this_)
     If (jexc <> 0) Then
         Return 0
     End If

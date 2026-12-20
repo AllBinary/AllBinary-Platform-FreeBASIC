@@ -114,23 +114,23 @@ Function TouchButtonsMappingPaintable__m_createPaintableTable_0(ByVal this_ As L
     End If
     Scope
         Dim l_index As LongInt = ji((l_totalColumns - 1))
-        Dim jfirst_N70377 As Boolean = True
+        Dim jfirst_N70404 As Boolean = True
         Do
-            If (Not jfirst_N70377) Then
+            If (Not jfirst_N70404) Then
                 l_index = ji((l_index - 1))
             End If
-            jfirst_N70377 = False
+            jfirst_N70404 = False
             If (Not jt(jb((l_index >= 0)))) Then
                 Exit Do
             End If
             Scope
                 Dim l_rowIndex As LongInt = ji((l_totalRows - 1))
-                Dim jfirst_N70385 As Boolean = True
+                Dim jfirst_N70412 As Boolean = True
                 Do
-                    If (Not jfirst_N70385) Then
+                    If (Not jfirst_N70412) Then
                         l_rowIndex = ji((l_rowIndex - 1))
                     End If
-                    jfirst_N70385 = False
+                    jfirst_N70412 = False
                     If (Not jt(jb((l_rowIndex >= 0)))) Then
                         Exit Do
                     End If
@@ -151,7 +151,7 @@ Function TouchButtonsMappingPaintable__m_createPaintableTable_0(ByVal this_ As L
     Return l_paintableTable
     Return 0
 End Function
-Function TouchButtonsMappingPaintable__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function TouchButtonsMappingPaintable__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_totalColumns As LongInt = jm_getTotalColumns_0(TouchButtonsMappingPaintable__uget_touchButtonLocationHelper(this_))
     If (jexc <> 0) Then
@@ -163,27 +163,27 @@ Function TouchButtonsMappingPaintable__m_paint_1__pO(ByVal this_ As LongInt, ByV
     End If
     Scope
         Dim l_index As LongInt = ji((l_totalColumns - 1))
-        Dim jfirst_N70882 As Boolean = True
+        Dim jfirst_N70909 As Boolean = True
         Do
-            If (Not jfirst_N70882) Then
+            If (Not jfirst_N70909) Then
                 l_index = ji((l_index - 1))
             End If
-            jfirst_N70882 = False
+            jfirst_N70909 = False
             If (Not jt(jb((l_index >= 0)))) Then
                 Exit Do
             End If
             Scope
                 Dim l_rowIndex As LongInt = ji((l_totalRows - 1))
-                Dim jfirst_N70890 As Boolean = True
+                Dim jfirst_N70917 As Boolean = True
                 Do
-                    If (Not jfirst_N70890) Then
+                    If (Not jfirst_N70917) Then
                         l_rowIndex = ji((l_rowIndex - 1))
                     End If
-                    jfirst_N70890 = False
+                    jfirst_N70917 = False
                     If (Not jt(jb((l_rowIndex >= 0)))) Then
                         Exit Do
                     End If
-                    jm_paint_1__hO(jr_aget(jr_aget(TouchButtonsMappingPaintable__uget_paintableTable(this_), l_index), l_rowIndex), l_graphics)
+                    jm_paint_1__hO__xGraphics(jr_aget(jr_aget(TouchButtonsMappingPaintable__uget_paintableTable(this_), l_index), l_rowIndex), l_graphics)
                     If (jexc <> 0) Then
                         Exit Do
                     End If

@@ -53,7 +53,7 @@ Function LogoImageFileUtil__new_2(ByVal p_imageAbPath As LongInt, ByVal p_imageF
     End If
     Return this_
 End Function
-Function LogoImageFileUtil__m_saveFiles_1__pO(ByVal this_ As LongInt, ByVal p_fileItem As LongInt) As LongInt
+Function LogoImageFileUtil__m_saveFiles_1__pO__xFileItem(ByVal this_ As LongInt, ByVal p_fileItem As LongInt) As LongInt
     Dim l_fileItem As LongInt = p_fileItem
     If jt(jb((LogoImageFileUtil__uget_fileName(this_) = 0))) Then
         jthrow(Exception__new_1(jr_str(!"Image File Name Was Null")))
@@ -75,7 +75,7 @@ Function LogoImageFileUtil__m_saveFiles_1__pO(ByVal this_ As LongInt, ByVal p_fi
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_write_2__hOO(FileUtil__s_getInstance_0(), ByteArrayInputStream__new_1(jm_get_0(l_fileItem)), l_originalImageFile)
+    jm_write_2__hOO__xByteArrayInputStream_AbFile(FileUtil__s_getInstance_0(), ByteArrayInputStream__new_1(jm_get_0(l_fileItem)), l_originalImageFile)
     If (jexc <> 0) Then
         Return 0
     End If

@@ -69,14 +69,14 @@ Function ImageRotationUtil__new_0() As LongInt
     End If
     Return this_
 End Function
-Function ImageRotationUtil__m_rotateImage_3__pOOI(ByVal this_ As LongInt, ByVal p_originalImage As LongInt, ByVal p_image As LongInt, ByVal p_totalAngle As LongInt) As LongInt
+Function ImageRotationUtil__m_rotateImage_3__pOOI__xImage_Image_int(ByVal this_ As LongInt, ByVal p_originalImage As LongInt, ByVal p_image As LongInt, ByVal p_totalAngle As LongInt) As LongInt
     Dim l_originalImage As LongInt = p_originalImage
     Dim l_image As LongInt = p_image
     Dim l_totalAngle As LongInt = p_totalAngle
     Dim l_originalImage2 As LongInt = l_originalImage
     If jt(jm_isFeature_1__hU(ImageRotationUtil__uget_features(this_), jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0()))) Then
         If jt(jb((jm_getType_0(l_image) >= OpenGLESImage__sget_TYPE()))) Then
-            Dim l_openGLESImage As LongInt = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(l_image)
+            Dim l_openGLESImage As LongInt = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(l_image)
             If (jexc <> 0) Then
                 Return 0
             End If
@@ -105,7 +105,7 @@ Function ImageRotationUtil__m_rotateImage_3__pOOI(ByVal this_ As LongInt, ByVal 
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_rotateImage_4__hOOOI(ImageRotationUtil__uget_imageSwtRotationUtil(this_), l_originalSwtImage, l_copySwtImage, l_gc, l_totalAngle)
+        jm_rotateImage_4__hOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int(ImageRotationUtil__uget_imageSwtRotationUtil(this_), l_originalSwtImage, l_copySwtImage, l_gc, l_totalAngle)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -117,7 +117,7 @@ Function ImageRotationUtil__m_rotateImage_3__pOOI(ByVal this_ As LongInt, ByVal 
     End If
     Return 0
 End Function
-Function ImageRotationUtil__m_createRotatedImage_2__pOI(ByVal this_ As LongInt, ByVal p_originalImage As LongInt, ByVal p_rotationInDegrees As LongInt) As LongInt
+Function ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int(ByVal this_ As LongInt, ByVal p_originalImage As LongInt, ByVal p_rotationInDegrees As LongInt) As LongInt
     Dim l_originalImage As LongInt = p_originalImage
     Dim l_rotationInDegrees As LongInt = p_rotationInDegrees
     Return l_originalImage

@@ -76,7 +76,7 @@ Function LogUtil__m_init_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function LogUtil__m_putL_1__pO(ByVal this_ As LongInt, ByVal p_log As LongInt) As LongInt
+Function LogUtil__m_putL_1__pO__xLog(ByVal this_ As LongInt, ByVal p_log As LongInt) As LongInt
     Dim l_log As LongInt = p_log
     Dim l_exception As LongInt = jm_getThrowable_0(l_log)
     If (jexc <> 0) Then
@@ -110,7 +110,7 @@ Function LogUtil__m_putL_1__pO(ByVal this_ As LongInt, ByVal p_log As LongInt) A
                     Exit Do
                 End If
             End If
-            Dim l_message As LongInt = jm_get_4__hSSSO(LogUtil__uget_logFormatUtil(this_), l_className, l_functionName, l_specialMessage, l_exception)
+            Dim l_message As LongInt = jm_get_4__hSSSO__xString_String_String_Any(LogUtil__uget_logFormatUtil(this_), l_className, l_functionName, l_specialMessage, l_exception)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -130,7 +130,7 @@ Function LogUtil__m_putL_1__pO(ByVal this_ As LongInt, ByVal p_log As LongInt) A
     End If
     Return 0
 End Function
-Function LogUtil__m_put_4__pSOSO(ByVal this_ As LongInt, ByVal p_specialMessage As LongInt, ByVal p_anyType As LongInt, ByVal p_functionName As LongInt, ByVal p_exception As LongInt) As LongInt
+Function LogUtil__m_put_4__pSOSO__xString_Any_String_Any(ByVal this_ As LongInt, ByVal p_specialMessage As LongInt, ByVal p_anyType As LongInt, ByVal p_functionName As LongInt, ByVal p_exception As LongInt) As LongInt
     Dim l_specialMessage As LongInt = p_specialMessage
     Dim l_anyType As LongInt = p_anyType
     Dim l_functionName As LongInt = p_functionName

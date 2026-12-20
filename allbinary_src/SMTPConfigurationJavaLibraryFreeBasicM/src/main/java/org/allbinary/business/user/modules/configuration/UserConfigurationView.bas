@@ -43,7 +43,7 @@ Function UserConfigurationView__init_1(ByVal this_ As LongInt, ByVal p_node As L
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_emailConfigurationNode As LongInt = DomSearchHelper__s_getNode_2__hSO(UserEmailConfigurationData__sget_NAME(), l_childNodeList)
+    Dim l_emailConfigurationNode As LongInt = DomSearchHelper__s_getNode_2__hSO__xString_NodeList(UserEmailConfigurationData__sget_NAME(), l_childNodeList)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -55,11 +55,11 @@ Function UserConfigurationView__init_1(ByVal this_ As LongInt, ByVal p_node As L
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setUserEmailConfigurationInterface_1__hO(UserConfigurationView__uget_userConfigurationInterface(this_), l_userEmailConfigurationInterface)
+    jm_setUserEmailConfigurationInterface_1__hO__xUserEmailConfigurationInterface(UserConfigurationView__uget_userConfigurationInterface(this_), l_userEmailConfigurationInterface)
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_timeCreatedNode As LongInt = DomSearchHelper__s_getNode_2__hSO(jgetf_TIMECREATED(EntryData__s_getInstance_0()), l_childNodeList)
+    Dim l_timeCreatedNode As LongInt = DomSearchHelper__s_getNode_2__hSO__xString_NodeList(jgetf_TIMECREATED(EntryData__s_getInstance_0()), l_childNodeList)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -71,7 +71,7 @@ Function UserConfigurationView__init_1(ByVal this_ As LongInt, ByVal p_node As L
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_timeLastModifiedNode As LongInt = DomSearchHelper__s_getNode_2__hSO(jgetf_LASTMODIFIED(EntryData__s_getInstance_0()), l_childNodeList)
+    Dim l_timeLastModifiedNode As LongInt = DomSearchHelper__s_getNode_2__hSO__xString_NodeList(jgetf_LASTMODIFIED(EntryData__s_getInstance_0()), l_childNodeList)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -117,7 +117,7 @@ Function UserConfigurationView__m_getUserConfigurationInterface_0(ByVal this_ As
     Return UserConfigurationView__uget_userConfigurationInterface(this_)
     Return 0
 End Function
-Function UserConfigurationView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function UserConfigurationView__m_toXmlNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Dim l_node As LongInt = jm_createElement_1__hS(l_document, UserConfigurationData__sget_NAME())
     If (jexc <> 0) Then
@@ -127,7 +127,7 @@ Function UserConfigurationView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal 
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_userEmailConfigurationView, l_document))
+    jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_userEmailConfigurationView, l_document))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -135,7 +135,7 @@ Function UserConfigurationView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal 
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_timeCreatedView, l_document))
+    jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_timeCreatedView, l_document))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -143,7 +143,7 @@ Function UserConfigurationView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal 
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_timeLastModifiedView, l_document))
+    jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_timeLastModifiedView, l_document))
     If (jexc <> 0) Then
         Return 0
     End If

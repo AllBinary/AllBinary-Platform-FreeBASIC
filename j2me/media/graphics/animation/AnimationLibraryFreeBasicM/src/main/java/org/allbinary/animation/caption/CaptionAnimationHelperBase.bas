@@ -61,12 +61,12 @@ End Function
 Function CaptionAnimationHelperBase__m_tick_0(ByVal this_ As LongInt) As LongInt
     Return 0
 End Function
-Function CaptionAnimationHelperBase__m_update_2__pSO(ByVal this_ As LongInt, ByVal p_message As LongInt, ByVal p_basicColor As LongInt) As LongInt
+Function CaptionAnimationHelperBase__m_update_2__pSO__xString_BasicColor(ByVal this_ As LongInt, ByVal p_message As LongInt, ByVal p_basicColor As LongInt) As LongInt
     Dim l_message As LongInt = p_message
     Dim l_basicColor As LongInt = p_basicColor
     Return 0
 End Function
-Function CaptionAnimationHelperBase__m_paintXY_3__pOII(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
+Function CaptionAnimationHelperBase__m_paintXY_3__pOII__xGraphics_int_int(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_x As LongInt = p_x
     Dim l_y As LongInt = p_y

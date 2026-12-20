@@ -59,11 +59,11 @@ Function WaypointRunnableLogHelper__s_getInstance_0() As LongInt
     Return WaypointRunnableLogHelper__sget_instance()
     Return 0
 End Function
-Function WaypointRunnableLogHelper__m_start_1__pO(ByVal this_ As LongInt, ByVal p_pathFindingLayerInterface As LongInt) As LongInt
+Function WaypointRunnableLogHelper__m_start_1__pO__xPathFindingLayerInterface(ByVal this_ As LongInt, ByVal p_pathFindingLayerInterface As LongInt) As LongInt
     Dim l_pathFindingLayerInterface As LongInt = p_pathFindingLayerInterface
     Return 0
 End Function
-Function WaypointRunnableLogHelper__m_end_1__pO(ByVal this_ As LongInt, ByVal p_pathFindingLayerInterface As LongInt) As LongInt
+Function WaypointRunnableLogHelper__m_end_1__pO__xPathFindingLayerInterface(ByVal this_ As LongInt, ByVal p_pathFindingLayerInterface As LongInt) As LongInt
     Dim l_pathFindingLayerInterface As LongInt = p_pathFindingLayerInterface
     Return 0
 End Function

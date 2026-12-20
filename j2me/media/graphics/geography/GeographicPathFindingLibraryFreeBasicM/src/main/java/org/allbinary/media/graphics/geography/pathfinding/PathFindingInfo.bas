@@ -78,23 +78,23 @@ Function PathFindingInfo__m_getPathFinder_0(ByVal this_ As LongInt) As LongInt
     Return PathFindingInfo__uget_pathFinder(this_)
     Return 0
 End Function
-Function PathFindingInfo__m_addStartPathFindingNode_1__pO(ByVal this_ As LongInt, ByVal p_startPathFindingNode As LongInt) As LongInt
+Function PathFindingInfo__m_addStartPathFindingNode_1__pO__xPathFindingNode(ByVal this_ As LongInt, ByVal p_startPathFindingNode As LongInt) As LongInt
     Dim l_startPathFindingNode As LongInt = p_startPathFindingNode
-    jm_add_1__hO(PathFindingInfo__uget_startPathFindingNodeList(this_), l_startPathFindingNode)
+    jm_add_1__hO__xPathFindingNode(PathFindingInfo__uget_startPathFindingNodeList(this_), l_startPathFindingNode)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function PathFindingInfo__m_addEndPathFindingNode_1__pO(ByVal this_ As LongInt, ByVal p_endPathFindingNode As LongInt) As LongInt
+Function PathFindingInfo__m_addEndPathFindingNode_1__pO__xPathFindingNode(ByVal this_ As LongInt, ByVal p_endPathFindingNode As LongInt) As LongInt
     Dim l_endPathFindingNode As LongInt = p_endPathFindingNode
-    jm_add_1__hO(PathFindingInfo__uget_endPathFindingNodeList(this_), l_endPathFindingNode)
+    jm_add_1__hO__xPathFindingNode(PathFindingInfo__uget_endPathFindingNodeList(this_), l_endPathFindingNode)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function PathFindingInfo__m_setPathFinder_1__pO(ByVal this_ As LongInt, ByVal p_pathFinder As LongInt) As LongInt
+Function PathFindingInfo__m_setPathFinder_1__pO__xGeographicPathFinderBase(ByVal this_ As LongInt, ByVal p_pathFinder As LongInt) As LongInt
     Dim l_pathFinder As LongInt = p_pathFinder
     PathFindingInfo__uset_pathFinder(this_, l_pathFinder)
     Return 0

@@ -73,7 +73,7 @@ Function SimpleTextPaintable__new_2(ByVal p_text As LongInt, ByVal p_basicColor 
     End If
     Return this_
 End Function
-Function SimpleTextPaintable__m_updateMeasurement_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function SimpleTextPaintable__m_updateMeasurement_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_font As LongInt = jm_getFont_0(l_graphics)
     If (jexc <> 0) Then
@@ -93,9 +93,9 @@ Function SimpleTextPaintable__m_updateMeasurement_1__pO(ByVal this_ As LongInt, 
     End If
     Return 0
 End Function
-Function SimpleTextPaintable__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function SimpleTextPaintable__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
-    jm_process_1__hO(SimpleTextPaintable__uget_myFontProcessor(this_), l_graphics)
+    jm_process_1__hO__xGraphics(SimpleTextPaintable__uget_myFontProcessor(this_), l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -113,7 +113,7 @@ Function SimpleTextPaintable__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_grap
     End If
     Return 0
 End Function
-Function SimpleTextPaintable__m_setBasicColorP_1__pO(ByVal this_ As LongInt, ByVal p_basicColor As LongInt) As LongInt
+Function SimpleTextPaintable__m_setBasicColorP_1__pO__xBasicColor(ByVal this_ As LongInt, ByVal p_basicColor As LongInt) As LongInt
     Dim l_basicColor As LongInt = p_basicColor
     SimpleTextPaintable__uset_basicColor(this_, l_basicColor)
     Return 0

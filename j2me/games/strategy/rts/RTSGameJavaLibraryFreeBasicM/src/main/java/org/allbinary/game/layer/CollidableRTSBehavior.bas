@@ -45,20 +45,20 @@ Function CollidableRTSBehavior__new_1(ByVal p_collidable As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function CollidableRTSBehavior__m_isCollision_2__pOO(ByVal this_ As LongInt, ByVal p_ownerLayer As LongInt, ByVal p_collidableInterfaceCompositeInterface As LongInt) As LongInt
+Function CollidableRTSBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(ByVal this_ As LongInt, ByVal p_ownerLayer As LongInt, ByVal p_collidableInterfaceCompositeInterface As LongInt) As LongInt
     Dim l_ownerLayer As LongInt = p_ownerLayer
     Dim l_collidableInterfaceCompositeInterface As LongInt = p_collidableInterfaceCompositeInterface
     Dim l_collisionTypeFactory As LongInt = CollisionTypeFactory__s_getInstance_0()
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_collisionType As LongInt = jm_getCollisionTypeWith_1__hO(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface), l_ownerLayer)
+    Dim l_collisionType As LongInt = jm_getCollisionTypeWith_1__hO__xCollidableCompositeLayer(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface), l_ownerLayer)
     If (jexc <> 0) Then
         Return 0
     End If
     If jt(jb((l_collisionType = jgetf_PICKUP(l_collisionTypeFactory)))) Then
     ElseIf jt(jb((l_collisionType = jgetf_COLLISION(l_collisionTypeFactory)))) Then
-        Return CollidableDestroyableDamageableBehavior__m_isCollision_2__hOO(this_, l_ownerLayer, l_collidableInterfaceCompositeInterface)
+        Return CollidableDestroyableDamageableBehavior__m_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(this_, l_ownerLayer, l_collidableInterfaceCompositeInterface)
     Else
         If jt(jb((jt(jb((jt(jb((jt(jb((jm_getX2_0(l_collidableInterfaceCompositeInterface) <= jm_getXP_0(l_ownerLayer)))) OrElse jt(jb((jm_getY2_0(l_collidableInterfaceCompositeInterface) <= jm_getYP_0(l_ownerLayer))))))) OrElse jt(jb((jm_getYP_0(l_collidableInterfaceCompositeInterface) >= jm_getY2_0(l_ownerLayer))))))) OrElse jt(jb((jm_getXP_0(l_collidableInterfaceCompositeInterface) >= jm_getX2_0(l_ownerLayer))))))) Then
             Return 0
@@ -69,32 +69,32 @@ Function CollidableRTSBehavior__m_isCollision_2__pOO(ByVal this_ As LongInt, ByV
     Return 0
     Return 0
 End Function
-Function CollidableRTSBehavior__m_collide_2__pOO(ByVal this_ As LongInt, ByVal p_ownerLayer As LongInt, ByVal p_collidableInterfaceCompositeInterface As LongInt) As LongInt
+Function CollidableRTSBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(ByVal this_ As LongInt, ByVal p_ownerLayer As LongInt, ByVal p_collidableInterfaceCompositeInterface As LongInt) As LongInt
     Dim l_ownerLayer As LongInt = p_ownerLayer
     Dim l_collidableInterfaceCompositeInterface As LongInt = p_collidableInterfaceCompositeInterface
     Dim l_collisionTypeFactory As LongInt = CollisionTypeFactory__s_getInstance_0()
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_collisionType As LongInt = jm_getCollisionTypeWith_1__hO(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface), l_ownerLayer)
+    Dim l_collisionType As LongInt = jm_getCollisionTypeWith_1__hO__xCollidableCompositeLayer(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface), l_ownerLayer)
     If (jexc <> 0) Then
         Return 0
     End If
     If jt(jb((l_collisionType = jgetf_PICKUP(l_collisionTypeFactory)))) Then
     ElseIf jt(jb((l_collisionType = jgetf_COLLISION(l_collisionTypeFactory)))) Then
-        CollidableDestroyableDamageableBehavior__m_collide_2__hOO(this_, l_ownerLayer, l_collidableInterfaceCompositeInterface)
+        CollidableDestroyableDamageableBehavior__m_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(this_, l_ownerLayer, l_collidableInterfaceCompositeInterface)
         If (jexc <> 0) Then
             Return 0
         End If
     Else
-        jm_collideNone_2__hOO(this_, l_ownerLayer, l_collidableInterfaceCompositeInterface)
+        jm_collideNone_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(this_, l_ownerLayer, l_collidableInterfaceCompositeInterface)
         If (jexc <> 0) Then
             Return 0
         End If
     End If
     Return 0
 End Function
-Function CollidableRTSBehavior__m_collideNone_2__pOO(ByVal this_ As LongInt, ByVal p_ownerLayer As LongInt, ByVal p_collidableInterface As LongInt) As LongInt
+Function CollidableRTSBehavior__m_collideNone_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(ByVal this_ As LongInt, ByVal p_ownerLayer As LongInt, ByVal p_collidableInterface As LongInt) As LongInt
     Dim l_ownerLayer As LongInt = p_ownerLayer
     Dim l_collidableInterface As LongInt = p_collidableInterface
     Return 0

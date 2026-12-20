@@ -73,7 +73,7 @@ Function InventorySearch__m_searchSingleStaticPage_0(ByVal this_ As LongInt) As 
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_file As LongInt = jm_getFile_2__hSS(StaticPagesEntity__new_0(), jm_getName_0(l_storeFront), jm_all_1__hO(Replace__new_2(jr_str(!"-"), jgetf_SPACE(CommonSeps__s_getInstance_0())), jm_get_1__hS(l_columnValueHashMap, jgetf_KEYWORDS(InventorySearch__uget_basicItemData(this_)))))
+        Dim l_file As LongInt = jm_getFile_2__hSS(StaticPagesEntity__new_0(), jm_getName_0(l_storeFront), jm_all_1__hO__xString(Replace__new_2(jr_str(!"-"), jgetf_SPACE(CommonSeps__s_getInstance_0())), jm_get_1__hS(l_columnValueHashMap, jgetf_KEYWORDS(InventorySearch__uget_basicItemData(this_)))))
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -180,7 +180,7 @@ Function InventorySearch__m_search_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    Return jm_search_3__hOOO(l_inventorySearchUtil, l_abeClientInformation, InventorySearch__uget_searchRequest(this_), l_vector)
+    Return jm_search_3__hOOO__xAbeClientInformationInterface_SearchRequest_BasicArrayList(l_inventorySearchUtil, l_abeClientInformation, InventorySearch__uget_searchRequest(this_), l_vector)
     Return 0
 End Function
 Function InventorySearch__m_getProduct_1__pS(ByVal this_ As LongInt, ByVal p_product As LongInt) As LongInt

@@ -228,7 +228,7 @@ Function ImageToolJFrame__m_initComponents_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setMinimumSize_1__hO(ImageToolJFrame__uget_analysisActionJDialog(this_), Dimension__new_2(350, 250))
+    jm_setMinimumSize_1__hO__xDimension(ImageToolJFrame__uget_analysisActionJDialog(this_), Dimension__new_2(350, 250))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -264,7 +264,7 @@ Function ImageToolJFrame__m_initComponents_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addActionListener_1__hO(ImageToolJFrame__uget_okJButton(this_), ImageToolJFrame_1__new_1(this_))
+    jm_addActionListener_1__hO__xActionListener(ImageToolJFrame__uget_okJButton(this_), ImageToolJFrame_1__new_1(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -272,15 +272,15 @@ Function ImageToolJFrame__m_initComponents_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setLayout_1__hO(jm_getContentPane_0(ImageToolJFrame__uget_analysisActionJDialog(this_)), l_analysisActionJDialogLayout)
+    jm_setLayout_1__hO__xGroupLayout(jm_getContentPane_0(ImageToolJFrame__uget_analysisActionJDialog(this_)), l_analysisActionJDialogLayout)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setHorizontalGroup_1__hU(l_analysisActionJDialogLayout, jm_add_1__hU(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jm_add_1__hU(jm_addContainerGap_0(jm_createSequentialGroup_0(l_analysisActionJDialogLayout)), jm_add_2__hUU(jm_add_1__hU(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jm_addContainerGap_0(jm_add_1__hU(jm_addPreferredGap_1__hU(jm_add_1__hU(jm_add_3__hIII(jm_add_1__hU(jm_createSequentialGroup_0(l_analysisActionJDialogLayout), jm_add_1__hO(jm_add_1__hO(jm_add_1__hO(jm_add_1__hO(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), ImageToolJFrame__uget_blueJLabel(this_)), ImageToolJFrame__uget_greenJLabel(this_)), ImageToolJFrame__uget_redJLabel(this_)), ImageToolJFrame__uget_colorRangeJLabel(this_))), 29, 29, 29), jm_add_1__hU(jm_add_5__hUOUII(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jgetf_TRAILING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), ImageToolJFrame__uget_minJLabel(this_), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), 58, Short__sget_MAX_VALUE()), jm_add_2__hUO(jm_add_5__hUOUII(jm_add_2__hUO(jm_add_2__hUO(jm_createParallelGroup_2__hUZ(l_analysisActionJDialogLayout, jgetf_TRAILING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), 0), jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), ImageToolJFrame__uget_minBlueJTextField(this_)), jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), ImageToolJFrame__uget_minGreenJTextField(this_)), jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), ImageToolJFrame__uget_minRedJTextField(this_), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), 42, Short__sget_MAX_VALUE()), jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), ImageToolJFrame__uget_okJButton(this_)))), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), jm_add_5__hUOUII(jm_add_2__hUU(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, jgetf_TRAILING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jm_addPreferredGap_3__hUII(jm_add_1__hU(jm_createSequentialGroup_0(l_analysisActionJDialogLayout), jm_add_2__hUU(jm_add_2__hUO(jm_createParallelGroup_2__hUZ(l_analysisActionJDialogLayout, jgetf_TRAILING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), 0), jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), ImageToolJFrame__uget_maxRedJTextField(this_)), jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jm_add_1__hU(jm_add_3__hIII(jm_createSequentialGroup_0(l_analysisActionJDialogLayout), 1, 1, 1), jm_add_4__hOUIU(jm_add_1__hO(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), ImageToolJFrame__uget_maxBlueJTextField(this_)), ImageToolJFrame__uget_maxGreenJTextField(this_), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), 43, jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))))))), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop()))), 17, Short__sget_MAX_VALUE())), jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), ImageToolJFrame__uget_maxJLabel(this_), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), 61, Short__sget_MAX_VALUE())))), jgetf_TRAILING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jm_add_3__hIII(jm_add_1__hO(jm_createSequentialGroup_0(l_analysisActionJDialogLayout), ImageToolJFrame__uget_titleJLabel(this_)), 25, 25, 25)))))
+    jm_setHorizontalGroup_1__hU(l_analysisActionJDialogLayout, jm_add_1__hU(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jm_add_1__hU(jm_addContainerGap_0(jm_createSequentialGroup_0(l_analysisActionJDialogLayout)), jm_add_2__hUU(jm_add_1__hU(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jm_addContainerGap_0(jm_add_1__hU(jm_addPreferredGap_1__hU(jm_add_1__hU(jm_add_3__hIII(jm_add_1__hU(jm_createSequentialGroup_0(l_analysisActionJDialogLayout), jm_add_1__hO__xJLabel(jm_add_1__hO__xJLabel(jm_add_1__hO__xJLabel(jm_add_1__hO__xJLabel(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), ImageToolJFrame__uget_blueJLabel(this_)), ImageToolJFrame__uget_greenJLabel(this_)), ImageToolJFrame__uget_redJLabel(this_)), ImageToolJFrame__uget_colorRangeJLabel(this_))), 29, 29, 29), jm_add_1__hU(jm_add_5__hUOUII(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jgetf_TRAILING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), ImageToolJFrame__uget_minJLabel(this_), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), 58, Short__sget_MAX_VALUE()), jm_add_2__hUO(jm_add_5__hUOUII(jm_add_2__hUO(jm_add_2__hUO(jm_createParallelGroup_2__hUZ(l_analysisActionJDialogLayout, jgetf_TRAILING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), 0), jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), ImageToolJFrame__uget_minBlueJTextField(this_)), jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), ImageToolJFrame__uget_minGreenJTextField(this_)), jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), ImageToolJFrame__uget_minRedJTextField(this_), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), 42, Short__sget_MAX_VALUE()), jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), ImageToolJFrame__uget_okJButton(this_)))), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), jm_add_5__hUOUII(jm_add_2__hUU(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, jgetf_TRAILING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jm_addPreferredGap_3__hUII(jm_add_1__hU(jm_createSequentialGroup_0(l_analysisActionJDialogLayout), jm_add_2__hUU(jm_add_2__hUO(jm_createParallelGroup_2__hUZ(l_analysisActionJDialogLayout, jgetf_TRAILING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), 0), jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), ImageToolJFrame__uget_maxRedJTextField(this_)), jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jm_add_1__hU(jm_add_3__hIII(jm_createSequentialGroup_0(l_analysisActionJDialogLayout), 1, 1, 1), jm_add_4__hOUIU(jm_add_1__hO__xJTextField(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), ImageToolJFrame__uget_maxBlueJTextField(this_)), ImageToolJFrame__uget_maxGreenJTextField(this_), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), 43, jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))))))), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop()))), 17, Short__sget_MAX_VALUE())), jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), ImageToolJFrame__uget_maxJLabel(this_), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), 61, Short__sget_MAX_VALUE())))), jgetf_TRAILING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jm_add_3__hIII(jm_add_1__hO__xJLabel(jm_createSequentialGroup_0(l_analysisActionJDialogLayout), ImageToolJFrame__uget_titleJLabel(this_)), 25, 25, 25)))))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setVerticalGroup_1__hU(l_analysisActionJDialogLayout, jm_add_1__hU(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jm_addContainerGap_2__hUI(jm_add_1__hO(jm_add_3__hIII(jm_add_1__hU(jm_addPreferredGap_1__hU(jm_add_1__hU(jm_addPreferredGap_1__hU(jm_add_1__hU(jm_addPreferredGap_1__hU(jm_add_1__hU(jm_addPreferredGap_1__hU(jm_add_1__hO(jm_createSequentialGroup_0(l_analysisActionJDialogLayout), ImageToolJFrame__uget_titleJLabel(this_)), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), jm_add_1__hO(jm_add_1__hO(jm_add_1__hO(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, jgetf_BASELINE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), ImageToolJFrame__uget_minJLabel(this_)), ImageToolJFrame__uget_colorRangeJLabel(this_)), ImageToolJFrame__uget_maxJLabel(this_))), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), jm_add_1__hU(jm_add_1__hO(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, jgetf_TRAILING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), ImageToolJFrame__uget_redJLabel(this_)), jm_add_4__hOUUU(jm_add_4__hOUUU(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, jgetf_BASELINE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), ImageToolJFrame__uget_minRedJTextField(this_), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), ImageToolJFrame__uget_maxRedJTextField(this_), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))))), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), jm_add_1__hU(jm_add_1__hO(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, jgetf_TRAILING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), ImageToolJFrame__uget_greenJLabel(this_)), jm_add_4__hOUUU(jm_add_4__hOUUU(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, jgetf_BASELINE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), ImageToolJFrame__uget_minGreenJTextField(this_), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), ImageToolJFrame__uget_maxGreenJTextField(this_), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))))), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), jm_add_1__hU(jm_add_1__hO(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, jgetf_TRAILING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), ImageToolJFrame__uget_blueJLabel(this_)), jm_add_4__hOUUU(jm_add_4__hOUUU(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, jgetf_BASELINE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), ImageToolJFrame__uget_minBlueJTextField(this_), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), ImageToolJFrame__uget_maxBlueJTextField(this_), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))))), 16, 16, 16), ImageToolJFrame__uget_okJButton(this_)), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), Short__sget_MAX_VALUE())))
+    jm_setVerticalGroup_1__hU(l_analysisActionJDialogLayout, jm_add_1__hU(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jm_addContainerGap_2__hUI(jm_add_1__hO__xJButton(jm_add_3__hIII(jm_add_1__hU(jm_addPreferredGap_1__hU(jm_add_1__hU(jm_addPreferredGap_1__hU(jm_add_1__hU(jm_addPreferredGap_1__hU(jm_add_1__hU(jm_addPreferredGap_1__hU(jm_add_1__hO__xJLabel(jm_createSequentialGroup_0(l_analysisActionJDialogLayout), ImageToolJFrame__uget_titleJLabel(this_)), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), jm_add_1__hO__xJLabel(jm_add_1__hO__xJLabel(jm_add_1__hO__xJLabel(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, jgetf_BASELINE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), ImageToolJFrame__uget_minJLabel(this_)), ImageToolJFrame__uget_colorRangeJLabel(this_)), ImageToolJFrame__uget_maxJLabel(this_))), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), jm_add_1__hU(jm_add_1__hO__xJLabel(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, jgetf_TRAILING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), ImageToolJFrame__uget_redJLabel(this_)), jm_add_4__hOUUU(jm_add_4__hOUUU(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, jgetf_BASELINE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), ImageToolJFrame__uget_minRedJTextField(this_), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), ImageToolJFrame__uget_maxRedJTextField(this_), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))))), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), jm_add_1__hU(jm_add_1__hO__xJLabel(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, jgetf_TRAILING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), ImageToolJFrame__uget_greenJLabel(this_)), jm_add_4__hOUUU(jm_add_4__hOUUU(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, jgetf_BASELINE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), ImageToolJFrame__uget_minGreenJTextField(this_), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), ImageToolJFrame__uget_maxGreenJTextField(this_), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))))), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), jm_add_1__hU(jm_add_1__hO__xJLabel(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, jgetf_TRAILING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), ImageToolJFrame__uget_blueJLabel(this_)), jm_add_4__hOUUU(jm_add_4__hOUUU(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, jgetf_BASELINE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), ImageToolJFrame__uget_minBlueJTextField(this_), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), ImageToolJFrame__uget_maxBlueJTextField(this_), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))))), 16, 16, 16), ImageToolJFrame__uget_okJButton(this_)), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), Short__sget_MAX_VALUE())))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -288,11 +288,11 @@ Function ImageToolJFrame__m_initComponents_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setLayout_1__hO(ImageToolJFrame__u_getContentPane_0(this_), GridLayout__new_2(1, 0))
+    jm_setLayout_1__hO__xGridLayout(ImageToolJFrame__u_getContentPane_0(this_), GridLayout__new_2(1, 0))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setLayout_1__hO(ImageToolJFrame__uget_jPanel1(this_), GridLayout__new_2(1, 0))
+    jm_setLayout_1__hO__xGridLayout(ImageToolJFrame__uget_jPanel1(this_), GridLayout__new_2(1, 0))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -304,7 +304,7 @@ Function ImageToolJFrame__m_initComponents_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addActionListener_1__hO(ImageToolJFrame__uget_fileJMenu(this_), ImageToolJFrame_2__new_1(this_))
+    jm_addActionListener_1__hO__xActionListener(ImageToolJFrame__uget_fileJMenu(this_), ImageToolJFrame_2__new_1(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -312,7 +312,7 @@ Function ImageToolJFrame__m_initComponents_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addActionListener_1__hO(ImageToolJFrame__uget_openImageJMenuItem(this_), ImageToolJFrame_3__new_1(this_))
+    jm_addActionListener_1__hO__xActionListener(ImageToolJFrame__uget_openImageJMenuItem(this_), ImageToolJFrame_3__new_1(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -328,7 +328,7 @@ Function ImageToolJFrame__m_initComponents_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addActionListener_1__hO(ImageToolJFrame__uget_processingJMenu(this_), ImageToolJFrame_4__new_1(this_))
+    jm_addActionListener_1__hO__xActionListener(ImageToolJFrame__uget_processingJMenu(this_), ImageToolJFrame_4__new_1(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -336,7 +336,7 @@ Function ImageToolJFrame__m_initComponents_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addActionListener_1__hO(ImageToolJFrame__uget_analyzeJMenuItem(this_), ImageToolJFrame_5__new_1(this_))
+    jm_addActionListener_1__hO__xActionListener(ImageToolJFrame__uget_analyzeJMenuItem(this_), ImageToolJFrame_5__new_1(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -348,7 +348,7 @@ Function ImageToolJFrame__m_initComponents_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addActionListener_1__hO(ImageToolJFrame__uget_generateMirrorSpriteMenuItem(this_), ImageToolJFrame_6__new_1(this_))
+    jm_addActionListener_1__hO__xActionListener(ImageToolJFrame__uget_generateMirrorSpriteMenuItem(this_), ImageToolJFrame_6__new_1(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -360,7 +360,7 @@ Function ImageToolJFrame__m_initComponents_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addActionListener_1__hO(ImageToolJFrame__uget_generateRotationSpriteJMenuItem(this_), ImageToolJFrame_7__new_1(this_))
+    jm_addActionListener_1__hO__xActionListener(ImageToolJFrame__uget_generateRotationSpriteJMenuItem(this_), ImageToolJFrame_7__new_1(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -372,7 +372,7 @@ Function ImageToolJFrame__m_initComponents_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addActionListener_1__hO(ImageToolJFrame__uget_generateSpriteSplitterMenuItem(this_), ImageToolJFrame_8__new_1(this_))
+    jm_addActionListener_1__hO__xActionListener(ImageToolJFrame__uget_generateSpriteSplitterMenuItem(this_), ImageToolJFrame_8__new_1(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -384,7 +384,7 @@ Function ImageToolJFrame__m_initComponents_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addActionListener_1__hO(ImageToolJFrame__uget_generateRotationMenuItem(this_), ImageToolJFrame_9__new_1(this_))
+    jm_addActionListener_1__hO__xActionListener(ImageToolJFrame__uget_generateRotationMenuItem(this_), ImageToolJFrame_9__new_1(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -396,7 +396,7 @@ Function ImageToolJFrame__m_initComponents_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addActionListener_1__hO(ImageToolJFrame__uget_createStripImageJMenuItem(this_), ImageToolJFrame_10__new_1(this_))
+    jm_addActionListener_1__hO__xActionListener(ImageToolJFrame__uget_createStripImageJMenuItem(this_), ImageToolJFrame_10__new_1(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -408,7 +408,7 @@ Function ImageToolJFrame__m_initComponents_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addActionListener_1__hO(ImageToolJFrame__uget_mirrorJMenuItem(this_), ImageToolJFrame_11__new_1(this_))
+    jm_addActionListener_1__hO__xActionListener(ImageToolJFrame__uget_mirrorJMenuItem(this_), ImageToolJFrame_11__new_1(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -420,7 +420,7 @@ Function ImageToolJFrame__m_initComponents_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addActionListener_1__hO(ImageToolJFrame__uget_scaleImagesJMenuItem(this_), ImageToolJFrame_12__new_1(this_))
+    jm_addActionListener_1__hO__xActionListener(ImageToolJFrame__uget_scaleImagesJMenuItem(this_), ImageToolJFrame_12__new_1(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -432,7 +432,7 @@ Function ImageToolJFrame__m_initComponents_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addActionListener_1__hO(ImageToolJFrame__uget_canvasImagesJMenuItem(this_), ImageToolJFrame_13__new_1(this_))
+    jm_addActionListener_1__hO__xActionListener(ImageToolJFrame__uget_canvasImagesJMenuItem(this_), ImageToolJFrame_13__new_1(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -444,7 +444,7 @@ Function ImageToolJFrame__m_initComponents_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addActionListener_1__hO(ImageToolJFrame__uget_createIconImagesJMenuItem(this_), ImageToolJFrame_14__new_1(this_))
+    jm_addActionListener_1__hO__xActionListener(ImageToolJFrame__uget_createIconImagesJMenuItem(this_), ImageToolJFrame_14__new_1(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -466,7 +466,7 @@ Function ImageToolJFrame__m_initComponents_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function ImageToolJFrame__m_createStripImageJMenuItemActionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function ImageToolJFrame__m_createStripImageJMenuItemActionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     Do
         Dim l_imageUnifierJPanel As LongInt = ImageUnifierJPanel__new_1(ImageToolJFrame__uget_imageProcessorInput(this_))
@@ -477,7 +477,7 @@ Function ImageToolJFrame__m_createStripImageJMenuItemActionPerformed_1__pO(ByVal
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_add_1__hO(ImageToolJFrame__uget_jPanel1(this_), l_imageUnifierJPanel)
+        jm_add_1__hO__xImageUnifierJPanel(ImageToolJFrame__uget_jPanel1(this_), l_imageUnifierJPanel)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -501,7 +501,7 @@ Function ImageToolJFrame__m_createStripImageJMenuItemActionPerformed_1__pO(ByVal
     End If
     Return 0
 End Function
-Function ImageToolJFrame__m_okJButtonActionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function ImageToolJFrame__m_okJButtonActionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     Do
         jm_putF_3__hSOS(ImageToolJFrame__uget_logUtil(this_), jr_str(!"Starting"), this_, jr_str(!"okJButtonActionPerformed"))
@@ -516,7 +516,7 @@ Function ImageToolJFrame__m_okJButtonActionPerformed_1__pO(ByVal this_ As LongIn
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_add_1__hO(ImageToolJFrame__uget_jPanel1(this_), ImageAnalysisResultsJPanel__new_1(l_imageAnalysisResultsArray))
+        jm_add_1__hO__xImageAnalysisResultsJPanel(ImageToolJFrame__uget_jPanel1(this_), ImageAnalysisResultsJPanel__new_1(l_imageAnalysisResultsArray))
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -544,11 +544,11 @@ Function ImageToolJFrame__m_okJButtonActionPerformed_1__pO(ByVal this_ As LongIn
     End If
     Return 0
 End Function
-Function ImageToolJFrame__m_processingJMenuActionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function ImageToolJFrame__m_processingJMenuActionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     Return 0
 End Function
-Function ImageToolJFrame__m_openImageJMenuItemActionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function ImageToolJFrame__m_openImageJMenuItemActionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     Do
         jm_putF_3__hSOS(ImageToolJFrame__uget_logUtil(this_), jr_str(!"Starting"), this_, jr_str(!"openImageJMenuItemActionPerformed"))
@@ -574,14 +574,14 @@ Function ImageToolJFrame__m_openImageJMenuItemActionPerformed_1__pO(ByVal this_ 
     End If
     Return 0
 End Function
-Function ImageToolJFrame__m_onFiles_1__pA(ByVal this_ As LongInt, ByVal p_files As LongInt) As LongInt
+Function ImageToolJFrame__m_onFiles_1__pA__xFileA(ByVal this_ As LongInt, ByVal p_files As LongInt) As LongInt
     Dim l_files As LongInt = p_files
     Do
         jm_putF_3__hSOS(ImageToolJFrame__uget_logUtil(this_), jr_concat(jr_concat(jr_str(!"Reading "), jr_strOfLong(jr_alen(l_files))), jr_str(!" files.")), this_, jr_str(!"onFiles"))
         If (jexc <> 0) Then
             Exit Do
         End If
-        Arrays__s_sort_2__hAO(l_files, ImageToolJFrame_15__new_1(this_))
+        Arrays__s_sort_2__hAO__xFileA_Comparator(l_files, ImageToolJFrame_15__new_1(this_))
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -644,11 +644,11 @@ Function ImageToolJFrame__m_onFiles_1__pA(ByVal this_ As LongInt, ByVal p_files 
     End If
     Return 0
 End Function
-Function ImageToolJFrame__m_fileJMenuActionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function ImageToolJFrame__m_fileJMenuActionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     Return 0
 End Function
-Function ImageToolJFrame__m_analyzeJMenuItemActionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function ImageToolJFrame__m_analyzeJMenuItemActionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     Do
         jm_putF_3__hSOS(ImageToolJFrame__uget_logUtil(this_), jr_str(!"Starting"), this_, jr_str(!"analyzeJMenuItemActionPerformed"))
@@ -674,7 +674,7 @@ Function ImageToolJFrame__m_analyzeJMenuItemActionPerformed_1__pO(ByVal this_ As
     End If
     Return 0
 End Function
-Function ImageToolJFrame__m_generateRotationSpriteJMenuItemActionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function ImageToolJFrame__m_generateRotationSpriteJMenuItemActionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     Do
         jm_putF_3__hSOS(ImageToolJFrame__uget_logUtil(this_), jr_str(!"Starting"), this_, jr_str(!"generateRotationSpriteJMenuItemActionPerformed"))
@@ -689,7 +689,7 @@ Function ImageToolJFrame__m_generateRotationSpriteJMenuItemActionPerformed_1__pO
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_add_1__hO(ImageToolJFrame__uget_jPanel1(this_), l_spriteImageJPanel)
+        jm_add_1__hO__xRotationSpriteImageJPanel(ImageToolJFrame__uget_jPanel1(this_), l_spriteImageJPanel)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -713,7 +713,7 @@ Function ImageToolJFrame__m_generateRotationSpriteJMenuItemActionPerformed_1__pO
     End If
     Return 0
 End Function
-Function ImageToolJFrame__m_generateSpriteSplitterMenuItemActionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function ImageToolJFrame__m_generateSpriteSplitterMenuItemActionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     Do
         jm_putF_3__hSOS(ImageToolJFrame__uget_logUtil(this_), jr_str(!"Starting"), this_, jr_str(!"generateRotationSpriteJMenuItemActionPerformed"))
@@ -728,7 +728,7 @@ Function ImageToolJFrame__m_generateSpriteSplitterMenuItemActionPerformed_1__pO(
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_add_1__hO(ImageToolJFrame__uget_jPanel1(this_), l_imageJPanel)
+        jm_add_1__hO__xSpriteSplitterImageJPanel(ImageToolJFrame__uget_jPanel1(this_), l_imageJPanel)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -752,7 +752,7 @@ Function ImageToolJFrame__m_generateSpriteSplitterMenuItemActionPerformed_1__pO(
     End If
     Return 0
 End Function
-Function ImageToolJFrame__m_generateRotationMenuItemActionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function ImageToolJFrame__m_generateRotationMenuItemActionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     Do
         jm_putF_3__hSOS(ImageToolJFrame__uget_logUtil(this_), jr_str(!"Starting"), this_, jr_str(!"generateRotationSpriteJMenuItemActionPerformed"))
@@ -767,7 +767,7 @@ Function ImageToolJFrame__m_generateRotationMenuItemActionPerformed_1__pO(ByVal 
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_add_1__hO(ImageToolJFrame__uget_jPanel1(this_), l_rotationImageJPanel)
+        jm_add_1__hO__xRotationImageJPanel(ImageToolJFrame__uget_jPanel1(this_), l_rotationImageJPanel)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -791,7 +791,7 @@ Function ImageToolJFrame__m_generateRotationMenuItemActionPerformed_1__pO(ByVal 
     End If
     Return 0
 End Function
-Function ImageToolJFrame__m_scaleImagesJMenuItemActionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function ImageToolJFrame__m_scaleImagesJMenuItemActionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     Do
         jm_putF_3__hSOS(ImageToolJFrame__uget_logUtil(this_), jgetf_START(ImageToolJFrame__uget_commonStrings(this_)), this_, jr_str(!"scaleImagesJMenuItemActionPerformed"))
@@ -806,7 +806,7 @@ Function ImageToolJFrame__m_scaleImagesJMenuItemActionPerformed_1__pO(ByVal this
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_add_1__hO(ImageToolJFrame__uget_jPanel1(this_), l_resizeImageJPanel)
+        jm_add_1__hO__xResizeImageJPanel(ImageToolJFrame__uget_jPanel1(this_), l_resizeImageJPanel)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -830,7 +830,7 @@ Function ImageToolJFrame__m_scaleImagesJMenuItemActionPerformed_1__pO(ByVal this
     End If
     Return 0
 End Function
-Function ImageToolJFrame__m_createIconsJMenuItemActionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function ImageToolJFrame__m_createIconsJMenuItemActionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     Do
         jm_putF_3__hSOS(ImageToolJFrame__uget_logUtil(this_), jgetf_START(ImageToolJFrame__uget_commonStrings(this_)), this_, jr_str(!"createIconsJMenuItemActionPerformed"))
@@ -845,7 +845,7 @@ Function ImageToolJFrame__m_createIconsJMenuItemActionPerformed_1__pO(ByVal this
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_add_1__hO(ImageToolJFrame__uget_jPanel1(this_), l_createIconImagesJPanel)
+        jm_add_1__hO__xCreateIconImagesJPanel(ImageToolJFrame__uget_jPanel1(this_), l_createIconImagesJPanel)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -869,7 +869,7 @@ Function ImageToolJFrame__m_createIconsJMenuItemActionPerformed_1__pO(ByVal this
     End If
     Return 0
 End Function
-Function ImageToolJFrame__m_canvasImagesJMenuItemActionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function ImageToolJFrame__m_canvasImagesJMenuItemActionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     Do
         jm_putF_3__hSOS(ImageToolJFrame__uget_logUtil(this_), jgetf_START(ImageToolJFrame__uget_commonStrings(this_)), this_, jr_str(!"canvasImagesJMenuItemActionPerformed"))
@@ -884,7 +884,7 @@ Function ImageToolJFrame__m_canvasImagesJMenuItemActionPerformed_1__pO(ByVal thi
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_add_1__hO(ImageToolJFrame__uget_jPanel1(this_), l_resizeImageJPanel)
+        jm_add_1__hO__xCanvasImageJPanel(ImageToolJFrame__uget_jPanel1(this_), l_resizeImageJPanel)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -908,7 +908,7 @@ Function ImageToolJFrame__m_canvasImagesJMenuItemActionPerformed_1__pO(ByVal thi
     End If
     Return 0
 End Function
-Function ImageToolJFrame__m_generateMirrorSpriteMenuItemActionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function ImageToolJFrame__m_generateMirrorSpriteMenuItemActionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     Do
         jm_putF_3__hSOS(ImageToolJFrame__uget_logUtil(this_), jr_str(!"Starting"), this_, jr_str(!"generateMirrorSpriteJMenuItemActionPerformed"))
@@ -923,7 +923,7 @@ Function ImageToolJFrame__m_generateMirrorSpriteMenuItemActionPerformed_1__pO(By
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_add_1__hO(ImageToolJFrame__uget_jPanel1(this_), l_spriteImageJPanel)
+        jm_add_1__hO__xMirrorSpriteImageJPanel(ImageToolJFrame__uget_jPanel1(this_), l_spriteImageJPanel)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -947,7 +947,7 @@ Function ImageToolJFrame__m_generateMirrorSpriteMenuItemActionPerformed_1__pO(By
     End If
     Return 0
 End Function
-Function ImageToolJFrame__m_mirrorJMenuItemActionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function ImageToolJFrame__m_mirrorJMenuItemActionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     Do
         jm_putF_3__hSOS(ImageToolJFrame__uget_logUtil(this_), jr_str(!"Starting"), this_, jr_str(!"generateMirrorJMenuItemActionPerformed"))
@@ -962,7 +962,7 @@ Function ImageToolJFrame__m_mirrorJMenuItemActionPerformed_1__pO(ByVal this_ As 
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_add_1__hO(ImageToolJFrame__uget_jPanel1(this_), l_mirrorImageJPanel)
+        jm_add_1__hO__xMirrorImageJPanel(ImageToolJFrame__uget_jPanel1(this_), l_mirrorImageJPanel)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -1022,7 +1022,7 @@ Function ImageToolJFrame__m_getMaxBlueJTextField_0(ByVal this_ As LongInt) As Lo
     Return ImageToolJFrame__uget_maxBlueJTextField(this_)
     Return 0
 End Function
-Function ImageToolJFrame__m_setMaxBlueJTextField_1__pO(ByVal this_ As LongInt, ByVal p_maxBlueJTextField As LongInt) As LongInt
+Function ImageToolJFrame__m_setMaxBlueJTextField_1__pO__xJTextField(ByVal this_ As LongInt, ByVal p_maxBlueJTextField As LongInt) As LongInt
     Dim l_maxBlueJTextField As LongInt = p_maxBlueJTextField
     ImageToolJFrame__uset_maxBlueJTextField(this_, ImageToolJFrame__uget_maxBlueJTextField(this_))
     Return 0
@@ -1031,7 +1031,7 @@ Function ImageToolJFrame__m_getMaxGreenJTextField_0(ByVal this_ As LongInt) As L
     Return ImageToolJFrame__uget_maxGreenJTextField(this_)
     Return 0
 End Function
-Function ImageToolJFrame__m_setMaxGreenJTextField_1__pO(ByVal this_ As LongInt, ByVal p_maxGreenJTextField As LongInt) As LongInt
+Function ImageToolJFrame__m_setMaxGreenJTextField_1__pO__xJTextField(ByVal this_ As LongInt, ByVal p_maxGreenJTextField As LongInt) As LongInt
     Dim l_maxGreenJTextField As LongInt = p_maxGreenJTextField
     ImageToolJFrame__uset_maxGreenJTextField(this_, ImageToolJFrame__uget_maxGreenJTextField(this_))
     Return 0
@@ -1040,7 +1040,7 @@ Function ImageToolJFrame__m_getMaxRedJTextField_0(ByVal this_ As LongInt) As Lon
     Return ImageToolJFrame__uget_maxRedJTextField(this_)
     Return 0
 End Function
-Function ImageToolJFrame__m_setMaxRedJTextField_1__pO(ByVal this_ As LongInt, ByVal p_maxRedJTextField As LongInt) As LongInt
+Function ImageToolJFrame__m_setMaxRedJTextField_1__pO__xJTextField(ByVal this_ As LongInt, ByVal p_maxRedJTextField As LongInt) As LongInt
     Dim l_maxRedJTextField As LongInt = p_maxRedJTextField
     ImageToolJFrame__uset_maxRedJTextField(this_, ImageToolJFrame__uget_maxRedJTextField(this_))
     Return 0
@@ -1049,7 +1049,7 @@ Function ImageToolJFrame__m_getMinBlueJTextField_0(ByVal this_ As LongInt) As Lo
     Return ImageToolJFrame__uget_minBlueJTextField(this_)
     Return 0
 End Function
-Function ImageToolJFrame__m_setMinBlueJTextField_1__pO(ByVal this_ As LongInt, ByVal p_minBlueJTextField As LongInt) As LongInt
+Function ImageToolJFrame__m_setMinBlueJTextField_1__pO__xJTextField(ByVal this_ As LongInt, ByVal p_minBlueJTextField As LongInt) As LongInt
     Dim l_minBlueJTextField As LongInt = p_minBlueJTextField
     ImageToolJFrame__uset_minBlueJTextField(this_, ImageToolJFrame__uget_minBlueJTextField(this_))
     Return 0
@@ -1058,7 +1058,7 @@ Function ImageToolJFrame__m_getMinGreenJTextField_0(ByVal this_ As LongInt) As L
     Return ImageToolJFrame__uget_minGreenJTextField(this_)
     Return 0
 End Function
-Function ImageToolJFrame__m_setMinGreenJTextField_1__pO(ByVal this_ As LongInt, ByVal p_minGreenJTextField As LongInt) As LongInt
+Function ImageToolJFrame__m_setMinGreenJTextField_1__pO__xJTextField(ByVal this_ As LongInt, ByVal p_minGreenJTextField As LongInt) As LongInt
     Dim l_minGreenJTextField As LongInt = p_minGreenJTextField
     ImageToolJFrame__uset_minGreenJTextField(this_, ImageToolJFrame__uget_minGreenJTextField(this_))
     Return 0
@@ -1067,7 +1067,7 @@ Function ImageToolJFrame__m_getMinRedJTextField_0(ByVal this_ As LongInt) As Lon
     Return ImageToolJFrame__uget_minRedJTextField(this_)
     Return 0
 End Function
-Function ImageToolJFrame__m_setMinRedJTextField_1__pO(ByVal this_ As LongInt, ByVal p_minRedJTextField As LongInt) As LongInt
+Function ImageToolJFrame__m_setMinRedJTextField_1__pO__xJTextField(ByVal this_ As LongInt, ByVal p_minRedJTextField As LongInt) As LongInt
     Dim l_minRedJTextField As LongInt = p_minRedJTextField
     ImageToolJFrame__uset_minRedJTextField(this_, ImageToolJFrame__uget_minRedJTextField(this_))
     Return 0
@@ -1094,9 +1094,9 @@ Function ImageToolJFrame_1__new_1(ByVal p_jouter As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function ImageToolJFrame_1__m_actionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function ImageToolJFrame_1__m_actionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
-    ImageToolJFrame_1__u_okJButtonActionPerformed_1__hU(this_, l_evt)
+    ImageToolJFrame_1__u_okJButtonActionPerformed_1__hU__xActionEvent(this_, l_evt)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -1124,9 +1124,9 @@ Function ImageToolJFrame_2__new_1(ByVal p_jouter As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function ImageToolJFrame_2__m_actionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function ImageToolJFrame_2__m_actionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
-    ImageToolJFrame_2__u_fileJMenuActionPerformed_1__hU(this_, l_evt)
+    ImageToolJFrame_2__u_fileJMenuActionPerformed_1__hU__xActionEvent(this_, l_evt)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -1154,9 +1154,9 @@ Function ImageToolJFrame_3__new_1(ByVal p_jouter As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function ImageToolJFrame_3__m_actionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function ImageToolJFrame_3__m_actionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
-    ImageToolJFrame_3__u_openImageJMenuItemActionPerformed_1__hU(this_, l_evt)
+    ImageToolJFrame_3__u_openImageJMenuItemActionPerformed_1__hU__xActionEvent(this_, l_evt)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -1184,9 +1184,9 @@ Function ImageToolJFrame_4__new_1(ByVal p_jouter As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function ImageToolJFrame_4__m_actionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function ImageToolJFrame_4__m_actionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
-    ImageToolJFrame_4__u_processingJMenuActionPerformed_1__hU(this_, l_evt)
+    ImageToolJFrame_4__u_processingJMenuActionPerformed_1__hU__xActionEvent(this_, l_evt)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -1214,9 +1214,9 @@ Function ImageToolJFrame_5__new_1(ByVal p_jouter As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function ImageToolJFrame_5__m_actionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function ImageToolJFrame_5__m_actionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
-    ImageToolJFrame_5__u_analyzeJMenuItemActionPerformed_1__hU(this_, l_evt)
+    ImageToolJFrame_5__u_analyzeJMenuItemActionPerformed_1__hU__xActionEvent(this_, l_evt)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -1244,9 +1244,9 @@ Function ImageToolJFrame_6__new_1(ByVal p_jouter As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function ImageToolJFrame_6__m_actionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function ImageToolJFrame_6__m_actionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
-    ImageToolJFrame_6__u_generateMirrorSpriteMenuItemActionPerformed_1__hU(this_, l_evt)
+    ImageToolJFrame_6__u_generateMirrorSpriteMenuItemActionPerformed_1__hU__xActionEvent(this_, l_evt)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -1274,9 +1274,9 @@ Function ImageToolJFrame_7__new_1(ByVal p_jouter As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function ImageToolJFrame_7__m_actionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function ImageToolJFrame_7__m_actionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
-    ImageToolJFrame_7__u_generateRotationSpriteJMenuItemActionPerformed_1__hU(this_, l_evt)
+    ImageToolJFrame_7__u_generateRotationSpriteJMenuItemActionPerformed_1__hU__xActionEvent(this_, l_evt)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -1304,9 +1304,9 @@ Function ImageToolJFrame_8__new_1(ByVal p_jouter As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function ImageToolJFrame_8__m_actionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function ImageToolJFrame_8__m_actionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
-    ImageToolJFrame_8__u_generateSpriteSplitterMenuItemActionPerformed_1__hU(this_, l_evt)
+    ImageToolJFrame_8__u_generateSpriteSplitterMenuItemActionPerformed_1__hU__xActionEvent(this_, l_evt)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -1334,9 +1334,9 @@ Function ImageToolJFrame_9__new_1(ByVal p_jouter As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function ImageToolJFrame_9__m_actionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function ImageToolJFrame_9__m_actionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
-    ImageToolJFrame_9__u_generateRotationMenuItemActionPerformed_1__hU(this_, l_evt)
+    ImageToolJFrame_9__u_generateRotationMenuItemActionPerformed_1__hU__xActionEvent(this_, l_evt)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -1364,9 +1364,9 @@ Function ImageToolJFrame_10__new_1(ByVal p_jouter As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function ImageToolJFrame_10__m_actionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function ImageToolJFrame_10__m_actionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
-    ImageToolJFrame_10__u_createStripImageJMenuItemActionPerformed_1__hU(this_, l_evt)
+    ImageToolJFrame_10__u_createStripImageJMenuItemActionPerformed_1__hU__xActionEvent(this_, l_evt)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -1394,9 +1394,9 @@ Function ImageToolJFrame_11__new_1(ByVal p_jouter As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function ImageToolJFrame_11__m_actionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function ImageToolJFrame_11__m_actionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
-    ImageToolJFrame_11__u_mirrorJMenuItemActionPerformed_1__hU(this_, l_evt)
+    ImageToolJFrame_11__u_mirrorJMenuItemActionPerformed_1__hU__xActionEvent(this_, l_evt)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -1424,9 +1424,9 @@ Function ImageToolJFrame_12__new_1(ByVal p_jouter As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function ImageToolJFrame_12__m_actionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function ImageToolJFrame_12__m_actionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
-    ImageToolJFrame_12__u_scaleImagesJMenuItemActionPerformed_1__hU(this_, l_evt)
+    ImageToolJFrame_12__u_scaleImagesJMenuItemActionPerformed_1__hU__xActionEvent(this_, l_evt)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -1454,9 +1454,9 @@ Function ImageToolJFrame_13__new_1(ByVal p_jouter As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function ImageToolJFrame_13__m_actionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function ImageToolJFrame_13__m_actionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
-    ImageToolJFrame_13__u_canvasImagesJMenuItemActionPerformed_1__hU(this_, l_evt)
+    ImageToolJFrame_13__u_canvasImagesJMenuItemActionPerformed_1__hU__xActionEvent(this_, l_evt)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -1484,9 +1484,9 @@ Function ImageToolJFrame_14__new_1(ByVal p_jouter As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function ImageToolJFrame_14__m_actionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function ImageToolJFrame_14__m_actionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
-    ImageToolJFrame_14__u_createIconsJMenuItemActionPerformed_1__hU(this_, l_evt)
+    ImageToolJFrame_14__u_createIconsJMenuItemActionPerformed_1__hU__xActionEvent(this_, l_evt)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -1514,7 +1514,7 @@ Function ImageToolJFrame_15__new_1(ByVal p_jouter As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function ImageToolJFrame_15__m_compare_2__pOO(ByVal this_ As LongInt, ByVal p_file1 As LongInt, ByVal p_file2 As LongInt) As LongInt
+Function ImageToolJFrame_15__m_compare_2__pOO__xFile_File(ByVal this_ As LongInt, ByVal p_file1 As LongInt, ByVal p_file2 As LongInt) As LongInt
     Dim l_file1 As LongInt = p_file1
     Dim l_file2 As LongInt = p_file2
     Dim l_fileNameIndexValue1 As LongInt = ImageToolJFrame_15__u_extractIndexNumberIfAnyFromFileName_1__hS(this_, jm_getName_0(l_file1))

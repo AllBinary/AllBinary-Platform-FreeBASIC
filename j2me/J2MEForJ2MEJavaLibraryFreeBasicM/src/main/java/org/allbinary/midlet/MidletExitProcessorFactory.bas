@@ -59,9 +59,9 @@ Function MidletExitProcessorFactory__s_getInstance_0() As LongInt
     Return MidletExitProcessorFactory__sget_instance()
     Return 0
 End Function
-Function MidletExitProcessorFactory__m_getExitInstance_1__pO(ByVal this_ As LongInt, ByVal p_midlet As LongInt) As LongInt
+Function MidletExitProcessorFactory__m_getExitInstance_1__pO__xMIDlet(ByVal this_ As LongInt, ByVal p_midlet As LongInt) As LongInt
     Dim l_midlet As LongInt = p_midlet
-    If jt(jb((jt(AppletUtil__s_isAppletLoader_1__hO(l_midlet)) OrElse jt(J2MEUtil__s_isJ2ME_0())))) Then
+    If jt(jb((jt(AppletUtil__s_isAppletLoader_1__hO__xMIDlet(l_midlet)) OrElse jt(J2MEUtil__s_isJ2ME_0())))) Then
         Return Processor__s_getInstance_0()
     Else
         Return MidletExitProcessor__new_1(l_midlet)

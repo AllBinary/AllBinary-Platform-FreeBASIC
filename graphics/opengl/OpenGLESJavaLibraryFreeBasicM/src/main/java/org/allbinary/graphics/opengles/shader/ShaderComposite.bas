@@ -117,7 +117,7 @@ Function ShaderComposite__new_8(ByVal p_requiresOpenGLVersion As LongInt, ByVal 
     End If
     Return this_
 End Function
-Function ShaderComposite__m_init_1__pO(ByVal this_ As LongInt, ByVal p_gl As LongInt) As LongInt
+Function ShaderComposite__m_init_1__pO__xGL10(ByVal this_ As LongInt, ByVal p_gl As LongInt) As LongInt
     Dim l_gl As LongInt = p_gl
     ShaderComposite__uset_programHandle(this_, jm_init_3__hOAU(ShaderComposite__uget_shaderInitializer(this_), l_gl, ShaderComposite__uget_shaderArray(this_), jgetf_attributeArray(ShaderComposite__uget_compositeShaderUpdater(this_))))
     If (jexc <> 0) Then

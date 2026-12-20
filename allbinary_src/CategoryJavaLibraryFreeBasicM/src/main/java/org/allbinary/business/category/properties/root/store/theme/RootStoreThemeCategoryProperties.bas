@@ -144,7 +144,7 @@ Function RootStoreThemeCategoryProperties__m_initPath_0(ByVal this_ As LongInt) 
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setRootFilePath_1__hO(this_, AbPath__new_2(jr_concat(URLGLOBALS__s_getMainPath_0(), jm_toString_0(l_abPath)), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())))
+    jm_setRootFilePath_1__hO__xAbPath(this_, AbPath__new_2(jr_concat(URLGLOBALS__s_getMainPath_0(), jm_toString_0(l_abPath)), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())))
     If (jexc <> 0) Then
         Return 0
     End If

@@ -63,7 +63,7 @@ Function AbCrypt__m_init_1__pS(ByVal this_ As LongInt, ByVal p_keyAsString As Lo
     End If
     Do
         Do
-            Security__s_addProvider_1__hO(BouncyCastleProvider__new_0())
+            Security__s_addProvider_1__hO__xBouncyCastleProvider(BouncyCastleProvider__new_0())
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -84,7 +84,7 @@ Function AbCrypt__m_init_1__pS(ByVal this_ As LongInt, ByVal p_keyAsString As Lo
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_keySpec As LongInt = jm_getInstance_2__hSA(KeySpecFactory__s_getInstance_0(), AbCrypt__uget_algorithm(this_), l_key)
+        Dim l_keySpec As LongInt = jm_getInstance_2__hSA__xString_byteA(KeySpecFactory__s_getInstance_0(), AbCrypt__uget_algorithm(this_), l_key)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -92,7 +92,7 @@ Function AbCrypt__m_init_1__pS(ByVal this_ As LongInt, ByVal p_keyAsString As Lo
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_secretKey As LongInt = jm_generateSecret_1__hO(l_keyFactory, l_keySpec)
+        Dim l_secretKey As LongInt = jm_generateSecret_1__hO__xKeySpec(l_keyFactory, l_keySpec)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -119,10 +119,10 @@ Function AbCrypt__m_init_1__pS(ByVal this_ As LongInt, ByVal p_keyAsString As Lo
     End If
     Return 0
 End Function
-Function AbCrypt__m_encrypt_1__pA(ByVal this_ As LongInt, ByVal p_array As LongInt) As LongInt
+Function AbCrypt__m_encrypt_1__pA__xbyteA(ByVal this_ As LongInt, ByVal p_array As LongInt) As LongInt
     Dim l_array As LongInt = p_array
     Do
-        Return jm_encrypt_1__hA(AbCrypt__uget_secretComposite(this_), l_array)
+        Return jm_encrypt_1__hA__xbyteA(AbCrypt__uget_secretComposite(this_), l_array)
         Exit Do
     Loop
     If ((jexc <> 0) AndAlso (jr_catch(jcid_Exception))) Then
@@ -139,10 +139,10 @@ Function AbCrypt__m_encrypt_1__pA(ByVal this_ As LongInt, ByVal p_array As LongI
     End If
     Return 0
 End Function
-Function AbCrypt__m_decrypt_1__pA(ByVal this_ As LongInt, ByVal p_array As LongInt) As LongInt
+Function AbCrypt__m_decrypt_1__pA__xbyteA(ByVal this_ As LongInt, ByVal p_array As LongInt) As LongInt
     Dim l_array As LongInt = p_array
     Do
-        Return jm_decrypt_1__hA(AbCrypt__uget_secretComposite(this_), l_array)
+        Return jm_decrypt_1__hA__xbyteA(AbCrypt__uget_secretComposite(this_), l_array)
         Exit Do
     Loop
     If ((jexc <> 0) AndAlso (jr_catch(jcid_Exception))) Then

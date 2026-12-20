@@ -64,7 +64,7 @@ Function NullTickable__s_getInstance_0() As LongInt
     Return NullTickable__sget_SINGLETON()
     Return 0
 End Function
-Function NullTickable__m_processTick_1__pO(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt) As LongInt
+Function NullTickable__m_processTick_1__pO__xAllBinaryLayerManager(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt) As LongInt
     Dim l_allBinaryLayerManager As LongInt = p_allBinaryLayerManager
     Return 0
 End Function

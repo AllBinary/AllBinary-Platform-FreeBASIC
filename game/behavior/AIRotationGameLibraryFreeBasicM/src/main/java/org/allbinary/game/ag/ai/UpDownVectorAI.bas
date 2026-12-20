@@ -63,7 +63,7 @@ Function UpDownVectorAI__new_2(ByVal p_ownerLayerInterface As LongInt, ByVal p_g
     End If
     Return this_
 End Function
-Function UpDownVectorAI__m_processAI_1__pO(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt) As LongInt
+Function UpDownVectorAI__m_processAI_1__pO__xAllBinaryLayerManager(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt) As LongInt
     Dim l_allBinaryLayerManager As LongInt = p_allBinaryLayerManager
     Dim l_y As LongInt = ji((jm_getHeight_0(jm_getOwnerLayerInterface_0(this_)) * 270))
     If (jexc <> 0) Then
@@ -99,7 +99,7 @@ Function UpDownVectorAI__m_processAI_1__pO(ByVal this_ As LongInt, ByVal p_allBi
         UpDownVectorAI__uset_index(this_, ji((UpDownVectorAI__uget_index(this_) + 1)))
     Else
         UpDownVectorAI__uset_index(this_, 0)
-        jm_processAI_1__hO(this_, l_allBinaryLayerManager)
+        jm_processAI_1__hO__xAllBinaryLayerManager(this_, l_allBinaryLayerManager)
         If (jexc <> 0) Then
             Return 0
         End If

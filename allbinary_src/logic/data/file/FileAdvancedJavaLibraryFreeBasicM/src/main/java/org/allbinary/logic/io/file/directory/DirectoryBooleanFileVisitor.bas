@@ -44,12 +44,12 @@ Function DirectoryBooleanFileVisitor__new_0() As LongInt
     End If
     Return this_
 End Function
-Function DirectoryBooleanFileVisitor__m_visit_1__pO(ByVal this_ As LongInt, ByVal p_anyType As LongInt) As LongInt
+Function DirectoryBooleanFileVisitor__m_visit_1__pO__xAny(ByVal this_ As LongInt, ByVal p_anyType As LongInt) As LongInt
     Dim l_anyType As LongInt = p_anyType
-    Return jm_visit_1__hO(this_, l_anyType)
+    Return jm_visit_1__hO__xAbFile(this_, l_anyType)
     Return 0
 End Function
-Function DirectoryBooleanFileVisitor__m_visit_1__pO(ByVal this_ As LongInt, ByVal p_file As LongInt) As LongInt
+Function DirectoryBooleanFileVisitor__m_visit_1__pO__xAbFile(ByVal this_ As LongInt, ByVal p_file As LongInt) As LongInt
     Dim l_file As LongInt = p_file
     If jt(jm_isDirectory_0(l_file)) Then
         Return 1

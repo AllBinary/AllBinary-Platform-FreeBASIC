@@ -65,7 +65,7 @@ Function NewWorkFlowFactory__new_0() As LongInt
     End If
     Return this_
 End Function
-Function NewWorkFlowFactory__m_getInstance_3__pOOO(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_hashMap As LongInt, ByVal p_pageContext As LongInt) As LongInt
+Function NewWorkFlowFactory__m_getInstance_3__pOOO__xAbeClientInformationInterface_HashMap_PageContext(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_hashMap As LongInt, ByVal p_pageContext As LongInt) As LongInt
     Dim l_abeClientInformation As LongInt = p_abeClientInformation
     Dim l_hashMap As LongInt = p_hashMap
     Dim l_pageContext As LongInt = p_pageContext
@@ -86,7 +86,7 @@ Function NewWorkFlowFactory__m_getInstance_3__pOOO(ByVal this_ As LongInt, ByVal
         If (jexc <> 0) Then
             Exit Do
         End If
-        jr_aset(l_classes, 1, jm_getClass_2__hOS(AbeFactory__s_getInstance_0(), l_abeClientInformation, jr_str(!"javax.servlet.jsp.PageContext")))
+        jr_aset(l_classes, 1, jm_getClass_2__hOS__xAbeClientInformationInterface_String(AbeFactory__s_getInstance_0(), l_abeClientInformation, jr_str(!"javax.servlet.jsp.PageContext")))
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -98,7 +98,7 @@ Function NewWorkFlowFactory__m_getInstance_3__pOOO(ByVal this_ As LongInt, ByVal
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_anyType As LongInt = jm_getInstance_4__hOSAA(AbeFactory__s_getInstance_0(), l_abeClientInformation, l_className, l_classes, l_params)
+        Dim l_anyType As LongInt = jm_getInstance_4__hOSAA__xAbeClientInformationInterface_String_ClassA_AnyA(AbeFactory__s_getInstance_0(), l_abeClientInformation, l_className, l_classes, l_params)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -145,7 +145,7 @@ Function NewWorkFlowFactory__m_getInstance_3__pOOO(ByVal this_ As LongInt, ByVal
     End If
     Return 0
 End Function
-Function NewWorkFlowFactory__m_getInstance_2__pOS(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_className As LongInt) As LongInt
+Function NewWorkFlowFactory__m_getInstance_2__pOS__xAbeClientInformationInterface_String(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_className As LongInt) As LongInt
     Dim l_abeClientInformation As LongInt = p_abeClientInformation
     Dim l_className As LongInt = p_className
     Do

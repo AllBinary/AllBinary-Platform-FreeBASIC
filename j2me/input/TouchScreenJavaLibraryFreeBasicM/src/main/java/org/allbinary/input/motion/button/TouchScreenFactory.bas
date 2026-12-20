@@ -122,7 +122,7 @@ Function TouchScreenFactory__m_isMultiTouchDistinct_0(ByVal this_ As LongInt) As
     Return TouchScreenFactory__uget_multiTouchDistinct(this_)
     Return 0
 End Function
-Function TouchScreenFactory__m_setTouchScreenType_1__pO(ByVal this_ As LongInt, ByVal p_touchScreenType As LongInt) As LongInt
+Function TouchScreenFactory__m_setTouchScreenType_1__pO__xTouchScreenType(ByVal this_ As LongInt, ByVal p_touchScreenType As LongInt) As LongInt
     Dim l_touchScreenType As LongInt = p_touchScreenType
     TouchScreenFactory__uset_touchScreenType(this_, l_touchScreenType)
     Return 0

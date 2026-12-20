@@ -66,22 +66,22 @@ Function GeographicMapTopViewGameLayerBehavior1__new_3(ByVal p_maxGravityActionI
     End If
     Return this_
 End Function
-Function GeographicMapTopViewGameLayerBehavior1__m_gravity_4__pOAAO(ByVal this_ As LongInt, ByVal p_velocityProperties As LongInt, ByVal p_geographicMapInterfaceArray As LongInt, ByVal p_geographicMapCellTypeArray As LongInt, ByVal p_geographicMapCellPosition As LongInt) As LongInt
+Function GeographicMapTopViewGameLayerBehavior1__m_gravity_4__pOAAO__xVelocityProperties_BasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition(ByVal this_ As LongInt, ByVal p_velocityProperties As LongInt, ByVal p_geographicMapInterfaceArray As LongInt, ByVal p_geographicMapCellTypeArray As LongInt, ByVal p_geographicMapCellPosition As LongInt) As LongInt
     Dim l_velocityProperties As LongInt = p_velocityProperties
     Dim l_geographicMapInterfaceArray As LongInt = p_geographicMapInterfaceArray
     Dim l_geographicMapCellTypeArray As LongInt = p_geographicMapCellTypeArray
     Dim l_geographicMapCellPosition As LongInt = p_geographicMapCellPosition
     If jt(jb((l_geographicMapCellPosition <> SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()))) Then
-        jm_getCellTypeAt_3__hAAO(GeographicMapTopViewGameLayerBehavior1__uget_geographicMapBehavior(this_), l_geographicMapInterfaceArray, l_geographicMapCellTypeArray, l_geographicMapCellPosition)
+        jm_getCellTypeAt_3__hAAO__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition(GeographicMapTopViewGameLayerBehavior1__uget_geographicMapBehavior(this_), l_geographicMapInterfaceArray, l_geographicMapCellTypeArray, l_geographicMapCellPosition)
         If (jexc <> 0) Then
             Return 0
         End If
-        Dim l_hasSolidBlock As LongInt = jm_hasSolidBlock_2__hAA(this_, l_geographicMapInterfaceArray, l_geographicMapCellTypeArray)
+        Dim l_hasSolidBlock As LongInt = jm_hasSolidBlock_2__hAA__xBasicGeographicMapA_GeographicMapCellTypeA(this_, l_geographicMapInterfaceArray, l_geographicMapCellTypeArray)
         If (jexc <> 0) Then
             Return 0
         End If
         If jt(jnot(l_hasSolidBlock)) Then
-            jm_process_2__hOI(GeographicMapTopViewGameLayerBehavior1__uget_gravityUtil(this_), l_velocityProperties, jgetf_GAME_GRAVITY_VELOCITY(GeographicMapTopViewGameLayerBehavior1__uget_gravityUtil(this_)))
+            jm_process_2__hOI__xVelocityProperties_int(GeographicMapTopViewGameLayerBehavior1__uget_gravityUtil(this_), l_velocityProperties, jgetf_GAME_GRAVITY_VELOCITY(GeographicMapTopViewGameLayerBehavior1__uget_gravityUtil(this_)))
             If (jexc <> 0) Then
                 Return 0
             End If
@@ -98,7 +98,7 @@ Function GeographicMapTopViewGameLayerBehavior1__m_gravity_4__pOAAO(ByVal this_ 
     End If
     Return 0
 End Function
-Function GeographicMapTopViewGameLayerBehavior1__m_getPosition_4__pAOII(ByVal this_ As LongInt, ByVal p_geographicMapInterfaceArray As LongInt, ByVal p_layer As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
+Function GeographicMapTopViewGameLayerBehavior1__m_getPosition_4__pAOII__xBasicGeographicMapA_AllBinaryLayer_int_int(ByVal this_ As LongInt, ByVal p_geographicMapInterfaceArray As LongInt, ByVal p_layer As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
     Dim l_geographicMapInterfaceArray As LongInt = p_geographicMapInterfaceArray
     Dim l_layer As LongInt = p_layer
     Dim l_x As LongInt = p_x
@@ -114,7 +114,7 @@ Function GeographicMapTopViewGameLayerBehavior1__m_getPosition_4__pAOII(ByVal th
     Return jm_getCellPositionAtXYNoThrow_2__hII(jr_aget(l_geographicMapInterfaceArray, 0), l_xCellPosition, l_yCellPosition)
     Return 0
 End Function
-Function GeographicMapTopViewGameLayerBehavior1__m_getLeftPosition_2__pAO(ByVal this_ As LongInt, ByVal p_geographicMapInterfaceArray As LongInt, ByVal p_layer As LongInt) As LongInt
+Function GeographicMapTopViewGameLayerBehavior1__m_getLeftPosition_2__pAO__xBasicGeographicMapA_AllBinaryLayer(ByVal this_ As LongInt, ByVal p_geographicMapInterfaceArray As LongInt, ByVal p_layer As LongInt) As LongInt
     Dim l_geographicMapInterfaceArray As LongInt = p_geographicMapInterfaceArray
     Dim l_layer As LongInt = p_layer
     Dim l_xCellPosition As LongInt = jm_getXP_0(l_layer)
@@ -128,7 +128,7 @@ Function GeographicMapTopViewGameLayerBehavior1__m_getLeftPosition_2__pAO(ByVal 
     Return jm_getCellPositionAtXYNoThrow_2__hII(jr_aget(l_geographicMapInterfaceArray, 0), l_xCellPosition, l_yCellPosition)
     Return 0
 End Function
-Function GeographicMapTopViewGameLayerBehavior1__m_getRightPosition_2__pAO(ByVal this_ As LongInt, ByVal p_geographicMapInterfaceArray As LongInt, ByVal p_layer As LongInt) As LongInt
+Function GeographicMapTopViewGameLayerBehavior1__m_getRightPosition_2__pAO__xBasicGeographicMapA_AllBinaryLayer(ByVal this_ As LongInt, ByVal p_geographicMapInterfaceArray As LongInt, ByVal p_layer As LongInt) As LongInt
     Dim l_geographicMapInterfaceArray As LongInt = p_geographicMapInterfaceArray
     Dim l_layer As LongInt = p_layer
     Dim l_xCellPosition As LongInt = ji((jm_getXP_0(l_layer) + jm_getWidth_0(l_layer)))
@@ -142,14 +142,14 @@ Function GeographicMapTopViewGameLayerBehavior1__m_getRightPosition_2__pAO(ByVal
     Return jm_getCellPositionAtXYNoThrow_2__hII(jr_aget(l_geographicMapInterfaceArray, 0), l_xCellPosition, l_yCellPosition)
     Return 0
 End Function
-Function GeographicMapTopViewGameLayerBehavior1__m_getGeographicMapCellPositionIfNotSolidBlockOrOffMapLocation_6__pAAOOII(ByVal this_ As LongInt, ByVal p_geographicMapInterfaceArray As LongInt, ByVal p_geographicMapCellTypeArray As LongInt, ByVal p_velocityProperties As LongInt, ByVal p_layer As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
+Function GeographicMapTopViewGameLayerBehavior1__m_getGeographicMapCellPositionIfNotSolidBlockOrOffMapLocation_6__pAAOOII__xBasicGeographicMapA_GeographicMapCellTypeA_VelocityProperties_AllBinaryLayer_int_int(ByVal this_ As LongInt, ByVal p_geographicMapInterfaceArray As LongInt, ByVal p_geographicMapCellTypeArray As LongInt, ByVal p_velocityProperties As LongInt, ByVal p_layer As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
     Dim l_geographicMapInterfaceArray As LongInt = p_geographicMapInterfaceArray
     Dim l_geographicMapCellTypeArray As LongInt = p_geographicMapCellTypeArray
     Dim l_velocityProperties As LongInt = p_velocityProperties
     Dim l_layer As LongInt = p_layer
     Dim l_x As LongInt = p_x
     Dim l_y As LongInt = p_y
-    Dim l_geographicMapCellPosition As LongInt = jm_getPosition_4__hAOII(this_, l_geographicMapInterfaceArray, l_layer, l_x, l_y)
+    Dim l_geographicMapCellPosition As LongInt = jm_getPosition_4__hAOII__xBasicGeographicMapA_AllBinaryLayer_int_int(this_, l_geographicMapInterfaceArray, l_layer, l_x, l_y)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -160,11 +160,11 @@ Function GeographicMapTopViewGameLayerBehavior1__m_getGeographicMapCellPositionI
             Return 0
         End If
         If jt(jb((jt(jb((jt(jb((jt(jb((jm_getColumn_0(l_possibleStepGeographicMapCellPosition) > 0))) AndAlso jt(jb((jm_getRow_0(l_possibleStepGeographicMapCellPosition) > 0)))))) AndAlso jt(jb((jm_getColumn_0(l_possibleStepGeographicMapCellPosition) < jm_getColumns_0(l_tiledLayer))))))) AndAlso jt(jb((jm_getRow_0(l_possibleStepGeographicMapCellPosition) < jm_getRows_0(l_tiledLayer))))))) Then
-            jm_getCellTypeAt_3__hAAO(GeographicMapTopViewGameLayerBehavior1__uget_geographicMapBehavior(this_), l_geographicMapInterfaceArray, l_geographicMapCellTypeArray, l_possibleStepGeographicMapCellPosition)
+            jm_getCellTypeAt_3__hAAO__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition(GeographicMapTopViewGameLayerBehavior1__uget_geographicMapBehavior(this_), l_geographicMapInterfaceArray, l_geographicMapCellTypeArray, l_possibleStepGeographicMapCellPosition)
             If (jexc <> 0) Then
                 Return 0
             End If
-            Dim l_hasSolidBlock As LongInt = jm_hasSolidBlock_2__hAA(this_, l_geographicMapInterfaceArray, l_geographicMapCellTypeArray)
+            Dim l_hasSolidBlock As LongInt = jm_hasSolidBlock_2__hAA__xBasicGeographicMapA_GeographicMapCellTypeA(this_, l_geographicMapInterfaceArray, l_geographicMapCellTypeArray)
             If (jexc <> 0) Then
                 Return 0
             End If
@@ -185,7 +185,7 @@ Function GeographicMapTopViewGameLayerBehavior1__m_getGeographicMapCellPositionI
     Return SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()
     Return 0
 End Function
-Function GeographicMapTopViewGameLayerBehavior1__m_moveAndLand_7__pAAOOOII(ByVal this_ As LongInt, ByVal p_geographicMapInterfaceArray As LongInt, ByVal p_geographicMapCellTypeArray As LongInt, ByVal p_geographicMapCellPosition As LongInt, ByVal p_velocityProperties As LongInt, ByVal p_layer As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
+Function GeographicMapTopViewGameLayerBehavior1__m_moveAndLand_7__pAAOOOII__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition_VelocityProperties_AllBinaryLayer_int_int(ByVal this_ As LongInt, ByVal p_geographicMapInterfaceArray As LongInt, ByVal p_geographicMapCellTypeArray As LongInt, ByVal p_geographicMapCellPosition As LongInt, ByVal p_velocityProperties As LongInt, ByVal p_layer As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
     Dim l_geographicMapInterfaceArray As LongInt = p_geographicMapInterfaceArray
     Dim l_geographicMapCellTypeArray As LongInt = p_geographicMapCellTypeArray
     Dim l_geographicMapCellPosition As LongInt = p_geographicMapCellPosition
@@ -195,7 +195,7 @@ Function GeographicMapTopViewGameLayerBehavior1__m_moveAndLand_7__pAAOOOII(ByVal
     Dim l_y As LongInt = p_y
     If jt(jb((l_geographicMapCellPosition <> SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()))) Then
         Dim l_topViewCharacterInterface As LongInt = (l_layer)
-        jm_terrainMove_4__hAAII(l_topViewCharacterInterface, l_geographicMapInterfaceArray, l_geographicMapCellTypeArray, l_x, l_y)
+        jm_terrainMove_4__hAAII__xBasicGeographicMapA_GeographicMapCellTypeA_int_int(l_topViewCharacterInterface, l_geographicMapInterfaceArray, l_geographicMapCellTypeArray, l_x, l_y)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -203,18 +203,18 @@ Function GeographicMapTopViewGameLayerBehavior1__m_moveAndLand_7__pAAOOOII(ByVal
     End If
     Return 0
 End Function
-Function GeographicMapTopViewGameLayerBehavior1__m_move_6__pAAOOII(ByVal this_ As LongInt, ByVal p_geographicMapInterfaceArray As LongInt, ByVal p_geographicMapCellTypeArray As LongInt, ByVal p_velocityProperties As LongInt, ByVal p_layer As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
+Function GeographicMapTopViewGameLayerBehavior1__m_move_6__pAAOOII__xBasicGeographicMapA_GeographicMapCellTypeA_VelocityProperties_AllBinaryLayer_int_int(ByVal this_ As LongInt, ByVal p_geographicMapInterfaceArray As LongInt, ByVal p_geographicMapCellTypeArray As LongInt, ByVal p_velocityProperties As LongInt, ByVal p_layer As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
     Dim l_geographicMapInterfaceArray As LongInt = p_geographicMapInterfaceArray
     Dim l_geographicMapCellTypeArray As LongInt = p_geographicMapCellTypeArray
     Dim l_velocityProperties As LongInt = p_velocityProperties
     Dim l_layer As LongInt = p_layer
     Dim l_x As LongInt = p_x
     Dim l_y As LongInt = p_y
-    Dim l_geographicMapCellPosition As LongInt = jm_getGeographicMapCellPositionIfNotSolidBlockOrOffMapLocation_6__hAAOOII(this_, l_geographicMapInterfaceArray, l_geographicMapCellTypeArray, l_velocityProperties, l_layer, l_x, l_y)
+    Dim l_geographicMapCellPosition As LongInt = jm_getGeographicMapCellPositionIfNotSolidBlockOrOffMapLocation_6__hAAOOII__xBasicGeographicMapA_GeographicMapCellTypeA_VelocityProperties_AllBinaryLayer_int_int(this_, l_geographicMapInterfaceArray, l_geographicMapCellTypeArray, l_velocityProperties, l_layer, l_x, l_y)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_moveAndLand_7__hAAOOOII(this_, l_geographicMapInterfaceArray, l_geographicMapCellTypeArray, l_geographicMapCellPosition, l_velocityProperties, l_layer, l_x, l_y)
+    jm_moveAndLand_7__hAAOOOII__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition_VelocityProperties_AllBinaryLayer_int_int(this_, l_geographicMapInterfaceArray, l_geographicMapCellTypeArray, l_geographicMapCellPosition, l_velocityProperties, l_layer, l_x, l_y)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -225,12 +225,12 @@ Function GeographicMapTopViewGameLayerBehavior1__m_move_6__pAAOOII(ByVal this_ A
     End If
     Return 0
 End Function
-Function GeographicMapTopViewGameLayerBehavior1__m_left_4__pAAOO(ByVal this_ As LongInt, ByVal p_geographicMapInterfaceArray As LongInt, ByVal p_geographicMapCellTypeArray As LongInt, ByVal p_velocityProperties As LongInt, ByVal p_layer As LongInt) As LongInt
+Function GeographicMapTopViewGameLayerBehavior1__m_left_4__pAAOO__xBasicGeographicMapA_GeographicMapCellTypeA_VelocityProperties_AllBinaryLayer(ByVal this_ As LongInt, ByVal p_geographicMapInterfaceArray As LongInt, ByVal p_geographicMapCellTypeArray As LongInt, ByVal p_velocityProperties As LongInt, ByVal p_layer As LongInt) As LongInt
     Dim l_geographicMapInterfaceArray As LongInt = p_geographicMapInterfaceArray
     Dim l_geographicMapCellTypeArray As LongInt = p_geographicMapCellTypeArray
     Dim l_velocityProperties As LongInt = p_velocityProperties
     Dim l_layer As LongInt = p_layer
-    Dim l_geographicMapCellPosition As LongInt = jm_getLeftPosition_2__hAO(this_, l_geographicMapInterfaceArray, l_layer)
+    Dim l_geographicMapCellPosition As LongInt = jm_getLeftPosition_2__hAO__xBasicGeographicMapA_AllBinaryLayer(this_, l_geographicMapInterfaceArray, l_layer)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -239,11 +239,11 @@ Function GeographicMapTopViewGameLayerBehavior1__m_left_4__pAAOO(ByVal this_ As 
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_getCellTypeAt_3__hAAO(GeographicMapTopViewGameLayerBehavior1__uget_geographicMapBehavior(this_), l_geographicMapInterfaceArray, l_geographicMapCellTypeArray, l_possibleStepGeographicMapCellPosition)
+        jm_getCellTypeAt_3__hAAO__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition(GeographicMapTopViewGameLayerBehavior1__uget_geographicMapBehavior(this_), l_geographicMapInterfaceArray, l_geographicMapCellTypeArray, l_possibleStepGeographicMapCellPosition)
         If (jexc <> 0) Then
             Return 0
         End If
-        Dim l_hasSolidBlock As LongInt = jm_hasSolidBlock_2__hAA(this_, l_geographicMapInterfaceArray, l_geographicMapCellTypeArray)
+        Dim l_hasSolidBlock As LongInt = jm_hasSolidBlock_2__hAA__xBasicGeographicMapA_GeographicMapCellTypeA(this_, l_geographicMapInterfaceArray, l_geographicMapCellTypeArray)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -270,12 +270,12 @@ Function GeographicMapTopViewGameLayerBehavior1__m_left_4__pAAOO(ByVal this_ As 
     End If
     Return 0
 End Function
-Function GeographicMapTopViewGameLayerBehavior1__m_right_4__pAAOO(ByVal this_ As LongInt, ByVal p_geographicMapInterfaceArray As LongInt, ByVal p_geographicMapCellTypeArray As LongInt, ByVal p_velocityProperties As LongInt, ByVal p_layer As LongInt) As LongInt
+Function GeographicMapTopViewGameLayerBehavior1__m_right_4__pAAOO__xBasicGeographicMapA_GeographicMapCellTypeA_VelocityProperties_AllBinaryLayer(ByVal this_ As LongInt, ByVal p_geographicMapInterfaceArray As LongInt, ByVal p_geographicMapCellTypeArray As LongInt, ByVal p_velocityProperties As LongInt, ByVal p_layer As LongInt) As LongInt
     Dim l_geographicMapInterfaceArray As LongInt = p_geographicMapInterfaceArray
     Dim l_geographicMapCellTypeArray As LongInt = p_geographicMapCellTypeArray
     Dim l_velocityProperties As LongInt = p_velocityProperties
     Dim l_layer As LongInt = p_layer
-    Dim l_geographicMapCellPosition As LongInt = jm_getRightPosition_2__hAO(this_, l_geographicMapInterfaceArray, l_layer)
+    Dim l_geographicMapCellPosition As LongInt = jm_getRightPosition_2__hAO__xBasicGeographicMapA_AllBinaryLayer(this_, l_geographicMapInterfaceArray, l_layer)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -284,11 +284,11 @@ Function GeographicMapTopViewGameLayerBehavior1__m_right_4__pAAOO(ByVal this_ As
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_getCellTypeAt_3__hAAO(GeographicMapTopViewGameLayerBehavior1__uget_geographicMapBehavior(this_), l_geographicMapInterfaceArray, l_geographicMapCellTypeArray, l_possibleStepGeographicMapCellPosition)
+        jm_getCellTypeAt_3__hAAO__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition(GeographicMapTopViewGameLayerBehavior1__uget_geographicMapBehavior(this_), l_geographicMapInterfaceArray, l_geographicMapCellTypeArray, l_possibleStepGeographicMapCellPosition)
         If (jexc <> 0) Then
             Return 0
         End If
-        Dim l_hasSolidBlock As LongInt = jm_hasSolidBlock_2__hAA(this_, l_geographicMapInterfaceArray, l_geographicMapCellTypeArray)
+        Dim l_hasSolidBlock As LongInt = jm_hasSolidBlock_2__hAA__xBasicGeographicMapA_GeographicMapCellTypeA(this_, l_geographicMapInterfaceArray, l_geographicMapCellTypeArray)
         If (jexc <> 0) Then
             Return 0
         End If

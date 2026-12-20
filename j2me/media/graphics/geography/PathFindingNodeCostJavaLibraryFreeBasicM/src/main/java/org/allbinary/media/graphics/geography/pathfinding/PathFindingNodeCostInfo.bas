@@ -87,7 +87,7 @@ Function PathFindingNodeCostInfo__m_addCostFromStart_1__pL(ByVal this_ As LongIn
     PathFindingNodeCostInfo__uset_costFromStartP(this_, jladd(PathFindingNodeCostInfo__uget_costFromStartP(this_), l_cost))
     Return 0
 End Function
-Function PathFindingNodeCostInfo__m_compareTo_1__pO(ByVal this_ As LongInt, ByVal p_pathFindingNodeCostInfo As LongInt) As LongInt
+Function PathFindingNodeCostInfo__m_compareTo_1__pO__xPathFindingNodeCostInfo(ByVal this_ As LongInt, ByVal p_pathFindingNodeCostInfo As LongInt) As LongInt
     Dim l_pathFindingNodeCostInfo As LongInt = p_pathFindingNodeCostInfo
     If jt(jb((PathFindingNodeCostInfo__uget_totalCostP(this_) < jgetf_totalCostP(l_pathFindingNodeCostInfo)))) Then
         Return ((-1))

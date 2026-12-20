@@ -69,11 +69,11 @@ Function AbeFactory__new_0() As LongInt
     End If
     Return this_
 End Function
-Function AbeFactory__m_getInstance_2__pOS(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_className As LongInt) As LongInt
+Function AbeFactory__m_getInstance_2__pOS__xAbeClientInformationInterface_String(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_className As LongInt) As LongInt
     Dim l_abeClientInformation As LongInt = p_abeClientInformation
     Dim l_className As LongInt = p_className
     Do
-        Return jm_newInstance_0(jm_getClass_2__hOS(this_, l_abeClientInformation, l_className))
+        Return jm_newInstance_0(jm_getClass_2__hOS__xAbeClientInformationInterface_String(this_, l_abeClientInformation, l_className))
         Exit Do
     Loop
     If ((jexc <> 0) AndAlso (jr_catch(jcid_LicensingException))) Then
@@ -105,7 +105,7 @@ Function AbeFactory__m_getInstance_2__pOS(ByVal this_ As LongInt, ByVal p_abeCli
     End If
     Return 0
 End Function
-Function AbeFactory__m_getInstance_4__pOSAA(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_className As LongInt, ByVal p_classes As LongInt, ByVal p_params As LongInt) As LongInt
+Function AbeFactory__m_getInstance_4__pOSAA__xAbeClientInformationInterface_String_ClassA_AnyA(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_className As LongInt, ByVal p_classes As LongInt, ByVal p_params As LongInt) As LongInt
     Dim l_abeClientInformation As LongInt = p_abeClientInformation
     Dim l_className As LongInt = p_className
     Dim l_classes As LongInt = p_classes
@@ -117,7 +117,7 @@ Function AbeFactory__m_getInstance_4__pOSAA(ByVal this_ As LongInt, ByVal p_abeC
             Exit Do
         End If
         If jt(AbeFactory__uget_useCustomLoader(this_)) Then
-            Dim l_loader As LongInt = AbeClassLoader__new_2(l_parent, jm_getKey_2__hOS(AbKeys__s_getInstance_0(), l_abeClientInformation, l_className))
+            Dim l_loader As LongInt = AbeClassLoader__new_2(l_parent, jm_getKey_2__hOS__xAbeClientInformationInterface_String(AbKeys__s_getInstance_0(), l_abeClientInformation, l_className))
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -125,21 +125,21 @@ Function AbeFactory__m_getInstance_4__pOSAA(ByVal this_ As LongInt, ByVal p_abeC
             If (jexc <> 0) Then
                 Exit Do
             End If
-            l_constructor = jm_getConstructor_1__hA(l_myClass, l_classes)
+            l_constructor = jm_getConstructor_1__hA__xClassA(l_myClass, l_classes)
             If (jexc <> 0) Then
                 Exit Do
             End If
-            Return jm_newInstance_1__hA(l_constructor, l_params)
+            Return jm_newInstance_1__hA__xAnyA(l_constructor, l_params)
         Else
             Dim l_myClass As LongInt = jm_loadClass_1__hS(l_parent, l_className)
             If (jexc <> 0) Then
                 Exit Do
             End If
-            l_constructor = jm_getConstructor_1__hA(l_myClass, l_classes)
+            l_constructor = jm_getConstructor_1__hA__xClassA(l_myClass, l_classes)
             If (jexc <> 0) Then
                 Exit Do
             End If
-            Return jm_newInstance_1__hA(l_constructor, l_params)
+            Return jm_newInstance_1__hA__xAnyA(l_constructor, l_params)
         End If
         Exit Do
     Loop
@@ -163,7 +163,7 @@ Function AbeFactory__m_getInstance_4__pOSAA(ByVal this_ As LongInt, ByVal p_abeC
             If (jexc <> 0) Then
                 Return 0
             End If
-            jm_append_1__hS(l_stringBuffer, ConstructorUtil__s_view_2__hOS(l_constructor, jgetf_NEW_LINE(CommonSeps__s_getInstance_0())))
+            jm_append_1__hS(l_stringBuffer, ConstructorUtil__s_view_2__hOS__xConstructor_String(l_constructor, jgetf_NEW_LINE(CommonSeps__s_getInstance_0())))
             If (jexc <> 0) Then
                 Return 0
             End If
@@ -196,7 +196,7 @@ Function AbeFactory__m_getInstance_4__pOSAA(ByVal this_ As LongInt, ByVal p_abeC
             If (jexc <> 0) Then
                 Return 0
             End If
-            jm_append_1__hS(l_stringBuffer, ConstructorUtil__s_view_2__hOS(l_constructor, jgetf_NEW_LINE(CommonSeps__s_getInstance_0())))
+            jm_append_1__hS(l_stringBuffer, ConstructorUtil__s_view_2__hOS__xConstructor_String(l_constructor, jgetf_NEW_LINE(CommonSeps__s_getInstance_0())))
             If (jexc <> 0) Then
                 Return 0
             End If
@@ -212,7 +212,7 @@ Function AbeFactory__m_getInstance_4__pOSAA(ByVal this_ As LongInt, ByVal p_abeC
     End If
     Return 0
 End Function
-Function AbeFactory__m_getClass_2__pOS(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_className As LongInt) As LongInt
+Function AbeFactory__m_getClass_2__pOS__xAbeClientInformationInterface_String(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_className As LongInt) As LongInt
     Dim l_abeClientInformation As LongInt = p_abeClientInformation
     Dim l_className As LongInt = p_className
     Do
@@ -221,7 +221,7 @@ Function AbeFactory__m_getClass_2__pOS(ByVal this_ As LongInt, ByVal p_abeClient
             Exit Do
         End If
         If jt(AbeFactory__uget_useCustomLoader(this_)) Then
-            Dim l_loader As LongInt = AbeClassLoader__new_2(l_parent, jm_getKey_2__hOS(AbKeys__s_getInstance_0(), l_abeClientInformation, l_className))
+            Dim l_loader As LongInt = AbeClassLoader__new_2(l_parent, jm_getKey_2__hOS__xAbeClientInformationInterface_String(AbKeys__s_getInstance_0(), l_abeClientInformation, l_className))
             If (jexc <> 0) Then
                 Exit Do
             End If

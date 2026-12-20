@@ -44,7 +44,7 @@ Function SimpleWeaponProperties__new_0() As LongInt
     End If
     Return this_
 End Function
-Function SimpleWeaponProperties__m_set_1__pO(ByVal this_ As LongInt, ByVal p_simpleWeaponProperties As LongInt) As LongInt
+Function SimpleWeaponProperties__m_set_1__pO__xSimpleWeaponProperties(ByVal this_ As LongInt, ByVal p_simpleWeaponProperties As LongInt) As LongInt
     Dim l_simpleWeaponProperties As LongInt = p_simpleWeaponProperties
     jm_setDamage_1__hI(this_, jm_getDamage_0(l_simpleWeaponProperties))
     If (jexc <> 0) Then

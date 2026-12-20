@@ -101,10 +101,10 @@ Function AbFileSystem__m_readAsString_1__pS(ByVal this_ As LongInt, ByVal p_file
     If (jexc <> 0) Then
         Return 0
     End If
-    Return jm_readAsString_2__hSA(this_, l_fileName, l_bytes)
+    Return jm_readAsString_2__hSA__xString_byteA(this_, l_fileName, l_bytes)
     Return 0
 End Function
-Function AbFileSystem__m_readAsString_2__pSA(ByVal this_ As LongInt, ByVal p_fileName As LongInt, ByVal p_bytes As LongInt) As LongInt
+Function AbFileSystem__m_readAsString_2__pSA__xString_byteA(ByVal this_ As LongInt, ByVal p_fileName As LongInt, ByVal p_bytes As LongInt) As LongInt
     Dim l_fileName As LongInt = p_fileName
     Dim l_bytes As LongInt = p_bytes
     Dim l_closeable As LongInt = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())
@@ -117,7 +117,7 @@ Function AbFileSystem__m_readAsString_2__pSA(ByVal this_ As LongInt, ByVal p_fil
             Exit Do
         End If
         l_closeable = l_idFile
-        Dim l_size As LongInt = jm_read_1__hA(l_idFile, l_bytes)
+        Dim l_size As LongInt = jm_read_1__hA__xbyteA(l_idFile, l_bytes)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -135,14 +135,14 @@ Function AbFileSystem__m_readAsString_2__pSA(ByVal this_ As LongInt, ByVal p_fil
         End If
     End If
     Scope
-        Dim jsave_N70595 As LongInt = jexc
+        Dim jsave_N70581 As LongInt = jexc
         jexc = 0
-        jm_close_1__hO(this_, l_closeable)
+        jm_close_1__hO__xAny(this_, l_closeable)
         If (jexc <> 0) Then
             Return 0
         End If
         If (jexc = 0) Then
-            jexc = jsave_N70595
+            jexc = jsave_N70581
         End If
     End Scope
     If (jexc <> 0) Then
@@ -151,7 +151,7 @@ Function AbFileSystem__m_readAsString_2__pSA(ByVal this_ As LongInt, ByVal p_fil
     Return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
     Return 0
 End Function
-Function AbFileSystem__m_close_1__pO(ByVal this_ As LongInt, ByVal p_closeable As LongInt) As LongInt
+Function AbFileSystem__m_close_1__pO__xAny(ByVal this_ As LongInt, ByVal p_closeable As LongInt) As LongInt
     Dim l_closeable As LongInt = p_closeable
     Do
         If jt(jb((l_closeable <> 0))) Then

@@ -70,7 +70,7 @@ Function EndLevelTouchButtonsBuilder__m_getList_0(ByVal this_ As LongInt) As Lon
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_addList_1__hO(this_, l_list)
+        jm_addList_1__hO__xBasicArrayList(this_, l_list)
         If (jexc <> 0) Then
             Exit Do
         End If

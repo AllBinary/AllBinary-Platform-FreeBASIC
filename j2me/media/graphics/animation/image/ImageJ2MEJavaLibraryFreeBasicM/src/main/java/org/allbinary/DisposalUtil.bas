@@ -59,11 +59,11 @@ Function DisposalUtil__s_getInstance_0() As LongInt
     Return DisposalUtil__sget_instance()
     Return 0
 End Function
-Function DisposalUtil__m_disposeImage_1__pO(ByVal this_ As LongInt, ByVal p_image As LongInt) As LongInt
+Function DisposalUtil__m_disposeImage_1__pO__xImage(ByVal this_ As LongInt, ByVal p_image As LongInt) As LongInt
     Dim l_image As LongInt = p_image
     Return 0
 End Function
-Function DisposalUtil__m_disposeResource_1__pO(ByVal this_ As LongInt, ByVal p_resource As LongInt) As LongInt
+Function DisposalUtil__m_disposeResource_1__pO__xResource(ByVal this_ As LongInt, ByVal p_resource As LongInt) As LongInt
     Dim l_resource As LongInt = p_resource
     If jt(jnot(jm_isDisposed_0(l_resource))) Then
         jm_dispose_0(l_resource)

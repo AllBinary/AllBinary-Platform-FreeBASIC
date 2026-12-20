@@ -61,7 +61,7 @@ Function PickupLayer__init_7(ByVal this_ As LongInt, ByVal p_name As LongInt, By
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_init_2__hOO(this_, l_pickedUpLayerInterfaceFactoryInterface, l_animationInterface)
+    jm_init_2__hOO__xPickedUpLayerInterfaceFactoryInterface_Animation(this_, l_pickedUpLayerInterfaceFactoryInterface, l_animationInterface)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -76,7 +76,7 @@ Function PickupLayer__new_7(ByVal p_name As LongInt, ByVal p_remoteInfo As LongI
     End If
     Return this_
 End Function
-Function PickupLayer__m_init_2__pOO(ByVal this_ As LongInt, ByVal p_pickedUpLayerInterfaceFactoryInterface As LongInt, ByVal p_animationInterface As LongInt) As LongInt
+Function PickupLayer__m_init_2__pOO__xPickedUpLayerInterfaceFactoryInterface_Animation(ByVal this_ As LongInt, ByVal p_pickedUpLayerInterfaceFactoryInterface As LongInt, ByVal p_animationInterface As LongInt) As LongInt
     Dim l_pickedUpLayerInterfaceFactoryInterface As LongInt = p_pickedUpLayerInterfaceFactoryInterface
     Dim l_animationInterface As LongInt = p_animationInterface
     PickupLayer__uset_pickedUpLayerInterfaceFactoryInterface(this_, l_pickedUpLayerInterfaceFactoryInterface)
@@ -97,7 +97,7 @@ Function PickupLayer__m_initXYZ_3__pIII(ByVal this_ As LongInt, ByVal p_x As Lon
     End If
     Return 0
 End Function
-Function PickupLayer__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function PickupLayer__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_viewPosition As LongInt = jm_getViewPosition_0(this_)
     If (jexc <> 0) Then
@@ -111,13 +111,13 @@ Function PickupLayer__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As 
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_paintXY_3__hOII(PickupLayer__uget_animationInterface(this_), l_graphics, l_viewX, l_viewY)
+    jm_paintXY_3__hOII__xGraphics_int_int(PickupLayer__uget_animationInterface(this_), l_graphics, l_viewX, l_viewY)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function PickupLayer__m_paintThreed_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function PickupLayer__m_paintThreed_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_viewPosition As LongInt = jm_getViewPosition_0(this_)
     If (jexc <> 0) Then
@@ -131,7 +131,7 @@ Function PickupLayer__m_paintThreed_1__pO(ByVal this_ As LongInt, ByVal p_graphi
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_paintThreedXYZ_4__hOIII(PickupLayer__uget_animationInterface(this_), l_graphics, l_viewX, l_viewY, 3)
+    jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(PickupLayer__uget_animationInterface(this_), l_graphics, l_viewX, l_viewY, 3)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -173,10 +173,10 @@ Function PickupLayer__m_getDamage_1__pI(ByVal this_ As LongInt, ByVal p_damageTy
     Return 0
     Return 0
 End Function
-Function PickupLayer__m_set_1__pO(ByVal this_ As LongInt, ByVal p_gl As LongInt) As LongInt
+Function PickupLayer__m_set_1__pO__xGL(ByVal this_ As LongInt, ByVal p_gl As LongInt) As LongInt
     Dim l_gl As LongInt = p_gl
     Dim l_openGLSurfaceChangedInterface As LongInt = PickupLayer__uget_animationInterface(this_)
-    jm_set_1__hO(l_openGLSurfaceChangedInterface, l_gl)
+    jm_set_1__hO__xGL(l_openGLSurfaceChangedInterface, l_gl)
     If (jexc <> 0) Then
         Return 0
     End If

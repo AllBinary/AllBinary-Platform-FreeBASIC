@@ -93,7 +93,7 @@ Function VisibleCellPositionsSingleton__new_0() As LongInt
     End If
     Return this_
 End Function
-Function VisibleCellPositionsSingleton__m_init_1__pO(ByVal this_ As LongInt, ByVal p_simpleTiledLayer As LongInt) As LongInt
+Function VisibleCellPositionsSingleton__m_init_1__pO__xSimpleTiledLayer(ByVal this_ As LongInt, ByVal p_simpleTiledLayer As LongInt) As LongInt
     Dim l_simpleTiledLayer As LongInt = p_simpleTiledLayer
     VisibleCellPositionsSingleton__uset_paintSimpleTiledLayer(this_, VisibleCellPositionsSingleton__uget_ALL_VISIBLE_TILEDLAYER(this_))
     VisibleCellPositionsSingleton__uset_currentIndex(this_, 0)
@@ -117,13 +117,13 @@ Function VisibleCellPositionsSingleton__m_init_1__pO(ByVal this_ As LongInt, ByV
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setSimpleTiledLayer_1__hO(this_, l_simpleTiledLayer)
+    jm_setSimpleTiledLayer_1__hO__xSimpleTiledLayer(this_, l_simpleTiledLayer)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function VisibleCellPositionsSingleton__m_onEvent_1__pO(ByVal this_ As LongInt, ByVal p_eventObject As LongInt) As LongInt
+Function VisibleCellPositionsSingleton__m_onEvent_1__pO__xAllBinaryEventObject(ByVal this_ As LongInt, ByVal p_eventObject As LongInt) As LongInt
     Dim l_eventObject As LongInt = p_eventObject
     ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this_)
     If (jexc <> 0) Then
@@ -131,12 +131,12 @@ Function VisibleCellPositionsSingleton__m_onEvent_1__pO(ByVal this_ As LongInt, 
     End If
     Return 0
 End Function
-Function VisibleCellPositionsSingleton__m_onBuildingEvent_1__pO(ByVal this_ As LongInt, ByVal p_event As LongInt) As LongInt
+Function VisibleCellPositionsSingleton__m_onBuildingEvent_1__pO__xRTSLayerEvent(ByVal this_ As LongInt, ByVal p_event As LongInt) As LongInt
     Dim l_event As LongInt = p_event
     VisibleCellPositionsSingleton__uset_paintSimpleTiledLayer(this_, VisibleCellPositionsSingleton__uget_simpleTiledLayer(this_))
     Return 0
 End Function
-Function VisibleCellPositionsSingleton__m_onMoveEvent_1__pO(ByVal this_ As LongInt, ByVal p_scrollMapEvent As LongInt) As LongInt
+Function VisibleCellPositionsSingleton__m_onMoveEvent_1__pO__xScrollMapEvent(ByVal this_ As LongInt, ByVal p_scrollMapEvent As LongInt) As LongInt
     Dim l_scrollMapEvent As LongInt = p_scrollMapEvent
     jm_move_2__hII(this_, jm_getDx_0(l_scrollMapEvent), jm_getDy_0(l_scrollMapEvent))
     If (jexc <> 0) Then
@@ -144,7 +144,7 @@ Function VisibleCellPositionsSingleton__m_onMoveEvent_1__pO(ByVal this_ As LongI
     End If
     Return 0
 End Function
-Function VisibleCellPositionsSingleton__m_addStationaryCellPositions_1__pO(ByVal this_ As LongInt, ByVal p_list As LongInt) As LongInt
+Function VisibleCellPositionsSingleton__m_addStationaryCellPositions_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_list As LongInt) As LongInt
     Dim l_list As LongInt = p_list
     Scope
         Dim l_index As LongInt = ji((jm_size_0(l_list) - 1))
@@ -172,7 +172,7 @@ Function VisibleCellPositionsSingleton__m_addStationaryCellPositions_1__pO(ByVal
     End If
     Return 0
 End Function
-Function VisibleCellPositionsSingleton__m_removeStationaryCellPositions_1__pO(ByVal this_ As LongInt, ByVal p_list As LongInt) As LongInt
+Function VisibleCellPositionsSingleton__m_removeStationaryCellPositions_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_list As LongInt) As LongInt
     Dim l_list As LongInt = p_list
     Scope
         Dim l_index As LongInt = ji((jm_size_0(l_list) - 1))
@@ -256,7 +256,7 @@ Function VisibleCellPositionsSingleton__m_shouldProcess_0(ByVal this_ As LongInt
     End If
     Return 0
 End Function
-Function VisibleCellPositionsSingleton__m_addCellPositions_1__pO(ByVal this_ As LongInt, ByVal p_list As LongInt) As LongInt
+Function VisibleCellPositionsSingleton__m_addCellPositions_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_list As LongInt) As LongInt
     Dim l_list As LongInt = p_list
     Scope
         Dim l_index As LongInt = ji((jm_size_0(l_list) - 1))
@@ -284,7 +284,7 @@ Function VisibleCellPositionsSingleton__m_addCellPositions_1__pO(ByVal this_ As 
     End If
     Return 0
 End Function
-Function VisibleCellPositionsSingleton__m_isVisible_1__pO(ByVal this_ As LongInt, ByVal p_cellPosition As LongInt) As LongInt
+Function VisibleCellPositionsSingleton__m_isVisible_1__pO__xCellPosition(ByVal this_ As LongInt, ByVal p_cellPosition As LongInt) As LongInt
     Dim l_cellPosition As LongInt = p_cellPosition
     If jt(jb((jr_aget(jr_aget(VisibleCellPositionsSingleton__uget_visibleCellPositions(this_), jm_getRow_0(l_cellPosition)), jm_getColumn_0(l_cellPosition)) > 0))) Then
         Return 1
@@ -302,7 +302,7 @@ Function VisibleCellPositionsSingleton__m_move_2__pII(ByVal this_ As LongInt, By
     End If
     Return 0
 End Function
-Function VisibleCellPositionsSingleton__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function VisibleCellPositionsSingleton__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     jm_paint_2__hOA(VisibleCellPositionsSingleton__uget_paintSimpleTiledLayer(this_), l_graphics, VisibleCellPositionsSingleton__uget_currentlyVisibleCellPositions(this_))
     If (jexc <> 0) Then
@@ -310,7 +310,7 @@ Function VisibleCellPositionsSingleton__m_paint_1__pO(ByVal this_ As LongInt, By
     End If
     Return 0
 End Function
-Function VisibleCellPositionsSingleton__m_setSimpleTiledLayer_1__pO(ByVal this_ As LongInt, ByVal p_simpleTiledLayer As LongInt) As LongInt
+Function VisibleCellPositionsSingleton__m_setSimpleTiledLayer_1__pO__xSimpleTiledLayer(ByVal this_ As LongInt, ByVal p_simpleTiledLayer As LongInt) As LongInt
     Dim l_simpleTiledLayer As LongInt = p_simpleTiledLayer
     VisibleCellPositionsSingleton__uset_simpleTiledLayer(this_, l_simpleTiledLayer)
     Return 0

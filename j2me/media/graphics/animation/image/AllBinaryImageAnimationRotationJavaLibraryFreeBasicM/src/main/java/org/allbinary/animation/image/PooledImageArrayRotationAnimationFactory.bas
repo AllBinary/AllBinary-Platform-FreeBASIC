@@ -82,7 +82,7 @@ Function PooledImageArrayRotationAnimationFactory__init_7(ByVal this_ As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_imageArray As LongInt = jm_generate_3__hOII(ImageToRotationImageArrayUtil__s_getInstance_0(), l_image, l_angleIncrement, l_totalAngle)
+    Dim l_imageArray As LongInt = jm_generate_3__hOII__xImage_int_int(ImageToRotationImageArrayUtil__s_getInstance_0(), l_image, l_angleIncrement, l_totalAngle)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -106,7 +106,7 @@ Function PooledImageArrayRotationAnimationFactory__m_getInstance_1__pI(ByVal thi
     Return AdjustedImageArrayRotationAnimation__s_createAdjustedImageArrayRotationAnimationInfo_2__hOU(PooledImageArrayRotationAnimationFactory__uget_allBinaryImageRotationAnimationInfo(this_), jm_getOrCreateInstance_0(PooledImageArrayRotationAnimationFactory__uget_animationBehaviorFactory(this_)))
     Return 0
 End Function
-Function PooledImageArrayRotationAnimationFactory__m_setInitialScale_1__pO(ByVal this_ As LongInt, ByVal p_scaleProperties As LongInt) As LongInt
+Function PooledImageArrayRotationAnimationFactory__m_setInitialScale_1__pO__xScaleProperties(ByVal this_ As LongInt, ByVal p_scaleProperties As LongInt) As LongInt
     Dim l_scaleProperties As LongInt = p_scaleProperties
     Return 0
 End Function

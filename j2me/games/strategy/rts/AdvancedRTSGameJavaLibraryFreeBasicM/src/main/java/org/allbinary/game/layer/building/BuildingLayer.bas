@@ -68,11 +68,11 @@ Function BuildingLayer__init_17(ByVal this_ As LongInt, ByVal p_remoteInfo As Lo
         Return 0
     End If
     BuildingLayer__initFields(this_)
-    jm_setCollidableInferface_1__hO(this_, CollidableRTSBehavior__new_1(1))
+    jm_setCollidableInferface_1__hO__xCollidableRTSBehavior(this_, CollidableRTSBehavior__new_1(1))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setWaypoint_1__hO(jm_getWaypointBehavior_0(this_), Waypoint__new_2(this_, SelectSound__s_getInstance_0()))
+    jm_setWaypoint_1__hO__xWaypoint(jm_getWaypointBehavior_0(this_), Waypoint__new_2(this_, SelectSound__s_getInstance_0()))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -125,7 +125,7 @@ Function BuildingLayer__new_17(ByVal p_remoteInfo As LongInt, ByVal p_buildingPr
     End If
     Return this_
 End Function
-Function BuildingLayer__m_initVisibility_1__pO(ByVal this_ As LongInt, ByVal p_rtsPlayerLayerInterface As LongInt) As LongInt
+Function BuildingLayer__m_initVisibility_1__pO__xRTSPlayerLayerInterface(ByVal this_ As LongInt, ByVal p_rtsPlayerLayerInterface As LongInt) As LongInt
     Dim l_rtsPlayerLayerInterface As LongInt = p_rtsPlayerLayerInterface
     Dim l_advancedRTSPlayerLayerInterface As LongInt = l_rtsPlayerLayerInterface
     If jt(jm_isLocalPlayer_0(l_advancedRTSPlayerLayerInterface)) Then
@@ -137,15 +137,15 @@ Function BuildingLayer__m_initVisibility_1__pO(ByVal this_ As LongInt, ByVal p_r
     Else
         BuildingLayer__uset_local(this_, 0)
     End If
-    AdvancedRTSGameLayer__m_initVisibility_1__hO(this_, l_rtsPlayerLayerInterface)
+    AdvancedRTSGameLayer__m_initVisibility_1__hO__xRTSPlayerLayerInterface(this_, l_rtsPlayerLayerInterface)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function BuildingLayer__m_construct_1__pO(ByVal this_ As LongInt, ByVal p_rtsPlayerLayerInterface As LongInt) As LongInt
+Function BuildingLayer__m_construct_1__pO__xRTSPlayerLayerInterface(ByVal this_ As LongInt, ByVal p_rtsPlayerLayerInterface As LongInt) As LongInt
     Dim l_rtsPlayerLayerInterface As LongInt = p_rtsPlayerLayerInterface
-    AdvancedRTSGameLayer__m_construct_1__hO(this_, l_rtsPlayerLayerInterface)
+    AdvancedRTSGameLayer__m_construct_1__hO__xRTSPlayerLayerInterface(this_, l_rtsPlayerLayerInterface)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -155,7 +155,7 @@ Function BuildingLayer__m_construct_1__pO(ByVal this_ As LongInt, ByVal p_rtsPla
     End If
     Return 0
 End Function
-Function BuildingLayer__m_onMovement_1__pO(ByVal this_ As LongInt, ByVal p_trackingEvent As LongInt) As LongInt
+Function BuildingLayer__m_onMovement_1__pO__xTrackingEvent(ByVal this_ As LongInt, ByVal p_trackingEvent As LongInt) As LongInt
     Dim l_trackingEvent As LongInt = p_trackingEvent
     Do
         Dim l_layerInterface As LongInt = jm_getLayerInterface_0(l_trackingEvent)
@@ -183,7 +183,7 @@ Function BuildingLayer__m_onMovement_1__pO(ByVal this_ As LongInt, ByVal p_track
     End If
     Return 0
 End Function
-Function BuildingLayer__m_processBuiltTick_1__pO(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt) As LongInt
+Function BuildingLayer__m_processBuiltTick_1__pO__xAllBinaryLayerManager(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt) As LongInt
     Dim l_allBinaryLayerManager As LongInt = p_allBinaryLayerManager
     If jt(jm_isDamaged_0(jm_getHealthInterface_0(this_))) Then
         jm_setAnimationInterface_1__hU(this_, BuildingLayer__uget_destroyAnimationInterface(this_))
@@ -241,7 +241,7 @@ Function BuildingLayer__m_processBuiltTick_1__pO(ByVal this_ As LongInt, ByVal p
             End If
         End If
     Else
-        AdvancedRTSGameLayer__m_processBuiltTick_1__hO(this_, l_allBinaryLayerManager)
+        AdvancedRTSGameLayer__m_processBuiltTick_1__hO__xAllBinaryLayerManager(this_, l_allBinaryLayerManager)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -372,12 +372,12 @@ Function BuildingLayer__m_generateMoveOutOfBuildAreaPaths_0(ByVal this_ As LongI
     Dim l_list As LongInt = 0
     Scope
         Dim l_index2 As LongInt = ji((jm_size_0(l_occupyList) - 1))
-        Dim jfirst_N90315 As Boolean = True
+        Dim jfirst_N91561 As Boolean = True
         Do
-            If (Not jfirst_N90315) Then
+            If (Not jfirst_N91561) Then
                 l_index2 = ji((l_index2 - 1))
             End If
-            jfirst_N90315 = False
+            jfirst_N91561 = False
             If (Not jt(jb((l_index2 >= 0)))) Then
                 Exit Do
             End If
@@ -391,12 +391,12 @@ Function BuildingLayer__m_generateMoveOutOfBuildAreaPaths_0(ByVal this_ As LongI
             End If
             Scope
                 Dim l_index As LongInt = ji((jm_size_0(l_surroundList) - 1))
-                Dim jfirst_N90408 As Boolean = True
+                Dim jfirst_N91654 As Boolean = True
                 Do
-                    If (Not jfirst_N90408) Then
+                    If (Not jfirst_N91654) Then
                         l_index = ji((l_index - 1))
                     End If
-                    jfirst_N90408 = False
+                    jfirst_N91654 = False
                     If (Not jt(jb((l_index >= 0)))) Then
                         Exit Do
                     End If
@@ -404,16 +404,16 @@ Function BuildingLayer__m_generateMoveOutOfBuildAreaPaths_0(ByVal this_ As LongI
                     If (jexc <> 0) Then
                         Exit Do
                     End If
-                    If jt(jb((jm_getEightDirectionFromCellPositionToAdjacentCellPosition_2__hOO(l_geographicMapDirectionUtil, l_surroundGeographicMapCellPosition, l_occupyGeographicMapCellPosition) <> l_NO_DIRECTION))) Then
+                    If jt(jb((jm_getEightDirectionFromCellPositionToAdjacentCellPosition_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition(l_geographicMapDirectionUtil, l_surroundGeographicMapCellPosition, l_occupyGeographicMapCellPosition) <> l_NO_DIRECTION))) Then
                         l_list = BasicArrayListS__new_1(1)
                         If (jexc <> 0) Then
                             Exit Do
                         End If
-                        jm_add_1__hO(l_list, l_surroundGeographicMapCellPosition)
+                        jm_add_1__hO__xGeographicMapCellPosition(l_list, l_surroundGeographicMapCellPosition)
                         If (jexc <> 0) Then
                             Exit Do
                         End If
-                        jm_add_1__hO(l_pathsList, l_list)
+                        jm_add_1__hO__xBasicArrayList(l_pathsList, l_list)
                         If (jexc <> 0) Then
                             Exit Do
                         End If
@@ -423,7 +423,7 @@ Function BuildingLayer__m_generateMoveOutOfBuildAreaPaths_0(ByVal this_ As LongI
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_put_2__hOO(BuildingLayer__uget_pathsHashtable(this_), l_occupyGeographicMapCellPosition, l_pathsList)
+            jm_put_2__hOO__xGeographicMapCellPosition_BasicArrayList(BuildingLayer__uget_pathsHashtable(this_), l_occupyGeographicMapCellPosition, l_pathsList)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -434,9 +434,9 @@ Function BuildingLayer__m_generateMoveOutOfBuildAreaPaths_0(ByVal this_ As LongI
     End If
     Return 0
 End Function
-Function BuildingLayer__m_getMoveOutOfBuildAreaPath_1__pO(ByVal this_ As LongInt, ByVal p_geographicMapCellPosition As LongInt) As LongInt
+Function BuildingLayer__m_getMoveOutOfBuildAreaPath_1__pO__xGeographicMapCellPosition(ByVal this_ As LongInt, ByVal p_geographicMapCellPosition As LongInt) As LongInt
     Dim l_geographicMapCellPosition As LongInt = p_geographicMapCellPosition
-    Dim l_pathsList As LongInt = jm_get_1__hO(BuildingLayer__uget_pathsHashtable(this_), l_geographicMapCellPosition)
+    Dim l_pathsList As LongInt = jm_get_1__hO__xGeographicMapCellPosition(BuildingLayer__uget_pathsHashtable(this_), l_geographicMapCellPosition)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -451,18 +451,18 @@ Function BuildingLayer__m_shouldHandleStartSameAsEnd_0(ByVal this_ As LongInt) A
     Return 0
     Return 0
 End Function
-Function BuildingLayer__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function BuildingLayer__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     If jt(jm_isVisible_0(this_)) Then
-        AdvancedRTSGameLayer__m_paint_1__hO(this_, l_graphics)
+        AdvancedRTSGameLayer__m_paint_1__hO__xGraphics(this_, l_graphics)
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_paint_1__hO(BuildingLayer__uget_damageFloatersPaintableInterface(this_), l_graphics)
+        jm_paint_1__hO__xGraphics(BuildingLayer__uget_damageFloatersPaintableInterface(this_), l_graphics)
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_paint_1__hO(BuildingLayer__uget_healthBar(this_), l_graphics)
+        jm_paint_1__hO__xGraphics(BuildingLayer__uget_healthBar(this_), l_graphics)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -499,7 +499,7 @@ Function BuildingLayer__m_addVisibility_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addStationaryCellPositions_1__hO(VisibleCellPositionsSingleton__s_getInstance_0(), l_occupyList)
+    jm_addStationaryCellPositions_1__hO__xBasicArrayList(VisibleCellPositionsSingleton__s_getInstance_0(), l_occupyList)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -507,7 +507,7 @@ Function BuildingLayer__m_addVisibility_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addStationaryCellPositions_1__hO(VisibleCellPositionsSingleton__s_getInstance_0(), l_surroundList)
+    jm_addStationaryCellPositions_1__hO__xBasicArrayList(VisibleCellPositionsSingleton__s_getInstance_0(), l_surroundList)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -518,7 +518,7 @@ Function BuildingLayer__m_removeVisibility_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_removeStationaryCellPositions_1__hO(VisibleCellPositionsSingleton__s_getInstance_0(), l_occupyList)
+    jm_removeStationaryCellPositions_1__hO__xBasicArrayList(VisibleCellPositionsSingleton__s_getInstance_0(), l_occupyList)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -526,7 +526,7 @@ Function BuildingLayer__m_removeVisibility_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_removeStationaryCellPositions_1__hO(VisibleCellPositionsSingleton__s_getInstance_0(), l_surroundList)
+    jm_removeStationaryCellPositions_1__hO__xBasicArrayList(VisibleCellPositionsSingleton__s_getInstance_0(), l_surroundList)
     If (jexc <> 0) Then
         Return 0
     End If

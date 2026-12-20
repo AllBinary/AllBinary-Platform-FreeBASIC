@@ -57,7 +57,7 @@ Function BasicWeightShippingModule__new_0() As LongInt
     End If
     Return this_
 End Function
-Function BasicWeightShippingModule__m_getCost_1__pO(ByVal this_ As LongInt, ByVal p_order As LongInt) As LongInt
+Function BasicWeightShippingModule__m_getCost_1__pO__xOrderInterface(ByVal this_ As LongInt, ByVal p_order As LongInt) As LongInt
     Dim l_order As LongInt = p_order
     Dim l_basket As LongInt = jm_getBasket_0(l_order)
     If (jexc <> 0) Then

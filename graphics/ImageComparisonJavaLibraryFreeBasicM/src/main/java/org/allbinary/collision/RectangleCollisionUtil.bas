@@ -44,7 +44,7 @@ Function RectangleCollisionUtil__new_0() As LongInt
     End If
     Return this_
 End Function
-Function RectangleCollisionUtil__s_isCollision_2__pOO(ByVal p_rectangle As LongInt, ByVal p_point As LongInt) As LongInt
+Function RectangleCollisionUtil__s_isCollision_2__pOO__xRectangle_GPoint(ByVal p_rectangle As LongInt, ByVal p_point As LongInt) As LongInt
     RectangleCollisionUtil__clinit()
     Dim l_rectangle As LongInt = p_rectangle
     Dim l_point As LongInt = p_point
@@ -55,7 +55,7 @@ Function RectangleCollisionUtil__s_isCollision_2__pOO(ByVal p_rectangle As LongI
     End If
     Return 0
 End Function
-Function RectangleCollisionUtil__s_isCollision_2__pOO(ByVal p_rectangle1 As LongInt, ByVal p_rectangle2 As LongInt) As LongInt
+Function RectangleCollisionUtil__s_isCollision_2__pOO__xRectangle_Rectangle(ByVal p_rectangle1 As LongInt, ByVal p_rectangle2 As LongInt) As LongInt
     RectangleCollisionUtil__clinit()
     Dim l_rectangle1 As LongInt = p_rectangle1
     Dim l_rectangle2 As LongInt = p_rectangle2

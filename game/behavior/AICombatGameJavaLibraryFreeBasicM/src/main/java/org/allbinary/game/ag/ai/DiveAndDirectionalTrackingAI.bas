@@ -115,7 +115,7 @@ Function DiveAndDirectionalTrackingAI__new_4(ByVal p_ownerLayerInterface As Long
     End If
     Return this_
 End Function
-Function DiveAndDirectionalTrackingAI__m_processAI_1__pO(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt) As LongInt
+Function DiveAndDirectionalTrackingAI__m_processAI_1__pO__xAllBinaryLayerManager(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt) As LongInt
     Dim l_allBinaryLayerManager As LongInt = p_allBinaryLayerManager
     If jt(jm_isBeyondTarget_0(this_)) Then
         jm_init_0(this_)
@@ -128,7 +128,7 @@ Function DiveAndDirectionalTrackingAI__m_processAI_1__pO(ByVal this_ As LongInt,
         End If
     End If
     If jt(jnot(DiveAndDirectionalTrackingAI__uget_diveP(this_))) Then
-        jm_target_1__hO(this_, l_allBinaryLayerManager)
+        jm_target_1__hO__xAllBinaryLayerManager(this_, l_allBinaryLayerManager)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -160,7 +160,7 @@ Function DiveAndDirectionalTrackingAI__m_init_0(ByVal this_ As LongInt) As LongI
     End If
     Return 0
 End Function
-Function DiveAndDirectionalTrackingAI__m_target_1__pO(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt) As LongInt
+Function DiveAndDirectionalTrackingAI__m_target_1__pO__xAllBinaryLayerManager(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt) As LongInt
     Dim l_allBinaryLayerManager As LongInt = p_allBinaryLayerManager
     If jt(jb((jm_size_0(DiveAndDirectionalTrackingAI__uget_list(this_)) = 0))) Then
         Return 0
@@ -240,7 +240,7 @@ Function DiveAndDirectionalTrackingAI__m_target_1__pO(ByVal this_ As LongInt, By
                 Return 0
             End If
         Else
-            jm_processAI_1__hO(DiveAndDirectionalTrackingAI__uget_artificialIntelligenceInterface(this_), l_allBinaryLayerManager)
+            jm_processAI_1__hO__xAllBinaryLayerManager(DiveAndDirectionalTrackingAI__uget_artificialIntelligenceInterface(this_), l_allBinaryLayerManager)
             If (jexc <> 0) Then
                 Return 0
             End If
@@ -430,7 +430,7 @@ Function DiveAndDirectionalTrackingAI__m_isBeyondTarget_0(ByVal this_ As LongInt
     End If
     Return 0
 End Function
-Function DiveAndDirectionalTrackingAI__m_onEvent_1__pO(ByVal this_ As LongInt, ByVal p_eventObject As LongInt) As LongInt
+Function DiveAndDirectionalTrackingAI__m_onEvent_1__pO__xAllBinaryEventObject(ByVal this_ As LongInt, ByVal p_eventObject As LongInt) As LongInt
     Dim l_eventObject As LongInt = p_eventObject
     ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this_)
     If (jexc <> 0) Then
@@ -438,15 +438,15 @@ Function DiveAndDirectionalTrackingAI__m_onEvent_1__pO(ByVal this_ As LongInt, B
     End If
     Return 0
 End Function
-Function DiveAndDirectionalTrackingAI__m_onMovement_1__pO(ByVal this_ As LongInt, ByVal p_trackingEvent As LongInt) As LongInt
+Function DiveAndDirectionalTrackingAI__m_onMovement_1__pO__xTrackingEvent(ByVal this_ As LongInt, ByVal p_trackingEvent As LongInt) As LongInt
     Dim l_trackingEvent As LongInt = p_trackingEvent
-    jm_add_1__hO(DiveAndDirectionalTrackingAI__uget_list(this_), l_trackingEvent)
+    jm_add_1__hO__xTrackingEvent(DiveAndDirectionalTrackingAI__uget_list(this_), l_trackingEvent)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function DiveAndDirectionalTrackingAI__m_onDestroyed_1__pO(ByVal this_ As LongInt, ByVal p_destroyedEvent As LongInt) As LongInt
+Function DiveAndDirectionalTrackingAI__m_onDestroyed_1__pO__xDestroyedEvent(ByVal this_ As LongInt, ByVal p_destroyedEvent As LongInt) As LongInt
     Dim l_destroyedEvent As LongInt = p_destroyedEvent
     If jt(jb((jm_getOwnerLayerInterface_0(this_) = jm_getLayerInterface_0(l_destroyedEvent)))) Then
         jm_removeListener_1__hO(TrackingEventHandler__s_getInstance_0(), this_)
@@ -460,7 +460,7 @@ Function DiveAndDirectionalTrackingAI__m_onDestroyed_1__pO(ByVal this_ As LongIn
     End If
     Return 0
 End Function
-Function DiveAndDirectionalTrackingAI__m_setLastDirection_1__pO(ByVal this_ As LongInt, ByVal p_lastDirection As LongInt) As LongInt
+Function DiveAndDirectionalTrackingAI__m_setLastDirection_1__pO__xDirection(ByVal this_ As LongInt, ByVal p_lastDirection As LongInt) As LongInt
     Dim l_lastDirection As LongInt = p_lastDirection
     DiveAndDirectionalTrackingAI__uset_lastDirection(this_, l_lastDirection)
     Dim l_value As LongInt = jm_getValue_0(jm_getLastDirection_0(this_))

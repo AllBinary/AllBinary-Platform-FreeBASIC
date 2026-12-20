@@ -60,14 +60,14 @@ Function ComparisonImageInputOutput__new_0() As LongInt
     End If
     Return this_
 End Function
-Function ComparisonImageInputOutput__m_save_1__pO(ByVal this_ As LongInt, ByVal p_frame As LongInt) As LongInt
+Function ComparisonImageInputOutput__m_save_1__pO__xLong(ByVal this_ As LongInt, ByVal p_frame As LongInt) As LongInt
     Dim l_frame As LongInt = p_frame
     Dim l_commonStrings As LongInt = CommonStrings__s_getInstance_0()
     If (jexc <> 0) Then
         Return 0
     End If
     If jt(jb((l_frame > 0))) Then
-        Dim l_imageComparisonResultFrameCacheable As LongInt = jm_get_1__hO((ImageComparisonResultCacheSingleton__s_getInstance_0()), l_frame)
+        Dim l_imageComparisonResultFrameCacheable As LongInt = jm_get_1__hO__xLong((ImageComparisonResultCacheSingleton__s_getInstance_0()), l_frame)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -94,7 +94,7 @@ Function ComparisonImageInputOutput__m_save_1__pO(ByVal this_ As LongInt, ByVal 
     End If
     Return 0
 End Function
-Function ComparisonImageInputOutput__m_save_2__pOO(ByVal this_ As LongInt, ByVal p_imageComparisonResult As LongInt, ByVal p_frame As LongInt) As LongInt
+Function ComparisonImageInputOutput__m_save_2__pOO__xImageComparisonResult_Long(ByVal this_ As LongInt, ByVal p_imageComparisonResult As LongInt, ByVal p_frame As LongInt) As LongInt
     Dim l_imageComparisonResult As LongInt = p_imageComparisonResult
     Dim l_frame As LongInt = p_frame
     Dim l_commonStrings As LongInt = CommonStrings__s_getInstance_0()
@@ -157,7 +157,7 @@ Function ComparisonImageInputOutput__m_save_2__pOO(ByVal this_ As LongInt, ByVal
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_bufferedImageCacheables As LongInt = ChangedPixelsUtil__s_generateBufferedImageChacheables_1__hO(l_imageComparisonResult)
+    Dim l_bufferedImageCacheables As LongInt = ChangedPixelsUtil__s_generateBufferedImageChacheables_1__hO__xImageComparisonResult(l_imageComparisonResult)
     If (jexc <> 0) Then
         Return 0
     End If

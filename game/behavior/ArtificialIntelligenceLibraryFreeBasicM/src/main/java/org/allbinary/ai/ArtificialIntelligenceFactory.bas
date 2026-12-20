@@ -43,7 +43,7 @@ Function ArtificialIntelligenceFactory__new_0() As LongInt
     End If
     Return this_
 End Function
-Function ArtificialIntelligenceFactory__m_getInstance_1__pO(ByVal this_ As LongInt, ByVal p_anyType As LongInt) As LongInt
+Function ArtificialIntelligenceFactory__m_getInstance_1__pO__xAny(ByVal this_ As LongInt, ByVal p_anyType As LongInt) As LongInt
     Dim l_anyType As LongInt = p_anyType
     jthrow(RuntimeException__new_0())
     If (jexc <> 0) Then

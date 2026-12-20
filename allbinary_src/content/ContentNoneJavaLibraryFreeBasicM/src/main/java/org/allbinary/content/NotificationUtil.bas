@@ -59,7 +59,7 @@ Function NotificationUtil__s_getInstance_0() As LongInt
     Return NotificationUtil__sget_SINGLETON()
     Return 0
 End Function
-Function NotificationUtil__m_notify_3__pOSS(ByVal this_ As LongInt, ByVal p_command As LongInt, ByVal p_resource As LongInt, ByVal p_message As LongInt) As LongInt
+Function NotificationUtil__m_notify_3__pOSS__xCommand_String_String(ByVal this_ As LongInt, ByVal p_command As LongInt, ByVal p_resource As LongInt, ByVal p_message As LongInt) As LongInt
     Dim l_command As LongInt = p_command
     Dim l_resource As LongInt = p_resource
     Dim l_message As LongInt = p_message

@@ -73,9 +73,9 @@ Function UpgradableRTSLayerHudPaintable__new_0() As LongInt
     End If
     Return this_
 End Function
-Function UpgradableRTSLayerHudPaintable__m_updateMeasurement_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function UpgradableRTSLayerHudPaintable__m_updateMeasurement_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
-    SelectionHudPaintable__m_updateMeasurement_1__hO(this_, l_graphics)
+    SelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics(this_, l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -87,7 +87,7 @@ Function UpgradableRTSLayerHudPaintable__m_updateMeasurement_1__pO(ByVal this_ A
     If (jexc <> 0) Then
         Return 0
     End If
-    UpgradableRTSLayerHudPaintable__uset_charWidth(this_, MyFontProcessor__s_defaultCharWidth_1__hO(l_font))
+    UpgradableRTSLayerHudPaintable__uset_charWidth(this_, MyFontProcessor__s_defaultCharWidth_1__hO__xFont(l_font))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -127,7 +127,7 @@ Function UpgradableRTSLayerHudPaintable__m_updateSelectionInfo_0(ByVal this_ As 
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_update_1__hO(UpgradableRTSLayerHudPaintable__uget_rtsLayerCompositePaintableLateInit(this_), l_rtsLayer)
+    jm_update_1__hO__xRTSLayer(UpgradableRTSLayerHudPaintable__uget_rtsLayerCompositePaintableLateInit(this_), l_rtsLayer)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -167,13 +167,13 @@ Function UpgradableRTSLayerHudPaintable__m_updateInfo_0(ByVal this_ As LongInt) 
     End If
     Return 0
 End Function
-Function UpgradableRTSLayerHudPaintable__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function UpgradableRTSLayerHudPaintable__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
-    SelectionHudPaintable__m_paint_1__hO(this_, l_graphics)
+    SelectionHudPaintable__m_paint_1__hO__xGraphics(this_, l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_paint_1__hO(UpgradableRTSLayerHudPaintable__uget_rtsLayerCompositePaintableLateInit(this_), l_graphics)
+    jm_paint_1__hO__xGraphics(UpgradableRTSLayerHudPaintable__uget_rtsLayerCompositePaintableLateInit(this_), l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -191,7 +191,7 @@ Function UpgradableRTSLayerHudPaintable__m_paint_1__pO(ByVal this_ As LongInt, B
     End If
     Return 0
 End Function
-Function UpgradableRTSLayerHudPaintable__m_setRtsLayer_1__pO(ByVal this_ As LongInt, ByVal p_rtsLayer As LongInt) As LongInt
+Function UpgradableRTSLayerHudPaintable__m_setRtsLayer_1__pO__xRTSLayer(ByVal this_ As LongInt, ByVal p_rtsLayer As LongInt) As LongInt
     Dim l_rtsLayer As LongInt = p_rtsLayer
     UpgradableRTSLayerHudPaintable__uset_rtsLayer(this_, l_rtsLayer)
     Return 0

@@ -61,10 +61,10 @@ Function BasicGroupItemsEntity__new_0() As LongInt
     End If
     Return this_
 End Function
-Function BasicGroupItemsEntity__m_insert_1__pO(ByVal this_ As LongInt, ByVal p_values As LongInt) As LongInt
+Function BasicGroupItemsEntity__m_insert_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_values As LongInt) As LongInt
     Dim l_values As LongInt = p_values
     Do
-        AbSqlBean__m_insert_1__hO(this_, l_values)
+        AbSqlBean__m_insert_1__hO__xBasicArrayList(this_, l_values)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -137,9 +137,9 @@ Function BasicGroupItemsEntity__m_createTable_0(ByVal this_ As LongInt) As LongI
     Return AbSqlBean__m_createTable_1__hO(this_, jm_createTableStatement_0(this_))
     Return 0
 End Function
-Function BasicGroupItemsEntity__m_update_1__pO(ByVal this_ As LongInt, ByVal p_updatedValues As LongInt) As LongInt
+Function BasicGroupItemsEntity__m_update_1__pO__xHashMap(ByVal this_ As LongInt, ByVal p_updatedValues As LongInt) As LongInt
     Dim l_updatedValues As LongInt = p_updatedValues
-    AbSqlBean__m_updateWhere_3__hSOO(this_, jgetf_ID(BasicGroupItemsEntity__uget_basicItemData(this_)), jm_get_1__hS(l_updatedValues, jgetf_ID(BasicGroupItemsEntity__uget_basicItemData(this_))), l_updatedValues)
+    AbSqlBean__m_updateWhere_3__hSOO__xString_String_HashMap(this_, jgetf_ID(BasicGroupItemsEntity__uget_basicItemData(this_)), jm_get_1__hS(l_updatedValues, jgetf_ID(BasicGroupItemsEntity__uget_basicItemData(this_))), l_updatedValues)
     If (jexc <> 0) Then
         Return 0
     End If

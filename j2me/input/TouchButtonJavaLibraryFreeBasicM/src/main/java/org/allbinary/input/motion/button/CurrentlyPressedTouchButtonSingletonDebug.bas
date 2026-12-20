@@ -96,7 +96,7 @@ Function CurrentlyPressedTouchButtonSingletonDebug__s_getInstance_0() As LongInt
     Return CurrentlyPressedTouchButtonSingletonDebug__sget_instanceC()
     Return 0
 End Function
-Function CurrentlyPressedTouchButtonSingletonDebug__m_appendTouchButtonInput_2__pSO(ByVal this_ As LongInt, ByVal p_append As LongInt, ByVal p_touchButtonInput As LongInt) As LongInt
+Function CurrentlyPressedTouchButtonSingletonDebug__m_appendTouchButtonInput_2__pSO__xString_TouchButtonInput(ByVal this_ As LongInt, ByVal p_append As LongInt, ByVal p_touchButtonInput As LongInt) As LongInt
     Dim l_append As LongInt = p_append
     Dim l_touchButtonInput As LongInt = p_touchButtonInput
     Dim l_stringBuffer As LongInt = StringMaker__new_0()
@@ -157,41 +157,41 @@ Function CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndNotFired_0(ByVal
     End If
     Return 0
 End Function
-Function CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired_1__pO(ByVal this_ As LongInt, ByVal p_touchButtonInput As LongInt) As LongInt
+Function CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired_1__pO__xTouchButtonInput(ByVal this_ As LongInt, ByVal p_touchButtonInput As LongInt) As LongInt
     Dim l_touchButtonInput As LongInt = p_touchButtonInput
-    jm_appendTouchButtonInput_2__hSO(this_, CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED(this_), l_touchButtonInput)
+    jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput(this_, CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED(this_), l_touchButtonInput)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired2_1__pO(ByVal this_ As LongInt, ByVal p_touchButtonInput As LongInt) As LongInt
+Function CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired2_1__pO__xTouchButtonInput(ByVal this_ As LongInt, ByVal p_touchButtonInput As LongInt) As LongInt
     Dim l_touchButtonInput As LongInt = p_touchButtonInput
-    jm_appendTouchButtonInput_2__hSO(this_, CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED_2(this_), l_touchButtonInput)
+    jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput(this_, CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED_2(this_), l_touchButtonInput)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFiredAssociated_1__pO(ByVal this_ As LongInt, ByVal p_touchButtonInput As LongInt) As LongInt
+Function CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFiredAssociated_1__pO__xTouchButtonInput(ByVal this_ As LongInt, ByVal p_touchButtonInput As LongInt) As LongInt
     Dim l_touchButtonInput As LongInt = p_touchButtonInput
-    jm_appendTouchButtonInput_2__hSO(this_, CurrentlyPressedTouchButtonSingletonDebug__uget_ASSOCIATED_RELEASED_AND_FIRED(this_), l_touchButtonInput)
+    jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput(this_, CurrentlyPressedTouchButtonSingletonDebug__uget_ASSOCIATED_RELEASED_AND_FIRED(this_), l_touchButtonInput)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndFired_1__pO(ByVal this_ As LongInt, ByVal p_touchButtonInput As LongInt) As LongInt
+Function CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndFired_1__pO__xTouchButtonInput(ByVal this_ As LongInt, ByVal p_touchButtonInput As LongInt) As LongInt
     Dim l_touchButtonInput As LongInt = p_touchButtonInput
-    jm_appendTouchButtonInput_2__hSO(this_, CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_FIRED(this_), l_touchButtonInput)
+    jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput(this_, CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_FIRED(this_), l_touchButtonInput)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndNotFired_1__pO(ByVal this_ As LongInt, ByVal p_touchButtonInput As LongInt) As LongInt
+Function CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndNotFired_1__pO__xTouchButtonInput(ByVal this_ As LongInt, ByVal p_touchButtonInput As LongInt) As LongInt
     Dim l_touchButtonInput As LongInt = p_touchButtonInput
-    jm_appendTouchButtonInput_2__hSO(this_, CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_NOT_FIRED(this_), l_touchButtonInput)
+    jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput(this_, CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_NOT_FIRED(this_), l_touchButtonInput)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -214,9 +214,9 @@ Function CurrentlyPressedTouchButtonSingletonDebug__m_removeAt_1__pI(ByVal this_
     Return l_touchButtonInput
     Return 0
 End Function
-Function CurrentlyPressedTouchButtonSingletonDebug__m_remove_1__pO(ByVal this_ As LongInt, ByVal p_touchButtonInput As LongInt) As LongInt
+Function CurrentlyPressedTouchButtonSingletonDebug__m_remove_1__pO__xTouchButtonInput(ByVal this_ As LongInt, ByVal p_touchButtonInput As LongInt) As LongInt
     Dim l_touchButtonInput As LongInt = p_touchButtonInput
-    Dim l_isRemoved As LongInt = CurrentlyPressedTouchButtonSingleton__m_remove_1__hO(this_, l_touchButtonInput)
+    Dim l_isRemoved As LongInt = CurrentlyPressedTouchButtonSingleton__m_remove_1__hO__xTouchButtonInput(this_, l_touchButtonInput)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -231,9 +231,9 @@ Function CurrentlyPressedTouchButtonSingletonDebug__m_remove_1__pO(ByVal this_ A
     Return l_isRemoved
     Return 0
 End Function
-Function CurrentlyPressedTouchButtonSingletonDebug__m_add_1__pO(ByVal this_ As LongInt, ByVal p_touchButtonInput As LongInt) As LongInt
+Function CurrentlyPressedTouchButtonSingletonDebug__m_add_1__pO__xTouchButtonInput(ByVal this_ As LongInt, ByVal p_touchButtonInput As LongInt) As LongInt
     Dim l_touchButtonInput As LongInt = p_touchButtonInput
-    CurrentlyPressedTouchButtonSingleton__m_add_1__hO(this_, l_touchButtonInput)
+    CurrentlyPressedTouchButtonSingleton__m_add_1__hO__xTouchButtonInput(this_, l_touchButtonInput)
     If (jexc <> 0) Then
         Return 0
     End If

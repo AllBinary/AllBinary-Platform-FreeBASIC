@@ -72,7 +72,7 @@ Function ScaleProcessor__s_getInstance_0() As LongInt
     Return ScaleProcessor__sget_instanceC()
     Return 0
 End Function
-Function ScaleProcessor__m_update_8__pOAAIDDDD(ByVal this_ As LongInt, ByVal p_originalImage As LongInt, ByVal p_originalImageArray As LongInt, ByVal p_ximageToShowArray As LongInt, ByVal p_unused As LongInt, ByVal p_scaleX As LongInt, ByVal p_scaleY As LongInt, ByVal p_maxScaleX As LongInt, ByVal p_maxScaleY As LongInt) As LongInt
+Function ScaleProcessor__m_update_8__pOAAIDDDD__xImage_ImageA_ImageA_int_float_float_float_float(ByVal this_ As LongInt, ByVal p_originalImage As LongInt, ByVal p_originalImageArray As LongInt, ByVal p_ximageToShowArray As LongInt, ByVal p_unused As LongInt, ByVal p_scaleX As LongInt, ByVal p_scaleY As LongInt, ByVal p_maxScaleX As LongInt, ByVal p_maxScaleY As LongInt) As LongInt
     Dim l_originalImage As LongInt = p_originalImage
     Dim l_originalImageArray As LongInt = p_originalImageArray
     Dim l_ximageToShowArray As LongInt = p_ximageToShowArray
@@ -82,7 +82,7 @@ Function ScaleProcessor__m_update_8__pOAAIDDDD(ByVal this_ As LongInt, ByVal p_o
     Dim l_maxScaleX As LongInt = p_maxScaleX
     Dim l_maxScaleY As LongInt = p_maxScaleY
     Do
-        jm_scale2_8__hOAAIDDDD(ScaleProcessor__uget_imageScaleUtil(this_), l_originalImage, l_originalImageArray, l_ximageToShowArray, l_unused, l_scaleX, l_scaleY, l_maxScaleX, l_maxScaleY)
+        jm_scale2_8__hOAAIDDDD__xImage_ImageA_ImageA_int_float_float_float_float(ScaleProcessor__uget_imageScaleUtil(this_), l_originalImage, l_originalImageArray, l_ximageToShowArray, l_unused, l_scaleX, l_scaleY, l_maxScaleX, l_maxScaleY)
         If (jexc <> 0) Then
             Exit Do
         End If

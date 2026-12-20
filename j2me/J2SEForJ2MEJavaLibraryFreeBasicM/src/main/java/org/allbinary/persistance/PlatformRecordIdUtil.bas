@@ -64,7 +64,7 @@ Function PlatformRecordIdUtil__s_getInstance_0() As LongInt
     Return PlatformRecordIdUtil__sget_instance()
     Return 0
 End Function
-Function PlatformRecordIdUtil__m_getRecordId_2__pOS(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_baseRecordId As LongInt) As LongInt
+Function PlatformRecordIdUtil__m_getRecordId_2__pOS__xAbeClientInformationInterface_String(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_baseRecordId As LongInt) As LongInt
     Dim l_abeClientInformation As LongInt = p_abeClientInformation
     Dim l_baseRecordId As LongInt = p_baseRecordId
     Return jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_toShortString_0(l_abeClientInformation)), jgetf_UNDERSCORE(CommonSeps__s_getInstance_0())), PlatformRecordIdUtil__uget_PLATFORM_SHORT_NAME(this_)), l_baseRecordId))

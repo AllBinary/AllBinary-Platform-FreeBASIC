@@ -50,7 +50,7 @@ Function NumberOnOwnGroupSequenceAI__new_4(ByVal p_numberOnSameTeam As LongInt, 
     End If
     Return this_
 End Function
-Function NumberOnOwnGroupSequenceAI__m_processAI_1__pO(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt) As LongInt
+Function NumberOnOwnGroupSequenceAI__m_processAI_1__pO__xAllBinaryLayerManager(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt) As LongInt
     Dim l_allBinaryLayerManager As LongInt = p_allBinaryLayerManager
     Dim l_layerInterface As LongInt = jm_getOwnerLayerInterface_0(this_)
     If (jexc <> 0) Then
@@ -61,7 +61,7 @@ Function NumberOnOwnGroupSequenceAI__m_processAI_1__pO(ByVal this_ As LongInt, B
         Return 0
     End If
     If jt(jb((jr_alen(NumberOnOwnGroupSequenceAI__uget_numberOnSameTeam(this_)) > l_index))) Then
-        Dim l_size As LongInt = jm_getGroupSizeFromInterface_1__hO(GroupLayerManagerListener__s_getInstance_0(), l_layerInterface)
+        Dim l_size As LongInt = jm_getGroupSizeFromInterface_1__hO__xAllBinaryLayer(GroupLayerManagerListener__s_getInstance_0(), l_layerInterface)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -72,7 +72,7 @@ Function NumberOnOwnGroupSequenceAI__m_processAI_1__pO(ByVal this_ As LongInt, B
             End If
         End If
     End If
-    SequenceAI__m_processAI_1__hO(this_, l_allBinaryLayerManager)
+    SequenceAI__m_processAI_1__hO__xAllBinaryLayerManager(this_, l_allBinaryLayerManager)
     If (jexc <> 0) Then
         Return 0
     End If

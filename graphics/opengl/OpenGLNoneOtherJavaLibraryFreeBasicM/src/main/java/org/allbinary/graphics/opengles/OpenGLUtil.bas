@@ -45,7 +45,7 @@ Function OpenGLUtil__s_getInstance_0() As LongInt
     Return OpenGLUtil__sget_instance()
     Return 0
 End Function
-Function OpenGLUtil__m_addImage_1__pO(ByVal this_ As LongInt, ByVal p_image As LongInt) As LongInt
+Function OpenGLUtil__m_addImage_1__pO__xImage(ByVal this_ As LongInt, ByVal p_image As LongInt) As LongInt
     Dim l_image As LongInt = p_image
     Return l_image
     Return 0
@@ -53,7 +53,7 @@ End Function
 Function OpenGLUtil__m_clear_0(ByVal this_ As LongInt) As LongInt
     Return 0
 End Function
-Function OpenGLUtil__m_addRunnable_1__pO(ByVal this_ As LongInt, ByVal p_runnable As LongInt) As LongInt
+Function OpenGLUtil__m_addRunnable_1__pO__xRunnable(ByVal this_ As LongInt, ByVal p_runnable As LongInt) As LongInt
     Dim l_runnable As LongInt = p_runnable
     Return 0
 End Function

@@ -85,12 +85,12 @@ Function TestInputAutomationActionWorker__m_process_0(ByVal this_ As LongInt) As
     Dim l_size As LongInt = jr_alen(l_inputTypeNameArray)
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N71549 As Boolean = True
+        Dim jfirst_N71592 As Boolean = True
         Do
-            If (Not jfirst_N71549) Then
+            If (Not jfirst_N71592) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N71549 = False
+            jfirst_N71592 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If

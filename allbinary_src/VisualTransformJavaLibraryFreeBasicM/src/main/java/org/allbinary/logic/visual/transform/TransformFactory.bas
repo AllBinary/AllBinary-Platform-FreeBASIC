@@ -69,7 +69,7 @@ Function TransformFactory__new_0() As LongInt
     End If
     Return this_
 End Function
-Function TransformFactory__m_getInstance_3__pOSO(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_viewName As LongInt, ByVal p_ownerTransformInfoInterface As LongInt) As LongInt
+Function TransformFactory__m_getInstance_3__pOSO__xAbeClientInformationInterface_String_TransformInfoInterface(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_viewName As LongInt, ByVal p_ownerTransformInfoInterface As LongInt) As LongInt
     Dim l_abeClientInformation As LongInt = p_abeClientInformation
     Dim l_viewName As LongInt = p_viewName
     Dim l_ownerTransformInfoInterface As LongInt = p_ownerTransformInfoInterface
@@ -99,7 +99,7 @@ Function TransformFactory__m_getInstance_3__pOSO(ByVal this_ As LongInt, ByVal p
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_anyType As LongInt = jm_getInstance_2__hOO(TransformInfoObjectFactory__s_getInstance_0(), l_abeClientInformation, l_transformInfoInterface)
+        Dim l_anyType As LongInt = jm_getInstance_2__hOO__xAbeClientInformationInterface_TransformInfoInterface(TransformInfoObjectFactory__s_getInstance_0(), l_abeClientInformation, l_transformInfoInterface)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -131,7 +131,7 @@ Function TransformFactory__m_getInstance_3__pOSO(ByVal this_ As LongInt, ByVal p
     End If
     Return 0
 End Function
-Function TransformFactory__m_getInstance_3__pOOO(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_propertiesHashMap As LongInt, ByVal p_pageContext As LongInt) As LongInt
+Function TransformFactory__m_getInstance_3__pOOO__xAbeClientInformationInterface_HashMap_PageContext(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_propertiesHashMap As LongInt, ByVal p_pageContext As LongInt) As LongInt
     Dim l_abeClientInformation As LongInt = p_abeClientInformation
     Dim l_propertiesHashMap As LongInt = p_propertiesHashMap
     Dim l_pageContext As LongInt = p_pageContext
@@ -150,22 +150,22 @@ Function TransformFactory__m_getInstance_3__pOOO(ByVal this_ As LongInt, ByVal p
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_transformInfoInterface As LongInt = jm_get_3__hOOO(l_transformInfoEntity, jm_get_1__hS(l_propertiesHashMap, jgetf_NAME(l_transformInfoData)), l_propertiesHashMap, l_pageContext)
+        Dim l_transformInfoInterface As LongInt = jm_get_3__hOOO__xString_HashMap_PageContext(l_transformInfoEntity, jm_get_1__hS(l_propertiesHashMap, jgetf_NAME(l_transformInfoData)), l_propertiesHashMap, l_pageContext)
         If (jexc <> 0) Then
             Exit Do
         End If
         If jt(jb((l_transformInfoInterface <> 0))) Then
-            jm_override_1__hO(l_transformInfoInterface, l_propertiesHashMap)
+            jm_override_1__hO__xHashMap(l_transformInfoInterface, l_propertiesHashMap)
             If (jexc <> 0) Then
                 Exit Do
             End If
         Else
-            l_transformInfoInterface = TransformInfoHttpFactory__s_getInstance_2__hOO(l_propertiesHashMap, l_pageContext)
+            l_transformInfoInterface = TransformInfoHttpFactory__s_getInstance_2__hOO__xHashMap_PageContext(l_propertiesHashMap, l_pageContext)
             If (jexc <> 0) Then
                 Exit Do
             End If
         End If
-        Dim l_anyType As LongInt = jm_getInstance_2__hOO(TransformInfoObjectFactory__s_getInstance_0(), l_abeClientInformation, l_transformInfoInterface)
+        Dim l_anyType As LongInt = jm_getInstance_2__hOO__xAbeClientInformationInterface_TransformInfoInterface(TransformInfoObjectFactory__s_getInstance_0(), l_abeClientInformation, l_transformInfoInterface)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -213,7 +213,7 @@ Function TransformFactory__m_getInstance_3__pOOO(ByVal this_ As LongInt, ByVal p
     End If
     Return 0
 End Function
-Function TransformFactory__m_getInstance_2__pOO(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_transformInfoInterface As LongInt) As LongInt
+Function TransformFactory__m_getInstance_2__pOO__xAbeClientInformationInterface_TransformInfoInterface(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_transformInfoInterface As LongInt) As LongInt
     Dim l_abeClientInformation As LongInt = p_abeClientInformation
     Dim l_transformInfoInterface As LongInt = p_transformInfoInterface
     Do
@@ -223,7 +223,7 @@ Function TransformFactory__m_getInstance_2__pOO(ByVal this_ As LongInt, ByVal p_
                 Exit Do
             End If
         End If
-        Dim l_anyType As LongInt = jm_getInstance_2__hOO(TransformInfoObjectFactory__s_getInstance_0(), l_abeClientInformation, l_transformInfoInterface)
+        Dim l_anyType As LongInt = jm_getInstance_2__hOO__xAbeClientInformationInterface_TransformInfoInterface(TransformInfoObjectFactory__s_getInstance_0(), l_abeClientInformation, l_transformInfoInterface)
         If (jexc <> 0) Then
             Exit Do
         End If

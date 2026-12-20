@@ -85,7 +85,7 @@ Function ResourceUtil__m_setLoadingPaths_2__pSS(ByVal this_ As LongInt, ByVal p_
     End If
     Return 0
 End Function
-Function ResourceUtil__m_setClassLoader_1__pO(ByVal this_ As LongInt, ByVal p_classLoader As LongInt) As LongInt
+Function ResourceUtil__m_setClassLoader_1__pO__xClassLoader(ByVal this_ As LongInt, ByVal p_classLoader As LongInt) As LongInt
     Dim l_classLoader As LongInt = p_classLoader
     jm_putF_3__hSOS(ResourceUtil__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(!"Resource Loader: ")), jr_classNameOf(l_classLoader))), this_, jr_str(!"setClassLoader"))
     If (jexc <> 0) Then
@@ -155,7 +155,7 @@ Function ResourceUtil__m_getResourceAsStreamAtStart_2__pSI(ByVal this_ As LongIn
     Return l_inputStream
     Return 0
 End Function
-Function ResourceUtil__m_addResource_2__pSO(ByVal this_ As LongInt, ByVal p_resource As LongInt, ByVal p_value As LongInt) As LongInt
+Function ResourceUtil__m_addResource_2__pSO__xString_Integer(ByVal this_ As LongInt, ByVal p_resource As LongInt, ByVal p_value As LongInt) As LongInt
     Dim l_resource As LongInt = p_resource
     Dim l_value As LongInt = p_value
     Return 0

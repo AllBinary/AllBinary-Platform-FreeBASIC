@@ -114,7 +114,7 @@ Function WeblisketFinder__m_findAll_1__pS(ByVal this_ As LongInt, ByVal p_path A
     End If
     Return 0
 End Function
-Function WeblisketFinder__m_getInstallationPath_1__pO(ByVal this_ As LongInt, ByVal p_file As LongInt) As LongInt
+Function WeblisketFinder__m_getInstallationPath_1__pO__xAbFile(ByVal this_ As LongInt, ByVal p_file As LongInt) As LongInt
     Dim l_file As LongInt = p_file
     Do
         Dim l_filePath As LongInt = jm_getPath_0(l_file)

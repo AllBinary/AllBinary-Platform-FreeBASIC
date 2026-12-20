@@ -59,7 +59,7 @@ Function FullScreenUtil__s_getInstance_0() As LongInt
     Return FullScreenUtil__sget_instance()
     Return 0
 End Function
-Function FullScreenUtil__m_initOnRun_2__pOO(ByVal this_ As LongInt, ByVal p_fullScreenInterface As LongInt, ByVal p_commandListener As LongInt) As LongInt
+Function FullScreenUtil__m_initOnRun_2__pOO__xCanvas_CommandListener(ByVal this_ As LongInt, ByVal p_fullScreenInterface As LongInt, ByVal p_commandListener As LongInt) As LongInt
     Dim l_fullScreenInterface As LongInt = p_fullScreenInterface
     Dim l_commandListener As LongInt = p_commandListener
     jm_waitOnNotify_1__hI((l_fullScreenInterface), 0)
@@ -67,14 +67,14 @@ Function FullScreenUtil__m_initOnRun_2__pOO(ByVal this_ As LongInt, ByVal p_full
         Return 0
     End If
     If jt(jb((l_commandListener <> 0))) Then
-        jm_init_1__hO(this_, l_fullScreenInterface)
+        jm_init_1__hO__xCanvas(this_, l_fullScreenInterface)
         If (jexc <> 0) Then
             Return 0
         End If
     End If
     Return 0
 End Function
-Function FullScreenUtil__m_init_1__pO(ByVal this_ As LongInt, ByVal p_fullScreenInterface As LongInt) As LongInt
+Function FullScreenUtil__m_init_1__pO__xCanvas(ByVal this_ As LongInt, ByVal p_fullScreenInterface As LongInt) As LongInt
     Dim l_fullScreenInterface As LongInt = p_fullScreenInterface
     Dim l_mainFeatureFactory As LongInt = MainFeatureFactory__s_getInstance_0()
     If (jexc <> 0) Then
@@ -113,7 +113,7 @@ Function FullScreenUtil__m_isScreenChange_1__pZ(ByVal this_ As LongInt, ByVal p_
     Return 0
     Return 0
 End Function
-Function FullScreenUtil__m_isScreenChangeCanvas_1__pO(ByVal this_ As LongInt, ByVal p_fullScreenInterface As LongInt) As LongInt
+Function FullScreenUtil__m_isScreenChangeCanvas_1__pO__xCanvas(ByVal this_ As LongInt, ByVal p_fullScreenInterface As LongInt) As LongInt
     Dim l_fullScreenInterface As LongInt = p_fullScreenInterface
     Return jm_isScreenChange_1__hZ(this_, jm_isFullScreenMode_0(l_fullScreenInterface))
     Return 0

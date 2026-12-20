@@ -54,7 +54,7 @@ Function NullRecordComparator__new_0() As LongInt
     End If
     Return this_
 End Function
-Function NullRecordComparator__m_compare_2__pAA(ByVal this_ As LongInt, ByVal p_rec1 As LongInt, ByVal p_rec2 As LongInt) As LongInt
+Function NullRecordComparator__m_compare_2__pAA__xbyteA_byteA(ByVal this_ As LongInt, ByVal p_rec1 As LongInt, ByVal p_rec2 As LongInt) As LongInt
     Dim l_rec1 As LongInt = p_rec1
     Dim l_rec2 As LongInt = p_rec2
     Return 0

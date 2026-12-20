@@ -153,7 +153,7 @@ Function UserHelper__m_insert_0(ByVal this_ As LongInt) As LongInt
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_insert_1__hO(UserEntityFactory__s_getInstance_0(), l_values)
+        jm_insert_1__hO__xBasicArrayList(UserEntityFactory__s_getInstance_0(), l_values)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -194,7 +194,7 @@ Function UserHelper__m_update_0(ByVal this_ As LongInt) As LongInt
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_update_2__hSO(UserEntityFactory__s_getInstance_0(), jm_getUserName_0(l_user), l_values)
+        jm_update_2__hSO__xString_HashMap(UserEntityFactory__s_getInstance_0(), jm_getUserName_0(l_user), l_values)
         If (jexc <> 0) Then
             Exit Do
         End If

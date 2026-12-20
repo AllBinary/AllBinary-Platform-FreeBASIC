@@ -37,7 +37,7 @@ Function MotionRectanglesResultsFrameCacheable__init_2(ByVal this_ As LongInt, B
     End If
     MotionRectanglesResultsFrameCacheable__initFields(this_)
     MotionRectanglesResultsFrameCacheable__uset_frame(this_, l_frame)
-    jm_setMotionRectangles_1__hO(this_, l_motionRectangles)
+    jm_setMotionRectangles_1__hO__xMotionRectangles(this_, l_motionRectangles)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -60,7 +60,7 @@ Function MotionRectanglesResultsFrameCacheable__m_getMotionRectangles_0(ByVal th
     Return MotionRectanglesResultsFrameCacheable__uget_motionRectangles(this_)
     Return 0
 End Function
-Function MotionRectanglesResultsFrameCacheable__m_setMotionRectangles_1__pO(ByVal this_ As LongInt, ByVal p_motionRectangles As LongInt) As LongInt
+Function MotionRectanglesResultsFrameCacheable__m_setMotionRectangles_1__pO__xMotionRectangles(ByVal this_ As LongInt, ByVal p_motionRectangles As LongInt) As LongInt
     Dim l_motionRectangles As LongInt = p_motionRectangles
     MotionRectanglesResultsFrameCacheable__uset_motionRectangles(this_, l_motionRectangles)
     Return 0

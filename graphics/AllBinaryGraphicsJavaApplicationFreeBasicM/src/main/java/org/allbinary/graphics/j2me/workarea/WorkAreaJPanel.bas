@@ -62,7 +62,7 @@ Function WorkAreaJPanel__init_4(ByVal this_ As LongInt, ByVal p_name As LongInt,
             Exit Do
         End If
         WorkAreaJPanel__uset_name(this_, l_name)
-        jm_initMyComponents_1__hO(this_, l_dimension)
+        jm_initMyComponents_1__hO__xDimension(this_, l_dimension)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -74,7 +74,7 @@ Function WorkAreaJPanel__init_4(ByVal this_ As LongInt, ByVal p_name As LongInt,
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_add_1__hO(WorkAreaJPanel__uget_canvasJPanelList(this_), l_canvasJPanel)
+        jm_add_1__hO__xCanvasJPanel(WorkAreaJPanel__uget_canvasJPanelList(this_), l_canvasJPanel)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -83,7 +83,7 @@ Function WorkAreaJPanel__init_4(ByVal this_ As LongInt, ByVal p_name As LongInt,
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_add_1__hO(WorkAreaJPanel__uget_canvasHolderJPanel(this_), l_canvasJPanel)
+        jm_add_1__hO__xComponent(WorkAreaJPanel__uget_canvasHolderJPanel(this_), l_canvasJPanel)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -128,7 +128,7 @@ Function WorkAreaJPanel__init_2(ByVal this_ As LongInt, ByVal p_workAreaDom As L
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_initMyComponents_1__hO(this_, l_dimension)
+        jm_initMyComponents_1__hO__xDimension(this_, l_dimension)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -142,12 +142,12 @@ Function WorkAreaJPanel__init_2(ByVal this_ As LongInt, ByVal p_workAreaDom As L
         End If
         Scope
             Dim l_index As LongInt = 0
-            Dim jfirst_N75398 As Boolean = True
+            Dim jfirst_N75513 As Boolean = True
             Do
-                If (Not jfirst_N75398) Then
+                If (Not jfirst_N75513) Then
                     l_index = ji((l_index + 1))
                 End If
-                jfirst_N75398 = False
+                jfirst_N75513 = False
                 If (Not jt(jb((l_index < l_numberOfFrames)))) Then
                     Exit Do
                 End If
@@ -159,7 +159,7 @@ Function WorkAreaJPanel__init_2(ByVal this_ As LongInt, ByVal p_workAreaDom As L
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                jm_add_1__hO(WorkAreaJPanel__uget_canvasJPanelList(this_), l_canvasJPanel)
+                jm_add_1__hO__xCanvasJPanel(WorkAreaJPanel__uget_canvasJPanelList(this_), l_canvasJPanel)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -169,7 +169,7 @@ Function WorkAreaJPanel__init_2(ByVal this_ As LongInt, ByVal p_workAreaDom As L
             Exit Do
         End If
         WorkAreaJPanel__uset_selectedFrame(this_, 0)
-        jm_add_1__hO(WorkAreaJPanel__uget_canvasHolderJPanel(this_), jm_getCurrentFrame_0(this_))
+        jm_add_1__hO__xComponent(WorkAreaJPanel__uget_canvasHolderJPanel(this_), jm_getCurrentFrame_0(this_))
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -207,7 +207,7 @@ Function WorkAreaJPanel__new_2(ByVal p_workAreaDom As LongInt, ByVal p_dimension
     End If
     Return this_
 End Function
-Function WorkAreaJPanel__m_initMyComponents_1__pO(ByVal this_ As LongInt, ByVal p_dimension As LongInt) As LongInt
+Function WorkAreaJPanel__m_initMyComponents_1__pO__xDimension(ByVal this_ As LongInt, ByVal p_dimension As LongInt) As LongInt
     Dim l_dimension As LongInt = p_dimension
     WorkAreaJPanel__uset_workAreaJTreeJPanel(this_, WorkAreaJTreeJPanel__new_1(WorkAreaJPanel__uget_name(this_)))
     If (jexc <> 0) Then
@@ -217,15 +217,15 @@ Function WorkAreaJPanel__m_initMyComponents_1__pO(ByVal this_ As LongInt, ByVal 
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setSize_1__hO(WorkAreaJPanel__uget_canvasHolderJPanel(this_), l_dimension)
+    jm_setSize_1__hO__xDimension(WorkAreaJPanel__uget_canvasHolderJPanel(this_), l_dimension)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setLayout_1__hO(WorkAreaJPanel__uget_canvasHolderJPanel(this_), GridLayout__new_2(1, 1))
+    jm_setLayout_1__hO__xGridLayout(WorkAreaJPanel__uget_canvasHolderJPanel(this_), GridLayout__new_2(1, 1))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setSize_1__hO(this_, l_dimension)
+    jm_setSize_1__hO__xDimension(this_, l_dimension)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -241,7 +241,7 @@ Function WorkAreaJPanel__m_initMyComponents_1__pO(ByVal this_ As LongInt, ByVal 
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setLayout_1__hO(WorkAreaJPanel__uget_innerJPanel(this_), l_gridBagLayout)
+    jm_setLayout_1__hO__xGridBagLayout(WorkAreaJPanel__uget_innerJPanel(this_), l_gridBagLayout)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -255,11 +255,11 @@ Function WorkAreaJPanel__m_initMyComponents_1__pO(ByVal this_ As LongInt, ByVal 
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setConstraints_2__hOO(l_gridBagLayout, l_toolJPanel, l_gridBagConstraints)
+    jm_setConstraints_2__hOO__xToolJPanel_GridBagConstraints(l_gridBagLayout, l_toolJPanel, l_gridBagConstraints)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_add_1__hO(WorkAreaJPanel__uget_innerJPanel(this_), l_toolJPanel)
+    jm_add_1__hO__xToolJPanel(WorkAreaJPanel__uget_innerJPanel(this_), l_toolJPanel)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -303,7 +303,7 @@ Function WorkAreaJPanel__m_initMyComponents_1__pO(ByVal this_ As LongInt, ByVal 
     If (jexc <> 0) Then
         Return 0
     End If
-    MyCanvasEventService__s_addListener_1__hO(this_)
+    MyCanvasEventService__s_addListener_1__hO__xMyCanvasEventListener(this_)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -320,12 +320,12 @@ Function WorkAreaJPanel__m_getCanvasHashMap_0(ByVal this_ As LongInt) As LongInt
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N77447 As Boolean = True
+        Dim jfirst_N77562 As Boolean = True
         Do
-            If (Not jfirst_N77447) Then
+            If (Not jfirst_N77562) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N77447 = False
+            jfirst_N77562 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -374,7 +374,7 @@ Function WorkAreaJPanel__m_disableCanvas_0(ByVal this_ As LongInt) As LongInt
     Return 0
 End Function
 Function WorkAreaJPanel__m_enableCanvas_0(ByVal this_ As LongInt) As LongInt
-    jm_add_1__hO(WorkAreaJPanel__uget_canvasHolderJPanel(this_), jm_getCurrentFrame_0(this_))
+    jm_add_1__hO__xComponent(WorkAreaJPanel__uget_canvasHolderJPanel(this_), jm_getCurrentFrame_0(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -414,12 +414,12 @@ Function WorkAreaJPanel__m_changeZoom_1__pI(ByVal this_ As LongInt, ByVal p_fact
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N78385 As Boolean = True
+        Dim jfirst_N78500 As Boolean = True
         Do
-            If (Not jfirst_N78385) Then
+            If (Not jfirst_N78500) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N78385 = False
+            jfirst_N78500 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -442,10 +442,10 @@ Function WorkAreaJPanel__m_getCurrentFrame_0(ByVal this_ As LongInt) As LongInt
     Return jm_get_1__hI(WorkAreaJPanel__uget_canvasJPanelList(this_), WorkAreaJPanel__uget_selectedFrame(this_))
     Return 0
 End Function
-Function WorkAreaJPanel__m_initDuplicate_1__pO(ByVal this_ As LongInt, ByVal p_newCanvasJPanel As LongInt) As LongInt
+Function WorkAreaJPanel__m_initDuplicate_1__pO__xCanvasJPanel(ByVal this_ As LongInt, ByVal p_newCanvasJPanel As LongInt) As LongInt
     Dim l_newCanvasJPanel As LongInt = p_newCanvasJPanel
     If jt(jb((l_newCanvasJPanel <> 0))) Then
-        jm_add_1__hO(WorkAreaJPanel__uget_canvasJPanelList(this_), l_newCanvasJPanel)
+        jm_add_1__hO__xCanvasJPanel(WorkAreaJPanel__uget_canvasJPanelList(this_), l_newCanvasJPanel)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -456,14 +456,14 @@ Function WorkAreaJPanel__m_initDuplicate_1__pO(ByVal this_ As LongInt, ByVal p_n
     End If
     Return 0
 End Function
-Function WorkAreaJPanel__m_duplicate_1__pO(ByVal this_ As LongInt, ByVal p_treeNode As LongInt) As LongInt
+Function WorkAreaJPanel__m_duplicate_1__pO__xMutableTreeNode(ByVal this_ As LongInt, ByVal p_treeNode As LongInt) As LongInt
     Dim l_treeNode As LongInt = p_treeNode
     Dim l_canvasJPanelHashMap As LongInt = jm_getCanvasHashMap_0(this_)
     If (jexc <> 0) Then
         Return 0
     End If
-    If jt(jm_containsKey_1__hO(l_canvasJPanelHashMap, l_treeNode)) Then
-        Dim l_frameInteger As LongInt = jm_get_1__hO(l_canvasJPanelHashMap, l_treeNode)
+    If jt(jm_containsKey_1__hO__xMutableTreeNode(l_canvasJPanelHashMap, l_treeNode)) Then
+        Dim l_frameInteger As LongInt = jm_get_1__hO__xMutableTreeNode(l_canvasJPanelHashMap, l_treeNode)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -484,12 +484,12 @@ Function WorkAreaJPanel__m_autoRotate_2__pII(ByVal this_ As LongInt, ByVal p_inc
     Dim l_incrementAngle As LongInt = (jidiv(l_totalAngle, l_increments))
     Scope
         Dim l_index As LongInt = 1
-        Dim jfirst_N79237 As Boolean = True
+        Dim jfirst_N79352 As Boolean = True
         Do
-            If (Not jfirst_N79237) Then
+            If (Not jfirst_N79352) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N79237 = False
+            jfirst_N79352 = False
             If (Not jt(jb((l_index < l_increments)))) Then
                 Exit Do
             End If
@@ -505,7 +505,7 @@ Function WorkAreaJPanel__m_autoRotate_2__pII(ByVal this_ As LongInt, ByVal p_inc
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_initDuplicate_1__hO(this_, l_newCanvasJPanel)
+            jm_initDuplicate_1__hO__xCanvasJPanel(this_, l_newCanvasJPanel)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -532,12 +532,12 @@ Function WorkAreaJPanel__m_autoExplode_2__pII(ByVal this_ As LongInt, ByVal p_nu
     Dim l_explodeType As LongInt = p_explodeType
     Scope
         Dim l_index As LongInt = 1
-        Dim jfirst_N79638 As Boolean = True
+        Dim jfirst_N79753 As Boolean = True
         Do
-            If (Not jfirst_N79638) Then
+            If (Not jfirst_N79753) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N79638 = False
+            jfirst_N79753 = False
             If (Not jt(jb((l_index < l_numberOfFrames)))) Then
                 Exit Do
             End If
@@ -553,7 +553,7 @@ Function WorkAreaJPanel__m_autoExplode_2__pII(ByVal this_ As LongInt, ByVal p_nu
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_initDuplicate_1__hO(this_, l_newCanvasJPanel)
+            jm_initDuplicate_1__hO__xCanvasJPanel(this_, l_newCanvasJPanel)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -577,7 +577,7 @@ Function WorkAreaJPanel__m_autoMirror_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_initDuplicate_1__hO(this_, l_newCanvasJPanel)
+    jm_initDuplicate_1__hO__xCanvasJPanel(this_, l_newCanvasJPanel)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -595,7 +595,7 @@ Function WorkAreaJPanel__m_select_1__pI(ByVal this_ As LongInt, ByVal p_index As
             If (jexc <> 0) Then
                 Return 0
             End If
-            jm_add_1__hO(WorkAreaJPanel__uget_canvasHolderJPanel(this_), l_canvasJPanel)
+            jm_add_1__hO__xCanvasJPanel(WorkAreaJPanel__uget_canvasHolderJPanel(this_), l_canvasJPanel)
             If (jexc <> 0) Then
                 Return 0
             End If
@@ -616,13 +616,13 @@ Function WorkAreaJPanel__m_select_1__pI(ByVal this_ As LongInt, ByVal p_index As
     End If
     Return 0
 End Function
-Function WorkAreaJPanel__m_select_1__pO(ByVal this_ As LongInt, ByVal p_treeNode As LongInt) As LongInt
+Function WorkAreaJPanel__m_select_1__pO__xMutableTreeNode(ByVal this_ As LongInt, ByVal p_treeNode As LongInt) As LongInt
     Dim l_treeNode As LongInt = p_treeNode
     Dim l_canvasJPanelHashMap As LongInt = jm_getCanvasHashMap_0(this_)
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_frameInteger As LongInt = jm_get_1__hO(l_canvasJPanelHashMap, l_treeNode)
+    Dim l_frameInteger As LongInt = jm_get_1__hO__xMutableTreeNode(l_canvasJPanelHashMap, l_treeNode)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -656,7 +656,7 @@ Function WorkAreaJPanel__m_toDocument_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_appendChild_1__hO(l_nameNode, l_nameTextNode)
+    jm_appendChild_1__hO__xNode(l_nameNode, l_nameTextNode)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -670,12 +670,12 @@ Function WorkAreaJPanel__m_toDocument_0(ByVal this_ As LongInt) As LongInt
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N81123 As Boolean = True
+        Dim jfirst_N81238 As Boolean = True
         Do
-            If (Not jfirst_N81123) Then
+            If (Not jfirst_N81238) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N81123 = False
+            jfirst_N81238 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -692,15 +692,15 @@ Function WorkAreaJPanel__m_toDocument_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_appendChild_1__hO(l_workAreaNode, l_nameNode)
+    jm_appendChild_1__hO__xNode(l_workAreaNode, l_nameNode)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_appendChild_1__hO(l_workAreaNode, l_framesNode)
+    jm_appendChild_1__hO__xNode(l_workAreaNode, l_framesNode)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_appendChild_1__hO(WorkAreaJPanel__sget_document(), l_workAreaNode)
+    jm_appendChild_1__hO__xNode(WorkAreaJPanel__sget_document(), l_workAreaNode)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -712,11 +712,11 @@ Function WorkAreaJPanel__m_initComponents_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    WorkAreaJPanel__u_setLayout_1__hO(this_, GridLayout__new_2(1, 1))
+    WorkAreaJPanel__u_setLayout_1__hO__xGridLayout(this_, GridLayout__new_2(1, 1))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addKeyListener_1__hO(WorkAreaJPanel__uget_innerJPanel(this_), WorkAreaJPanel_1__new_1(this_))
+    jm_addKeyListener_1__hO__xKeyAdapter(WorkAreaJPanel__uget_innerJPanel(this_), WorkAreaJPanel_1__new_1(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -726,7 +726,7 @@ Function WorkAreaJPanel__m_initComponents_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function WorkAreaJPanel__m_innerJPanelKeyReleased_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function WorkAreaJPanel__m_innerJPanelKeyReleased_1__pO__xAwtKeyEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     jm_setStatus_1__hS(StatusFactory__s_getInstance_0(), jr_str(!"Key Pressed1"))
     If (jexc <> 0) Then
@@ -734,7 +734,7 @@ Function WorkAreaJPanel__m_innerJPanelKeyReleased_1__pO(ByVal this_ As LongInt, 
     End If
     Return 0
 End Function
-Function WorkAreaJPanel__m_innerJPanelKeyPressed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function WorkAreaJPanel__m_innerJPanelKeyPressed_1__pO__xAwtKeyEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     jm_setStatus_1__hS(StatusFactory__s_getInstance_0(), jr_str(!"Key Pressed2"))
     If (jexc <> 0) Then
@@ -742,7 +742,7 @@ Function WorkAreaJPanel__m_innerJPanelKeyPressed_1__pO(ByVal this_ As LongInt, B
     End If
     Return 0
 End Function
-Function WorkAreaJPanel__m_innerJPanelKeyTyped_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function WorkAreaJPanel__m_innerJPanelKeyTyped_1__pO__xAwtKeyEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     jm_setStatus_1__hS(StatusFactory__s_getInstance_0(), jr_str(!"Key Pressed3"))
     If (jexc <> 0) Then
@@ -750,23 +750,23 @@ Function WorkAreaJPanel__m_innerJPanelKeyTyped_1__pO(ByVal this_ As LongInt, ByV
     End If
     Return 0
 End Function
-Function WorkAreaJPanel__m_keyPressed_1__pO(ByVal this_ As LongInt, ByVal p_keyEvent As LongInt) As LongInt
+Function WorkAreaJPanel__m_keyPressed_1__pO__xAwtKeyEvent(ByVal this_ As LongInt, ByVal p_keyEvent As LongInt) As LongInt
     Dim l_keyEvent As LongInt = p_keyEvent
-    jm_keyPressed_1__hO(jm_getCurrentFrame_0(this_), l_keyEvent)
+    jm_keyPressed_1__hO__xAwtKeyEvent(jm_getCurrentFrame_0(this_), l_keyEvent)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function WorkAreaJPanel__m_keyReleased_1__pO(ByVal this_ As LongInt, ByVal p_keyEvent As LongInt) As LongInt
+Function WorkAreaJPanel__m_keyReleased_1__pO__xAwtKeyEvent(ByVal this_ As LongInt, ByVal p_keyEvent As LongInt) As LongInt
     Dim l_keyEvent As LongInt = p_keyEvent
     Return 0
 End Function
-Function WorkAreaJPanel__m_keyTyped_1__pO(ByVal this_ As LongInt, ByVal p_keyEvent As LongInt) As LongInt
+Function WorkAreaJPanel__m_keyTyped_1__pO__xAwtKeyEvent(ByVal this_ As LongInt, ByVal p_keyEvent As LongInt) As LongInt
     Dim l_keyEvent As LongInt = p_keyEvent
     Return 0
 End Function
-Function WorkAreaJPanel__m_delete_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function WorkAreaJPanel__m_delete_1__pO__xMyCanvasEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     Dim l_canvasJPanelHashMap As LongInt = jm_getCanvasHashMap_0(this_)
     If (jexc <> 0) Then
@@ -792,7 +792,7 @@ Function WorkAreaJPanel__m_delete_1__pO(ByVal this_ As LongInt, ByVal p_evt As L
     End If
     Return 0
 End Function
-Function WorkAreaJPanel__m_duplicate_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function WorkAreaJPanel__m_duplicate_1__pO__xMyCanvasEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     jm_duplicate_1__hU(this_, jm_getTreeNode_0(l_evt))
     If (jexc <> 0) Then
@@ -800,7 +800,7 @@ Function WorkAreaJPanel__m_duplicate_1__pO(ByVal this_ As LongInt, ByVal p_evt A
     End If
     Return 0
 End Function
-Function WorkAreaJPanel__m_select_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function WorkAreaJPanel__m_select_1__pO__xMyCanvasEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     jm_select_1__hU(this_, jm_getTreeNode_0(l_evt))
     If (jexc <> 0) Then
@@ -812,7 +812,7 @@ Function WorkAreaJPanel__m_select_1__pO(ByVal this_ As LongInt, ByVal p_evt As L
     End If
     Return 0
 End Function
-Function WorkAreaJPanel__m_rotate_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function WorkAreaJPanel__m_rotate_1__pO__xMyCanvasEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     Dim l_canvasJPanelHashMap As LongInt = jm_getCanvasHashMap_0(this_)
     If (jexc <> 0) Then
@@ -846,7 +846,7 @@ Function WorkAreaJPanel__m_rotate_1__pO(ByVal this_ As LongInt, ByVal p_evt As L
     End If
     Return 0
 End Function
-Function WorkAreaJPanel__m_explode_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function WorkAreaJPanel__m_explode_1__pO__xMyCanvasEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     jm_explodeAll_0(this_)
     If (jexc <> 0) Then
@@ -854,7 +854,7 @@ Function WorkAreaJPanel__m_explode_1__pO(ByVal this_ As LongInt, ByVal p_evt As 
     End If
     Return 0
 End Function
-Function WorkAreaJPanel__m_autoExplode_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function WorkAreaJPanel__m_autoExplode_1__pO__xMyCanvasEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     jm_autoExplode_2__hII(this_, 10, 0)
     If (jexc <> 0) Then
@@ -873,7 +873,7 @@ Function WorkAreaJPanel__m_center_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function WorkAreaJPanel__m_center_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function WorkAreaJPanel__m_center_1__pO__xMyCanvasEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     jm_center_0(this_)
     If (jexc <> 0) Then
@@ -891,12 +891,12 @@ Function WorkAreaJPanel__m_run_0(ByVal this_ As LongInt) As LongInt
                 End If
                 Scope
                     Dim l_index As LongInt = 0
-                    Dim jfirst_N83661 As Boolean = True
+                    Dim jfirst_N83776 As Boolean = True
                     Do
-                        If (Not jfirst_N83661) Then
+                        If (Not jfirst_N83776) Then
                             l_index = ji((l_index + 1))
                         End If
-                        jfirst_N83661 = False
+                        jfirst_N83776 = False
                         If (Not jt(jb((l_index < l_size)))) Then
                             Exit Do
                         End If
@@ -963,25 +963,25 @@ Function WorkAreaJPanel_1__new_1(ByVal p_jouter As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function WorkAreaJPanel_1__m_keyTyped_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function WorkAreaJPanel_1__m_keyTyped_1__pO__xAwtKeyEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
-    WorkAreaJPanel_1__u_innerJPanelKeyTyped_1__hU(this_, l_evt)
+    WorkAreaJPanel_1__u_innerJPanelKeyTyped_1__hU__xAwtKeyEvent(this_, l_evt)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function WorkAreaJPanel_1__m_keyPressed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function WorkAreaJPanel_1__m_keyPressed_1__pO__xAwtKeyEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
-    WorkAreaJPanel_1__u_innerJPanelKeyPressed_1__hU(this_, l_evt)
+    WorkAreaJPanel_1__u_innerJPanelKeyPressed_1__hU__xAwtKeyEvent(this_, l_evt)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function WorkAreaJPanel_1__m_keyReleased_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function WorkAreaJPanel_1__m_keyReleased_1__pO__xAwtKeyEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
-    WorkAreaJPanel_1__u_innerJPanelKeyReleased_1__hU(this_, l_evt)
+    WorkAreaJPanel_1__u_innerJPanelKeyReleased_1__hU__xAwtKeyEvent(this_, l_evt)
     If (jexc <> 0) Then
         Return 0
     End If

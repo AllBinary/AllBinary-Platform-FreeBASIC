@@ -121,16 +121,16 @@ Function AllBinaryArrayImageRotationAnimationFactory__m_getInstance_1__pI(ByVal 
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N74391 As Boolean = True
+        Dim jfirst_N74418 As Boolean = True
         Do
-            If (Not jfirst_N74391) Then
+            If (Not jfirst_N74418) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N74391 = False
+            jfirst_N74418 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
-            jr_aset(l_scaledImageArray, l_index, jm_createImage_5__hOIIII(AllBinaryArrayImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil(this_), l_image, jm_getWidth_0(l_image), jm_getHeight_0(l_image), jgetf_scaleWidth(AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties(this_)), jgetf_scaleHeight(AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties(this_))))
+            jr_aset(l_scaledImageArray, l_index, jm_createImage_5__hOIIII__xImage_int_int_int_int(AllBinaryArrayImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil(this_), l_image, jm_getWidth_0(l_image), jm_getHeight_0(l_image), jgetf_scaleWidth(AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties(this_)), jgetf_scaleHeight(AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties(this_))))
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -150,7 +150,7 @@ Function AllBinaryArrayImageRotationAnimationFactory__m_getInstance_1__pI(ByVal 
     End If
     Return 0
 End Function
-Function AllBinaryArrayImageRotationAnimationFactory__m_setImageArray_1__pA(ByVal this_ As LongInt, ByVal p_imageArray As LongInt) As LongInt
+Function AllBinaryArrayImageRotationAnimationFactory__m_setImageArray_1__pA__xImageA(ByVal this_ As LongInt, ByVal p_imageArray As LongInt) As LongInt
     Dim l_imageArray As LongInt = p_imageArray
     AllBinaryArrayImageRotationAnimationFactory__uset_imageArray(this_, l_imageArray)
     Return 0

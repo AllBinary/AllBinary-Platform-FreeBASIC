@@ -77,10 +77,10 @@ Function BasicCrypt__new_1(ByVal p_keyAsString As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function BasicCrypt__m_encrypt_1__pA(ByVal this_ As LongInt, ByVal p_array As LongInt) As LongInt
+Function BasicCrypt__m_encrypt_1__pA__xbyteA(ByVal this_ As LongInt, ByVal p_array As LongInt) As LongInt
     Dim l_array As LongInt = p_array
     Do
-        Return jm_mutilate_1__hA(this_, l_array)
+        Return jm_mutilate_1__hA__xbyteA(this_, l_array)
         Exit Do
     Loop
     If ((jexc <> 0) AndAlso (jr_catch(jcid_Exception))) Then
@@ -97,10 +97,10 @@ Function BasicCrypt__m_encrypt_1__pA(ByVal this_ As LongInt, ByVal p_array As Lo
     End If
     Return 0
 End Function
-Function BasicCrypt__m_decrypt_1__pA(ByVal this_ As LongInt, ByVal p_array As LongInt) As LongInt
+Function BasicCrypt__m_decrypt_1__pA__xbyteA(ByVal this_ As LongInt, ByVal p_array As LongInt) As LongInt
     Dim l_array As LongInt = p_array
     Do
-        Return jm_mutilate_1__hA(this_, l_array)
+        Return jm_mutilate_1__hA__xbyteA(this_, l_array)
         Exit Do
     Loop
     If ((jexc <> 0) AndAlso (jr_catch(jcid_Exception))) Then
@@ -117,7 +117,7 @@ Function BasicCrypt__m_decrypt_1__pA(ByVal this_ As LongInt, ByVal p_array As Lo
     End If
     Return 0
 End Function
-Function BasicCrypt__m_mutilate_1__pA(ByVal this_ As LongInt, ByVal p_array As LongInt) As LongInt
+Function BasicCrypt__m_mutilate_1__pA__xbyteA(ByVal this_ As LongInt, ByVal p_array As LongInt) As LongInt
     Dim l_array As LongInt = p_array
     Dim l_value As LongInt = 0
     Scope
@@ -135,7 +135,7 @@ Function BasicCrypt__m_mutilate_1__pA(ByVal this_ As LongInt, ByVal p_array As L
             If (jexc <> 0) Then
                 Exit Do
             End If
-            l_array = jm_xor_2__hAI(BasicCrypt__uget_byteUtil(this_), l_array, l_value)
+            l_array = jm_xor_2__hAI__xbyteA_byte(BasicCrypt__uget_byteUtil(this_), l_array, l_value)
             If (jexc <> 0) Then
                 Exit Do
             End If

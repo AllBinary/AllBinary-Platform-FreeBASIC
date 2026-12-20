@@ -70,7 +70,7 @@ Function TopViewGameLayerBehavior__m_gravity_0(ByVal this_ As LongInt) As LongIn
     End If
     Return 0
 End Function
-Function TopViewGameLayerBehavior__m_land_1__pO(ByVal this_ As LongInt, ByVal p_velocityProperties As LongInt) As LongInt
+Function TopViewGameLayerBehavior__m_land_1__pO__xVelocityProperties(ByVal this_ As LongInt, ByVal p_velocityProperties As LongInt) As LongInt
     Dim l_velocityProperties As LongInt = p_velocityProperties
     jm_setint_1__hI(jm_getVelocityYBasicDecimalP_0(l_velocityProperties), 0)
     If (jexc <> 0) Then
@@ -89,7 +89,7 @@ Function TopViewGameLayerBehavior__m_landReset_0(ByVal this_ As LongInt) As Long
     TopViewGameLayerBehavior__uset_isJumpOver(this_, 0)
     Return 0
 End Function
-Function TopViewGameLayerBehavior__m_up_4__pOOOI(ByVal this_ As LongInt, ByVal p_velocityProperties As LongInt, ByVal p_acceleration As LongInt, ByVal p_jumpBehavior As LongInt, ByVal p_accelerationMultiplier As LongInt) As LongInt
+Function TopViewGameLayerBehavior__m_up_4__pOOOI__xVelocityProperties_BasicAccelerationProperties_InitialJumpBehavior_int(ByVal this_ As LongInt, ByVal p_velocityProperties As LongInt, ByVal p_acceleration As LongInt, ByVal p_jumpBehavior As LongInt, ByVal p_accelerationMultiplier As LongInt) As LongInt
     Dim l_velocityProperties As LongInt = p_velocityProperties
     Dim l_acceleration As LongInt = p_acceleration
     Dim l_jumpBehavior As LongInt = p_jumpBehavior
@@ -122,7 +122,7 @@ Function TopViewGameLayerBehavior__m_up_4__pOOOI(ByVal this_ As LongInt, ByVal p
     End If
     Return 0
 End Function
-Function TopViewGameLayerBehavior__m_inputFrames_1__pO(ByVal this_ As LongInt, ByVal p_velocityProperties As LongInt) As LongInt
+Function TopViewGameLayerBehavior__m_inputFrames_1__pO__xVelocityProperties(ByVal this_ As LongInt, ByVal p_velocityProperties As LongInt) As LongInt
     Dim l_velocityProperties As LongInt = p_velocityProperties
     If jt(jb((jt(jb((TopViewGameLayerBehavior__uget_gravityActionIndex(this_) > 0))) AndAlso jt(jb((jm_getUnscaled_0(jm_getVelocityYBasicDecimalP_0(l_velocityProperties)) > 0)))))) Then
         TopViewGameLayerBehavior__uset_isJumpOver(this_, 1)

@@ -53,7 +53,7 @@ Function ActionScriptItemJPanel__m_getNewActionScriptInputJPanel_0(ByVal this_ A
     Return ActionScriptItemJPanel__uget_newActionScriptInputJPanel(this_)
     Return 0
 End Function
-Function ActionScriptItemJPanel__m_setNewActionScriptInputJPanel_1__pO(ByVal this_ As LongInt, ByVal p_newActionScriptInputJPanel As LongInt) As LongInt
+Function ActionScriptItemJPanel__m_setNewActionScriptInputJPanel_1__pO__xJPanel(ByVal this_ As LongInt, ByVal p_newActionScriptInputJPanel As LongInt) As LongInt
     Dim l_newActionScriptInputJPanel As LongInt = p_newActionScriptInputJPanel
     ActionScriptItemJPanel__uset_newActionScriptInputJPanel(this_, l_newActionScriptInputJPanel)
     Return 0
@@ -62,7 +62,7 @@ Function ActionScriptItemJPanel__m_getRemoveJPanel_0(ByVal this_ As LongInt) As 
     Return ActionScriptItemJPanel__uget_removeJPanel(this_)
     Return 0
 End Function
-Function ActionScriptItemJPanel__m_setRemoveJPanel_1__pO(ByVal this_ As LongInt, ByVal p_removeJPanel As LongInt) As LongInt
+Function ActionScriptItemJPanel__m_setRemoveJPanel_1__pO__xJPanel(ByVal this_ As LongInt, ByVal p_removeJPanel As LongInt) As LongInt
     Dim l_removeJPanel As LongInt = p_removeJPanel
     ActionScriptItemJPanel__uset_removeJPanel(this_, l_removeJPanel)
     Return 0
@@ -71,7 +71,7 @@ Function ActionScriptItemJPanel__m_getScriptItemJPanel_0(ByVal this_ As LongInt)
     Return ActionScriptItemJPanel__uget_scriptItemJPanel(this_)
     Return 0
 End Function
-Function ActionScriptItemJPanel__m_setScriptItemJPanel_1__pO(ByVal this_ As LongInt, ByVal p_scriptItemJPanel As LongInt) As LongInt
+Function ActionScriptItemJPanel__m_setScriptItemJPanel_1__pO__xJPanel(ByVal this_ As LongInt, ByVal p_scriptItemJPanel As LongInt) As LongInt
     Dim l_scriptItemJPanel As LongInt = p_scriptItemJPanel
     ActionScriptItemJPanel__uset_scriptItemJPanel(this_, l_scriptItemJPanel)
     Return 0
@@ -80,7 +80,7 @@ Function ActionScriptItemJPanel__m_getNewActionScriptConditionJPanel_0(ByVal thi
     Return ActionScriptItemJPanel__uget_newActionScriptConditionJPanel(this_)
     Return 0
 End Function
-Function ActionScriptItemJPanel__m_setNewActionScriptConditionJPanel_1__pO(ByVal this_ As LongInt, ByVal p_newActionScriptConditionJPanel As LongInt) As LongInt
+Function ActionScriptItemJPanel__m_setNewActionScriptConditionJPanel_1__pO__xJPanel(ByVal this_ As LongInt, ByVal p_newActionScriptConditionJPanel As LongInt) As LongInt
     Dim l_newActionScriptConditionJPanel As LongInt = p_newActionScriptConditionJPanel
     ActionScriptItemJPanel__uset_newActionScriptConditionJPanel(this_, l_newActionScriptConditionJPanel)
     Return 0
@@ -89,7 +89,7 @@ Function ActionScriptItemJPanel__m_getChildActionScriptConditionJPanel_0(ByVal t
     Return ActionScriptItemJPanel__uget_childActionScriptConditionJPanel(this_)
     Return 0
 End Function
-Function ActionScriptItemJPanel__m_setChildActionScriptConditionJPanel_1__pO(ByVal this_ As LongInt, ByVal p_childActionScriptConditionJPanel As LongInt) As LongInt
+Function ActionScriptItemJPanel__m_setChildActionScriptConditionJPanel_1__pO__xJPanel(ByVal this_ As LongInt, ByVal p_childActionScriptConditionJPanel As LongInt) As LongInt
     Dim l_childActionScriptConditionJPanel As LongInt = p_childActionScriptConditionJPanel
     ActionScriptItemJPanel__uset_childActionScriptConditionJPanel(this_, l_childActionScriptConditionJPanel)
     Return 0
@@ -115,7 +115,7 @@ Function ActionScriptItemJPanel__m_initComponents_0(ByVal this_ As LongInt) As L
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setLayout_1__hO(ActionScriptItemJPanel__uget_newActionScriptInputJPanel(this_), GridLayout__new_2(1, 0))
+    jm_setLayout_1__hO__xGridLayout(ActionScriptItemJPanel__uget_newActionScriptInputJPanel(this_), GridLayout__new_2(1, 0))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -123,7 +123,7 @@ Function ActionScriptItemJPanel__m_initComponents_0(ByVal this_ As LongInt) As L
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setLayout_1__hO(ActionScriptItemJPanel__uget_childActionScriptConditionJPanel(this_), l_childActionScriptConditionJPanelLayout)
+    jm_setLayout_1__hO__xGroupLayout(ActionScriptItemJPanel__uget_childActionScriptConditionJPanel(this_), l_childActionScriptConditionJPanelLayout)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -135,19 +135,19 @@ Function ActionScriptItemJPanel__m_initComponents_0(ByVal this_ As LongInt) As L
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setLayout_1__hO(ActionScriptItemJPanel__uget_newActionScriptConditionJPanel(this_), GridLayout__new_2(1, 0))
+    jm_setLayout_1__hO__xGridLayout(ActionScriptItemJPanel__uget_newActionScriptConditionJPanel(this_), GridLayout__new_2(1, 0))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setLayout_1__hO(ActionScriptItemJPanel__uget_scriptItemJPanel(this_), GridLayout__new_2(1, 1))
+    jm_setLayout_1__hO__xGridLayout(ActionScriptItemJPanel__uget_scriptItemJPanel(this_), GridLayout__new_2(1, 1))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setLayout_1__hO(ActionScriptItemJPanel__uget_removeJPanel(this_), GridLayout__new_2(1, 1))
+    jm_setLayout_1__hO__xGridLayout(ActionScriptItemJPanel__uget_removeJPanel(this_), GridLayout__new_2(1, 1))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setMinimumSize_1__hO(ActionScriptItemJPanel__uget_removeJPanel(this_), Dimension__new_2(30, 20))
+    jm_setMinimumSize_1__hO__xDimension(ActionScriptItemJPanel__uget_removeJPanel(this_), Dimension__new_2(30, 20))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -155,7 +155,7 @@ Function ActionScriptItemJPanel__m_initComponents_0(ByVal this_ As LongInt) As L
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setLayout_1__hO(this_, l_layout)
+    jm_setLayout_1__hO__xGroupLayout(this_, l_layout)
     If (jexc <> 0) Then
         Return 0
     End If

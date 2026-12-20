@@ -34,13 +34,14 @@ Function CapitalEventHandlerFactory__clinit() As LongInt
     Object__clinit()
     CapitalEventHandlerFactory__sv_capitalEventHandlerArray = jr_newArray(10)
     Scope
+    Scope
         Dim l_index As LongInt = ji((jr_alen(CapitalEventHandlerFactory__sget_capitalEventHandlerArray()) - 1))
-        Dim jfirst_N67645 As Boolean = True
+        Dim jfirst_N68855 As Boolean = True
         Do
-            If (Not jfirst_N67645) Then
+            If (Not jfirst_N68855) Then
                 l_index = ji((l_index - 1))
             End If
-            jfirst_N67645 = False
+            jfirst_N68855 = False
             If (Not jt(jb((l_index >= 0)))) Then
                 Exit Do
             End If
@@ -53,6 +54,7 @@ Function CapitalEventHandlerFactory__clinit() As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
+    End Scope
     Return 0
 End Function
 Function CapitalEventHandlerFactory__initFields(ByVal this_ As LongInt) As LongInt
@@ -88,12 +90,12 @@ Function CapitalEventHandlerFactory__s_removeAll_0() As LongInt
     CapitalEventHandlerFactory__clinit()
     Scope
         Dim l_index As LongInt = ji((jr_alen(CapitalEventHandlerFactory__sget_capitalEventHandlerArray()) - 1))
-        Dim jfirst_N67944 As Boolean = True
+        Dim jfirst_N69154 As Boolean = True
         Do
-            If (Not jfirst_N67944) Then
+            If (Not jfirst_N69154) Then
                 l_index = ji((l_index - 1))
             End If
-            jfirst_N67944 = False
+            jfirst_N69154 = False
             If (Not jt(jb((l_index >= 0)))) Then
                 Exit Do
             End If

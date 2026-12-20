@@ -62,7 +62,7 @@ Function PaymentEntity__m_getLastId_1__pS(ByVal this_ As LongInt, ByVal p_userNa
     Return AbSqlBean__m_getLargestIntegerInColumnWhere_3__hSSS(this_, PaymentData__sget_ID(), UserData__sget_USERNAME(), l_userName)
     Return 0
 End Function
-Function PaymentEntity__m_setDefault_2__pSO(ByVal this_ As LongInt, ByVal p_userName As LongInt, ByVal p_index As LongInt) As LongInt
+Function PaymentEntity__m_setDefault_2__pSO__xString_Integer(ByVal this_ As LongInt, ByVal p_userName As LongInt, ByVal p_index As LongInt) As LongInt
     Dim l_userName As LongInt = p_userName
     Dim l_index As LongInt = p_index
     Do
@@ -91,7 +91,7 @@ Function PaymentEntity__m_setDefault_2__pSO(ByVal this_ As LongInt, ByVal p_user
             If (jexc <> 0) Then
                 Exit Do
             End If
-            AbSqlBean__m_updateWhere_2__hOO(this_, l_whereKeyAndValue, l_updateKeyAndValue)
+            AbSqlBean__m_updateWhere_2__hOO__xHashMap_HashMap(this_, l_whereKeyAndValue, l_updateKeyAndValue)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -104,7 +104,7 @@ Function PaymentEntity__m_setDefault_2__pSO(ByVal this_ As LongInt, ByVal p_user
         If (jexc <> 0) Then
             Exit Do
         End If
-        AbSqlBean__m_updateWhere_2__hOO(this_, l_whereKeyAndValue, l_updateKeyAndValue)
+        AbSqlBean__m_updateWhere_2__hOO__xHashMap_HashMap(this_, l_whereKeyAndValue, l_updateKeyAndValue)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -146,7 +146,7 @@ Function PaymentEntity__m_get_1__pS(ByVal this_ As LongInt, ByVal p_userName As 
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_paymentList As LongInt = AbSqlBean__m_getRows_1__hO(this_, l_keyAndValue)
+        Dim l_paymentList As LongInt = AbSqlBean__m_getRows_1__hO__xHashMap(this_, l_keyAndValue)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -156,12 +156,12 @@ Function PaymentEntity__m_get_1__pS(ByVal this_ As LongInt, ByVal p_userName As 
         End If
         Scope
             Dim l_index As LongInt = 0
-            Dim jfirst_N76910 As Boolean = True
+            Dim jfirst_N77012 As Boolean = True
             Do
-                If (Not jfirst_N76910) Then
+                If (Not jfirst_N77012) Then
                     l_index = ji((l_index + 1))
                 End If
-                jfirst_N76910 = False
+                jfirst_N77012 = False
                 If (Not jt(jb((l_index < l_size)))) Then
                     Exit Do
                 End If
@@ -174,7 +174,7 @@ Function PaymentEntity__m_get_1__pS(ByVal this_ As LongInt, ByVal p_userName As 
                     Exit Do
                 End If
                 If jt(jb((l_payment <> 0))) Then
-                    jm_add_1__hO(l_paymentVector, l_payment)
+                    jm_add_1__hO__xPayment(l_paymentVector, l_payment)
                     If (jexc <> 0) Then
                         Exit Do
                     End If
@@ -222,7 +222,7 @@ Function PaymentEntity__m_getDefault_1__pS(ByVal this_ As LongInt, ByVal p_userN
         If (jexc <> 0) Then
             Exit Do
         End If
-        l_paymentHashMap = AbSqlBean__m_getRow_1__hO(this_, l_updateKeyAndValue)
+        l_paymentHashMap = AbSqlBean__m_getRow_1__hO__xHashMap(this_, l_updateKeyAndValue)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -259,7 +259,7 @@ Function PaymentEntity__m_getDefault_1__pS(ByVal this_ As LongInt, ByVal p_userN
     End If
     Return 0
 End Function
-Function PaymentEntity__m_remove_2__pSO(ByVal this_ As LongInt, ByVal p_userName As LongInt, ByVal p_index As LongInt) As LongInt
+Function PaymentEntity__m_remove_2__pSO__xString_Integer(ByVal this_ As LongInt, ByVal p_userName As LongInt, ByVal p_index As LongInt) As LongInt
     Dim l_userName As LongInt = p_userName
     Dim l_index As LongInt = p_index
     Do
@@ -271,11 +271,11 @@ Function PaymentEntity__m_remove_2__pSO(ByVal this_ As LongInt, ByVal p_userName
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_put_2__hSO(l_whereHashMap, PaymentData__sget_ID(), jm_toString_0(l_index))
+        jm_put_2__hSO__xString_String(l_whereHashMap, PaymentData__sget_ID(), jm_toString_0(l_index))
         If (jexc <> 0) Then
             Exit Do
         End If
-        AbSqlBean__m_deleteWhere_1__hO(this_, l_whereHashMap)
+        AbSqlBean__m_deleteWhere_1__hO__xHashMap(this_, l_whereHashMap)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -302,7 +302,7 @@ Function PaymentEntity__m_remove_2__pSO(ByVal this_ As LongInt, ByVal p_userName
     End If
     Return 0
 End Function
-Function PaymentEntity__m_add_2__pSO(ByVal this_ As LongInt, ByVal p_userName As LongInt, ByVal p_paymentInterface As LongInt) As LongInt
+Function PaymentEntity__m_add_2__pSO__xString_PaymentInterface(ByVal this_ As LongInt, ByVal p_userName As LongInt, ByVal p_paymentInterface As LongInt) As LongInt
     Dim l_userName As LongInt = p_userName
     Dim l_paymentInterface As LongInt = p_paymentInterface
     Do
@@ -358,7 +358,7 @@ Function PaymentEntity__m_add_2__pSO(ByVal this_ As LongInt, ByVal p_userName As
         If (jexc <> 0) Then
             Exit Do
         End If
-        AbSqlBean__m_insert_1__hO(this_, l_vector)
+        AbSqlBean__m_insert_1__hO__xBasicArrayList(this_, l_vector)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -409,9 +409,9 @@ Function PaymentEntity__m_drop_0(ByVal this_ As LongInt) As LongInt
     Return AbSqlBean__m_dropTable_0(this_)
     Return 0
 End Function
-Function PaymentEntity__m_insert_1__pO(ByVal this_ As LongInt, ByVal p_values As LongInt) As LongInt
+Function PaymentEntity__m_insert_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_values As LongInt) As LongInt
     Dim l_values As LongInt = p_values
-    AbSqlBean__m_insert_1__hO(this_, l_values)
+    AbSqlBean__m_insert_1__hO__xBasicArrayList(this_, l_values)
     If (jexc <> 0) Then
         Return 0
     End If

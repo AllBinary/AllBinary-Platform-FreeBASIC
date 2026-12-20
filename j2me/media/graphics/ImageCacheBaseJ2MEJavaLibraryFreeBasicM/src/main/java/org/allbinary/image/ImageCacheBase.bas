@@ -76,12 +76,12 @@ Function ImageCacheBase__init_0(ByVal this_ As LongInt) As LongInt
     ImageCacheBase__initFields(this_)
     Scope
         Dim l_index As LongInt = ji((jr_alen(ImageCacheBase__uget_listOfList(this_)) - 1))
-        Dim jfirst_N74824 As Boolean = True
+        Dim jfirst_N74894 As Boolean = True
         Do
-            If (Not jfirst_N74824) Then
+            If (Not jfirst_N74894) Then
                 l_index = ji((l_index - 1))
             End If
-            jfirst_N74824 = False
+            jfirst_N74894 = False
             If (Not jt(jb((l_index >= 0)))) Then
                 Exit Do
             End If
@@ -96,12 +96,12 @@ Function ImageCacheBase__init_0(ByVal this_ As LongInt) As LongInt
     End If
     Scope
         Dim l_index As LongInt = ji((jr_alen(ImageCacheBase__uget_availableListOfList(this_)) - 1))
-        Dim jfirst_N74966 As Boolean = True
+        Dim jfirst_N75036 As Boolean = True
         Do
-            If (Not jfirst_N74966) Then
+            If (Not jfirst_N75036) Then
                 l_index = ji((l_index - 1))
             End If
-            jfirst_N74966 = False
+            jfirst_N75036 = False
             If (Not jt(jb((l_index >= 0)))) Then
                 Exit Do
             End If
@@ -125,9 +125,9 @@ Function ImageCacheBase__new_0() As LongInt
     End If
     Return this_
 End Function
-Function ImageCacheBase__m_getImage_1__pO(ByVal this_ As LongInt, ByVal p_resourceId As LongInt) As LongInt
+Function ImageCacheBase__m_getImage_1__pO__xAny(ByVal this_ As LongInt, ByVal p_resourceId As LongInt) As LongInt
     Dim l_resourceId As LongInt = p_resourceId
-    Dim l_imageCanBeNull As LongInt = jm_get_1__hO(ImageCacheBase__uget_hashtable(this_), l_resourceId)
+    Dim l_imageCanBeNull As LongInt = jm_get_1__hO__xAny(ImageCacheBase__uget_hashtable(this_), l_resourceId)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -140,12 +140,12 @@ End Function
 Function ImageCacheBase__m_releaseAll_0(ByVal this_ As LongInt) As LongInt
     Scope
         Dim l_index As LongInt = ji((jr_alen(ImageCacheBase__uget_listOfList(this_)) - 1))
-        Dim jfirst_N75322 As Boolean = True
+        Dim jfirst_N75392 As Boolean = True
         Do
-            If (Not jfirst_N75322) Then
+            If (Not jfirst_N75392) Then
                 l_index = ji((l_index - 1))
             End If
-            jfirst_N75322 = False
+            jfirst_N75392 = False
             If (Not jt(jb((l_index >= 0)))) Then
                 Exit Do
             End If
@@ -175,12 +175,12 @@ Function ImageCacheBase__m_getIndexWH_2__pII(ByVal this_ As LongInt, ByVal p_wid
     Dim l_size As LongInt = jr_alen(ImageCacheBase__uget_widths(this_))
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N75701 As Boolean = True
+        Dim jfirst_N75771 As Boolean = True
         Do
-            If (Not jfirst_N75701) Then
+            If (Not jfirst_N75771) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N75701 = False
+            jfirst_N75771 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -222,7 +222,7 @@ Function ImageCacheBase__m_get_3__pSII(ByVal this_ As LongInt, ByVal p_caller As
     End If
     Return 0
 End Function
-Function ImageCacheBase__m_getWithKey_1__pO(ByVal this_ As LongInt, ByVal p_key As LongInt) As LongInt
+Function ImageCacheBase__m_getWithKey_1__pO__xAny(ByVal this_ As LongInt, ByVal p_key As LongInt) As LongInt
     Dim l_key As LongInt = p_key
     jthrow(RuntimeException__new_0())
     If (jexc <> 0) Then
@@ -237,10 +237,10 @@ Function ImageCacheBase__m_createImage_3__pSII(ByVal this_ As LongInt, ByVal p_c
     Return jm_createImage_3__hSII(ImageCacheBase__uget_imageFactory(this_), l_caller, l_width, l_height)
     Return 0
 End Function
-Function ImageCacheBase__m_createImageFromInputStream_2__pOO(ByVal this_ As LongInt, ByVal p_key As LongInt, ByVal p_inputStream As LongInt) As LongInt
+Function ImageCacheBase__m_createImageFromInputStream_2__pOO__xAny_InputStream(ByVal this_ As LongInt, ByVal p_key As LongInt, ByVal p_inputStream As LongInt) As LongInt
     Dim l_key As LongInt = p_key
     Dim l_inputStream As LongInt = p_inputStream
-    Return jm_createImageFromInputStream_2__hOO(ImageCacheBase__uget_imageFactory(this_), l_key, l_inputStream)
+    Return jm_createImageFromInputStream_2__hOO__xAny_InputStream(ImageCacheBase__uget_imageFactory(this_), l_key, l_inputStream)
     Return 0
 End Function
 Function ImageCacheBase__m_toString_0(ByVal this_ As LongInt) As LongInt
@@ -250,12 +250,12 @@ Function ImageCacheBase__m_toString_0(ByVal this_ As LongInt) As LongInt
     End If
     Scope
         Dim l_index As LongInt = ji((ImageCacheBase__uget_nextIndex(this_) - 1))
-        Dim jfirst_N76842 As Boolean = True
+        Dim jfirst_N76912 As Boolean = True
         Do
-            If (Not jfirst_N76842) Then
+            If (Not jfirst_N76912) Then
                 l_index = ji((l_index - 1))
             End If
-            jfirst_N76842 = False
+            jfirst_N76912 = False
             If (Not jt(jb((l_index >= 0)))) Then
                 Exit Do
             End If
@@ -323,7 +323,7 @@ Function ImageCacheBase__m_getHashtableP_0(ByVal this_ As LongInt) As LongInt
     Return ImageCacheBase__uget_hashtable(this_)
     Return 0
 End Function
-Function ImageCacheBase__m_init_1__pO(ByVal this_ As LongInt, ByVal p_image As LongInt) As LongInt
+Function ImageCacheBase__m_init_1__pO__xImage(ByVal this_ As LongInt, ByVal p_image As LongInt) As LongInt
     Dim l_image As LongInt = p_image
     Return 0
 End Function

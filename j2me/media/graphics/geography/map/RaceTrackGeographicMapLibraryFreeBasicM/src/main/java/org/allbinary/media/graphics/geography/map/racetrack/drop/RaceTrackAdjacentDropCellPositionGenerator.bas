@@ -114,9 +114,9 @@ Function RaceTrackAdjacentDropCellPositionGenerator__m_getFirstNonRoadAdjacentCe
     Dim l_raceTrackGeographicMapCellType As LongInt = 0
     Scope
         Dim l_index As LongInt = jr_alen(RaceTrackAdjacentDropCellPositionGenerator__uget_surroundingCellPositions(this_))
-        Dim jfirst_N75470 As Boolean = True
+        Dim jfirst_N75528 As Boolean = True
         Do
-            jfirst_N75470 = False
+            jfirst_N75528 = False
             If (Not jt(jb((jr_predec(l_index) >= 0)))) Then
                 Exit Do
             End If
@@ -124,11 +124,11 @@ Function RaceTrackAdjacentDropCellPositionGenerator__m_getFirstNonRoadAdjacentCe
             If (jexc <> 0) Then
                 Exit Do
             End If
-            l_raceTrackGeographicMapCellType = jm_getCellTypeAt_1__hO(RaceTrackAdjacentDropCellPositionGenerator__uget_raceTrackGeographicMap(this_), l_geographicMapCellPosition)
+            l_raceTrackGeographicMapCellType = jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(RaceTrackAdjacentDropCellPositionGenerator__uget_raceTrackGeographicMap(this_), l_geographicMapCellPosition)
             If (jexc <> 0) Then
                 Exit Do
             End If
-            If jt(jnot(jm_isPath_1__hO(l_raceTrackGeographicMapCellTypeFactory, l_raceTrackGeographicMapCellType))) Then
+            If jt(jnot(jm_isPath_1__hO__xRaceTrackGeographicMapCellType(l_raceTrackGeographicMapCellTypeFactory, l_raceTrackGeographicMapCellType))) Then
                 l_nonRoadGeographicMapCellPosition = l_geographicMapCellPosition
                 Exit Do
             End If
@@ -140,20 +140,20 @@ Function RaceTrackAdjacentDropCellPositionGenerator__m_getFirstNonRoadAdjacentCe
     Return l_nonRoadGeographicMapCellPosition
     Return 0
 End Function
-Function RaceTrackAdjacentDropCellPositionGenerator__m_update_2__pOO(ByVal this_ As LongInt, ByVal p_allBinaryGameLayerManager As LongInt, ByVal p_geographicMapInterface As LongInt) As LongInt
+Function RaceTrackAdjacentDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap(ByVal this_ As LongInt, ByVal p_allBinaryGameLayerManager As LongInt, ByVal p_geographicMapInterface As LongInt) As LongInt
     Dim l_allBinaryGameLayerManager As LongInt = p_allBinaryGameLayerManager
     Dim l_geographicMapInterface As LongInt = p_geographicMapInterface
     jm_put_2__hUO(RaceTrackAdjacentDropCellPositionGenerator__uget_hashtable(this_), AllBinaryGameLayerManager__sget_ID(), l_allBinaryGameLayerManager)
     If (jexc <> 0) Then
         Return 0
     End If
-    RaceTrackDropCellPositionGenerator__m_update_2__hOO(this_, l_allBinaryGameLayerManager, l_geographicMapInterface)
+    RaceTrackDropCellPositionGenerator__m_update_2__hOO__xAllBinaryGameLayerManager_BasicGeographicMap(this_, l_allBinaryGameLayerManager, l_geographicMapInterface)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function RaceTrackAdjacentDropCellPositionGenerator__m_drop_2__pOI(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt, ByVal p_index As LongInt) As LongInt
+Function RaceTrackAdjacentDropCellPositionGenerator__m_drop_2__pOI__xAllBinaryLayerManager_int(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt, ByVal p_index As LongInt) As LongInt
     Dim l_allBinaryLayerManager As LongInt = p_allBinaryLayerManager
     Dim l_index As LongInt = p_index
     Dim l_geographicMapCellPosition As LongInt = jm_get_1__hI(RaceTrackAdjacentDropCellPositionGenerator__uget_list(this_), l_index)
@@ -171,8 +171,8 @@ Function RaceTrackAdjacentDropCellPositionGenerator__m_drop_2__pOI(ByVal this_ A
     If (jexc <> 0) Then
         Return 0
     End If
-    If jt(jnot(jm_isCellPositionWithDrop_1__hO(l_dropCellPositionHistory, l_geographicMapCellPosition))) Then
-        Dim l_direction As LongInt = jm_getDirectionFromCellPositionToAdjacentCellPosition_2__hOO(RaceTrackAdjacentDropCellPositionGenerator__uget_geographicMapDirectionUtil(this_), l_randomGeographicMapCellPosition, l_geographicMapCellPosition)
+    If jt(jnot(jm_isCellPositionWithDrop_1__hO__xGeographicMapCellPosition(l_dropCellPositionHistory, l_geographicMapCellPosition))) Then
+        Dim l_direction As LongInt = jm_getDirectionFromCellPositionToAdjacentCellPosition_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition(RaceTrackAdjacentDropCellPositionGenerator__uget_geographicMapDirectionUtil(this_), l_randomGeographicMapCellPosition, l_geographicMapCellPosition)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -187,7 +187,7 @@ Function RaceTrackAdjacentDropCellPositionGenerator__m_drop_2__pOI(ByVal this_ A
                 Return 0
             End If
         End If
-        jm_put_2__hSO(RaceTrackAdjacentDropCellPositionGenerator__uget_hashtable(this_), jgetf_NAME(DirectionFactory__s_getInstance_0()), l_direction)
+        jm_put_2__hSO__xString_Direction(RaceTrackAdjacentDropCellPositionGenerator__uget_hashtable(this_), jgetf_NAME(DirectionFactory__s_getInstance_0()), l_direction)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -207,32 +207,32 @@ Function RaceTrackAdjacentDropCellPositionGenerator__m_drop_2__pOI(ByVal this_ A
         If (jexc <> 0) Then
             Return 0
         End If
-        Dim l_layerInterface As LongInt = jm_getNextInstance_4__hOIII(jm_getRandomInstance_0(RaceTrackAdjacentDropLayerFactory__s_getInstance_0()), RaceTrackAdjacentDropCellPositionGenerator__uget_hashtable(this_), l_x, l_y, l_z)
+        Dim l_layerInterface As LongInt = jm_getNextInstance_4__hOIII__xABHashtable_int_int_int(jm_getRandomInstance_0(RaceTrackAdjacentDropLayerFactory__s_getInstance_0()), RaceTrackAdjacentDropCellPositionGenerator__uget_hashtable(this_), l_x, l_y, l_z)
         If (jexc <> 0) Then
             Return 0
         End If
         Dim l_baseRaceTrackGeographicMap As LongInt = RaceTrackAdjacentDropCellPositionGenerator__uget_raceTrackGeographicMap(this_)
-        Dim l_list As LongInt = jm_getAll_4__hOOOO(RaceTrackAdjacentDropCellPositionGenerator__uget_layerCoveringCellPositionsUtil(this_), l_baseRaceTrackGeographicMap, l_randomGeographicMapCellPosition, l_layerInterface, BasicArrayListD__new_0())
+        Dim l_list As LongInt = jm_getAll_4__hOOOO__xBaseRaceTrackGeographicMap_GeographicMapCellPosition_AllBinaryLayer_BasicArrayListD(RaceTrackAdjacentDropCellPositionGenerator__uget_layerCoveringCellPositionsUtil(this_), l_baseRaceTrackGeographicMap, l_randomGeographicMapCellPosition, l_layerInterface, BasicArrayListD__new_0())
         If (jexc <> 0) Then
             Return 0
         End If
-        If jt(jm_anyCellPositionWithDrop_1__hO(l_dropCellPositionHistory, l_list)) Then
+        If jt(jm_anyCellPositionWithDrop_1__hO__xBasicArrayList(l_dropCellPositionHistory, l_list)) Then
             Return 0
         End If
         Dim l_geographicMapCellType As LongInt = 0
         Scope
             Dim l_index2 As LongInt = jm_size_0(l_list)
-            Dim jfirst_N77226 As Boolean = True
+            Dim jfirst_N77284 As Boolean = True
             Do
-                jfirst_N77226 = False
+                jfirst_N77284 = False
                 If (Not jt(jb((jr_predec(l_index2) >= 0)))) Then
                     Exit Do
                 End If
-                l_geographicMapCellType = jm_getCellTypeAt_1__hO(RaceTrackAdjacentDropCellPositionGenerator__uget_raceTrackGeographicMap(this_), jm_get_1__hI(l_list, l_index2))
+                l_geographicMapCellType = jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(RaceTrackAdjacentDropCellPositionGenerator__uget_raceTrackGeographicMap(this_), jm_get_1__hI(l_list, l_index2))
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                If jt(jm_isPath_1__hO(RaceTrackAdjacentDropCellPositionGenerator__uget_raceTrackGeographicMapCellTypeFactory(this_), l_geographicMapCellType)) Then
+                If jt(jm_isPath_1__hO__xGeographicMapCellType(RaceTrackAdjacentDropCellPositionGenerator__uget_raceTrackGeographicMapCellTypeFactory(this_), l_geographicMapCellType)) Then
                     Return 0
                 End If
             Loop
@@ -240,7 +240,7 @@ Function RaceTrackAdjacentDropCellPositionGenerator__m_drop_2__pOI(ByVal this_ A
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_addAll_2__hOO(l_dropCellPositionHistory, l_list, l_layerInterface)
+        jm_addAll_2__hOO__xBasicArrayList_AllBinaryLayer(l_dropCellPositionHistory, l_list, l_layerInterface)
         If (jexc <> 0) Then
             Return 0
         End If

@@ -244,7 +244,7 @@ Function ResourceUtil__m_getResourceAsStreamAtStart_2__pSI(ByVal this_ As LongIn
     Return l_inputStream
     Return 0
 End Function
-Function ResourceUtil__m_addResource_2__pSO(ByVal this_ As LongInt, ByVal p_resource As LongInt, ByVal p_value As LongInt) As LongInt
+Function ResourceUtil__m_addResource_2__pSO__xString_Integer(ByVal this_ As LongInt, ByVal p_resource As LongInt, ByVal p_value As LongInt) As LongInt
     Dim l_resource As LongInt = p_resource
     Dim l_value As LongInt = p_value
     Return 0

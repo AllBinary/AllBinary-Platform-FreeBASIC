@@ -60,37 +60,37 @@ Function ImagePersistanceUtil__s_getInstance_0() As LongInt
     Return ImagePersistanceUtil__sget_instance()
     Return 0
 End Function
-Function ImagePersistanceUtil__m_saveWithBatik_2__pOO(ByVal this_ As LongInt, ByVal p_file As LongInt, ByVal p_bufferedImage As LongInt) As LongInt
+Function ImagePersistanceUtil__m_saveWithBatik_2__pOO__xAbFile_BufferedImage(ByVal this_ As LongInt, ByVal p_file As LongInt, ByVal p_bufferedImage As LongInt) As LongInt
     Dim l_file As LongInt = p_file
     Dim l_bufferedImage As LongInt = p_bufferedImage
     Dim l_batikPNGImageWriter As LongInt = PNGImageWriter__new_0()
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_fileOutputStream As LongInt = AbFileOutputStream__s_createFromAbFile_1__hO(l_file)
+    Dim l_fileOutputStream As LongInt = AbFileOutputStream__s_createFromAbFile_1__hO__xAbFile(l_file)
     If (jexc <> 0) Then
         Return 0
     End If
     Do
-        jm_writeImage_2__hOO(l_batikPNGImageWriter, l_bufferedImage, l_fileOutputStream)
+        jm_writeImage_2__hOO__xBufferedImage_AbFileOutputStream(l_batikPNGImageWriter, l_bufferedImage, l_fileOutputStream)
         If (jexc <> 0) Then
             Exit Do
         End If
         Exit Do
     Loop
     Scope
-        Dim jsave_N69321 As LongInt = jexc
+        Dim jsave_N69347 As LongInt = jexc
         jexc = 0
         jm_flush_0(l_fileOutputStream)
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_close_1__hO(StreamUtil__s_getInstance_0(), l_fileOutputStream)
+        jm_close_1__hO__xAbFileOutputStream(StreamUtil__s_getInstance_0(), l_fileOutputStream)
         If (jexc <> 0) Then
             Return 0
         End If
         If (jexc = 0) Then
-            jexc = jsave_N69321
+            jexc = jsave_N69347
         End If
     End Scope
     If (jexc <> 0) Then
@@ -102,16 +102,16 @@ Function ImagePersistanceUtil__m_saveWithBatik_2__pOO(ByVal this_ As LongInt, By
     End If
     Return 0
 End Function
-Function ImagePersistanceUtil__m_saveWithImageIO_2__pSO(ByVal this_ As LongInt, ByVal p_filePath As LongInt, ByVal p_bufferedImage As LongInt) As LongInt
+Function ImagePersistanceUtil__m_saveWithImageIO_2__pSO__xString_BufferedImage(ByVal this_ As LongInt, ByVal p_filePath As LongInt, ByVal p_bufferedImage As LongInt) As LongInt
     Dim l_filePath As LongInt = p_filePath
     Dim l_bufferedImage As LongInt = p_bufferedImage
-    jm_saveWithImageIO_2__hOO(this_, File__new_1(l_filePath), l_bufferedImage)
+    jm_saveWithImageIO_2__hOO__xFile_BufferedImage(this_, File__new_1(l_filePath), l_bufferedImage)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function ImagePersistanceUtil__m_saveWithImageIO_2__pOO(ByVal this_ As LongInt, ByVal p_file As LongInt, ByVal p_bufferedImage As LongInt) As LongInt
+Function ImagePersistanceUtil__m_saveWithImageIO_2__pOO__xFile_BufferedImage(ByVal this_ As LongInt, ByVal p_file As LongInt, ByVal p_bufferedImage As LongInt) As LongInt
     Dim l_file As LongInt = p_file
     Dim l_bufferedImage As LongInt = p_bufferedImage
     Dim l_writer As LongInt = 0
@@ -132,11 +132,11 @@ Function ImagePersistanceUtil__m_saveWithImageIO_2__pOO(ByVal this_ As LongInt, 
         If (jexc <> 0) Then
             Exit Do
         End If
-        l_ios = ImageIO__s_createImageOutputStream_1__hO(l_file)
+        l_ios = ImageIO__s_createImageOutputStream_1__hO__xFile(l_file)
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_setOutput_1__hO(l_writer, l_ios)
+        jm_setOutput_1__hO__xImageOutputStream(l_writer, l_ios)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -171,7 +171,7 @@ Function ImagePersistanceUtil__m_saveWithImageIO_2__pOO(ByVal this_ As LongInt, 
         End If
     End If
     Scope
-        Dim jsave_N69786 As LongInt = jexc
+        Dim jsave_N69812 As LongInt = jexc
         jexc = 0
         Do
             If jt(jb((l_ios <> 0))) Then
@@ -181,7 +181,7 @@ Function ImagePersistanceUtil__m_saveWithImageIO_2__pOO(ByVal this_ As LongInt, 
                 End If
                 Do
                     If jt(jb((l_ios <> 0))) Then
-                        jm_putF_3__hSOS(ImagePersistanceUtil__uget_logUtil(this_), jm_toString_0(l_ios), l_ios, jgetf_CLOSE(ImagePersistanceUtil__uget_commonStrings(this_)))
+                        jm_putF_3__hSOS__xString_ImageOutputStream_String(ImagePersistanceUtil__uget_logUtil(this_), jm_toString_0(l_ios), l_ios, jgetf_CLOSE(ImagePersistanceUtil__uget_commonStrings(this_)))
                         If (jexc <> 0) Then
                             Exit Do
                         End If
@@ -224,7 +224,7 @@ Function ImagePersistanceUtil__m_saveWithImageIO_2__pOO(ByVal this_ As LongInt, 
             Return 0
         End If
         If (jexc = 0) Then
-            jexc = jsave_N69786
+            jexc = jsave_N69812
         End If
     End Scope
     If (jexc <> 0) Then

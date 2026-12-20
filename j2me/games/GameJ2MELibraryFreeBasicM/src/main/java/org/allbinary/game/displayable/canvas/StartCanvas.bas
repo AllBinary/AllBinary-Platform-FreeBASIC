@@ -198,7 +198,7 @@ Function StartCanvas__init_7(ByVal this_ As LongInt, ByVal p_abeClientInformatio
     End If
     StartCanvas__uset_overlayPaintable(this_, l_overlayPaintable)
     StartCanvas__uset_highScoresFactoryInterface(this_, l_highScoresFactoryInterface)
-    jm_setDefaultPaintableInterface_1__hO(this_, l_paintable)
+    jm_setDefaultPaintableInterface_1__hO__xPaintable(this_, l_paintable)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -233,7 +233,7 @@ Function StartCanvas__new_7(ByVal p_abeClientInformation As LongInt, ByVal p_com
     End If
     Return this_
 End Function
-Function StartCanvas__m_onEvent_1__pO(ByVal this_ As LongInt, ByVal p_eventObject As LongInt) As LongInt
+Function StartCanvas__m_onEvent_1__pO__xAllBinaryEventObject(ByVal this_ As LongInt, ByVal p_eventObject As LongInt) As LongInt
     Dim l_eventObject As LongInt = p_eventObject
     ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this_)
     If (jexc <> 0) Then
@@ -241,7 +241,7 @@ Function StartCanvas__m_onEvent_1__pO(ByVal this_ As LongInt, ByVal p_eventObjec
     End If
     Return 0
 End Function
-Function StartCanvas__m_onDisplayChangeEvent_1__pO(ByVal this_ As LongInt, ByVal p_displayChangeEvent As LongInt) As LongInt
+Function StartCanvas__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent(ByVal this_ As LongInt, ByVal p_displayChangeEvent As LongInt) As LongInt
     Dim l_displayChangeEvent As LongInt = p_displayChangeEvent
     Do
         Dim l_scrollSelectionForm As LongInt = jm_getMenuForm_0(this_)
@@ -257,7 +257,7 @@ Function StartCanvas__m_onDisplayChangeEvent_1__pO(ByVal this_ As LongInt, ByVal
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_init_2__hOO(l_scrollSelectionForm, l_rectangle, l_formType)
+            jm_init_2__hOO__xRectangle_FormType(l_scrollSelectionForm, l_rectangle, l_formType)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -310,7 +310,7 @@ Function StartCanvas__m_getCustomCommands_0(ByVal this_ As LongInt) As LongInt
             If (jexc <> 0) Then
                 Return 0
             End If
-            If jt(jb((jt(jb((jm_size_0(l_list) > 0))) AndAlso jt(jnot(jm_isPurchased_1__hO(l_inApplicationPurchaseFactory, jm_get_1__hI(l_list, 0))))))) Then
+            If jt(jb((jt(jb((jm_size_0(l_list) > 0))) AndAlso jt(jnot(jm_isPurchased_1__hO__xLockableFeature(l_inApplicationPurchaseFactory, jm_get_1__hI(l_list, 0))))))) Then
                 jm_add_1__hU(l_commandList, jgetf_BUY_COMMAND(l_gameCommandsFactory))
                 If (jexc <> 0) Then
                     Return 0
@@ -366,7 +366,7 @@ Function StartCanvas__m_getCustomCommands_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function StartCanvas__m_initCommands_1__pO(ByVal this_ As LongInt, ByVal p_cmdListener As LongInt) As LongInt
+Function StartCanvas__m_initCommands_1__pO__xCommandListener(ByVal this_ As LongInt, ByVal p_cmdListener As LongInt) As LongInt
     Dim l_cmdListener As LongInt = p_cmdListener
     jm_removeAllCommands_0(this_)
     If (jexc <> 0) Then
@@ -379,16 +379,16 @@ Function StartCanvas__m_initCommands_1__pO(ByVal this_ As LongInt, ByVal p_cmdLi
     Dim l_size As LongInt = jr_alen(l_commandArray)
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N100178 As Boolean = True
+        Dim jfirst_N100746 As Boolean = True
         Do
-            If (Not jfirst_N100178) Then
+            If (Not jfirst_N100746) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N100178 = False
+            jfirst_N100746 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
-            jm_addCommand_1__hO(this_, jr_aget(l_commandArray, l_index))
+            jm_addCommand_1__hO__xCommand(this_, jr_aget(l_commandArray, l_index))
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -401,7 +401,7 @@ Function StartCanvas__m_initCommands_1__pO(ByVal this_ As LongInt, ByVal p_cmdLi
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setCommandListener_1__hO(this_, l_cmdListener)
+    jm_setCommandListener_1__hO__xCommandListener(this_, l_cmdListener)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -417,7 +417,7 @@ Function StartCanvas__m_mediaInit_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function StartCanvas__m_itemStateChanged_1__pO(ByVal this_ As LongInt, ByVal p_item As LongInt) As LongInt
+Function StartCanvas__m_itemStateChanged_1__pO__xLcduiItem(ByVal this_ As LongInt, ByVal p_item As LongInt) As LongInt
     Dim l_item As LongInt = p_item
     ForcedLogUtil__s_log_2__hSO(jgetf_NOT_IMPLEMENTED(StartCanvas__uget_commonStrings(this_)), this_)
     If (jexc <> 0) Then
@@ -528,7 +528,7 @@ Function StartCanvas__m_addGameKeyEvent_2__pIZ(ByVal this_ As LongInt, ByVal p_k
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_fireEvent_1__hO(DownGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent)
+            jm_fireEvent_1__hO__xGameKeyEvent(DownGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -566,7 +566,7 @@ Function StartCanvas__m_removeGameKeyEvent_2__pIZ(ByVal this_ As LongInt, ByVal 
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_fireEvent_1__hO(UpGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent)
+            jm_fireEvent_1__hO__xGameKeyEvent(UpGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -629,7 +629,7 @@ Function StartCanvas__m_isGameOver_0(ByVal this_ As LongInt) As LongInt
     Return 0
     Return 0
 End Function
-Function StartCanvas__m_setLoadStateHashtable_1__pO(ByVal this_ As LongInt, ByVal p_hashtable As LongInt) As LongInt
+Function StartCanvas__m_setLoadStateHashtable_1__pO__xABHashtable(ByVal this_ As LongInt, ByVal p_hashtable As LongInt) As LongInt
     Dim l_hashtable As LongInt = p_hashtable
     jm_putF_3__hSOS(StartCanvas__uget_logUtil(this_), jr_str(!"Trying to continue a demo lol - only continue a game canvas not the demo"), this_, jr_str(!"setLoadStateHashtable"))
     If (jexc <> 0) Then
@@ -657,41 +657,41 @@ Function StartCanvas__m_setHighScoreSubmitted_1__pZ(ByVal this_ As LongInt, ByVa
     Dim l_isNotUsed As LongInt = p_isNotUsed
     Return 0
 End Function
-Function StartCanvas__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function StartCanvas__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
-    jm_paint_1__hO(StartCanvas__uget_paintableInterface(this_), l_graphics)
+    jm_paint_1__hO__xGraphics(StartCanvas__uget_paintableInterface(this_), l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_paintXY_3__hOII(StartCanvas__uget_paintedSpecialAnimationInterface(this_), l_graphics, 0, 0)
+    jm_paintXY_3__hOII__xGraphics_int_int(StartCanvas__uget_paintedSpecialAnimationInterface(this_), l_graphics, 0, 0)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_paint_1__hO(StartCanvas__uget_highScoresPaintable(this_), l_graphics)
+    jm_paint_1__hO__xGraphics(StartCanvas__uget_highScoresPaintable(this_), l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_paint_1__hO(jm_getBasicGameDemoPaintable_0(this_), l_graphics)
+    jm_paint_1__hO__xGraphics(jm_getBasicGameDemoPaintable_0(this_), l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_paint_1__hO(StartCanvas__uget_overlayPaintable(this_), l_graphics)
+    jm_paint_1__hO__xGraphics(StartCanvas__uget_overlayPaintable(this_), l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_paint_1__hO(StartCanvas__uget_progressPaintable(this_), l_graphics)
+    jm_paint_1__hO__xGraphics(StartCanvas__uget_progressPaintable(this_), l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function StartCanvas__m_paintThreed_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function StartCanvas__m_paintThreed_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
-    jm_paintThreed_1__hO(StartCanvas__uget_paintableInterface(this_), l_graphics)
+    jm_paintThreed_1__hO__xGraphics(StartCanvas__uget_paintableInterface(this_), l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_paintThreedXYZ_4__hOIII(StartCanvas__uget_paintedSpecialAnimationInterface(this_), l_graphics, 0, 0, 0)
+    jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(StartCanvas__uget_paintedSpecialAnimationInterface(this_), l_graphics, 0, 0, 0)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -719,7 +719,7 @@ Function StartCanvas__m_demoStateChange_0(ByVal this_ As LongInt) As LongInt
             If jt(jb((l_highScores = NullHighScoresSingletonFactory__s_getInstance_0()))) Then
                 l_newState = 0
             Else
-                jm_setHighScores_1__hO(jm_getRealHighScoresPaintable_0(this_), l_highScores)
+                jm_setHighScores_1__hO__xHighScores(jm_getRealHighScoresPaintable_0(this_), l_highScores)
                 If (jexc <> 0) Then
                     Return 0
                 End If
@@ -1035,7 +1035,7 @@ Function StartCanvas__m_end_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function StartCanvas__m_setGameState_1__pO(ByVal this_ As LongInt, ByVal p_gameState As LongInt) As LongInt
+Function StartCanvas__m_setGameState_1__pO__xGameState(ByVal this_ As LongInt, ByVal p_gameState As LongInt) As LongInt
     Dim l_gameState As LongInt = p_gameState
     Return 0
 End Function
@@ -1064,7 +1064,7 @@ Function StartCanvas__m_getRealHighScoresPaintable_0(ByVal this_ As LongInt) As 
     Return StartCanvas__uget_realHighScoresPaintable(this_)
     Return 0
 End Function
-Function StartCanvas__m_setSpecialAnimationInterface_1__pO(ByVal this_ As LongInt, ByVal p_specialAnimationInterface As LongInt) As LongInt
+Function StartCanvas__m_setSpecialAnimationInterface_1__pO__xSpecialAnimation(ByVal this_ As LongInt, ByVal p_specialAnimationInterface As LongInt) As LongInt
     Dim l_specialAnimationInterface As LongInt = p_specialAnimationInterface
     jm_setFrame_1__hI(l_specialAnimationInterface, 0)
     If (jexc <> 0) Then
@@ -1077,7 +1077,7 @@ Function StartCanvas__m_getSpecialAnimationInterface_0(ByVal this_ As LongInt) A
     Return StartCanvas__uget_specialAnimationInterface(this_)
     Return 0
 End Function
-Function StartCanvas__m_setPaintableInterface_1__pO(ByVal this_ As LongInt, ByVal p_paintableInterface As LongInt) As LongInt
+Function StartCanvas__m_setPaintableInterface_1__pO__xPaintableInterface(ByVal this_ As LongInt, ByVal p_paintableInterface As LongInt) As LongInt
     Dim l_paintableInterface As LongInt = p_paintableInterface
     StartCanvas__uset_paintableInterface(this_, l_paintableInterface)
     Return 0
@@ -1086,7 +1086,7 @@ Function StartCanvas__m_getPaintableInterface_0(ByVal this_ As LongInt) As LongI
     Return StartCanvas__uget_paintableInterface(this_)
     Return 0
 End Function
-Function StartCanvas__m_setDefaultPaintableInterface_1__pO(ByVal this_ As LongInt, ByVal p_defaultPaintableInterface As LongInt) As LongInt
+Function StartCanvas__m_setDefaultPaintableInterface_1__pO__xPaintable(ByVal this_ As LongInt, ByVal p_defaultPaintableInterface As LongInt) As LongInt
     Dim l_defaultPaintableInterface As LongInt = p_defaultPaintableInterface
     StartCanvas__uset_defaultPaintableInterface(this_, l_defaultPaintableInterface)
     Return 0
@@ -1099,7 +1099,7 @@ Function StartCanvas__m_getHighScoresFactoryInterface_0(ByVal this_ As LongInt) 
     Return StartCanvas__uget_highScoresFactoryInterface(this_)
     Return 0
 End Function
-Function StartCanvas__m_setMenuInputProcessor_1__pO(ByVal this_ As LongInt, ByVal p_menuInputProcessor As LongInt) As LongInt
+Function StartCanvas__m_setMenuInputProcessor_1__pO__xBasicMenuInputProcessor(ByVal this_ As LongInt, ByVal p_menuInputProcessor As LongInt) As LongInt
     Dim l_menuInputProcessor As LongInt = p_menuInputProcessor
     StartCanvas__uset_menuInputProcessor(this_, l_menuInputProcessor)
     Return 0
@@ -1112,7 +1112,7 @@ Function StartCanvas__m_getMenuForm_0(ByVal this_ As LongInt) As LongInt
     Return StartCanvas__uget_menuForm(this_)
     Return 0
 End Function
-Function StartCanvas__m_setMenuForm_1__pO(ByVal this_ As LongInt, ByVal p_menuForm As LongInt) As LongInt
+Function StartCanvas__m_setMenuForm_1__pO__xScrollSelectionForm(ByVal this_ As LongInt, ByVal p_menuForm As LongInt) As LongInt
     Dim l_menuForm As LongInt = p_menuForm
     StartCanvas__uset_menuForm(this_, l_menuForm)
     Return 0
@@ -1125,7 +1125,7 @@ Function StartCanvas__m_getOverlayPaintable_0(ByVal this_ As LongInt) As LongInt
     Return StartCanvas__uget_overlayPaintable(this_)
     Return 0
 End Function
-Function StartCanvas__m_setBasicGameDemoPaintable_1__pO(ByVal this_ As LongInt, ByVal p_basicGameDemoPaintable As LongInt) As LongInt
+Function StartCanvas__m_setBasicGameDemoPaintable_1__pO__xStatePaintable(ByVal this_ As LongInt, ByVal p_basicGameDemoPaintable As LongInt) As LongInt
     Dim l_basicGameDemoPaintable As LongInt = p_basicGameDemoPaintable
     StartCanvas__uset_basicGameDemoPaintable(this_, l_basicGameDemoPaintable)
     Return 0

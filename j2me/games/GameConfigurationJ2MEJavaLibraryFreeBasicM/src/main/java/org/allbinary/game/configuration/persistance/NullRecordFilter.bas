@@ -54,7 +54,7 @@ Function NullRecordFilter__new_0() As LongInt
     End If
     Return this_
 End Function
-Function NullRecordFilter__m_matches_1__pA(ByVal this_ As LongInt, ByVal p_candidate As LongInt) As LongInt
+Function NullRecordFilter__m_matches_1__pA__xbyteA(ByVal this_ As LongInt, ByVal p_candidate As LongInt) As LongInt
     Dim l_candidate As LongInt = p_candidate
     Return 1
     Return 0

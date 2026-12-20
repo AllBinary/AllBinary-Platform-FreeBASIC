@@ -52,7 +52,7 @@ Function NonPlayerTopViewCharacterBehavior__new_0() As LongInt
     End If
     Return this_
 End Function
-Function NonPlayerTopViewCharacterBehavior__m_terrainEvent_7__pOOIIAAO(ByVal this_ As LongInt, ByVal p_layer As LongInt, ByVal p_direction As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt, ByVal p_geographicMapInterfaceArray As LongInt, ByVal p_geographicMapCellTypeArray As LongInt, ByVal p_geographicMapCellPosition As LongInt) As LongInt
+Function NonPlayerTopViewCharacterBehavior__m_terrainEvent_7__pOOIIAAO__xAllBinaryLayer_Direction_int_int_BasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition(ByVal this_ As LongInt, ByVal p_layer As LongInt, ByVal p_direction As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt, ByVal p_geographicMapInterfaceArray As LongInt, ByVal p_geographicMapCellTypeArray As LongInt, ByVal p_geographicMapCellPosition As LongInt) As LongInt
     Dim l_layer As LongInt = p_layer
     Dim l_direction As LongInt = p_direction
     Dim l_x As LongInt = p_x
@@ -81,11 +81,11 @@ Function NonPlayerTopViewCharacterBehavior__m_terrainEvent_7__pOOIIAAO(ByVal thi
                 Return 0
             End If
         End If
-        jm_getCellTypeAt_3__hAAO(NonPlayerTopViewCharacterBehavior__uget_geographicMapBehavior(this_), l_geographicMapInterfaceArray, l_geographicMapCellTypeArray, l_nextTerrainGeographicMapCellPosition)
+        jm_getCellTypeAt_3__hAAO__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition(NonPlayerTopViewCharacterBehavior__uget_geographicMapBehavior(this_), l_geographicMapInterfaceArray, l_geographicMapCellTypeArray, l_nextTerrainGeographicMapCellPosition)
         If (jexc <> 0) Then
             Return 0
         End If
-        Dim l_hasSolidBlock As LongInt = jm_hasSolidBlock_2__hAA(this_, l_geographicMapInterfaceArray, l_geographicMapCellTypeArray)
+        Dim l_hasSolidBlock As LongInt = jm_hasSolidBlock_2__hAA__xBasicGeographicMapA_GeographicMapCellTypeA(this_, l_geographicMapInterfaceArray, l_geographicMapCellTypeArray)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -94,7 +94,7 @@ Function NonPlayerTopViewCharacterBehavior__m_terrainEvent_7__pOOIIAAO(ByVal thi
             If (jexc <> 0) Then
                 Return 0
             End If
-            jm_fireEvent_1__hO(TerrainEventHandler__s_getInstance_1__hO(l_layer), l_terrainEvent)
+            jm_fireEvent_1__hO__xTerrainEvent(TerrainEventHandler__s_getInstance_1__hO__xAllBinaryLayer(l_layer), l_terrainEvent)
             If (jexc <> 0) Then
                 Return 0
             End If
@@ -102,7 +102,7 @@ Function NonPlayerTopViewCharacterBehavior__m_terrainEvent_7__pOOIIAAO(ByVal thi
     End If
     Return 0
 End Function
-Function NonPlayerTopViewCharacterBehavior__m_terrainMove_4__pOAII(ByVal this_ As LongInt, ByVal p_layer As LongInt, ByVal p_geographicMapInterfaceArray As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
+Function NonPlayerTopViewCharacterBehavior__m_terrainMove_4__pOAII__xAllBinaryLayer_BasicGeographicMapA_int_int(ByVal this_ As LongInt, ByVal p_layer As LongInt, ByVal p_geographicMapInterfaceArray As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
     Dim l_layer As LongInt = p_layer
     Dim l_geographicMapInterfaceArray As LongInt = p_geographicMapInterfaceArray
     Dim l_x As LongInt = p_x

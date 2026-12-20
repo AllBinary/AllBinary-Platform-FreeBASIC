@@ -160,7 +160,7 @@ Function UnitLayer__init_25(ByVal this_ As LongInt, ByVal p_remoteInfo As LongIn
         Return 0
     End If
     UnitLayer__initFields(this_)
-    jm_setCollidableInferface_1__hO(this_, CollidableUnitBehavior__new_1(1))
+    jm_setCollidableInferface_1__hO__xCollidableUnitBehavior(this_, CollidableUnitBehavior__new_1(1))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -205,16 +205,16 @@ Function UnitLayer__init_25(ByVal this_ As LongInt, ByVal p_remoteInfo As LongIn
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setFrameByDirection_1__hO(UnitLayer__uget_initResourceAnimation(this_), l_direction)
+    jm_setFrameByDirection_1__hO__xDirection(UnitLayer__uget_initResourceAnimation(this_), l_direction)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setFrameByDirection_1__hO(UnitLayer__uget_decalAnimation(this_), l_direction)
+    jm_setFrameByDirection_1__hO__xDirection(UnitLayer__uget_decalAnimation(this_), l_direction)
     If (jexc <> 0) Then
         Return 0
     End If
     UnitLayer__uset_rotationAnimationInterfaceP(this_, UnitLayer__uget_indexedButShouldBeRotationAnimationInterface(this_))
-    jm_setFrameByDirection_1__hO(UnitLayer__uget_rotationAnimationInterfaceP(this_), l_direction)
+    jm_setFrameByDirection_1__hO__xDirection(UnitLayer__uget_rotationAnimationInterfaceP(this_), l_direction)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -242,19 +242,19 @@ Function UnitLayer__new_25(ByVal p_remoteInfo As LongInt, ByVal p_parentLayer As
     End If
     Return this_
 End Function
-Function UnitLayer__m_setAllBinaryGameLayerManager_1__pO(ByVal this_ As LongInt, ByVal p_allBinaryGameLayerManager As LongInt) As LongInt
+Function UnitLayer__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager(ByVal this_ As LongInt, ByVal p_allBinaryGameLayerManager As LongInt) As LongInt
     Dim l_allBinaryGameLayerManager As LongInt = p_allBinaryGameLayerManager
-    AdvancedRTSGameLayer__m_setAllBinaryGameLayerManager_1__hO(this_, l_allBinaryGameLayerManager)
+    AdvancedRTSGameLayer__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this_, l_allBinaryGameLayerManager)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setAllBinaryGameLayerManager_1__hO(UnitLayer__uget_initPathAnimation(this_), l_allBinaryGameLayerManager)
+    jm_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(UnitLayer__uget_initPathAnimation(this_), l_allBinaryGameLayerManager)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function UnitLayer__m_updateWaypointBehavior_1__pO(ByVal this_ As LongInt, ByVal p_geographicMapInterface As LongInt) As LongInt
+Function UnitLayer__m_updateWaypointBehavior_1__pO__xBasicGeographicMap(ByVal this_ As LongInt, ByVal p_geographicMapInterface As LongInt) As LongInt
     Dim l_geographicMapInterface As LongInt = p_geographicMapInterface
     Dim l_hashtable As LongInt = jm_createHashtable_0(StdUtil__s_getInstance_0())
     If (jexc <> 0) Then
@@ -272,7 +272,7 @@ Function UnitLayer__m_updateWaypointBehavior_1__pO(ByVal this_ As LongInt, ByVal
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setWaypointBehavior_1__hO(this_, UnitWaypointBehavior2__new_2(this_, jm_getNextInstance_4__hOUUU(UnitLayer__uget_waypointLayerInterfaceFactoryInterface(this_), l_hashtable, UnitLayer__uget_x(this_), UnitLayer__uget_y(this_), UnitLayer__uget_z(this_))))
+    jm_setWaypointBehavior_1__hO__xUnitWaypointBehavior2(this_, UnitWaypointBehavior2__new_2(this_, jm_getNextInstance_4__hOUUU(UnitLayer__uget_waypointLayerInterfaceFactoryInterface(this_), l_hashtable, UnitLayer__uget_x(this_), UnitLayer__uget_y(this_), UnitLayer__uget_z(this_))))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -284,11 +284,11 @@ Function UnitLayer__m_updateWaypointBehavior_1__pO(ByVal this_ As LongInt, ByVal
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setWaypoint_1__hO(jm_getWaypointBehavior_0(this_), l_waypoint)
+    jm_setWaypoint_1__hO__xWaypointBase(jm_getWaypointBehavior_0(this_), l_waypoint)
     If (jexc <> 0) Then
         Return 0
     End If
-    AdvancedRTSGameLayer__m_updateWaypointBehavior_1__hO(this_, l_geographicMapInterface)
+    AdvancedRTSGameLayer__m_updateWaypointBehavior_1__hO__xBasicGeographicMap(this_, l_geographicMapInterface)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -298,9 +298,9 @@ Function UnitLayer__m_updateWaypointBehavior_1__pO(ByVal this_ As LongInt, ByVal
     End If
     Return 0
 End Function
-Function UnitLayer__m_construct_1__pO(ByVal this_ As LongInt, ByVal p_rtsPlayerLayerInterface As LongInt) As LongInt
+Function UnitLayer__m_construct_1__pO__xRTSPlayerLayerInterface(ByVal this_ As LongInt, ByVal p_rtsPlayerLayerInterface As LongInt) As LongInt
     Dim l_rtsPlayerLayerInterface As LongInt = p_rtsPlayerLayerInterface
-    AdvancedRTSGameLayer__m_construct_1__hO(this_, l_rtsPlayerLayerInterface)
+    AdvancedRTSGameLayer__m_construct_1__hO__xRTSPlayerLayerInterface(this_, l_rtsPlayerLayerInterface)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -340,7 +340,7 @@ Function UnitLayer__m_updateSensorGeographicMapCellPositionList_0(ByVal this_ As
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_add_1__hO(UnitLayer__uget_sensorGeographicMapCellPositionList(this_), l_currentGeographicMapCellPosition)
+        jm_add_1__hO__xGeographicMapCellPosition(UnitLayer__uget_sensorGeographicMapCellPositionList(this_), l_currentGeographicMapCellPosition)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -394,23 +394,23 @@ Function UnitLayer__m_updateSensorGeographicMapCellPositionList_0(ByVal this_ As
         End If
         Scope
             Dim l_index As LongInt = ji((l_lastColumn - 1))
-            Dim jfirst_N105285 As Boolean = True
+            Dim jfirst_N106235 As Boolean = True
             Do
-                If (Not jfirst_N105285) Then
+                If (Not jfirst_N106235) Then
                     l_index = ji((l_index - 1))
                 End If
-                jfirst_N105285 = False
+                jfirst_N106235 = False
                 If (Not jt(jb((l_index >= l_firstColumn)))) Then
                     Exit Do
                 End If
                 Scope
                     Dim l_index2 As LongInt = ji((l_lastRow - 1))
-                    Dim jfirst_N105293 As Boolean = True
+                    Dim jfirst_N106243 As Boolean = True
                     Do
-                        If (Not jfirst_N105293) Then
+                        If (Not jfirst_N106243) Then
                             l_index2 = ji((l_index2 - 1))
                         End If
-                        jfirst_N105293 = False
+                        jfirst_N106243 = False
                         If (Not jt(jb((l_index2 >= l_firstRow)))) Then
                             Exit Do
                         End If
@@ -418,8 +418,8 @@ Function UnitLayer__m_updateSensorGeographicMapCellPositionList_0(ByVal this_ As
                         If (jexc <> 0) Then
                             Exit Do
                         End If
-                        If jt(jnot(jm_contains_1__hO(UnitLayer__uget_sensorGeographicMapCellPositionList(this_), l_geographicMapCellPosition))) Then
-                            jm_add_1__hO(UnitLayer__uget_sensorGeographicMapCellPositionList(this_), l_geographicMapCellPosition)
+                        If jt(jnot(jm_contains_1__hO__xGeographicMapCellPosition(UnitLayer__uget_sensorGeographicMapCellPositionList(this_), l_geographicMapCellPosition))) Then
+                            jm_add_1__hO__xGeographicMapCellPosition(UnitLayer__uget_sensorGeographicMapCellPositionList(this_), l_geographicMapCellPosition)
                             If (jexc <> 0) Then
                                 Exit Do
                             End If
@@ -491,7 +491,7 @@ Function UnitLayer__m_setSelected_1__pZ(ByVal this_ As LongInt, ByVal p_selected
     End If
     Return 0
 End Function
-Function UnitLayer__m_setClosestGeographicMapCellHistory_1__pO(ByVal this_ As LongInt, ByVal p_pathsList As LongInt) As LongInt
+Function UnitLayer__m_setClosestGeographicMapCellHistory_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_pathsList As LongInt) As LongInt
     Dim l_pathsList As LongInt = p_pathsList
     jm_setClosestGeographicMapCellHistory_2__hOO(UnitLayer__uget_rtsLogHelper(this_), this_, l_pathsList)
     If (jexc <> 0) Then
@@ -502,12 +502,12 @@ Function UnitLayer__m_setClosestGeographicMapCellHistory_1__pO(ByVal this_ As Lo
     Dim l_currentDistance As LongInt = Integer__sget_MAX_VALUE()
     Scope
         Dim l_index As LongInt = ji((jm_size_0(l_pathsList) - 1))
-        Dim jfirst_N106319 As Boolean = True
+        Dim jfirst_N107269 As Boolean = True
         Do
-            If (Not jfirst_N106319) Then
+            If (Not jfirst_N107269) Then
                 l_index = ji((l_index - 1))
             End If
-            jfirst_N106319 = False
+            jfirst_N107269 = False
             If (Not jt(jb((l_index >= 0)))) Then
                 Exit Do
             End If
@@ -541,23 +541,23 @@ Function UnitLayer__m_setClosestGeographicMapCellHistory_1__pO(ByVal this_ As Lo
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_teleportTo_1__hO(this_, l_geographicMapCellPosition)
+        jm_teleportTo_1__hO__xGeographicMapCellPosition(this_, l_geographicMapCellPosition)
         If (jexc <> 0) Then
             Return 0
         End If
     End If
     Return 0
 End Function
-Function UnitLayer__m_init_2__pOO(ByVal this_ As LongInt, ByVal p_geographicMapCellHistory As LongInt, ByVal p_geographicMapCellPositionBasicArrayList As LongInt) As LongInt
+Function UnitLayer__m_init_2__pOO__xGeographicMapCellHistory_BasicArrayList(ByVal this_ As LongInt, ByVal p_geographicMapCellHistory As LongInt, ByVal p_geographicMapCellPositionBasicArrayList As LongInt) As LongInt
     Dim l_geographicMapCellHistory As LongInt = p_geographicMapCellHistory
     Dim l_geographicMapCellPositionBasicArrayList As LongInt = p_geographicMapCellPositionBasicArrayList
-    jm_trackAll_1__hO(l_geographicMapCellHistory, l_geographicMapCellPositionBasicArrayList)
+    jm_trackAll_1__hO__xBasicArrayList(l_geographicMapCellHistory, l_geographicMapCellPositionBasicArrayList)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function UnitLayer__m_onMovement_1__pO(ByVal this_ As LongInt, ByVal p_trackingEvent As LongInt) As LongInt
+Function UnitLayer__m_onMovement_1__pO__xTrackingEvent(ByVal this_ As LongInt, ByVal p_trackingEvent As LongInt) As LongInt
     Dim l_trackingEvent As LongInt = p_trackingEvent
     Do
         Dim l_layerInterface As LongInt = jm_getLayerInterface_0(l_trackingEvent)
@@ -565,7 +565,7 @@ Function UnitLayer__m_onMovement_1__pO(ByVal this_ As LongInt, ByVal p_trackingE
             Exit Do
         End If
         If jt(jb((jr_aget(jm_getGroupInterface_0(l_layerInterface), 0) <> jr_aget(jm_getGroupInterface_0(this_), 0)))) Then
-            jm_add_1__hO(jm_getPossibleTargetList_0(jm_getUnitWaypointBehavior_0(this_)), l_layerInterface)
+            jm_add_1__hO__xAdvancedRTSGameLayer(jm_getPossibleTargetList_0(jm_getUnitWaypointBehavior_0(this_)), l_layerInterface)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -589,14 +589,14 @@ Function UnitLayer__m_onMovement_1__pO(ByVal this_ As LongInt, ByVal p_trackingE
     End If
     Return 0
 End Function
-Function UnitLayer__m_onMovementFound_1__pO(ByVal this_ As LongInt, ByVal p_trackingEvent As LongInt) As LongInt
+Function UnitLayer__m_onMovementFound_1__pO__xTrackingEvent(ByVal this_ As LongInt, ByVal p_trackingEvent As LongInt) As LongInt
     Dim l_trackingEvent As LongInt = p_trackingEvent
     Dim l_layerInterface As LongInt = jm_getLayerInterface_0(l_trackingEvent)
     If (jexc <> 0) Then
         Return 0
     End If
     If jt(jb((jr_aget(jm_getGroupInterface_0(l_layerInterface), 0) <> jr_aget(jm_getGroupInterface_0(this_), 0)))) Then
-        jm_add_1__hO(jm_getPossibleTargetList_0(jm_getUnitWaypointBehavior_0(this_)), l_layerInterface)
+        jm_add_1__hO__xAdvancedRTSGameLayer(jm_getPossibleTargetList_0(jm_getUnitWaypointBehavior_0(this_)), l_layerInterface)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -635,7 +635,7 @@ Function UnitLayer__m_initRangeHack_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function UnitLayer__m_processBuiltTick_1__pO(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt) As LongInt
+Function UnitLayer__m_processBuiltTick_1__pO__xAllBinaryLayerManager(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt) As LongInt
     Dim l_allBinaryLayerManager As LongInt = p_allBinaryLayerManager
     If jt(jnot(jm_isAlive_0(jm_getHealthInterface_0(this_)))) Then
         If jt(jm_isReadyForExplosion_0(this_)) Then
@@ -683,7 +683,7 @@ Function UnitLayer__m_processBuiltTick_1__pO(ByVal this_ As LongInt, ByVal p_all
             End If
         End If
     Else
-        AdvancedRTSGameLayer__m_processBuiltTick_1__hO(this_, l_allBinaryLayerManager)
+        AdvancedRTSGameLayer__m_processBuiltTick_1__hO__xAllBinaryLayerManager(this_, l_allBinaryLayerManager)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -692,13 +692,13 @@ Function UnitLayer__m_processBuiltTick_1__pO(ByVal this_ As LongInt, ByVal p_all
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_processTick_1__hO(jm_getUnitWaypointBehavior_0(this_), l_allBinaryLayerManager)
+    jm_processTick_1__hO__xAllBinaryLayerManager(jm_getUnitWaypointBehavior_0(this_), l_allBinaryLayerManager)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function UnitLayer__m_teleportTo_1__pO(ByVal this_ As LongInt, ByVal p_geographicMapCellPosition As LongInt) As LongInt
+Function UnitLayer__m_teleportTo_1__pO__xGeographicMapCellPosition(ByVal this_ As LongInt, ByVal p_geographicMapCellPosition As LongInt) As LongInt
     Dim l_geographicMapCellPosition As LongInt = p_geographicMapCellPosition
     Dim l_point As LongInt = jm_getMidPoint_0(l_geographicMapCellPosition)
     If (jexc <> 0) Then
@@ -721,7 +721,7 @@ Function UnitLayer__m_getCurrentGeographicMapCellPosition_0(ByVal this_ As LongI
         Return 0
     End If
     Dim l_raceTrackGeographicMap As LongInt = l_geographicMapInterface
-    If jt(jnot(jm_isValid_1__hO(l_raceTrackGeographicMap, l_geographicMapCellPosition))) Then
+    If jt(jnot(jm_isValid_1__hO__xGeographicMapCellPosition(l_raceTrackGeographicMap, l_geographicMapCellPosition))) Then
         jthrow(Exception__new_1(jr_concat(jr_str(!"Position is not really on the map: "), jr_strOf(l_geographicMapCellPosition))))
         If (jexc <> 0) Then
             Return 0
@@ -730,11 +730,11 @@ Function UnitLayer__m_getCurrentGeographicMapCellPosition_0(ByVal this_ As LongI
     Return l_geographicMapCellPosition
     Return 0
 End Function
-Function UnitLayer__m_fire_2__pOO(ByVal this_ As LongInt, ByVal p_layerManager As LongInt, ByVal p_gameKeyEvent As LongInt) As LongInt
+Function UnitLayer__m_fire_2__pOO__xAllBinaryLayerManager_GameKeyEvent(ByVal this_ As LongInt, ByVal p_layerManager As LongInt, ByVal p_gameKeyEvent As LongInt) As LongInt
     Dim l_layerManager As LongInt = p_layerManager
     Dim l_gameKeyEvent As LongInt = p_gameKeyEvent
     If jt(jm_isTimeTNT_0(UnitLayer__uget_fireTimeHelper(this_))) Then
-        jm_fireAll_1__hO(this_, l_layerManager)
+        jm_fireAll_1__hO__xAllBinaryLayerManager(this_, l_layerManager)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -833,7 +833,7 @@ Function UnitLayer__m_initInputProcessors_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function UnitLayer__m_processInput_1__pO(ByVal this_ As LongInt, ByVal p_layerManager As LongInt) As LongInt
+Function UnitLayer__m_processInput_1__pO__xAllBinaryLayerManager(ByVal this_ As LongInt, ByVal p_layerManager As LongInt) As LongInt
     Dim l_layerManager As LongInt = p_layerManager
     Dim l_list As LongInt = jm_getGameKeyEventList_0(this_)
     If (jexc <> 0) Then
@@ -845,12 +845,12 @@ Function UnitLayer__m_processInput_1__pO(ByVal this_ As LongInt, ByVal p_layerMa
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N110784 As Boolean = True
+        Dim jfirst_N111734 As Boolean = True
         Do
-            If (Not jfirst_N110784) Then
+            If (Not jfirst_N111734) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N110784 = False
+            jfirst_N111734 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -858,7 +858,7 @@ Function UnitLayer__m_processInput_1__pO(ByVal this_ As LongInt, ByVal p_layerMa
             If (jexc <> 0) Then
                 Exit Do
             End If
-            Dim l_key As LongInt = GameKeyEventUtil__s_getKey_1__hO(l_anyType)
+            Dim l_key As LongInt = GameKeyEventUtil__s_getKey_1__hO__xAny(l_anyType)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -885,7 +885,7 @@ Function UnitLayer__m_processInput_1__pO(ByVal this_ As LongInt, ByVal p_layerMa
     End If
     Return 0
 End Function
-Function UnitLayer__m_accelerate_1__pO(ByVal this_ As LongInt, ByVal p_accelerate As LongInt) As LongInt
+Function UnitLayer__m_accelerate_1__pO__xBasicDecimal(ByVal this_ As LongInt, ByVal p_accelerate As LongInt) As LongInt
     Dim l_accelerate As LongInt = p_accelerate
     jm_addVelocityi_3__hLII(jm_getVelocityProperties_0(jm_getVehicleProperties_0(this_)), jm_getUnscaled_0(l_accelerate), jm_getAngle_0(jm_getAngleInfoP_0(UnitLayer__uget_rotationAnimationInterfaceP(this_))), 90)
     If (jexc <> 0) Then
@@ -893,7 +893,7 @@ Function UnitLayer__m_accelerate_1__pO(ByVal this_ As LongInt, ByVal p_accelerat
     End If
     Return 0
 End Function
-Function UnitLayer__m_fireAll_1__pO(ByVal this_ As LongInt, ByVal p_layerManager As LongInt) As LongInt
+Function UnitLayer__m_fireAll_1__pO__xAllBinaryLayerManager(ByVal this_ As LongInt, ByVal p_layerManager As LongInt) As LongInt
     Dim l_layerManager As LongInt = p_layerManager
     Dim l_angleInfo As LongInt = jm_getAngleInfoP_0(UnitLayer__uget_rotationAnimationInterfaceP(this_))
     If (jexc <> 0) Then
@@ -911,7 +911,7 @@ Function UnitLayer__m_fireAll_1__pO(ByVal this_ As LongInt, ByVal p_layerManager
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_process_3__hOII(l_salvoInterface, l_layerManager, jr_i16(l_angle), jr_i16(90))
+    jm_process_3__hOII__xAllBinaryLayerManager_short_short(l_salvoInterface, l_layerManager, jr_i16(l_angle), jr_i16(90))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -1179,12 +1179,12 @@ Function UnitLayer__m_trackToDXYTargetAngle_3__pIII(ByVal this_ As LongInt, ByVa
     If jt(jb((jm_size_0(l_list) > 0))) Then
         Scope
             Dim l_index As LongInt = ji((jm_size_0(l_list) - 1))
-            Dim jfirst_N115749 As Boolean = True
+            Dim jfirst_N116699 As Boolean = True
             Do
-                If (Not jfirst_N115749) Then
+                If (Not jfirst_N116699) Then
                     l_index = ji((l_index - 1))
                 End If
-                jfirst_N115749 = False
+                jfirst_N116699 = False
                 If (Not jt(jb((l_index >= 0)))) Then
                     Exit Do
                 End If
@@ -1240,7 +1240,7 @@ Function UnitLayer__m_fireOrMove_0(ByVal this_ As LongInt) As LongInt
             Return 0
         End If
     Else
-        jm_update_2__hUU(UnitLayer__uget_captionAnimationHelper(this_), jgetf_FIRE(CommonPhoneStrings__s_getInstance_0()), jgetf_RED(UnitLayer__uget_basicColorFactory(this_)))
+        jm_update_2__hSU(UnitLayer__uget_captionAnimationHelper(this_), jgetf_FIRE(CommonPhoneStrings__s_getInstance_0()), jgetf_RED(UnitLayer__uget_basicColorFactory(this_)))
         If (jexc <> 0) Then
             Return 0
         End If
@@ -1310,11 +1310,11 @@ Function UnitLayer__m_move_0(ByVal this_ As LongInt) As LongInt
                 End If
                 Dim l_x As LongInt = ji((UnitLayer__uget_x(this_) + ji(l_velocityXScaled)))
                 Dim l_y As LongInt = ji((UnitLayer__uget_y(this_) + ji(l_velocityYScaled)))
-                l_x = jm_keepOnMapX_3__hOII(l_tiledLayerUtil, l_tiledLayer, l_x, jm_getWidth_0(this_))
+                l_x = jm_keepOnMapX_3__hOII__xAllBinaryTiledLayer_int_int(l_tiledLayerUtil, l_tiledLayer, l_x, jm_getWidth_0(this_))
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                l_y = jm_keepOnMapY_3__hOII(l_tiledLayerUtil, l_tiledLayer, l_y, jm_getHeight_0(this_))
+                l_y = jm_keepOnMapY_3__hOII__xAllBinaryTiledLayer_int_int(l_tiledLayerUtil, l_tiledLayer, l_y, jm_getHeight_0(this_))
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -1323,7 +1323,7 @@ Function UnitLayer__m_move_0(ByVal this_ As LongInt) As LongInt
                     Exit Do
                 End If
             Else
-                Dim l_allbinaryLayer As LongInt = jm_getLayerInterface_1__hO(DropCellPositionHistory__s_getInstance_0(), l_cellPosition)
+                Dim l_allbinaryLayer As LongInt = jm_getLayerInterface_1__hO__xGeographicMapCellPosition(DropCellPositionHistory__s_getInstance_0(), l_cellPosition)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -1331,7 +1331,7 @@ Function UnitLayer__m_move_0(ByVal this_ As LongInt) As LongInt
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                jm_addBuildingChase_2__hOO(jm_getUnitWaypointBehavior_0(this_), l_allbinaryLayer, l_cellPosition)
+                jm_addBuildingChase_2__hOO__xAllBinaryLayer_GeographicMapCellPosition(jm_getUnitWaypointBehavior_0(this_), l_allbinaryLayer, l_cellPosition)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -1384,10 +1384,10 @@ Function UnitLayer__m_allStop_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function UnitLayer__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function UnitLayer__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     If jt(jm_isVisible_0(this_)) Then
-        AdvancedRTSGameLayer__m_paint_1__hO(this_, l_graphics)
+        AdvancedRTSGameLayer__m_paint_1__hO__xGraphics(this_, l_graphics)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -1403,48 +1403,48 @@ Function UnitLayer__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As Lo
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_paintXY_3__hOII(UnitLayer__uget_decalAnimation(this_), l_graphics, l_viewX, l_viewY)
+        jm_paintXY_3__hOII__xGraphics_int_int(UnitLayer__uget_decalAnimation(this_), l_graphics, l_viewX, l_viewY)
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_paintXY_3__hOII(UnitLayer__uget_rangeAnimation(this_), l_graphics, l_viewX, l_viewY)
+        jm_paintXY_3__hOII__xGraphics_int_int(UnitLayer__uget_rangeAnimation(this_), l_graphics, l_viewX, l_viewY)
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_paintXY_3__hOII(UnitLayer__uget_sensorRangeAnimation(this_), l_graphics, l_viewX, l_viewY)
+        jm_paintXY_3__hOII__xGraphics_int_int(UnitLayer__uget_sensorRangeAnimation(this_), l_graphics, l_viewX, l_viewY)
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_paint_1__hO(UnitLayer__uget_damageFloatersPaintableInterface(this_), l_graphics)
+        jm_paint_1__hO__xGraphics(UnitLayer__uget_damageFloatersPaintableInterface(this_), l_graphics)
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_paint_1__hO(UnitLayer__uget_healthBar(this_), l_graphics)
+        jm_paint_1__hO__xGraphics(UnitLayer__uget_healthBar(this_), l_graphics)
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_paintXY_3__hOII(UnitLayer__uget_captionAnimationHelper(this_), l_graphics, l_viewX, l_viewY)
+        jm_paintXY_3__hOII__xGraphics_int_int(UnitLayer__uget_captionAnimationHelper(this_), l_graphics, l_viewX, l_viewY)
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_paintXY_3__hOII(UnitLayer__uget_pathAnimation(this_), l_graphics, l_viewX, l_viewY)
+        jm_paintXY_3__hOII__xGraphics_int_int(UnitLayer__uget_pathAnimation(this_), l_graphics, l_viewX, l_viewY)
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_paintXY_3__hOII(UnitLayer__uget_resourceAnimation(this_), l_graphics, l_viewX, l_viewY)
+        jm_paintXY_3__hOII__xGraphics_int_int(UnitLayer__uget_resourceAnimation(this_), l_graphics, l_viewX, l_viewY)
         If (jexc <> 0) Then
             Return 0
         End If
     End If
     Return 0
 End Function
-Function UnitLayer__m_onBuildingEvent_1__pO(ByVal this_ As LongInt, ByVal p_event As LongInt) As LongInt
+Function UnitLayer__m_onBuildingEvent_1__pO__xRTSLayerEvent(ByVal this_ As LongInt, ByVal p_event As LongInt) As LongInt
     Dim l_event As LongInt = p_event
     Dim l_buildingLayer As LongInt = jm_getRtsLayer_0(l_event)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_moveAwayFromBuilding_1__hO(jm_getUnitWaypointBehavior_0(this_), l_buildingLayer)
+    jm_moveAwayFromBuilding_1__hO__xBuildingLayer(jm_getUnitWaypointBehavior_0(this_), l_buildingLayer)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -1573,7 +1573,7 @@ Function UnitLayer__m_addLoad_1__pI(ByVal this_ As LongInt, ByVal p_resource As 
     UnitLayer__uset_resourceLoad(this_, ji((UnitLayer__uget_resourceLoad(this_) + l_resource)))
     Return 0
 End Function
-Function UnitLayer__m_handleCost_1__pO(ByVal this_ As LongInt, ByVal p_ownerLayer As LongInt) As LongInt
+Function UnitLayer__m_handleCost_1__pO__xPathFindingLayerInterface(ByVal this_ As LongInt, ByVal p_ownerLayer As LongInt) As LongInt
     Dim l_ownerLayer As LongInt = p_ownerLayer
     If jt(jb((jm_getLoad_0(this_) > 0))) Then
         jm_setValue_1__hI(UnitLayer__uget_CAPITAL_EVENT(this_), jm_getLoad_0(this_))

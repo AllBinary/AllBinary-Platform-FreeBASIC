@@ -54,7 +54,7 @@ Function AdvertisementAreaView__new_1(ByVal p_transformInfoInterface As LongInt)
     End If
     Return this_
 End Function
-Function AdvertisementAreaView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function AdvertisementAreaView__m_toXmlNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Do
         Dim l_advertisementAreasEntityInterface As LongInt = AdvertisementAreasEntityFactory__s_getInstance_0()
@@ -88,7 +88,7 @@ Function AdvertisementAreaView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal 
     Return 0
 End Function
 Function AdvertisementAreaView__m_addDomNodeInterfaces_0(ByVal this_ As LongInt) As LongInt
-    jm_addDomNodeInterface_1__hO(this_, this_)
+    jm_addDomNodeInterface_1__hO__xDomNodeInterface(this_, this_)
     If (jexc <> 0) Then
         Return 0
     End If

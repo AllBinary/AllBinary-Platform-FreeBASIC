@@ -62,7 +62,7 @@ Function PostGameCommandFactory__s_getInstance_0() As LongInt
     End If
     Return 0
 End Function
-Function PostGameCommandFactory__m_addCommands_1__pO(ByVal this_ As LongInt, ByVal p_canvas As LongInt) As LongInt
+Function PostGameCommandFactory__m_addCommands_1__pO__xCanvas(ByVal this_ As LongInt, ByVal p_canvas As LongInt) As LongInt
     Dim l_canvas As LongInt = p_canvas
     Return 0
 End Function

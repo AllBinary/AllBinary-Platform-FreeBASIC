@@ -43,7 +43,7 @@ Function RandomPatrolFlockingFiringAIFactory__new_0() As LongInt
     End If
     Return this_
 End Function
-Function RandomPatrolFlockingFiringAIFactory__m_getInstance_3__pOOO(ByVal this_ As LongInt, ByVal p_hashtable As LongInt, ByVal p_ownerLayerInterface As LongInt, ByVal p_gameInput As LongInt) As LongInt
+Function RandomPatrolFlockingFiringAIFactory__m_getInstance_3__pOOO__xABHashtable_AllBinaryLayer_GameInput(ByVal this_ As LongInt, ByVal p_hashtable As LongInt, ByVal p_ownerLayerInterface As LongInt, ByVal p_gameInput As LongInt) As LongInt
     Dim l_hashtable As LongInt = p_hashtable
     Dim l_ownerLayerInterface As LongInt = p_ownerLayerInterface
     Dim l_gameInput As LongInt = p_gameInput

@@ -64,17 +64,17 @@ Function BasicLayerProcessor__new_0() As LongInt
     End If
     Return this_
 End Function
-Function BasicLayerProcessor__m_add_1__pO(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt) As LongInt
+Function BasicLayerProcessor__m_add_1__pO__xAllBinaryLayer(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt) As LongInt
     Dim l_layerInterface As LongInt = p_layerInterface
-    If jt(jnot(jm_contains_1__hO(BasicLayerProcessor__uget_list(this_), l_layerInterface))) Then
-        jm_add_1__hO(BasicLayerProcessor__uget_list(this_), l_layerInterface)
+    If jt(jnot(jm_contains_1__hO__xAllBinaryLayer(BasicLayerProcessor__uget_list(this_), l_layerInterface))) Then
+        jm_add_1__hO__xAllBinaryLayer(BasicLayerProcessor__uget_list(this_), l_layerInterface)
         If (jexc <> 0) Then
             Return 0
         End If
     End If
     Return 0
 End Function
-Function BasicLayerProcessor__m_process_1__pO(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt) As LongInt
+Function BasicLayerProcessor__m_process_1__pO__xAllBinaryLayerManager(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt) As LongInt
     Dim l_allBinaryLayerManager As LongInt = p_allBinaryLayerManager
     jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(CommonStrings__s_getInstance_0())))
     If (jexc <> 0) Then

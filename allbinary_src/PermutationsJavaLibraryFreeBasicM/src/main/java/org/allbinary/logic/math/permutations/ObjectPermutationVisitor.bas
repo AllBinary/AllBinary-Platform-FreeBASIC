@@ -37,7 +37,7 @@ Function ObjectPermutationVisitor__new_1(ByVal p_data As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function ObjectPermutationVisitor__m_visit_1__pO(ByVal this_ As LongInt, ByVal p_anyType As LongInt) As LongInt
+Function ObjectPermutationVisitor__m_visit_1__pO__xAny(ByVal this_ As LongInt, ByVal p_anyType As LongInt) As LongInt
     Dim l_anyType As LongInt = p_anyType
     jm_delete_2__hII(ObjectPermutationVisitor__uget_stringBuilder(this_), 0, jm_length_0(ObjectPermutationVisitor__uget_stringBuilder(this_)))
     If (jexc <> 0) Then
@@ -50,19 +50,19 @@ Function ObjectPermutationVisitor__m_visit_1__pO(ByVal this_ As LongInt, ByVal p
     Return jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())
     Return 0
 End Function
-Function ObjectPermutationVisitor__m_print_1__pA(ByVal this_ As LongInt, ByVal p_data As LongInt) As LongInt
+Function ObjectPermutationVisitor__m_print_1__pA__xAnyA(ByVal this_ As LongInt, ByVal p_data As LongInt) As LongInt
     Dim l_data As LongInt = p_data
     Dim l_stringBuilder As LongInt = StringMaker__new_0()
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_print_2__hAO(this_, l_data, l_stringBuilder)
+    jm_print_2__hAO__xAnyA_StringMaker(this_, l_data, l_stringBuilder)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function ObjectPermutationVisitor__m_print_2__pAO(ByVal this_ As LongInt, ByVal p_data As LongInt, ByVal p_stringBuilder As LongInt) As LongInt
+Function ObjectPermutationVisitor__m_print_2__pAO__xAnyA_StringMaker(ByVal this_ As LongInt, ByVal p_data As LongInt, ByVal p_stringBuilder As LongInt) As LongInt
     Dim l_data As LongInt = p_data
     Dim l_stringBuilder As LongInt = p_stringBuilder
     Dim l_tsUtil As LongInt = TsUtil__s_getInstance_0()

@@ -59,7 +59,7 @@ Function ColorCacheable__m_getColor_0(ByVal this_ As LongInt) As LongInt
     Return ColorCacheable__uget_color(this_)
     Return 0
 End Function
-Function ColorCacheable__m_setColor_1__pO(ByVal this_ As LongInt, ByVal p_color As LongInt) As LongInt
+Function ColorCacheable__m_setColor_1__pO__xColor(ByVal this_ As LongInt, ByVal p_color As LongInt) As LongInt
     Dim l_color As LongInt = p_color
     ColorCacheable__uset_color(this_, l_color)
     Return 0

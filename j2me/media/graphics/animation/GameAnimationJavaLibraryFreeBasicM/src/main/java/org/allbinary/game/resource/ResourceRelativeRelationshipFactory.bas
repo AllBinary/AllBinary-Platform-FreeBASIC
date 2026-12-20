@@ -72,7 +72,7 @@ Function ResourceRelativeRelationshipFactory__m_getResourceRelativeRelationshipL
     Return l_listCanBeNull
     Return 0
 End Function
-Function ResourceRelativeRelationshipFactory__m_addResourceRelativeRelationship_2__pSO(ByVal this_ As LongInt, ByVal p_resource As LongInt, ByVal p_hardPoint As LongInt) As LongInt
+Function ResourceRelativeRelationshipFactory__m_addResourceRelativeRelationship_2__pSO__xString_RelativeRelationship(ByVal this_ As LongInt, ByVal p_resource As LongInt, ByVal p_hardPoint As LongInt) As LongInt
     Dim l_resource As LongInt = p_resource
     Dim l_hardPoint As LongInt = p_hardPoint
     Dim l_list As LongInt = jm_getResourceRelativeRelationshipList_1__hS(this_, l_resource)
@@ -85,11 +85,11 @@ Function ResourceRelativeRelationshipFactory__m_addResourceRelativeRelationship_
             Return 0
         End If
     End If
-    jm_add_1__hO(l_list, l_hardPoint)
+    jm_add_1__hO__xRelativeRelationship(l_list, l_hardPoint)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_put_2__hSO(ResourceRelativeRelationshipFactory__uget_hashtable(this_), l_resource, l_list)
+    jm_put_2__hSO__xString_BasicArrayList(ResourceRelativeRelationshipFactory__uget_hashtable(this_), l_resource, l_list)
     If (jexc <> 0) Then
         Return 0
     End If

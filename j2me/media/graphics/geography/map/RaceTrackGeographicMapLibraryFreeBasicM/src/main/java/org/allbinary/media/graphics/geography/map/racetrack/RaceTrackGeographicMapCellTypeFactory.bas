@@ -97,7 +97,7 @@ Function RaceTrackGeographicMapCellTypeFactory__m_getEmptyType_0(ByVal this_ As 
     Return jm_getType_0(RaceTrackGeographicMapCellTypeFactory__uget_EMPTY_CELL_TYPE(this_))
     Return 0
 End Function
-Function RaceTrackGeographicMapCellTypeFactory__m_isPath_1__pO(ByVal this_ As LongInt, ByVal p_cellType As LongInt) As LongInt
+Function RaceTrackGeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType(ByVal this_ As LongInt, ByVal p_cellType As LongInt) As LongInt
     Dim l_cellType As LongInt = p_cellType
     If jt(jb((jt(jb((l_cellType <> RaceTrackGeographicMapCellTypeFactory__uget_EMPTY_CELL_TYPE(this_)))) AndAlso jt(jb((l_cellType <> RaceTrackGeographicMapCellTypeFactory__uget_EASY_CELL_TYPE(this_))))))) Then
         Return 1

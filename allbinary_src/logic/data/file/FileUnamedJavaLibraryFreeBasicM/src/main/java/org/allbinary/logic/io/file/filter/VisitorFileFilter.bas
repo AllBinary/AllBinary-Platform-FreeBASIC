@@ -47,22 +47,22 @@ Function VisitorFileFilter__new_1(ByVal p_booleanVisitorInterface As LongInt) As
     End If
     Return this_
 End Function
-Function VisitorFileFilter__m_accept_1__pO(ByVal this_ As LongInt, ByVal p_file As LongInt) As LongInt
+Function VisitorFileFilter__m_accept_1__pO__xFile(ByVal this_ As LongInt, ByVal p_file As LongInt) As LongInt
     Dim l_file As LongInt = p_file
-    Dim l_abFile As LongInt = FileWrapperUtil__s_wrapFile_1__hO(l_file)
+    Dim l_abFile As LongInt = FileWrapperUtil__s_wrapFile_1__hO__xFile(l_file)
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_isFileAcceptable As LongInt = jm_booleanValue_0((jm_visit_1__hO(VisitorFileFilter__uget_booleanVisitorInterface(this_), l_abFile)))
+    Dim l_isFileAcceptable As LongInt = jm_booleanValue_0((jm_visit_1__hO__xAbFile(VisitorFileFilter__uget_booleanVisitorInterface(this_), l_abFile)))
     If (jexc <> 0) Then
         Return 0
     End If
     Return jb((jt(l_isFileAcceptable) OrElse jt(jm_isDirectory_0(l_file))))
     Return 0
 End Function
-Function VisitorFileFilter__m_accept_1__pO(ByVal this_ As LongInt, ByVal p_file As LongInt) As LongInt
+Function VisitorFileFilter__m_accept_1__pO__xAbFile(ByVal this_ As LongInt, ByVal p_file As LongInt) As LongInt
     Dim l_file As LongInt = p_file
-    Dim l_isFileAcceptable As LongInt = jm_booleanValue_0((jm_visit_1__hO(VisitorFileFilter__uget_booleanVisitorInterface(this_), l_file)))
+    Dim l_isFileAcceptable As LongInt = jm_booleanValue_0((jm_visit_1__hO__xAbFile(VisitorFileFilter__uget_booleanVisitorInterface(this_), l_file)))
     If (jexc <> 0) Then
         Return 0
     End If

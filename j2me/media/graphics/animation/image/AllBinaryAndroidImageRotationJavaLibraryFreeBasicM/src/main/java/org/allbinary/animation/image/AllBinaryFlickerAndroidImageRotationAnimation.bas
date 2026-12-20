@@ -75,7 +75,7 @@ Function AllBinaryFlickerAndroidImageRotationAnimation__new_5(ByVal p_originalIm
     End If
     Return this_
 End Function
-Function AllBinaryFlickerAndroidImageRotationAnimation__m_setBasicColorP_1__pO(ByVal this_ As LongInt, ByVal p_basicColor As LongInt) As LongInt
+Function AllBinaryFlickerAndroidImageRotationAnimation__m_setBasicColorP_1__pO__xBasicColor(ByVal this_ As LongInt, ByVal p_basicColor As LongInt) As LongInt
     Dim l_basicColor As LongInt = p_basicColor
     Dim l_changed As LongInt = 0
     If jt(jb((jt(jb((jm_getBasicColorP_0(this_) = 0))) OrElse jt(jb((jm_intValue_0(jm_getBasicColorP_0(this_)) <> jm_intValue_0(l_basicColor))))))) Then
@@ -85,7 +85,7 @@ Function AllBinaryFlickerAndroidImageRotationAnimation__m_setBasicColorP_1__pO(B
         End If
         l_changed = 1
     End If
-    ImageBaseRotationAnimation__m_setBasicColorP_1__hO(this_, l_basicColor)
+    ImageBaseRotationAnimation__m_setBasicColorP_1__hO__xBasicColor(this_, l_basicColor)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -101,9 +101,9 @@ Function AllBinaryFlickerAndroidImageRotationAnimation__m_setBasicColorP_1__pO(B
     End If
     Return 0
 End Function
-Function AllBinaryFlickerAndroidImageRotationAnimation__m_changeBasicColor_1__pO(ByVal this_ As LongInt, ByVal p_basicColor As LongInt) As LongInt
+Function AllBinaryFlickerAndroidImageRotationAnimation__m_changeBasicColor_1__pO__xBasicColor(ByVal this_ As LongInt, ByVal p_basicColor As LongInt) As LongInt
     Dim l_basicColor As LongInt = p_basicColor
-    jm_setBasicColorP_1__hO(this_, l_basicColor)
+    jm_setBasicColorP_1__hO__xBasicColor(this_, l_basicColor)
     If (jexc <> 0) Then
         Return 0
     End If

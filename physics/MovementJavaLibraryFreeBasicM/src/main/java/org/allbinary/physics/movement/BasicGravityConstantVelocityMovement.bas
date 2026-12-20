@@ -50,9 +50,9 @@ Function BasicGravityConstantVelocityMovement__new_1(ByVal p_speedBasicDecimal A
     End If
     Return this_
 End Function
-Function BasicGravityConstantVelocityMovement__m_process_1__pO(ByVal this_ As LongInt, ByVal p_layer As LongInt) As LongInt
+Function BasicGravityConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer(ByVal this_ As LongInt, ByVal p_layer As LongInt) As LongInt
     Dim l_layer As LongInt = p_layer
-    BasicConstantVelocityMovement__m_process_1__hO(this_, l_layer)
+    BasicConstantVelocityMovement__m_process_1__hO__xAllBinaryGameLayer(this_, l_layer)
     If (jexc <> 0) Then
         Return 0
     End If

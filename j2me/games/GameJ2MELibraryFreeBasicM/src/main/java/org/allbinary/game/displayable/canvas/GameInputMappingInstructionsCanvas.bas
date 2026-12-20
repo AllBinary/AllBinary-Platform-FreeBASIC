@@ -104,7 +104,7 @@ Function GameInputMappingInstructionsCanvas__new_2(ByVal p_commandListener As Lo
     End If
     Return this_
 End Function
-Function GameInputMappingInstructionsCanvas__m_initCommands_1__pO(ByVal this_ As LongInt, ByVal p_cmdListener As LongInt) As LongInt
+Function GameInputMappingInstructionsCanvas__m_initCommands_1__pO__xCommandListener(ByVal this_ As LongInt, ByVal p_cmdListener As LongInt) As LongInt
     Dim l_cmdListener As LongInt = p_cmdListener
     jm_removeAllCommands_0(this_)
     If (jexc <> 0) Then
@@ -114,19 +114,19 @@ Function GameInputMappingInstructionsCanvas__m_initCommands_1__pO(ByVal this_ As
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setCommandListener_1__hO(this_, l_cmdListener)
+    jm_setCommandListener_1__hO__xCommandListener(this_, l_cmdListener)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function GameInputMappingInstructionsCanvas__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function GameInputMappingInstructionsCanvas__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
-    jm_process_1__hO(GameInputMappingInstructionsCanvas__uget_myFontProcessor(this_), l_graphics)
+    jm_process_1__hO__xGraphics(GameInputMappingInstructionsCanvas__uget_myFontProcessor(this_), l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_paint_1__hO(GameInputMappingInstructionsCanvas__uget_colorFillPaintable(this_), l_graphics)
+    jm_paint_1__hO__xGraphics(GameInputMappingInstructionsCanvas__uget_colorFillPaintable(this_), l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -150,7 +150,7 @@ Function GameInputMappingInstructionsCanvas__m_paint_1__pO(ByVal this_ As LongIn
     If (jexc <> 0) Then
         Return 0
     End If
-    GameCommandCanvas__m_paint_1__hO(this_, l_graphics)
+    GameCommandCanvas__m_paint_1__hO__xGraphics(this_, l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If

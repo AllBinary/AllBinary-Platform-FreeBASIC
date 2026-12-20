@@ -47,12 +47,12 @@ Function TempHorizontalItemIndexDx__new_1(ByVal p_scrollCurrentSelectionForm As 
     End If
     Return this_
 End Function
-Function TempHorizontalItemIndexDx__m_getDx_4__pIOII(ByVal this_ As LongInt, ByVal p_index As LongInt, ByVal p_item As LongInt, ByVal p_dx As LongInt, ByVal p_dy As LongInt) As LongInt
+Function TempHorizontalItemIndexDx__m_getDx_4__pIOII__xint_ABCustomItem_int_int(ByVal this_ As LongInt, ByVal p_index As LongInt, ByVal p_item As LongInt, ByVal p_dx As LongInt, ByVal p_dy As LongInt) As LongInt
     Dim l_index As LongInt = p_index
     Dim l_item As LongInt = p_item
     Dim l_dx As LongInt = p_dx
     Dim l_dy As LongInt = p_dy
-    Return jm_getXTempHorizontalForm_4__hIOII(TempHorizontalItemIndexDx__uget_scrollCurrentSelectionForm(this_), l_index, l_item, l_dx, l_dy)
+    Return jm_getXTempHorizontalForm_4__hIOII__xint_ABCustomItem_int_int(TempHorizontalItemIndexDx__uget_scrollCurrentSelectionForm(this_), l_index, l_item, l_dx, l_dy)
     Return 0
 End Function
 

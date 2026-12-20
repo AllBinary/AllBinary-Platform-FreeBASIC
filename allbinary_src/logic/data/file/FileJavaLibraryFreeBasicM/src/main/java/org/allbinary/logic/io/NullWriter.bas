@@ -58,7 +58,7 @@ Function NullWriter__m_write_1__pI(ByVal this_ As LongInt, ByVal p_c As LongInt)
     Dim l_c As LongInt = p_c
     Return 0
 End Function
-Function NullWriter__m_write_3__pAII(ByVal this_ As LongInt, ByVal p_cbuf As LongInt, ByVal p_off As LongInt, ByVal p_len As LongInt) As LongInt
+Function NullWriter__m_write_3__pAII__xcharA_int_int(ByVal this_ As LongInt, ByVal p_cbuf As LongInt, ByVal p_off As LongInt, ByVal p_len As LongInt) As LongInt
     Dim l_cbuf As LongInt = p_cbuf
     Dim l_off As LongInt = p_off
     Dim l_len As LongInt = p_len

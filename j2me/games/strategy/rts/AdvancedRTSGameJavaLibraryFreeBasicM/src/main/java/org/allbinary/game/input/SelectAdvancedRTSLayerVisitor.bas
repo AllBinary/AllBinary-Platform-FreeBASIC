@@ -47,7 +47,7 @@ Function SelectAdvancedRTSLayerVisitor__new_1(ByVal p_selectedRTSLayersPlayerGam
     End If
     Return this_
 End Function
-Function SelectAdvancedRTSLayerVisitor__m_visit_1__pO(ByVal this_ As LongInt, ByVal p_anyType As LongInt) As LongInt
+Function SelectAdvancedRTSLayerVisitor__m_visit_1__pO__xAny(ByVal this_ As LongInt, ByVal p_anyType As LongInt) As LongInt
     Dim l_anyType As LongInt = p_anyType
     Dim l_selectedLayer As LongInt = l_anyType
     If jt(jb((jt(jb((l_selectedLayer <> CollidableDestroyableDamageableLayer__s_getNullInstance_0()))) AndAlso jt(jb((jm_getType_0(l_selectedLayer) = BuildingLayer__s_getStaticType_0())))))) Then
@@ -64,12 +64,12 @@ Function SelectAdvancedRTSLayerVisitor__m_visit_1__pO(ByVal this_ As LongInt, By
         Dim l_unitLayer As LongInt = 0
         Scope
             Dim l_index As LongInt = ji((jm_size_0(l_list) - 1))
-            Dim jfirst_N78922 As Boolean = True
+            Dim jfirst_N78937 As Boolean = True
             Do
-                If (Not jfirst_N78922) Then
+                If (Not jfirst_N78937) Then
                     l_index = ji((l_index - 1))
                 End If
-                jfirst_N78922 = False
+                jfirst_N78937 = False
                 If (Not jt(jb((l_index >= 0)))) Then
                     Exit Do
                 End If
@@ -79,11 +79,11 @@ Function SelectAdvancedRTSLayerVisitor__m_visit_1__pO(ByVal this_ As LongInt, By
                 End If
                 If jt(jb((jm_getType_0(l_currentRTSLayer) = UnitLayer__s_getStaticType_0()))) Then
                     l_unitLayer = l_currentRTSLayer
-                    jm_setParentLayer_1__hO(l_unitLayer, l_rtsGameLayer)
+                    jm_setParentLayer_1__hO__xAdvancedRTSGameLayer(l_unitLayer, l_rtsGameLayer)
                     If (jexc <> 0) Then
                         Exit Do
                     End If
-                    jm_set_2__hOO(l_assignWaypointsUtil, l_unitLayer, l_rtsGameLayer)
+                    jm_set_2__hOO__xUnitLayer_AdvancedRTSGameLayer(l_assignWaypointsUtil, l_unitLayer, l_rtsGameLayer)
                     If (jexc <> 0) Then
                         Exit Do
                     End If

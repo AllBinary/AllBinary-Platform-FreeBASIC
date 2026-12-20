@@ -60,9 +60,9 @@ Function RTSGameLayerPositionFinder__new_0() As LongInt
     End If
     Return this_
 End Function
-Function RTSGameLayerPositionFinder__m_getLayerInterface_1__pO(ByVal this_ As LongInt, ByVal p_geographicMapCellPosition As LongInt) As LongInt
+Function RTSGameLayerPositionFinder__m_getLayerInterface_1__pO__xGeographicMapCellPosition(ByVal this_ As LongInt, ByVal p_geographicMapCellPosition As LongInt) As LongInt
     Dim l_geographicMapCellPosition As LongInt = p_geographicMapCellPosition
-    Return jm_getLayerInterface_1__hO(DropCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition)
+    Return jm_getLayerInterface_1__hO__xGeographicMapCellPosition(DropCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition)
     Return 0
 End Function
 

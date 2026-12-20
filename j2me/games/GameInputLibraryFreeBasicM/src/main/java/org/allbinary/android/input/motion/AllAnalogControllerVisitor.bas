@@ -43,7 +43,7 @@ Function AllAnalogControllerVisitor__new_0() As LongInt
     End If
     Return this_
 End Function
-Function AllAnalogControllerVisitor__m_process_2__pOO(ByVal this_ As LongInt, ByVal p_allbinaryLayerManager As LongInt, ByVal p_analogLocationInputProcessor As LongInt) As LongInt
+Function AllAnalogControllerVisitor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInputProcessor(ByVal this_ As LongInt, ByVal p_allbinaryLayerManager As LongInt, ByVal p_analogLocationInputProcessor As LongInt) As LongInt
     Dim l_allbinaryLayerManager As LongInt = p_allbinaryLayerManager
     Dim l_analogLocationInputProcessor As LongInt = p_analogLocationInputProcessor
     Dim l_analogLocationInputList As LongInt = jm_getList_0(AnalogLocationInputFactory__s_getInstance_0())
@@ -66,7 +66,7 @@ Function AllAnalogControllerVisitor__m_process_2__pOO(ByVal this_ As LongInt, By
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_process_2__hOO(l_analogLocationInputProcessor, l_allbinaryLayerManager, l_analogLocationInput)
+            jm_process_2__hOO__xAllBinaryLayerManager_AnalogLocationInput(l_analogLocationInputProcessor, l_allbinaryLayerManager, l_analogLocationInput)
             If (jexc <> 0) Then
                 Exit Do
             End If

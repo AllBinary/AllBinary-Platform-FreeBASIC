@@ -50,20 +50,20 @@ Function KeyValuePersistance__new_1(ByVal p_recordId As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function KeyValuePersistance__m_loadAll_1__pO(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt) As LongInt
+Function KeyValuePersistance__m_loadAll_1__pO__xAbeClientInformationInterface(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt) As LongInt
     Dim l_abeClientInformation As LongInt = p_abeClientInformation
-    jm_loadAllSize_2__hOI(this_, l_abeClientInformation, 1)
+    jm_loadAllSize_2__hOI__xAbeClientInformationInterface_int(this_, l_abeClientInformation, 1)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function KeyValuePersistance__m_loadAllSize_2__pOI(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_size As LongInt) As LongInt
+Function KeyValuePersistance__m_loadAllSize_2__pOI__xAbeClientInformationInterface_int(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_size As LongInt) As LongInt
     Dim l_abeClientInformation As LongInt = p_abeClientInformation
     Dim l_size As LongInt = p_size
     Dim l_recordStore As LongInt = NullRecordStore__sget_NULL_RECORD_STORE()
     Do
-        l_recordStore = RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO(this_, l_abeClientInformation), 1)
+        l_recordStore = RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this_, l_abeClientInformation), 1)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -98,7 +98,7 @@ Function KeyValuePersistance__m_loadAllSize_2__pOI(ByVal this_ As LongInt, ByVal
             If (jexc <> 0) Then
                 Exit Do
             End If
-            l_recordAsBytes = jm_getRecord_2__hOI(KeyValuePersistance__uget_tsUtil(this_), l_recordStore, l_id)
+            l_recordAsBytes = jm_getRecord_2__hOI__xRecordStore_int(KeyValuePersistance__uget_tsUtil(this_), l_recordStore, l_id)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -117,12 +117,12 @@ Function KeyValuePersistance__m_loadAllSize_2__pOI(ByVal this_ As LongInt, ByVal
                 End If
                 Scope
                     Dim l_index As LongInt = 0
-                    Dim jfirst_N72829 As Boolean = True
+                    Dim jfirst_N72872 As Boolean = True
                     Do
-                        If (Not jfirst_N72829) Then
+                        If (Not jfirst_N72872) Then
                             l_index = ji((l_index + 1))
                         End If
-                        jfirst_N72829 = False
+                        jfirst_N72872 = False
                         If (Not jt(jb((l_index < l_size)))) Then
                             Exit Do
                         End If
@@ -147,7 +147,7 @@ Function KeyValuePersistance__m_loadAllSize_2__pOI(ByVal this_ As LongInt, ByVal
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                jm_add_1__hO(KeyValuePersistance__uget_valueList(this_), l_hashtable)
+                jm_add_1__hO__xABHashtable(KeyValuePersistance__uget_valueList(this_), l_hashtable)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -171,7 +171,7 @@ Function KeyValuePersistance__m_loadAllSize_2__pOI(ByVal this_ As LongInt, ByVal
         End If
     End If
     Scope
-        Dim jsave_N71857 As LongInt = jexc
+        Dim jsave_N71900 As LongInt = jexc
         jexc = 0
         If jt(jb((l_recordStore <> 0))) Then
             PreLogUtil__s_put_3__hSOS(jgetf_CLOSING_RECORDSTORE(KeyValuePersistance__uget_persistanceStrings(this_)), this_, jgetf_LOAD_ALL(KeyValuePersistance__uget_persistanceStrings(this_)))
@@ -184,7 +184,7 @@ Function KeyValuePersistance__m_loadAllSize_2__pOI(ByVal this_ As LongInt, ByVal
             End If
         End If
         If (jexc = 0) Then
-            jexc = jsave_N71857
+            jexc = jsave_N71900
         End If
     End Scope
     If (jexc <> 0) Then
@@ -192,16 +192,16 @@ Function KeyValuePersistance__m_loadAllSize_2__pOI(ByVal this_ As LongInt, ByVal
     End If
     Return 0
 End Function
-Function KeyValuePersistance__m_save_2__pOO(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_hashtable As LongInt) As LongInt
+Function KeyValuePersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHashtable(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_hashtable As LongInt) As LongInt
     Dim l_abeClientInformation As LongInt = p_abeClientInformation
     Dim l_hashtable As LongInt = p_hashtable
     Dim l_recordStore As LongInt = NullRecordStore__sget_NULL_RECORD_STORE()
     Do
-        jm_putF_3__hSOS(KeyValuePersistance__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_SAVING(KeyValuePersistance__uget_persistanceStrings(this_))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_hashtable))), this_, jgetf_SAVE(KeyValuePersistance__uget_commonStrings(this_)))
+        jm_putF_3__hSOS(KeyValuePersistance__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_SAVING(KeyValuePersistance__uget_persistanceStrings(this_))), jm_toString_1__hO__xABHashtable(StringUtil__s_getInstance_0(), l_hashtable))), this_, jgetf_SAVE(KeyValuePersistance__uget_commonStrings(this_)))
         If (jexc <> 0) Then
             Exit Do
         End If
-        l_recordStore = RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO(this_, l_abeClientInformation), 1)
+        l_recordStore = RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this_, l_abeClientInformation), 1)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -218,7 +218,7 @@ Function KeyValuePersistance__m_save_2__pOO(ByVal this_ As LongInt, ByVal p_abeC
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_objectArray As LongInt = jm_getKeysAsArray_1__hO(HashtableUtil__s_getInstance_0(), l_hashtable)
+        Dim l_objectArray As LongInt = jm_getKeysAsArray_1__hO__xABHashtable(HashtableUtil__s_getInstance_0(), l_hashtable)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -226,16 +226,16 @@ Function KeyValuePersistance__m_save_2__pOO(ByVal this_ As LongInt, ByVal p_abeC
         Dim l_size As LongInt = jr_alen(l_objectArray)
         Scope
             Dim l_index As LongInt = 0
-            Dim jfirst_N73961 As Boolean = True
+            Dim jfirst_N74004 As Boolean = True
             Do
-                If (Not jfirst_N73961) Then
+                If (Not jfirst_N74004) Then
                     l_index = ji((l_index + 1))
                 End If
-                jfirst_N73961 = False
+                jfirst_N74004 = False
                 If (Not jt(jb((l_index < l_size)))) Then
                     Exit Do
                 End If
-                jm_writeUTF_1__hO(l_outputStream, jr_aget(l_objectArray, l_index))
+                jm_writeUTF_1__hO__xString(l_outputStream, jr_aget(l_objectArray, l_index))
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -247,7 +247,7 @@ Function KeyValuePersistance__m_save_2__pOO(ByVal this_ As LongInt, ByVal p_abeC
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                l_value = jm_get_1__hO(l_hashtable, l_anyType)
+                l_value = jm_get_1__hO__xAny(l_hashtable, l_anyType)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -268,7 +268,7 @@ Function KeyValuePersistance__m_save_2__pOO(ByVal this_ As LongInt, ByVal p_abeC
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_addRecord_3__hAII(l_recordStore, l_savedGameBytes, 0, jr_alen(l_savedGameBytes))
+        jm_addRecord_3__hAII__xbyteA_int_int(l_recordStore, l_savedGameBytes, 0, jr_alen(l_savedGameBytes))
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -283,7 +283,7 @@ Function KeyValuePersistance__m_save_2__pOO(ByVal this_ As LongInt, ByVal p_abeC
         End If
     End If
     Scope
-        Dim jsave_N73302 As LongInt = jexc
+        Dim jsave_N73345 As LongInt = jexc
         jexc = 0
         If jt(jb((l_recordStore <> 0))) Then
             PreLogUtil__s_put_3__hSOS(jgetf_CLOSING_RECORDSTORE(KeyValuePersistance__uget_persistanceStrings(this_)), this_, jgetf_SAVE(KeyValuePersistance__uget_commonStrings(this_)))
@@ -296,7 +296,7 @@ Function KeyValuePersistance__m_save_2__pOO(ByVal this_ As LongInt, ByVal p_abeC
             End If
         End If
         If (jexc = 0) Then
-            jexc = jsave_N73302
+            jexc = jsave_N73345
         End If
     End Scope
     If (jexc <> 0) Then

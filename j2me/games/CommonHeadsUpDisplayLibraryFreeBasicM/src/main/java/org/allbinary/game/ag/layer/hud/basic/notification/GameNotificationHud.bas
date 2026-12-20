@@ -68,7 +68,7 @@ Function GameNotificationHud__new_4(ByVal p_location As LongInt, ByVal p_directi
     End If
     Return this_
 End Function
-Function GameNotificationHud__m_onEvent_1__pO(ByVal this_ As LongInt, ByVal p_eventObject As LongInt) As LongInt
+Function GameNotificationHud__m_onEvent_1__pO__xAllBinaryEventObject(ByVal this_ As LongInt, ByVal p_eventObject As LongInt) As LongInt
     Dim l_eventObject As LongInt = p_eventObject
     ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this_)
     If (jexc <> 0) Then
@@ -76,7 +76,7 @@ Function GameNotificationHud__m_onEvent_1__pO(ByVal this_ As LongInt, ByVal p_ev
     End If
     Return 0
 End Function
-Function GameNotificationHud__m_onGameNotificationEvent_1__pO(ByVal this_ As LongInt, ByVal p_gameNotificationEvent As LongInt) As LongInt
+Function GameNotificationHud__m_onGameNotificationEvent_1__pO__xGameNotificationEvent(ByVal this_ As LongInt, ByVal p_gameNotificationEvent As LongInt) As LongInt
     Dim l_gameNotificationEvent As LongInt = p_gameNotificationEvent
     If jt(jb((GameNotificationHud__uget_lastGameNotificationEvent(this_) <> l_gameNotificationEvent))) Then
         GameNotificationHud__uset_lastGameNotificationEvent(this_, l_gameNotificationEvent)
@@ -91,7 +91,7 @@ Function GameNotificationHud__m_onGameNotificationEvent_1__pO(ByVal this_ As Lon
     End If
     Return 0
 End Function
-Function GameNotificationHud__m_add_4__pSOOO(ByVal this_ As LongInt, ByVal p_string As LongInt, ByVal p_seconds As LongInt, ByVal p_basicColor As LongInt, ByVal p_permanent As LongInt) As LongInt
+Function GameNotificationHud__m_add_4__pSOOO__xString_Integer_BasicColor_Boolean(ByVal this_ As LongInt, ByVal p_string As LongInt, ByVal p_seconds As LongInt, ByVal p_basicColor As LongInt, ByVal p_permanent As LongInt) As LongInt
     Dim l_string As LongInt = p_string
     Dim l_seconds As LongInt = p_seconds
     Dim l_basicColor As LongInt = p_basicColor
@@ -101,7 +101,7 @@ End Function
 Function GameNotificationHud__m_processTick_0(ByVal this_ As LongInt) As LongInt
     Return 0
 End Function
-Function GameNotificationHud__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function GameNotificationHud__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Return 0
 End Function

@@ -43,7 +43,7 @@ Function TransformInfoPropertiesDocument__init_1(ByVal this_ As LongInt, ByVal p
     If (jexc <> 0) Then
         Return 0
     End If
-    TransformInfoPropertiesDocument__uset_document(this_, DomDocumentFileHelper__s_createDocument_1__hO(l_xmlFile))
+    TransformInfoPropertiesDocument__uset_document(this_, DomDocumentFileHelper__s_createDocument_1__hO__xAbFile(l_xmlFile))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -72,7 +72,7 @@ Function TransformInfoPropertiesDocument__m_toTransformInfoPropertiesHashMap_0(B
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_transformInfoNodeVector As LongInt = DomSearchHelper__s_getAllNodes_2__hSO(jgetf_NAME(TransformInfoData__s_getInstance_0()), l_transformInfosChildNodeList)
+        Dim l_transformInfoNodeVector As LongInt = DomSearchHelper__s_getAllNodes_2__hSO__xString_NodeList(jgetf_NAME(TransformInfoData__s_getInstance_0()), l_transformInfosChildNodeList)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -90,12 +90,12 @@ Function TransformInfoPropertiesDocument__m_toTransformInfoPropertiesHashMap_0(B
         Dim l_transformInfoProperties As LongInt = 0
         Scope
             Dim l_index As LongInt = 0
-            Dim jfirst_N71845 As Boolean = True
+            Dim jfirst_N73143 As Boolean = True
             Do
-                If (Not jfirst_N71845) Then
+                If (Not jfirst_N73143) Then
                     l_index = ji((l_index + 1))
                 End If
-                jfirst_N71845 = False
+                jfirst_N73143 = False
                 If (Not jt(jb((l_index < l_size)))) Then
                     Exit Do
                 End If
@@ -103,11 +103,11 @@ Function TransformInfoPropertiesDocument__m_toTransformInfoPropertiesHashMap_0(B
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                l_transformInfoProperties = jm_getInstance_1__hO(TransformInfoPropertiesFactory__s_getInstance_0(), l_node)
+                l_transformInfoProperties = jm_getInstance_1__hO__xNode(TransformInfoPropertiesFactory__s_getInstance_0(), l_node)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                jm_put_2__hSO(l_transformInfoPropertiesHashMap, jm_getName_0(l_transformInfoProperties), l_transformInfoProperties)
+                jm_put_2__hSO__xString_TransformInfoProperties(l_transformInfoPropertiesHashMap, jm_getName_0(l_transformInfoProperties), l_transformInfoProperties)
                 If (jexc <> 0) Then
                     Exit Do
                 End If

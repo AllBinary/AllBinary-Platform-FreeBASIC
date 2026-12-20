@@ -69,11 +69,11 @@ Function VirtualKeyboardEventHandler__s_getInstance_0() As LongInt
     Return VirtualKeyboardEventHandler__sget_gameKeyEventHandler()
     Return 0
 End Function
-Function VirtualKeyboardEventHandler__m_process_2__pOO(ByVal this_ As LongInt, ByVal p_eventObject As LongInt, ByVal p_eventListenerInterface As LongInt) As LongInt
+Function VirtualKeyboardEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface(ByVal this_ As LongInt, ByVal p_eventObject As LongInt, ByVal p_eventListenerInterface As LongInt) As LongInt
     Dim l_eventObject As LongInt = p_eventObject
     Dim l_eventListenerInterface As LongInt = p_eventListenerInterface
     Dim l_virtualKeyboardEventListenerInterface As LongInt = l_eventListenerInterface
-    jm_onVirtualKeyboardEvent_1__hO(l_virtualKeyboardEventListenerInterface, l_eventObject)
+    jm_onVirtualKeyboardEvent_1__hO__xVirtualKeyboardEvent(l_virtualKeyboardEventListenerInterface, l_eventObject)
     If (jexc <> 0) Then
         Return 0
     End If

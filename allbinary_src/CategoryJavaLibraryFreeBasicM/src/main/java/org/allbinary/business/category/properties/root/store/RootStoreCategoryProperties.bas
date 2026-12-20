@@ -121,7 +121,7 @@ Function RootStoreCategoryProperties__init_b_2(ByVal this_ As LongInt, ByVal p_t
     End If
     RootStoreCategoryProperties__initFields(this_)
     RootStoreCategoryProperties__uset_transformInfoInterface(this_, l_transformInfoInterface)
-    Dim l_categoryPath As LongInt = CategoryUtil__s_getNameFromNode_1__hO(l_node)
+    Dim l_categoryPath As LongInt = CategoryUtil__s_getNameFromNode_1__hO__xNode(l_node)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -224,7 +224,7 @@ Function RootStoreCategoryProperties__m_initPath_0(ByVal this_ As LongInt) As Lo
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setRootFilePath_1__hO(this_, AbPath__new_2(jr_concat(URLGLOBALS__s_getMainPath_0(), l_postPath), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())))
+    jm_setRootFilePath_1__hO__xAbPath(this_, AbPath__new_2(jr_concat(URLGLOBALS__s_getMainPath_0(), l_postPath), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -242,12 +242,12 @@ Function RootStoreCategoryProperties__m_getKey_0(ByVal this_ As LongInt) As Long
     Return jm_getValue_0(this_)
     Return 0
 End Function
-Function RootStoreCategoryProperties__m_setPath_1__pO(ByVal this_ As LongInt, ByVal p_path As LongInt) As LongInt
+Function RootStoreCategoryProperties__m_setPath_1__pO__xAbPath(ByVal this_ As LongInt, ByVal p_path As LongInt) As LongInt
     Dim l_path As LongInt = p_path
     RootStoreCategoryProperties__uset_abPath(this_, l_path)
     Return 0
 End Function
-Function RootStoreCategoryProperties__m_setRootFilePath_1__pO(ByVal this_ As LongInt, ByVal p_value As LongInt) As LongInt
+Function RootStoreCategoryProperties__m_setRootFilePath_1__pO__xAbPath(ByVal this_ As LongInt, ByVal p_value As LongInt) As LongInt
     Dim l_value As LongInt = p_value
     RootStoreCategoryProperties__uset_fileAbPath(this_, l_value)
     Return 0
@@ -264,7 +264,7 @@ Function RootStoreCategoryProperties__m_getWebAppPath_0(ByVal this_ As LongInt) 
     Return RootStoreCategoryProperties__uget_webAppAbPath(this_)
     Return 0
 End Function
-Function RootStoreCategoryProperties__m_getPath_1__pO(ByVal this_ As LongInt, ByVal p_categoryHierarchyInterface As LongInt) As LongInt
+Function RootStoreCategoryProperties__m_getPath_1__pO__xCategoryHierarchyInterface(ByVal this_ As LongInt, ByVal p_categoryHierarchyInterface As LongInt) As LongInt
     Dim l_categoryHierarchyInterface As LongInt = p_categoryHierarchyInterface
     Return RootStoreCategoryProperties__uget_abPath(this_)
     Return 0
@@ -310,7 +310,7 @@ Function RootStoreCategoryProperties__m_toValidationInfoDoc_0(ByVal this_ As Lon
     Return 0
     Return 0
 End Function
-Function RootStoreCategoryProperties__m_toValidationInfoNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function RootStoreCategoryProperties__m_toValidationInfoNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Return 0
     Return 0

@@ -67,10 +67,10 @@ Function TransformInfoEntity__new_3(ByVal p_transformInfoObjectConfigGeneratorFa
     End If
     Return this_
 End Function
-Function TransformInfoEntity__m_insert_1__pO(ByVal this_ As LongInt, ByVal p_values As LongInt) As LongInt
+Function TransformInfoEntity__m_insert_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_values As LongInt) As LongInt
     Dim l_values As LongInt = p_values
     Do
-        AbSqlBean__m_insert_1__hO(this_, l_values)
+        AbSqlBean__m_insert_1__hO__xBasicArrayList(this_, l_values)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -127,7 +127,7 @@ Function TransformInfoEntity__m_delete_1__pS(ByVal this_ As LongInt, ByVal p_val
     End If
     Return 0
 End Function
-Function TransformInfoEntity__m_get_3__pSOO(ByVal this_ As LongInt, ByVal p_name As LongInt, ByVal p_propertiesHashMap As LongInt, ByVal p_pageContext As LongInt) As LongInt
+Function TransformInfoEntity__m_get_3__pSOO__xString_HashMap_PageContext(ByVal this_ As LongInt, ByVal p_name As LongInt, ByVal p_propertiesHashMap As LongInt, ByVal p_pageContext As LongInt) As LongInt
     Dim l_name As LongInt = p_name
     Dim l_propertiesHashMap As LongInt = p_propertiesHashMap
     Dim l_pageContext As LongInt = p_pageContext
@@ -143,7 +143,7 @@ Function TransformInfoEntity__m_get_3__pSOO(ByVal this_ As LongInt, ByVal p_name
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_hashMap As LongInt = AbSqlBean__m_getRow_1__hO(this_, l_keysAndValues)
+    Dim l_hashMap As LongInt = AbSqlBean__m_getRow_1__hO__xHashMap(this_, l_keysAndValues)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -154,7 +154,7 @@ Function TransformInfoEntity__m_get_3__pSOO(ByVal this_ As LongInt, ByVal p_name
         End If
         If jt(jb((l_anyType <> 0))) Then
             Dim l_string As LongInt = l_anyType
-            jm_put_2__hSO(l_hashMap, jgetf_OBJECTCONFIG(l_transformInfoData), jr_newString1(Encoder__s_decode_1__hS(l_string)))
+            jm_put_2__hSO__xString_String(l_hashMap, jgetf_OBJECTCONFIG(l_transformInfoData), jr_newString1(Encoder__s_decode_1__hS(l_string)))
             If (jexc <> 0) Then
                 Return 0
             End If
@@ -165,12 +165,12 @@ Function TransformInfoEntity__m_get_3__pSOO(ByVal this_ As LongInt, ByVal p_name
         End If
         If jt(jb((l_objectData <> 0))) Then
             Dim l_string As LongInt = l_objectData
-            jm_put_2__hSO(l_hashMap, jgetf_DATA(l_transformInfoData), jr_newString1(Encoder__s_decode_1__hS(l_string)))
+            jm_put_2__hSO__xString_String(l_hashMap, jgetf_DATA(l_transformInfoData), jr_newString1(Encoder__s_decode_1__hS(l_string)))
             If (jexc <> 0) Then
                 Return 0
             End If
         End If
-        Return jm_getInstance_3__hOOO(TransformInfoEntity__uget_transformInfoFactoryInterface(this_), l_hashMap, l_propertiesHashMap, l_pageContext)
+        Return jm_getInstance_3__hOOO__xHashMap_HashMap_PageContext(TransformInfoEntity__uget_transformInfoFactoryInterface(this_), l_hashMap, l_propertiesHashMap, l_pageContext)
     Else
         Return 0
     End If
@@ -192,12 +192,12 @@ Function TransformInfoEntity__m_getObjectConfigs_1__pS(ByVal this_ As LongInt, B
     End If
     Scope
         Dim l_i As LongInt = 0
-        Dim jfirst_N76768 As Boolean = True
+        Dim jfirst_N76870 As Boolean = True
         Do
-            If (Not jfirst_N76768) Then
+            If (Not jfirst_N76870) Then
                 l_i = ji((l_i + 1))
             End If
-            jfirst_N76768 = False
+            jfirst_N76870 = False
             If (Not jt(jb((l_i < l_size)))) Then
                 Exit Do
             End If
@@ -237,12 +237,12 @@ Function TransformInfoEntity__m_getNames_1__pS(ByVal this_ As LongInt, ByVal p_s
     End If
     Scope
         Dim l_i As LongInt = 0
-        Dim jfirst_N77317 As Boolean = True
+        Dim jfirst_N77419 As Boolean = True
         Do
-            If (Not jfirst_N77317) Then
+            If (Not jfirst_N77419) Then
                 l_i = ji((l_i + 1))
             End If
-            jfirst_N77317 = False
+            jfirst_N77419 = False
             If (Not jt(jb((l_i < l_size)))) Then
                 Exit Do
             End If
@@ -394,9 +394,9 @@ Function TransformInfoEntity__m_createTable_0(ByVal this_ As LongInt) As LongInt
     Return AbSqlBean__m_createTable_1__hO(this_, jm_createTableStatement_0(this_))
     Return 0
 End Function
-Function TransformInfoEntity__m_update_1__pO(ByVal this_ As LongInt, ByVal p_updatedValues As LongInt) As LongInt
+Function TransformInfoEntity__m_update_1__pO__xHashMap(ByVal this_ As LongInt, ByVal p_updatedValues As LongInt) As LongInt
     Dim l_updatedValues As LongInt = p_updatedValues
-    AbSqlBean__m_updateWhere_3__hSOO(this_, jgetf_NAME(TransformInfoData__s_getInstance_0()), jm_get_1__hS(l_updatedValues, jgetf_NAME(TransformInfoData__s_getInstance_0())), l_updatedValues)
+    AbSqlBean__m_updateWhere_3__hSOO__xString_String_HashMap(this_, jgetf_NAME(TransformInfoData__s_getInstance_0()), jm_get_1__hS(l_updatedValues, jgetf_NAME(TransformInfoData__s_getInstance_0())), l_updatedValues)
     If (jexc <> 0) Then
         Return 0
     End If

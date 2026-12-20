@@ -109,7 +109,7 @@ Function InventoryItemView__m_getFormData_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    If jt(jm_isValid_1__hO(HttpFileUploadUtil__s_getInstance_0(), l_imageFileItemObject)) Then
+    If jt(jm_isValid_1__hO__xAny(HttpFileUploadUtil__s_getInstance_0(), l_imageFileItemObject)) Then
         Dim l_fileItem As LongInt = l_imageFileItemObject
         If jt(jb((jt(jb((l_fileItem <> 0))) AndAlso jt(jb((jm_getSize_0(l_fileItem) > 1)))))) Then
             InventoryItemView__uset_imageFileName(this_, jm_generateFileName_1__hS(HttpRequestUtil__s_getInstance_0(), jm_getName_0(l_fileItem)))
@@ -178,12 +178,12 @@ Function InventoryItemView__m_addDomNodeInterfaces_0(ByVal this_ As LongInt) As 
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N76517 As Boolean = True
+        Dim jfirst_N76619 As Boolean = True
         Do
-            If (Not jfirst_N76517) Then
+            If (Not jfirst_N76619) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N76517 = False
+            jfirst_N76619 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -191,7 +191,7 @@ Function InventoryItemView__m_addDomNodeInterfaces_0(ByVal this_ As LongInt) As 
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_add_1__hO(l_vector, DownloadableItemView__new_1(l_downloadableItem))
+            jm_add_1__hO__xDownloadableItemView(l_vector, DownloadableItemView__new_1(l_downloadableItem))
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -200,7 +200,7 @@ Function InventoryItemView__m_addDomNodeInterfaces_0(ByVal this_ As LongInt) As 
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addDomNodeInterface_1__hO(this_, BasicItemView__new_2(InventoryItemView__uget_itemInterface(this_), l_vector))
+    jm_addDomNodeInterface_1__hO__xBasicItemView(this_, BasicItemView__new_2(InventoryItemView__uget_itemInterface(this_), l_vector))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -250,12 +250,12 @@ Function InventoryItemView__m_processImageFiles_0(ByVal this_ As LongInt) As Lon
     Dim l_size As LongInt = jr_alen(l_fieldNameArray)
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N77216 As Boolean = True
+        Dim jfirst_N77318 As Boolean = True
         Do
-            If (Not jfirst_N77216) Then
+            If (Not jfirst_N77318) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N77216 = False
+            jfirst_N77318 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -288,7 +288,7 @@ Function InventoryItemView__m_processImageFiles_0(ByVal this_ As LongInt) As Lon
     End If
     Return 0
 End Function
-Function InventoryItemView__m_setRequestHashMap_1__pO(ByVal this_ As LongInt, ByVal p_requestHashMap As LongInt) As LongInt
+Function InventoryItemView__m_setRequestHashMap_1__pO__xHashMap(ByVal this_ As LongInt, ByVal p_requestHashMap As LongInt) As LongInt
     Dim l_requestHashMap As LongInt = p_requestHashMap
     InventoryItemView__uset_requestHashMap(this_, l_requestHashMap)
     Return 0

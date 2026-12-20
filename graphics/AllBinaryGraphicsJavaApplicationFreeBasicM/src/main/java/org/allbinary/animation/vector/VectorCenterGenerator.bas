@@ -77,7 +77,7 @@ Function VectorCenterGenerator__new_0() As LongInt
     End If
     Return this_
 End Function
-Function VectorCenterGenerator__m_calculate_1__pO(ByVal this_ As LongInt, ByVal p_hashMap As LongInt) As LongInt
+Function VectorCenterGenerator__m_calculate_1__pO__xHashMap(ByVal this_ As LongInt, ByVal p_hashMap As LongInt) As LongInt
     Dim l_hashMap As LongInt = p_hashMap
     Dim l_graphicItemArray As LongInt = jm_toArray_0(jm_keySet_0(l_hashMap))
     If (jexc <> 0) Then
@@ -86,12 +86,12 @@ Function VectorCenterGenerator__m_calculate_1__pO(ByVal this_ As LongInt, ByVal 
     Dim l_size As LongInt = jr_alen(l_graphicItemArray)
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N69946 As Boolean = True
+        Dim jfirst_N70048 As Boolean = True
         Do
-            If (Not jfirst_N69946) Then
+            If (Not jfirst_N70048) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N69946 = False
+            jfirst_N70048 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -157,9 +157,9 @@ Function VectorCenterGenerator__m_calculate_1__pO(ByVal this_ As LongInt, ByVal 
     VectorCenterGenerator__uset_dy(this_, ji((l_middle - l_currentMiddleY)))
     Return 0
 End Function
-Function VectorCenterGenerator__m_transform_1__pO(ByVal this_ As LongInt, ByVal p_hashMap As LongInt) As LongInt
+Function VectorCenterGenerator__m_transform_1__pO__xHashMap(ByVal this_ As LongInt, ByVal p_hashMap As LongInt) As LongInt
     Dim l_hashMap As LongInt = p_hashMap
-    jm_calculate_1__hO(this_, l_hashMap)
+    jm_calculate_1__hO__xHashMap(this_, l_hashMap)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -174,12 +174,12 @@ Function VectorCenterGenerator__m_transform_1__pO(ByVal this_ As LongInt, ByVal 
     Dim l_size As LongInt = jr_alen(l_graphicItemArray)
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N71412 As Boolean = True
+        Dim jfirst_N71514 As Boolean = True
         Do
-            If (Not jfirst_N71412) Then
+            If (Not jfirst_N71514) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N71412 = False
+            jfirst_N71514 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -195,11 +195,11 @@ Function VectorCenterGenerator__m_transform_1__pO(ByVal this_ As LongInt, ByVal 
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_addPoints_1__hO(l_newPoints, l_list)
+            jm_addPoints_1__hO__xBasicArrayList(l_newPoints, l_list)
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_setPointsInterface_1__hO(l_item, l_newPoints)
+            jm_setPointsInterface_1__hO__xPoints(l_item, l_newPoints)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -210,7 +210,7 @@ Function VectorCenterGenerator__m_transform_1__pO(ByVal this_ As LongInt, ByVal 
     End If
     Return 0
 End Function
-Function VectorCenterGenerator__m_getInstance_1__pO(ByVal this_ As LongInt, ByVal p_pointVector As LongInt) As LongInt
+Function VectorCenterGenerator__m_getInstance_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_pointVector As LongInt) As LongInt
     Dim l_pointVector As LongInt = p_pointVector
     Do
         Dim l_size As LongInt = jm_size_0(l_pointVector)
@@ -219,12 +219,12 @@ Function VectorCenterGenerator__m_getInstance_1__pO(ByVal this_ As LongInt, ByVa
         End If
         Scope
             Dim l_index As LongInt = 0
-            Dim jfirst_N71861 As Boolean = True
+            Dim jfirst_N71963 As Boolean = True
             Do
-                If (Not jfirst_N71861) Then
+                If (Not jfirst_N71963) Then
                     l_index = ji((l_index + 1))
                 End If
-                jfirst_N71861 = False
+                jfirst_N71963 = False
                 If (Not jt(jb((l_index < l_size)))) Then
                     Exit Do
                 End If

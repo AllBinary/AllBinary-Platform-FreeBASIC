@@ -80,7 +80,7 @@ Function AnimationFactorySpriteScaleUtil__s_getInstance_0() As LongInt
     Return AnimationFactorySpriteScaleUtil__sget_instance()
     Return 0
 End Function
-Function AnimationFactorySpriteScaleUtil__m_createImage_5__pOIIII(ByVal this_ As LongInt, ByVal p_image As LongInt, ByVal p_width As LongInt, ByVal p_height As LongInt, ByVal p_scaleWidth As LongInt, ByVal p_scaleHeight As LongInt) As LongInt
+Function AnimationFactorySpriteScaleUtil__m_createImage_5__pOIIII__xImage_int_int_int_int(ByVal this_ As LongInt, ByVal p_image As LongInt, ByVal p_width As LongInt, ByVal p_height As LongInt, ByVal p_scaleWidth As LongInt, ByVal p_scaleHeight As LongInt) As LongInt
     Dim l_image As LongInt = p_image
     Dim l_width As LongInt = p_width
     Dim l_height As LongInt = p_height
@@ -96,16 +96,16 @@ Function AnimationFactorySpriteScaleUtil__m_createImage_5__pOIIII(ByVal this_ As
         Dim l_scaleX As LongInt = jd2f(jd((jf((jd2f(jl2d(l_scaleWidth)))) / jf((jd2f(jl2d(l_width)))))))
         Dim l_scaleY As LongInt = jd2f(jd((jf((jd2f(jl2d(l_scaleHeight)))) / jf((jd2f(jl2d(l_height)))))))
         If jt(jb((jt((jb((jt(jb((jf(l_scaleX) = jf(jd(1.0))))) AndAlso jt(jb((jf(l_scaleY) = jf(jd(1.0))))))))) OrElse jt((jb((jt(jb((jf(l_scaleX) = jf(jd(0.0))))) OrElse jt(jb((jf(l_scaleY) = jf(jd(0.0)))))))))))) Then
-            l_scaledImage = jm_addImage_1__hO(AnimationFactorySpriteScaleUtil__uget_openGLUtil(this_), l_image)
+            l_scaledImage = jm_addImage_1__hO__xImage(AnimationFactorySpriteScaleUtil__uget_openGLUtil(this_), l_image)
             If (jexc <> 0) Then
                 Return 0
             End If
-            l_sprite = jm_createSprite_3__hOII(l_spriteFactory, l_scaledImage, l_width, l_height)
+            l_sprite = jm_createSprite_3__hOII__xImage_int_int(l_spriteFactory, l_scaledImage, l_width, l_height)
             If (jexc <> 0) Then
                 Return 0
             End If
         Else
-            If jt(jm_isCustomScaling_1__hO(AnimationFactorySpriteScaleUtil__uget_openGLESImageExclusionUtil(this_), l_image)) Then
+            If jt(jm_isCustomScaling_1__hO__xImage(AnimationFactorySpriteScaleUtil__uget_openGLESImageExclusionUtil(this_), l_image)) Then
                 Dim l_width2 As LongInt = jm_round_1__hD(AnimationFactorySpriteScaleUtil__uget_j2seMath(this_), jd2f(jd((jf(jd2f(jl2d((l_scaleWidth)))) - jf(jd(0.5))))))
                 If (jexc <> 0) Then
                     Return 0
@@ -131,17 +131,17 @@ Function AnimationFactorySpriteScaleUtil__m_createImage_5__pOIIII(ByVal this_ As
             If (jexc <> 0) Then
                 Return 0
             End If
-            l_sprite = jm_createSprite_3__hOII(l_spriteFactory, l_scaledImage, jr_d2i((jd2f(jd((jf(jd2f(jl2d(l_width))) * jf(l_scaleX)))))), jr_d2i((jd2f(jd((jf(jd2f(jl2d(l_height))) * jf(l_scaleY)))))))
+            l_sprite = jm_createSprite_3__hOII__xImage_int_int(l_spriteFactory, l_scaledImage, jr_d2i((jd2f(jd((jf(jd2f(jl2d(l_width))) * jf(l_scaleX)))))), jr_d2i((jd2f(jd((jf(jd2f(jl2d(l_height))) * jf(l_scaleY)))))))
             If (jexc <> 0) Then
                 Return 0
             End If
         End If
     Else
-        l_scaledImage = jm_addImage_1__hO(AnimationFactorySpriteScaleUtil__uget_openGLUtil(this_), l_image)
+        l_scaledImage = jm_addImage_1__hO__xImage(AnimationFactorySpriteScaleUtil__uget_openGLUtil(this_), l_image)
         If (jexc <> 0) Then
             Return 0
         End If
-        l_sprite = jm_createSprite_3__hOII(l_spriteFactory, l_scaledImage, l_width, l_height)
+        l_sprite = jm_createSprite_3__hOII__xImage_int_int(l_spriteFactory, l_scaledImage, l_width, l_height)
         If (jexc <> 0) Then
             Return 0
         End If

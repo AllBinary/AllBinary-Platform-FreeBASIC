@@ -55,7 +55,7 @@ Function Rectangle__m_getPoint_0(ByVal this_ As LongInt) As LongInt
     Return Rectangle__uget_point(this_)
     Return 0
 End Function
-Function Rectangle__m_setPoint_1__pO(ByVal this_ As LongInt, ByVal p_point As LongInt) As LongInt
+Function Rectangle__m_setPoint_1__pO__xGPoint(ByVal this_ As LongInt, ByVal p_point As LongInt) As LongInt
     Dim l_point As LongInt = p_point
     Rectangle__uset_point(this_, l_point)
     Return 0

@@ -151,7 +151,7 @@ Function StaticPagesRequestHelper__m_generateStaticPages_0(ByVal this_ As LongIn
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_success As LongInt = jm_generateAll_1__hS(ProductListingFactory__s_getInstance_1__hO(l_searchRequest), StaticPagesRequestHelper__uget_storeName(this_))
+        Dim l_success As LongInt = jm_generateAll_1__hS(ProductListingFactory__s_getInstance_1__hO__xSearchRequest(l_searchRequest), StaticPagesRequestHelper__uget_storeName(this_))
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -199,7 +199,7 @@ Function StaticPagesRequestHelper__m_makePublic_0(ByVal this_ As LongInt) As Lon
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_copy_2__hOO(FileUtil__s_getInstance_0(), l_fromAbPath, l_toAbPath)
+        jm_copy_2__hOO__xAbPath_AbPath(FileUtil__s_getInstance_0(), l_fromAbPath, l_toAbPath)
         If (jexc <> 0) Then
             Exit Do
         End If

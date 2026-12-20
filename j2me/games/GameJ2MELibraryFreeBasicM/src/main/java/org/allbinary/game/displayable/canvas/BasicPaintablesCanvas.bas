@@ -54,9 +54,9 @@ Function BasicPaintablesCanvas__new_4(ByVal p_cmdListener As LongInt, ByVal p_na
     End If
     Return this_
 End Function
-Function BasicPaintablesCanvas__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function BasicPaintablesCanvas__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
-    jm_paint_1__hO(BasicPaintablesCanvas__uget_colorFillPaintable(this_), l_graphics)
+    jm_paint_1__hO__xGraphics(BasicPaintablesCanvas__uget_colorFillPaintable(this_), l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -66,16 +66,16 @@ Function BasicPaintablesCanvas__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_gr
     End If
     Scope
         Dim l_index As LongInt = ji((jr_alen(BasicPaintablesCanvas__uget_paintableArray(this_)) - 1))
-        Dim jfirst_N78999 As Boolean = True
+        Dim jfirst_N79104 As Boolean = True
         Do
-            If (Not jfirst_N78999) Then
+            If (Not jfirst_N79104) Then
                 l_index = ji((l_index - 1))
             End If
-            jfirst_N78999 = False
+            jfirst_N79104 = False
             If (Not jt(jb((l_index >= 0)))) Then
                 Exit Do
             End If
-            jm_paint_1__hO(jr_aget(BasicPaintablesCanvas__uget_paintableArray(this_), l_index), l_graphics)
+            jm_paint_1__hO__xGraphics(jr_aget(BasicPaintablesCanvas__uget_paintableArray(this_), l_index), l_graphics)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -84,7 +84,7 @@ Function BasicPaintablesCanvas__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_gr
     If (jexc <> 0) Then
         Return 0
     End If
-    GameCommandCanvas__m_paint_1__hO(this_, l_graphics)
+    GameCommandCanvas__m_paint_1__hO__xGraphics(this_, l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If

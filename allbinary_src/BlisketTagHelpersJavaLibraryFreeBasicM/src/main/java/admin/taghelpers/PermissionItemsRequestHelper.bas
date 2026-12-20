@@ -236,7 +236,7 @@ Function PermissionItemsRequestHelper__m_insert_0(ByVal this_ As LongInt) As Lon
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_insert_1__hO(jm_getPermissionItemsEntityInstance_0(PermissionItemsEntityFactory__s_getInstance_0()), l_values)
+        jm_insert_1__hO__xBasicArrayList(jm_getPermissionItemsEntityInstance_0(PermissionItemsEntityFactory__s_getInstance_0()), l_values)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -307,7 +307,7 @@ Function PermissionItemsRequestHelper__m_update_0(ByVal this_ As LongInt) As Lon
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_update_1__hO(jm_getPermissionItemsEntityInstance_0(PermissionItemsEntityFactory__s_getInstance_0()), l_values)
+        jm_update_1__hO__xHashMap(jm_getPermissionItemsEntityInstance_0(PermissionItemsEntityFactory__s_getInstance_0()), l_values)
         If (jexc <> 0) Then
             Exit Do
         End If

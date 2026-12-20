@@ -58,7 +58,7 @@ Function XmlRpcRemoteLicenseRegistrationClient__new_1(ByVal p_clientInfo As Long
     End If
     Return this_
 End Function
-Function XmlRpcRemoteLicenseRegistrationClient__m_get_2__pOO(ByVal this_ As LongInt, ByVal p_anyType As LongInt, ByVal p_cryptInterface As LongInt) As LongInt
+Function XmlRpcRemoteLicenseRegistrationClient__m_get_2__pOO__xAny_CryptInterface(ByVal this_ As LongInt, ByVal p_anyType As LongInt, ByVal p_cryptInterface As LongInt) As LongInt
     Dim l_anyType As LongInt = p_anyType
     Dim l_cryptInterface As LongInt = p_cryptInterface
     Do
@@ -110,7 +110,7 @@ Function XmlRpcRemoteLicenseRegistrationClient__m_get_2__pOO(ByVal this_ As Long
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_setClient_1__hO(this_, l_xmlRpcClient)
+        jm_setClient_1__hO__xXmlRpcClient(this_, l_xmlRpcClient)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -123,7 +123,7 @@ Function XmlRpcRemoteLicenseRegistrationClient__m_get_2__pOO(ByVal this_ As Long
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_add_1__hO(l_param, l_hashtable)
+        jm_add_1__hO__xABHashtable(l_param, l_hashtable)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -147,7 +147,7 @@ Function XmlRpcRemoteLicenseRegistrationClient__m_get_2__pOO(ByVal this_ As Long
             Return 0
         End If
         If jt(jnot(jm_startsWith_1__hU(jm_getMessage_0(l_e), XmlRpcRemoteLicenseRegistrationClient__uget_HOST_NOT_RESOLVED(this_)))) Then
-            Return jm_tryAnother_1__hO(this_, l_anyType)
+            Return jm_tryAnother_1__hO__xAny(this_, l_anyType)
         Else
             jthrow(Exception__new_1(XmlRpcRemoteLicenseRegistrationClient__uget_HOST_NOT_RESOLVED_MSG(this_)))
             If (jexc <> 0) Then
@@ -161,7 +161,7 @@ Function XmlRpcRemoteLicenseRegistrationClient__m_get_2__pOO(ByVal this_ As Long
         If (jexc <> 0) Then
             Return 0
         End If
-        Return jm_tryAnother_1__hO(this_, l_anyType)
+        Return jm_tryAnother_1__hO__xAny(this_, l_anyType)
     ElseIf ((jexc <> 0) AndAlso (jr_catch(jcid_Exception))) Then
         Dim l_e As LongInt = jexc
         jexc = 0
@@ -169,7 +169,7 @@ Function XmlRpcRemoteLicenseRegistrationClient__m_get_2__pOO(ByVal this_ As Long
         If (jexc <> 0) Then
             Return 0
         End If
-        Return jm_tryAnother_1__hO(this_, l_anyType)
+        Return jm_tryAnother_1__hO__xAny(this_, l_anyType)
     End If
     If (jexc <> 0) Then
         Return 0

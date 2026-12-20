@@ -68,7 +68,7 @@ Function ImageCompleteUtil__s_getInstance_0() As LongInt
     Return ImageCompleteUtil__sget_instance()
     Return 0
 End Function
-Function ImageCompleteUtil__m_waitForImage_2__pOS(ByVal this_ As LongInt, ByVal p_image As LongInt, ByVal p_name As LongInt) As LongInt
+Function ImageCompleteUtil__m_waitForImage_2__pOS__xImage_String(ByVal this_ As LongInt, ByVal p_image As LongInt, ByVal p_name As LongInt) As LongInt
     Dim l_image As LongInt = p_image
     Dim l_name As LongInt = p_name
     jm_setStartTime_0(ImageCompleteUtil__uget_timeDelayHelper(this_))
@@ -81,7 +81,7 @@ Function ImageCompleteUtil__m_waitForImage_2__pOS(ByVal this_ As LongInt, ByVal 
     End If
     Return 0
 End Function
-Function ImageCompleteUtil__m_isReady_3__pOSO(ByVal this_ As LongInt, ByVal p_image As LongInt, ByVal p_name As LongInt, ByVal p_timeDelayHelper As LongInt) As LongInt
+Function ImageCompleteUtil__m_isReady_3__pOSO__xImage_String_TimeDelayHelper(ByVal this_ As LongInt, ByVal p_image As LongInt, ByVal p_name As LongInt, ByVal p_timeDelayHelper As LongInt) As LongInt
     Dim l_image As LongInt = p_image
     Dim l_name As LongInt = p_name
     Dim l_timeDelayHelper As LongInt = p_timeDelayHelper
@@ -98,7 +98,7 @@ Function ImageCompleteUtil__m_isReady_3__pOSO(ByVal this_ As LongInt, ByVal p_im
     Return 1
     Return 0
 End Function
-Function ImageCompleteUtil__m_waitForATime_3__pOSO(ByVal this_ As LongInt, ByVal p_image As LongInt, ByVal p_name As LongInt, ByVal p_timeDelayHelper As LongInt) As LongInt
+Function ImageCompleteUtil__m_waitForATime_3__pOSO__xImage_String_TimeDelayHelper(ByVal this_ As LongInt, ByVal p_image As LongInt, ByVal p_name As LongInt, ByVal p_timeDelayHelper As LongInt) As LongInt
     Dim l_image As LongInt = p_image
     Dim l_name As LongInt = p_name
     Dim l_timeDelayHelper As LongInt = p_timeDelayHelper
@@ -125,7 +125,7 @@ Function ImageCompleteUtil__m_waitForAll_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_objectArray As LongInt = jm_getKeysAsArray_1__hO(HashtableUtil__s_getInstance_0(), l_hashtable)
+    Dim l_objectArray As LongInt = jm_getKeysAsArray_1__hO__xHashtable(HashtableUtil__s_getInstance_0(), l_hashtable)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -136,12 +136,12 @@ Function ImageCompleteUtil__m_waitForAll_0(ByVal this_ As LongInt) As LongInt
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N72891 As Boolean = True
+        Dim jfirst_N72961 As Boolean = True
         Do
-            If (Not jfirst_N72891) Then
+            If (Not jfirst_N72961) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N72891 = False
+            jfirst_N72961 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If

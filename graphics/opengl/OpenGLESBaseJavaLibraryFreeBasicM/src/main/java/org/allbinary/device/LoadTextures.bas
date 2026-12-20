@@ -43,7 +43,7 @@ Function LoadTextures__new_0() As LongInt
     End If
     Return this_
 End Function
-Function LoadTextures__m_load_1__pO(ByVal this_ As LongInt, ByVal p_gl As LongInt) As LongInt
+Function LoadTextures__m_load_1__pO__xGL10(ByVal this_ As LongInt, ByVal p_gl As LongInt) As LongInt
     Dim l_gl As LongInt = p_gl
     Return 0
 End Function

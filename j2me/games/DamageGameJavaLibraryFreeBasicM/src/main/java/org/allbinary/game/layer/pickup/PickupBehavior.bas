@@ -75,7 +75,7 @@ Function PickupBehavior__new_2(ByVal p_ownerLayerInterface As LongInt, ByVal p_c
     End If
     Return this_
 End Function
-Function PickupBehavior__m_doPickup_1__pO(ByVal this_ As LongInt, ByVal p_pickupProcessorInterface As LongInt) As LongInt
+Function PickupBehavior__m_doPickup_1__pO__xPickupProcessorInterface(ByVal this_ As LongInt, ByVal p_pickupProcessorInterface As LongInt) As LongInt
     Dim l_pickupProcessorInterface As LongInt = p_pickupProcessorInterface
     Do
         Dim l_healthInterfaceCompositeInterface As LongInt = PickupBehavior__uget_ownerLayerInterface(this_)
@@ -104,7 +104,7 @@ Function PickupBehavior__m_doPickup_1__pO(ByVal this_ As LongInt, ByVal p_pickup
     End If
     Return 0
 End Function
-Function PickupBehavior__m_doPickupLayer_1__pO(ByVal this_ As LongInt, ByVal p_pickupLayerInterface As LongInt) As LongInt
+Function PickupBehavior__m_doPickupLayer_1__pO__xPickedUpLayerInterface(ByVal this_ As LongInt, ByVal p_pickupLayerInterface As LongInt) As LongInt
     Dim l_pickupLayerInterface As LongInt = p_pickupLayerInterface
     Do
         Dim l_pickedUpLayerInterfaceFactoryInterface As LongInt = jm_getPickedUpLayerInterfaceFactoryInterface_0(l_pickupLayerInterface)
@@ -120,20 +120,20 @@ Function PickupBehavior__m_doPickupLayer_1__pO(ByVal this_ As LongInt, ByVal p_p
             Exit Do
         End If
         If jt(jb((jt(jb((jt(jb((jt(jb((l_pickedUpLayerType = jgetf_BEAM(l_pickedUpLayerTypeFactory)))) OrElse jt(jb((l_pickedUpLayerType = jgetf_MINE(l_pickedUpLayerTypeFactory))))))) OrElse jt(jb((l_pickedUpLayerType = jgetf_PROJECTILE(l_pickedUpLayerTypeFactory))))))) OrElse jt(jb((l_pickedUpLayerType = jgetf_ENHANCEMENT(l_pickedUpLayerTypeFactory))))))) Then
-            jm_add_1__hO(this_, l_pickedUpLayerInterfaceFactoryInterface)
+            jm_add_1__hO__xCountedPickedUpLayerInterfaceFactoryInterface(this_, l_pickedUpLayerInterfaceFactoryInterface)
             If (jexc <> 0) Then
                 Exit Do
             End If
         ElseIf jt(jb((jm_getPickedUpLayerType_0(l_pickedUpLayerInterfaceFactoryInterface) = jgetf_PART(l_pickedUpLayerTypeFactory)))) Then
             Dim l_collidableDestroyableDamageableLayer As LongInt = PickupBehavior__uget_ownerLayerInterface(this_)
-            jm_addPart_1__hO(l_collidableDestroyableDamageableLayer, l_pickedUpLayerInterfaceFactoryInterface)
+            jm_addPart_1__hO__xPickedUpLayerInterfaceFactoryInterface(l_collidableDestroyableDamageableLayer, l_pickedUpLayerInterfaceFactoryInterface)
             If (jexc <> 0) Then
                 Exit Do
             End If
         ElseIf jt(jb((l_pickedUpLayerType = jgetf_NONE(l_pickedUpLayerTypeFactory)))) Then
         Else
             Dim l_pickupProcessorInterface As LongInt = l_pickedUpLayerInterfaceFactoryInterface
-            jm_doPickup_1__hO(this_, l_pickupProcessorInterface)
+            jm_doPickup_1__hO__xPickupProcessorInterface(this_, l_pickupProcessorInterface)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -161,19 +161,19 @@ Function PickupBehavior__m_doPickupLayer_1__pO(ByVal this_ As LongInt, ByVal p_p
     End If
     Return 0
 End Function
-Function PickupBehavior__m_add_1__pO(ByVal this_ As LongInt, ByVal p_countedPickedUpLayerInterfaceFactoryInterface As LongInt) As LongInt
+Function PickupBehavior__m_add_1__pO__xCountedPickedUpLayerInterfaceFactoryInterface(ByVal this_ As LongInt, ByVal p_countedPickedUpLayerInterfaceFactoryInterface As LongInt) As LongInt
     Dim l_countedPickedUpLayerInterfaceFactoryInterface As LongInt = p_countedPickedUpLayerInterfaceFactoryInterface
     Dim l_partIndex As LongInt = ji((jm_getId_0(l_countedPickedUpLayerInterfaceFactoryInterface) + PickupBehavior__uget_countedIndex(this_)))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addAt_2__hOI(this_, l_countedPickedUpLayerInterfaceFactoryInterface, l_partIndex)
+    jm_addAt_2__hOI__xCountedPickedUpLayerInterfaceFactoryInterface_int(this_, l_countedPickedUpLayerInterfaceFactoryInterface, l_partIndex)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function PickupBehavior__m_addAt_2__pOI(ByVal this_ As LongInt, ByVal p_countedPickedUpLayerInterfaceFactoryInterface As LongInt, ByVal p_partIndex As LongInt) As LongInt
+Function PickupBehavior__m_addAt_2__pOI__xCountedPickedUpLayerInterfaceFactoryInterface_int(ByVal this_ As LongInt, ByVal p_countedPickedUpLayerInterfaceFactoryInterface As LongInt, ByVal p_partIndex As LongInt) As LongInt
     Dim l_countedPickedUpLayerInterfaceFactoryInterface As LongInt = p_countedPickedUpLayerInterfaceFactoryInterface
     Dim l_partIndex As LongInt = p_partIndex
     Dim l_collidableDestroyableDamageableLayer As LongInt = PickupBehavior__uget_ownerLayerInterface(this_)
@@ -187,7 +187,7 @@ Function PickupBehavior__m_addAt_2__pOI(ByVal this_ As LongInt, ByVal p_countedP
     End If
     Return 0
 End Function
-Function PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA(ByVal this_ As LongInt, ByVal p_pickedUpLayerTypeArray As LongInt) As LongInt
+Function PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA__xPickedUpLayerTypeA(ByVal this_ As LongInt, ByVal p_pickedUpLayerTypeArray As LongInt) As LongInt
     Dim l_pickedUpLayerTypeArray As LongInt = p_pickedUpLayerTypeArray
     Dim l_collidableDestroyableDamageableLayer As LongInt = PickupBehavior__uget_ownerLayerInterface(this_)
     Dim l_partInterfaceArray As LongInt = jm_getPartInterfaceArray_0(l_collidableDestroyableDamageableLayer)
@@ -199,12 +199,12 @@ Function PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA(B
     Dim l_countedPickedUpLayerInterfaceFactory As LongInt = 0
     Scope
         Dim l_index As LongInt = PickupBehavior__uget_countedIndex(this_)
-        Dim jfirst_N74677 As Boolean = True
+        Dim jfirst_N74692 As Boolean = True
         Do
-            If (Not jfirst_N74677) Then
+            If (Not jfirst_N74692) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N74677 = False
+            jfirst_N74692 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -218,9 +218,9 @@ Function PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA(B
             End If
             Scope
                 Dim l_index2 As LongInt = jr_alen(l_pickedUpLayerTypeArray)
-                Dim jfirst_N74775 As Boolean = True
+                Dim jfirst_N74790 As Boolean = True
                 Do
-                    jfirst_N74775 = False
+                    jfirst_N74790 = False
                     If (Not jt(jb((jr_predec(l_index2) >= 0)))) Then
                         Exit Do
                     End If
@@ -254,12 +254,12 @@ Function PickupBehavior__m_getCountedLayerInterfaceFactoryForSlot_1__pI(ByVal th
     Dim l_nextCountedLayerInterfaceFactory As LongInt = 0
     Scope
         Dim l_index As LongInt = PickupBehavior__uget_countedIndex(this_)
-        Dim jfirst_N75310 As Boolean = True
+        Dim jfirst_N75325 As Boolean = True
         Do
-            If (Not jfirst_N75310) Then
+            If (Not jfirst_N75325) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N75310 = False
+            jfirst_N75325 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If

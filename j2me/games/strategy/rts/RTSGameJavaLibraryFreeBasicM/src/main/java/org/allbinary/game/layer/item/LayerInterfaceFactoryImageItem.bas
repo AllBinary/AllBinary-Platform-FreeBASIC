@@ -58,23 +58,23 @@ Function LayerInterfaceFactoryImageItem__m_getLayerInterfaceFactoryInterface_0(B
     Return LayerInterfaceFactoryImageItem__uget_layerInterfaceFactoryInterface(this_)
     Return 0
 End Function
-Function LayerInterfaceFactoryImageItem__m_paintXY_3__pOII(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
+Function LayerInterfaceFactoryImageItem__m_paintXY_3__pOII__xGraphics_int_int(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_x As LongInt = p_x
     Dim l_y As LongInt = p_y
-    ABCustomImageItem__m_paintXY_3__hOII(this_, l_graphics, l_x, l_y)
+    ABCustomImageItem__m_paintXY_3__hOII__xGraphics_int_int(this_, l_graphics, l_x, l_y)
     If (jexc <> 0) Then
         Return 0
     End If
     Scope
         Dim l_index As LongInt = jr_alen(LayerInterfaceFactoryImageItem__uget_animationArray(this_))
-        Dim jfirst_N75991 As Boolean = True
+        Dim jfirst_N76026 As Boolean = True
         Do
-            jfirst_N75991 = False
+            jfirst_N76026 = False
             If (Not jt(jb((jr_predec(l_index) >= 0)))) Then
                 Exit Do
             End If
-            jm_paintXY_3__hOII(jr_aget(LayerInterfaceFactoryImageItem__uget_animationArray(this_), l_index), l_graphics, l_x, l_y)
+            jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(LayerInterfaceFactoryImageItem__uget_animationArray(this_), l_index), l_graphics, l_x, l_y)
             If (jexc <> 0) Then
                 Exit Do
             End If

@@ -65,10 +65,10 @@ Function PaymentProcessorInterfaceFactory__new_0() As LongInt
     End If
     Return this_
 End Function
-Function PaymentProcessorInterfaceFactory__m_getInstance_1__pO(ByVal this_ As LongInt, ByVal p_transformInfoInterface As LongInt) As LongInt
+Function PaymentProcessorInterfaceFactory__m_getInstance_1__pO__xTransformInfoInterface(ByVal this_ As LongInt, ByVal p_transformInfoInterface As LongInt) As LongInt
     Dim l_transformInfoInterface As LongInt = p_transformInfoInterface
     Do
-        Dim l_paymentTransactionInterface As LongInt = jm_getInstance_1__hO(PaymentTransactionInterfaceRequestFactory__s_getInstance_0(), l_transformInfoInterface)
+        Dim l_paymentTransactionInterface As LongInt = jm_getInstance_1__hO__xTransformInfoInterface(PaymentTransactionInterfaceRequestFactory__s_getInstance_0(), l_transformInfoInterface)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -85,7 +85,7 @@ Function PaymentProcessorInterfaceFactory__m_getInstance_1__pO(ByVal this_ As Lo
             If (jexc <> 0) Then
                 Exit Do
             End If
-            Return jm_getInstance_2__hOO(l_paymentProcessorInterfaceFactoryInterface, l_transformInfoInterface, l_paymentTransactionInterface)
+            Return jm_getInstance_2__hOO__xTransformInfoInterface_PaymentTransactionInterface(l_paymentProcessorInterfaceFactoryInterface, l_transformInfoInterface, l_paymentTransactionInterface)
         End If
         jthrow(Exception__new_1(jr_str(!"Error Getting PaymentProcessorInterface")))
         If (jexc <> 0) Then

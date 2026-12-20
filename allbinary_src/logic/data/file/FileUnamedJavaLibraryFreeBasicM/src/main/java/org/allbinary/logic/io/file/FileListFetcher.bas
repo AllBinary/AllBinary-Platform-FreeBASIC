@@ -92,7 +92,7 @@ Function FileListFetcher__m_getFiles_1__pS(ByVal this_ As LongInt, ByVal p_path 
     Return 0
     Return 0
 End Function
-Function FileListFetcher__m_getFiles_2__pSA(ByVal this_ As LongInt, ByVal p_path As LongInt, ByVal p_includeExtensions As LongInt) As LongInt
+Function FileListFetcher__m_getFiles_2__pSA__xString_StringA(ByVal this_ As LongInt, ByVal p_path As LongInt, ByVal p_includeExtensions As LongInt) As LongInt
     Dim l_path As LongInt = p_path
     Dim l_includeExtensions As LongInt = p_includeExtensions
     Do
@@ -233,7 +233,7 @@ Function FileListFetcher__m_getFiles_3__pSSS(ByVal this_ As LongInt, ByVal p_pat
     Return 0
     Return 0
 End Function
-Function FileListFetcher__m_getTrackedFiles_2__pSA(ByVal this_ As LongInt, ByVal p_path As LongInt, ByVal p_includeExtensions As LongInt) As LongInt
+Function FileListFetcher__m_getTrackedFiles_2__pSA__xString_StringA(ByVal this_ As LongInt, ByVal p_path As LongInt, ByVal p_includeExtensions As LongInt) As LongInt
     Dim l_path As LongInt = p_path
     Dim l_includeExtensions As LongInt = p_includeExtensions
     Do

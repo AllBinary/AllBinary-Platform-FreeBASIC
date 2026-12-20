@@ -76,7 +76,7 @@ Function LogUtil__new_0() As LongInt
     End If
     Return this_
 End Function
-Function LogUtil__m_putL_1__pO(ByVal this_ As LongInt, ByVal p_log As LongInt) As LongInt
+Function LogUtil__m_putL_1__pO__xLog(ByVal this_ As LongInt, ByVal p_log As LongInt) As LongInt
     Dim l_log As LongInt = p_log
     Dim l_specialMessage As LongInt = jm_getSpecialMessage_0(l_log)
     If (jexc <> 0) Then
@@ -94,13 +94,13 @@ Function LogUtil__m_putL_1__pO(ByVal this_ As LongInt, ByVal p_log As LongInt) A
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_put_4__hSOSO(this_, l_specialMessage, l_anyType, l_functionName, l_exception)
+    jm_put_4__hSOSO__xString_Any_String_Any(this_, l_specialMessage, l_anyType, l_functionName, l_exception)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function LogUtil__m_putF_3__pSOS(ByVal this_ As LongInt, ByVal p_specialMessage As LongInt, ByVal p_anyType As LongInt, ByVal p_functionName As LongInt) As LongInt
+Function LogUtil__m_putF_3__pSOS__xString_Any_String(ByVal this_ As LongInt, ByVal p_specialMessage As LongInt, ByVal p_anyType As LongInt, ByVal p_functionName As LongInt) As LongInt
     Dim l_specialMessage As LongInt = p_specialMessage
     Dim l_anyType As LongInt = p_anyType
     Dim l_functionName As LongInt = p_functionName
@@ -109,7 +109,7 @@ Function LogUtil__m_putF_3__pSOS(ByVal this_ As LongInt, ByVal p_specialMessage 
         Return 0
     End If
     If jt(jb((jr_classNameOf(l_anyType) <> 0))) Then
-        l_className = jr_newString1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_classNameOf(l_anyType)), jgetf_COLON(CommonSeps__s_getInstance_0())), Integer__s_toHexString_1__hI(jm_hashCode_1__hO(TsUtil__s_getInstance_0(), l_anyType)))))
+        l_className = jr_newString1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_classNameOf(l_anyType)), jgetf_COLON(CommonSeps__s_getInstance_0())), Integer__s_toHexString_1__hI(jm_hashCode_1__hO__xAny(TsUtil__s_getInstance_0(), l_anyType)))))
         If (jexc <> 0) Then
             Return 0
         End If
@@ -132,7 +132,7 @@ Function LogUtil__m_putFS_3__pSSS(ByVal this_ As LongInt, ByVal p_specialMessage
     Dim l_specialMessage As LongInt = p_specialMessage
     Dim l_className As LongInt = p_className
     Dim l_functionName As LongInt = p_functionName
-    l_className = jr_newString1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_className), jgetf_COLON(CommonSeps__s_getInstance_0())), Integer__s_toHexString_1__hI(jm_hashCode_1__hU(TsUtil__s_getInstance_0(), LogUtil__uget_anyType(this_))))))
+    l_className = jr_newString1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_className), jgetf_COLON(CommonSeps__s_getInstance_0())), Integer__s_toHexString_1__hI(jm_hashCode_1__hU__xAny(TsUtil__s_getInstance_0(), LogUtil__uget_anyType(this_))))))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -150,7 +150,7 @@ Function LogUtil__m_putFS_3__pSSS(ByVal this_ As LongInt, ByVal p_specialMessage
     End If
     Return 0
 End Function
-Function LogUtil__m_put_4__pSOSO(ByVal this_ As LongInt, ByVal p_specialMessage As LongInt, ByVal p_anyType As LongInt, ByVal p_functionName As LongInt, ByVal p_exception As LongInt) As LongInt
+Function LogUtil__m_put_4__pSOSO__xString_Any_String_Any(ByVal this_ As LongInt, ByVal p_specialMessage As LongInt, ByVal p_anyType As LongInt, ByVal p_functionName As LongInt, ByVal p_exception As LongInt) As LongInt
     Dim l_specialMessage As LongInt = p_specialMessage
     Dim l_anyType As LongInt = p_anyType
     Dim l_functionName As LongInt = p_functionName
@@ -160,12 +160,12 @@ Function LogUtil__m_put_4__pSOSO(ByVal this_ As LongInt, ByVal p_specialMessage 
         Return 0
     End If
     If jt(jb((jr_classNameOf(l_anyType) <> 0))) Then
-        l_className = jr_newString1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_classNameOf(l_anyType)), jgetf_COLON(CommonSeps__s_getInstance_0())), Integer__s_toHexString_1__hI(jm_hashCode_1__hO(TsUtil__s_getInstance_0(), l_anyType)))))
+        l_className = jr_newString1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_classNameOf(l_anyType)), jgetf_COLON(CommonSeps__s_getInstance_0())), Integer__s_toHexString_1__hI(jm_hashCode_1__hO__xAny(TsUtil__s_getInstance_0(), l_anyType)))))
         If (jexc <> 0) Then
             Return 0
         End If
     End If
-    Dim l_message As LongInt = jm_get_4__hSSSO(LogUtil__uget_logFormatUtil(this_), l_className, l_functionName, l_specialMessage, l_exception)
+    Dim l_message As LongInt = jm_get_4__hSSSO__xString_String_String_Any(LogUtil__uget_logFormatUtil(this_), l_className, l_functionName, l_specialMessage, l_exception)
     If (jexc <> 0) Then
         Return 0
     End If

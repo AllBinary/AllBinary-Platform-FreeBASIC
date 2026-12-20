@@ -52,11 +52,11 @@ Function ContextConfigurationDomDocumentMapping__m_toXmlDoc_0(ByVal this_ As Lon
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_node As LongInt = jm_toXmlNode_1__hO(ContextConfigurationView__new_1(ContextConfigurationDomDocumentMapping__uget_contextConfigurationInterface(this_)), l_document)
+    Dim l_node As LongInt = jm_toXmlNode_1__hO__xDocument(ContextConfigurationView__new_1(ContextConfigurationDomDocumentMapping__uget_contextConfigurationInterface(this_)), l_document)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_appendChild_1__hO(l_document, l_node)
+    jm_appendChild_1__hO__xNode(l_document, l_node)
     If (jexc <> 0) Then
         Return 0
     End If

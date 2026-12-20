@@ -49,7 +49,7 @@ Function TextItemNumberVisitor__new_0() As LongInt
     End If
     Return this_
 End Function
-Function TextItemNumberVisitor__m_visit_1__pO(ByVal this_ As LongInt, ByVal p_anyType As LongInt) As LongInt
+Function TextItemNumberVisitor__m_visit_1__pO__xAny(ByVal this_ As LongInt, ByVal p_anyType As LongInt) As LongInt
     Dim l_anyType As LongInt = p_anyType
     Dim l_value As LongInt = l_anyType
     If jt(jb((jm_length_0(l_value) < 2))) Then

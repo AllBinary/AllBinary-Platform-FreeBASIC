@@ -62,7 +62,7 @@ Function LogConfigTypeFactory__init_0(ByVal this_ As LongInt) As LongInt
         Return 0
     End If
     LogConfigTypeFactory__initFields(this_)
-    jm_add_1__hO(LogConfigTypes__sget_LOGGING(), LogConfigTypeFactory__uget_OS(this_))
+    jm_add_1__hO__xLogConfigType(LogConfigTypes__sget_LOGGING(), LogConfigTypeFactory__uget_OS(this_))
     If (jexc <> 0) Then
         Return 0
     End If

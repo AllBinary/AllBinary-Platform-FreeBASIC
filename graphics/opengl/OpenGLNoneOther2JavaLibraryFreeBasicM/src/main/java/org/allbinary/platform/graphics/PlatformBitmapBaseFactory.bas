@@ -54,7 +54,7 @@ Function PlatformBitmapBaseFactory__new_0() As LongInt
     End If
     Return this_
 End Function
-Function PlatformBitmapBaseFactory__m_createBitmap_1__pO(ByVal this_ As LongInt, ByVal p_image As LongInt) As LongInt
+Function PlatformBitmapBaseFactory__m_createBitmap_1__pO__xImage(ByVal this_ As LongInt, ByVal p_image As LongInt) As LongInt
     Dim l_image As LongInt = p_image
     Return PlatformBitmapBase__sget_NULL_PLATFORM_BITMAP_BASE()
     Return 0

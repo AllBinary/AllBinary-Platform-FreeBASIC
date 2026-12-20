@@ -131,7 +131,7 @@ Function MediaPlayerOnBufferingUpdateListener__new_1(ByVal p_jouter As LongInt) 
     End If
     Return this_
 End Function
-Function AndroidMediaPlayerWrapperListener__m_onBufferingUpdate_2__pOI(ByVal this_ As LongInt, ByVal p_mediaPlayer As LongInt, ByVal p_i As LongInt) As LongInt
+Function MediaPlayerOnBufferingUpdateListener__m_onBufferingUpdate_2__pOI__xMediaPlayer_int(ByVal this_ As LongInt, ByVal p_mediaPlayer As LongInt, ByVal p_i As LongInt) As LongInt
     Dim l_mediaPlayer As LongInt = p_mediaPlayer
     Dim l_i As LongInt = p_i
     Return 0
@@ -168,7 +168,7 @@ Function MediaPlayerOnPreparedListener__new_1(ByVal p_jouter As LongInt) As Long
     End If
     Return this_
 End Function
-Function AndroidMediaPlayerWrapperListener__m_onPrepared_1__pO(ByVal this_ As LongInt, ByVal p_mp As LongInt) As LongInt
+Function MediaPlayerOnPreparedListener__m_onPrepared_1__pO__xMediaPlayer(ByVal this_ As LongInt, ByVal p_mp As LongInt) As LongInt
     Dim l_mp As LongInt = p_mp
     Return 0
 End Function
@@ -204,7 +204,7 @@ Function MediaPlayerOnErrorListener__new_1(ByVal p_jouter As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function AndroidMediaPlayerWrapperListener__m_onError_3__pOII(ByVal this_ As LongInt, ByVal p_mp As LongInt, ByVal p_what As LongInt, ByVal p_extra As LongInt) As LongInt
+Function MediaPlayerOnErrorListener__m_onError_3__pOII__xMediaPlayer_int_int(ByVal this_ As LongInt, ByVal p_mp As LongInt, ByVal p_what As LongInt, ByVal p_extra As LongInt) As LongInt
     Dim l_mp As LongInt = p_mp
     Dim l_what As LongInt = p_what
     Dim l_extra As LongInt = p_extra
@@ -243,11 +243,11 @@ Function MediaPlayerOnCompletionListener__new_1(ByVal p_jouter As LongInt) As Lo
     End If
     Return this_
 End Function
-Function AndroidMediaPlayerWrapperListener__m_onCompletion_1__pO(ByVal this_ As LongInt, ByVal p_mp As LongInt) As LongInt
+Function MediaPlayerOnCompletionListener__m_onCompletion_1__pO__xMediaPlayer(ByVal this_ As LongInt, ByVal p_mp As LongInt) As LongInt
     Dim l_mp As LongInt = p_mp
     Return 0
 End Function
-' jclass AndroidMediaPlayerOnBufferingUpdateListener extends Object
+' jclass AndroidMediaPlayerOnBufferingUpdateListener extends MediaPlayerOnBufferingUpdateListener
 ' jfield AndroidMediaPlayerOnBufferingUpdateListener jouter ON_BUFFERING_UPDATE androidMediaPlayerWrapperListener
 ' jouter AndroidMediaPlayerOnBufferingUpdateListener AndroidMediaPlayerWrapperListener
 Dim Shared AndroidMediaPlayerOnBufferingUpdateListener__sinit As LongInt = 0
@@ -256,7 +256,7 @@ Function AndroidMediaPlayerOnBufferingUpdateListener__clinit() As LongInt
         Return 0
     End If
     AndroidMediaPlayerOnBufferingUpdateListener__sinit = 1
-    Object__clinit()
+    MediaPlayerOnBufferingUpdateListener__clinit()
     Return 0
 End Function
 Function AndroidMediaPlayerOnBufferingUpdateListener__initFields(ByVal this_ As LongInt) As LongInt
@@ -266,43 +266,44 @@ Function AndroidMediaPlayerOnBufferingUpdateListener__initFields(ByVal this_ As 
     End If
     Return 0
 End Function
-Function AndroidMediaPlayerWrapperListener__init_1(ByVal this_ As LongInt, ByVal p_androidMediaPlayerWrapperListener As LongInt) As LongInt
+Function AndroidMediaPlayerOnBufferingUpdateListener__init_2(ByVal this_ As LongInt, ByVal p_jouter As LongInt, ByVal p_androidMediaPlayerWrapperListener As LongInt) As LongInt
+    AndroidMediaPlayerOnBufferingUpdateListener__uset_jouter(this_, p_jouter)
     Dim l_androidMediaPlayerWrapperListener As LongInt = p_androidMediaPlayerWrapperListener
-    Object__init_0(this_)
+    MediaPlayerOnBufferingUpdateListener__init_0(this_)
     If (jexc <> 0) Then
         Return 0
     End If
-    AndroidMediaPlayerWrapperListener__initFields(this_)
-    AndroidMediaPlayerWrapperListener__uset_androidMediaPlayerWrapperListener(this_, l_androidMediaPlayerWrapperListener)
+    AndroidMediaPlayerOnBufferingUpdateListener__initFields(this_)
+    AndroidMediaPlayerOnBufferingUpdateListener__uset_androidMediaPlayerWrapperListener(this_, l_androidMediaPlayerWrapperListener)
     Return 0
 End Function
-Function AndroidMediaPlayerWrapperListener__new_1(ByVal p_androidMediaPlayerWrapperListener As LongInt) As LongInt
-    AndroidMediaPlayerWrapperListener__clinit()
-    Dim this_ As LongInt = jnew(jcid_AndroidMediaPlayerWrapperListener, jsize_AndroidMediaPlayerWrapperListener)
-    AndroidMediaPlayerWrapperListener__init_1(this_, p_androidMediaPlayerWrapperListener)
+Function AndroidMediaPlayerOnBufferingUpdateListener__new_2(ByVal p_jouter As LongInt, ByVal p_androidMediaPlayerWrapperListener As LongInt) As LongInt
+    AndroidMediaPlayerOnBufferingUpdateListener__clinit()
+    Dim this_ As LongInt = jnew(jcid_AndroidMediaPlayerOnBufferingUpdateListener, jsize_AndroidMediaPlayerOnBufferingUpdateListener)
+    AndroidMediaPlayerOnBufferingUpdateListener__init_2(this_, p_jouter, p_androidMediaPlayerWrapperListener)
     If (jexc <> 0) Then
         Return 0
     End If
     Return this_
 End Function
-Function AndroidMediaPlayerWrapperListener__m_onBufferingUpdate_2__pOI(ByVal this_ As LongInt, ByVal p_mediaPlayer As LongInt, ByVal p_i As LongInt) As LongInt
+Function AndroidMediaPlayerOnBufferingUpdateListener__m_onBufferingUpdate_2__pOI__xMediaPlayer_int(ByVal this_ As LongInt, ByVal p_mediaPlayer As LongInt, ByVal p_i As LongInt) As LongInt
     Dim l_mediaPlayer As LongInt = p_mediaPlayer
     Dim l_i As LongInt = p_i
     Dim l_logUtil As LongInt = LogUtil__s_getInstance_0()
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_putF_3__hSOS(l_logUtil, jm_toString_0(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(!"Update buffer: ")), l_i), jr_str(!"%"))), this_, AndroidMediaPlayerWrapperListener__uget_ON_BUFFERING_UPDATE(this_))
+    jm_putF_3__hSOS(l_logUtil, jm_toString_0(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(!"Update buffer: ")), l_i), jr_str(!"%"))), this_, AndroidMediaPlayerOnBufferingUpdateListener__uget_ON_BUFFERING_UPDATE(this_))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_update_1__hS(jgetf_androidMediaPlayerWrapper(AndroidMediaPlayerWrapperListener__uget_androidMediaPlayerWrapperListener(this_)), PlayerListener__sget_DEVICE_UNAVAILABLE())
+    jm_update_1__hS(jgetf_androidMediaPlayerWrapper(AndroidMediaPlayerOnBufferingUpdateListener__uget_androidMediaPlayerWrapperListener(this_)), PlayerListener__sget_DEVICE_UNAVAILABLE())
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-' jclass AndroidMediaPlayerOnPreparedListener extends Object
+' jclass AndroidMediaPlayerOnPreparedListener extends MediaPlayerOnPreparedListener
 ' jfield AndroidMediaPlayerOnPreparedListener jouter ON_PREPARE androidMediaPlayerWrapperListener
 ' jouter AndroidMediaPlayerOnPreparedListener AndroidMediaPlayerWrapperListener
 Dim Shared AndroidMediaPlayerOnPreparedListener__sinit As LongInt = 0
@@ -311,7 +312,7 @@ Function AndroidMediaPlayerOnPreparedListener__clinit() As LongInt
         Return 0
     End If
     AndroidMediaPlayerOnPreparedListener__sinit = 1
-    Object__clinit()
+    MediaPlayerOnPreparedListener__clinit()
     Return 0
 End Function
 Function AndroidMediaPlayerOnPreparedListener__initFields(ByVal this_ As LongInt) As LongInt
@@ -321,26 +322,27 @@ Function AndroidMediaPlayerOnPreparedListener__initFields(ByVal this_ As LongInt
     End If
     Return 0
 End Function
-Function AndroidMediaPlayerWrapperListener__init_1(ByVal this_ As LongInt, ByVal p_androidMediaPlayerWrapperListener As LongInt) As LongInt
+Function AndroidMediaPlayerOnPreparedListener__init_2(ByVal this_ As LongInt, ByVal p_jouter As LongInt, ByVal p_androidMediaPlayerWrapperListener As LongInt) As LongInt
+    AndroidMediaPlayerOnPreparedListener__uset_jouter(this_, p_jouter)
     Dim l_androidMediaPlayerWrapperListener As LongInt = p_androidMediaPlayerWrapperListener
-    Object__init_0(this_)
+    MediaPlayerOnPreparedListener__init_0(this_)
     If (jexc <> 0) Then
         Return 0
     End If
-    AndroidMediaPlayerWrapperListener__initFields(this_)
-    AndroidMediaPlayerWrapperListener__uset_androidMediaPlayerWrapperListener(this_, l_androidMediaPlayerWrapperListener)
+    AndroidMediaPlayerOnPreparedListener__initFields(this_)
+    AndroidMediaPlayerOnPreparedListener__uset_androidMediaPlayerWrapperListener(this_, l_androidMediaPlayerWrapperListener)
     Return 0
 End Function
-Function AndroidMediaPlayerWrapperListener__new_1(ByVal p_androidMediaPlayerWrapperListener As LongInt) As LongInt
-    AndroidMediaPlayerWrapperListener__clinit()
-    Dim this_ As LongInt = jnew(jcid_AndroidMediaPlayerWrapperListener, jsize_AndroidMediaPlayerWrapperListener)
-    AndroidMediaPlayerWrapperListener__init_1(this_, p_androidMediaPlayerWrapperListener)
+Function AndroidMediaPlayerOnPreparedListener__new_2(ByVal p_jouter As LongInt, ByVal p_androidMediaPlayerWrapperListener As LongInt) As LongInt
+    AndroidMediaPlayerOnPreparedListener__clinit()
+    Dim this_ As LongInt = jnew(jcid_AndroidMediaPlayerOnPreparedListener, jsize_AndroidMediaPlayerOnPreparedListener)
+    AndroidMediaPlayerOnPreparedListener__init_2(this_, p_jouter, p_androidMediaPlayerWrapperListener)
     If (jexc <> 0) Then
         Return 0
     End If
     Return this_
 End Function
-Function AndroidMediaPlayerWrapperListener__m_onPrepared_1__pO(ByVal this_ As LongInt, ByVal p_mp As LongInt) As LongInt
+Function AndroidMediaPlayerOnPreparedListener__m_onPrepared_1__pO__xMediaPlayer(ByVal this_ As LongInt, ByVal p_mp As LongInt) As LongInt
     Dim l_mp As LongInt = p_mp
     Dim l_logUtil As LongInt = LogUtil__s_getInstance_0()
     If (jexc <> 0) Then
@@ -350,17 +352,17 @@ Function AndroidMediaPlayerWrapperListener__m_onPrepared_1__pO(ByVal this_ As Lo
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_putF_3__hSOS(l_logUtil, jgetf_START(l_commonStrings), this_, AndroidMediaPlayerWrapperListener__uget_ON_PREPARE(this_))
+    jm_putF_3__hSOS(l_logUtil, jgetf_START(l_commonStrings), this_, AndroidMediaPlayerOnPreparedListener__uget_ON_PREPARE(this_))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_update_1__hS(jgetf_androidMediaPlayerWrapper(AndroidMediaPlayerWrapperListener__uget_androidMediaPlayerWrapperListener(this_)), PlayerListener__sget_DEVICE_AVAILABLE())
+    jm_update_1__hS(jgetf_androidMediaPlayerWrapper(AndroidMediaPlayerOnPreparedListener__uget_androidMediaPlayerWrapperListener(this_)), PlayerListener__sget_DEVICE_AVAILABLE())
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-' jclass AndroidMediaPlayerOnErrorListener extends Object
+' jclass AndroidMediaPlayerOnErrorListener extends MediaPlayerOnErrorListener
 ' jfield AndroidMediaPlayerOnErrorListener jouter ON_ERROR androidMediaPlayerWrapperListener
 ' jouter AndroidMediaPlayerOnErrorListener AndroidMediaPlayerWrapperListener
 Dim Shared AndroidMediaPlayerOnErrorListener__sinit As LongInt = 0
@@ -369,7 +371,7 @@ Function AndroidMediaPlayerOnErrorListener__clinit() As LongInt
         Return 0
     End If
     AndroidMediaPlayerOnErrorListener__sinit = 1
-    Object__clinit()
+    MediaPlayerOnErrorListener__clinit()
     Return 0
 End Function
 Function AndroidMediaPlayerOnErrorListener__initFields(ByVal this_ As LongInt) As LongInt
@@ -379,26 +381,27 @@ Function AndroidMediaPlayerOnErrorListener__initFields(ByVal this_ As LongInt) A
     End If
     Return 0
 End Function
-Function AndroidMediaPlayerWrapperListener__init_1(ByVal this_ As LongInt, ByVal p_androidMediaPlayerWrapperListener As LongInt) As LongInt
+Function AndroidMediaPlayerOnErrorListener__init_2(ByVal this_ As LongInt, ByVal p_jouter As LongInt, ByVal p_androidMediaPlayerWrapperListener As LongInt) As LongInt
+    AndroidMediaPlayerOnErrorListener__uset_jouter(this_, p_jouter)
     Dim l_androidMediaPlayerWrapperListener As LongInt = p_androidMediaPlayerWrapperListener
-    Object__init_0(this_)
+    MediaPlayerOnErrorListener__init_0(this_)
     If (jexc <> 0) Then
         Return 0
     End If
-    AndroidMediaPlayerWrapperListener__initFields(this_)
-    AndroidMediaPlayerWrapperListener__uset_androidMediaPlayerWrapperListener(this_, l_androidMediaPlayerWrapperListener)
+    AndroidMediaPlayerOnErrorListener__initFields(this_)
+    AndroidMediaPlayerOnErrorListener__uset_androidMediaPlayerWrapperListener(this_, l_androidMediaPlayerWrapperListener)
     Return 0
 End Function
-Function AndroidMediaPlayerWrapperListener__new_1(ByVal p_androidMediaPlayerWrapperListener As LongInt) As LongInt
-    AndroidMediaPlayerWrapperListener__clinit()
-    Dim this_ As LongInt = jnew(jcid_AndroidMediaPlayerWrapperListener, jsize_AndroidMediaPlayerWrapperListener)
-    AndroidMediaPlayerWrapperListener__init_1(this_, p_androidMediaPlayerWrapperListener)
+Function AndroidMediaPlayerOnErrorListener__new_2(ByVal p_jouter As LongInt, ByVal p_androidMediaPlayerWrapperListener As LongInt) As LongInt
+    AndroidMediaPlayerOnErrorListener__clinit()
+    Dim this_ As LongInt = jnew(jcid_AndroidMediaPlayerOnErrorListener, jsize_AndroidMediaPlayerOnErrorListener)
+    AndroidMediaPlayerOnErrorListener__init_2(this_, p_jouter, p_androidMediaPlayerWrapperListener)
     If (jexc <> 0) Then
         Return 0
     End If
     Return this_
 End Function
-Function AndroidMediaPlayerWrapperListener__m_onError_3__pOII(ByVal this_ As LongInt, ByVal p_mp As LongInt, ByVal p_what As LongInt, ByVal p_extra As LongInt) As LongInt
+Function AndroidMediaPlayerOnErrorListener__m_onError_3__pOII__xMediaPlayer_int_int(ByVal this_ As LongInt, ByVal p_mp As LongInt, ByVal p_what As LongInt, ByVal p_extra As LongInt) As LongInt
     Dim l_mp As LongInt = p_mp
     Dim l_what As LongInt = p_what
     Dim l_extra As LongInt = p_extra
@@ -406,18 +409,18 @@ Function AndroidMediaPlayerWrapperListener__m_onError_3__pOII(ByVal this_ As Lon
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_putF_3__hSOS(l_logUtil, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jr_str(!"What: ")), l_what), jr_str(!" Extra: ")), l_extra)), this_, AndroidMediaPlayerWrapperListener__uget_ON_ERROR(this_))
+    jm_putF_3__hSOS(l_logUtil, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jr_str(!"What: ")), l_what), jr_str(!" Extra: ")), l_extra)), this_, AndroidMediaPlayerOnErrorListener__uget_ON_ERROR(this_))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_update_1__hS(jgetf_androidMediaPlayerWrapper(AndroidMediaPlayerWrapperListener__uget_androidMediaPlayerWrapperListener(this_)), PlayerListener__sget_ERROR())
+    jm_update_1__hS(jgetf_androidMediaPlayerWrapper(AndroidMediaPlayerOnErrorListener__uget_androidMediaPlayerWrapperListener(this_)), PlayerListener__sget_ERROR())
     If (jexc <> 0) Then
         Return 0
     End If
     Return 1
     Return 0
 End Function
-' jclass AndroidMediaPlayerOnCompletionListener extends Object
+' jclass AndroidMediaPlayerOnCompletionListener extends MediaPlayerOnCompletionListener
 ' jfield AndroidMediaPlayerOnCompletionListener jouter ON_COMPLETE androidMediaPlayerWrapperListener
 ' jouter AndroidMediaPlayerOnCompletionListener AndroidMediaPlayerWrapperListener
 Dim Shared AndroidMediaPlayerOnCompletionListener__sinit As LongInt = 0
@@ -426,7 +429,7 @@ Function AndroidMediaPlayerOnCompletionListener__clinit() As LongInt
         Return 0
     End If
     AndroidMediaPlayerOnCompletionListener__sinit = 1
-    Object__clinit()
+    MediaPlayerOnCompletionListener__clinit()
     Return 0
 End Function
 Function AndroidMediaPlayerOnCompletionListener__initFields(ByVal this_ As LongInt) As LongInt
@@ -436,26 +439,27 @@ Function AndroidMediaPlayerOnCompletionListener__initFields(ByVal this_ As LongI
     End If
     Return 0
 End Function
-Function AndroidMediaPlayerWrapperListener__init_1(ByVal this_ As LongInt, ByVal p_androidMediaPlayerWrapperListener As LongInt) As LongInt
+Function AndroidMediaPlayerOnCompletionListener__init_2(ByVal this_ As LongInt, ByVal p_jouter As LongInt, ByVal p_androidMediaPlayerWrapperListener As LongInt) As LongInt
+    AndroidMediaPlayerOnCompletionListener__uset_jouter(this_, p_jouter)
     Dim l_androidMediaPlayerWrapperListener As LongInt = p_androidMediaPlayerWrapperListener
-    Object__init_0(this_)
+    MediaPlayerOnCompletionListener__init_0(this_)
     If (jexc <> 0) Then
         Return 0
     End If
-    AndroidMediaPlayerWrapperListener__initFields(this_)
-    AndroidMediaPlayerWrapperListener__uset_androidMediaPlayerWrapperListener(this_, l_androidMediaPlayerWrapperListener)
+    AndroidMediaPlayerOnCompletionListener__initFields(this_)
+    AndroidMediaPlayerOnCompletionListener__uset_androidMediaPlayerWrapperListener(this_, l_androidMediaPlayerWrapperListener)
     Return 0
 End Function
-Function AndroidMediaPlayerWrapperListener__new_1(ByVal p_androidMediaPlayerWrapperListener As LongInt) As LongInt
-    AndroidMediaPlayerWrapperListener__clinit()
-    Dim this_ As LongInt = jnew(jcid_AndroidMediaPlayerWrapperListener, jsize_AndroidMediaPlayerWrapperListener)
-    AndroidMediaPlayerWrapperListener__init_1(this_, p_androidMediaPlayerWrapperListener)
+Function AndroidMediaPlayerOnCompletionListener__new_2(ByVal p_jouter As LongInt, ByVal p_androidMediaPlayerWrapperListener As LongInt) As LongInt
+    AndroidMediaPlayerOnCompletionListener__clinit()
+    Dim this_ As LongInt = jnew(jcid_AndroidMediaPlayerOnCompletionListener, jsize_AndroidMediaPlayerOnCompletionListener)
+    AndroidMediaPlayerOnCompletionListener__init_2(this_, p_jouter, p_androidMediaPlayerWrapperListener)
     If (jexc <> 0) Then
         Return 0
     End If
     Return this_
 End Function
-Function AndroidMediaPlayerWrapperListener__m_onCompletion_1__pO(ByVal this_ As LongInt, ByVal p_mp As LongInt) As LongInt
+Function AndroidMediaPlayerOnCompletionListener__m_onCompletion_1__pO__xMediaPlayer(ByVal this_ As LongInt, ByVal p_mp As LongInt) As LongInt
     Dim l_mp As LongInt = p_mp
     Dim l_logUtil As LongInt = LogUtil__s_getInstance_0()
     If (jexc <> 0) Then
@@ -465,11 +469,11 @@ Function AndroidMediaPlayerWrapperListener__m_onCompletion_1__pO(ByVal this_ As 
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_putF_3__hSOS(l_logUtil, jgetf_START(l_commonStrings), this_, AndroidMediaPlayerWrapperListener__uget_ON_COMPLETE(this_))
+    jm_putF_3__hSOS(l_logUtil, jgetf_START(l_commonStrings), this_, AndroidMediaPlayerOnCompletionListener__uget_ON_COMPLETE(this_))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_update_1__hS(jgetf_androidMediaPlayerWrapper(AndroidMediaPlayerWrapperListener__uget_androidMediaPlayerWrapperListener(this_)), PlayerListener__sget_END_OF_MEDIA())
+    jm_update_1__hS(jgetf_androidMediaPlayerWrapper(AndroidMediaPlayerOnCompletionListener__uget_androidMediaPlayerWrapperListener(this_)), PlayerListener__sget_END_OF_MEDIA())
     If (jexc <> 0) Then
         Return 0
     End If

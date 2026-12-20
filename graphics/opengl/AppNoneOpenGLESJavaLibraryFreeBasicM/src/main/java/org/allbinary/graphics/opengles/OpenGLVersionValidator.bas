@@ -73,7 +73,7 @@ Function OpenGLVersionValidator__m_isAvailable_1__pS(ByVal this_ As LongInt, ByV
     Return 0
     Return 0
 End Function
-Function OpenGLVersionValidator__m_setShaderComposite_2__pOO(ByVal this_ As LongInt, ByVal p_shaderComposite As LongInt, ByVal p_anyType As LongInt) As LongInt
+Function OpenGLVersionValidator__m_setShaderComposite_2__pOO__xShaderComposite_Any(ByVal this_ As LongInt, ByVal p_shaderComposite As LongInt, ByVal p_anyType As LongInt) As LongInt
     Dim l_shaderComposite As LongInt = p_shaderComposite
     Dim l_anyType As LongInt = p_anyType
     Return 0

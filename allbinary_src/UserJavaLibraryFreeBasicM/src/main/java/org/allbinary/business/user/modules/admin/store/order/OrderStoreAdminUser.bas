@@ -62,19 +62,19 @@ Function OrderStoreAdminUser__new_1(ByVal p_userHashMap As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function OrderStoreAdminUser__m_validateSession_1__pO(ByVal this_ As LongInt, ByVal p_weblisketSession As LongInt) As LongInt
+Function OrderStoreAdminUser__m_validateSession_1__pO__xWeblisketSessionInterface(ByVal this_ As LongInt, ByVal p_weblisketSession As LongInt) As LongInt
     Dim l_weblisketSession As LongInt = p_weblisketSession
-    User__m_validateSession_1__hO(this_, l_weblisketSession)
+    User__m_validateSession_1__hO__xWeblisketSessionInterface(this_, l_weblisketSession)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_updateSession_1__hO(this_, l_weblisketSession)
+    jm_updateSession_1__hO__xWeblisketSessionInterface(this_, l_weblisketSession)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function OrderStoreAdminUser__m_updateSession_1__pO(ByVal this_ As LongInt, ByVal p_weblisketSession As LongInt) As LongInt
+Function OrderStoreAdminUser__m_updateSession_1__pO__xWeblisketSessionInterface(ByVal this_ As LongInt, ByVal p_weblisketSession As LongInt) As LongInt
     Dim l_weblisketSession As LongInt = p_weblisketSession
     jm_setStoreName_1__hU(l_weblisketSession, jm_getPermissions_0(this_))
     If (jexc <> 0) Then

@@ -73,7 +73,7 @@ Function PaintableForm__new_4(ByVal p_title As LongInt, ByVal p_items As LongInt
     End If
     Return this_
 End Function
-Function PaintableForm__m_init_2__pOO(ByVal this_ As LongInt, ByVal p_rectangle As LongInt, ByVal p_formType As LongInt) As LongInt
+Function PaintableForm__m_init_2__pOO__xRectangle_FormType(ByVal this_ As LongInt, ByVal p_rectangle As LongInt, ByVal p_formType As LongInt) As LongInt
     Dim l_rectangle As LongInt = p_rectangle
     Dim l_formType As LongInt = p_formType
     PaintableForm__uset_rectangle(this_, l_rectangle)

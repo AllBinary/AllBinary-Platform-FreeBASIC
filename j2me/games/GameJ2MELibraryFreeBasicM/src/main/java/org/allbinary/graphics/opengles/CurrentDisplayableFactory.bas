@@ -137,33 +137,33 @@ Function CurrentDisplayableFactory__new_0() As LongInt
     End If
     Return this_
 End Function
-Function CurrentDisplayableFactory__m_setMyCanvas_1__pO(ByVal this_ As LongInt, ByVal p_displayable As LongInt) As LongInt
+Function CurrentDisplayableFactory__m_setMyCanvas_1__pO__xMyCanvas(ByVal this_ As LongInt, ByVal p_displayable As LongInt) As LongInt
     Dim l_displayable As LongInt = p_displayable
     If jt(jb(jisa(jclass(CurrentDisplayableFactory__uget_displayable(this_)), jcid_MyCanvas))) Then
-        If jt(jm_hasChild_1__hO(l_displayable, CurrentDisplayableFactory__uget_displayable(this_))) Then
-            PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(!"Child Displayable is already set for: ")), jm_toString_1__hO(CurrentDisplayableFactory__uget_stringUtil(this_), l_displayable))), this_, CurrentDisplayableFactory__uget_SET_DISPLAYABLE(this_))
+        If jt(jm_hasChild_1__hO__xMyCanvas(l_displayable, CurrentDisplayableFactory__uget_displayable(this_))) Then
+            PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(!"Child Displayable is already set for: ")), jm_toString_1__hO__xMyCanvas(CurrentDisplayableFactory__uget_stringUtil(this_), l_displayable))), this_, CurrentDisplayableFactory__uget_SET_DISPLAYABLE(this_))
             If (jexc <> 0) Then
                 Return 0
             End If
             Return 0
         End If
     End If
-    jm_setDisplayable_1__hO(this_, l_displayable)
+    jm_setDisplayable_1__hO__xMyCanvas(this_, l_displayable)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function CurrentDisplayableFactory__m_setDisplayable_1__pO(ByVal this_ As LongInt, ByVal p_displayable As LongInt) As LongInt
+Function CurrentDisplayableFactory__m_setDisplayable_1__pO__xDisplayable(ByVal this_ As LongInt, ByVal p_displayable As LongInt) As LongInt
     Dim l_displayable As LongInt = p_displayable
     CurrentDisplayableFactory__uset_displayable(this_, l_displayable)
-    jm_setOpenGlReadydisplayable_1__hO(this_, l_displayable)
+    jm_setOpenGlReadydisplayable_1__hO__xDisplayable(this_, l_displayable)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function CurrentDisplayableFactory__m_setOpenGlReadydisplayable_1__pO(ByVal this_ As LongInt, ByVal p_openGlReadydisplayable As LongInt) As LongInt
+Function CurrentDisplayableFactory__m_setOpenGlReadydisplayable_1__pO__xDisplayable(ByVal this_ As LongInt, ByVal p_openGlReadydisplayable As LongInt) As LongInt
     Dim l_openGlReadydisplayable As LongInt = p_openGlReadydisplayable
     CurrentDisplayableFactory__uset_openGlReadydisplayable(this_, l_openGlReadydisplayable)
     jm_update_0(this_)
@@ -176,9 +176,9 @@ Function CurrentDisplayableFactory__m_getOpenGlReadydisplayable_0(ByVal this_ As
     Return CurrentDisplayableFactory__uget_openGlReadydisplayable(this_)
     Return 0
 End Function
-Function CurrentDisplayableFactory__m_setRunnable_1__pO(ByVal this_ As LongInt, ByVal p_runnable As LongInt) As LongInt
+Function CurrentDisplayableFactory__m_setRunnable_1__pO__xGameRunnable(ByVal this_ As LongInt, ByVal p_runnable As LongInt) As LongInt
     Dim l_runnable As LongInt = p_runnable
-    PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), CurrentDisplayableFactory__uget_RUNNABLE(this_)), jm_toString_1__hO(CurrentDisplayableFactory__uget_stringUtil(this_), l_runnable))), this_, CurrentDisplayableFactory__uget_SET_RUNNABLE(this_))
+    PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), CurrentDisplayableFactory__uget_RUNNABLE(this_)), jm_toString_1__hO__xGameRunnable(CurrentDisplayableFactory__uget_stringUtil(this_), l_runnable))), this_, CurrentDisplayableFactory__uget_SET_RUNNABLE(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -189,7 +189,7 @@ Function CurrentDisplayableFactory__m_setRunnable_1__pO(ByVal this_ As LongInt, 
             Return 0
         End If
     Else
-        PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), CurrentDisplayableFactory__uget_RUNNABLE_WAS_ALREADY_IN_USE(this_)), jm_toString_1__hO(CurrentDisplayableFactory__uget_stringUtil(this_), l_runnable))), this_, CurrentDisplayableFactory__uget_SET_RUNNABLE(this_))
+        PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), CurrentDisplayableFactory__uget_RUNNABLE_WAS_ALREADY_IN_USE(this_)), jm_toString_1__hO__xGameRunnable(CurrentDisplayableFactory__uget_stringUtil(this_), l_runnable))), this_, CurrentDisplayableFactory__uget_SET_RUNNABLE(this_))
         If (jexc <> 0) Then
             Return 0
         End If
@@ -273,9 +273,9 @@ Function CurrentDisplayableFactory__m_getUsedRunnable_0(ByVal this_ As LongInt) 
     Return CurrentDisplayableFactory__uget_usedRunnable(this_)
     Return 0
 End Function
-Function CurrentDisplayableFactory__m_setUsedRunnable_1__pO(ByVal this_ As LongInt, ByVal p_usedRunnable As LongInt) As LongInt
+Function CurrentDisplayableFactory__m_setUsedRunnable_1__pO__xGameRunnable(ByVal this_ As LongInt, ByVal p_usedRunnable As LongInt) As LongInt
     Dim l_usedRunnable As LongInt = p_usedRunnable
-    PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), CurrentDisplayableFactory__uget_RUNNABLE(this_)), jm_toString_1__hO(CurrentDisplayableFactory__uget_stringUtil(this_), CurrentDisplayableFactory__uget_runnable(this_))), jgetf_COLON_SEP(CommonSeps__s_getInstance_0())), jm_toString_1__hO(CurrentDisplayableFactory__uget_stringUtil(this_), l_usedRunnable))), this_, CurrentDisplayableFactory__uget_SET_USED_RUNNABLE(this_))
+    PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), CurrentDisplayableFactory__uget_RUNNABLE(this_)), jm_toString_1__hO(CurrentDisplayableFactory__uget_stringUtil(this_), CurrentDisplayableFactory__uget_runnable(this_))), jgetf_COLON_SEP(CommonSeps__s_getInstance_0())), jm_toString_1__hO__xGameRunnable(CurrentDisplayableFactory__uget_stringUtil(this_), l_usedRunnable))), this_, CurrentDisplayableFactory__uget_SET_USED_RUNNABLE(this_))
     If (jexc <> 0) Then
         Return 0
     End If

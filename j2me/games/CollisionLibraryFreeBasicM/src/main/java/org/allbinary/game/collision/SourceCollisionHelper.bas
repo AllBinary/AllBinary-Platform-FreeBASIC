@@ -45,7 +45,7 @@ Function SourceCollisionHelper__new_1(ByVal p_layerInterface As LongInt) As Long
     End If
     Return this_
 End Function
-Function SourceCollisionHelper__m_isCollidable_1__pO(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt) As LongInt
+Function SourceCollisionHelper__m_isCollidable_1__pO__xCollidableCompositeLayer(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt) As LongInt
     Dim l_layerInterface As LongInt = p_layerInterface
     If jt(jb((SourceCollisionHelper__uget_sourceLayerInterface(this_) <> l_layerInterface))) Then
         Return 1

@@ -44,11 +44,11 @@ Function HealLayer__new_0() As LongInt
     End If
     Return this_
 End Function
-Function HealLayer__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function HealLayer__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Return 0
 End Function
-Function HealLayer__m_visit_1__pO(ByVal this_ As LongInt, ByVal p_healthInterface As LongInt) As LongInt
+Function HealLayer__m_visit_1__pO__xHealthInterface(ByVal this_ As LongInt, ByVal p_healthInterface As LongInt) As LongInt
     Dim l_healthInterface As LongInt = p_healthInterface
     If jt(jm_isAlive_0(l_healthInterface)) Then
         jm_healMax_0(l_healthInterface)

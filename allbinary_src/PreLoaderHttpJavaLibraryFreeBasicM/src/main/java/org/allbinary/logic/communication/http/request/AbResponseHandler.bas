@@ -59,12 +59,12 @@ Function AbResponseHandler__s_sendJspTagRedirect_2__pOO(ByVal p_pageContext As L
     End If
     Do
         If jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGERROR(LogConfigTypeFactory__s_getInstance_0()))) Then
-            jm_put_4__hSSSO(l_logUtil, jr_str(!"Jsp Tag Exception"), jr_str(!"AbResponseHandler"), jr_str(!"sendJspRedirect()"), l_e)
+            jm_put_4__hSSSO__xString_String_String_Exception(l_logUtil, jr_str(!"Jsp Tag Exception"), jr_str(!"AbResponseHandler"), jr_str(!"sendJspRedirect()"), l_e)
             If (jexc <> 0) Then
                 Exit Do
             End If
         End If
-        AbResponseHandler__s_sendRedirect_2__hOS(l_pageContext, jgetf_ERRORPAGE(FREEBLISKET_PATH_GLOBALS__s_getInstance_0()))
+        AbResponseHandler__s_sendRedirect_2__hOS__xPageContext_String(l_pageContext, jgetf_ERRORPAGE(FREEBLISKET_PATH_GLOBALS__s_getInstance_0()))
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -74,7 +74,7 @@ Function AbResponseHandler__s_sendJspTagRedirect_2__pOO(ByVal p_pageContext As L
         Dim l_e2 As LongInt = jexc
         jexc = 0
         If jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_LICENSINGERROR(LogConfigTypeFactory__s_getInstance_0()))) Then
-            jm_put_4__hSSSO(l_logUtil, jr_str(!"Exception in Redirect Handling"), jr_str(!"AbResponseHandler"), jr_str(!"sendJspRedirect"), l_e)
+            jm_put_4__hSSSO__xString_String_String_Exception(l_logUtil, jr_str(!"Exception in Redirect Handling"), jr_str(!"AbResponseHandler"), jr_str(!"sendJspRedirect"), l_e)
             If (jexc <> 0) Then
                 Return 0
             End If
@@ -99,12 +99,12 @@ Function AbResponseHandler__s_sendServletRedirect_2__pOO(ByVal p_pageContext As 
     End If
     Do
         If jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGERROR(LogConfigTypeFactory__s_getInstance_0()))) Then
-            jm_put_4__hSSSO(l_logUtil, jr_str(!"Jsp Tag Exception"), jr_str(!"AbResponseHandler"), jr_str(!"sendJspRedirect()"), l_e)
+            jm_put_4__hSSSO__xString_String_String_Exception(l_logUtil, jr_str(!"Jsp Tag Exception"), jr_str(!"AbResponseHandler"), jr_str(!"sendJspRedirect()"), l_e)
             If (jexc <> 0) Then
                 Exit Do
             End If
         End If
-        AbResponseHandler__s_sendRedirect_2__hOS(l_pageContext, jgetf_ERRORPAGE(FREEBLISKET_PATH_GLOBALS__s_getInstance_0()))
+        AbResponseHandler__s_sendRedirect_2__hOS__xPageContext_String(l_pageContext, jgetf_ERRORPAGE(FREEBLISKET_PATH_GLOBALS__s_getInstance_0()))
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -114,7 +114,7 @@ Function AbResponseHandler__s_sendServletRedirect_2__pOO(ByVal p_pageContext As 
         Dim l_e2 As LongInt = jexc
         jexc = 0
         If jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_LICENSINGERROR(LogConfigTypeFactory__s_getInstance_0()))) Then
-            jm_put_4__hSSSO(l_logUtil, jr_str(!"Exception in Redirect Handling"), jr_str(!"AbResponseHandler"), jr_str(!"sendJspRedirect"), l_e)
+            jm_put_4__hSSSO__xString_String_String_Exception(l_logUtil, jr_str(!"Exception in Redirect Handling"), jr_str(!"AbResponseHandler"), jr_str(!"sendJspRedirect"), l_e)
             If (jexc <> 0) Then
                 Return 0
             End If
@@ -139,12 +139,12 @@ Function AbResponseHandler__s_sendJspTagLicensingRedirect_2__pOO(ByVal p_pageCon
     End If
     Do
         If jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGERROR(LogConfigTypeFactory__s_getInstance_0()))) Then
-            jm_put_4__hSSSO(l_logUtil, jr_str(!"Licensing Exception"), jr_str(!"AbResponseHandler"), jr_str(!"sendJspTagLicensingRedirect()"), l_e)
+            jm_put_4__hSSSO__xString_String_String_Exception(l_logUtil, jr_str(!"Licensing Exception"), jr_str(!"AbResponseHandler"), jr_str(!"sendJspTagLicensingRedirect()"), l_e)
             If (jexc <> 0) Then
                 Exit Do
             End If
         End If
-        AbResponseHandler__s_sendRedirect_2__hOS(l_pageContext, jgetf_LICENSEERRORPAGE(FREEBLISKET_PATH_GLOBALS__s_getInstance_0()))
+        AbResponseHandler__s_sendRedirect_2__hOS__xPageContext_String(l_pageContext, jgetf_LICENSEERRORPAGE(FREEBLISKET_PATH_GLOBALS__s_getInstance_0()))
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -154,7 +154,7 @@ Function AbResponseHandler__s_sendJspTagLicensingRedirect_2__pOO(ByVal p_pageCon
         Dim l_e2 As LongInt = jexc
         jexc = 0
         If jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_LICENSINGERROR(LogConfigTypeFactory__s_getInstance_0()))) Then
-            jm_put_4__hSSSO(l_logUtil, jr_str(!"Exception in Redirect Handling"), jr_str(!"AbResponseHandler"), jr_str(!"sendJspTagLicensingRedirect"), l_e)
+            jm_put_4__hSSSO__xString_String_String_Exception(l_logUtil, jr_str(!"Exception in Redirect Handling"), jr_str(!"AbResponseHandler"), jr_str(!"sendJspTagLicensingRedirect"), l_e)
             If (jexc <> 0) Then
                 Return 0
             End If
@@ -179,12 +179,12 @@ Function AbResponseHandler__s_sendServletLicensingRedirect_2__pOO(ByVal p_pageCo
     End If
     Do
         If jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGERROR(LogConfigTypeFactory__s_getInstance_0()))) Then
-            jm_put_4__hSSSO(l_logUtil, jr_str(!"Licensing Exception"), jr_str(!"AbResponseHandler"), jr_str(!"sendServletLicensingRedirect()"), l_e)
+            jm_put_4__hSSSO__xString_String_String_Exception(l_logUtil, jr_str(!"Licensing Exception"), jr_str(!"AbResponseHandler"), jr_str(!"sendServletLicensingRedirect()"), l_e)
             If (jexc <> 0) Then
                 Exit Do
             End If
         End If
-        AbResponseHandler__s_sendRedirect_2__hOS(l_pageContext, jgetf_LICENSEERRORPAGE(FREEBLISKET_PATH_GLOBALS__s_getInstance_0()))
+        AbResponseHandler__s_sendRedirect_2__hOS__xPageContext_String(l_pageContext, jgetf_LICENSEERRORPAGE(FREEBLISKET_PATH_GLOBALS__s_getInstance_0()))
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -194,7 +194,7 @@ Function AbResponseHandler__s_sendServletLicensingRedirect_2__pOO(ByVal p_pageCo
         Dim l_e2 As LongInt = jexc
         jexc = 0
         If jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_LICENSINGERROR(LogConfigTypeFactory__s_getInstance_0()))) Then
-            jm_put_4__hSSSO(l_logUtil, jr_str(!"Exception in Redirect Handling"), jr_str(!"AbResponseHandler"), jr_str(!"sendServletLicensingRedirect"), l_e)
+            jm_put_4__hSSSO__xString_String_String_Exception(l_logUtil, jr_str(!"Exception in Redirect Handling"), jr_str(!"AbResponseHandler"), jr_str(!"sendServletLicensingRedirect"), l_e)
             If (jexc <> 0) Then
                 Return 0
             End If
@@ -232,7 +232,7 @@ Function AbResponseHandler__s_sendRedirect_2__pOS(ByVal p_pageContext As LongInt
         End If
     Else
         Do
-            jm_forward_2__hOO(l_requestDispatcher, l_request, l_response)
+            jm_forward_2__hOO__xHttpServletRequest_HttpServletResponse(l_requestDispatcher, l_request, l_response)
             If (jexc <> 0) Then
                 Exit Do
             End If

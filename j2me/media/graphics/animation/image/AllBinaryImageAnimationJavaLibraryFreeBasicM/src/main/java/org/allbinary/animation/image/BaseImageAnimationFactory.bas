@@ -94,7 +94,7 @@ Function BaseImageAnimationFactory__m_getSequenceArray_0(ByVal this_ As LongInt)
     Return BaseImageAnimationFactory__uget_sequenceArray(this_)
     Return 0
 End Function
-Function BaseImageAnimationFactory__m_setInitialScale_1__pO(ByVal this_ As LongInt, ByVal p_scaleProperties As LongInt) As LongInt
+Function BaseImageAnimationFactory__m_setInitialScale_1__pO__xScaleProperties(ByVal this_ As LongInt, ByVal p_scaleProperties As LongInt) As LongInt
     Dim l_scaleProperties As LongInt = p_scaleProperties
     BaseImageAnimationFactory__uset_scaleProperties(this_, l_scaleProperties)
     If jt(jgetf_shouldScale(BaseImageAnimationFactory__uget_scaleProperties(this_))) Then

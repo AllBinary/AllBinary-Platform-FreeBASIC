@@ -68,7 +68,7 @@ Function ThreadUtil__s_getInstance_0() As LongInt
     Return ThreadUtil__sget_instance()
     Return 0
 End Function
-Function ThreadUtil__m_isRunning_1__pO(ByVal this_ As LongInt, ByVal p_thread As LongInt) As LongInt
+Function ThreadUtil__m_isRunning_1__pO__xThread(ByVal this_ As LongInt, ByVal p_thread As LongInt) As LongInt
     Dim l_thread As LongInt = p_thread
     If jt(jb((jt(jb((l_thread <> 0))) AndAlso jt(jm_isAlive_0(l_thread))))) Then
         Return 1
@@ -77,9 +77,9 @@ Function ThreadUtil__m_isRunning_1__pO(ByVal this_ As LongInt, ByVal p_thread As
     End If
     Return 0
 End Function
-Function ThreadUtil__m_join_1__pO(ByVal this_ As LongInt, ByVal p_thread As LongInt) As LongInt
+Function ThreadUtil__m_join_1__pO__xThread(ByVal this_ As LongInt, ByVal p_thread As LongInt) As LongInt
     Dim l_thread As LongInt = p_thread
-    If jt(jm_isRunning_1__hO(ThreadUtil__s_getInstance_0(), l_thread)) Then
+    If jt(jm_isRunning_1__hO__xThread(ThreadUtil__s_getInstance_0(), l_thread)) Then
         jm_putF_3__hSOS(ThreadUtil__uget_logUtil(this_), jr_str(!"Waiting for Thread To Join/End"), this_, ThreadUtil__uget_JOIN(this_))
         If (jexc <> 0) Then
             Return 0

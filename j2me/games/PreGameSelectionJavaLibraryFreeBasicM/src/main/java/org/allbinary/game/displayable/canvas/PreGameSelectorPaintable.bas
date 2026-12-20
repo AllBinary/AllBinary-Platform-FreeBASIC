@@ -68,17 +68,17 @@ Function PreGameSelectorPaintable__m_update_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function PreGameSelectorPaintable__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function PreGameSelectorPaintable__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     jm_setColor_1__hI(l_graphics, jm_intValue_0(jgetf_WHITE(BasicColorFactory__s_getInstance_0())))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_paint_3__hOSI(PreGameSelectorPaintable__uget_canvasDrawLineString(this_), l_graphics, PreGameSelectorPaintable__uget_title(this_), 0)
+    jm_paint_3__hOSI__xGraphics_String_int(PreGameSelectorPaintable__uget_canvasDrawLineString(this_), l_graphics, PreGameSelectorPaintable__uget_title(this_), 0)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_paint_1__hO(jm_getPreGameSelectionForm_0(this_), l_graphics)
+    jm_paint_1__hO__xGraphics(jm_getPreGameSelectionForm_0(this_), l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If

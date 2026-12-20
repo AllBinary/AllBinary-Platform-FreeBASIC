@@ -71,7 +71,7 @@ Function CachingGeographicMapCellPositionFactory__m_createInstance_4__pIIII(ByVa
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_put_2__hSO(l_hashtable, l_cellPositionKey, l_cellPositionCanBeNull)
+        jm_put_2__hSO__xString_Any(l_hashtable, l_cellPositionKey, l_cellPositionCanBeNull)
         If (jexc <> 0) Then
             Return 0
         End If

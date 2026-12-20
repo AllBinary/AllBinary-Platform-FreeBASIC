@@ -65,7 +65,7 @@ Function ImageRotationUtil__new_0() As LongInt
     End If
     Return this_
 End Function
-Function ImageRotationUtil__m_rotateImage_3__pOOI(ByVal this_ As LongInt, ByVal p_originalImage As LongInt, ByVal p_image As LongInt, ByVal p_totalAngle As LongInt) As LongInt
+Function ImageRotationUtil__m_rotateImage_3__pOOI__xImage_Image_int(ByVal this_ As LongInt, ByVal p_originalImage As LongInt, ByVal p_image As LongInt, ByVal p_totalAngle As LongInt) As LongInt
     Dim l_originalImage As LongInt = p_originalImage
     Dim l_image As LongInt = p_image
     Dim l_totalAngle As LongInt = p_totalAngle
@@ -75,7 +75,7 @@ Function ImageRotationUtil__m_rotateImage_3__pOOI(ByVal this_ As LongInt, ByVal 
         If (jexc <> 0) Then
             Return 0
         End If
-        Dim l_canvas As LongInt = jm_getCanvas_1__hO(ImageRotationUtil__uget_playnUtil(this_), l_canvasImage)
+        Dim l_canvas As LongInt = jm_getCanvas_1__hO__xImageImpl(ImageRotationUtil__uget_playnUtil(this_), l_canvasImage)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -91,11 +91,11 @@ Function ImageRotationUtil__m_rotateImage_3__pOOI(ByVal this_ As LongInt, ByVal 
         If (jexc <> 0) Then
             Return 0
         End If
-        Dim l_image2 As LongInt = jm_rotateImageCanvasSurface_4__hOOOI(this_, l_originalImage, l_image, l_canvas, l_totalAngle)
+        Dim l_image2 As LongInt = jm_rotateImageCanvasSurface_4__hOOOI__xImage_Image_Canvas_int(this_, l_originalImage, l_image, l_canvas, l_totalAngle)
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_drawImage_3__hOOO(this_, l_originalImage, l_image, l_canvas)
+        jm_drawImage_3__hOOO__xImage_Image_Canvas(this_, l_originalImage, l_image, l_canvas)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -109,7 +109,7 @@ Function ImageRotationUtil__m_rotateImage_3__pOOI(ByVal this_ As LongInt, ByVal 
     End If
     Return 0
 End Function
-Function ImageRotationUtil__m_rotateImageCanvasSurfaceClear_4__pOOOI(ByVal this_ As LongInt, ByVal p_originalImage As LongInt, ByVal p_image As LongInt, ByVal p_canvasSurface As LongInt, ByVal p_totalAngle As LongInt) As LongInt
+Function ImageRotationUtil__m_rotateImageCanvasSurfaceClear_4__pOOOI__xImage_Image_Canvas_int(ByVal this_ As LongInt, ByVal p_originalImage As LongInt, ByVal p_image As LongInt, ByVal p_canvasSurface As LongInt, ByVal p_totalAngle As LongInt) As LongInt
     Dim l_originalImage As LongInt = p_originalImage
     Dim l_image As LongInt = p_image
     Dim l_canvasSurface As LongInt = p_canvasSurface
@@ -127,13 +127,13 @@ Function ImageRotationUtil__m_rotateImageCanvasSurfaceClear_4__pOOOI(ByVal this_
         If (jexc <> 0) Then
             Return 0
         End If
-        Return jm_rotateImageCanvasSurface_4__hOOOI(this_, l_originalImage, l_image, l_canvasSurface, l_totalAngle)
+        Return jm_rotateImageCanvasSurface_4__hOOOI__xImage_Image_Canvas_int(this_, l_originalImage, l_image, l_canvasSurface, l_totalAngle)
     Else
         Return 0
     End If
     Return 0
 End Function
-Function ImageRotationUtil__m_rotateImageCanvasSurface_4__pOOOI(ByVal this_ As LongInt, ByVal p_originalImage As LongInt, ByVal p_image As LongInt, ByVal p_canvasSurface As LongInt, ByVal p_totalAngle As LongInt) As LongInt
+Function ImageRotationUtil__m_rotateImageCanvasSurface_4__pOOOI__xImage_Image_Canvas_int(ByVal this_ As LongInt, ByVal p_originalImage As LongInt, ByVal p_image As LongInt, ByVal p_canvasSurface As LongInt, ByVal p_totalAngle As LongInt) As LongInt
     Dim l_originalImage As LongInt = p_originalImage
     Dim l_image As LongInt = p_image
     Dim l_canvasSurface As LongInt = p_canvasSurface
@@ -149,7 +149,7 @@ Function ImageRotationUtil__m_rotateImageCanvasSurface_4__pOOOI(ByVal this_ As L
     End If
     Return 0
 End Function
-Function ImageRotationUtil__m_drawImage_3__pOOO(ByVal this_ As LongInt, ByVal p_originalImage As LongInt, ByVal p_image As LongInt, ByVal p_canvasSurface As LongInt) As LongInt
+Function ImageRotationUtil__m_drawImage_3__pOOO__xImage_Image_Canvas(ByVal this_ As LongInt, ByVal p_originalImage As LongInt, ByVal p_image As LongInt, ByVal p_canvasSurface As LongInt) As LongInt
     Dim l_originalImage As LongInt = p_originalImage
     Dim l_image As LongInt = p_image
     Dim l_canvasSurface As LongInt = p_canvasSurface
@@ -167,20 +167,20 @@ Function ImageRotationUtil__m_drawImage_3__pOOO(ByVal this_ As LongInt, ByVal p_
             Return 0
         End If
     End If
-    jm_draw_3__hOII(l_canvasSurface, l_originalPlayNImage, jidiv(ji((0 - jm_getWidth_0(l_originalImage))), 2), jidiv(ji((0 - jm_getHeight_0(l_originalImage))), 2))
+    jm_draw_3__hOII__xCoreImage_int_int(l_canvasSurface, l_originalPlayNImage, jidiv(ji((0 - jm_getWidth_0(l_originalImage))), 2), jidiv(ji((0 - jm_getHeight_0(l_originalImage))), 2))
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function ImageRotationUtil__m_createRotatedImage_2__pOI(ByVal this_ As LongInt, ByVal p_originalImage As LongInt, ByVal p_rotationInDegrees As LongInt) As LongInt
+Function ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int(ByVal this_ As LongInt, ByVal p_originalImage As LongInt, ByVal p_rotationInDegrees As LongInt) As LongInt
     Dim l_originalImage As LongInt = p_originalImage
     Dim l_rotationInDegrees As LongInt = p_rotationInDegrees
     Dim l_image As LongInt = jm_createImageWH_2__hII(ImageCreationUtil__s_getInstance_0(), jm_getWidth_0(l_originalImage), jm_getHeight_0(l_originalImage))
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_rotatedImage As LongInt = jm_rotateImage_3__hOOI(this_, l_originalImage, l_image, l_rotationInDegrees)
+    Dim l_rotatedImage As LongInt = jm_rotateImage_3__hOOI__xImage_Image_int(this_, l_originalImage, l_image, l_rotationInDegrees)
     If (jexc <> 0) Then
         Return 0
     End If

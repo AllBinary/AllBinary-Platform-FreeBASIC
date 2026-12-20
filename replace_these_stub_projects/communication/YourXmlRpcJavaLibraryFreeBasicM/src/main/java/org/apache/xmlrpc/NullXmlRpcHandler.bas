@@ -54,7 +54,7 @@ Function NullXmlRpcHandler__new_0() As LongInt
     End If
     Return this_
 End Function
-Function NullXmlRpcHandler__m_execute_2__pSO(ByVal this_ As LongInt, ByVal p_method As LongInt, ByVal p_params As LongInt) As LongInt
+Function NullXmlRpcHandler__m_execute_2__pSO__xString_BasicArrayList(ByVal this_ As LongInt, ByVal p_method As LongInt, ByVal p_params As LongInt) As LongInt
     Dim l_method As LongInt = p_method
     Dim l_params As LongInt = p_params
     Return jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())

@@ -36,7 +36,7 @@ Function ImageComparisonResultFrameCacheable__init_2(ByVal this_ As LongInt, ByV
         Return 0
     End If
     ImageComparisonResultFrameCacheable__initFields(this_)
-    jm_setImageComparisonResult_1__hO(this_, l_imageComparisonResult)
+    jm_setImageComparisonResult_1__hO__xImageComparisonResult(this_, l_imageComparisonResult)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -60,7 +60,7 @@ Function ImageComparisonResultFrameCacheable__m_getFrame_0(ByVal this_ As LongIn
     Return ImageComparisonResultFrameCacheable__uget_frame(this_)
     Return 0
 End Function
-Function ImageComparisonResultFrameCacheable__m_setFrame_1__pO(ByVal this_ As LongInt, ByVal p_frame As LongInt) As LongInt
+Function ImageComparisonResultFrameCacheable__m_setFrame_1__pO__xLong(ByVal this_ As LongInt, ByVal p_frame As LongInt) As LongInt
     Dim l_frame As LongInt = p_frame
     ImageComparisonResultFrameCacheable__uset_frame(this_, l_frame)
     Return 0
@@ -69,7 +69,7 @@ Function ImageComparisonResultFrameCacheable__m_getImageComparisonResult_0(ByVal
     Return ImageComparisonResultFrameCacheable__uget_imageComparisonResult(this_)
     Return 0
 End Function
-Function ImageComparisonResultFrameCacheable__m_setImageComparisonResult_1__pO(ByVal this_ As LongInt, ByVal p_imageComparisonResult As LongInt) As LongInt
+Function ImageComparisonResultFrameCacheable__m_setImageComparisonResult_1__pO__xImageComparisonResult(ByVal this_ As LongInt, ByVal p_imageComparisonResult As LongInt) As LongInt
     Dim l_imageComparisonResult As LongInt = p_imageComparisonResult
     ImageComparisonResultFrameCacheable__uset_imageComparisonResult(this_, l_imageComparisonResult)
     Return 0

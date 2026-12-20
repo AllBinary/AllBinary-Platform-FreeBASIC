@@ -66,10 +66,10 @@ Function StoreTagWorkFlowHelperFactory__new_0() As LongInt
     End If
     Return this_
 End Function
-Function StoreTagWorkFlowHelperFactory__m_getInstance_2__pOO(ByVal this_ As LongInt, ByVal p_propertiesHashMap As LongInt, ByVal p_pageContext As LongInt) As LongInt
+Function StoreTagWorkFlowHelperFactory__m_getInstance_2__pOO__xHashMap_PageContext(ByVal this_ As LongInt, ByVal p_propertiesHashMap As LongInt, ByVal p_pageContext As LongInt) As LongInt
     Dim l_propertiesHashMap As LongInt = p_propertiesHashMap
     Dim l_pageContext As LongInt = p_pageContext
-    Return HelperFactory__s_getInstance_4__hSSOO(StoreTagWorkFlowHelperFactory__uget_FACTORYNAME(this_), StoreTagWorkFlowHelperFactory__uget_CLASSNAME(this_), l_propertiesHashMap, l_pageContext)
+    Return HelperFactory__s_getInstance_4__hSSOO__xString_String_HashMap_PageContext(StoreTagWorkFlowHelperFactory__uget_FACTORYNAME(this_), StoreTagWorkFlowHelperFactory__uget_CLASSNAME(this_), l_propertiesHashMap, l_pageContext)
     Return 0
 End Function
 

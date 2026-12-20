@@ -65,7 +65,7 @@ Function AllBinaryHTMLImageRotationAnimation__init_5(ByVal this_ As LongInt, ByV
     If (jexc <> 0) Then
         Return 0
     End If
-    jr_aset(AllBinaryHTMLImageRotationAnimation__uget_twoImages(this_), 1, jm_createImage_1__hO(ImageCopyUtil__s_getInstance_0(), l_image))
+    jr_aset(AllBinaryHTMLImageRotationAnimation__uget_twoImages(this_), 1, jm_createImage_1__hO__xImage(ImageCopyUtil__s_getInstance_0(), l_image))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -88,14 +88,14 @@ Function AllBinaryHTMLImageRotationAnimation__new_5(ByVal p_originalImage As Lon
     End If
     Return this_
 End Function
-Function AllBinaryHTMLImageRotationAnimation__m_getCanvasSurface_1__pO(ByVal this_ As LongInt, ByVal p_image As LongInt) As LongInt
+Function AllBinaryHTMLImageRotationAnimation__m_getCanvasSurface_1__pO__xImage(ByVal this_ As LongInt, ByVal p_image As LongInt) As LongInt
     Dim l_image As LongInt = p_image
     Dim l_htmlImage As LongInt = l_image
     Dim l_canvasImage As LongInt = jm_getImage_0(l_htmlImage)
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_canvasSurface As LongInt = jm_getCanvasSurface_1__hO(l_htmlImage, l_canvasImage)
+    Dim l_canvasSurface As LongInt = jm_getCanvasSurface_1__hO__xCanvasImage(l_htmlImage, l_canvasImage)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -106,13 +106,13 @@ Function AllBinaryHTMLImageRotationAnimation__m_getCanvasSurface_1__pO(ByVal thi
     Return l_canvasSurface
     Return 0
 End Function
-Function AllBinaryHTMLImageRotationAnimation__m_setBasicColorP_1__pO(ByVal this_ As LongInt, ByVal p_basicColor As LongInt) As LongInt
+Function AllBinaryHTMLImageRotationAnimation__m_setBasicColorP_1__pO__xBasicColor(ByVal this_ As LongInt, ByVal p_basicColor As LongInt) As LongInt
     Dim l_basicColor As LongInt = p_basicColor
     Dim l_changed As LongInt = 0
     If jt(jb((jt(jb((jm_getBasicColorP_0(this_) = 0))) OrElse jt(jb((jm_intValue_0(jm_getBasicColorP_0(this_)) <> jm_intValue_0(l_basicColor))))))) Then
         l_changed = 1
     End If
-    ImageBaseRotationAnimation__m_setBasicColorP_1__hO(this_, l_basicColor)
+    ImageBaseRotationAnimation__m_setBasicColorP_1__hO__xBasicColor(this_, l_basicColor)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -223,7 +223,7 @@ Function AllBinaryHTMLImageRotationAnimation__m_swap_0(ByVal this_ As LongInt) A
     End If
     Return 0
 End Function
-Function AllBinaryHTMLImageRotationAnimation__m_paintXY_3__pOII(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
+Function AllBinaryHTMLImageRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_x As LongInt = p_x
     Dim l_y As LongInt = p_y

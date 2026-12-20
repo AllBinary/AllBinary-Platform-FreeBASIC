@@ -81,10 +81,10 @@ Function RaceTrackRandomDropCellPositionGenerator__new_0() As LongInt
     End If
     Return this_
 End Function
-Function RaceTrackRandomDropCellPositionGenerator__m_update_2__pOO(ByVal this_ As LongInt, ByVal p_allBinaryGameLayerManager As LongInt, ByVal p_geographicMapInterface As LongInt) As LongInt
+Function RaceTrackRandomDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap(ByVal this_ As LongInt, ByVal p_allBinaryGameLayerManager As LongInt, ByVal p_geographicMapInterface As LongInt) As LongInt
     Dim l_allBinaryGameLayerManager As LongInt = p_allBinaryGameLayerManager
     Dim l_geographicMapInterface As LongInt = p_geographicMapInterface
-    RaceTrackDropCellPositionGenerator__m_update_2__hOO(this_, l_allBinaryGameLayerManager, l_geographicMapInterface)
+    RaceTrackDropCellPositionGenerator__m_update_2__hOO__xAllBinaryGameLayerManager_BasicGeographicMap(this_, l_allBinaryGameLayerManager, l_geographicMapInterface)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -102,7 +102,7 @@ Function RaceTrackRandomDropCellPositionGenerator__m_update_2__pOO(ByVal this_ A
     End If
     Return 0
 End Function
-Function RaceTrackRandomDropCellPositionGenerator__m_drop_2__pOI(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt, ByVal p_index As LongInt) As LongInt
+Function RaceTrackRandomDropCellPositionGenerator__m_drop_2__pOI__xAllBinaryLayerManager_int(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt, ByVal p_index As LongInt) As LongInt
     Dim l_allBinaryLayerManager As LongInt = p_allBinaryLayerManager
     Dim l_index As LongInt = p_index
     Dim l_geographicMapCellPosition As LongInt = jm_get_1__hI(RaceTrackRandomDropCellPositionGenerator__uget_list(this_), l_index)
@@ -141,11 +141,11 @@ Function RaceTrackRandomDropCellPositionGenerator__m_drop_2__pOI(ByVal this_ As 
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_pickupLayer As LongInt = jm_getInstanceXYZ_4__hOIII(PickupLayerCircularStaticPool__s_getInstance_0(), l_pickedUpLayerInterfaceFactory, l_x, l_y, ji((jm_getZP_0(l_tiledLayer) + 3)))
+    Dim l_pickupLayer As LongInt = jm_getInstanceXYZ_4__hOIII__xPickedUpLayerInterfaceFactoryInterface_int_int_int(PickupLayerCircularStaticPool__s_getInstance_0(), l_pickedUpLayerInterfaceFactory, l_x, l_y, ji((jm_getZP_0(l_tiledLayer) + 3)))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setTiledLayer_1__hO(l_pickupLayer, l_tiledLayer)
+    jm_setTiledLayer_1__hO__xAllBinaryTiledLayer(l_pickupLayer, l_tiledLayer)
     If (jexc <> 0) Then
         Return 0
     End If

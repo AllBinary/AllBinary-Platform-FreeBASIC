@@ -52,7 +52,7 @@ Function BouncyCastleProvider__new_0() As LongInt
     End If
     Return this_
 End Function
-Function BouncyCastleProvider__m_setParameter_2__pSO(ByVal this_ As LongInt, ByVal p_parameterName As LongInt, ByVal p_parameter As LongInt) As LongInt
+Function BouncyCastleProvider__m_setParameter_2__pSO__xString_Any(ByVal this_ As LongInt, ByVal p_parameterName As LongInt, ByVal p_parameter As LongInt) As LongInt
     Dim l_parameterName As LongInt = p_parameterName
     Dim l_parameter As LongInt = p_parameter
     Return 0

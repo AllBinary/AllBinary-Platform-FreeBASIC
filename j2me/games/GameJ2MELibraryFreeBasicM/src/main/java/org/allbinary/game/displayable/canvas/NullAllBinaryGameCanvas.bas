@@ -61,7 +61,7 @@ Function NullAllBinaryGameCanvas__m_getLayerManager_0(ByVal this_ As LongInt) As
     End If
     Return 0
 End Function
-Function NullAllBinaryGameCanvas__m_addCommand_1__pO(ByVal this_ As LongInt, ByVal p_cmd As LongInt) As LongInt
+Function NullAllBinaryGameCanvas__m_addCommand_1__pO__xCommand(ByVal this_ As LongInt, ByVal p_cmd As LongInt) As LongInt
     Dim l_cmd As LongInt = p_cmd
     jthrow(RuntimeException__new_0())
     If (jexc <> 0) Then
@@ -83,7 +83,7 @@ Function NullAllBinaryGameCanvas__m_getWidth_0(ByVal this_ As LongInt) As LongIn
     End If
     Return 0
 End Function
-Function NullAllBinaryGameCanvas__m_removeCommand_1__pO(ByVal this_ As LongInt, ByVal p_cmd As LongInt) As LongInt
+Function NullAllBinaryGameCanvas__m_removeCommand_1__pO__xCommand(ByVal this_ As LongInt, ByVal p_cmd As LongInt) As LongInt
     Dim l_cmd As LongInt = p_cmd
     jthrow(RuntimeException__new_0())
     If (jexc <> 0) Then
@@ -91,7 +91,7 @@ Function NullAllBinaryGameCanvas__m_removeCommand_1__pO(ByVal this_ As LongInt, 
     End If
     Return 0
 End Function
-Function NullAllBinaryGameCanvas__m_setCommandListener_1__pO(ByVal this_ As LongInt, ByVal p_l As LongInt) As LongInt
+Function NullAllBinaryGameCanvas__m_setCommandListener_1__pO__xCommandListener(ByVal this_ As LongInt, ByVal p_l As LongInt) As LongInt
     Dim l_l As LongInt = p_l
     jthrow(RuntimeException__new_0())
     If (jexc <> 0) Then

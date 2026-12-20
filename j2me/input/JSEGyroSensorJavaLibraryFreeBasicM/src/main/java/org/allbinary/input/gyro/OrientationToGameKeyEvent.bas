@@ -60,7 +60,7 @@ Function OrientationToGameKeyEvent__new_0() As LongInt
     End If
     Return this_
 End Function
-Function OrientationToGameKeyEvent__m_setAllBinaryGyroSensor_1__pO(ByVal this_ As LongInt, ByVal p_allBinaryGyroSensor As LongInt) As LongInt
+Function OrientationToGameKeyEvent__m_setAllBinaryGyroSensor_1__pO__xAllBinaryOrientationSensor(ByVal this_ As LongInt, ByVal p_allBinaryGyroSensor As LongInt) As LongInt
     Dim l_allBinaryGyroSensor As LongInt = p_allBinaryGyroSensor
     OrientationToGameKeyEvent__uset_allBinaryGyroSensor(this_, l_allBinaryGyroSensor)
     Return 0
@@ -72,7 +72,7 @@ End Function
 Function OrientationToGameKeyEvent__m_process_0(ByVal this_ As LongInt) As LongInt
     Return 0
 End Function
-Function OrientationToGameKeyEvent__m_updateGameKeyEvents_4__pOIII(ByVal this_ As LongInt, ByVal p_orientation As LongInt, ByVal p_yaw As LongInt, ByVal p_pitch As LongInt, ByVal p_roll As LongInt) As LongInt
+Function OrientationToGameKeyEvent__m_updateGameKeyEvents_4__pOIII__xOrientation_int_int_int(ByVal this_ As LongInt, ByVal p_orientation As LongInt, ByVal p_yaw As LongInt, ByVal p_pitch As LongInt, ByVal p_roll As LongInt) As LongInt
     Dim l_orientation As LongInt = p_orientation
     Dim l_yaw As LongInt = p_yaw
     Dim l_pitch As LongInt = p_pitch

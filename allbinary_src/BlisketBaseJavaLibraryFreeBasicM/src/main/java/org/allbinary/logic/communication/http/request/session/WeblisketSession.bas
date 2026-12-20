@@ -58,7 +58,7 @@ Function WeblisketSession__init_b_2(ByVal this_ As LongInt, ByVal p_hashMap As L
         Return 0
     End If
     If jt(jb((jm_getStoreName_0(this_) = 0))) Then
-        jm_setStoreName_1__hO(this_, jm_get_1__hU(l_propertiesHashMap, jgetf_NAME(StoreFrontData__s_getInstance_0())))
+        jm_setStoreName_1__hO__xString(this_, jm_get_1__hS(l_propertiesHashMap, jgetf_NAME(StoreFrontData__s_getInstance_0())))
         If (jexc <> 0) Then
             Return 0
         End If
@@ -109,17 +109,17 @@ Function WeblisketSession__m_setAuthenticated_0(ByVal this_ As LongInt) As LongI
     End If
     Return 0
 End Function
-Function WeblisketSession__m_setRole_1__pO(ByVal this_ As LongInt, ByVal p_aRole As LongInt) As LongInt
+Function WeblisketSession__m_setRole_1__pO__xUserRole(ByVal this_ As LongInt, ByVal p_aRole As LongInt) As LongInt
     Dim l_aRole As LongInt = p_aRole
-    jm_setAttribute_2__hSO(WeblisketSession__uget_session(this_), jm_toString_0(UserRoleData__sget_NAME()), l_aRole)
+    jm_setAttribute_2__hSO__xString_UserRole(WeblisketSession__uget_session(this_), jm_toString_0(UserRoleData__sget_NAME()), l_aRole)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function WeblisketSession__m_setAttempts_1__pO(ByVal this_ As LongInt, ByVal p_value As LongInt) As LongInt
+Function WeblisketSession__m_setAttempts_1__pO__xInteger(ByVal this_ As LongInt, ByVal p_value As LongInt) As LongInt
     Dim l_value As LongInt = p_value
-    jm_setAttribute_2__hSO(WeblisketSession__uget_session(this_), WeblisketSessionData__sget_ATTEMPTS(), l_value)
+    jm_setAttribute_2__hSO__xString_Integer(WeblisketSession__uget_session(this_), WeblisketSessionData__sget_ATTEMPTS(), l_value)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -135,7 +135,7 @@ Function WeblisketSession__m_setTimeout_1__pS(ByVal this_ As LongInt, ByVal p_va
 End Function
 Function WeblisketSession__m_setStoreName_1__pS(ByVal this_ As LongInt, ByVal p_value As LongInt) As LongInt
     Dim l_value As LongInt = p_value
-    jm_setAttribute_2__hUS(WeblisketSession__uget_session(this_), jgetf_NAME(StoreFrontData__s_getInstance_0()), l_value)
+    jm_setAttribute_2__hSS(WeblisketSession__uget_session(this_), jgetf_NAME(StoreFrontData__s_getInstance_0()), l_value)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -170,7 +170,7 @@ Function WeblisketSession__m_getTimeout_0(ByVal this_ As LongInt) As LongInt
     Return 0
 End Function
 Function WeblisketSession__m_getStoreName_0(ByVal this_ As LongInt) As LongInt
-    Return jm_getAttribute_1__hU(WeblisketSession__uget_session(this_), jgetf_NAME(StoreFrontData__s_getInstance_0()))
+    Return jm_getAttribute_1__hS(WeblisketSession__uget_session(this_), jgetf_NAME(StoreFrontData__s_getInstance_0()))
     Return 0
 End Function
 Function WeblisketSession__m_getRole_0(ByVal this_ As LongInt) As LongInt
@@ -205,7 +205,7 @@ Function WeblisketSession__m_getOrder_0(ByVal this_ As LongInt) As LongInt
                 Return 0
             End If
         End If
-        jm_setAttribute_2__hSO(WeblisketSession__uget_session(this_), l_basketName, l_orderInterface)
+        jm_setAttribute_2__hSO__xString_OrderInterface(WeblisketSession__uget_session(this_), l_basketName, l_orderInterface)
         If (jexc <> 0) Then
             Return 0
         End If

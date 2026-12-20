@@ -102,7 +102,7 @@ Function HeadingValidation__init_b_1(ByVal this_ As LongInt, ByVal p_hashMap As 
         Return 0
     End If
     HeadingValidation__initFields(this_)
-    jm_getFormData_1__hO(this_, l_hashMap)
+    jm_getFormData_1__hO__xHashMap(this_, l_hashMap)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -117,7 +117,7 @@ Function HeadingValidation__new_b_1(ByVal p_hashMap As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function HeadingValidation__m_getFormData_1__pO(ByVal this_ As LongInt, ByVal p_hashMap As LongInt) As LongInt
+Function HeadingValidation__m_getFormData_1__pO__xHashMap(ByVal this_ As LongInt, ByVal p_hashMap As LongInt) As LongInt
     Dim l_hashMap As LongInt = p_hashMap
     HeadingValidation__uset_title(this_, TitleValidation__new_1(l_hashMap))
     If (jexc <> 0) Then
@@ -226,22 +226,22 @@ Function HeadingValidation__m_toValidationInfoDoc_0(ByVal this_ As LongInt) As L
     Return 0
     Return 0
 End Function
-Function HeadingValidation__m_toValidationInfoNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function HeadingValidation__m_toValidationInfoNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Return 0
     Return 0
 End Function
-Function HeadingValidation__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function HeadingValidation__m_toXmlNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Dim l_node As LongInt = jm_createElement_1__hS(l_document, HeadingData__sget_NAME())
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(HeadingValidation__uget_logo(this_), l_document))
+    jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(HeadingValidation__uget_logo(this_), l_document))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(HeadingValidation__uget_title(this_), l_document))
+    jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(HeadingValidation__uget_title(this_), l_document))
     If (jexc <> 0) Then
         Return 0
     End If

@@ -114,12 +114,12 @@ Function GitProcessHelper__m_trackedFiles_3__pSSS(ByVal this_ As LongInt, ByVal 
     Dim l_relativePath As LongInt = 0
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N78428 As Boolean = True
+        Dim jfirst_N78436 As Boolean = True
         Do
-            If (Not jfirst_N78428) Then
+            If (Not jfirst_N78436) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N78428 = False
+            jfirst_N78436 = False
             If (Not jt(jb((l_index < jr_alen(l_output))))) Then
                 Exit Do
             End If
@@ -144,10 +144,10 @@ Function GitProcessHelper__m_trackedFiles_3__pSSS(ByVal this_ As LongInt, ByVal 
     Return l_files
     Return 0
 End Function
-Function GitProcessHelper__m_isTracked_1__pO(ByVal this_ As LongInt, ByVal p_file As LongInt) As LongInt
+Function GitProcessHelper__m_isTracked_1__pO__xAbFile(ByVal this_ As LongInt, ByVal p_file As LongInt) As LongInt
     Dim l_file As LongInt = p_file
     Do
-        Dim l_nativeFile As LongInt = AbFileNativeUtil__s_get_1__hO(l_file)
+        Dim l_nativeFile As LongInt = AbFileNativeUtil__s_get_1__hO__xAbFile(l_file)
         If (jexc <> 0) Then
             Exit Do
         End If

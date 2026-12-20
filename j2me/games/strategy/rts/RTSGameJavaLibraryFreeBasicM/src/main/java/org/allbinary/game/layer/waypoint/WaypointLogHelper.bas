@@ -59,30 +59,30 @@ Function WaypointLogHelper__s_getInstance_0() As LongInt
     Return WaypointLogHelper__sget_instance()
     Return 0
 End Function
-Function WaypointLogHelper__m_onWaypointEvent_2__pOO(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt, ByVal p_advancedRTSGameLayer As LongInt) As LongInt
+Function WaypointLogHelper__m_onWaypointEvent_2__pOO__xPathFindingLayerInterface_PathFindingLayerInterface(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt, ByVal p_advancedRTSGameLayer As LongInt) As LongInt
     Dim l_associatedAdvancedRTSGameLayer As LongInt = p_associatedAdvancedRTSGameLayer
     Dim l_advancedRTSGameLayer As LongInt = p_advancedRTSGameLayer
     Return 0
 End Function
-Function WaypointLogHelper__m_addWaypointFromBuilding_2__pOO(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt, ByVal p_advancedRTSGameLayer As LongInt) As LongInt
+Function WaypointLogHelper__m_addWaypointFromBuilding_2__pOO__xPathFindingLayerInterface_PathFindingLayerInterface(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt, ByVal p_advancedRTSGameLayer As LongInt) As LongInt
     Dim l_associatedAdvancedRTSGameLayer As LongInt = p_associatedAdvancedRTSGameLayer
     Dim l_advancedRTSGameLayer As LongInt = p_advancedRTSGameLayer
     Return 0
 End Function
-Function WaypointLogHelper__m_addWaypointFromBuildingList_3__pOOO(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt, ByVal p_advancedRTSGameLayer As LongInt, ByVal p_list As LongInt) As LongInt
+Function WaypointLogHelper__m_addWaypointFromBuildingList_3__pOOO__xPathFindingLayerInterface_PathFindingLayerInterface_BasicArrayList(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt, ByVal p_advancedRTSGameLayer As LongInt, ByVal p_list As LongInt) As LongInt
     Dim l_associatedAdvancedRTSGameLayer As LongInt = p_associatedAdvancedRTSGameLayer
     Dim l_advancedRTSGameLayer As LongInt = p_advancedRTSGameLayer
     Dim l_list As LongInt = p_list
     Return 0
 End Function
-Function WaypointLogHelper__m_insertWaypoint_4__pOIOS(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt, ByVal p_index As LongInt, ByVal p_rtsLayer As LongInt, ByVal p_waypointName As LongInt) As LongInt
+Function WaypointLogHelper__m_insertWaypoint_4__pOIOS__xPathFindingLayerInterface_int_CollidableDestroyableDamageableLayer_String(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt, ByVal p_index As LongInt, ByVal p_rtsLayer As LongInt, ByVal p_waypointName As LongInt) As LongInt
     Dim l_associatedAdvancedRTSGameLayer As LongInt = p_associatedAdvancedRTSGameLayer
     Dim l_index As LongInt = p_index
     Dim l_rtsLayer As LongInt = p_rtsLayer
     Dim l_waypointName As LongInt = p_waypointName
     Return 0
 End Function
-Function WaypointLogHelper__m_insertWaypointList_5__pOIOSO(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt, ByVal p_index As LongInt, ByVal p_rtsLayer As LongInt, ByVal p_waypointName As LongInt, ByVal p_list As LongInt) As LongInt
+Function WaypointLogHelper__m_insertWaypointList_5__pOIOSO__xPathFindingLayerInterface_int_CollidableDestroyableDamageableLayer_String_BasicArrayList(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt, ByVal p_index As LongInt, ByVal p_rtsLayer As LongInt, ByVal p_waypointName As LongInt, ByVal p_list As LongInt) As LongInt
     Dim l_associatedAdvancedRTSGameLayer As LongInt = p_associatedAdvancedRTSGameLayer
     Dim l_index As LongInt = p_index
     Dim l_rtsLayer As LongInt = p_rtsLayer
@@ -90,31 +90,31 @@ Function WaypointLogHelper__m_insertWaypointList_5__pOIOSO(ByVal this_ As LongIn
     Dim l_list As LongInt = p_list
     Return 0
 End Function
-Function WaypointLogHelper__m_setRandomGeographicMapCellHistoryList_2__pOO(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt, ByVal p_pathsList As LongInt) As LongInt
+Function WaypointLogHelper__m_setRandomGeographicMapCellHistoryList_2__pOO__xPathFindingLayerInterface_BasicArrayList(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt, ByVal p_pathsList As LongInt) As LongInt
     Dim l_associatedAdvancedRTSGameLayer As LongInt = p_associatedAdvancedRTSGameLayer
     Dim l_pathsList As LongInt = p_pathsList
     Return 0
 End Function
-Function WaypointLogHelper__m_moveAwayFromBuilding_1__pO(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt) As LongInt
+Function WaypointLogHelper__m_moveAwayFromBuilding_1__pO__xPathFindingLayerInterface(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt) As LongInt
     Dim l_associatedAdvancedRTSGameLayer As LongInt = p_associatedAdvancedRTSGameLayer
     Return 0
 End Function
-Function WaypointLogHelper__m_needToMove_2__pOO(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt, ByVal p_unitWaypointBehavior As LongInt) As LongInt
+Function WaypointLogHelper__m_needToMove_2__pOO__xPathFindingLayerInterface_WaypointBehaviorBase(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt, ByVal p_unitWaypointBehavior As LongInt) As LongInt
     Dim l_associatedAdvancedRTSGameLayer As LongInt = p_associatedAdvancedRTSGameLayer
     Dim l_unitWaypointBehavior As LongInt = p_unitWaypointBehavior
     Return 0
 End Function
-Function WaypointLogHelper__m_setRandomGeographicMapCellHistory_1__pO(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt) As LongInt
+Function WaypointLogHelper__m_setRandomGeographicMapCellHistory_1__pO__xPathFindingLayerInterface(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt) As LongInt
     Dim l_associatedAdvancedRTSGameLayer As LongInt = p_associatedAdvancedRTSGameLayer
     Return 0
 End Function
-Function WaypointLogHelper__m_setCurrentPathGeographicMapCellPosition_3__pOOO(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt, ByVal p_existingCurrentPathGeographicMapCellPosition As LongInt, ByVal p_currentPathGeographicMapCellPosition As LongInt) As LongInt
+Function WaypointLogHelper__m_setCurrentPathGeographicMapCellPosition_3__pOOO__xPathFindingLayerInterface_GeographicMapCellPosition_GeographicMapCellPosition(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt, ByVal p_existingCurrentPathGeographicMapCellPosition As LongInt, ByVal p_currentPathGeographicMapCellPosition As LongInt) As LongInt
     Dim l_associatedAdvancedRTSGameLayer As LongInt = p_associatedAdvancedRTSGameLayer
     Dim l_existingCurrentPathGeographicMapCellPosition As LongInt = p_existingCurrentPathGeographicMapCellPosition
     Dim l_currentPathGeographicMapCellPosition As LongInt = p_currentPathGeographicMapCellPosition
     Return 0
 End Function
-Function WaypointLogHelper__m_setNextUnvisitedPathGeographicMapCellPosition_3__pOOO(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt, ByVal p_existingNextUnvisitedPathGeographicMapCellPosition As LongInt, ByVal p_nextUnvisitedPathGeographicMapCellPosition As LongInt) As LongInt
+Function WaypointLogHelper__m_setNextUnvisitedPathGeographicMapCellPosition_3__pOOO__xPathFindingLayerInterface_GeographicMapCellPosition_GeographicMapCellPosition(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt, ByVal p_existingNextUnvisitedPathGeographicMapCellPosition As LongInt, ByVal p_nextUnvisitedPathGeographicMapCellPosition As LongInt) As LongInt
     Dim l_associatedAdvancedRTSGameLayer As LongInt = p_associatedAdvancedRTSGameLayer
     Dim l_existingNextUnvisitedPathGeographicMapCellPosition As LongInt = p_existingNextUnvisitedPathGeographicMapCellPosition
     Dim l_nextUnvisitedPathGeographicMapCellPosition As LongInt = p_nextUnvisitedPathGeographicMapCellPosition

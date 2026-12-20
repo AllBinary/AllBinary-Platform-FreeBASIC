@@ -79,7 +79,7 @@ Function GeographicMapCellPositionArea__new_1(ByVal p_layerInterface As LongInt)
     End If
     Return this_
 End Function
-Function GeographicMapCellPositionArea__m_update_1__pO(ByVal this_ As LongInt, ByVal p_geographicMapInterface As LongInt) As LongInt
+Function GeographicMapCellPositionArea__m_update_1__pO__xBasicGeographicMap(ByVal this_ As LongInt, ByVal p_geographicMapInterface As LongInt) As LongInt
     Dim l_geographicMapInterface As LongInt = p_geographicMapInterface
     GeographicMapCellPositionArea__uset_occupyingGeographicMapCellPositionList(this_, jm_getAllXY_5__hOOIIO(GeographicMapCellPositionArea__uget_layerCoveringCellPositionsUtil(this_), l_geographicMapInterface, GeographicMapCellPositionArea__uget_layerInterface(this_), jm_getXP_0(GeographicMapCellPositionArea__uget_layerInterface(this_)), jm_getYP_0(GeographicMapCellPositionArea__uget_layerInterface(this_)), GeographicMapCellPositionArea__uget_reusableOccupyingGeographicMapCellPositionList(this_)))
     If (jexc <> 0) Then

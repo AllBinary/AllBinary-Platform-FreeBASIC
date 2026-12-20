@@ -60,7 +60,7 @@ Function PickupLayerCircularStaticPool__s_getInstance_0() As LongInt
     Return PickupLayerCircularStaticPool__sget_SINGLETON()
     Return 0
 End Function
-Function PickupLayerCircularStaticPool__m_getInstanceXYZ_4__pOIII(ByVal this_ As LongInt, ByVal p_pickedUpLayerInterfaceFactoryInterface As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt, ByVal p_z As LongInt) As LongInt
+Function PickupLayerCircularStaticPool__m_getInstanceXYZ_4__pOIII__xPickedUpLayerInterfaceFactoryInterface_int_int_int(ByVal this_ As LongInt, ByVal p_pickedUpLayerInterfaceFactoryInterface As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt, ByVal p_z As LongInt) As LongInt
     Dim l_pickedUpLayerInterfaceFactoryInterface As LongInt = p_pickedUpLayerInterfaceFactoryInterface
     Dim l_x As LongInt = p_x
     Dim l_y As LongInt = p_y

@@ -92,7 +92,7 @@ Function BasicUserRole__m_getSessionInactivityTimeout_0(ByVal this_ As LongInt) 
     Return BasicUserRole__uget_sessionInactivityTimeout(this_)
     Return 0
 End Function
-Function BasicUserRole__m_equals_1__pO(ByVal this_ As LongInt, ByVal p_basicUserRole As LongInt) As LongInt
+Function BasicUserRole__m_equals_1__pO__xBasicUserRole(ByVal this_ As LongInt, ByVal p_basicUserRole As LongInt) As LongInt
     Dim l_basicUserRole As LongInt = p_basicUserRole
     If jt(jb((jm_getRoleId_0(this_) = jm_getRoleId_0(l_basicUserRole)))) Then
         Return 1

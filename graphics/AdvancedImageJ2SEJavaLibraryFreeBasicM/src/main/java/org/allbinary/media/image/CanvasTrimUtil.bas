@@ -68,7 +68,7 @@ Function CanvasTrimUtil__s_getInstance_0() As LongInt
     Return CanvasTrimUtil__sget_instance()
     Return 0
 End Function
-Function CanvasTrimUtil__m_process_6__pOIIIIO(ByVal this_ As LongInt, ByVal p_imageProcessorInput As LongInt, ByVal p_cutCanvasFromLeftReduction As LongInt, ByVal p_cutCanvasFromTopReduction As LongInt, ByVal p_cutCanvasFromRightReduction As LongInt, ByVal p_cutCanvasFromBottomReduction As LongInt, ByVal p_visitor As LongInt) As LongInt
+Function CanvasTrimUtil__m_process_6__pOIIIIO__xImageProcessorInput_int_int_int_int_ImageProcessedVisitor(ByVal this_ As LongInt, ByVal p_imageProcessorInput As LongInt, ByVal p_cutCanvasFromLeftReduction As LongInt, ByVal p_cutCanvasFromTopReduction As LongInt, ByVal p_cutCanvasFromRightReduction As LongInt, ByVal p_cutCanvasFromBottomReduction As LongInt, ByVal p_visitor As LongInt) As LongInt
     Dim l_imageProcessorInput As LongInt = p_imageProcessorInput
     Dim l_cutCanvasFromLeftReduction As LongInt = p_cutCanvasFromLeftReduction
     Dim l_cutCanvasFromTopReduction As LongInt = p_cutCanvasFromTopReduction

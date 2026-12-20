@@ -38,7 +38,7 @@ Function CapturedImageWorkerResultsEvent__init_3(ByVal this_ As LongInt, ByVal p
     End If
     CapturedImageWorkerResultsEvent__initFields(this_)
     CapturedImageWorkerResultsEvent__uset_frame(this_, l_frame)
-    jm_setBufferedImage_1__hO(this_, l_bufferedImage)
+    jm_setBufferedImage_1__hO__xBufferedImage(this_, l_bufferedImage)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -57,7 +57,7 @@ Function CapturedImageWorkerResultsEvent__m_getBufferedImage_0(ByVal this_ As Lo
     Return CapturedImageWorkerResultsEvent__uget_bufferedImage(this_)
     Return 0
 End Function
-Function CapturedImageWorkerResultsEvent__m_setBufferedImage_1__pO(ByVal this_ As LongInt, ByVal p_bufferedImage As LongInt) As LongInt
+Function CapturedImageWorkerResultsEvent__m_setBufferedImage_1__pO__xBufferedImage(ByVal this_ As LongInt, ByVal p_bufferedImage As LongInt) As LongInt
     Dim l_bufferedImage As LongInt = p_bufferedImage
     CapturedImageWorkerResultsEvent__uset_bufferedImage(this_, l_bufferedImage)
     Return 0

@@ -55,7 +55,7 @@ Function HudGraphicsPosition__init_2(ByVal this_ As LongInt, ByVal p_point As Lo
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setPoint_1__hO(this_, l_point)
+    jm_setPoint_1__hO__xGPoint(this_, l_point)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -83,7 +83,7 @@ Function HudGraphicsPosition__m_getPoint_0(ByVal this_ As LongInt) As LongInt
     Return HudGraphicsPosition__uget_point(this_)
     Return 0
 End Function
-Function HudGraphicsPosition__m_setPoint_1__pO(ByVal this_ As LongInt, ByVal p_point As LongInt) As LongInt
+Function HudGraphicsPosition__m_setPoint_1__pO__xGPoint(ByVal this_ As LongInt, ByVal p_point As LongInt) As LongInt
     Dim l_point As LongInt = p_point
     HudGraphicsPosition__uset_point(this_, l_point)
     Return 0

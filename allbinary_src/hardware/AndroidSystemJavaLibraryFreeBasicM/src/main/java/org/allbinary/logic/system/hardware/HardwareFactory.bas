@@ -69,7 +69,7 @@ Function HardwareFactory__new_0() As LongInt
     End If
     Return this_
 End Function
-Function HardwareFactory__m_getInstance_1__pO(ByVal this_ As LongInt, ByVal p_os As LongInt) As LongInt
+Function HardwareFactory__m_getInstance_1__pO__xGenericOperatingSystem(ByVal this_ As LongInt, ByVal p_os As LongInt) As LongInt
     Dim l_os As LongInt = p_os
     Do
         Dim l_operatingSystems As LongInt = OperatingSystems__s_getInstance_0()

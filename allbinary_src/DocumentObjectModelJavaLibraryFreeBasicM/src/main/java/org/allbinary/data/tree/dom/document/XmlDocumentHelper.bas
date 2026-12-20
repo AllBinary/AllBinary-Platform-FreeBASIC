@@ -87,11 +87,21 @@ Function XmlDocumentHelper__m_createTransformer_2__pIZ(ByVal this_ As LongInt, B
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_transformerFactory As LongInt = TransformerFactory__s_newInstance_0()
+    Dim l_transformerFactory As LongInt = jm_newTransformerFactory_0(XslHelper__s_getInstance_0())
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setAttribute_2__hSI(l_transformerFactory, XmlDocumentHelper__uget_INDENT_NUMBER(this_), l_indent)
+    Do
+        jm_setAttribute_2__hSI(l_transformerFactory, XmlDocumentHelper__uget_INDENT_NUMBER(this_), l_indent)
+        If (jexc <> 0) Then
+            Exit Do
+        End If
+        Exit Do
+    Loop
+    If ((jexc <> 0) AndAlso (jr_catch(jcid_IllegalArgumentException))) Then
+        Dim l_e As LongInt = jexc
+        jexc = 0
+    End If
     If (jexc <> 0) Then
         Return 0
     End If
@@ -129,14 +139,14 @@ Function XmlDocumentHelper__m_format_1__pS(ByVal this_ As LongInt, ByVal p_xmlSt
     Return jm_formatWithTransformer_2__hSO(this_, l_xmlString, jm_createTransformer_0(this_))
     Return 0
 End Function
-Function XmlDocumentHelper__m_formatWithTransformer_2__pSO(ByVal this_ As LongInt, ByVal p_xmlString As LongInt, ByVal p_transformer As LongInt) As LongInt
+Function XmlDocumentHelper__m_formatWithTransformer_2__pSO__xString_Transformer(ByVal this_ As LongInt, ByVal p_xmlString As LongInt, ByVal p_transformer As LongInt) As LongInt
     Dim l_xmlString As LongInt = p_xmlString
     Dim l_transformer As LongInt = p_transformer
     Dim l_src As LongInt = InputSource__new_1(StringReader__new_1(l_xmlString))
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_document As LongInt = jm_parse_1__hO(jm_newDocumentBuilder_0(DocumentBuilderFactory__s_newInstance_0()), l_src)
+    Dim l_document As LongInt = jm_parse_1__hO__xInputSource(jm_newDocumentBuilder_0(DocumentBuilderFactory__s_newInstance_0()), l_src)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -144,7 +154,7 @@ Function XmlDocumentHelper__m_formatWithTransformer_2__pSO(ByVal this_ As LongIn
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_transform_2__hOO(l_transformer, DOMSource__new_1(l_document), StreamResult__new_1(l_out))
+    jm_transform_2__hOO__xDOMSource_StreamResult(l_transformer, DOMSource__new_1(l_document), StreamResult__new_1(l_out))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -167,7 +177,7 @@ Function XmlDocumentHelper__s_toString_1__pO(ByVal p_document As LongInt) As Lon
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_copyTransformerFactory As LongInt = TransformerFactory__s_newInstance_0()
+        Dim l_copyTransformerFactory As LongInt = jm_newTransformerFactory_0(XslHelper__s_getInstance_0())
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -175,7 +185,7 @@ Function XmlDocumentHelper__s_toString_1__pO(ByVal p_document As LongInt) As Lon
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_transform_2__hOO(l_copyTransformer, l_domSource, l_streamResult)
+        jm_transform_2__hOO__xDOMSource_StreamResult(l_copyTransformer, l_domSource, l_streamResult)
         If (jexc <> 0) Then
             Exit Do
         End If

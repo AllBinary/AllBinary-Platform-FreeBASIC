@@ -53,11 +53,11 @@ Function SelectableTextItem__m_isFocusable_0(ByVal this_ As LongInt) As LongInt
     Return 1
     Return 0
 End Function
-Function SelectableTextItem__m_paintXY_3__pOII(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
+Function SelectableTextItem__m_paintXY_3__pOII__xGraphics_int_int(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_x As LongInt = p_x
     Dim l_y As LongInt = p_y
-    jm_process_1__hO(SelectableTextItem__uget_myFontProcessor(this_), l_graphics)
+    jm_process_1__hO__xGraphics(SelectableTextItem__uget_myFontProcessor(this_), l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If

@@ -47,7 +47,7 @@ Function FileDomDataModel__new_1(ByVal p_file As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function FileDomDataModel__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function FileDomDataModel__m_toXmlNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Dim l_tableMappingInterface As LongInt = FileTableMapping__new_1(FileDomDataModel__uget_file(this_))
     If (jexc <> 0) Then
@@ -57,7 +57,7 @@ Function FileDomDataModel__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_doc
     If (jexc <> 0) Then
         Return 0
     End If
-    Return ModDomHelper__s_createNodeWithValueNodes_3__hOSO(l_document, jr_str(!"file"), l_hashMap)
+    Return ModDomHelper__s_createNodeWithValueNodes_3__hOSO__xDocument_String_HashMap(l_document, jr_str(!"file"), l_hashMap)
     Return 0
 End Function
 

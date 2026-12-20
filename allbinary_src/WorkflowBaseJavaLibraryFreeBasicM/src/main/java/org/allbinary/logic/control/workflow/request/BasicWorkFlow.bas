@@ -50,11 +50,11 @@ Function BasicWorkFlow__init_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_workFlowNode As LongInt = jm_createElement_1__hU(BasicWorkFlow__uget_workFlowDoc(this_), jgetf_WORKFLOW(WorkFlowData__s_getInstance_0()))
+    Dim l_workFlowNode As LongInt = jm_createElement_1__hS(BasicWorkFlow__uget_workFlowDoc(this_), jgetf_WORKFLOW(WorkFlowData__s_getInstance_0()))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_appendChild_1__hO(BasicWorkFlow__uget_workFlowDoc(this_), l_workFlowNode)
+    jm_appendChild_1__hO__xNode(BasicWorkFlow__uget_workFlowDoc(this_), l_workFlowNode)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -93,7 +93,7 @@ Function BasicWorkFlow__init_2(ByVal this_ As LongInt, ByVal p_hashMap As LongIn
     If (jexc <> 0) Then
         Return 0
     End If
-    BasicWorkFlow__uset_workFlowDoc(this_, DomDocumentHelper__s_create_1__hO(jm_get_1__hS(l_requestHashMap, jgetf_DATA(WorkFlowData__s_getInstance_0()))))
+    BasicWorkFlow__uset_workFlowDoc(this_, DomDocumentHelper__s_create_1__hO__xString(jm_get_1__hS(l_requestHashMap, jgetf_DATA(WorkFlowData__s_getInstance_0()))))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -123,7 +123,7 @@ Function BasicWorkFlow__init_1(ByVal this_ As LongInt, ByVal p_hashMap As LongIn
     If (jexc <> 0) Then
         Return 0
     End If
-    BasicWorkFlow__uset_workFlowDoc(this_, DomDocumentHelper__s_create_1__hO(jm_get_1__hS(l_hashMap, jgetf_DATA(WorkFlowData__s_getInstance_0()))))
+    BasicWorkFlow__uset_workFlowDoc(this_, DomDocumentHelper__s_create_1__hO__xString(jm_get_1__hS(l_hashMap, jgetf_DATA(WorkFlowData__s_getInstance_0()))))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -218,7 +218,7 @@ Function BasicWorkFlow__m_toHashMap_0(ByVal this_ As LongInt) As LongInt
     Return l_hashMap
     Return 0
 End Function
-Function BasicWorkFlow__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function BasicWorkFlow__m_toXmlNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Do
         Dim l_hashMap As LongInt = jm_toHashMap_0(this_)
@@ -229,7 +229,7 @@ Function BasicWorkFlow__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_docume
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_node As LongInt = jm_createElement_1__hU(l_document, jgetf_WORKFLOW(WorkFlowData__s_getInstance_0()))
+        Dim l_node As LongInt = jm_createElement_1__hS(l_document, jgetf_WORKFLOW(WorkFlowData__s_getInstance_0()))
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -240,12 +240,12 @@ Function BasicWorkFlow__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_docume
         Dim l_size As LongInt = jr_alen(l_nameArray)
         Scope
             Dim l_index As LongInt = 0
-            Dim jfirst_N74795 As Boolean = True
+            Dim jfirst_N76093 As Boolean = True
             Do
-                If (Not jfirst_N74795) Then
+                If (Not jfirst_N76093) Then
                     l_index = ji((l_index + 1))
                 End If
-                jfirst_N74795 = False
+                jfirst_N76093 = False
                 If (Not jt(jb((l_index < l_size)))) Then
                     Exit Do
                 End If
@@ -257,7 +257,7 @@ Function BasicWorkFlow__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_docume
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, l_name, l_value))
+                jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, l_name, l_value))
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -366,7 +366,7 @@ Function BasicWorkFlow__m_toValidationInfoDoc_0(ByVal this_ As LongInt) As LongI
     Return 0
     Return 0
 End Function
-Function BasicWorkFlow__m_toValidationInfoNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function BasicWorkFlow__m_toValidationInfoNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Return 0
     Return 0

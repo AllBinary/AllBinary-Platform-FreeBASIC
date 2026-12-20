@@ -86,7 +86,7 @@ Function MiniMapLayer__m_init_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function MiniMapLayer__m_onEvent_1__pO(ByVal this_ As LongInt, ByVal p_eventObject As LongInt) As LongInt
+Function MiniMapLayer__m_onEvent_1__pO__xAllBinaryEventObject(ByVal this_ As LongInt, ByVal p_eventObject As LongInt) As LongInt
     Dim l_eventObject As LongInt = p_eventObject
     ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this_)
     If (jexc <> 0) Then
@@ -94,13 +94,13 @@ Function MiniMapLayer__m_onEvent_1__pO(ByVal this_ As LongInt, ByVal p_eventObje
     End If
     Return 0
 End Function
-Function MiniMapLayer__m_onRemoveGeographicMapCellPositionEvent_1__pO(ByVal this_ As LongInt, ByVal p_geographicMapCellPositionEvent As LongInt) As LongInt
+Function MiniMapLayer__m_onRemoveGeographicMapCellPositionEvent_1__pO__xGeographicMapCellPositionEvent(ByVal this_ As LongInt, ByVal p_geographicMapCellPositionEvent As LongInt) As LongInt
     Dim l_geographicMapCellPositionEvent As LongInt = p_geographicMapCellPositionEvent
     Dim l_colorCompositeInterface As LongInt = jm_getSource_0(l_geographicMapCellPositionEvent)
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_index As LongInt = jm_indexOf_1__hO(MiniMapLayer__uget_list(this_), l_colorCompositeInterface)
+    Dim l_index As LongInt = jm_indexOf_1__hO__xColorCompositeInterface(MiniMapLayer__uget_list(this_), l_colorCompositeInterface)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -120,7 +120,7 @@ Function MiniMapLayer__m_onRemoveGeographicMapCellPositionEvent_1__pO(ByVal this
     End If
     Return 0
 End Function
-Function MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO(ByVal this_ As LongInt, ByVal p_geographicMapCellPositionEvent As LongInt) As LongInt
+Function MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO__xGeographicMapCellPositionEvent(ByVal this_ As LongInt, ByVal p_geographicMapCellPositionEvent As LongInt) As LongInt
     Dim l_geographicMapCellPositionEvent As LongInt = p_geographicMapCellPositionEvent
     Dim l_colorCompositeInterface As LongInt = jm_getSource_0(l_geographicMapCellPositionEvent)
     If (jexc <> 0) Then
@@ -134,12 +134,12 @@ Function MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO(ByVal this_ As L
     Dim l_nextColorCompositeInterface As LongInt = 0
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N73839 As Boolean = True
+        Dim jfirst_N73866 As Boolean = True
         Do
-            If (Not jfirst_N73839) Then
+            If (Not jfirst_N73866) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N73839 = False
+            jfirst_N73866 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -165,7 +165,7 @@ Function MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO(ByVal this_ As L
         Return 0
     End If
     If jt(jb((l_layerIndex = ((-1))))) Then
-        jm_add_1__hO(MiniMapLayer__uget_list(this_), l_colorCompositeInterface)
+        jm_add_1__hO__xColorCompositeInterface(MiniMapLayer__uget_list(this_), l_colorCompositeInterface)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -173,11 +173,11 @@ Function MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO(ByVal this_ As L
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_add_1__hO(MiniMapLayer__uget_basicColorList(this_), l_basicColor)
+        jm_add_1__hO__xBasicColor(MiniMapLayer__uget_basicColorList(this_), l_basicColor)
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_add_1__hO(MiniMapLayer__uget_positionList(this_), l_point)
+        jm_add_1__hO__xGPoint(MiniMapLayer__uget_positionList(this_), l_point)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -186,14 +186,14 @@ Function MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO(ByVal this_ As L
             Return 0
         End If
     Else
-        jm_set_2__hIO(MiniMapLayer__uget_positionList(this_), l_layerIndex, l_point)
+        jm_set_2__hIO__xint_GPoint(MiniMapLayer__uget_positionList(this_), l_layerIndex, l_point)
         If (jexc <> 0) Then
             Return 0
         End If
     End If
     Return 0
 End Function
-Function MiniMapLayer__m_paintDots_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function MiniMapLayer__m_paintDots_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_localPositionList As LongInt = MiniMapLayer__uget_positionList(this_)
     Dim l_localBasicColorList As LongInt = MiniMapLayer__uget_basicColorList(this_)
@@ -205,9 +205,9 @@ Function MiniMapLayer__m_paintDots_1__pO(ByVal this_ As LongInt, ByVal p_graphic
     Dim l_basicColor As LongInt = 0
     Scope
         Dim l_index As LongInt = l_length
-        Dim jfirst_N74695 As Boolean = True
+        Dim jfirst_N74722 As Boolean = True
         Do
-            jfirst_N74695 = False
+            jfirst_N74722 = False
             If (Not jt(jb((jr_predec(l_index) >= 0)))) Then
                 Exit Do
             End If
@@ -223,7 +223,7 @@ Function MiniMapLayer__m_paintDots_1__pO(ByVal this_ As LongInt, ByVal p_graphic
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_setBasicColorP_1__hO(MiniMapLayer__uget_animationInterface(this_), l_basicColor)
+            jm_setBasicColorP_1__hO__xBasicColor(MiniMapLayer__uget_animationInterface(this_), l_basicColor)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -238,13 +238,13 @@ Function MiniMapLayer__m_paintDots_1__pO(ByVal this_ As LongInt, ByVal p_graphic
     End If
     Return 0
 End Function
-Function MiniMapLayer__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function MiniMapLayer__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
-    jm_paint_1__hO(MiniMapLayer__uget_allBinaryTiledLayer(this_), l_graphics)
+    jm_paint_1__hO__xGraphics(MiniMapLayer__uget_allBinaryTiledLayer(this_), l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_paintDots_1__hO(this_, l_graphics)
+    jm_paintDots_1__hO__xGraphics(this_, l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If

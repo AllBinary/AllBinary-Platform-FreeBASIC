@@ -74,9 +74,9 @@ Function WorkAreaJTreeJPanel__new_1(ByVal p_workAreaName As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function WorkAreaJTreeJPanel__m_add_1__pO(ByVal this_ As LongInt, ByVal p_treeNode As LongInt) As LongInt
+Function WorkAreaJTreeJPanel__m_add_1__pO__xMutableTreeNode(ByVal this_ As LongInt, ByVal p_treeNode As LongInt) As LongInt
     Dim l_treeNode As LongInt = p_treeNode
-    jm_add_1__hO(WorkAreaJTreeJPanel__uget_rootTreeNode(this_), l_treeNode)
+    jm_add_1__hO__xMutableTreeNode(WorkAreaJTreeJPanel__uget_rootTreeNode(this_), l_treeNode)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -87,7 +87,7 @@ Function WorkAreaJTreeJPanel__m_updateTree_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addMouseListener_1__hO(WorkAreaJTreeJPanel__uget_workAreaJTree(this_), WorkAreaJTreeJPanel_1__new_1(this_))
+    jm_addMouseListener_1__hO__xMouseAdapter(WorkAreaJTreeJPanel__uget_workAreaJTree(this_), WorkAreaJTreeJPanel_1__new_1(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -101,7 +101,7 @@ Function WorkAreaJTreeJPanel__m_updateTree_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function WorkAreaJTreeJPanel__m_getNode_1__pA(ByVal this_ As LongInt, ByVal p_treePathArray As LongInt) As LongInt
+Function WorkAreaJTreeJPanel__m_getNode_1__pA__xTreePathA(ByVal this_ As LongInt, ByVal p_treePathArray As LongInt) As LongInt
     Dim l_treePathArray As LongInt = p_treePathArray
     Dim l_basicArrayList As LongInt = BasicArrayListD__new_0()
     If (jexc <> 0) Then
@@ -132,7 +132,7 @@ Function WorkAreaJTreeJPanel__m_getNode_1__pA(ByVal this_ As LongInt, ByVal p_tr
     Return l_basicArrayList
     Return 0
 End Function
-Function WorkAreaJTreeJPanel__m_getNode_1__pO(ByVal this_ As LongInt, ByVal p_treePath As LongInt) As LongInt
+Function WorkAreaJTreeJPanel__m_getNode_1__pO__xTreePath(ByVal this_ As LongInt, ByVal p_treePath As LongInt) As LongInt
     Dim l_treePath As LongInt = p_treePath
     If jt(jb((l_treePath <> 0))) Then
         Dim l_obj As LongInt = jm_getPath_0(l_treePath)
@@ -174,7 +174,7 @@ Function WorkAreaJTreeJPanel__m_deselectAll_0(ByVal this_ As LongInt) As LongInt
             If (jexc <> 0) Then
                 Exit Do
             End If
-            MyGraphicItemEventService__s_fire_1__hO(MyGraphicItemEvent__new_1(MyGraphicItemEventSource__new_2(MyGraphicItemEventService__sget_DESELECT(), l_node)))
+            MyGraphicItemEventService__s_fire_1__hO__xMyGraphicItemEvent(MyGraphicItemEvent__new_1(MyGraphicItemEventSource__new_2(MyGraphicItemEventService__sget_DESELECT(), l_node)))
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -189,48 +189,48 @@ Function WorkAreaJTreeJPanel__m_deselectAll_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function WorkAreaJTreeJPanel__m_selectGraphicItem_1__pO(ByVal this_ As LongInt, ByVal p_node As LongInt) As LongInt
+Function WorkAreaJTreeJPanel__m_selectGraphicItem_1__pO__xDefaultMutableTreeNode(ByVal this_ As LongInt, ByVal p_node As LongInt) As LongInt
     Dim l_node As LongInt = p_node
-    jm_add_1__hO(WorkAreaJTreeJPanel__uget_highlightedBasicArrayList(this_), l_node)
+    jm_add_1__hO__xDefaultMutableTreeNode(WorkAreaJTreeJPanel__uget_highlightedBasicArrayList(this_), l_node)
     If (jexc <> 0) Then
         Return 0
     End If
-    MyGraphicItemEventService__s_fire_1__hO(MyGraphicItemEvent__new_1(MyGraphicItemEventSource__new_2(MyGraphicItemEventService__sget_SELECT(), l_node)))
+    MyGraphicItemEventService__s_fire_1__hO__xMyGraphicItemEvent(MyGraphicItemEvent__new_1(MyGraphicItemEventSource__new_2(MyGraphicItemEventService__sget_SELECT(), l_node)))
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function WorkAreaJTreeJPanel__m_removeGraphicItem_1__pO(ByVal this_ As LongInt, ByVal p_node As LongInt) As LongInt
+Function WorkAreaJTreeJPanel__m_removeGraphicItem_1__pO__xDefaultMutableTreeNode(ByVal this_ As LongInt, ByVal p_node As LongInt) As LongInt
     Dim l_node As LongInt = p_node
-    MyGraphicItemEventService__s_fire_1__hO(MyGraphicItemEvent__new_1(MyGraphicItemEventSource__new_2(MyGraphicItemEventService__sget_DELETE(), l_node)))
+    MyGraphicItemEventService__s_fire_1__hO__xMyGraphicItemEvent(MyGraphicItemEvent__new_1(MyGraphicItemEventSource__new_2(MyGraphicItemEventService__sget_DELETE(), l_node)))
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function WorkAreaJTreeJPanel__m_removeCanvas_1__pO(ByVal this_ As LongInt, ByVal p_node As LongInt) As LongInt
+Function WorkAreaJTreeJPanel__m_removeCanvas_1__pO__xDefaultMutableTreeNode(ByVal this_ As LongInt, ByVal p_node As LongInt) As LongInt
     Dim l_node As LongInt = p_node
-    MyCanvasEventService__s_fire_1__hO(MyCanvasEvent__new_1(MyCanvasEventSource__new_2(MyCanvasEventService__sget_DELETE(), l_node)))
+    MyCanvasEventService__s_fire_1__hO__xMyCanvasEvent(MyCanvasEvent__new_1(MyCanvasEventSource__new_2(MyCanvasEventService__sget_DELETE(), l_node)))
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function WorkAreaJTreeJPanel__m_remove_1__pO(ByVal this_ As LongInt, ByVal p_treePath As LongInt) As LongInt
+Function WorkAreaJTreeJPanel__m_remove_1__pO__xTreePath(ByVal this_ As LongInt, ByVal p_treePath As LongInt) As LongInt
     Dim l_treePath As LongInt = p_treePath
-    Dim l_node As LongInt = jm_getNode_1__hO(this_, l_treePath)
+    Dim l_node As LongInt = jm_getNode_1__hO__xTreePath(this_, l_treePath)
     If (jexc <> 0) Then
         Return 0
     End If
     If jt(jb((l_node <> 0))) Then
         If jt(jb(jisa(jclass(jm_getUserObject_0(l_node)), jcid_CanvasTreeLabel))) Then
-            jm_removeCanvas_1__hO(this_, l_node)
+            jm_removeCanvas_1__hO__xDefaultMutableTreeNode(this_, l_node)
             If (jexc <> 0) Then
                 Return 0
             End If
         Else
-            jm_removeGraphicItem_1__hO(this_, l_node)
+            jm_removeGraphicItem_1__hO__xDefaultMutableTreeNode(this_, l_node)
             If (jexc <> 0) Then
                 Return 0
             End If
@@ -240,7 +240,7 @@ Function WorkAreaJTreeJPanel__m_remove_1__pO(ByVal this_ As LongInt, ByVal p_tre
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_remove_1__hO(l_parent, l_node)
+    jm_remove_1__hO__xDefaultMutableTreeNode(l_parent, l_node)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -251,7 +251,7 @@ Function WorkAreaJTreeJPanel__m_copy_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_copy_1__hO(this_, l_treePath)
+    jm_copy_1__hO__xTreePath(this_, l_treePath)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -269,20 +269,20 @@ Function WorkAreaJTreeJPanel__m_copy_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function WorkAreaJTreeJPanel__m_copy_1__pO(ByVal this_ As LongInt, ByVal p_treePath As LongInt) As LongInt
+Function WorkAreaJTreeJPanel__m_copy_1__pO__xTreePath(ByVal this_ As LongInt, ByVal p_treePath As LongInt) As LongInt
     Dim l_treePath As LongInt = p_treePath
-    Dim l_node As LongInt = jm_getNode_1__hO(this_, l_treePath)
+    Dim l_node As LongInt = jm_getNode_1__hO__xTreePath(this_, l_treePath)
     If (jexc <> 0) Then
         Return 0
     End If
     If jt(jb((l_node <> 0))) Then
         If jt(jb(jisa(jclass(jm_getUserObject_0(l_node)), jcid_CanvasTreeLabel))) Then
-            MyCanvasEventService__s_fire_1__hO(MyCanvasEvent__new_1(MyCanvasEventSource__new_2(MyCanvasEventService__sget_DUPLICATE(), l_node)))
+            MyCanvasEventService__s_fire_1__hO__xMyCanvasEvent(MyCanvasEvent__new_1(MyCanvasEventSource__new_2(MyCanvasEventService__sget_DUPLICATE(), l_node)))
             If (jexc <> 0) Then
                 Return 0
             End If
         Else
-            MyGraphicItemEventService__s_fire_1__hO(MyGraphicItemEvent__new_1(MyGraphicItemEventSource__new_2(MyGraphicItemEventService__sget_DUPLICATE(), l_node)))
+            MyGraphicItemEventService__s_fire_1__hO__xMyGraphicItemEvent(MyGraphicItemEvent__new_1(MyGraphicItemEventSource__new_2(MyGraphicItemEventService__sget_DUPLICATE(), l_node)))
             If (jexc <> 0) Then
                 Return 0
             End If
@@ -290,21 +290,21 @@ Function WorkAreaJTreeJPanel__m_copy_1__pO(ByVal this_ As LongInt, ByVal p_treeP
     End If
     Return 0
 End Function
-Function WorkAreaJTreeJPanel__m_rotate_2__pOD(ByVal this_ As LongInt, ByVal p_treePath As LongInt, ByVal p_angle As LongInt) As LongInt
+Function WorkAreaJTreeJPanel__m_rotate_2__pOD__xTreePath_double(ByVal this_ As LongInt, ByVal p_treePath As LongInt, ByVal p_angle As LongInt) As LongInt
     Dim l_treePath As LongInt = p_treePath
     Dim l_angle As LongInt = p_angle
-    Dim l_node As LongInt = jm_getNode_1__hO(this_, l_treePath)
+    Dim l_node As LongInt = jm_getNode_1__hO__xTreePath(this_, l_treePath)
     If (jexc <> 0) Then
         Return 0
     End If
     If jt(jb((l_node <> 0))) Then
         If jt(jb(jisa(jclass(jm_getUserObject_0(l_node)), jcid_CanvasTreeLabel))) Then
-            MyCanvasEventService__s_fire_1__hO(MyCanvasEvent__new_1(MyCanvasEventSource__new_3(MyCanvasEventService__sget_ROTATE(), l_angle, l_node)))
+            MyCanvasEventService__s_fire_1__hO__xMyCanvasEvent(MyCanvasEvent__new_1(MyCanvasEventSource__new_3(MyCanvasEventService__sget_ROTATE(), l_angle, l_node)))
             If (jexc <> 0) Then
                 Return 0
             End If
         Else
-            MyGraphicItemEventService__s_fire_1__hO(MyGraphicItemEvent__new_1(MyGraphicItemEventSource__new_3(MyGraphicItemEventService__sget_ROTATE(), l_angle, l_node)))
+            MyGraphicItemEventService__s_fire_1__hO__xMyGraphicItemEvent(MyGraphicItemEvent__new_1(MyGraphicItemEventSource__new_3(MyGraphicItemEventService__sget_ROTATE(), l_angle, l_node)))
             If (jexc <> 0) Then
                 Return 0
             End If
@@ -327,9 +327,9 @@ Function WorkAreaJTreeJPanel__m_expand_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function WorkAreaJTreeJPanel__m_expand_1__pO(ByVal this_ As LongInt, ByVal p_treePath As LongInt) As LongInt
+Function WorkAreaJTreeJPanel__m_expand_1__pO__xTreePath(ByVal this_ As LongInt, ByVal p_treePath As LongInt) As LongInt
     Dim l_treePath As LongInt = p_treePath
-    jm_expandPath_1__hO(WorkAreaJTreeJPanel__uget_workAreaJTree(this_), l_treePath)
+    jm_expandPath_1__hO__xTreePath(WorkAreaJTreeJPanel__uget_workAreaJTree(this_), l_treePath)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -360,7 +360,7 @@ Function WorkAreaJTreeJPanel__m_initComponents_0(ByVal this_ As LongInt) As Long
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addPopupMenuListener_1__hO(WorkAreaJTreeJPanel__uget_itemJPopupMenu(this_), WorkAreaJTreeJPanel_2__new_1(this_))
+    jm_addPopupMenuListener_1__hO__xPopupMenuListener(WorkAreaJTreeJPanel__uget_itemJPopupMenu(this_), WorkAreaJTreeJPanel_2__new_1(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -368,7 +368,7 @@ Function WorkAreaJTreeJPanel__m_initComponents_0(ByVal this_ As LongInt) As Long
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addMouseListener_1__hO(WorkAreaJTreeJPanel__uget_deleteJMenuItem(this_), WorkAreaJTreeJPanel_3__new_1(this_))
+    jm_addMouseListener_1__hO__xMouseAdapter(WorkAreaJTreeJPanel__uget_deleteJMenuItem(this_), WorkAreaJTreeJPanel_3__new_1(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -380,7 +380,7 @@ Function WorkAreaJTreeJPanel__m_initComponents_0(ByVal this_ As LongInt) As Long
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addMouseListener_1__hO(WorkAreaJTreeJPanel__uget_copyJMenuItem(this_), WorkAreaJTreeJPanel_4__new_1(this_))
+    jm_addMouseListener_1__hO__xMouseAdapter(WorkAreaJTreeJPanel__uget_copyJMenuItem(this_), WorkAreaJTreeJPanel_4__new_1(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -392,7 +392,7 @@ Function WorkAreaJTreeJPanel__m_initComponents_0(ByVal this_ As LongInt) As Long
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addMouseListener_1__hO(WorkAreaJTreeJPanel__uget_rotateJMenuItem(this_), WorkAreaJTreeJPanel_5__new_1(this_))
+    jm_addMouseListener_1__hO__xMouseAdapter(WorkAreaJTreeJPanel__uget_rotateJMenuItem(this_), WorkAreaJTreeJPanel_5__new_1(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -400,15 +400,15 @@ Function WorkAreaJTreeJPanel__m_initComponents_0(ByVal this_ As LongInt) As Long
     If (jexc <> 0) Then
         Return 0
     End If
-    WorkAreaJTreeJPanel__u_setLayout_1__hO(this_, GridLayout__new_2(1, 1))
+    WorkAreaJTreeJPanel__u_setLayout_1__hO__xGridLayout(this_, GridLayout__new_2(1, 1))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addMouseListener_1__hO(WorkAreaJTreeJPanel__uget_workAreaPropertiesJPanel(this_), WorkAreaJTreeJPanel_6__new_1(this_))
+    jm_addMouseListener_1__hO__xMouseAdapter(WorkAreaJTreeJPanel__uget_workAreaPropertiesJPanel(this_), WorkAreaJTreeJPanel_6__new_1(this_))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setLayout_1__hO(WorkAreaJTreeJPanel__uget_workAreaPropertiesJPanel(this_), GridLayout__new_2(1, 0))
+    jm_setLayout_1__hO__xGridLayout(WorkAreaJTreeJPanel__uget_workAreaPropertiesJPanel(this_), GridLayout__new_2(1, 0))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -422,14 +422,14 @@ Function WorkAreaJTreeJPanel__m_initComponents_0(ByVal this_ As LongInt) As Long
     End If
     Return 0
 End Function
-Function WorkAreaJTreeJPanel__m_rotateJMenuItemMousePressed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function WorkAreaJTreeJPanel__m_rotateJMenuItemMousePressed_1__pO__xMouseEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     Do
         Dim l_treePath As LongInt = jm_getSelectionPath_0(WorkAreaJTreeJPanel__uget_workAreaJTree(this_))
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_rotate_2__hOI(this_, l_treePath, 45)
+        jm_rotate_2__hOI__xTreePath_int(this_, l_treePath, 45)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -460,14 +460,14 @@ Function WorkAreaJTreeJPanel__m_rotateJMenuItemMousePressed_1__pO(ByVal this_ As
     End If
     Return 0
 End Function
-Function WorkAreaJTreeJPanel__m_workAreaJTreeMousePressed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function WorkAreaJTreeJPanel__m_workAreaJTreeMousePressed_1__pO__xMouseEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     Do
         Dim l_selectedTreePathArray As LongInt = jm_getSelectionPaths_0(WorkAreaJTreeJPanel__uget_workAreaJTree(this_))
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_list As LongInt = jm_getNode_1__hA(this_, l_selectedTreePathArray)
+        Dim l_list As LongInt = jm_getNode_1__hA__xTreePathA(this_, l_selectedTreePathArray)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -526,12 +526,12 @@ Function WorkAreaJTreeJPanel__m_workAreaJTreeMousePressed_1__pO(ByVal this_ As L
                             Exit Do
                         End If
                         If jt(jb(jisa(jclass(jm_getUserObject_0(l_defaultMutableTreeNode)), jcid_CanvasTreeLabel))) Then
-                            MyCanvasEventService__s_fire_1__hO(MyCanvasEvent__new_1(MyCanvasEventSource__new_2(MyCanvasEventService__sget_SELECT(), l_defaultMutableTreeNode)))
+                            MyCanvasEventService__s_fire_1__hO__xMyCanvasEvent(MyCanvasEvent__new_1(MyCanvasEventSource__new_2(MyCanvasEventService__sget_SELECT(), l_defaultMutableTreeNode)))
                             If (jexc <> 0) Then
                                 Exit Do
                             End If
                         Else
-                            jm_selectGraphicItem_1__hO(this_, l_defaultMutableTreeNode)
+                            jm_selectGraphicItem_1__hO__xDefaultMutableTreeNode(this_, l_defaultMutableTreeNode)
                             If (jexc <> 0) Then
                                 Exit Do
                             End If
@@ -558,15 +558,15 @@ Function WorkAreaJTreeJPanel__m_workAreaJTreeMousePressed_1__pO(ByVal this_ As L
     End If
     Return 0
 End Function
-Function WorkAreaJTreeJPanel__m_itemJPopupMenuPopupMenuWillBecomeInvisible_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function WorkAreaJTreeJPanel__m_itemJPopupMenuPopupMenuWillBecomeInvisible_1__pO__xPopupMenuEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     Return 0
 End Function
-Function WorkAreaJTreeJPanel__m_itemJPopupMenuPopupMenuWillBecomeVisible_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function WorkAreaJTreeJPanel__m_itemJPopupMenuPopupMenuWillBecomeVisible_1__pO__xPopupMenuEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     Return 0
 End Function
-Function WorkAreaJTreeJPanel__m_copyJMenuItemMousePressed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function WorkAreaJTreeJPanel__m_copyJMenuItemMousePressed_1__pO__xMouseEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     Do
         jm_copy_0(this_)
@@ -588,7 +588,7 @@ Function WorkAreaJTreeJPanel__m_copyJMenuItemMousePressed_1__pO(ByVal this_ As L
     End If
     Return 0
 End Function
-Function WorkAreaJTreeJPanel__m_deleteJMenuItemMousePressed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function WorkAreaJTreeJPanel__m_deleteJMenuItemMousePressed_1__pO__xMouseEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     Do
         Dim l_selectedTreePathArray As LongInt = jm_getSelectionPaths_0(WorkAreaJTreeJPanel__uget_workAreaJTree(this_))
@@ -610,7 +610,7 @@ Function WorkAreaJTreeJPanel__m_deleteJMenuItemMousePressed_1__pO(ByVal this_ As
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                jm_remove_1__hO(this_, l_treePath)
+                jm_remove_1__hO__xTreePath(this_, l_treePath)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -646,7 +646,7 @@ Function WorkAreaJTreeJPanel__m_deleteJMenuItemMousePressed_1__pO(ByVal this_ As
     End If
     Return 0
 End Function
-Function WorkAreaJTreeJPanel__m_workAreaPropertiesJPanelMousePressed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function WorkAreaJTreeJPanel__m_workAreaPropertiesJPanelMousePressed_1__pO__xMouseEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     Return 0
 End Function
@@ -672,9 +672,9 @@ Function WorkAreaJTreeJPanel_1__new_1(ByVal p_jouter As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function WorkAreaJTreeJPanel_1__m_mousePressed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function WorkAreaJTreeJPanel_1__m_mousePressed_1__pO__xMouseEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
-    WorkAreaJTreeJPanel_1__u_workAreaJTreeMousePressed_1__hU(this_, l_evt)
+    WorkAreaJTreeJPanel_1__u_workAreaJTreeMousePressed_1__hU__xMouseEvent(this_, l_evt)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -702,21 +702,21 @@ Function WorkAreaJTreeJPanel_2__new_1(ByVal p_jouter As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function WorkAreaJTreeJPanel_2__m_popupMenuCanceled_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function WorkAreaJTreeJPanel_2__m_popupMenuCanceled_1__pO__xPopupMenuEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     Return 0
 End Function
-Function WorkAreaJTreeJPanel_2__m_popupMenuWillBecomeInvisible_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function WorkAreaJTreeJPanel_2__m_popupMenuWillBecomeInvisible_1__pO__xPopupMenuEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
-    WorkAreaJTreeJPanel_2__u_itemJPopupMenuPopupMenuWillBecomeInvisible_1__hU(this_, l_evt)
+    WorkAreaJTreeJPanel_2__u_itemJPopupMenuPopupMenuWillBecomeInvisible_1__hU__xMouseEvent(this_, l_evt)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function WorkAreaJTreeJPanel_2__m_popupMenuWillBecomeVisible_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function WorkAreaJTreeJPanel_2__m_popupMenuWillBecomeVisible_1__pO__xPopupMenuEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
-    WorkAreaJTreeJPanel_2__u_itemJPopupMenuPopupMenuWillBecomeVisible_1__hU(this_, l_evt)
+    WorkAreaJTreeJPanel_2__u_itemJPopupMenuPopupMenuWillBecomeVisible_1__hU__xMouseEvent(this_, l_evt)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -744,9 +744,9 @@ Function WorkAreaJTreeJPanel_3__new_1(ByVal p_jouter As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function WorkAreaJTreeJPanel_3__m_mousePressed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function WorkAreaJTreeJPanel_3__m_mousePressed_1__pO__xMouseEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
-    WorkAreaJTreeJPanel_3__u_deleteJMenuItemMousePressed_1__hU(this_, l_evt)
+    WorkAreaJTreeJPanel_3__u_deleteJMenuItemMousePressed_1__hU__xMouseEvent(this_, l_evt)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -774,9 +774,9 @@ Function WorkAreaJTreeJPanel_4__new_1(ByVal p_jouter As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function WorkAreaJTreeJPanel_4__m_mousePressed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function WorkAreaJTreeJPanel_4__m_mousePressed_1__pO__xMouseEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
-    WorkAreaJTreeJPanel_4__u_copyJMenuItemMousePressed_1__hU(this_, l_evt)
+    WorkAreaJTreeJPanel_4__u_copyJMenuItemMousePressed_1__hU__xMouseEvent(this_, l_evt)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -804,9 +804,9 @@ Function WorkAreaJTreeJPanel_5__new_1(ByVal p_jouter As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function WorkAreaJTreeJPanel_5__m_mousePressed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function WorkAreaJTreeJPanel_5__m_mousePressed_1__pO__xMouseEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
-    WorkAreaJTreeJPanel_5__u_rotateJMenuItemMousePressed_1__hU(this_, l_evt)
+    WorkAreaJTreeJPanel_5__u_rotateJMenuItemMousePressed_1__hU__xMouseEvent(this_, l_evt)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -834,9 +834,9 @@ Function WorkAreaJTreeJPanel_6__new_1(ByVal p_jouter As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function WorkAreaJTreeJPanel_6__m_mousePressed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function WorkAreaJTreeJPanel_6__m_mousePressed_1__pO__xMouseEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
-    WorkAreaJTreeJPanel_6__u_workAreaPropertiesJPanelMousePressed_1__hU(this_, l_evt)
+    WorkAreaJTreeJPanel_6__u_workAreaPropertiesJPanelMousePressed_1__hU__xMouseEvent(this_, l_evt)
     If (jexc <> 0) Then
         Return 0
     End If

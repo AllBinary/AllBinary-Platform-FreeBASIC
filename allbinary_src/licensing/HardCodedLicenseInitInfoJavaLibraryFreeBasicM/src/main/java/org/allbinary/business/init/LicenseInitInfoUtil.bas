@@ -81,7 +81,7 @@ Function LicenseInitInfoUtil__new_0() As LongInt
     End If
     Return this_
 End Function
-Function LicenseInitInfoUtil__m_write_1__pO(ByVal this_ As LongInt, ByVal p_initData As LongInt) As LongInt
+Function LicenseInitInfoUtil__m_write_1__pO__xLicenseInitInfo(ByVal this_ As LongInt, ByVal p_initData As LongInt) As LongInt
     Dim l_initData As LongInt = p_initData
     Return 0
 End Function

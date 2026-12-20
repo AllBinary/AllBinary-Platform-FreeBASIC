@@ -47,14 +47,14 @@ Function SingleAnalogControllerVisitor__new_1(ByVal p_playerInputId As LongInt) 
     End If
     Return this_
 End Function
-Function SingleAnalogControllerVisitor__m_process_2__pOO(ByVal this_ As LongInt, ByVal p_allbinaryLayerManager As LongInt, ByVal p_analogLocationInputProcessor As LongInt) As LongInt
+Function SingleAnalogControllerVisitor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInputProcessor(ByVal this_ As LongInt, ByVal p_allbinaryLayerManager As LongInt, ByVal p_analogLocationInputProcessor As LongInt) As LongInt
     Dim l_allbinaryLayerManager As LongInt = p_allbinaryLayerManager
     Dim l_analogLocationInputProcessor As LongInt = p_analogLocationInputProcessor
     Dim l_analogLocationInput As LongInt = jm_getInstanceForPlayer_1__hI(AnalogLocationInputFactory__s_getInstance_0(), SingleAnalogControllerVisitor__uget_playerInputId(this_))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_process_2__hOO(l_analogLocationInputProcessor, l_allbinaryLayerManager, l_analogLocationInput)
+    jm_process_2__hOO__xAllBinaryLayerManager_AnalogLocationInput(l_analogLocationInputProcessor, l_allbinaryLayerManager, l_analogLocationInput)
     If (jexc <> 0) Then
         Return 0
     End If

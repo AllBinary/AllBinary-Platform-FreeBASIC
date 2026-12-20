@@ -84,7 +84,7 @@ Function CssElementView__init_1(ByVal this_ As LongInt, ByVal p_node As LongInt)
         If (jexc <> 0) Then
             Exit Do
         End If
-        CssElementView__uset_value(this_, DomNodeHelper__s_getTextNodeValue_1__hO(l_valueNode))
+        CssElementView__uset_value(this_, DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_valueNode))
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -93,7 +93,7 @@ Function CssElementView__init_1(ByVal this_ As LongInt, ByVal p_node As LongInt)
             Exit Do
         End If
         If jt(jb((l_titleValueNode <> 0))) Then
-            CssElementView__uset_title(this_, DomNodeHelper__s_getTextNodeValue_1__hO(l_titleValueNode))
+            CssElementView__uset_title(this_, DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_titleValueNode))
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -109,7 +109,7 @@ Function CssElementView__init_1(ByVal this_ As LongInt, ByVal p_node As LongInt)
             Exit Do
         End If
         If jt(jb((l_descriptionValueNode <> 0))) Then
-            CssElementView__uset_description(this_, DomNodeHelper__s_getTextNodeValue_1__hO(l_descriptionValueNode))
+            CssElementView__uset_description(this_, DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_descriptionValueNode))
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -135,7 +135,7 @@ Function CssElementView__init_1(ByVal this_ As LongInt, ByVal p_node As LongInt)
                 Exit Do
             End If
         End If
-        CssElementView__uset_cssElementVector(this_, CssElementsValidationFactory__s_getInstance_1__hO(l_cssElementStyleNodeVector))
+        CssElementView__uset_cssElementVector(this_, CssElementsValidationFactory__s_getInstance_1__hO__xBasicArrayList(l_cssElementStyleNodeVector))
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -143,7 +143,7 @@ Function CssElementView__init_1(ByVal this_ As LongInt, ByVal p_node As LongInt)
         If (jexc <> 0) Then
             Exit Do
         End If
-        CssElementView__uset_cssPropertyVector(this_, CssPropertiesValidationFactory__s_getInstance_1__hO(l_nodeList))
+        CssElementView__uset_cssPropertyVector(this_, CssPropertiesValidationFactory__s_getInstance_1__hO__xNodeList(l_nodeList))
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -201,7 +201,7 @@ Function CssElementView__m_toHashMap_0(ByVal this_ As LongInt) As LongInt
     Return l_hashMap
     Return 0
 End Function
-Function CssElementView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function CssElementView__m_toXmlNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Dim l_hashMap As LongInt = jm_toHashMap_0(this_)
     If (jexc <> 0) Then
@@ -213,7 +213,7 @@ Function CssElementView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_docum
             Return 0
         End If
     End If
-    Dim l_node As LongInt = ModDomHelper__s_createNodeWithValueNodes_3__hOSO(l_document, jgetf_NAME(CssElementData__s_getInstance_0()), l_hashMap)
+    Dim l_node As LongInt = ModDomHelper__s_createNodeWithValueNodes_3__hOSO__xDocument_String_HashMap(l_document, jgetf_NAME(CssElementData__s_getInstance_0()), l_hashMap)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -223,12 +223,12 @@ Function CssElementView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_docum
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N73196 As Boolean = True
+        Dim jfirst_N74494 As Boolean = True
         Do
-            If (Not jfirst_N73196) Then
+            If (Not jfirst_N74494) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N73196 = False
+            jfirst_N74494 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -236,7 +236,7 @@ Function CssElementView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_docum
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_cssPropertyDomNodeInterface, l_document))
+            jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_cssPropertyDomNodeInterface, l_document))
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -251,12 +251,12 @@ Function CssElementView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_docum
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N73438 As Boolean = True
+        Dim jfirst_N74736 As Boolean = True
         Do
-            If (Not jfirst_N73438) Then
+            If (Not jfirst_N74736) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N73438 = False
+            jfirst_N74736 = False
             If (Not jt(jb((l_index < l_size2)))) Then
                 Exit Do
             End If
@@ -264,7 +264,7 @@ Function CssElementView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_docum
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_cssElementDomNodeInterface, l_document))
+            jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_cssElementDomNodeInterface, l_document))
             If (jexc <> 0) Then
                 Exit Do
             End If

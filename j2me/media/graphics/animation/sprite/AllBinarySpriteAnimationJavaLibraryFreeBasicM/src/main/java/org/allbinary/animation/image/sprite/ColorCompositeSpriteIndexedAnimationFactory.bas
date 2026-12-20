@@ -64,7 +64,7 @@ Function ColorCompositeSpriteIndexedAnimationFactory__m_getInstance_1__pI(ByVal 
     Return SpriteIndexedAnimation__new_4(l_sprite, jm_getImage_0(this_), ColorCompositeSpriteIndexedAnimationFactory__uget_basicColorArray(this_), jm_getOrCreateInstance_0(ColorCompositeSpriteIndexedAnimationFactory__uget_animationBehaviorFactory(this_)))
     Return 0
 End Function
-Function ColorCompositeSpriteIndexedAnimationFactory__m_getInstanceAnimation_1__pO(ByVal this_ As LongInt, ByVal p_animationInterface As LongInt) As LongInt
+Function ColorCompositeSpriteIndexedAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation(ByVal this_ As LongInt, ByVal p_animationInterface As LongInt) As LongInt
     Dim l_animationInterface As LongInt = p_animationInterface
     Return jm_getInstance_1__hI(this_, 0)
     Return 0

@@ -79,7 +79,7 @@ Function ScreenScavangerRobot__m_getScreenAsBufferedImages_0(ByVal this_ As Long
     If (jexc <> 0) Then
         Return 0
     End If
-    jr_aset(l_bufferedImageArray, l_index, jm_createScreenCapture_1__hO(l_inputRobotInterface, l_rectScreenSize))
+    jr_aset(l_bufferedImageArray, l_index, jm_createScreenCapture_1__hO__xRectangle(l_inputRobotInterface, l_rectScreenSize))
     If (jexc <> 0) Then
         Return 0
     End If

@@ -47,7 +47,7 @@ Function AllBinaryScreenRelationalImageAnimationInterfaceFactory__init_2(ByVal t
             Return 0
         End If
     End If
-    Dim l_scale As LongInt = jm_getScaleImage_1__hO(ScreenRelationalUtil__s_getInstance_0(), l_image)
+    Dim l_scale As LongInt = jm_getScaleImage_1__hO__xImage(ScreenRelationalUtil__s_getInstance_0(), l_image)
     If (jexc <> 0) Then
         Return 0
     End If

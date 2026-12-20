@@ -59,9 +59,9 @@ Function SequenceAI__new_3(ByVal p_artificialIntelligenceInterfaceArray As LongI
     End If
     Return this_
 End Function
-Function SequenceAI__m_processAI_1__pO(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt) As LongInt
+Function SequenceAI__m_processAI_1__pO__xAllBinaryLayerManager(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt) As LongInt
     Dim l_allBinaryLayerManager As LongInt = p_allBinaryLayerManager
-    jm_processAI_1__hO(jr_aget(jm_getArtificialIntelligenceInterface_0(this_), SequenceAI__uget_index(this_)), l_allBinaryLayerManager)
+    jm_processAI_1__hO__xAllBinaryLayerManager(jr_aget(jm_getArtificialIntelligenceInterface_0(this_), SequenceAI__uget_index(this_)), l_allBinaryLayerManager)
     If (jexc <> 0) Then
         Return 0
     End If

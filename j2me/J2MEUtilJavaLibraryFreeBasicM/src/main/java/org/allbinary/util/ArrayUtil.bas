@@ -50,13 +50,13 @@ Function ArrayUtil__s_getInstance_0() As LongInt
     Return ArrayUtil__sget_instance()
     Return 0
 End Function
-Function ArrayUtil__m_copyOf_2__pAI(ByVal this_ As LongInt, ByVal p_original As LongInt, ByVal p_newLength As LongInt) As LongInt
+Function ArrayUtil__m_copyOf_2__pAI__xAnyA_int(ByVal this_ As LongInt, ByVal p_original As LongInt, ByVal p_newLength As LongInt) As LongInt
     Dim l_original As LongInt = p_original
     Dim l_newLength As LongInt = p_newLength
     Return jm_copyOfType_3__hAIU(this_, l_original, l_newLength, jr_classNameOf(l_original))
     Return 0
 End Function
-Function ArrayUtil__m_copyOfType_3__pAIO(ByVal this_ As LongInt, ByVal p_original As LongInt, ByVal p_newLength As LongInt, ByVal p_newType As LongInt) As LongInt
+Function ArrayUtil__m_copyOfType_3__pAIO__xAnyA_int_Class(ByVal this_ As LongInt, ByVal p_original As LongInt, ByVal p_newLength As LongInt, ByVal p_newType As LongInt) As LongInt
     Dim l_original As LongInt = p_original
     Dim l_newLength As LongInt = p_newLength
     Dim l_newType As LongInt = p_newType
@@ -71,7 +71,7 @@ Function ArrayUtil__m_copyOfType_3__pAIO(ByVal this_ As LongInt, ByVal p_origina
     Return l_copy
     Return 0
 End Function
-Function ArrayUtil__m_copyOfbyte_2__pAI(ByVal this_ As LongInt, ByVal p_original As LongInt, ByVal p_newLength As LongInt) As LongInt
+Function ArrayUtil__m_copyOfbyte_2__pAI__xbyteA_int(ByVal this_ As LongInt, ByVal p_original As LongInt, ByVal p_newLength As LongInt) As LongInt
     Dim l_original As LongInt = p_original
     Dim l_newLength As LongInt = p_newLength
     Dim l_copy As LongInt = jr_newArray(l_newLength)
@@ -85,7 +85,7 @@ Function ArrayUtil__m_copyOfbyte_2__pAI(ByVal this_ As LongInt, ByVal p_original
     Return l_copy
     Return 0
 End Function
-Function ArrayUtil__m_copyOfshort_2__pAI(ByVal this_ As LongInt, ByVal p_original As LongInt, ByVal p_newLength As LongInt) As LongInt
+Function ArrayUtil__m_copyOfshort_2__pAI__xshortA_int(ByVal this_ As LongInt, ByVal p_original As LongInt, ByVal p_newLength As LongInt) As LongInt
     Dim l_original As LongInt = p_original
     Dim l_newLength As LongInt = p_newLength
     Dim l_copy As LongInt = jr_newArray(l_newLength)
@@ -99,7 +99,7 @@ Function ArrayUtil__m_copyOfshort_2__pAI(ByVal this_ As LongInt, ByVal p_origina
     Return l_copy
     Return 0
 End Function
-Function ArrayUtil__m_copyOfint_2__pAI(ByVal this_ As LongInt, ByVal p_original As LongInt, ByVal p_newLength As LongInt) As LongInt
+Function ArrayUtil__m_copyOfint_2__pAI__xintA_int(ByVal this_ As LongInt, ByVal p_original As LongInt, ByVal p_newLength As LongInt) As LongInt
     Dim l_original As LongInt = p_original
     Dim l_newLength As LongInt = p_newLength
     Dim l_copy As LongInt = jr_newArray(l_newLength)
@@ -113,7 +113,7 @@ Function ArrayUtil__m_copyOfint_2__pAI(ByVal this_ As LongInt, ByVal p_original 
     Return l_copy
     Return 0
 End Function
-Function ArrayUtil__m_copyOflong_2__pAI(ByVal this_ As LongInt, ByVal p_original As LongInt, ByVal p_newLength As LongInt) As LongInt
+Function ArrayUtil__m_copyOflong_2__pAI__xlongA_int(ByVal this_ As LongInt, ByVal p_original As LongInt, ByVal p_newLength As LongInt) As LongInt
     Dim l_original As LongInt = p_original
     Dim l_newLength As LongInt = p_newLength
     Dim l_copy As LongInt = jr_newArray(l_newLength)
@@ -127,7 +127,7 @@ Function ArrayUtil__m_copyOflong_2__pAI(ByVal this_ As LongInt, ByVal p_original
     Return l_copy
     Return 0
 End Function
-Function ArrayUtil__m_copyOfchar_2__pAI(ByVal this_ As LongInt, ByVal p_original As LongInt, ByVal p_newLength As LongInt) As LongInt
+Function ArrayUtil__m_copyOfchar_2__pAI__xcharA_int(ByVal this_ As LongInt, ByVal p_original As LongInt, ByVal p_newLength As LongInt) As LongInt
     Dim l_original As LongInt = p_original
     Dim l_newLength As LongInt = p_newLength
     Dim l_copy As LongInt = jr_newArray(l_newLength)
@@ -141,7 +141,7 @@ Function ArrayUtil__m_copyOfchar_2__pAI(ByVal this_ As LongInt, ByVal p_original
     Return l_copy
     Return 0
 End Function
-Function ArrayUtil__m_copyOffloat_2__pAI(ByVal this_ As LongInt, ByVal p_original As LongInt, ByVal p_newLength As LongInt) As LongInt
+Function ArrayUtil__m_copyOffloat_2__pAI__xfloatA_int(ByVal this_ As LongInt, ByVal p_original As LongInt, ByVal p_newLength As LongInt) As LongInt
     Dim l_original As LongInt = p_original
     Dim l_newLength As LongInt = p_newLength
     Dim l_copy As LongInt = jr_newArray(l_newLength)
@@ -155,7 +155,7 @@ Function ArrayUtil__m_copyOffloat_2__pAI(ByVal this_ As LongInt, ByVal p_origina
     Return l_copy
     Return 0
 End Function
-Function ArrayUtil__m_copyOfdouble_2__pAI(ByVal this_ As LongInt, ByVal p_original As LongInt, ByVal p_newLength As LongInt) As LongInt
+Function ArrayUtil__m_copyOfdouble_2__pAI__xdoubleA_int(ByVal this_ As LongInt, ByVal p_original As LongInt, ByVal p_newLength As LongInt) As LongInt
     Dim l_original As LongInt = p_original
     Dim l_newLength As LongInt = p_newLength
     Dim l_copy As LongInt = jr_newArray(l_newLength)
@@ -169,7 +169,7 @@ Function ArrayUtil__m_copyOfdouble_2__pAI(ByVal this_ As LongInt, ByVal p_origin
     Return l_copy
     Return 0
 End Function
-Function ArrayUtil__m_copyOfboolean_2__pAI(ByVal this_ As LongInt, ByVal p_original As LongInt, ByVal p_newLength As LongInt) As LongInt
+Function ArrayUtil__m_copyOfboolean_2__pAI__xbooleanA_int(ByVal this_ As LongInt, ByVal p_original As LongInt, ByVal p_newLength As LongInt) As LongInt
     Dim l_original As LongInt = p_original
     Dim l_newLength As LongInt = p_newLength
     Dim l_copy As LongInt = jr_newArray(l_newLength)
@@ -183,7 +183,7 @@ Function ArrayUtil__m_copyOfboolean_2__pAI(ByVal this_ As LongInt, ByVal p_origi
     Return l_copy
     Return 0
 End Function
-Function ArrayUtil__m_reverse_1__pA(ByVal this_ As LongInt, ByVal p_intArray As LongInt) As LongInt
+Function ArrayUtil__m_reverse_1__pA__xintA(ByVal this_ As LongInt, ByVal p_intArray As LongInt) As LongInt
     Dim l_intArray As LongInt = p_intArray
     Dim l_length As LongInt = ji((jr_alen(l_intArray) - 1))
     Dim l_temp As LongInt = 0
@@ -218,7 +218,7 @@ Function ArrayUtil__m_reverse_1__pA(ByVal this_ As LongInt, ByVal p_intArray As 
     End If
     Return 0
 End Function
-Function ArrayUtil__m_flip_3__pAII(ByVal this_ As LongInt, ByVal p_intArray As LongInt, ByVal p_width As LongInt, ByVal p_height As LongInt) As LongInt
+Function ArrayUtil__m_flip_3__pAII__xintA_int_int(ByVal this_ As LongInt, ByVal p_intArray As LongInt, ByVal p_width As LongInt, ByVal p_height As LongInt) As LongInt
     Dim l_intArray As LongInt = p_intArray
     Dim l_width As LongInt = p_width
     Dim l_height As LongInt = p_height
@@ -274,7 +274,7 @@ Function ArrayUtil__m_flip_3__pAII(ByVal this_ As LongInt, ByVal p_intArray As L
     End If
     Return 0
 End Function
-Function ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA(ByVal this_ As LongInt, ByVal p_twoDimensionalIntArray As LongInt) As LongInt
+Function ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA__xintAA(ByVal this_ As LongInt, ByVal p_twoDimensionalIntArray As LongInt) As LongInt
     Dim l_twoDimensionalIntArray As LongInt = p_twoDimensionalIntArray
     Dim l_stringBuffer As LongInt = StringMaker__new_0()
     If (jexc <> 0) Then
@@ -344,7 +344,7 @@ Function ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA(ByVal this_ As LongIn
     Return jm_toString_0(l_stringBuffer)
     Return 0
 End Function
-Function ArrayUtil__m_toStringFromObjectArray_1__pA(ByVal this_ As LongInt, ByVal p_objectArray As LongInt) As LongInt
+Function ArrayUtil__m_toStringFromObjectArray_1__pA__xAnyA(ByVal this_ As LongInt, ByVal p_objectArray As LongInt) As LongInt
     Dim l_objectArray As LongInt = p_objectArray
     Dim l_stringBuffer As LongInt = StringMaker__new_0()
     If (jexc <> 0) Then
@@ -381,7 +381,7 @@ Function ArrayUtil__m_toStringFromObjectArray_1__pA(ByVal this_ As LongInt, ByVa
     Return jm_toString_0(l_stringBuffer)
     Return 0
 End Function
-Function ArrayUtil__m_toStringFromByteArray_1__pA(ByVal this_ As LongInt, ByVal p_byteArray As LongInt) As LongInt
+Function ArrayUtil__m_toStringFromByteArray_1__pA__xbyteA(ByVal this_ As LongInt, ByVal p_byteArray As LongInt) As LongInt
     Dim l_byteArray As LongInt = p_byteArray
     Dim l_stringBuffer As LongInt = StringMaker__new_0()
     If (jexc <> 0) Then

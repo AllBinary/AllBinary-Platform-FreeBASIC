@@ -42,7 +42,7 @@ Function CustomCustomItem__new_3(ByVal p_label As LongInt, ByVal p_backgroundBas
     End If
     Return this_
 End Function
-Function CustomCustomItem__m_updateMeasurement_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function CustomCustomItem__m_updateMeasurement_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Return 0
 End Function

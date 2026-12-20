@@ -52,7 +52,7 @@ Function PropsTileMapPlacementVisitor__new_0() As LongInt
     End If
     Return this_
 End Function
-Function PropsTileMapPlacementVisitor__m_visit_2__pOA(ByVal this_ As LongInt, ByVal p_lastMap As LongInt, ByVal p_mapData As LongInt) As LongInt
+Function PropsTileMapPlacementVisitor__m_visit_2__pOA__xTiledMap_intAA(ByVal this_ As LongInt, ByVal p_lastMap As LongInt, ByVal p_mapData As LongInt) As LongInt
     Dim l_lastMap As LongInt = p_lastMap
     Dim l_mapData As LongInt = p_mapData
     Dim l_layerIndex As LongInt = 0
@@ -71,29 +71,29 @@ Function PropsTileMapPlacementVisitor__m_visit_2__pOA(ByVal this_ As LongInt, By
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N70340 As Boolean = True
+        Dim jfirst_N70367 As Boolean = True
         Do
-            If (Not jfirst_N70340) Then
+            If (Not jfirst_N70367) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N70340 = False
+            jfirst_N70367 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
             Scope
                 Dim l_index2 As LongInt = 0
-                Dim jfirst_N70348 As Boolean = True
+                Dim jfirst_N70375 As Boolean = True
                 Do
-                    If (Not jfirst_N70348) Then
+                    If (Not jfirst_N70375) Then
                         l_index2 = ji((l_index2 + 1))
                     End If
-                    jfirst_N70348 = False
+                    jfirst_N70375 = False
                     If (Not jt(jb((l_index2 < l_size2)))) Then
                         Exit Do
                     End If
                     If jt(jb((jr_aget(jr_aget(l_mapArray, l_index), l_index2) = 14))) Then
                     Else
-                        jm_visit2_4__hAAII(this_, l_mapArray, l_mapData, l_index, l_index2)
+                        jm_visit2_4__hAAII__xintAA_intAA_int_int(this_, l_mapArray, l_mapData, l_index, l_index2)
                         If (jexc <> 0) Then
                             Exit Do
                         End If
@@ -184,7 +184,7 @@ Function PropsTileMapPlacementVisitor__m_visit_2__pOA(ByVal this_ As LongInt, By
     End If
     Return 0
 End Function
-Function PropsTileMapPlacementVisitor__m_visit2_4__pAAII(ByVal this_ As LongInt, ByVal p_mapArray As LongInt, ByVal p_mapData As LongInt, ByVal p_index As LongInt, ByVal p_index2 As LongInt) As LongInt
+Function PropsTileMapPlacementVisitor__m_visit2_4__pAAII__xintAA_intAA_int_int(ByVal this_ As LongInt, ByVal p_mapArray As LongInt, ByVal p_mapData As LongInt, ByVal p_index As LongInt, ByVal p_index2 As LongInt) As LongInt
     Dim l_mapArray As LongInt = p_mapArray
     Dim l_mapData As LongInt = p_mapData
     Dim l_index As LongInt = p_index
@@ -198,12 +198,12 @@ Function PropsTileMapPlacementVisitor__m_visit2_4__pAAII(ByVal this_ As LongInt,
     Dim l_index3 As LongInt = ji((l_index - 1))
     Scope
         Dim l_index4 As LongInt = ji((l_index2 - 1))
-        Dim jfirst_N71962 As Boolean = True
+        Dim jfirst_N71989 As Boolean = True
         Do
-            If (Not jfirst_N71962) Then
+            If (Not jfirst_N71989) Then
                 l_index4 = ji((l_index4 - 1))
             End If
-            jfirst_N71962 = False
+            jfirst_N71989 = False
             If (Not jt(jb((l_index4 > 0)))) Then
                 Exit Do
             End If
@@ -215,23 +215,23 @@ Function PropsTileMapPlacementVisitor__m_visit2_4__pAAII(ByVal this_ As LongInt,
                 If jt(jb((jt(jb((l_countX > 10))) AndAlso jt(jb((l_countY > 10)))))) Then
                     Scope
                         Dim l_index5 As LongInt = ji((l_index3 + 1))
-                        Dim jfirst_N72182 As Boolean = True
+                        Dim jfirst_N72209 As Boolean = True
                         Do
-                            If (Not jfirst_N72182) Then
+                            If (Not jfirst_N72209) Then
                                 l_index5 = ji((l_index5 + 1))
                             End If
-                            jfirst_N72182 = False
+                            jfirst_N72209 = False
                             If (Not jt(jb((l_index5 < ji((l_index - 1)))))) Then
                                 Exit Do
                             End If
                             Scope
                                 Dim l_index6 As LongInt = ji((l_index4 + 1))
-                                Dim jfirst_N72190 As Boolean = True
+                                Dim jfirst_N72217 As Boolean = True
                                 Do
-                                    If (Not jfirst_N72190) Then
+                                    If (Not jfirst_N72217) Then
                                         l_index6 = ji((l_index6 + 1))
                                     End If
-                                    jfirst_N72190 = False
+                                    jfirst_N72217 = False
                                     If (Not jt(jb((l_index6 < ji((l_index2 - 1)))))) Then
                                         Exit Do
                                     End If

@@ -186,7 +186,7 @@ Function MultipassWaypointPathRunnable__m_processFirstRunnable_0(ByVal this_ As 
                 Exit Do
             End If
         End If
-        MultipassWaypointPathRunnable__uset_pathFindingInfo(this_, jm_getPathFindingInfo_1__hO(jm_getWaypoint_0(jm_getWaypointBehavior_0(MultipassWaypointPathRunnable__uget_targetPathFindingLayer(this_))), l_geographicMapCellPosition))
+        MultipassWaypointPathRunnable__uset_pathFindingInfo(this_, jm_getPathFindingInfo_1__hO__xGeographicMapCellPosition(jm_getWaypoint_0(jm_getWaypointBehavior_0(MultipassWaypointPathRunnable__uget_targetPathFindingLayer(this_))), l_geographicMapCellPosition))
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -315,7 +315,7 @@ Function MultipassWaypointPathRunnable__m_processEndRunnable_0(ByVal this_ As Lo
     End If
     Return 0
 End Function
-' jclass FirstRunnable extends WaypointPathRunnableBase
+' jclass FirstRunnable extends ARunnable
 ' jfield FirstRunnable jouter multipassWaypointPathRunnable
 ' jouter FirstRunnable MultipassWaypointPathRunnable
 Dim Shared FirstRunnable__sinit As LongInt = 0
@@ -324,39 +324,40 @@ Function FirstRunnable__clinit() As LongInt
         Return 0
     End If
     FirstRunnable__sinit = 1
-    WaypointPathRunnableBase__clinit()
+    ARunnable__clinit()
     Return 0
 End Function
 Function FirstRunnable__initFields(ByVal this_ As LongInt) As LongInt
     Return 0
 End Function
-Function MultipassWaypointPathRunnable__init_1(ByVal this_ As LongInt, ByVal p_multipassWaypointPathRunnable As LongInt) As LongInt
+Function FirstRunnable__init_2(ByVal this_ As LongInt, ByVal p_jouter As LongInt, ByVal p_multipassWaypointPathRunnable As LongInt) As LongInt
+    FirstRunnable__uset_jouter(this_, p_jouter)
     Dim l_multipassWaypointPathRunnable As LongInt = p_multipassWaypointPathRunnable
-    WaypointPathRunnableBase__init_0(this_)
+    ARunnable__init_0(this_)
     If (jexc <> 0) Then
         Return 0
     End If
-    MultipassWaypointPathRunnable__initFields(this_)
-    MultipassWaypointPathRunnable__uset_multipassWaypointPathRunnable(this_, l_multipassWaypointPathRunnable)
+    FirstRunnable__initFields(this_)
+    FirstRunnable__uset_multipassWaypointPathRunnable(this_, l_multipassWaypointPathRunnable)
     Return 0
 End Function
-Function MultipassWaypointPathRunnable__new_1(ByVal p_multipassWaypointPathRunnable As LongInt) As LongInt
-    MultipassWaypointPathRunnable__clinit()
-    Dim this_ As LongInt = jnew(jcid_MultipassWaypointPathRunnable, jsize_MultipassWaypointPathRunnable)
-    MultipassWaypointPathRunnable__init_1(this_, p_multipassWaypointPathRunnable)
+Function FirstRunnable__new_2(ByVal p_jouter As LongInt, ByVal p_multipassWaypointPathRunnable As LongInt) As LongInt
+    FirstRunnable__clinit()
+    Dim this_ As LongInt = jnew(jcid_FirstRunnable, jsize_FirstRunnable)
+    FirstRunnable__init_2(this_, p_jouter, p_multipassWaypointPathRunnable)
     If (jexc <> 0) Then
         Return 0
     End If
     Return this_
 End Function
-Function MultipassWaypointPathRunnable__m_run_0(ByVal this_ As LongInt) As LongInt
-    jm_processFirstRunnable_0(MultipassWaypointPathRunnable__uget_multipassWaypointPathRunnable(this_))
+Function FirstRunnable__m_run_0(ByVal this_ As LongInt) As LongInt
+    jm_processFirstRunnable_0(FirstRunnable__uget_multipassWaypointPathRunnable(this_))
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-' jclass SecondRunnable extends WaypointPathRunnableBase
+' jclass SecondRunnable extends ARunnable
 ' jfield SecondRunnable jouter multipassWaypointPathRunnable
 ' jouter SecondRunnable MultipassWaypointPathRunnable
 Dim Shared SecondRunnable__sinit As LongInt = 0
@@ -365,39 +366,40 @@ Function SecondRunnable__clinit() As LongInt
         Return 0
     End If
     SecondRunnable__sinit = 1
-    WaypointPathRunnableBase__clinit()
+    ARunnable__clinit()
     Return 0
 End Function
 Function SecondRunnable__initFields(ByVal this_ As LongInt) As LongInt
     Return 0
 End Function
-Function MultipassWaypointPathRunnable__init_1(ByVal this_ As LongInt, ByVal p_multipassWaypointPathRunnable As LongInt) As LongInt
+Function SecondRunnable__init_2(ByVal this_ As LongInt, ByVal p_jouter As LongInt, ByVal p_multipassWaypointPathRunnable As LongInt) As LongInt
+    SecondRunnable__uset_jouter(this_, p_jouter)
     Dim l_multipassWaypointPathRunnable As LongInt = p_multipassWaypointPathRunnable
-    WaypointPathRunnableBase__init_0(this_)
+    ARunnable__init_0(this_)
     If (jexc <> 0) Then
         Return 0
     End If
-    MultipassWaypointPathRunnable__initFields(this_)
-    MultipassWaypointPathRunnable__uset_multipassWaypointPathRunnable(this_, l_multipassWaypointPathRunnable)
+    SecondRunnable__initFields(this_)
+    SecondRunnable__uset_multipassWaypointPathRunnable(this_, l_multipassWaypointPathRunnable)
     Return 0
 End Function
-Function MultipassWaypointPathRunnable__new_1(ByVal p_multipassWaypointPathRunnable As LongInt) As LongInt
-    MultipassWaypointPathRunnable__clinit()
-    Dim this_ As LongInt = jnew(jcid_MultipassWaypointPathRunnable, jsize_MultipassWaypointPathRunnable)
-    MultipassWaypointPathRunnable__init_1(this_, p_multipassWaypointPathRunnable)
+Function SecondRunnable__new_2(ByVal p_jouter As LongInt, ByVal p_multipassWaypointPathRunnable As LongInt) As LongInt
+    SecondRunnable__clinit()
+    Dim this_ As LongInt = jnew(jcid_SecondRunnable, jsize_SecondRunnable)
+    SecondRunnable__init_2(this_, p_jouter, p_multipassWaypointPathRunnable)
     If (jexc <> 0) Then
         Return 0
     End If
     Return this_
 End Function
-Function MultipassWaypointPathRunnable__m_run_0(ByVal this_ As LongInt) As LongInt
-    jm_processSecondRunnable_0(MultipassWaypointPathRunnable__uget_multipassWaypointPathRunnable(this_))
+Function SecondRunnable__m_run_0(ByVal this_ As LongInt) As LongInt
+    jm_processSecondRunnable_0(SecondRunnable__uget_multipassWaypointPathRunnable(this_))
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-' jclass EndRunnable extends WaypointPathRunnableBase
+' jclass EndRunnable extends ARunnable
 ' jfield EndRunnable jouter multipassWaypointPathRunnable
 ' jouter EndRunnable MultipassWaypointPathRunnable
 Dim Shared EndRunnable__sinit As LongInt = 0
@@ -406,33 +408,34 @@ Function EndRunnable__clinit() As LongInt
         Return 0
     End If
     EndRunnable__sinit = 1
-    WaypointPathRunnableBase__clinit()
+    ARunnable__clinit()
     Return 0
 End Function
 Function EndRunnable__initFields(ByVal this_ As LongInt) As LongInt
     Return 0
 End Function
-Function MultipassWaypointPathRunnable__init_1(ByVal this_ As LongInt, ByVal p_multipassWaypointPathRunnable As LongInt) As LongInt
+Function EndRunnable__init_2(ByVal this_ As LongInt, ByVal p_jouter As LongInt, ByVal p_multipassWaypointPathRunnable As LongInt) As LongInt
+    EndRunnable__uset_jouter(this_, p_jouter)
     Dim l_multipassWaypointPathRunnable As LongInt = p_multipassWaypointPathRunnable
-    WaypointPathRunnableBase__init_0(this_)
+    ARunnable__init_0(this_)
     If (jexc <> 0) Then
         Return 0
     End If
-    MultipassWaypointPathRunnable__initFields(this_)
-    MultipassWaypointPathRunnable__uset_multipassWaypointPathRunnable(this_, l_multipassWaypointPathRunnable)
+    EndRunnable__initFields(this_)
+    EndRunnable__uset_multipassWaypointPathRunnable(this_, l_multipassWaypointPathRunnable)
     Return 0
 End Function
-Function MultipassWaypointPathRunnable__new_1(ByVal p_multipassWaypointPathRunnable As LongInt) As LongInt
-    MultipassWaypointPathRunnable__clinit()
-    Dim this_ As LongInt = jnew(jcid_MultipassWaypointPathRunnable, jsize_MultipassWaypointPathRunnable)
-    MultipassWaypointPathRunnable__init_1(this_, p_multipassWaypointPathRunnable)
+Function EndRunnable__new_2(ByVal p_jouter As LongInt, ByVal p_multipassWaypointPathRunnable As LongInt) As LongInt
+    EndRunnable__clinit()
+    Dim this_ As LongInt = jnew(jcid_EndRunnable, jsize_EndRunnable)
+    EndRunnable__init_2(this_, p_jouter, p_multipassWaypointPathRunnable)
     If (jexc <> 0) Then
         Return 0
     End If
     Return this_
 End Function
-Function MultipassWaypointPathRunnable__m_run_0(ByVal this_ As LongInt) As LongInt
-    jm_processEndRunnable_0(MultipassWaypointPathRunnable__uget_multipassWaypointPathRunnable(this_))
+Function EndRunnable__m_run_0(ByVal this_ As LongInt) As LongInt
+    jm_processEndRunnable_0(EndRunnable__uget_multipassWaypointPathRunnable(this_))
     If (jexc <> 0) Then
         Return 0
     End If

@@ -59,7 +59,7 @@ Function GameInputProcessorComposite__m_update_0(ByVal this_ As LongInt) As Long
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_onInput_1__hO(GameInputProcessorComposite__uget_gameInputProcessorInterface(this_), l_list)
+        jm_onInput_1__hO__xBasicArrayList(GameInputProcessorComposite__uget_gameInputProcessorInterface(this_), l_list)
         If (jexc <> 0) Then
             Exit Do
         End If

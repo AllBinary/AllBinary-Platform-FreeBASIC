@@ -49,7 +49,7 @@ Function PaymentGatewayInterfaceFactory__new_0() As LongInt
     End If
     Return this_
 End Function
-Function PaymentGatewayInterfaceFactory__m_getInstance_1__pO(ByVal this_ As LongInt, ByVal p_httpServletRequest As LongInt) As LongInt
+Function PaymentGatewayInterfaceFactory__m_getInstance_1__pO__xHttpServletRequest(ByVal this_ As LongInt, ByVal p_httpServletRequest As LongInt) As LongInt
     Dim l_httpServletRequest As LongInt = p_httpServletRequest
     Dim l_commonStrings As LongInt = CommonStrings__s_getInstance_0()
     If (jexc <> 0) Then
@@ -84,7 +84,7 @@ Function PaymentGatewayInterfaceFactory__m_getInstance_1__pO(ByVal this_ As Long
     End If
     Return 0
 End Function
-Function PaymentGatewayInterfaceFactory__m_getInstance_1__pO(ByVal this_ As LongInt, ByVal p_paymentType As LongInt) As LongInt
+Function PaymentGatewayInterfaceFactory__m_getInstance_1__pO__xBasicPaymentType(ByVal this_ As LongInt, ByVal p_paymentType As LongInt) As LongInt
     Dim l_paymentType As LongInt = p_paymentType
     Dim l_hashMap As LongInt = jm_createHashMap_0(StdUtil__s_getInstance_0())
     If (jexc <> 0) Then
@@ -94,10 +94,10 @@ Function PaymentGatewayInterfaceFactory__m_getInstance_1__pO(ByVal this_ As Long
     If (jexc <> 0) Then
         Return 0
     End If
-    Return jm_getInstance_1__hO(this_, l_hashMap)
+    Return jm_getInstance_1__hO__xHashMap(this_, l_hashMap)
     Return 0
 End Function
-Function PaymentGatewayInterfaceFactory__m_getInstance_1__pO(ByVal this_ As LongInt, ByVal p_hashMap As LongInt) As LongInt
+Function PaymentGatewayInterfaceFactory__m_getInstance_1__pO__xHashMap(ByVal this_ As LongInt, ByVal p_hashMap As LongInt) As LongInt
     Dim l_hashMap As LongInt = p_hashMap
     Dim l_commonStrings As LongInt = CommonStrings__s_getInstance_0()
     If (jexc <> 0) Then
@@ -122,7 +122,7 @@ Function PaymentGatewayInterfaceFactory__m_getInstance_1__pO(ByVal this_ As Long
         If (jexc <> 0) Then
             Exit Do
         End If
-        Return jm_getInstance_1__hO(l_paymentGatewayInterfaceFactoryInterface, l_hashMap)
+        Return jm_getInstance_1__hO__xHashMap(l_paymentGatewayInterfaceFactoryInterface, l_hashMap)
         Exit Do
     Loop
     If ((jexc <> 0) AndAlso (jr_catch(jcid_Exception))) Then

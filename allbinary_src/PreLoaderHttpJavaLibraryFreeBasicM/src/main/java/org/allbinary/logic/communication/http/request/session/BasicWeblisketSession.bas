@@ -55,9 +55,9 @@ Function BasicWeblisketSession__new_1(ByVal p_pageContext As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function BasicWeblisketSession__m_setRole_1__pO(ByVal this_ As LongInt, ByVal p_aRole As LongInt) As LongInt
+Function BasicWeblisketSession__m_setRole_1__pO__xBasicUserRole(ByVal this_ As LongInt, ByVal p_aRole As LongInt) As LongInt
     Dim l_aRole As LongInt = p_aRole
-    jm_setAttribute_2__hSO(BasicWeblisketSession__uget_session(this_), jm_toString_0(BasicUserRoleData__sget_NAME()), l_aRole)
+    jm_setAttribute_2__hSO__xString_BasicUserRole(BasicWeblisketSession__uget_session(this_), jm_toString_0(BasicUserRoleData__sget_NAME()), l_aRole)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -98,9 +98,9 @@ Function BasicWeblisketSession__m_setAuthenticated_0(ByVal this_ As LongInt) As 
     End If
     Return 0
 End Function
-Function BasicWeblisketSession__m_setAttempts_1__pO(ByVal this_ As LongInt, ByVal p_value As LongInt) As LongInt
+Function BasicWeblisketSession__m_setAttempts_1__pO__xInteger(ByVal this_ As LongInt, ByVal p_value As LongInt) As LongInt
     Dim l_value As LongInt = p_value
-    jm_setAttribute_2__hSO(BasicWeblisketSession__uget_session(this_), WeblisketSessionData__sget_ATTEMPTS(), l_value)
+    jm_setAttribute_2__hSO__xString_Integer(BasicWeblisketSession__uget_session(this_), WeblisketSessionData__sget_ATTEMPTS(), l_value)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -116,7 +116,7 @@ Function BasicWeblisketSession__m_setTimeout_1__pS(ByVal this_ As LongInt, ByVal
 End Function
 Function BasicWeblisketSession__m_setStoreName_1__pS(ByVal this_ As LongInt, ByVal p_value As LongInt) As LongInt
     Dim l_value As LongInt = p_value
-    jm_setAttribute_2__hUS(BasicWeblisketSession__uget_session(this_), jgetf_NAME(StoreFrontData__s_getInstance_0()), l_value)
+    jm_setAttribute_2__hSS(BasicWeblisketSession__uget_session(this_), jgetf_NAME(StoreFrontData__s_getInstance_0()), l_value)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -151,7 +151,7 @@ Function BasicWeblisketSession__m_getTimeout_0(ByVal this_ As LongInt) As LongIn
     Return 0
 End Function
 Function BasicWeblisketSession__m_getStoreName_0(ByVal this_ As LongInt) As LongInt
-    Return jm_getAttribute_1__hU(BasicWeblisketSession__uget_session(this_), jgetf_NAME(StoreFrontData__s_getInstance_0()))
+    Return jm_getAttribute_1__hS(BasicWeblisketSession__uget_session(this_), jgetf_NAME(StoreFrontData__s_getInstance_0()))
     Return 0
 End Function
 Function BasicWeblisketSession__m_setAuthenticated_1__pZ(ByVal this_ As LongInt, ByVal p_value As LongInt) As LongInt

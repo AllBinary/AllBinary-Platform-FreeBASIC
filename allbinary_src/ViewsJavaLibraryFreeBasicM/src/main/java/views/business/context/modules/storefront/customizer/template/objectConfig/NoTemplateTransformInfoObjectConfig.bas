@@ -97,9 +97,9 @@ Function NoTemplateTransformInfoObjectConfig__new_3(ByVal p_transformInfoInterfa
     End If
     Return this_
 End Function
-Function NoTemplateTransformInfoObjectConfig__m_generate_1__pO(ByVal this_ As LongInt, ByVal p_objectConfigDocument As LongInt) As LongInt
+Function NoTemplateTransformInfoObjectConfig__m_generate_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_objectConfigDocument As LongInt) As LongInt
     Dim l_objectConfigDocument As LongInt = p_objectConfigDocument
-    Dim l_docString As LongInt = XmlDocumentHelper__s_toString_1__hO(l_objectConfigDocument)
+    Dim l_docString As LongInt = XmlDocumentHelper__s_toString_1__hO__xDocument(l_objectConfigDocument)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -150,7 +150,7 @@ Function NoTemplateTransformInfoObjectConfig__m_generate_1__pO(ByVal this_ As Lo
         Return 0
     End If
     If jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) Then
-        jm_putF_3__hSOS(NoTemplateTransformInfoObjectConfig__uget_logUtil(this_), jr_concat(jr_str(!"Final ObjectConfig: "), XmlDocumentHelper__s_toString_1__hO(l_newObjectConfigDocument)), this_, jr_str(!"generate()"))
+        jm_putF_3__hSOS(NoTemplateTransformInfoObjectConfig__uget_logUtil(this_), jr_concat(jr_str(!"Final ObjectConfig: "), XmlDocumentHelper__s_toString_1__hO__xDocument(l_newObjectConfigDocument)), this_, jr_str(!"generate()"))
         If (jexc <> 0) Then
             Return 0
         End If

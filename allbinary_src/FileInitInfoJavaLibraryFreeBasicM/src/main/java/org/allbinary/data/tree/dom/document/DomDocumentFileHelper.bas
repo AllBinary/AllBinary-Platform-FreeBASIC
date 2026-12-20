@@ -48,7 +48,7 @@ Function DomDocumentFileHelper__s_createDocument_1__pO(ByVal p_xmlFile As LongIn
     DomDocumentFileHelper__clinit()
     Dim l_xmlFile As LongInt = p_xmlFile
     Do
-        Return DomDocumentHelper__s_create_1__hU(AbFileInputStream__s_createFromAbFile_1__hO(l_xmlFile))
+        Return DomDocumentHelper__s_create_1__hU(AbFileInputStream__s_createFromAbFile_1__hO__xAbFile(l_xmlFile))
         Exit Do
     Loop
     If ((jexc <> 0) AndAlso (jr_catch(jcid_Exception))) Then
@@ -92,7 +92,7 @@ Function DomDocumentFileHelper__s_save_2__pOO(ByVal p_file As LongInt, ByVal p_d
         If (jexc <> 0) Then
             Exit Do
         End If
-        l_dataOutputStream = jm_getInstanceForAbFile_1__hO(DataOutputStreamFactory__s_getInstance_0(), l_file)
+        l_dataOutputStream = jm_getInstanceForAbFile_1__hO__xAbFile(DataOutputStreamFactory__s_getInstance_0(), l_file)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -100,7 +100,7 @@ Function DomDocumentFileHelper__s_save_2__pOO(ByVal p_file As LongInt, ByVal p_d
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_transform_2__hOO(l_copyTransformer, l_domSource, l_streamResult)
+        jm_transform_2__hOO__xDOMSource_StreamResult(l_copyTransformer, l_domSource, l_streamResult)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -119,14 +119,14 @@ Function DomDocumentFileHelper__s_save_2__pOO(ByVal p_file As LongInt, ByVal p_d
         End If
     End If
     Scope
-        Dim jsave_N70172 As LongInt = jexc
+        Dim jsave_N71470 As LongInt = jexc
         jexc = 0
-        jm_close_1__hO(StreamUtil__s_getInstance_0(), l_dataOutputStream)
+        jm_close_1__hO__xAbDataOutputStream(StreamUtil__s_getInstance_0(), l_dataOutputStream)
         If (jexc <> 0) Then
             Return 0
         End If
         If (jexc = 0) Then
-            jexc = jsave_N70172
+            jexc = jsave_N71470
         End If
     End Scope
     If (jexc <> 0) Then

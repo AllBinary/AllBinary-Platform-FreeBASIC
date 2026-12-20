@@ -47,9 +47,9 @@ Function MultipleScrollSelectionFormRectPaintable__new_1(ByVal p_multipleScrollS
     End If
     Return this_
 End Function
-Function MultipleScrollSelectionFormRectPaintable__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function MultipleScrollSelectionFormRectPaintable__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
-    jm_fillRect_1__hO(MultipleScrollSelectionFormRectPaintable__uget_multipleScrollSelectionForm(this_), l_graphics)
+    jm_fillRect_1__hO__xGraphics(MultipleScrollSelectionFormRectPaintable__uget_multipleScrollSelectionForm(this_), l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If

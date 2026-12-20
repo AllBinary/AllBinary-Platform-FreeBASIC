@@ -55,7 +55,7 @@ Function HackRotationSpriteIndexedAnimation__m_getAnimationSize_0(ByVal this_ As
     Return jm_getSize_0(this_)
     Return 0
 End Function
-Function HackRotationSpriteIndexedAnimation__m_paintFrame_4__pOIII(ByVal this_ As LongInt, ByVal p_g As LongInt, ByVal p_frame As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
+Function HackRotationSpriteIndexedAnimation__m_paintFrame_4__pOIII__xGraphics_int_int_int(ByVal this_ As LongInt, ByVal p_g As LongInt, ByVal p_frame As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
     Dim l_g As LongInt = p_g
     Dim l_frame As LongInt = p_frame
     Dim l_x As LongInt = p_x
@@ -64,13 +64,13 @@ Function HackRotationSpriteIndexedAnimation__m_paintFrame_4__pOIII(ByVal this_ A
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_paintXY_3__hOII(this_, l_g, l_x, l_y)
+    jm_paintXY_3__hOII__xGraphics_int_int(this_, l_g, l_x, l_y)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function HackRotationSpriteIndexedAnimation__m_paintXY_3__pOII(ByVal this_ As LongInt, ByVal p_g As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
+Function HackRotationSpriteIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int(ByVal this_ As LongInt, ByVal p_g As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
     Dim l_g As LongInt = p_g
     Dim l_x As LongInt = p_x
     Dim l_y As LongInt = p_y
@@ -78,15 +78,15 @@ Function HackRotationSpriteIndexedAnimation__m_paintXY_3__pOII(ByVal this_ As Lo
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_paint_1__hO(this_, l_g)
+    jm_paint_1__hO__xGraphics(this_, l_g)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function HackRotationSpriteIndexedAnimation__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_g As LongInt) As LongInt
+Function HackRotationSpriteIndexedAnimation__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_g As LongInt) As LongInt
     Dim l_g As LongInt = p_g
-    jm_paint_1__hO(HackRotationSpriteIndexedAnimation__uget_sprite(this_), l_g)
+    jm_paint_1__hO__xGraphics(HackRotationSpriteIndexedAnimation__uget_sprite(this_), l_g)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -122,7 +122,7 @@ Function HackRotationSpriteIndexedAnimation__m_getFrame_0(ByVal this_ As LongInt
     Return jm_getFrame_0(HackRotationSpriteIndexedAnimation__uget_sprite(this_))
     Return 0
 End Function
-Function HackRotationSpriteIndexedAnimation__m_setSequence_1__pA(ByVal this_ As LongInt, ByVal p_sequence As LongInt) As LongInt
+Function HackRotationSpriteIndexedAnimation__m_setSequence_1__pA__xintA(ByVal this_ As LongInt, ByVal p_sequence As LongInt) As LongInt
     Dim l_sequence As LongInt = p_sequence
     Return 0
 End Function

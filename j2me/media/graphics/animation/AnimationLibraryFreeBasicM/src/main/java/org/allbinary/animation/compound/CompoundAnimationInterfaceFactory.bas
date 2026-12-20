@@ -76,7 +76,7 @@ Function CompoundAnimationInterfaceFactory__m_getInstance_1__pI(ByVal this_ As L
     If (jexc <> 0) Then
         Return 0
     End If
-    Return jm_createAnimation_1__hA(this_, l_animationInterfaceArray)
+    Return jm_createAnimation_1__hA__xAnimationA(this_, l_animationInterfaceArray)
     Return 0
 End Function
 Function CompoundAnimationInterfaceFactory__m_createArray_1__pI(ByVal this_ As LongInt, ByVal p_size As LongInt) As LongInt
@@ -84,7 +84,7 @@ Function CompoundAnimationInterfaceFactory__m_createArray_1__pI(ByVal this_ As L
     Return jgetf_EMPTY_ARRAY(NullAnimationFactory__s_getFactoryInstance_0())
     Return 0
 End Function
-Function CompoundAnimationInterfaceFactory__m_createAnimation_1__pA(ByVal this_ As LongInt, ByVal p_animationInterfaceArray As LongInt) As LongInt
+Function CompoundAnimationInterfaceFactory__m_createAnimation_1__pA__xAnimationA(ByVal this_ As LongInt, ByVal p_animationInterfaceArray As LongInt) As LongInt
     Dim l_animationInterfaceArray As LongInt = p_animationInterfaceArray
     Return jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0)
     Return 0
@@ -93,7 +93,7 @@ Function CompoundAnimationInterfaceFactory__m_getBasicAnimationInterfaceFactoryI
     Return CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP(this_)
     Return 0
 End Function
-Function CompoundAnimationInterfaceFactory__m_setInitialScale_1__pO(ByVal this_ As LongInt, ByVal p_scaleProperties As LongInt) As LongInt
+Function CompoundAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties(ByVal this_ As LongInt, ByVal p_scaleProperties As LongInt) As LongInt
     Dim l_scaleProperties As LongInt = p_scaleProperties
     Dim l_size As LongInt = jr_alen(CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP(this_))
     Scope
@@ -107,7 +107,7 @@ Function CompoundAnimationInterfaceFactory__m_setInitialScale_1__pO(ByVal this_ 
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
-            jm_setInitialScale_1__hO(jr_aget(CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP(this_), l_index), l_scaleProperties)
+            jm_setInitialScale_1__hO__xScaleProperties(jr_aget(CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP(this_), l_index), l_scaleProperties)
             If (jexc <> 0) Then
                 Exit Do
             End If

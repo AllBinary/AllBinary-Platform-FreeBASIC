@@ -36,7 +36,7 @@ Function BufferedImageCacheable__init_1(ByVal this_ As LongInt, ByVal p_key As L
     End If
     BufferedImageCacheable__initFields(this_)
     BufferedImageCacheable__uset_key(this_, l_key)
-    jm_setBufferedImage_1__hO(this_, BufferedImage__new_3(jm_getWidth_0(l_key), jm_getHeight_0(l_key), jm_getType_0(l_key)))
+    jm_setBufferedImage_1__hO__xBufferedImage(this_, BufferedImage__new_3(jm_getWidth_0(l_key), jm_getHeight_0(l_key), jm_getType_0(l_key)))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -59,7 +59,7 @@ Function BufferedImageCacheable__m_getBufferedImage_0(ByVal this_ As LongInt) As
     Return BufferedImageCacheable__uget_bufferedImage(this_)
     Return 0
 End Function
-Function BufferedImageCacheable__m_setBufferedImage_1__pO(ByVal this_ As LongInt, ByVal p_bufferedImage As LongInt) As LongInt
+Function BufferedImageCacheable__m_setBufferedImage_1__pO__xBufferedImage(ByVal this_ As LongInt, ByVal p_bufferedImage As LongInt) As LongInt
     Dim l_bufferedImage As LongInt = p_bufferedImage
     BufferedImageCacheable__uset_bufferedImage(this_, l_bufferedImage)
     Return 0

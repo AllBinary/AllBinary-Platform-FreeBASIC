@@ -86,7 +86,7 @@ Function AllBinaryHTMLImageRotationAnimationFactory__m_getInstance_1__pI(ByVal t
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_copyOfScaledImage As LongInt = jm_createImage_1__hO(ImageCopyUtil__s_getInstance_0(), l_scaledImage)
+    Dim l_copyOfScaledImage As LongInt = jm_createImage_1__hO__xImage(ImageCopyUtil__s_getInstance_0(), l_scaledImage)
     If (jexc <> 0) Then
         Return 0
     End If

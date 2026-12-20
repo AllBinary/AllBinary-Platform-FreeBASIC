@@ -65,7 +65,7 @@ End Function
 Function Animation__m_nextFrame_0(ByVal this_ As LongInt) As LongInt
     Return 0
 End Function
-Function Animation__m_paintXY_3__pOII(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
+Function Animation__m_paintXY_3__pOII__xGraphics_int_int(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_x As LongInt = p_x
     Dim l_y As LongInt = p_y
@@ -75,7 +75,7 @@ Function Animation__m_paintXY_3__pOII(ByVal this_ As LongInt, ByVal p_graphics A
     End If
     Return 0
 End Function
-Function Animation__m_paintThreedXYZ_4__pOIII(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt, ByVal p_z As LongInt) As LongInt
+Function Animation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt, ByVal p_z As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_x As LongInt = p_x
     Dim l_y As LongInt = p_y
@@ -90,7 +90,7 @@ Function Animation__m_getBasicColorP_0(ByVal this_ As LongInt) As LongInt
     Return Animation__uget_basicColor(this_)
     Return 0
 End Function
-Function Animation__m_setBasicColorP_1__pO(ByVal this_ As LongInt, ByVal p_basicColor As LongInt) As LongInt
+Function Animation__m_setBasicColorP_1__pO__xBasicColor(ByVal this_ As LongInt, ByVal p_basicColor As LongInt) As LongInt
     Dim l_basicColor As LongInt = p_basicColor
     Animation__uset_basicColor(this_, l_basicColor)
     Animation__uset_colorP(this_, jm_intValue_0(Animation__uget_basicColor(this_)))
@@ -99,7 +99,7 @@ Function Animation__m_setBasicColorP_1__pO(ByVal this_ As LongInt, ByVal p_basic
     End If
     Return 0
 End Function
-Function Animation__m_setBackgroundBasicColorP_1__pO(ByVal this_ As LongInt, ByVal p_basicColor As LongInt) As LongInt
+Function Animation__m_setBackgroundBasicColorP_1__pO__xBasicColor(ByVal this_ As LongInt, ByVal p_basicColor As LongInt) As LongInt
     Dim l_basicColor As LongInt = p_basicColor
     Return 0
 End Function
@@ -107,7 +107,7 @@ Function Animation__m_getChangeBasicColor_0(ByVal this_ As LongInt) As LongInt
     Return Animation__uget_changeBasicColorP(this_)
     Return 0
 End Function
-Function Animation__m_changeBasicColor_1__pO(ByVal this_ As LongInt, ByVal p_basicColor As LongInt) As LongInt
+Function Animation__m_changeBasicColor_1__pO__xBasicColor(ByVal this_ As LongInt, ByVal p_basicColor As LongInt) As LongInt
     Dim l_basicColor As LongInt = p_basicColor
     Animation__uset_changeBasicColorP(this_, l_basicColor)
     Animation__uset_changeColorP(this_, jm_intValue_0(Animation__uget_changeBasicColorP(this_)))
@@ -134,7 +134,7 @@ Function Animation__m_setMaxScale_2__pDD(ByVal this_ As LongInt, ByVal p_maxScal
     Dim l_maxScaleY As LongInt = p_maxScaleY
     Return 0
 End Function
-Function Animation__m_set_1__pO(ByVal this_ As LongInt, ByVal p_gl As LongInt) As LongInt
+Function Animation__m_set_1__pO__xGL(ByVal this_ As LongInt, ByVal p_gl As LongInt) As LongInt
     Dim l_gl As LongInt = p_gl
     Return 0
 End Function

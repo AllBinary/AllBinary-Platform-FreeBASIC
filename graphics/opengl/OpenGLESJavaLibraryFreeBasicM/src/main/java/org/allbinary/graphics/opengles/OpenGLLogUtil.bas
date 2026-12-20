@@ -58,7 +58,7 @@ Function OpenGLLogUtil__s_getInstance_0() As LongInt
     Return OpenGLLogUtil__sget_instance()
     Return 0
 End Function
-Function OpenGLLogUtil__m_logError_1__pO(ByVal this_ As LongInt, ByVal p_gl As LongInt) As LongInt
+Function OpenGLLogUtil__m_logError_1__pO__xGL10(ByVal this_ As LongInt, ByVal p_gl As LongInt) As LongInt
     Dim l_gl As LongInt = p_gl
     Dim l_error As LongInt = jm_glGetError_0(l_gl)
     If (jexc <> 0) Then
@@ -86,7 +86,7 @@ Function OpenGLLogUtil__m_logError_1__pO(ByVal this_ As LongInt, ByVal p_gl As L
             If (jexc <> 0) Then
                 Return 0
             End If
-            jm_glGetIntegerv_3__hIAI(l_gl, GL10__sget_GL_MAX_TEXTURE_SIZE(), l_maxTextureSize, 0)
+            jm_glGetIntegerv_3__hIAI__xint_intA_int(l_gl, GL10__sget_GL_MAX_TEXTURE_SIZE(), l_maxTextureSize, 0)
             If (jexc <> 0) Then
                 Return 0
             End If
@@ -109,7 +109,7 @@ Function OpenGLLogUtil__m_logError_1__pO(ByVal this_ As LongInt, ByVal p_gl As L
     End If
     Return 0
 End Function
-Function OpenGLLogUtil__m_logError_2__pOO(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_image As LongInt) As LongInt
+Function OpenGLLogUtil__m_logError_2__pOO__xGL10_Image(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_image As LongInt) As LongInt
     Dim l_gl As LongInt = p_gl
     Dim l_image As LongInt = p_image
     Dim l_error As LongInt = jm_glGetError_0(l_gl)
@@ -138,7 +138,7 @@ Function OpenGLLogUtil__m_logError_2__pOO(ByVal this_ As LongInt, ByVal p_gl As 
             If (jexc <> 0) Then
                 Return 0
             End If
-            jm_glGetIntegerv_3__hIAI(l_gl, GL10__sget_GL_MAX_TEXTURE_SIZE(), l_maxTextureSize, 0)
+            jm_glGetIntegerv_3__hIAI__xint_intA_int(l_gl, GL10__sget_GL_MAX_TEXTURE_SIZE(), l_maxTextureSize, 0)
             If (jexc <> 0) Then
                 Return 0
             End If

@@ -82,11 +82,11 @@ Function BlisketBackupFactory__m_getFileBasicArrayList_1__pS(ByVal this_ As Long
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_file As LongInt = AbFile__s_createAbFileFromAbPath_1__hO(l_path)
+    Dim l_file As LongInt = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_path)
     If (jexc <> 0) Then
         Return 0
     End If
-    Return jm_search_2__hOZ(BlisketBackupFactory__uget_directory(this_), l_file, 1)
+    Return jm_search_2__hOZ__xAbFile_boolean(BlisketBackupFactory__uget_directory(this_), l_file, 1)
     Return 0
 End Function
 Function BlisketBackupFactory__m_backup_0(ByVal this_ As LongInt) As LongInt
@@ -119,7 +119,7 @@ Function BlisketBackupFactory__m_backup_0(ByVal this_ As LongInt) As LongInt
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_backup_2__hOS(this_, l_fileBasicArrayList, jr_concat(jm_toFileSystemString_0(l_path), jr_str(!"backup.zip")))
+        jm_backup_2__hOS__xBasicArrayList_String(this_, l_fileBasicArrayList, jr_concat(jm_toFileSystemString_0(l_path), jr_str(!"backup.zip")))
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -250,7 +250,7 @@ Function BlisketBackupFactory__m_backupViews_0(ByVal this_ As LongInt) As LongIn
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_backup_2__hOS(this_, l_fileBasicArrayList, jr_concat(jm_toFileSystemString_0(l_path), jr_str(!"backupViews.zip")))
+        jm_backup_2__hOS__xBasicArrayList_String(this_, l_fileBasicArrayList, jr_concat(jm_toFileSystemString_0(l_path), jr_str(!"backupViews.zip")))
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -386,7 +386,7 @@ Function BlisketBackupFactory__m_backupResources_0(ByVal this_ As LongInt) As Lo
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_backup_2__hOS(this_, l_fileBasicArrayList, jr_concat(jm_toFileSystemString_0(l_path), jr_str(!"backupResources.zip")))
+        jm_backup_2__hOS__xBasicArrayList_String(this_, l_fileBasicArrayList, jr_concat(jm_toFileSystemString_0(l_path), jr_str(!"backupResources.zip")))
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -488,7 +488,7 @@ Function BlisketBackupFactory__m_backupJsps_0(ByVal this_ As LongInt) As LongInt
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_backup_2__hOS(this_, l_fileBasicArrayList, jr_concat(jm_toFileSystemString_0(l_path), jr_str(!"backupJsps.zip")))
+        jm_backup_2__hOS__xBasicArrayList_String(this_, l_fileBasicArrayList, jr_concat(jm_toFileSystemString_0(l_path), jr_str(!"backupJsps.zip")))
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -507,7 +507,7 @@ Function BlisketBackupFactory__m_backupJsps_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function BlisketBackupFactory__m_backup_2__pOS(ByVal this_ As LongInt, ByVal p_fileBasicArrayList As LongInt, ByVal p_zipFile As LongInt) As LongInt
+Function BlisketBackupFactory__m_backup_2__pOS__xBasicArrayList_String(ByVal this_ As LongInt, ByVal p_fileBasicArrayList As LongInt, ByVal p_zipFile As LongInt) As LongInt
     Dim l_fileBasicArrayList As LongInt = p_fileBasicArrayList
     Dim l_zipFile As LongInt = p_zipFile
     Do
@@ -539,7 +539,7 @@ Function BlisketBackupFactory__m_backup_2__pOS(ByVal this_ As LongInt, ByVal p_f
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_create_2__hSO(ZipFileUtil__s_getInstance_0(), l_zipFile, l_fileBasicArrayList)
+        jm_create_2__hSO__xString_BasicArrayList(ZipFileUtil__s_getInstance_0(), l_zipFile, l_fileBasicArrayList)
         If (jexc <> 0) Then
             Exit Do
         End If

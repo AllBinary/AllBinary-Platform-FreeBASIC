@@ -64,7 +64,7 @@ Function MyFontProcessor__s_defaultStringWidth_2__pOI(ByVal p_font As LongInt, B
     MyFontProcessor__clinit()
     Dim l_font As LongInt = p_font
     Dim l_size As LongInt = p_size
-    Return ji((MyFontProcessor__s_defaultCharWidth_1__hO(l_font) * l_size))
+    Return ji((MyFontProcessor__s_defaultCharWidth_1__hO__xFont(l_font) * l_size))
     Return 0
 End Function
 Function MyFontProcessor__s_getInstance_0() As LongInt
@@ -72,7 +72,7 @@ Function MyFontProcessor__s_getInstance_0() As LongInt
     Return MyFontProcessor__sget_instance()
     Return 0
 End Function
-Function MyFontProcessor__m_process_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function MyFontProcessor__m_process_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Return 0
 End Function

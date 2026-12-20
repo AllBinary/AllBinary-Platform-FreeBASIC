@@ -72,9 +72,9 @@ Function ImageComparisonWorker__m_setRunning_1__pZ(ByVal this_ As LongInt, ByVal
     ImageComparisonWorker__uset_running(this_, l_running)
     Return 0
 End Function
-Function ImageComparisonWorker__m_onCaptureEvent_1__pO(ByVal this_ As LongInt, ByVal p_capturedImageWorkerResultsEvent As LongInt) As LongInt
+Function ImageComparisonWorker__m_onCaptureEvent_1__pO__xCapturedImageWorkerResultsEvent(ByVal this_ As LongInt, ByVal p_capturedImageWorkerResultsEvent As LongInt) As LongInt
     Dim l_capturedImageWorkerResultsEvent As LongInt = p_capturedImageWorkerResultsEvent
-    jm_add_1__hO(ImageComparisonWorker__uget_bufferedImageVector(this_), l_capturedImageWorkerResultsEvent)
+    jm_add_1__hO__xCapturedImageWorkerResultsEvent(ImageComparisonWorker__uget_bufferedImageVector(this_), l_capturedImageWorkerResultsEvent)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -86,9 +86,9 @@ Function ImageComparisonWorker__m_onCaptureEvent_1__pO(ByVal this_ As LongInt, B
     End If
     Return 0
 End Function
-Function ImageComparisonWorker__m_onEvent_1__pO(ByVal this_ As LongInt, ByVal p_allBinaryEventObject As LongInt) As LongInt
+Function ImageComparisonWorker__m_onEvent_1__pO__xAllBinaryEventObject(ByVal this_ As LongInt, ByVal p_allBinaryEventObject As LongInt) As LongInt
     Dim l_allBinaryEventObject As LongInt = p_allBinaryEventObject
-    jm_onCaptureEvent_1__hO(this_, l_allBinaryEventObject)
+    jm_onCaptureEvent_1__hO__xCapturedImageWorkerResultsEvent(this_, l_allBinaryEventObject)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -138,15 +138,15 @@ Function ImageComparisonWorker__m_run_0(ByVal this_ As LongInt) As LongInt
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                jm_add_1__hO(ImageComparisonResultCacheSingleton__s_getInstance_0(), l_imageComparisonResultFrameCacheable)
+                jm_add_1__hO__xImageComparisonResultFrameCacheable(ImageComparisonResultCacheSingleton__s_getInstance_0(), l_imageComparisonResultFrameCacheable)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                jm_fireEvent_1__hO(this_, ImageComparisonResultsEvent__new_2(this_, l_imageComparisonResult))
+                jm_fireEvent_1__hO__xImageComparisonResultsEvent(this_, ImageComparisonResultsEvent__new_2(this_, l_imageComparisonResult))
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                jm_putF_3__hSOS(ImageComparisonWorker__uget_logUtil(this_), jm_toString_0(jm_appendlong_1__hO(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(!"Image Comparison Result: ")), jm_toString_0(l_imageComparisonResult)), jr_str(!" for frame: ")), l_frame)), this_, jgetf_RUN(ImageComparisonWorker__uget_commonStrings(this_)))
+                jm_putF_3__hSOS(ImageComparisonWorker__uget_logUtil(this_), jm_toString_0(jm_appendlong_1__hO__xLong(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(!"Image Comparison Result: ")), jm_toString_0(l_imageComparisonResult)), jr_str(!" for frame: ")), l_frame)), this_, jgetf_RUN(ImageComparisonWorker__uget_commonStrings(this_)))
                 If (jexc <> 0) Then
                     Exit Do
                 End If

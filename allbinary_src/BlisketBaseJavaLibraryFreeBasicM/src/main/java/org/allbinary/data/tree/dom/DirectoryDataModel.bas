@@ -39,7 +39,7 @@ Function DirectoryDataModel__init_1(ByVal this_ As LongInt, ByVal p_file As Long
         Return 0
     End If
     DirectoryDataModel__initFields(this_)
-    DirectoryDataModel__uset_fileBasicArrayList(this_, jm_search_1__hO(Directory__s_getInstance_0(), l_file))
+    DirectoryDataModel__uset_fileBasicArrayList(this_, jm_search_1__hO__xAbFile(Directory__s_getInstance_0(), l_file))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -66,7 +66,7 @@ Function DirectoryDataModel__m_getTransformInfoInterface_0(ByVal this_ As LongIn
     Return 0
     Return 0
 End Function
-Function DirectoryDataModel__m_setTransformDocumentInterface_1__pO(ByVal this_ As LongInt, ByVal p_transformDocumentInterface As LongInt) As LongInt
+Function DirectoryDataModel__m_setTransformDocumentInterface_1__pO__xTransformDocumentInterface(ByVal this_ As LongInt, ByVal p_transformDocumentInterface As LongInt) As LongInt
     Dim l_transformDocumentInterface As LongInt = p_transformDocumentInterface
     DirectoryDataModel__uset_transformDocumentInterface(this_, l_transformDocumentInterface)
     Return 0
@@ -75,7 +75,7 @@ Function DirectoryDataModel__m_getTransformDocumentInterface_0(ByVal this_ As Lo
     Return DirectoryDataModel__uget_transformDocumentInterface(this_)
     Return 0
 End Function
-Function DirectoryDataModel__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function DirectoryDataModel__m_toXmlNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Dim l_dirNode As LongInt = jm_createElement_1__hS(l_document, jr_str(!"dir"))
     If (jexc <> 0) Then
@@ -89,12 +89,12 @@ Function DirectoryDataModel__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_d
     Dim l_fileNode As LongInt = 0
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N69687 As Boolean = True
+        Dim jfirst_N70985 As Boolean = True
         Do
-            If (Not jfirst_N69687) Then
+            If (Not jfirst_N70985) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N69687 = False
+            jfirst_N70985 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -102,11 +102,11 @@ Function DirectoryDataModel__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_d
             If (jexc <> 0) Then
                 Exit Do
             End If
-            l_fileNode = jm_toXmlNode_1__hO(FileDomDataModel__new_1(l_nextFile), l_document)
+            l_fileNode = jm_toXmlNode_1__hO__xDocument(FileDomDataModel__new_1(l_nextFile), l_document)
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_appendChild_1__hO(l_dirNode, l_fileNode)
+            jm_appendChild_1__hO__xNode(l_dirNode, l_fileNode)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -127,7 +127,7 @@ Function DirectoryDataModel__m_view_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_appendChild_1__hO(jm_getBaseNode_0(jm_getTransformDocumentInterface_0(this_)), l_node)
+    jm_appendChild_1__hO__xNode(jm_getBaseNode_0(jm_getTransformDocumentInterface_0(this_)), l_node)
     If (jexc <> 0) Then
         Return 0
     End If

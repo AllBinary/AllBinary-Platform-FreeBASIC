@@ -56,12 +56,12 @@ Function SetLicenseInitInfo__init_1(ByVal this_ As LongInt, ByVal p_options As L
     End If
     Scope
         Dim l_index As LongInt = 1
-        Dim jfirst_N68804 As Boolean = True
+        Dim jfirst_N70439 As Boolean = True
         Do
-            If (Not jfirst_N68804) Then
+            If (Not jfirst_N70439) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N68804 = False
+            jfirst_N70439 = False
             If (Not jt(jb((l_index < jr_alen(l_options))))) Then
                 Exit Do
             End If
@@ -97,7 +97,7 @@ Function SetLicenseInitInfo__m_getLicenseInitInfo_0(ByVal this_ As LongInt) As L
     End If
     Return 0
 End Function
-Function SetLicenseInitInfo__m_createNewLicenseInitInfo_1__pO(ByVal this_ As LongInt, ByVal p_licenceServerVector As LongInt) As LongInt
+Function SetLicenseInitInfo__m_createNewLicenseInitInfo_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_licenceServerVector As LongInt) As LongInt
     Dim l_licenceServerVector As LongInt = p_licenceServerVector
     Do
         If jt(jb((l_licenceServerVector = 0))) Then
@@ -139,7 +139,7 @@ Function SetLicenseInitInfo__m_createNewLicenseInitInfo_1__pO(ByVal this_ As Lon
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_write_1__hO(LicenseInitInfoUtil__s_getInstance_0(), l_licenseInitInfo)
+        jm_write_1__hO__xLicenseInitInfo(LicenseInitInfoUtil__s_getInstance_0(), l_licenseInitInfo)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -173,7 +173,7 @@ Function SetLicenseInitInfo__s_main_1__pA(ByVal p_args As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_createNewLicenseInitInfo_1__hO(l_initInfo, BasicArrayListD__new_0())
+    jm_createNewLicenseInitInfo_1__hO__xBasicArrayListD(l_initInfo, BasicArrayListD__new_0())
     If (jexc <> 0) Then
         Return 0
     End If

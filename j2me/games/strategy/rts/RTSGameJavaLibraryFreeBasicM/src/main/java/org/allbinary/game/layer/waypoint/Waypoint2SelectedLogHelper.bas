@@ -108,7 +108,7 @@ Function Waypoint2SelectedLogHelper__s_getInstance_0() As LongInt
     Return Waypoint2SelectedLogHelper__sget_instanceC()
     Return 0
 End Function
-Function Waypoint2SelectedLogHelper__m_initRange_3__pOII(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt, ByVal p_closeRange As LongInt, ByVal p_sensorRange As LongInt) As LongInt
+Function Waypoint2SelectedLogHelper__m_initRange_3__pOII__xPathFindingLayerInterface_int_int(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt, ByVal p_closeRange As LongInt, ByVal p_sensorRange As LongInt) As LongInt
     Dim l_associatedAdvancedRTSGameLayer As LongInt = p_associatedAdvancedRTSGameLayer
     Dim l_closeRange As LongInt = p_closeRange
     Dim l_sensorRange As LongInt = p_sensorRange
@@ -142,14 +142,14 @@ Function Waypoint2SelectedLogHelper__m_initRange_3__pOII(ByVal this_ As LongInt,
     End If
     Return 0
 End Function
-Function Waypoint2SelectedLogHelper__m_processPossibleTarget_6__pOOOIZZ(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt, ByVal p_waypointBehaviorBase As LongInt, ByVal p_layerInterface As LongInt, ByVal p_anotherTargetDistance As LongInt, ByVal p_isShorterThanCurrentTargetDistance As LongInt, ByVal p_isCurrentTargetDestroyed As LongInt) As LongInt
+Function Waypoint2SelectedLogHelper__m_processPossibleTarget_6__pOOOIZZ__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int_boolean_boolean(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt, ByVal p_waypointBehaviorBase As LongInt, ByVal p_layerInterface As LongInt, ByVal p_anotherTargetDistance As LongInt, ByVal p_isShorterThanCurrentTargetDistance As LongInt, ByVal p_isCurrentTargetDestroyed As LongInt) As LongInt
     Dim l_associatedAdvancedRTSGameLayer As LongInt = p_associatedAdvancedRTSGameLayer
     Dim l_waypointBehaviorBase As LongInt = p_waypointBehaviorBase
     Dim l_layerInterface As LongInt = p_layerInterface
     Dim l_anotherTargetDistance As LongInt = p_anotherTargetDistance
     Dim l_isShorterThanCurrentTargetDistance As LongInt = p_isShorterThanCurrentTargetDistance
     Dim l_isCurrentTargetDestroyed As LongInt = p_isCurrentTargetDestroyed
-    If jt(jb((jt(jm_isWaypointListEmptyOrOnlyTargets_0(l_waypointBehaviorBase)) AndAlso jt(jm_isInSensorRange_2__hOI(l_waypointBehaviorBase, l_layerInterface, l_anotherTargetDistance))))) Then
+    If jt(jb((jt(jm_isWaypointListEmptyOrOnlyTargets_0(l_waypointBehaviorBase)) AndAlso jt(jm_isInSensorRange_2__hOI__xCollidableDestroyableDamageableLayer_int(l_waypointBehaviorBase, l_layerInterface, l_anotherTargetDistance))))) Then
         Dim l_stringBuffer As LongInt = StringMaker__new_0()
         If (jexc <> 0) Then
             Return 0
@@ -197,7 +197,7 @@ Function Waypoint2SelectedLogHelper__m_processPossibleTarget_6__pOOOIZZ(ByVal th
     End If
     Return 0
 End Function
-Function Waypoint2SelectedLogHelper__m_processSetTarget_4__pOOOI(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt, ByVal p_waypointBehaviorBase As LongInt, ByVal p_layerInterface As LongInt, ByVal p_anotherTargetDistance As LongInt) As LongInt
+Function Waypoint2SelectedLogHelper__m_processSetTarget_4__pOOOI__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt, ByVal p_waypointBehaviorBase As LongInt, ByVal p_layerInterface As LongInt, ByVal p_anotherTargetDistance As LongInt) As LongInt
     Dim l_associatedAdvancedRTSGameLayer As LongInt = p_associatedAdvancedRTSGameLayer
     Dim l_waypointBehaviorBase As LongInt = p_waypointBehaviorBase
     Dim l_layerInterface As LongInt = p_layerInterface
@@ -240,7 +240,7 @@ Function Waypoint2SelectedLogHelper__m_processSetTarget_4__pOOOI(ByVal this_ As 
     End If
     Return 0
 End Function
-Function Waypoint2SelectedLogHelper__m_processPossibleTargetCloser_4__pOOOI(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt, ByVal p_waypointBehaviorBase As LongInt, ByVal p_layerInterface As LongInt, ByVal p_anotherTargetDistance As LongInt) As LongInt
+Function Waypoint2SelectedLogHelper__m_processPossibleTargetCloser_4__pOOOI__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt, ByVal p_waypointBehaviorBase As LongInt, ByVal p_layerInterface As LongInt, ByVal p_anotherTargetDistance As LongInt) As LongInt
     Dim l_associatedAdvancedRTSGameLayer As LongInt = p_associatedAdvancedRTSGameLayer
     Dim l_waypointBehaviorBase As LongInt = p_waypointBehaviorBase
     Dim l_layerInterface As LongInt = p_layerInterface
@@ -283,7 +283,7 @@ Function Waypoint2SelectedLogHelper__m_processPossibleTargetCloser_4__pOOOI(ByVa
     End If
     Return 0
 End Function
-Function Waypoint2SelectedLogHelper__m_setTarget_4__pOOOI(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt, ByVal p_waypointBehaviorBase As LongInt, ByVal p_layerInterface As LongInt, ByVal p_anotherTargetDistance As LongInt) As LongInt
+Function Waypoint2SelectedLogHelper__m_setTarget_4__pOOOI__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt, ByVal p_waypointBehaviorBase As LongInt, ByVal p_layerInterface As LongInt, ByVal p_anotherTargetDistance As LongInt) As LongInt
     Dim l_associatedAdvancedRTSGameLayer As LongInt = p_associatedAdvancedRTSGameLayer
     Dim l_waypointBehaviorBase As LongInt = p_waypointBehaviorBase
     Dim l_layerInterface As LongInt = p_layerInterface
@@ -334,7 +334,7 @@ Function Waypoint2SelectedLogHelper__m_setTarget_4__pOOOI(ByVal this_ As LongInt
     End If
     Return 0
 End Function
-Function Waypoint2SelectedLogHelper__m_setTargetPath_1__pO(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt) As LongInt
+Function Waypoint2SelectedLogHelper__m_setTargetPath_1__pO__xPathFindingLayerInterface(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt) As LongInt
     Dim l_associatedAdvancedRTSGameLayer As LongInt = p_associatedAdvancedRTSGameLayer
     jm_putF_3__hSOS(Waypoint2SelectedLogHelper__uget_logUtil(this_), jr_str(!"Target Destroyed"), this_, jr_str(!"selected: setTargetPath"))
     If (jexc <> 0) Then
@@ -342,7 +342,7 @@ Function Waypoint2SelectedLogHelper__m_setTargetPath_1__pO(ByVal this_ As LongIn
     End If
     Return 0
 End Function
-Function Waypoint2SelectedLogHelper__m_setTargetPathIgnoreNewPath_2__pOO(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt, ByVal p_waypointBehaviorBase As LongInt) As LongInt
+Function Waypoint2SelectedLogHelper__m_setTargetPathIgnoreNewPath_2__pOO__xPathFindingLayerInterface_WaypointBehaviorBase(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt, ByVal p_waypointBehaviorBase As LongInt) As LongInt
     Dim l_associatedAdvancedRTSGameLayer As LongInt = p_associatedAdvancedRTSGameLayer
     Dim l_waypointBehaviorBase As LongInt = p_waypointBehaviorBase
     Dim l_stringBuffer As LongInt = StringMaker__new_0()
@@ -375,7 +375,7 @@ Function Waypoint2SelectedLogHelper__m_setTargetPathIgnoreNewPath_2__pOO(ByVal t
     End If
     Return 0
 End Function
-Function Waypoint2SelectedLogHelper__m_processWaypoint_4__pOOOI(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt, ByVal p_waypointBehaviorBase As LongInt, ByVal p_targetLayer As LongInt, ByVal p_size As LongInt) As LongInt
+Function Waypoint2SelectedLogHelper__m_processWaypoint_4__pOOOI__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt, ByVal p_waypointBehaviorBase As LongInt, ByVal p_targetLayer As LongInt, ByVal p_size As LongInt) As LongInt
     Dim l_associatedAdvancedRTSGameLayer As LongInt = p_associatedAdvancedRTSGameLayer
     Dim l_waypointBehaviorBase As LongInt = p_waypointBehaviorBase
     Dim l_targetLayer As LongInt = p_targetLayer
@@ -434,7 +434,7 @@ Function Waypoint2SelectedLogHelper__m_processWaypoint_4__pOOOI(ByVal this_ As L
     End If
     Return 0
 End Function
-Function Waypoint2SelectedLogHelper__m_processWaypointTracked_2__pOO(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt, ByVal p_waypointBehaviorBase As LongInt) As LongInt
+Function Waypoint2SelectedLogHelper__m_processWaypointTracked_2__pOO__xPathFindingLayerInterface_WaypointBehaviorBase(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt, ByVal p_waypointBehaviorBase As LongInt) As LongInt
     Dim l_associatedAdvancedRTSGameLayer As LongInt = p_associatedAdvancedRTSGameLayer
     Dim l_waypointBehaviorBase As LongInt = p_waypointBehaviorBase
     Dim l_stringBuffer As LongInt = StringMaker__new_0()
@@ -475,7 +475,7 @@ Function Waypoint2SelectedLogHelper__m_processWaypointTracked_2__pOO(ByVal this_
     End If
     Return 0
 End Function
-Function Waypoint2SelectedLogHelper__m_processWaypointTrackedVisit_2__pOO(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt, ByVal p_geographicMapCellPosition As LongInt) As LongInt
+Function Waypoint2SelectedLogHelper__m_processWaypointTrackedVisit_2__pOO__xPathFindingLayerInterface_GeographicMapCellPosition(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt, ByVal p_geographicMapCellPosition As LongInt) As LongInt
     Dim l_associatedAdvancedRTSGameLayer As LongInt = p_associatedAdvancedRTSGameLayer
     Dim l_geographicMapCellPosition As LongInt = p_geographicMapCellPosition
     Dim l_stringBuffer As LongInt = StringMaker__new_0()
@@ -490,7 +490,7 @@ Function Waypoint2SelectedLogHelper__m_processWaypointTrackedVisit_2__pOO(ByVal 
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(Waypoint2SelectedLogHelper__uget_stringUtil(this_), l_geographicMapCellPosition))
+    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xGeographicMapCellPosition(Waypoint2SelectedLogHelper__uget_stringUtil(this_), l_geographicMapCellPosition))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -500,7 +500,7 @@ Function Waypoint2SelectedLogHelper__m_processWaypointTrackedVisit_2__pOO(ByVal 
     End If
     Return 0
 End Function
-Function Waypoint2SelectedLogHelper__m_processWaypointTrackedWithoutProgress_2__pOS(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt, ByVal p_reason As LongInt) As LongInt
+Function Waypoint2SelectedLogHelper__m_processWaypointTrackedWithoutProgress_2__pOS__xPathFindingLayerInterface_String(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt, ByVal p_reason As LongInt) As LongInt
     Dim l_associatedAdvancedRTSGameLayer As LongInt = p_associatedAdvancedRTSGameLayer
     Dim l_reason As LongInt = p_reason
     jm_putF_3__hSOS(Waypoint2SelectedLogHelper__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), l_reason)), this_, jr_str(!"turnTo"))
@@ -509,7 +509,7 @@ Function Waypoint2SelectedLogHelper__m_processWaypointTrackedWithoutProgress_2__
     End If
     Return 0
 End Function
-Function Waypoint2SelectedLogHelper__m_wander_1__pO(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt) As LongInt
+Function Waypoint2SelectedLogHelper__m_wander_1__pO__xPathFindingLayerInterface(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt) As LongInt
     Dim l_associatedAdvancedRTSGameLayer As LongInt = p_associatedAdvancedRTSGameLayer
     jm_putF_3__hSOS(Waypoint2SelectedLogHelper__uget_logUtil(this_), jm_getName_0(l_associatedAdvancedRTSGameLayer), this_, jr_str(!"wander"))
     If (jexc <> 0) Then
@@ -517,7 +517,7 @@ Function Waypoint2SelectedLogHelper__m_wander_1__pO(ByVal this_ As LongInt, ByVa
     End If
     Return 0
 End Function
-Function Waypoint2SelectedLogHelper__m_targetDestroyed_1__pO(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt) As LongInt
+Function Waypoint2SelectedLogHelper__m_targetDestroyed_1__pO__xPathFindingLayerInterface(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt) As LongInt
     Dim l_associatedAdvancedRTSGameLayer As LongInt = p_associatedAdvancedRTSGameLayer
     jm_putF_3__hSOS(Waypoint2SelectedLogHelper__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jr_str(!" Target Destroyed"))), this_, jr_str(!"selected: processTargeting"))
     If (jexc <> 0) Then
@@ -525,7 +525,7 @@ Function Waypoint2SelectedLogHelper__m_targetDestroyed_1__pO(ByVal this_ As Long
     End If
     Return 0
 End Function
-Function Waypoint2SelectedLogHelper__m_processTargeting_3__pOII(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt, ByVal p_dx As LongInt, ByVal p_dy As LongInt) As LongInt
+Function Waypoint2SelectedLogHelper__m_processTargeting_3__pOII__xPathFindingLayerInterface_int_int(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt, ByVal p_dx As LongInt, ByVal p_dy As LongInt) As LongInt
     Dim l_associatedAdvancedRTSGameLayer As LongInt = p_associatedAdvancedRTSGameLayer
     Dim l_dx As LongInt = p_dx
     Dim l_dy As LongInt = p_dy
@@ -567,7 +567,7 @@ Function Waypoint2SelectedLogHelper__m_processTargeting_3__pOII(ByVal this_ As L
     End If
     Return 0
 End Function
-Function Waypoint2SelectedLogHelper__m_processTargetingNonWayPoint_3__pOII(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt, ByVal p_dx As LongInt, ByVal p_dy As LongInt) As LongInt
+Function Waypoint2SelectedLogHelper__m_processTargetingNonWayPoint_3__pOII__xPathFindingLayerInterface_int_int(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt, ByVal p_dx As LongInt, ByVal p_dy As LongInt) As LongInt
     Dim l_associatedAdvancedRTSGameLayer As LongInt = p_associatedAdvancedRTSGameLayer
     Dim l_dx As LongInt = p_dx
     Dim l_dy As LongInt = p_dy
@@ -609,7 +609,7 @@ Function Waypoint2SelectedLogHelper__m_processTargetingNonWayPoint_3__pOII(ByVal
     End If
     Return 0
 End Function
-Function Waypoint2SelectedLogHelper__m_removeWaypoint_4__pOOOS(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt, ByVal p_unitWaypointBehavior2 As LongInt, ByVal p_waypointLayer As LongInt, ByVal p_reason As LongInt) As LongInt
+Function Waypoint2SelectedLogHelper__m_removeWaypoint_4__pOOOS__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_String(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt, ByVal p_unitWaypointBehavior2 As LongInt, ByVal p_waypointLayer As LongInt, ByVal p_reason As LongInt) As LongInt
     Dim l_associatedAdvancedRTSGameLayer As LongInt = p_associatedAdvancedRTSGameLayer
     Dim l_unitWaypointBehavior2 As LongInt = p_unitWaypointBehavior2
     Dim l_waypointLayer As LongInt = p_waypointLayer
@@ -652,7 +652,7 @@ Function Waypoint2SelectedLogHelper__m_removeWaypoint_4__pOOOS(ByVal this_ As Lo
     End If
     Return 0
 End Function
-Function Waypoint2SelectedLogHelper__m_removeWaypointList_3__pOOO(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt, ByVal p_unitWaypointBehavior2 As LongInt, ByVal p_list As LongInt) As LongInt
+Function Waypoint2SelectedLogHelper__m_removeWaypointList_3__pOOO__xPathFindingLayerInterface_WaypointBehaviorBase_BasicArrayList(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt, ByVal p_unitWaypointBehavior2 As LongInt, ByVal p_list As LongInt) As LongInt
     Dim l_associatedAdvancedRTSGameLayer As LongInt = p_associatedAdvancedRTSGameLayer
     Dim l_unitWaypointBehavior2 As LongInt = p_unitWaypointBehavior2
     Dim l_list As LongInt = p_list
@@ -676,7 +676,7 @@ Function Waypoint2SelectedLogHelper__m_removeWaypointList_3__pOOO(ByVal this_ As
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(Waypoint2SelectedLogHelper__uget_stringUtil(this_), l_list))
+    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xBasicArrayList(Waypoint2SelectedLogHelper__uget_stringUtil(this_), l_list))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -686,7 +686,7 @@ Function Waypoint2SelectedLogHelper__m_removeWaypointList_3__pOOO(ByVal this_ As
     End If
     Return 0
 End Function
-Function Waypoint2SelectedLogHelper__m_removeWaypointClear_1__pO(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt) As LongInt
+Function Waypoint2SelectedLogHelper__m_removeWaypointClear_1__pO__xPathFindingLayerInterface(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt) As LongInt
     Dim l_associatedAdvancedRTSGameLayer As LongInt = p_associatedAdvancedRTSGameLayer
     jm_putF_3__hSOS(Waypoint2SelectedLogHelper__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jr_str(!" Clearing removed waypoint"))), this_, jr_str(!"selected: removeWaypoint"))
     If (jexc <> 0) Then
@@ -694,7 +694,7 @@ Function Waypoint2SelectedLogHelper__m_removeWaypointClear_1__pO(ByVal this_ As 
     End If
     Return 0
 End Function
-Function Waypoint2SelectedLogHelper__m_clearTarget_1__pO(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt) As LongInt
+Function Waypoint2SelectedLogHelper__m_clearTarget_1__pO__xPathFindingLayerInterface(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt) As LongInt
     Dim l_associatedAdvancedRTSGameLayer As LongInt = p_associatedAdvancedRTSGameLayer
     jm_putF_3__hSOS(Waypoint2SelectedLogHelper__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jr_str(!" Cleared Target"))), this_, jr_str(!"selected: clearTarget"))
     If (jexc <> 0) Then
@@ -702,7 +702,7 @@ Function Waypoint2SelectedLogHelper__m_clearTarget_1__pO(ByVal this_ As LongInt,
     End If
     Return 0
 End Function
-Function Waypoint2SelectedLogHelper__m_addWaypointFromUser_2__pOO(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt, ByVal p_advancedRTSGameLayer As LongInt) As LongInt
+Function Waypoint2SelectedLogHelper__m_addWaypointFromUser_2__pOO__xPathFindingLayerInterface_PathFindingLayerInterface(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt, ByVal p_advancedRTSGameLayer As LongInt) As LongInt
     Dim l_associatedAdvancedRTSGameLayer As LongInt = p_associatedAdvancedRTSGameLayer
     Dim l_advancedRTSGameLayer As LongInt = p_advancedRTSGameLayer
     Dim l_stringBuffer As LongInt = StringMaker__new_0()
@@ -737,7 +737,7 @@ Function Waypoint2SelectedLogHelper__m_addWaypointFromUser_2__pOO(ByVal this_ As
     End If
     Return 0
 End Function
-Function Waypoint2SelectedLogHelper__m_targetMovedSoRetarget_1__pO(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt) As LongInt
+Function Waypoint2SelectedLogHelper__m_targetMovedSoRetarget_1__pO__xPathFindingLayerInterface(ByVal this_ As LongInt, ByVal p_associatedAdvancedRTSGameLayer As LongInt) As LongInt
     Dim l_associatedAdvancedRTSGameLayer As LongInt = p_associatedAdvancedRTSGameLayer
     jm_putF_3__hSOS(Waypoint2SelectedLogHelper__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jr_str(!" - target moved so retargeting"))), this_, jr_str(!"turnTo"))
     If (jexc <> 0) Then

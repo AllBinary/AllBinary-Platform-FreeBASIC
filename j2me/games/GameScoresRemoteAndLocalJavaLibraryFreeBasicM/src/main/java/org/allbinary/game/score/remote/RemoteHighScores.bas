@@ -66,7 +66,7 @@ Function RemoteHighScores__init_7(ByVal this_ As LongInt, ByVal p_abeClientInfor
     RemoteHighScores__initFields(this_)
     RemoteHighScores__uset_abeClientInformation(this_, l_abeClientInformation)
     RemoteHighScores__uset_softwareInformation(this_, l_softwareInformation)
-    jm_setAscending_1__hO(this_, l_ascending)
+    jm_setAscending_1__hO__xBoolean(this_, l_ascending)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -95,7 +95,7 @@ Function RemoteHighScores__s_getInstance_6__pOOOSSO(ByVal p_abeClientInformation
     Dim l_heading As LongInt = p_heading
     Dim l_columnTwoHeading As LongInt = p_columnTwoHeading
     Dim l_isAscending As LongInt = p_isAscending
-    Return RemoteHighScores__s_getInstancePreload_7__hOOOSSOZ(l_abeClientInformation, l_softwareInformation, l_gameInfo, l_heading, l_columnTwoHeading, l_isAscending, 1)
+    Return RemoteHighScores__s_getInstancePreload_7__hOOOSSOZ__xAbeClientInformationInterface_SoftwareInformation_GameInfo_String_String_Boolean_boolean(l_abeClientInformation, l_softwareInformation, l_gameInfo, l_heading, l_columnTwoHeading, l_isAscending, 1)
     Return 0
 End Function
 Function RemoteHighScores__s_getInstancePreload_7__pOOOSSOZ(ByVal p_abeClientInformation As LongInt, ByVal p_softwareInformation As LongInt, ByVal p_gameInfo As LongInt, ByVal p_heading As LongInt, ByVal p_columnTwoHeading As LongInt, ByVal p_isAscending As LongInt, ByVal p_preload As LongInt) As LongInt
@@ -112,7 +112,7 @@ Function RemoteHighScores__s_getInstancePreload_7__pOOOSSOZ(ByVal p_abeClientInf
         Return 0
     End If
     Do
-        Dim l_highScores As LongInt = jm_get_1__hO(RemoteHighScores__sget_hashTable(), l_gameInfo)
+        Dim l_highScores As LongInt = jm_get_1__hO__xGameInfo(RemoteHighScores__sget_hashTable(), l_gameInfo)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -121,7 +121,7 @@ Function RemoteHighScores__s_getInstancePreload_7__pOOOSSOZ(ByVal p_abeClientInf
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_put_2__hOO(RemoteHighScores__sget_hashTable(), l_gameInfo, l_highScores)
+            jm_put_2__hOO__xGameInfo_HighScores(RemoteHighScores__sget_hashTable(), l_gameInfo, l_highScores)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -147,7 +147,7 @@ Function RemoteHighScores__s_getInstancePreload_7__pOOOSSOZ(ByVal p_abeClientInf
     End If
     Return 0
 End Function
-Function RemoteHighScores__m_addHighScore_1__pO(ByVal this_ As LongInt, ByVal p_newHighScore As LongInt) As LongInt
+Function RemoteHighScores__m_addHighScore_1__pO__xHighScore(ByVal this_ As LongInt, ByVal p_newHighScore As LongInt) As LongInt
     Dim l_newHighScore As LongInt = p_newHighScore
     jm_process_3__hOOO(RemoteHighScoresSubmissionProcessorFactory__s_getInstance_0(), this_, RemoteHighScores__uget_abeClientInformation(this_), l_newHighScore)
     If (jexc <> 0) Then
@@ -155,13 +155,13 @@ Function RemoteHighScores__m_addHighScore_1__pO(ByVal this_ As LongInt, ByVal p_
     End If
     Return 0
 End Function
-Function RemoteHighScores__m_update_1__pO(ByVal this_ As LongInt, ByVal p_hashtable As LongInt) As LongInt
+Function RemoteHighScores__m_update_1__pO__xABHashtable(ByVal this_ As LongInt, ByVal p_hashtable As LongInt) As LongInt
     Dim l_hashtable As LongInt = p_hashtable
     jm_clear_0(jm_getList_0(this_))
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_vector As LongInt = jm_get_1__hO(l_hashtable, jgetf_HIGH_SCORES(RemoteHighScoresData__s_getInstance_0()))
+    Dim l_vector As LongInt = jm_get_1__hO__xAny(l_hashtable, jgetf_HIGH_SCORES(RemoteHighScoresData__s_getInstance_0()))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -172,12 +172,12 @@ Function RemoteHighScores__m_update_1__pO(ByVal this_ As LongInt, ByVal p_hashta
         End If
         Scope
             Dim l_index As LongInt = 0
-            Dim jfirst_N72817 As Boolean = True
+            Dim jfirst_N72860 As Boolean = True
             Do
-                If (Not jfirst_N72817) Then
+                If (Not jfirst_N72860) Then
                     l_index = ji((l_index + 1))
                 End If
-                jfirst_N72817 = False
+                jfirst_N72860 = False
                 If (Not jt(jb((l_index < l_size)))) Then
                     Exit Do
                 End If
@@ -201,7 +201,7 @@ Function RemoteHighScores__m_update_1__pO(ByVal this_ As LongInt, ByVal p_hashta
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                jm_add_1__hO(jm_getList_0(this_), l_highScore)
+                jm_add_1__hO__xHighScore(jm_getList_0(this_), l_highScore)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -224,8 +224,8 @@ Function RemoteHighScores__m_update_1__pO(ByVal this_ As LongInt, ByVal p_hashta
             Return 0
         End If
         Dim l_nextElement As LongInt = 0
-        Do While jt(jm_hasMoreElements_1__hO(RemoteHighScores__uget_enumerationUtil(this_), l_enumeration))
-            l_nextElement = jm_nextElement_1__hO(RemoteHighScores__uget_enumerationUtil(this_), l_enumeration)
+        Do While jt(jm_hasMoreElements_1__hO__xEnumeration(RemoteHighScores__uget_enumerationUtil(this_), l_enumeration))
+            l_nextElement = jm_nextElement_1__hO__xEnumeration(RemoteHighScores__uget_enumerationUtil(this_), l_enumeration)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -240,7 +240,7 @@ Function RemoteHighScores__m_update_1__pO(ByVal this_ As LongInt, ByVal p_hashta
     End If
     Return 0
 End Function
-Function RemoteHighScores__m_setAscending_1__pO(ByVal this_ As LongInt, ByVal p_ascending As LongInt) As LongInt
+Function RemoteHighScores__m_setAscending_1__pO__xBoolean(ByVal this_ As LongInt, ByVal p_ascending As LongInt) As LongInt
     Dim l_ascending As LongInt = p_ascending
     RemoteHighScores__uset_ascending(this_, l_ascending)
     Return 0

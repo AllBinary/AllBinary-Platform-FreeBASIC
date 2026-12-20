@@ -68,7 +68,7 @@ Function ZipFileUtil__s_getInstance_0() As LongInt
     Return ZipFileUtil__sget_instance()
     Return 0
 End Function
-Function ZipFileUtil__m_create_2__pSO(ByVal this_ As LongInt, ByVal p_outFilename As LongInt, ByVal p_fileBasicArrayList As LongInt) As LongInt
+Function ZipFileUtil__m_create_2__pSO__xString_BasicArrayList(ByVal this_ As LongInt, ByVal p_outFilename As LongInt, ByVal p_fileBasicArrayList As LongInt) As LongInt
     Dim l_outFilename As LongInt = p_outFilename
     Dim l_fileBasicArrayList As LongInt = p_fileBasicArrayList
     Do
@@ -86,7 +86,7 @@ Function ZipFileUtil__m_create_2__pSO(ByVal this_ As LongInt, ByVal p_outFilenam
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_outputStream As LongInt = ZipOutputStream__new_1(AbFileOutputStream__s_createFromAbFile_1__hO(l_zipFile))
+        Dim l_outputStream As LongInt = ZipOutputStream__new_1(AbFileOutputStream__s_createFromAbFile_1__hO__xAbFile(l_zipFile))
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -146,15 +146,15 @@ Function ZipFileUtil__m_create_2__pSO(ByVal this_ As LongInt, ByVal p_outFilenam
                         Exit Do
                     End If
                     Do
-                        l_fileInputStream = AbFileInputStream__s_createFromAbFile_1__hO(l_file)
+                        l_fileInputStream = AbFileInputStream__s_createFromAbFile_1__hO__xAbFile(l_file)
                         If (jexc <> 0) Then
                             Exit Do
                         End If
-                        jm_putNextEntry_1__hO(l_outputStream, ZipEntry__new_1(jm_getPath_0(l_file)))
+                        jm_putNextEntry_1__hO__xZipEntry(l_outputStream, ZipEntry__new_1(jm_getPath_0(l_file)))
                         If (jexc <> 0) Then
                             Exit Do
                         End If
-                        jm_get_3__hOOA(l_streamUtil, l_fileInputStream, l_outputStream, l_byteArray)
+                        jm_get_3__hOOA__xAbFileInputStream_ZipOutputStream_byteA(l_streamUtil, l_fileInputStream, l_outputStream, l_byteArray)
                         If (jexc <> 0) Then
                             Exit Do
                         End If
@@ -162,7 +162,7 @@ Function ZipFileUtil__m_create_2__pSO(ByVal this_ As LongInt, ByVal p_outFilenam
                         If (jexc <> 0) Then
                             Exit Do
                         End If
-                        jm_close_1__hO(l_streamUtil, l_fileInputStream)
+                        jm_close_1__hO__xAbFileInputStream(l_streamUtil, l_fileInputStream)
                         If (jexc <> 0) Then
                             Exit Do
                         End If
@@ -186,7 +186,7 @@ Function ZipFileUtil__m_create_2__pSO(ByVal this_ As LongInt, ByVal p_outFilenam
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_close_1__hO(l_streamUtil, l_outputStream)
+        jm_close_1__hO__xZipOutputStream(l_streamUtil, l_outputStream)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -205,7 +205,7 @@ Function ZipFileUtil__m_create_2__pSO(ByVal this_ As LongInt, ByVal p_outFilenam
     End If
     Return 0
 End Function
-Function ZipFileUtil__m_unzip_3__pSOS(ByVal this_ As LongInt, ByVal p_path As LongInt, ByVal p_zipFile As LongInt, ByVal p_fileName As LongInt) As LongInt
+Function ZipFileUtil__m_unzip_3__pSOS__xString_AbFile_String(ByVal this_ As LongInt, ByVal p_path As LongInt, ByVal p_zipFile As LongInt, ByVal p_fileName As LongInt) As LongInt
     Dim l_path As LongInt = p_path
     Dim l_zipFile As LongInt = p_zipFile
     Dim l_fileName As LongInt = p_fileName
@@ -215,7 +215,7 @@ Function ZipFileUtil__m_unzip_3__pSOS(ByVal this_ As LongInt, ByVal p_path As Lo
     End If
     Dim l_inputStream As LongInt = 0
     Do
-        l_inputStream = ZipInputStream__new_1(AbFileInputStream__s_createFromAbFile_1__hO(l_zipFile))
+        l_inputStream = ZipInputStream__new_1(AbFileInputStream__s_createFromAbFile_1__hO__xAbFile(l_zipFile))
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -279,11 +279,11 @@ Function ZipFileUtil__m_unzip_3__pSOS(ByVal this_ As LongInt, ByVal p_path As Lo
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                Dim l_dataOutputStream As LongInt = jm_getInstanceForAbFile_1__hO(DataOutputStreamFactory__s_getInstance_0(), l_entryFile)
+                Dim l_dataOutputStream As LongInt = jm_getInstanceForAbFile_1__hO__xAbFile(DataOutputStreamFactory__s_getInstance_0(), l_entryFile)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                jm_write_3__hOOA(l_fileUtil, l_inputStream, l_dataOutputStream, l_buffer)
+                jm_write_3__hOOA__xZipInputStream_AbDataOutputStream_byteA(l_fileUtil, l_inputStream, l_dataOutputStream, l_buffer)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -301,7 +301,7 @@ Function ZipFileUtil__m_unzip_3__pSOS(ByVal this_ As LongInt, ByVal p_path As Lo
     Scope
         Dim jsave_N73424 As LongInt = jexc
         jexc = 0
-        jm_close_1__hO(StreamUtil__s_getInstance_0(), l_inputStream)
+        jm_close_1__hO__xZipInputStream(StreamUtil__s_getInstance_0(), l_inputStream)
         If (jexc <> 0) Then
             Return 0
         End If

@@ -79,7 +79,7 @@ Function UserEmailEventHandlerSingletons__new_0() As LongInt
     End If
     Return this_
 End Function
-Function UserEmailEventHandlerSingletons__m_getInstance_3__pOOO(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_userEmailEventNameData As LongInt, ByVal p_userInterface As LongInt) As LongInt
+Function UserEmailEventHandlerSingletons__m_getInstance_3__pOOO__xAbeClientInformationInterface_UserEmailEventNameData_UserInterface(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_userEmailEventNameData As LongInt, ByVal p_userInterface As LongInt) As LongInt
     Dim l_abeClientInformation As LongInt = p_abeClientInformation
     Dim l_userEmailEventNameData As LongInt = p_userEmailEventNameData
     Dim l_userInterface As LongInt = p_userInterface
@@ -89,7 +89,7 @@ Function UserEmailEventHandlerSingletons__m_getInstance_3__pOOO(ByVal this_ As L
             Return 0
         End If
     End If
-    Dim l_userEmailEventHandler As LongInt = jm_get_1__hO(UserEmailEventHandlerSingletons__uget_userEmailEventHandlerHashMap(this_), l_userEmailEventNameData)
+    Dim l_userEmailEventHandler As LongInt = jm_get_1__hO__xUserEmailEventNameData(UserEmailEventHandlerSingletons__uget_userEmailEventHandlerHashMap(this_), l_userEmailEventNameData)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -104,19 +104,19 @@ Function UserEmailEventHandlerSingletons__m_getInstance_3__pOOO(ByVal this_ As L
         If (jexc <> 0) Then
             Return 0
         End If
-        Dim l_vector As LongInt = EmailEventHandlerUtil__s_getUserEmailEventListenerVector_3__hOOO(l_abeClientInformation, l_userEmailEventNameData, l_userInterface)
+        Dim l_vector As LongInt = EmailEventHandlerUtil__s_getUserEmailEventListenerVector_3__hOOO__xAbeClientInformationInterface_UserEmailEventNameData_UserInterface(l_abeClientInformation, l_userEmailEventNameData, l_userInterface)
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_addListener_1__hO(l_newUserEmailEventHandler, l_vector)
+        jm_addListener_1__hO__xBasicArrayList(l_newUserEmailEventHandler, l_vector)
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_addListener_1__hO(l_newUserEmailEventHandler, LogUserEmailEventListenerModule__new_0())
+        jm_addListener_1__hO__xLogUserEmailEventListenerModule(l_newUserEmailEventHandler, LogUserEmailEventListenerModule__new_0())
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_put_2__hOO(UserEmailEventHandlerSingletons__uget_userEmailEventHandlerHashMap(this_), l_userEmailEventNameData, l_newUserEmailEventHandler)
+        jm_put_2__hOO__xUserEmailEventNameData_UserEmailEventHandler(UserEmailEventHandlerSingletons__uget_userEmailEventHandlerHashMap(this_), l_userEmailEventNameData, l_newUserEmailEventHandler)
         If (jexc <> 0) Then
             Return 0
         End If

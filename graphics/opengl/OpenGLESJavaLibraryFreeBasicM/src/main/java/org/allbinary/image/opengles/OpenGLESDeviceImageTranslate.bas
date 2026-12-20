@@ -60,21 +60,21 @@ Function OpenGLESDeviceImageTranslate__new_0() As LongInt
     End If
     Return this_
 End Function
-Function OpenGLESDeviceImageTranslate__m_translate_4__pOODD(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_openGLESImage As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
+Function OpenGLESDeviceImageTranslate__m_translate_4__pOODD__xGL10_OpenGLESImage_float_float(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_openGLESImage As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
     Dim l_gl As LongInt = p_gl
     Dim l_openGLESImage As LongInt = p_openGLESImage
     Dim l_x As LongInt = p_x
     Dim l_y As LongInt = p_y
-    jm_translate_3__hODD(jgetf_imageProcessor(l_openGLESImage), l_gl, jd2f(jd((jf(OpenGLESDeviceImageTranslate__uget_translateX(this_)) + jf((jd2f(jd((jf(jgetf_scaleX(jgetf_openGLESImageProperties(l_openGLESImage))) * jf(l_x))))))))), jd2f(jd((jf(OpenGLESDeviceImageTranslate__uget_translateY(this_)) + jf((jd2f(jd((jf(jgetf_scaleY(jgetf_openGLESImageProperties(l_openGLESImage))) * jf(l_y))))))))))
+    jm_translate_3__hODD__xGL10_float_float(jgetf_imageProcessor(l_openGLESImage), l_gl, jd2f(jd((jf(OpenGLESDeviceImageTranslate__uget_translateX(this_)) + jf((jd2f(jd((jf(jgetf_scaleX(jgetf_openGLESImageProperties(l_openGLESImage))) * jf(l_x))))))))), jd2f(jd((jf(OpenGLESDeviceImageTranslate__uget_translateY(this_)) + jf((jd2f(jd((jf(jgetf_scaleY(jgetf_openGLESImageProperties(l_openGLESImage))) * jf(l_y))))))))))
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function OpenGLESDeviceImageTranslate__m_translate2_2__pOO(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_openGLESImage As LongInt) As LongInt
+Function OpenGLESDeviceImageTranslate__m_translate2_2__pOO__xGL10_OpenGLESImage(ByVal this_ As LongInt, ByVal p_gl As LongInt, ByVal p_openGLESImage As LongInt) As LongInt
     Dim l_gl As LongInt = p_gl
     Dim l_openGLESImage As LongInt = p_openGLESImage
-    jm_translate_3__hODD(jgetf_imageProcessor(l_openGLESImage), l_gl, OpenGLESDeviceImageTranslate__uget_translateX2(this_), OpenGLESDeviceImageTranslate__uget_translateY2(this_))
+    jm_translate_3__hODD__xGL10_float_float(jgetf_imageProcessor(l_openGLESImage), l_gl, OpenGLESDeviceImageTranslate__uget_translateX2(this_), OpenGLESDeviceImageTranslate__uget_translateY2(this_))
     If (jexc <> 0) Then
         Return 0
     End If

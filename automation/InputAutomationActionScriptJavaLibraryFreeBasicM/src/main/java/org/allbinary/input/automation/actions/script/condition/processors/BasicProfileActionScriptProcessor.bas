@@ -64,9 +64,9 @@ Function BasicProfileActionScriptProcessor__new_1(ByVal p_label As LongInt) As L
     End If
     Return this_
 End Function
-Function BasicProfileActionScriptProcessor__m_actionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_actionEvent As LongInt) As LongInt
+Function BasicProfileActionScriptProcessor__m_actionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_actionEvent As LongInt) As LongInt
     Dim l_actionEvent As LongInt = p_actionEvent
-    ProfileActionScriptItem__m_actionPerformed_1__hO(this_, l_actionEvent)
+    ProfileActionScriptItem__m_actionPerformed_1__hO__xActionEvent(this_, l_actionEvent)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -76,7 +76,7 @@ Function BasicProfileActionScriptProcessor__m_actionPerformed_1__pO(ByVal this_ 
             If (jexc <> 0) Then
                 Return 0
             End If
-            jm_removeProcessor_1__hO(l_profileActionScriptConditionInterface, this_)
+            jm_removeProcessor_1__hO__xProfileActionScriptProcessorInterface(l_profileActionScriptConditionInterface, this_)
             If (jexc <> 0) Then
                 Return 0
             End If
@@ -88,7 +88,7 @@ Function BasicProfileActionScriptProcessor__m_actionPerformed_1__pO(ByVal this_ 
     End If
     Return 0
 End Function
-Function BasicProfileActionScriptProcessor__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function BasicProfileActionScriptProcessor__m_toXmlNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Dim l_node As LongInt = jm_createElement_1__hS(l_document, GenericProfileActionScriptProcessorData__sget_NAME())
     If (jexc <> 0) Then

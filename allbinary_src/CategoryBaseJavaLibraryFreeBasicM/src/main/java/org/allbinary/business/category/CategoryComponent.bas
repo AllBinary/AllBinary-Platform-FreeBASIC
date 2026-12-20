@@ -62,7 +62,7 @@ Function CategoryComponent__m_getTransformInfoInterface_0(ByVal this_ As LongInt
     Return 0
     Return 0
 End Function
-Function CategoryComponent__m_setTransformDocumentInterface_1__pO(ByVal this_ As LongInt, ByVal p_viewDocumentInterface As LongInt) As LongInt
+Function CategoryComponent__m_setTransformDocumentInterface_1__pO__xTransformDocumentInterface(ByVal this_ As LongInt, ByVal p_viewDocumentInterface As LongInt) As LongInt
     Dim l_viewDocumentInterface As LongInt = p_viewDocumentInterface
     Return 0
 End Function
@@ -71,7 +71,7 @@ Function CategoryComponent__m_toXmlDoc_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_appendChild_1__hU(l_document, jm_toXmlNode_1__hO(CategoryView__new_1(jm_getCategoryInterface_0(this_)), l_document))
+    jm_appendChild_1__hU(l_document, jm_toXmlNode_1__hO__xDocument(CategoryView__new_1(jm_getCategoryInterface_0(this_)), l_document))
     If (jexc <> 0) Then
         Return 0
     End If

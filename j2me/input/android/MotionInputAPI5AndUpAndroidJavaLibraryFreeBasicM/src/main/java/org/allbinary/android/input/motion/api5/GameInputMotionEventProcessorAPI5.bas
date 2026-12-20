@@ -118,7 +118,7 @@ Function GameInputMotionEventProcessorAPI5__m_isValid_1__pI(ByVal this_ As LongI
     End If
     Return 0
 End Function
-Function GameInputMotionEventProcessorAPI5__m_process_1__pO(ByVal this_ As LongInt, ByVal p_motionEvent As LongInt) As LongInt
+Function GameInputMotionEventProcessorAPI5__m_process_1__pO__xMotionEvent(ByVal this_ As LongInt, ByVal p_motionEvent As LongInt) As LongInt
     Dim l_motionEvent As LongInt = p_motionEvent
     Do
         Dim l_action As LongInt = jm_getAction_0(l_motionEvent)

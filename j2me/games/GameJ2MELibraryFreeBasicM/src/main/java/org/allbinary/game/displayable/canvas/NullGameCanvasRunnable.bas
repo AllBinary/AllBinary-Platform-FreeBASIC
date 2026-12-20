@@ -92,7 +92,7 @@ Function NullGameCanvasRunnable__m_isGameOver_0(ByVal this_ As LongInt) As LongI
     Return 0
     Return 0
 End Function
-Function NullGameCanvasRunnable__m_initCommands_1__pO(ByVal this_ As LongInt, ByVal p_cmdListener As LongInt) As LongInt
+Function NullGameCanvasRunnable__m_initCommands_1__pO__xCommandListener(ByVal this_ As LongInt, ByVal p_cmdListener As LongInt) As LongInt
     Dim l_cmdListener As LongInt = p_cmdListener
     Return 0
 End Function
@@ -104,7 +104,7 @@ Function NullGameCanvasRunnable__m_getLoadStateHashtable_0(ByVal this_ As LongIn
     Return jgetf_NULL_TABLE(StdUtil__s_getInstance_0())
     Return 0
 End Function
-Function NullGameCanvasRunnable__m_setLoadStateHashtable_1__pO(ByVal this_ As LongInt, ByVal p_hashtable As LongInt) As LongInt
+Function NullGameCanvasRunnable__m_setLoadStateHashtable_1__pO__xABHashtable(ByVal this_ As LongInt, ByVal p_hashtable As LongInt) As LongInt
     Dim l_hashtable As LongInt = p_hashtable
     Return 0
 End Function
@@ -112,7 +112,7 @@ Function NullGameCanvasRunnable__m_getType_0(ByVal this_ As LongInt) As LongInt
     Return ((-1))
     Return 0
 End Function
-Function NullGameCanvasRunnable__m_setGameState_1__pO(ByVal this_ As LongInt, ByVal p_gameState As LongInt) As LongInt
+Function NullGameCanvasRunnable__m_setGameState_1__pO__xGameState(ByVal this_ As LongInt, ByVal p_gameState As LongInt) As LongInt
     Dim l_gameState As LongInt = p_gameState
     Return 0
 End Function
@@ -120,15 +120,15 @@ Function NullGameCanvasRunnable__m_getGameState_0(ByVal this_ As LongInt) As Lon
     Return jgetf_NO_GAME_STATE(NullGameCanvasRunnable__uget_gameStateFactory(this_))
     Return 0
 End Function
-Function NullGameCanvasRunnable__m_itemStateChanged_1__pO(ByVal this_ As LongInt, ByVal p_item As LongInt) As LongInt
+Function NullGameCanvasRunnable__m_itemStateChanged_1__pO__xLcduiItem(ByVal this_ As LongInt, ByVal p_item As LongInt) As LongInt
     Dim l_item As LongInt = p_item
     Return 0
 End Function
-Function NullGameCanvasRunnable__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function NullGameCanvasRunnable__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Return 0
 End Function
-Function NullGameCanvasRunnable__m_paintThreed_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function NullGameCanvasRunnable__m_paintThreed_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Return 0
 End Function
@@ -140,7 +140,7 @@ Function NullGameCanvasRunnable__m_setRunning_1__pZ(ByVal this_ As LongInt, ByVa
     Dim l_isRunning As LongInt = p_isRunning
     Return 0
 End Function
-Function NullGameCanvasRunnable__m_setThread_1__pO(ByVal this_ As LongInt, ByVal p_thread As LongInt) As LongInt
+Function NullGameCanvasRunnable__m_setThread_1__pO__xThread(ByVal this_ As LongInt, ByVal p_thread As LongInt) As LongInt
     Dim l_thread As LongInt = p_thread
     Return 0
 End Function

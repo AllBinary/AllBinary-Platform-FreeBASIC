@@ -43,7 +43,7 @@ Function AllBinaryFlickerAndroidImageRotationAnimationFactory__init_5(ByVal this
         Return 0
     End If
     AllBinaryFlickerAndroidImageRotationAnimationFactory__initFields(this_)
-    jm_setImage_1__hO(this_, l_image)
+    jm_setImage_1__hO__xImage(this_, l_image)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -73,7 +73,7 @@ Function AllBinaryFlickerAndroidImageRotationAnimationFactory__m_getAngleIncreme
     Return AllBinaryFlickerAndroidImageRotationAnimationFactory__uget_angleIncrement(this_)
     Return 0
 End Function
-Function AllBinaryFlickerAndroidImageRotationAnimationFactory__m_setImage_1__pO(ByVal this_ As LongInt, ByVal p_image As LongInt) As LongInt
+Function AllBinaryFlickerAndroidImageRotationAnimationFactory__m_setImage_1__pO__xImage(ByVal this_ As LongInt, ByVal p_image As LongInt) As LongInt
     Dim l_image As LongInt = p_image
     AllBinaryFlickerAndroidImageRotationAnimationFactory__uset_image(this_, l_image)
     Return 0
@@ -82,7 +82,7 @@ Function AllBinaryFlickerAndroidImageRotationAnimationFactory__m_getImage_0(ByVa
     Return AllBinaryFlickerAndroidImageRotationAnimationFactory__uget_image(this_)
     Return 0
 End Function
-Function AllBinaryFlickerAndroidImageRotationAnimationFactory__m_setInitialScale_1__pO(ByVal this_ As LongInt, ByVal p_scaleProperties As LongInt) As LongInt
+Function AllBinaryFlickerAndroidImageRotationAnimationFactory__m_setInitialScale_1__pO__xScaleProperties(ByVal this_ As LongInt, ByVal p_scaleProperties As LongInt) As LongInt
     Dim l_scaleProperties As LongInt = p_scaleProperties
     Return 0
 End Function

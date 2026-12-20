@@ -101,7 +101,7 @@ Function TransformInfoDomNodeView__new_b_1(ByVal p_name As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function TransformInfoDomNodeView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function TransformInfoDomNodeView__m_toXmlNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Dim l_transformInfoData As LongInt = TransformInfoData__s_getInstance_0()
     If (jexc <> 0) Then
@@ -123,7 +123,7 @@ Function TransformInfoDomNodeView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByV
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setNamedItem_1__hO(l_componentNodeAttributes, l_viewNameAttr)
+    jm_setNamedItem_1__hO__xAttr(l_componentNodeAttributes, l_viewNameAttr)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -136,7 +136,7 @@ Function TransformInfoDomNodeView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByV
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_setNamedItem_1__hO(l_componentNodeAttributes, l_mappedNameAttr)
+        jm_setNamedItem_1__hO__xAttr(l_componentNodeAttributes, l_mappedNameAttr)
         If (jexc <> 0) Then
             Return 0
         End If

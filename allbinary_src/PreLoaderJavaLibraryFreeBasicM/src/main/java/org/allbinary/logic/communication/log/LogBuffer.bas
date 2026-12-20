@@ -53,9 +53,9 @@ Function LogBuffer__new_0() As LongInt
     End If
     Return this_
 End Function
-Function LogBuffer__m_add_1__pO(ByVal this_ As LongInt, ByVal p_log As LongInt) As LongInt
+Function LogBuffer__m_add_1__pO__xLog(ByVal this_ As LongInt, ByVal p_log As LongInt) As LongInt
     Dim l_log As LongInt = p_log
-    jm_add_1__hO(LogBuffer__uget_logEntryVector(this_), l_log)
+    jm_add_1__hO__xLog(LogBuffer__uget_logEntryVector(this_), l_log)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -81,7 +81,7 @@ Function LogBuffer__m_logAll_0(ByVal this_ As LongInt) As LongInt
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_putL_1__hO(LogBuffer__uget_logUtil(this_), l_log)
+            jm_putL_1__hO__xLog(LogBuffer__uget_logUtil(this_), l_log)
             If (jexc <> 0) Then
                 Exit Do
             End If

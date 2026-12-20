@@ -43,7 +43,7 @@ Function RTSLayerFormFactory__new_0() As LongInt
     End If
     Return this_
 End Function
-Function RTSLayerFormFactory__m_getInstance_1__pO(ByVal this_ As LongInt, ByVal p_rtsLayer As LongInt) As LongInt
+Function RTSLayerFormFactory__m_getInstance_1__pO__xRTSLayer(ByVal this_ As LongInt, ByVal p_rtsLayer As LongInt) As LongInt
     Dim l_rtsLayer As LongInt = p_rtsLayer
     jthrow(RuntimeException__new_0())
     If (jexc <> 0) Then

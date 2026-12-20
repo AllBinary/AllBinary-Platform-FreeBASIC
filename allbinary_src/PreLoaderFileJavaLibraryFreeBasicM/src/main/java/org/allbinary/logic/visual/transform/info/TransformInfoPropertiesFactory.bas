@@ -65,7 +65,7 @@ Function TransformInfoPropertiesFactory__new_0() As LongInt
     End If
     Return this_
 End Function
-Function TransformInfoPropertiesFactory__m_getInstance_1__pO(ByVal this_ As LongInt, ByVal p_node As LongInt) As LongInt
+Function TransformInfoPropertiesFactory__m_getInstance_1__pO__xNode(ByVal this_ As LongInt, ByVal p_node As LongInt) As LongInt
     Dim l_node As LongInt = p_node
     Dim l_transformInfoChildNodeList As LongInt = jm_getChildNodes_0(l_node)
     If (jexc <> 0) Then
@@ -93,46 +93,46 @@ Function TransformInfoPropertiesFactory__m_getInstance_1__pO(ByVal this_ As Long
             Return 0
         End If
     End If
-    Dim l_labelNode As LongInt = DomSearchHelper__s_getNodeNoThrow_2__hSO(jgetf_LABEL(l_transformInfoData), l_transformInfoChildNodeList)
+    Dim l_labelNode As LongInt = DomSearchHelper__s_getNodeNoThrow_2__hSO__xString_NodeList(jgetf_LABEL(l_transformInfoData), l_transformInfoChildNodeList)
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_label As LongInt = DomNodeHelper__s_getTextNodesValue_1__hO(l_labelNode)
+    Dim l_label As LongInt = DomNodeHelper__s_getTextNodesValue_1__hO__xNode(l_labelNode)
     If (jexc <> 0) Then
         Return 0
     End If
     If jt(jb((l_label = 0))) Then
         l_label = l_name
     End If
-    Dim l_descriptionNode As LongInt = DomSearchHelper__s_getNode_2__hSO(jgetf_DESCRIPTION(l_transformInfoData), l_transformInfoChildNodeList)
+    Dim l_descriptionNode As LongInt = DomSearchHelper__s_getNode_2__hSO__xString_NodeList(jgetf_DESCRIPTION(l_transformInfoData), l_transformInfoChildNodeList)
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_description As LongInt = DomNodeHelper__s_getTextNodesValue_1__hO(l_descriptionNode)
+    Dim l_description As LongInt = DomNodeHelper__s_getTextNodesValue_1__hO__xNode(l_descriptionNode)
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_objectFileNode As LongInt = DomSearchHelper__s_getNode_2__hSO(jgetf_OBJECTFILENAME(l_transformInfoData), l_transformInfoChildNodeList)
+    Dim l_objectFileNode As LongInt = DomSearchHelper__s_getNode_2__hSO__xString_NodeList(jgetf_OBJECTFILENAME(l_transformInfoData), l_transformInfoChildNodeList)
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_objectFileName As LongInt = DomNodeHelper__s_getTextNodeValue_1__hO(l_objectFileNode)
+    Dim l_objectFileName As LongInt = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_objectFileNode)
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_objectConfigFileNode As LongInt = DomSearchHelper__s_getNode_2__hSO(jgetf_OBJECTCONFIGFILENAME(l_transformInfoData), l_transformInfoChildNodeList)
+    Dim l_objectConfigFileNode As LongInt = DomSearchHelper__s_getNode_2__hSO__xString_NodeList(jgetf_OBJECTCONFIGFILENAME(l_transformInfoData), l_transformInfoChildNodeList)
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_objectConfigFileName As LongInt = DomNodeHelper__s_getTextNodeValue_1__hO(l_objectConfigFileNode)
+    Dim l_objectConfigFileName As LongInt = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_objectConfigFileNode)
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_templateFileNode As LongInt = DomSearchHelper__s_getNode_2__hSO(jgetf_TEMPLATEFILENAME(l_transformInfoData), l_transformInfoChildNodeList)
+    Dim l_templateFileNode As LongInt = DomSearchHelper__s_getNode_2__hSO__xString_NodeList(jgetf_TEMPLATEFILENAME(l_transformInfoData), l_transformInfoChildNodeList)
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_templateFileName As LongInt = DomNodeHelper__s_getTextNodeValue_1__hO(l_templateFileNode)
+    Dim l_templateFileName As LongInt = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_templateFileNode)
     If (jexc <> 0) Then
         Return 0
     End If

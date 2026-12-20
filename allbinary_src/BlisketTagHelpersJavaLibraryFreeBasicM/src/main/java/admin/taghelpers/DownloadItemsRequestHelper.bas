@@ -48,7 +48,7 @@ Function DownloadItemsRequestHelper__init_2(ByVal this_ As LongInt, ByVal p_hash
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_downloadableInventoryItemView As LongInt = jm_getDownloadableInventoryItemView_1__hO(l_inventoryItemViewParentTagHelper, l_inventoryTag)
+    Dim l_downloadableInventoryItemView As LongInt = jm_getDownloadableInventoryItemView_1__hO__xHelperTag(l_inventoryItemViewParentTagHelper, l_inventoryTag)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -73,7 +73,7 @@ Function DownloadItemsRequestHelper__m_insert_0(ByVal this_ As LongInt) As LongI
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_insert_1__hO(jm_getDownloadItemsEntityInstance_0(DownloadItemsEntityFactory__s_getInstance_0()), l_vector)
+        jm_insert_1__hO__xBasicArrayList(jm_getDownloadItemsEntityInstance_0(DownloadItemsEntityFactory__s_getInstance_0()), l_vector)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -150,7 +150,7 @@ Function DownloadItemsRequestHelper__m_update_0(ByVal this_ As LongInt) As LongI
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_update_1__hO(jm_getDownloadItemsEntityInstance_0(DownloadItemsEntityFactory__s_getInstance_0()), l_values)
+        jm_update_1__hO__xHashMap(jm_getDownloadItemsEntityInstance_0(DownloadItemsEntityFactory__s_getInstance_0()), l_values)
         If (jexc <> 0) Then
             Exit Do
         End If

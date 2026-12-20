@@ -64,7 +64,7 @@ Function AnimationFactoryImageScaleUtil__s_getInstance_0() As LongInt
     Return AnimationFactoryImageScaleUtil__sget_instance()
     Return 0
 End Function
-Function AnimationFactoryImageScaleUtil__m_createImage_5__pOIIII(ByVal this_ As LongInt, ByVal p_image As LongInt, ByVal p_width As LongInt, ByVal p_height As LongInt, ByVal p_scaleWidth As LongInt, ByVal p_scaleHeight As LongInt) As LongInt
+Function AnimationFactoryImageScaleUtil__m_createImage_5__pOIIII__xImage_int_int_int_int(ByVal this_ As LongInt, ByVal p_image As LongInt, ByVal p_width As LongInt, ByVal p_height As LongInt, ByVal p_scaleWidth As LongInt, ByVal p_scaleHeight As LongInt) As LongInt
     Dim l_image As LongInt = p_image
     Dim l_width As LongInt = p_width
     Dim l_height As LongInt = p_height
@@ -79,7 +79,7 @@ Function AnimationFactoryImageScaleUtil__m_createImage_5__pOIIII(ByVal this_ As 
         Else
             Dim l_scaledWidth As LongInt = jr_d2i((jd2f(jd((jf(l_scaleX) * jf(jd2f(jl2d(l_width))))))))
             Dim l_scaledHeight As LongInt = jr_d2i((jd2f(jd((jf(l_scaleY) * jf(jd2f(jl2d(l_height))))))))
-            l_scaledImage = jm_scale_3__hOII(AnimationFactoryImageScaleUtil__uget_imageScaleUtil(this_), l_image, l_scaledWidth, l_scaledHeight)
+            l_scaledImage = jm_scale_3__hOII__xImage_int_int(AnimationFactoryImageScaleUtil__uget_imageScaleUtil(this_), l_image, l_scaledWidth, l_scaledHeight)
             If (jexc <> 0) Then
                 Return 0
             End If
@@ -90,7 +90,7 @@ Function AnimationFactoryImageScaleUtil__m_createImage_5__pOIIII(ByVal this_ As 
     Return l_scaledImage
     Return 0
 End Function
-Function AnimationFactoryImageScaleUtil__m_processAdjust_1__pO(ByVal this_ As LongInt, ByVal p_baseImageAnimationFactory As LongInt) As LongInt
+Function AnimationFactoryImageScaleUtil__m_processAdjust_1__pO__xBaseImageAnimationFactory(ByVal this_ As LongInt, ByVal p_baseImageAnimationFactory As LongInt) As LongInt
     Dim l_baseImageAnimationFactory As LongInt = p_baseImageAnimationFactory
     Dim l_scaleProperties As LongInt = jm_getScalePropertiesP_0(l_baseImageAnimationFactory)
     If (jexc <> 0) Then

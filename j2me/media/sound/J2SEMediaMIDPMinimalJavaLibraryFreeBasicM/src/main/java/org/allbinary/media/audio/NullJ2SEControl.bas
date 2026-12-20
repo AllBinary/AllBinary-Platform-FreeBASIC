@@ -14,14 +14,14 @@
 ' 
 ' Generated Code Do Not Modify
 ' jpackage org.allbinary.media.audio
-' jclass NullJ2SEControl extends Control
+' jclass NullJ2SEControl extends SoundControl
 Dim Shared NullJ2SEControl__sinit As LongInt = 0
 Function NullJ2SEControl__clinit() As LongInt
     If (NullJ2SEControl__sinit <> 0) Then
         Return 0
     End If
     NullJ2SEControl__sinit = 1
-    Control__clinit()
+    SoundControl__clinit()
     Return 0
 End Function
 Function NullJ2SEControl__initFields(ByVal this_ As LongInt) As LongInt
@@ -29,7 +29,7 @@ Function NullJ2SEControl__initFields(ByVal this_ As LongInt) As LongInt
 End Function
 Function NullJ2SEControl__init_1(ByVal this_ As LongInt, ByVal p_type As LongInt) As LongInt
     Dim l_type As LongInt = p_type
-    Control__init_1(this_, l_type)
+    SoundControl__init_1(this_, l_type)
     If (jexc <> 0) Then
         Return 0
     End If

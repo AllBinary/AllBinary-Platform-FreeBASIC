@@ -61,7 +61,7 @@ Function ColorsView__new_0() As LongInt
     End If
     Return this_
 End Function
-Function ColorsView__m_getColorNode_4__pOIII(ByVal this_ As LongInt, ByVal p_document As LongInt, ByVal p_redIndex As LongInt, ByVal p_greenIndex As LongInt, ByVal p_blueIndex As LongInt) As LongInt
+Function ColorsView__m_getColorNode_4__pOIII__xDocument_int_int_int(ByVal this_ As LongInt, ByVal p_document As LongInt, ByVal p_redIndex As LongInt, ByVal p_greenIndex As LongInt, ByVal p_blueIndex As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Dim l_redIndex As LongInt = p_redIndex
     Dim l_greenIndex As LongInt = p_greenIndex
@@ -100,35 +100,35 @@ Function ColorsView__m_getColorNode_4__pOIII(ByVal this_ As LongInt, ByVal p_doc
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_colorNode As LongInt = ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, jgetf_NAME(ColorData__s_getInstance_0()), jm_toString_0(l_hexColorStringBuffer))
+    Dim l_colorNode As LongInt = ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, jgetf_NAME(ColorData__s_getInstance_0()), jm_toString_0(l_hexColorStringBuffer))
     If (jexc <> 0) Then
         Return 0
     End If
     Return l_colorNode
     Return 0
 End Function
-Function ColorsView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function ColorsView__m_toXmlNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
-    Dim l_node As LongInt = ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, jgetf_NAME(ColorsData__s_getInstance_0()), jr_str(!"RGB Colors In Hex"))
+    Dim l_node As LongInt = ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, jgetf_NAME(ColorsData__s_getInstance_0()), jr_str(!"RGB Colors In Hex"))
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_blackNode As LongInt = ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, jgetf_NAME(ColorData__s_getInstance_0()), jr_str(!"000000"))
+    Dim l_blackNode As LongInt = ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, jgetf_NAME(ColorData__s_getInstance_0()), jr_str(!"000000"))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_appendChild_1__hO(l_node, l_blackNode)
+    jm_appendChild_1__hO__xNode(l_node, l_blackNode)
     If (jexc <> 0) Then
         Return 0
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N68323 As Boolean = True
+        Dim jfirst_N69451 As Boolean = True
         Do
-            If (Not jfirst_N68323) Then
+            If (Not jfirst_N69451) Then
                 l_index = ji((l_index + ColorsView__uget_delta(this_)))
             End If
-            jfirst_N68323 = False
+            jfirst_N69451 = False
             If (Not jt(jb((l_index < ColorsView__uget_MAX(this_))))) Then
                 Exit Do
             End If
@@ -166,11 +166,11 @@ Function ColorsView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document 
             If (jexc <> 0) Then
                 Exit Do
             End If
-            Dim l_colorNode As LongInt = ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, jgetf_NAME(ColorData__s_getInstance_0()), jm_toString_0(l_hexColorStringBuffer))
+            Dim l_colorNode As LongInt = ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, jgetf_NAME(ColorData__s_getInstance_0()), jm_toString_0(l_hexColorStringBuffer))
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_appendChild_1__hO(l_node, l_colorNode)
+            jm_appendChild_1__hO__xNode(l_node, l_colorNode)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -179,48 +179,48 @@ Function ColorsView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document 
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_whiteNode As LongInt = ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, jgetf_NAME(ColorData__s_getInstance_0()), jr_str(!"FFFFFF"))
+    Dim l_whiteNode As LongInt = ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, jgetf_NAME(ColorData__s_getInstance_0()), jr_str(!"FFFFFF"))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_appendChild_1__hO(l_node, l_whiteNode)
+    jm_appendChild_1__hO__xNode(l_node, l_whiteNode)
     If (jexc <> 0) Then
         Return 0
     End If
     Scope
         Dim l_blueIndex As LongInt = jidiv(ColorsView__uget_MAX(this_), 2)
-        Dim jfirst_N69097 As Boolean = True
+        Dim jfirst_N70225 As Boolean = True
         Do
-            If (Not jfirst_N69097) Then
+            If (Not jfirst_N70225) Then
                 l_blueIndex = ji((l_blueIndex + ColorsView__uget_delta(this_)))
             End If
-            jfirst_N69097 = False
+            jfirst_N70225 = False
             If (Not jt(jb((l_blueIndex < ColorsView__uget_MAX(this_))))) Then
                 Exit Do
             End If
             Scope
                 Dim l_greenIndex As LongInt = 0
-                Dim jfirst_N69105 As Boolean = True
+                Dim jfirst_N70233 As Boolean = True
                 Do
-                    If (Not jfirst_N69105) Then
+                    If (Not jfirst_N70233) Then
                         l_greenIndex = ji((l_greenIndex + ColorsView__uget_delta(this_)))
                     End If
-                    jfirst_N69105 = False
+                    jfirst_N70233 = False
                     If (Not jt(jb((l_greenIndex < jidiv(ColorsView__uget_MAX(this_), 2))))) Then
                         Exit Do
                     End If
                     Scope
                         Dim l_redIndex As LongInt = 0
-                        Dim jfirst_N69113 As Boolean = True
+                        Dim jfirst_N70241 As Boolean = True
                         Do
-                            If (Not jfirst_N69113) Then
+                            If (Not jfirst_N70241) Then
                                 l_redIndex = ji((l_redIndex + ColorsView__uget_delta(this_)))
                             End If
-                            jfirst_N69113 = False
+                            jfirst_N70241 = False
                             If (Not jt(jb((l_redIndex < jidiv(ColorsView__uget_MAX(this_), 2))))) Then
                                 Exit Do
                             End If
-                            jm_appendChild_1__hO(l_node, jm_getColorNode_4__hOIII(this_, l_document, l_redIndex, l_greenIndex, l_blueIndex))
+                            jm_appendChild_1__hO(l_node, jm_getColorNode_4__hOIII__xDocument_int_int_int(this_, l_document, l_redIndex, l_greenIndex, l_blueIndex))
                             If (jexc <> 0) Then
                                 Exit Do
                             End If
@@ -241,38 +241,38 @@ Function ColorsView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document 
     End If
     Scope
         Dim l_redIndex As LongInt = jidiv(ColorsView__uget_MAX(this_), 2)
-        Dim jfirst_N69468 As Boolean = True
+        Dim jfirst_N70596 As Boolean = True
         Do
-            If (Not jfirst_N69468) Then
+            If (Not jfirst_N70596) Then
                 l_redIndex = ji((l_redIndex + ColorsView__uget_delta(this_)))
             End If
-            jfirst_N69468 = False
+            jfirst_N70596 = False
             If (Not jt(jb((l_redIndex < ColorsView__uget_MAX(this_))))) Then
                 Exit Do
             End If
             Scope
                 Dim l_greenIndex As LongInt = 0
-                Dim jfirst_N69476 As Boolean = True
+                Dim jfirst_N70604 As Boolean = True
                 Do
-                    If (Not jfirst_N69476) Then
+                    If (Not jfirst_N70604) Then
                         l_greenIndex = ji((l_greenIndex + ColorsView__uget_delta(this_)))
                     End If
-                    jfirst_N69476 = False
+                    jfirst_N70604 = False
                     If (Not jt(jb((l_greenIndex < jidiv(ColorsView__uget_MAX(this_), 2))))) Then
                         Exit Do
                     End If
                     Scope
                         Dim l_blueIndex As LongInt = 0
-                        Dim jfirst_N69484 As Boolean = True
+                        Dim jfirst_N70612 As Boolean = True
                         Do
-                            If (Not jfirst_N69484) Then
+                            If (Not jfirst_N70612) Then
                                 l_blueIndex = ji((l_blueIndex + ColorsView__uget_delta(this_)))
                             End If
-                            jfirst_N69484 = False
+                            jfirst_N70612 = False
                             If (Not jt(jb((l_blueIndex < jidiv(ColorsView__uget_MAX(this_), 2))))) Then
                                 Exit Do
                             End If
-                            jm_appendChild_1__hO(l_node, jm_getColorNode_4__hOIII(this_, l_document, l_redIndex, l_greenIndex, l_blueIndex))
+                            jm_appendChild_1__hO(l_node, jm_getColorNode_4__hOIII__xDocument_int_int_int(this_, l_document, l_redIndex, l_greenIndex, l_blueIndex))
                             If (jexc <> 0) Then
                                 Exit Do
                             End If
@@ -293,38 +293,38 @@ Function ColorsView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document 
     End If
     Scope
         Dim l_greenIndex As LongInt = jidiv(ColorsView__uget_MAX(this_), 2)
-        Dim jfirst_N69839 As Boolean = True
+        Dim jfirst_N70967 As Boolean = True
         Do
-            If (Not jfirst_N69839) Then
+            If (Not jfirst_N70967) Then
                 l_greenIndex = ji((l_greenIndex + ColorsView__uget_delta(this_)))
             End If
-            jfirst_N69839 = False
+            jfirst_N70967 = False
             If (Not jt(jb((l_greenIndex < ColorsView__uget_MAX(this_))))) Then
                 Exit Do
             End If
             Scope
                 Dim l_redIndex As LongInt = 0
-                Dim jfirst_N69847 As Boolean = True
+                Dim jfirst_N70975 As Boolean = True
                 Do
-                    If (Not jfirst_N69847) Then
+                    If (Not jfirst_N70975) Then
                         l_redIndex = ji((l_redIndex + ColorsView__uget_delta(this_)))
                     End If
-                    jfirst_N69847 = False
+                    jfirst_N70975 = False
                     If (Not jt(jb((l_redIndex < jidiv(ColorsView__uget_MAX(this_), 2))))) Then
                         Exit Do
                     End If
                     Scope
                         Dim l_blueIndex As LongInt = 0
-                        Dim jfirst_N69855 As Boolean = True
+                        Dim jfirst_N70983 As Boolean = True
                         Do
-                            If (Not jfirst_N69855) Then
+                            If (Not jfirst_N70983) Then
                                 l_blueIndex = ji((l_blueIndex + ColorsView__uget_delta(this_)))
                             End If
-                            jfirst_N69855 = False
+                            jfirst_N70983 = False
                             If (Not jt(jb((l_blueIndex < jidiv(ColorsView__uget_MAX(this_), 2))))) Then
                                 Exit Do
                             End If
-                            jm_appendChild_1__hO(l_node, jm_getColorNode_4__hOIII(this_, l_document, l_redIndex, l_greenIndex, l_blueIndex))
+                            jm_appendChild_1__hO(l_node, jm_getColorNode_4__hOIII__xDocument_int_int_int(this_, l_document, l_redIndex, l_greenIndex, l_blueIndex))
                             If (jexc <> 0) Then
                                 Exit Do
                             End If
@@ -345,38 +345,38 @@ Function ColorsView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document 
     End If
     Scope
         Dim l_greenIndex As LongInt = 0
-        Dim jfirst_N70210 As Boolean = True
+        Dim jfirst_N71338 As Boolean = True
         Do
-            If (Not jfirst_N70210) Then
+            If (Not jfirst_N71338) Then
                 l_greenIndex = ji((l_greenIndex + ji((2 * ColorsView__uget_delta(this_)))))
             End If
-            jfirst_N70210 = False
+            jfirst_N71338 = False
             If (Not jt(jb((l_greenIndex < ColorsView__uget_MAX(this_))))) Then
                 Exit Do
             End If
             Scope
                 Dim l_redIndex As LongInt = 0
-                Dim jfirst_N70218 As Boolean = True
+                Dim jfirst_N71346 As Boolean = True
                 Do
-                    If (Not jfirst_N70218) Then
+                    If (Not jfirst_N71346) Then
                         l_redIndex = ji((l_redIndex + ji((2 * ColorsView__uget_delta(this_)))))
                     End If
-                    jfirst_N70218 = False
+                    jfirst_N71346 = False
                     If (Not jt(jb((l_redIndex < ColorsView__uget_MAX(this_))))) Then
                         Exit Do
                     End If
                     Scope
                         Dim l_blueIndex As LongInt = 0
-                        Dim jfirst_N70226 As Boolean = True
+                        Dim jfirst_N71354 As Boolean = True
                         Do
-                            If (Not jfirst_N70226) Then
+                            If (Not jfirst_N71354) Then
                                 l_blueIndex = ji((l_blueIndex + ji((2 * ColorsView__uget_delta(this_)))))
                             End If
-                            jfirst_N70226 = False
+                            jfirst_N71354 = False
                             If (Not jt(jb((l_blueIndex < ColorsView__uget_MAX(this_))))) Then
                                 Exit Do
                             End If
-                            jm_appendChild_1__hO(l_node, jm_getColorNode_4__hOIII(this_, l_document, l_redIndex, l_greenIndex, l_blueIndex))
+                            jm_appendChild_1__hO(l_node, jm_getColorNode_4__hOIII__xDocument_int_int_int(this_, l_document, l_redIndex, l_greenIndex, l_blueIndex))
                             If (jexc <> 0) Then
                                 Exit Do
                             End If

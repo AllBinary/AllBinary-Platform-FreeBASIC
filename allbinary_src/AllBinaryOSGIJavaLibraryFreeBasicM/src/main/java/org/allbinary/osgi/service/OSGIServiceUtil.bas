@@ -65,7 +65,7 @@ Function OSGIServiceUtil__new_0() As LongInt
     End If
     Return this_
 End Function
-Function OSGIServiceUtil__m_getServicesObjectVector_2__pOA(ByVal this_ As LongInt, ByVal p_bundleContext As LongInt, ByVal p_serviceReferences As LongInt) As LongInt
+Function OSGIServiceUtil__m_getServicesObjectVector_2__pOA__xBundleContext_ServiceReferenceA(ByVal this_ As LongInt, ByVal p_bundleContext As LongInt, ByVal p_serviceReferences As LongInt) As LongInt
     Dim l_bundleContext As LongInt = p_bundleContext
     Dim l_serviceReferences As LongInt = p_serviceReferences
     Dim l_vector As LongInt = BasicArrayListD__new_0()
@@ -94,7 +94,7 @@ Function OSGIServiceUtil__m_getServicesObjectVector_2__pOA(ByVal this_ As LongIn
                     Exit Do
                 End If
                 If jt(jb((l_serviceReference <> 0))) Then
-                    Dim l_osgiServiceInterface As LongInt = jm_getService_1__hO(l_bundleContext, l_serviceReference)
+                    Dim l_osgiServiceInterface As LongInt = jm_getService_1__hO__xServiceReference(l_bundleContext, l_serviceReference)
                     If (jexc <> 0) Then
                         Exit Do
                     End If
@@ -104,7 +104,7 @@ Function OSGIServiceUtil__m_getServicesObjectVector_2__pOA(ByVal this_ As LongIn
                             Exit Do
                         End If
                     End If
-                    jm_add_1__hO(l_vector, l_osgiServiceInterface)
+                    jm_add_1__hO__xOSGIServiceInterface(l_vector, l_osgiServiceInterface)
                     If (jexc <> 0) Then
                         Exit Do
                     End If

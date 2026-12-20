@@ -63,7 +63,7 @@ Function InputAutomationModuleFactoryFactory__init_2(ByVal this_ As LongInt, ByV
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_add_1__hO(this_, l_inputAutomationModuleConfiguration)
+        jm_add_1__hO__xInputAutomationModuleConfiguration(this_, l_inputAutomationModuleConfiguration)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -90,13 +90,13 @@ Function InputAutomationModuleFactoryFactory__new_2(ByVal p_inputAutomationModul
     End If
     Return this_
 End Function
-Function InputAutomationModuleFactoryFactory__m_add_1__pO(ByVal this_ As LongInt, ByVal p_inputAutomationModuleConfiguration As LongInt) As LongInt
+Function InputAutomationModuleFactoryFactory__m_add_1__pO__xInputAutomationModuleConfiguration(ByVal this_ As LongInt, ByVal p_inputAutomationModuleConfiguration As LongInt) As LongInt
     Dim l_inputAutomationModuleConfiguration As LongInt = p_inputAutomationModuleConfiguration
     Dim l_inputAutomationModuleInterface As LongInt = jm_getInputAutomationModuleInterface_0(l_inputAutomationModuleConfiguration)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_put_2__hSO(InputAutomationModuleFactoryFactory__uget_hashMap(this_), jm_getName_0(l_inputAutomationModuleConfiguration), l_inputAutomationModuleInterface)
+    jm_put_2__hSO__xString_InputAutomationModuleFactoryInterface(InputAutomationModuleFactoryFactory__uget_hashMap(this_), jm_getName_0(l_inputAutomationModuleConfiguration), l_inputAutomationModuleInterface)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -108,12 +108,12 @@ Function InputAutomationModuleFactoryFactory__m_add_1__pO(ByVal this_ As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    If jt(jnot(JavaHelpSetNotifier__s_isNotified_1__hO(l_helpSet))) Then
+    If jt(jnot(JavaHelpSetNotifier__s_isNotified_1__hO__xHelpSet(l_helpSet))) Then
         Dim l_helpSetEvent As LongInt = HelpSetEvent__new_3(this_, l_helpSet, HelpSetEvent__sget_HELPSET_ADDED())
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_helpSetAdded_1__hO(InputAutomationModuleFactoryFactory__uget_helpSetListenerInterface(this_), l_helpSetEvent)
+        jm_helpSetAdded_1__hO__xHelpSetEvent(InputAutomationModuleFactoryFactory__uget_helpSetListenerInterface(this_), l_helpSetEvent)
         If (jexc <> 0) Then
             Return 0
         End If

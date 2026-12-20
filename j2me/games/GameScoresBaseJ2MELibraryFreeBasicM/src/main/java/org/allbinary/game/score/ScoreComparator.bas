@@ -55,7 +55,7 @@ Function ScoreComparator__m_getBestScore_0(ByVal this_ As LongInt) As LongInt
     Return IIf(jt(ScoreComparator__uget_isHighestBest(this_)), Long__sget_MAX_VALUE(), 0)
     Return 0
 End Function
-Function ScoreComparator__m_compare_2__pAA(ByVal this_ As LongInt, ByVal p_recordOne As LongInt, ByVal p_recordTwo As LongInt) As LongInt
+Function ScoreComparator__m_compare_2__pAA__xbyteA_byteA(ByVal this_ As LongInt, ByVal p_recordOne As LongInt, ByVal p_recordTwo As LongInt) As LongInt
     Dim l_recordOne As LongInt = p_recordOne
     Dim l_recordTwo As LongInt = p_recordTwo
     Dim l_byteArrayInputStreamOne As LongInt = ByteArrayInputStream__new_1(l_recordOne)

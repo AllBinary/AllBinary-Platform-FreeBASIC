@@ -97,15 +97,15 @@ Function MyRandomFactory__m_getAbsoluteNextIntAllowZero_1__pI(ByVal this_ As Lon
     End If
     Return 0
 End Function
-Function MyRandomFactory__m_shuffle_1__pA(ByVal this_ As LongInt, ByVal p_intArray As LongInt) As LongInt
+Function MyRandomFactory__m_shuffle_1__pA__xintA(ByVal this_ As LongInt, ByVal p_intArray As LongInt) As LongInt
     Dim l_intArray As LongInt = p_intArray
-    jm_shuffleTotal_2__hAI(this_, l_intArray, ji((jr_alen(l_intArray) * 7)))
+    jm_shuffleTotal_2__hAI__xintA_int(this_, l_intArray, ji((jr_alen(l_intArray) * 7)))
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function MyRandomFactory__m_shuffleTotal_2__pAI(ByVal this_ As LongInt, ByVal p_intArray As LongInt, ByVal p_shuffleTotal As LongInt) As LongInt
+Function MyRandomFactory__m_shuffleTotal_2__pAI__xintA_int(ByVal this_ As LongInt, ByVal p_intArray As LongInt, ByVal p_shuffleTotal As LongInt) As LongInt
     Dim l_intArray As LongInt = p_intArray
     Dim l_shuffleTotal As LongInt = p_shuffleTotal
     Dim l_size As LongInt = jr_alen(l_intArray)
@@ -114,12 +114,12 @@ Function MyRandomFactory__m_shuffleTotal_2__pAI(ByVal this_ As LongInt, ByVal p_
     Dim l_value As LongInt = 0
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N68052 As Boolean = True
+        Dim jfirst_N68038 As Boolean = True
         Do
-            If (Not jfirst_N68052) Then
+            If (Not jfirst_N68038) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N68052 = False
+            jfirst_N68038 = False
             If (Not jt(jb((l_index < l_shuffleTotal)))) Then
                 Exit Do
             End If
@@ -150,16 +150,16 @@ Function MyRandomFactory__m_shuffleTotal_2__pAI(ByVal this_ As LongInt, ByVal p_
     End If
     Return 0
 End Function
-Function MyRandomFactory__m_shuffle2_2__pAA(ByVal this_ As LongInt, ByVal p_intArray As LongInt, ByVal p_intArray2 As LongInt) As LongInt
+Function MyRandomFactory__m_shuffle2_2__pAA__xintA_intA(ByVal this_ As LongInt, ByVal p_intArray As LongInt, ByVal p_intArray2 As LongInt) As LongInt
     Dim l_intArray As LongInt = p_intArray
     Dim l_intArray2 As LongInt = p_intArray2
-    jm_shuffle2Total_3__hAAI(this_, l_intArray, l_intArray2, ji((jr_alen(l_intArray) * 7)))
+    jm_shuffle2Total_3__hAAI__xintA_intA_int(this_, l_intArray, l_intArray2, ji((jr_alen(l_intArray) * 7)))
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function MyRandomFactory__m_shuffle2Total_3__pAAI(ByVal this_ As LongInt, ByVal p_intArray As LongInt, ByVal p_intArray2 As LongInt, ByVal p_shuffleTotal As LongInt) As LongInt
+Function MyRandomFactory__m_shuffle2Total_3__pAAI__xintA_intA_int(ByVal this_ As LongInt, ByVal p_intArray As LongInt, ByVal p_intArray2 As LongInt, ByVal p_shuffleTotal As LongInt) As LongInt
     Dim l_intArray As LongInt = p_intArray
     Dim l_intArray2 As LongInt = p_intArray2
     Dim l_shuffleTotal As LongInt = p_shuffleTotal
@@ -170,12 +170,12 @@ Function MyRandomFactory__m_shuffle2Total_3__pAAI(ByVal this_ As LongInt, ByVal 
     Dim l_value2 As LongInt = 0
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N68697 As Boolean = True
+        Dim jfirst_N68683 As Boolean = True
         Do
-            If (Not jfirst_N68697) Then
+            If (Not jfirst_N68683) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N68697 = False
+            jfirst_N68683 = False
             If (Not jt(jb((l_index < l_shuffleTotal)))) Then
                 Exit Do
             End If
@@ -236,12 +236,12 @@ Function MyRandomFactory__s_main_1__pA(ByVal p_args As LongInt) As LongInt
     Dim l_size2 As LongInt = 100
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N69384 As Boolean = True
+        Dim jfirst_N69370 As Boolean = True
         Do
-            If (Not jfirst_N69384) Then
+            If (Not jfirst_N69370) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N69384 = False
+            jfirst_N69370 = False
             If (Not jt(jb((l_index < l_size2)))) Then
                 Exit Do
             End If
@@ -273,12 +273,12 @@ Function MyRandomFactory__s_main_1__pA(ByVal p_args As LongInt) As LongInt
     Dim l_size As LongInt = jr_alen(l_intArray)
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N69775 As Boolean = True
+        Dim jfirst_N69761 As Boolean = True
         Do
-            If (Not jfirst_N69775) Then
+            If (Not jfirst_N69761) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N69775 = False
+            jfirst_N69761 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -295,18 +295,18 @@ Function MyRandomFactory__s_main_1__pA(ByVal p_args As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_shuffle2_2__hAA(l_randomFactory, l_intArray, l_intArray2)
+    jm_shuffle2_2__hAA__xintA_intA(l_randomFactory, l_intArray, l_intArray2)
     If (jexc <> 0) Then
         Return 0
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N69962 As Boolean = True
+        Dim jfirst_N69948 As Boolean = True
         Do
-            If (Not jfirst_N69962) Then
+            If (Not jfirst_N69948) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N69962 = False
+            jfirst_N69948 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -329,12 +329,12 @@ Function MyRandomFactory__s_main_1__pA(ByVal p_args As LongInt) As LongInt
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N70196 As Boolean = True
+        Dim jfirst_N70182 As Boolean = True
         Do
-            If (Not jfirst_N70196) Then
+            If (Not jfirst_N70182) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N70196 = False
+            jfirst_N70182 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -354,24 +354,24 @@ Function MyRandomFactory__s_main_1__pA(ByVal p_args As LongInt) As LongInt
     Dim l_found As LongInt = 0
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N70414 As Boolean = True
+        Dim jfirst_N70400 As Boolean = True
         Do
-            If (Not jfirst_N70414) Then
+            If (Not jfirst_N70400) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N70414 = False
+            jfirst_N70400 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
             l_found = 0
             Scope
                 Dim l_index2 As LongInt = 0
-                Dim jfirst_N70443 As Boolean = True
+                Dim jfirst_N70429 As Boolean = True
                 Do
-                    If (Not jfirst_N70443) Then
+                    If (Not jfirst_N70429) Then
                         l_index2 = ji((l_index2 + 1))
                     End If
-                    jfirst_N70443 = False
+                    jfirst_N70429 = False
                     If (Not jt(jb((l_index2 < l_size)))) Then
                         Exit Do
                     End If

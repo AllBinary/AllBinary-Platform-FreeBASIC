@@ -82,15 +82,15 @@ Function PreGameScrollSelectionTouchButtonsBuilder__m_getList_0(ByVal this_ As L
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_add_1__hO(l_list, l_LEFT)
+        jm_add_1__hO__xTouchButton(l_list, l_LEFT)
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_add_1__hO(l_list, l_RIGHT)
+        jm_add_1__hO__xTouchButton(l_list, l_RIGHT)
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_add_1__hO(l_list, l_START)
+        jm_add_1__hO__xTouchButton(l_list, l_START)
         If (jexc <> 0) Then
             Exit Do
         End If

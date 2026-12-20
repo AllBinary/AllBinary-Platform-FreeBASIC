@@ -121,7 +121,7 @@ Function InstallerInfo__m_write_0(ByVal this_ As LongInt) As LongInt
         Return 0
     End If
     Do
-        Dim l_newFile As LongInt = AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH)
+        Dim l_newFile As LongInt = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_FILEABPATH)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -129,7 +129,7 @@ Function InstallerInfo__m_write_0(ByVal this_ As LongInt) As LongInt
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_dataOutputStream As LongInt = jm_getInstanceForAbFile_1__hO(DataOutputStreamFactory__s_getInstance_0(), l_newFile)
+        Dim l_dataOutputStream As LongInt = jm_getInstanceForAbFile_1__hO__xAbFile(DataOutputStreamFactory__s_getInstance_0(), l_newFile)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -141,11 +141,11 @@ Function InstallerInfo__m_write_0(ByVal this_ As LongInt) As LongInt
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA(l_cryptedUserName))
+        jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA__xbyteA(l_cryptedUserName))
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA(l_cryptedPassword))
+        jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA__xbyteA(l_cryptedPassword))
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -177,7 +177,7 @@ Function InstallerInfo__m_read_0(ByVal this_ As LongInt) As LongInt
         Return 0
     End If
     Do
-        Dim l_file As LongInt = AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH)
+        Dim l_file As LongInt = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_FILEABPATH)
         If (jexc <> 0) Then
             Exit Do
         End If

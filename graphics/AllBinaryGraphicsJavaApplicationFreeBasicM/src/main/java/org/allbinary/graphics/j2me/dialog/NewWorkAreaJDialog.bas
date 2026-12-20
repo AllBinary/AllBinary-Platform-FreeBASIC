@@ -61,7 +61,7 @@ Function NewWorkAreaJDialog__init_4(ByVal this_ As LongInt, ByVal p_parent As Lo
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_addActionListener_1__hO(l_submitButton, NewWorkAreaJDialog_1__new_1(this_))
+        jm_addActionListener_1__hO__xActionListener(l_submitButton, NewWorkAreaJDialog_1__new_1(this_))
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -69,19 +69,19 @@ Function NewWorkAreaJDialog__init_4(ByVal this_ As LongInt, ByVal p_parent As Lo
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_setLayout_1__hO(jm_getContentPane_0(this_), GridLayout__new_2(5, 2))
+        jm_setLayout_1__hO__xGridLayout(jm_getContentPane_0(this_), GridLayout__new_2(5, 2))
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_add_1__hO(jm_getContentPane_0(this_), JLabel__new_1(jr_str(!"Please enter")))
+        jm_add_1__hO__xJLabel(jm_getContentPane_0(this_), JLabel__new_1(jr_str(!"Please enter")))
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_add_1__hO(jm_getContentPane_0(this_), JLabel__new_1(jr_str(!" the size.")))
+        jm_add_1__hO__xJLabel(jm_getContentPane_0(this_), JLabel__new_1(jr_str(!" the size.")))
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_add_1__hO(jm_getContentPane_0(this_), JLabel__new_1(jr_str(!"Name:")))
+        jm_add_1__hO__xJLabel(jm_getContentPane_0(this_), JLabel__new_1(jr_str(!"Name:")))
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -89,7 +89,7 @@ Function NewWorkAreaJDialog__init_4(ByVal this_ As LongInt, ByVal p_parent As Lo
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_add_1__hO(jm_getContentPane_0(this_), JLabel__new_1(jr_str(!"X: ")))
+        jm_add_1__hO__xJLabel(jm_getContentPane_0(this_), JLabel__new_1(jr_str(!"X: ")))
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -97,7 +97,7 @@ Function NewWorkAreaJDialog__init_4(ByVal this_ As LongInt, ByVal p_parent As Lo
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_add_1__hO(jm_getContentPane_0(this_), JLabel__new_1(jr_str(!"Y: ")))
+        jm_add_1__hO__xJLabel(jm_getContentPane_0(this_), JLabel__new_1(jr_str(!"Y: ")))
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -105,7 +105,7 @@ Function NewWorkAreaJDialog__init_4(ByVal this_ As LongInt, ByVal p_parent As Lo
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_add_1__hO(jm_getContentPane_0(this_), l_submitButton)
+        jm_add_1__hO__xJButton(jm_getContentPane_0(this_), l_submitButton)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -161,11 +161,11 @@ Function NewWorkAreaJDialog__m_disposeNewDialog_0(ByVal this_ As LongInt) As Lon
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_setLayout_1__hO(l_workAreaJPanel, GridLayout__new_2(1, 1))
+        jm_setLayout_1__hO__xGridLayout(l_workAreaJPanel, GridLayout__new_2(1, 1))
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_add_1__hO(NewWorkAreaJDialog__uget_parent(this_), l_workAreaJPanel)
+        jm_add_1__hO__xWorkAreaJPanelInterface(NewWorkAreaJDialog__uget_parent(this_), l_workAreaJPanel)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -189,7 +189,7 @@ Function NewWorkAreaJDialog__m_disposeNewDialog_0(ByVal this_ As LongInt) As Lon
     Return 0
 End Function
 Function NewWorkAreaJDialog__m_initComponents_0(ByVal this_ As LongInt) As LongInt
-    NewWorkAreaJDialog__u_addWindowListener_1__hO(this_, NewWorkAreaJDialog_2__new_1(this_))
+    NewWorkAreaJDialog__u_addWindowListener_1__hO__xWindowAdapter(this_, NewWorkAreaJDialog_2__new_1(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -199,7 +199,7 @@ Function NewWorkAreaJDialog__m_initComponents_0(ByVal this_ As LongInt) As LongI
     End If
     Return 0
 End Function
-Function NewWorkAreaJDialog__m_closeDialog_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function NewWorkAreaJDialog__m_closeDialog_1__pO__xAwtWindowEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     NewWorkAreaJDialog__u_setVisible_1__hZ(this_, 0)
     If (jexc <> 0) Then
@@ -252,7 +252,7 @@ Function NewWorkAreaJDialog_1__new_1(ByVal p_jouter As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function NewWorkAreaJDialog_1__m_actionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function NewWorkAreaJDialog_1__m_actionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     Do
         NewWorkAreaJDialog_1__u_disposeNewDialog_0(this_)
@@ -292,9 +292,9 @@ Function NewWorkAreaJDialog_2__new_1(ByVal p_jouter As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function NewWorkAreaJDialog_2__m_windowClosing_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function NewWorkAreaJDialog_2__m_windowClosing_1__pO__xAwtWindowEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
-    NewWorkAreaJDialog_2__u_closeDialog_1__hU(this_, l_evt)
+    NewWorkAreaJDialog_2__u_closeDialog_1__hU__xActionEvent(this_, l_evt)
     If (jexc <> 0) Then
         Return 0
     End If

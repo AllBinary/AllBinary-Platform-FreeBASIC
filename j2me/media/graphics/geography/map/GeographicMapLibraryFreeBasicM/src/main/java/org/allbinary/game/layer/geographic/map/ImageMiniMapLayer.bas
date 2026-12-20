@@ -70,13 +70,13 @@ Function ImageMiniMapLayer__m_init_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function ImageMiniMapLayer__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function ImageMiniMapLayer__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     jm_drawImage_4__hOUUI(l_graphics, ImageMiniMapLayer__uget_image(this_), ImageMiniMapLayer__uget_x(this_), ImageMiniMapLayer__uget_y(this_), ImageMiniMapLayer__uget_anchor(this_))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_paintDots_1__hO(this_, l_graphics)
+    jm_paintDots_1__hO__xGraphics(this_, l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If

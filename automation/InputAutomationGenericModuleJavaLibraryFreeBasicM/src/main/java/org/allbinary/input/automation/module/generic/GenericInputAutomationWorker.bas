@@ -54,23 +54,23 @@ Function GenericInputAutomationWorker__init_4(ByVal this_ As LongInt, ByVal p_in
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setCaptureWorker_1__hU(this_, GenericProfileCaptureWorkerFactory__s_getInstance_1__hO(l_genericProfile))
+    jm_setCaptureWorker_1__hU(this_, GenericProfileCaptureWorkerFactory__s_getInstance_1__hO__xGenericProfile(l_genericProfile))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setInputAutomationActionInterface_1__hO(this_, l_inputAutomationActionInterface)
+    jm_setInputAutomationActionInterface_1__hO__xInputAutomationActionInterface(this_, l_inputAutomationActionInterface)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setImageComparisonWorker_1__hO(this_, ImageComparisonWorker__new_1(l_imageComparatorConstraintsInterface))
+    jm_setImageComparisonWorker_1__hO__xImageComparisonWorker(this_, ImageComparisonWorker__new_1(l_imageComparatorConstraintsInterface))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setMotionRectanglesWorker_1__hO(this_, MotionRectanglesWorker__new_1(l_motionRectangleConstraintsInterface))
+    jm_setMotionRectanglesWorker_1__hO__xMotionRectanglesWorker(this_, MotionRectanglesWorker__new_1(l_motionRectangleConstraintsInterface))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setGenericProfile_1__hO(this_, l_genericProfile)
+    jm_setGenericProfile_1__hO__xGenericProfile(this_, l_genericProfile)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -84,12 +84,12 @@ Function GenericInputAutomationWorker__init_4(ByVal this_ As LongInt, ByVal p_in
     End If
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N70828 As Boolean = True
+        Dim jfirst_N70930 As Boolean = True
         Do
-            If (Not jfirst_N70828) Then
+            If (Not jfirst_N70930) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N70828 = False
+            jfirst_N70930 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -150,7 +150,7 @@ Function GenericInputAutomationWorker__m_processDataWorkerResults_0(ByVal this_ 
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_setFrame_1__hO(this_, jr_aget(l_keyArray, ji((jr_alen(l_keyArray) - 1))))
+        jm_setFrame_1__hO__xLong(this_, jr_aget(l_keyArray, ji((jr_alen(l_keyArray) - 1))))
         If (jexc <> 0) Then
             Return 0
         End If
@@ -178,12 +178,12 @@ Function GenericInputAutomationWorker__m_processDataWorkerResults_0(ByVal this_ 
             Dim l_size As LongInt = jr_alen(l_actionNameArray)
             Scope
                 Dim l_index As LongInt = 0
-                Dim jfirst_N72095 As Boolean = True
+                Dim jfirst_N72197 As Boolean = True
                 Do
-                    If (Not jfirst_N72095) Then
+                    If (Not jfirst_N72197) Then
                         l_index = ji((l_index + 1))
                     End If
-                    jfirst_N72095 = False
+                    jfirst_N72197 = False
                     If (Not jt(jb((l_index < l_size)))) Then
                         Exit Do
                     End If
@@ -248,7 +248,7 @@ Function GenericInputAutomationWorker__m_getGenericProfile_0(ByVal this_ As Long
     Return GenericInputAutomationWorker__uget_genericProfile(this_)
     Return 0
 End Function
-Function GenericInputAutomationWorker__m_setGenericProfile_1__pO(ByVal this_ As LongInt, ByVal p_genericProfile As LongInt) As LongInt
+Function GenericInputAutomationWorker__m_setGenericProfile_1__pO__xGenericProfile(ByVal this_ As LongInt, ByVal p_genericProfile As LongInt) As LongInt
     Dim l_genericProfile As LongInt = p_genericProfile
     GenericInputAutomationWorker__uset_genericProfile(this_, l_genericProfile)
     Return 0
@@ -257,7 +257,7 @@ Function GenericInputAutomationWorker__m_getFrame_0(ByVal this_ As LongInt) As L
     Return GenericInputAutomationWorker__uget_frame(this_)
     Return 0
 End Function
-Function GenericInputAutomationWorker__m_setFrame_1__pO(ByVal this_ As LongInt, ByVal p_frame As LongInt) As LongInt
+Function GenericInputAutomationWorker__m_setFrame_1__pO__xLong(ByVal this_ As LongInt, ByVal p_frame As LongInt) As LongInt
     Dim l_frame As LongInt = p_frame
     GenericInputAutomationWorker__uset_frame(this_, l_frame)
     Return 0

@@ -45,15 +45,15 @@ Function ExcludeFileExtensionsBooleanFileVisitor__new_1(ByVal p_filterStringBasi
     End If
     Return this_
 End Function
-Function ExcludeFileExtensionsBooleanFileVisitor__m_visit_1__pO(ByVal this_ As LongInt, ByVal p_file As LongInt) As LongInt
+Function ExcludeFileExtensionsBooleanFileVisitor__m_visit_1__pO__xAbFile(ByVal this_ As LongInt, ByVal p_file As LongInt) As LongInt
     Dim l_file As LongInt = p_file
     If jt(jb((jm_size_0(jm_getFilterStringBasicArrayList_0(this_)) = 0))) Then
         Return 1
     End If
-    Return BooleanFileVisitor__m_visit_1__hO(this_, l_file)
+    Return BooleanFileVisitor__m_visit_1__hO__xAbFile(this_, l_file)
     Return 0
 End Function
-Function ExcludeFileExtensionsBooleanFileVisitor__m_visit_2__pOS(ByVal this_ As LongInt, ByVal p_file As LongInt, ByVal p_fileNameString As LongInt) As LongInt
+Function ExcludeFileExtensionsBooleanFileVisitor__m_visit_2__pOS__xAbFile_String(ByVal this_ As LongInt, ByVal p_file As LongInt, ByVal p_fileNameString As LongInt) As LongInt
     Dim l_file As LongInt = p_file
     Dim l_fileNameString As LongInt = p_fileNameString
     Dim l_fileNameAndExtension As LongInt = jm_getPath_0(l_file)

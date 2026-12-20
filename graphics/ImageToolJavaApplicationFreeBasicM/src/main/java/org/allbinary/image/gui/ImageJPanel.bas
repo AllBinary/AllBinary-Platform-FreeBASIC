@@ -71,7 +71,7 @@ Function ImageJPanel__new_1(ByVal p_bufferedImage As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function ImageJPanel__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function ImageJPanel__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     If jt(jnot(ImageJPanel__uget_isDrawn(this_))) Then
         jm_putF_3__hSOS(ImageJPanel__uget_logUtil(this_), jgetf_START(ImageJPanel__uget_commonStrings(this_)), this_, jgetf_PAINT(ImageJPanel__uget_canvasStrings(this_)))
@@ -91,7 +91,7 @@ Function ImageJPanel__m_initComponents_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setLayout_1__hO(this_, l_layout)
+    jm_setLayout_1__hO__xGroupLayout(this_, l_layout)
     If (jexc <> 0) Then
         Return 0
     End If

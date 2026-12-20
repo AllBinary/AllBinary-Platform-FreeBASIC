@@ -157,19 +157,19 @@ Function AllBinaryLayer__m_isVisible_0(ByVal this_ As LongInt) As LongInt
     Return Layer__m_isVisible_0(this_)
     Return 0
 End Function
-Function AllBinaryLayer__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function AllBinaryLayer__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
-    Layer__m_paint_1__hO(this_, l_graphics)
+    Layer__m_paint_1__hO__xGraphics(this_, l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function AllBinaryLayer__m_onChangeEvent_1__pO(ByVal this_ As LongInt, ByVal p_layerManagerEvent As LongInt) As LongInt
+Function AllBinaryLayer__m_onChangeEvent_1__pO__xViewPositionEvent(ByVal this_ As LongInt, ByVal p_layerManagerEvent As LongInt) As LongInt
     Dim l_layerManagerEvent As LongInt = p_layerManagerEvent
     Return 0
 End Function
-Function AllBinaryLayer__m_paintThreed_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function AllBinaryLayer__m_paintThreed_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Return 0
 End Function
@@ -215,7 +215,7 @@ Function AllBinaryLayer__m_getViewPosition_0(ByVal this_ As LongInt) As LongInt
     Return AllBinaryLayer__uget_viewPosition(this_)
     Return 0
 End Function
-Function AllBinaryLayer__m_setViewPosition_1__pO(ByVal this_ As LongInt, ByVal p_viewPosition As LongInt) As LongInt
+Function AllBinaryLayer__m_setViewPosition_1__pO__xViewPositionBase(ByVal this_ As LongInt, ByVal p_viewPosition As LongInt) As LongInt
     Dim l_viewPosition As LongInt = p_viewPosition
     AllBinaryLayer__uset_viewPosition(this_, l_viewPosition)
     Return 0
@@ -252,7 +252,7 @@ Function AllBinaryLayer__m_getMultiPlayerType_0(ByVal this_ As LongInt) As LongI
     Return ((-1))
     Return 0
 End Function
-Function AllBinaryLayer__m_toStringAppend_1__pO(ByVal this_ As LongInt, ByVal p_stringBuffer As LongInt) As LongInt
+Function AllBinaryLayer__m_toStringAppend_1__pO__xStringMaker(ByVal this_ As LongInt, ByVal p_stringBuffer As LongInt) As LongInt
     Dim l_stringBuffer As LongInt = p_stringBuffer
     Dim l_commonSeps As LongInt = CommonSeps__s_getInstance_0()
     If (jexc <> 0) Then
@@ -349,7 +349,7 @@ Function AllBinaryLayer__m_toString_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_toStringAppend_1__hO(this_, l_stringBuffer)
+    jm_toStringAppend_1__hO__xStringMaker(this_, l_stringBuffer)
     If (jexc <> 0) Then
         Return 0
     End If

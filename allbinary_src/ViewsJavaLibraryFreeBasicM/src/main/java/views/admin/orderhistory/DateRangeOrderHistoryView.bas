@@ -150,7 +150,7 @@ Function DateRangeOrderHistoryView__m_getFormData_0(ByVal this_ As LongInt) As L
     Return 0
 End Function
 Function DateRangeOrderHistoryView__m_addDomNodeInterfaces_0(ByVal this_ As LongInt) As LongInt
-    jm_addDomNodeInterface_1__hO(this_, this_)
+    jm_addDomNodeInterface_1__hO__xDomNodeInterface(this_, this_)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -184,7 +184,7 @@ Function DateRangeOrderHistoryView__m_view_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function DateRangeOrderHistoryView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function DateRangeOrderHistoryView__m_toXmlNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Do
         If jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) Then
@@ -238,12 +238,12 @@ Function DateRangeOrderHistoryView__m_toXmlNode_1__pO(ByVal this_ As LongInt, By
             End If
             Scope
                 Dim l_index As LongInt = 0
-                Dim jfirst_N77399 As Boolean = True
+                Dim jfirst_N78527 As Boolean = True
                 Do
-                    If (Not jfirst_N77399) Then
+                    If (Not jfirst_N78527) Then
                         l_index = ji((l_index + 1))
                     End If
-                    jfirst_N77399 = False
+                    jfirst_N78527 = False
                     If (Not jt(jb((l_index < l_size)))) Then
                         Exit Do
                     End If
@@ -251,7 +251,7 @@ Function DateRangeOrderHistoryView__m_toXmlNode_1__pO(ByVal this_ As LongInt, By
                     If (jexc <> 0) Then
                         Exit Do
                     End If
-                    jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_orderHistory, l_document))
+                    jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_orderHistory, l_document))
                     If (jexc <> 0) Then
                         Exit Do
                     End If
@@ -278,12 +278,12 @@ Function DateRangeOrderHistoryView__m_toXmlNode_1__pO(ByVal this_ As LongInt, By
             End If
             Scope
                 Dim l_index As LongInt = 0
-                Dim jfirst_N77901 As Boolean = True
+                Dim jfirst_N79029 As Boolean = True
                 Do
-                    If (Not jfirst_N77901) Then
+                    If (Not jfirst_N79029) Then
                         l_index = ji((l_index + 1))
                     End If
-                    jfirst_N77901 = False
+                    jfirst_N79029 = False
                     If (Not jt(jb((l_index < l_size)))) Then
                         Exit Do
                     End If
@@ -291,7 +291,7 @@ Function DateRangeOrderHistoryView__m_toXmlNode_1__pO(ByVal this_ As LongInt, By
                     If (jexc <> 0) Then
                         Exit Do
                     End If
-                    jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_orderHistory, l_document))
+                    jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_orderHistory, l_document))
                     If (jexc <> 0) Then
                         Exit Do
                     End If
@@ -318,12 +318,12 @@ Function DateRangeOrderHistoryView__m_toXmlNode_1__pO(ByVal this_ As LongInt, By
             End If
             Scope
                 Dim l_index As LongInt = 0
-                Dim jfirst_N78399 As Boolean = True
+                Dim jfirst_N79527 As Boolean = True
                 Do
-                    If (Not jfirst_N78399) Then
+                    If (Not jfirst_N79527) Then
                         l_index = ji((l_index + 1))
                     End If
-                    jfirst_N78399 = False
+                    jfirst_N79527 = False
                     If (Not jt(jb((l_index < l_size)))) Then
                         Exit Do
                     End If
@@ -331,7 +331,7 @@ Function DateRangeOrderHistoryView__m_toXmlNode_1__pO(ByVal this_ As LongInt, By
                     If (jexc <> 0) Then
                         Exit Do
                     End If
-                    jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_orderHistory, l_document))
+                    jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_orderHistory, l_document))
                     If (jexc <> 0) Then
                         Exit Do
                     End If
@@ -358,12 +358,12 @@ Function DateRangeOrderHistoryView__m_toXmlNode_1__pO(ByVal this_ As LongInt, By
             End If
             Scope
                 Dim l_index As LongInt = 0
-                Dim jfirst_N78897 As Boolean = True
+                Dim jfirst_N80025 As Boolean = True
                 Do
-                    If (Not jfirst_N78897) Then
+                    If (Not jfirst_N80025) Then
                         l_index = ji((l_index + 1))
                     End If
-                    jfirst_N78897 = False
+                    jfirst_N80025 = False
                     If (Not jt(jb((l_index < l_size)))) Then
                         Exit Do
                     End If
@@ -371,7 +371,7 @@ Function DateRangeOrderHistoryView__m_toXmlNode_1__pO(ByVal this_ As LongInt, By
                     If (jexc <> 0) Then
                         Exit Do
                     End If
-                    jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_orderHistory, l_document))
+                    jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_orderHistory, l_document))
                     If (jexc <> 0) Then
                         Exit Do
                     End If
@@ -398,12 +398,12 @@ Function DateRangeOrderHistoryView__m_toXmlNode_1__pO(ByVal this_ As LongInt, By
             End If
             Scope
                 Dim l_index As LongInt = 0
-                Dim jfirst_N79395 As Boolean = True
+                Dim jfirst_N80523 As Boolean = True
                 Do
-                    If (Not jfirst_N79395) Then
+                    If (Not jfirst_N80523) Then
                         l_index = ji((l_index + 1))
                     End If
-                    jfirst_N79395 = False
+                    jfirst_N80523 = False
                     If (Not jt(jb((l_index < l_size)))) Then
                         Exit Do
                     End If
@@ -411,7 +411,7 @@ Function DateRangeOrderHistoryView__m_toXmlNode_1__pO(ByVal this_ As LongInt, By
                     If (jexc <> 0) Then
                         Exit Do
                     End If
-                    jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_orderHistory, l_document))
+                    jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_orderHistory, l_document))
                     If (jexc <> 0) Then
                         Exit Do
                     End If
@@ -421,23 +421,23 @@ Function DateRangeOrderHistoryView__m_toXmlNode_1__pO(ByVal this_ As LongInt, By
                 Exit Do
             End If
         End If
-        jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, OrderHistoryData__sget_PREPROCESSINGNAME(), OrderHistoryData__sget_PREPROCESSING()))
+        jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, OrderHistoryData__sget_PREPROCESSINGNAME(), OrderHistoryData__sget_PREPROCESSING()))
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, OrderHistoryData__sget_PROCESSINGNAME(), OrderHistoryData__sget_PROCESSING()))
+        jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, OrderHistoryData__sget_PROCESSINGNAME(), OrderHistoryData__sget_PROCESSING()))
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, OrderHistoryData__sget_CANCELLEDNAME(), OrderHistoryData__sget_CANCELLED()))
+        jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, OrderHistoryData__sget_CANCELLEDNAME(), OrderHistoryData__sget_CANCELLED()))
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, OrderHistoryData__sget_PARTIALLYSHIPPEDNAME(), OrderHistoryData__sget_PARTIALLYSHIPPED()))
+        jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, OrderHistoryData__sget_PARTIALLYSHIPPEDNAME(), OrderHistoryData__sget_PARTIALLYSHIPPED()))
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, OrderHistoryData__sget_SHIPPEDNAME(), OrderHistoryData__sget_SHIPPED()))
+        jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, OrderHistoryData__sget_SHIPPEDNAME(), OrderHistoryData__sget_SHIPPED()))
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -532,7 +532,7 @@ Function DateRangeOrderHistoryView__m_isValid_0(ByVal this_ As LongInt) As LongI
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                jm_setCalendar_5__hOSSSS(TimeUtil__s_getInstance_0(), l_calendar, DateRangeOrderHistoryView__uget_fromYear(this_), DateRangeOrderHistoryView__uget_fromMonth(this_), DateRangeOrderHistoryView__uget_fromDay(this_), DateRangeOrderHistoryView__uget_fromHour(this_))
+                jm_setCalendar_5__hOSSSS__xCalendar_String_String_String_String(TimeUtil__s_getInstance_0(), l_calendar, DateRangeOrderHistoryView__uget_fromYear(this_), DateRangeOrderHistoryView__uget_fromMonth(this_), DateRangeOrderHistoryView__uget_fromDay(this_), DateRangeOrderHistoryView__uget_fromHour(this_))
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -540,7 +540,7 @@ Function DateRangeOrderHistoryView__m_isValid_0(ByVal this_ As LongInt) As LongI
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                jm_setCalendar_5__hOSSSS(TimeUtil__s_getInstance_0(), l_calendar, DateRangeOrderHistoryView__uget_toYear(this_), DateRangeOrderHistoryView__uget_toMonth(this_), DateRangeOrderHistoryView__uget_toDay(this_), DateRangeOrderHistoryView__uget_toHour(this_))
+                jm_setCalendar_5__hOSSSS__xCalendar_String_String_String_String(TimeUtil__s_getInstance_0(), l_calendar, DateRangeOrderHistoryView__uget_toYear(this_), DateRangeOrderHistoryView__uget_toMonth(this_), DateRangeOrderHistoryView__uget_toDay(this_), DateRangeOrderHistoryView__uget_toHour(this_))
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -609,7 +609,7 @@ Function DateRangeOrderHistoryView__m_toValidationInfoDoc_0(ByVal this_ As LongI
     Return 0
     Return 0
 End Function
-Function DateRangeOrderHistoryView__m_toValidationInfoNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function DateRangeOrderHistoryView__m_toValidationInfoNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Return 0
     Return 0

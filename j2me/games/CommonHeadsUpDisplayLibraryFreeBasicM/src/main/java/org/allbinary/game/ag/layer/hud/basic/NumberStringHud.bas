@@ -72,17 +72,17 @@ Function NumberStringHud__new_6(ByVal p_prependString As LongInt, ByVal p_max As
     End If
     Return this_
 End Function
-Function NumberStringHud__m_updateMeasurement_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function NumberStringHud__m_updateMeasurement_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_font As LongInt = jm_getFont_0(l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If
-    NumberStringHud__uset_offset(this_, ji((jm_stringWidth_1__hS(l_font, NumberStringHud__uget_prependString(this_)) + MyFontProcessor__s_defaultCharWidth_1__hO(l_font))))
+    NumberStringHud__uset_offset(this_, ji((jm_stringWidth_1__hS(l_font, NumberStringHud__uget_prependString(this_)) + MyFontProcessor__s_defaultCharWidth_1__hO__xFont(l_font))))
     If (jexc <> 0) Then
         Return 0
     End If
-    BasicHud__m_updateMeasurement_1__hO(this_, l_graphics)
+    BasicHud__m_updateMeasurement_1__hO__xGraphics(this_, l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -124,7 +124,7 @@ Function NumberStringHud__m_reduce_1__pI(ByVal this_ As LongInt, ByVal p_value A
     End If
     Return 0
 End Function
-Function NumberStringHud__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function NumberStringHud__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     BasicHud__m_paintDX_8__hOAIIAIII(this_, l_graphics, NumberStringHud__uget_PREPEND_STRING(this_), 0, jr_alen(NumberStringHud__uget_PREPEND_STRING(this_)), NumberStringHud__uget_valueString(this_), 0, NumberStringHud__uget_valueTotalDigits(this_), NumberStringHud__uget_offset(this_))
     If (jexc <> 0) Then
@@ -132,11 +132,11 @@ Function NumberStringHud__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics
     End If
     Return 0
 End Function
-Function NumberStringHud__m_paintXY_3__pOII(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
+Function NumberStringHud__m_paintXY_3__pOII__xGraphics_int_int(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_x As LongInt = p_x
     Dim l_y As LongInt = p_y
-    jm_process_1__hO(NumberStringHud__uget_myFontProcessor(this_), l_graphics)
+    jm_process_1__hO__xGraphics(NumberStringHud__uget_myFontProcessor(this_), l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -148,17 +148,17 @@ Function NumberStringHud__m_paintXY_3__pOII(ByVal this_ As LongInt, ByVal p_grap
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_drawChars_6__hAIIIII(l_graphics, l_charArray, 0, l_len, l_x, l_y, 0)
+    jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int(l_graphics, l_charArray, 0, l_len, l_x, l_y, 0)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_drawChars_6__hAIIIII(l_graphics, l_charArray2, 0, l_len2, ji((l_x - NumberStringHud__uget_offset(this_))), l_y, 0)
+    jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int(l_graphics, l_charArray2, 0, l_len2, ji((l_x - NumberStringHud__uget_offset(this_))), l_y, 0)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function NumberStringHud__m_paintThreed_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function NumberStringHud__m_paintThreed_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Return 0
 End Function

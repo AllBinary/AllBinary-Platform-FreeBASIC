@@ -43,7 +43,7 @@ Function TiledLayerFactory__new_0() As LongInt
     End If
     Return this_
 End Function
-Function TiledLayerFactory__m_getInstance_1__pO(ByVal this_ As LongInt, ByVal p_raceTrackData As LongInt) As LongInt
+Function TiledLayerFactory__m_getInstance_1__pO__xRaceTrackData(ByVal this_ As LongInt, ByVal p_raceTrackData As LongInt) As LongInt
     Dim l_raceTrackData As LongInt = p_raceTrackData
     Dim l_mapArray As LongInt = jm_getMapArray_0(l_raceTrackData)
     If (jexc <> 0) Then
@@ -52,7 +52,7 @@ Function TiledLayerFactory__m_getInstance_1__pO(ByVal this_ As LongInt, ByVal p_
     Return TiledLayer__new_5(jr_alen(jr_aget(l_mapArray, 0)), jr_alen(l_mapArray), jm_getTileSetImage_0(l_raceTrackData), jm_getCellWidth_0(l_raceTrackData), jm_getCellHeight_0(l_raceTrackData))
     Return 0
 End Function
-Function TiledLayerFactory__m_getMiniInstance_1__pO(ByVal this_ As LongInt, ByVal p_raceTrackData As LongInt) As LongInt
+Function TiledLayerFactory__m_getMiniInstance_1__pO__xRaceTrackData(ByVal this_ As LongInt, ByVal p_raceTrackData As LongInt) As LongInt
     Dim l_raceTrackData As LongInt = p_raceTrackData
     Dim l_mapArray As LongInt = jm_getMapArray_0(l_raceTrackData)
     If (jexc <> 0) Then

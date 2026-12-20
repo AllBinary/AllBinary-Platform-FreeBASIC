@@ -80,7 +80,7 @@ Function PreLogUtil__s_putOE_4__pSOSO(ByVal p_specialMessage As LongInt, ByVal p
     If jt(jb((l_actualClassName <> 0))) Then
         l_className = l_actualClassName
     End If
-    Dim l_message As LongInt = jm_get_4__hSSSO(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception)
+    Dim l_message As LongInt = jm_get_4__hSSSO__xString_String_String_Any(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -107,7 +107,7 @@ Function PreLogUtil__s_putSE_4__pSSSO(ByVal p_specialMessage As LongInt, ByVal p
     Dim l_className As LongInt = p_className
     Dim l_functionName As LongInt = p_functionName
     Dim l_exception As LongInt = p_exception
-    Dim l_message As LongInt = jm_get_4__hSSSO(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception)
+    Dim l_message As LongInt = jm_get_4__hSSSO__xString_String_String_Any(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception)
     If (jexc <> 0) Then
         Return 0
     End If

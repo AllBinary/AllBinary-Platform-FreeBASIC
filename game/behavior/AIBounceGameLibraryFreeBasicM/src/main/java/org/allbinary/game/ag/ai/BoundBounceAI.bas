@@ -55,7 +55,7 @@ Function BoundBounceAI__new_4(ByVal p_ownerLayerInterface As LongInt, ByVal p_ga
     End If
     Return this_
 End Function
-Function BoundBounceAI__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function BoundBounceAI__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_rectange As LongInt = jm_getRectangleP_0(BoundBounceAI__uget_layerBounds(this_))
     If (jexc <> 0) Then
@@ -67,7 +67,7 @@ Function BoundBounceAI__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics A
     End If
     Return 0
 End Function
-Function BoundBounceAI__m_processAI_1__pO(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt) As LongInt
+Function BoundBounceAI__m_processAI_1__pO__xAllBinaryLayerManager(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt) As LongInt
     Dim l_allBinaryLayerManager As LongInt = p_allBinaryLayerManager
     jm_visit_1__hO(BoundBounceAI__uget_layerBounds(this_), BoundBounceAI__uget_boundsVisitorInterface(this_))
     If (jexc <> 0) Then

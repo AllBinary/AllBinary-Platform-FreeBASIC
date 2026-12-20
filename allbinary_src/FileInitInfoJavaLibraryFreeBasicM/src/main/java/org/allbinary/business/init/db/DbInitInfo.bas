@@ -102,7 +102,7 @@ Function DbInitInfo__m_write_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_create_1__hO(DbInitInfo__uget_directory(this_), l_PATH)
+    jm_create_1__hO__xAbPath(DbInitInfo__uget_directory(this_), l_PATH)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -111,7 +111,7 @@ Function DbInitInfo__m_write_0(ByVal this_ As LongInt) As LongInt
         Return 0
     End If
     Do
-        Dim l_newFile As LongInt = AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH)
+        Dim l_newFile As LongInt = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_FILEABPATH)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -119,7 +119,7 @@ Function DbInitInfo__m_write_0(ByVal this_ As LongInt) As LongInt
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_dataOutputStream As LongInt = jm_getInstanceForAbFile_1__hO(DataOutputStreamFactory__s_getInstance_0(), l_newFile)
+        Dim l_dataOutputStream As LongInt = jm_getInstanceForAbFile_1__hO__xAbFile(DataOutputStreamFactory__s_getInstance_0(), l_newFile)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -152,31 +152,31 @@ Function DbInitInfo__m_write_0(ByVal this_ As LongInt) As LongInt
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA(l_cryptedJdbcDriver))
+            jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA__xbyteA(l_cryptedJdbcDriver))
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA(l_cryptedName))
+            jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA__xbyteA(l_cryptedName))
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA(l_cryptedUserName))
+            jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA__xbyteA(l_cryptedUserName))
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA(l_cryptedPassword))
+            jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA__xbyteA(l_cryptedPassword))
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA(l_cryptedSchema))
+            jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA__xbyteA(l_cryptedSchema))
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA(l_cryptedServer))
+            jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA__xbyteA(l_cryptedServer))
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA(l_cryptedPort))
+            jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA__xbyteA(l_cryptedPort))
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -186,7 +186,7 @@ Function DbInitInfo__m_write_0(ByVal this_ As LongInt) As LongInt
         Scope
             Dim jsave_N73701 As LongInt = jexc
             jexc = 0
-            jm_close_1__hO(StreamUtil__s_getInstance_0(), l_dataOutputStream)
+            jm_close_1__hO__xAbDataOutputStream(StreamUtil__s_getInstance_0(), l_dataOutputStream)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -220,12 +220,12 @@ Function DbInitInfo__m_load_0(ByVal this_ As LongInt) As LongInt
         Return 0
     End If
     Do
-        Dim l_file As LongInt = AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH)
+        Dim l_file As LongInt = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_FILEABPATH)
         If (jexc <> 0) Then
             Exit Do
         End If
         If jt(jm_isFile_0(l_file)) Then
-            Dim l_iFile As LongInt = AbFileInputStream__s_createFromAbFile_1__hO(l_file)
+            Dim l_iFile As LongInt = AbFileInputStream__s_createFromAbFile_1__hO__xAbFile(l_file)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -299,7 +299,7 @@ Function DbInitInfo__m_load_0(ByVal this_ As LongInt) As LongInt
             Scope
                 Dim jsave_N75381 As LongInt = jexc
                 jexc = 0
-                jm_close_1__hO(StreamUtil__s_getInstance_0(), l_iData)
+                jm_close_1__hO__xAbDataInputStream(StreamUtil__s_getInstance_0(), l_iData)
                 If (jexc <> 0) Then
                     Exit Do
                 End If

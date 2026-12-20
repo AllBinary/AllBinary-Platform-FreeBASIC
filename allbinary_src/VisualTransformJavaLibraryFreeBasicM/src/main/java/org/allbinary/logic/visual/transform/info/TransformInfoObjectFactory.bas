@@ -65,7 +65,7 @@ Function TransformInfoObjectFactory__new_0() As LongInt
     End If
     Return this_
 End Function
-Function TransformInfoObjectFactory__m_getInstance_2__pOO(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_transformInfoInterface As LongInt) As LongInt
+Function TransformInfoObjectFactory__m_getInstance_2__pOO__xAbeClientInformationInterface_TransformInfoInterface(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt, ByVal p_transformInfoInterface As LongInt) As LongInt
     Dim l_abeClientInformation As LongInt = p_abeClientInformation
     Dim l_transformInfoInterface As LongInt = p_transformInfoInterface
     Do
@@ -95,7 +95,7 @@ Function TransformInfoObjectFactory__m_getInstance_2__pOO(ByVal this_ As LongInt
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_anyType As LongInt = jm_getInstance_4__hOSAA(AbeFactory__s_getInstance_0(), l_abeClientInformation, jm_getObjectFile_0(l_transformInfoInterface), l_classes, l_params)
+        Dim l_anyType As LongInt = jm_getInstance_4__hOSAA__xAbeClientInformationInterface_String_ClassA_AnyA(AbeFactory__s_getInstance_0(), l_abeClientInformation, jm_getObjectFile_0(l_transformInfoInterface), l_classes, l_params)
         If (jexc <> 0) Then
             Exit Do
         End If

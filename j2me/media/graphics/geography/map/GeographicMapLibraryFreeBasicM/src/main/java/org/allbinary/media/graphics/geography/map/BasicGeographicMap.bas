@@ -75,7 +75,7 @@ Function BasicGeographicMap__new_9(ByVal p_id As LongInt, ByVal p_name As LongIn
     End If
     Return this_
 End Function
-Function BasicGeographicMap__m_getCellPosition_2__pIO(ByVal this_ As LongInt, ByVal p_direction As LongInt, ByVal p_oldGeographicMapCellPosition As LongInt) As LongInt
+Function BasicGeographicMap__m_getCellPosition_2__pIO__xint_GeographicMapCellPosition(ByVal this_ As LongInt, ByVal p_direction As LongInt, ByVal p_oldGeographicMapCellPosition As LongInt) As LongInt
     Dim l_direction As LongInt = p_direction
     Dim l_oldGeographicMapCellPosition As LongInt = p_oldGeographicMapCellPosition
     Dim jcont_N69613 As Boolean = False
@@ -102,7 +102,7 @@ Function BasicGeographicMap__m_getCellPosition_2__pIO(ByVal this_ As LongInt, By
     End If
     Return 0
 End Function
-Function BasicGeographicMap__m_getCellPositionNoThrow_2__pIO(ByVal this_ As LongInt, ByVal p_direction As LongInt, ByVal p_oldGeographicMapCellPosition As LongInt) As LongInt
+Function BasicGeographicMap__m_getCellPositionNoThrow_2__pIO__xint_GeographicMapCellPosition(ByVal this_ As LongInt, ByVal p_direction As LongInt, ByVal p_oldGeographicMapCellPosition As LongInt) As LongInt
     Dim l_direction As LongInt = p_direction
     Dim l_oldGeographicMapCellPosition As LongInt = p_oldGeographicMapCellPosition
     Dim jcont_N70084 As Boolean = False
@@ -142,7 +142,7 @@ Function BasicGeographicMap__m_getCellPositionNoThrow_2__pIO(ByVal this_ As Long
     End If
     Return 0
 End Function
-Function BasicGeographicMap__m_isOfFourDirections_2__pOO(ByVal this_ As LongInt, ByVal p_oldGeographicMapCellPosition As LongInt, ByVal p_newGeographicMapCellPosition As LongInt) As LongInt
+Function BasicGeographicMap__m_isOfFourDirections_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition(ByVal this_ As LongInt, ByVal p_oldGeographicMapCellPosition As LongInt, ByVal p_newGeographicMapCellPosition As LongInt) As LongInt
     Dim l_oldGeographicMapCellPosition As LongInt = p_oldGeographicMapCellPosition
     Dim l_newGeographicMapCellPosition As LongInt = p_newGeographicMapCellPosition
     Scope
@@ -156,7 +156,7 @@ Function BasicGeographicMap__m_isOfFourDirections_2__pOO(ByVal this_ As LongInt,
             If (Not jt(jb((l_index < 4)))) Then
                 Exit Do
             End If
-            If jt(jb((l_newGeographicMapCellPosition = jm_getCellPositionNoThrow_2__hIO(this_, l_index, l_oldGeographicMapCellPosition)))) Then
+            If jt(jb((l_newGeographicMapCellPosition = jm_getCellPositionNoThrow_2__hIO__xint_GeographicMapCellPosition(this_, l_index, l_oldGeographicMapCellPosition)))) Then
                 Return 1
             End If
         Loop
@@ -218,7 +218,7 @@ Function BasicGeographicMap__m_getCellPositionAtXYNoThrow_2__pII(ByVal this_ As 
     End If
     Return 0
 End Function
-Function BasicGeographicMap__m_isOnMap_1__pO(ByVal this_ As LongInt, ByVal p_geographicMapCellPosition As LongInt) As LongInt
+Function BasicGeographicMap__m_isOnMap_1__pO__xGeographicMapCellPosition(ByVal this_ As LongInt, ByVal p_geographicMapCellPosition As LongInt) As LongInt
     Dim l_geographicMapCellPosition As LongInt = p_geographicMapCellPosition
     Dim l_allBinaryTiledLayer As LongInt = jm_getAllBinaryTiledLayer_0(this_)
     If (jexc <> 0) Then
@@ -239,7 +239,7 @@ Function BasicGeographicMap__m_isOnMap_1__pO(ByVal this_ As LongInt, ByVal p_geo
     End If
     Return 0
 End Function
-Function BasicGeographicMap__m_getCellPositionAtNoThrow_5__pIIIIO(ByVal this_ As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt, ByVal p_x2 As LongInt, ByVal p_y2 As LongInt, ByVal p_geographicMapCellPositionList As LongInt) As LongInt
+Function BasicGeographicMap__m_getCellPositionAtNoThrow_5__pIIIIO__xint_int_int_int_BasicArrayList(ByVal this_ As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt, ByVal p_x2 As LongInt, ByVal p_y2 As LongInt, ByVal p_geographicMapCellPositionList As LongInt) As LongInt
     Dim l_x As LongInt = p_x
     Dim l_y As LongInt = p_y
     Dim l_x2 As LongInt = p_x2
@@ -310,7 +310,7 @@ Function BasicGeographicMap__m_getCellPositionAtNoThrow_5__pIIIIO(ByVal this_ As
     Return l_geographicMapCellPositionList
     Return 0
 End Function
-Function BasicGeographicMap__m_getCellPositionsAt_3__pOAA(ByVal this_ As LongInt, ByVal p_layer As LongInt, ByVal p_currentCellPositionArray As LongInt, ByVal p_cellPositionArray As LongInt) As LongInt
+Function BasicGeographicMap__m_getCellPositionsAt_3__pOAA__xLayer_GeographicMapCellPositionAA_GeographicMapCellPositionAA(ByVal this_ As LongInt, ByVal p_layer As LongInt, ByVal p_currentCellPositionArray As LongInt, ByVal p_cellPositionArray As LongInt) As LongInt
     Dim l_layer As LongInt = p_layer
     Dim l_currentCellPositionArray As LongInt = p_currentCellPositionArray
     Dim l_cellPositionArray As LongInt = p_cellPositionArray
@@ -379,7 +379,7 @@ Function BasicGeographicMap__m_getCellTypeAtXY_2__pII(ByVal this_ As LongInt, By
     If (jexc <> 0) Then
         Return 0
     End If
-    Return jm_getCellTypeAt_1__hO(this_, l_cellPosition)
+    Return jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(this_, l_cellPosition)
     Return 0
 End Function
 Function BasicGeographicMap__m_getGeographicMapCellPositionFactory_0(ByVal this_ As LongInt) As LongInt
@@ -418,9 +418,9 @@ Function BasicGeographicMap__m_getCellTypeFromMapCellTypeInt_1__pI(ByVal this_ A
     Return SimpleGeographicMap__m_getCellTypeFromMapCellTypeInt_1__hI(this_, l_cellTypeId)
     Return 0
 End Function
-Function BasicGeographicMap__m_getCellTypeAt_1__pO(ByVal this_ As LongInt, ByVal p_cellPosition As LongInt) As LongInt
+Function BasicGeographicMap__m_getCellTypeAt_1__pO__xGeographicMapCellPosition(ByVal this_ As LongInt, ByVal p_cellPosition As LongInt) As LongInt
     Dim l_cellPosition As LongInt = p_cellPosition
-    Return SimpleGeographicMap__m_getCellTypeAt_1__hO(this_, l_cellPosition)
+    Return SimpleGeographicMap__m_getCellTypeAt_1__hO__xGeographicMapCellPosition(this_, l_cellPosition)
     Return 0
 End Function
 Function BasicGeographicMap__m_getForegroundBasicColor_0(ByVal this_ As LongInt) As LongInt

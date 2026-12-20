@@ -52,7 +52,7 @@ Function JTreeInterfaceFactory__s_getInstance_0() As LongInt
     Return JTreeInterfaceFactory__sget_instance()
     Return 0
 End Function
-Function JTreeInterfaceFactory__m_set_1__pO(ByVal this_ As LongInt, ByVal p_jTreeInterface As LongInt) As LongInt
+Function JTreeInterfaceFactory__m_set_1__pO__xJTreeInterface(ByVal this_ As LongInt, ByVal p_jTreeInterface As LongInt) As LongInt
     Dim l_jTreeInterface As LongInt = p_jTreeInterface
     JTreeInterfaceFactory__uset_jTreeInterface(this_, l_jTreeInterface)
     Return 0

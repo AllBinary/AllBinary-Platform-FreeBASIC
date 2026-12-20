@@ -44,10 +44,10 @@ Function FrictionProperties__new_0() As LongInt
     End If
     Return this_
 End Function
-Function FrictionProperties__m_friction_2__pOI(ByVal this_ As LongInt, ByVal p_velocityProperties As LongInt, ByVal p_nominator As LongInt) As LongInt
+Function FrictionProperties__m_friction_2__pOI__xVelocityProperties_int(ByVal this_ As LongInt, ByVal p_velocityProperties As LongInt, ByVal p_nominator As LongInt) As LongInt
     Dim l_velocityProperties As LongInt = p_velocityProperties
     Dim l_nominator As LongInt = p_nominator
-    jm_reduce_3__hOII(DragVelocityBehavior__sget_instance(), l_velocityProperties, l_nominator, FrictionData__s_getFrictionDenominator_0())
+    jm_reduce_3__hOII__xVelocityProperties_int_int(DragVelocityBehavior__sget_instance(), l_velocityProperties, l_nominator, FrictionData__s_getFrictionDenominator_0())
     If (jexc <> 0) Then
         Return 0
     End If

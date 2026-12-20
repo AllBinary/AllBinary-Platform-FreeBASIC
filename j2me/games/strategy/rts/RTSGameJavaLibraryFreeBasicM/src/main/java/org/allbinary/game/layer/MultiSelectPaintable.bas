@@ -65,9 +65,9 @@ Function MultiSelectPaintable__new_0() As LongInt
     End If
     Return this_
 End Function
-Function MultiSelectPaintable__m_updateMeasurement_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function MultiSelectPaintable__m_updateMeasurement_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
-    SelectionHudPaintable__m_updateMeasurement_1__hO(this_, l_graphics)
+    SelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics(this_, l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -85,7 +85,7 @@ Function MultiSelectPaintable__m_updateMeasurement_1__pO(ByVal this_ As LongInt,
     End If
     Return 0
 End Function
-Function MultiSelectPaintable__m_update_1__pO(ByVal this_ As LongInt, ByVal p_list As LongInt) As LongInt
+Function MultiSelectPaintable__m_update_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_list As LongInt) As LongInt
     Dim l_list As LongInt = p_list
     jm_clear_0(this_)
     If (jexc <> 0) Then
@@ -101,12 +101,12 @@ Function MultiSelectPaintable__m_update_1__pO(ByVal this_ As LongInt, ByVal p_li
     End If
     Scope
         Dim l_index As LongInt = ji((jm_size_0(l_list) - 1))
-        Dim jfirst_N77804 As Boolean = True
+        Dim jfirst_N77819 As Boolean = True
         Do
-            If (Not jfirst_N77804) Then
+            If (Not jfirst_N77819) Then
                 l_index = ji((l_index - 1))
             End If
-            jfirst_N77804 = False
+            jfirst_N77819 = False
             If (Not jt(jb((l_index >= 0)))) Then
                 Exit Do
             End If
@@ -135,12 +135,12 @@ Function MultiSelectPaintable__m_update_1__pO(ByVal this_ As LongInt, ByVal p_li
     End If
     Scope
         Dim l_index As LongInt = ji((jm_size_0(MultiSelectPaintable__uget_rootNameList(this_)) - 1))
-        Dim jfirst_N78161 As Boolean = True
+        Dim jfirst_N78176 As Boolean = True
         Do
-            If (Not jfirst_N78161) Then
+            If (Not jfirst_N78176) Then
                 l_index = ji((l_index - 1))
             End If
-            jfirst_N78161 = False
+            jfirst_N78176 = False
             If (Not jt(jb((l_index >= 0)))) Then
                 Exit Do
             End If
@@ -176,7 +176,7 @@ Function MultiSelectPaintable__m_clear_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function MultiSelectPaintable__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function MultiSelectPaintable__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     jm_setColor_1__hI(l_graphics, MultiSelectPaintable__uget_backgroundColor(this_))
     If (jexc <> 0) Then

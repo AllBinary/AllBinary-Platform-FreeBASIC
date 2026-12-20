@@ -104,7 +104,7 @@ Function ImageArraySpecialAnimation__m_isComplete_0(ByVal this_ As LongInt) As L
     End If
     Return 0
 End Function
-Function ImageArraySpecialAnimation__m_paintXY_3__pOII(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
+Function ImageArraySpecialAnimation__m_paintXY_3__pOII__xGraphics_int_int(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_x As LongInt = p_x
     Dim l_y As LongInt = p_y
@@ -113,7 +113,7 @@ Function ImageArraySpecialAnimation__m_paintXY_3__pOII(ByVal this_ As LongInt, B
         Return 0
     End If
     l_y = 5
-    ImageArrayAnimation__m_paintXY_3__hOII(this_, l_graphics, l_x, l_y)
+    ImageArrayAnimation__m_paintXY_3__hOII__xGraphics_int_int(this_, l_graphics, l_x, l_y)
     If (jexc <> 0) Then
         Return 0
     End If

@@ -89,16 +89,16 @@ Function AbFileSystem__m_readAsString_1__pS(ByVal this_ As LongInt, ByVal p_file
     If (jexc <> 0) Then
         Return 0
     End If
-    Return jm_readAsString_2__hSA(this_, l_fileName, l_bytes)
+    Return jm_readAsString_2__hSA__xString_byteA(this_, l_fileName, l_bytes)
     Return 0
 End Function
-Function AbFileSystem__m_readAsString_2__pSA(ByVal this_ As LongInt, ByVal p_fileName As LongInt, ByVal p_bytes As LongInt) As LongInt
+Function AbFileSystem__m_readAsString_2__pSA__xString_byteA(ByVal this_ As LongInt, ByVal p_fileName As LongInt, ByVal p_bytes As LongInt) As LongInt
     Dim l_fileName As LongInt = p_fileName
     Dim l_bytes As LongInt = p_bytes
     Return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
     Return 0
 End Function
-Function AbFileSystem__m_close_1__pO(ByVal this_ As LongInt, ByVal p_closeable As LongInt) As LongInt
+Function AbFileSystem__m_close_1__pO__xAny(ByVal this_ As LongInt, ByVal p_closeable As LongInt) As LongInt
     Dim l_closeable As LongInt = p_closeable
     Do
         If jt(jb((l_closeable <> 0))) Then

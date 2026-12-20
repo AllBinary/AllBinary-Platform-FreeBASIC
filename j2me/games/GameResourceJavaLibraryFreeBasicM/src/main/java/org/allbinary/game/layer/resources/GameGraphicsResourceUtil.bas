@@ -124,10 +124,10 @@ Function GameGraphicsResourceUtil__m_getString_0(ByVal this_ As LongInt) As Long
     ElseIf jt(jm_isFeature_1__hU(l_features, jgetf_IMAGE_ROTATION_ON_THE_FLY(l_graphicsFeatureFactory))) Then
         l_graphicsFeature = jgetf_IMAGE_ROTATION_ON_THE_FLY(l_graphicsFeatureFactory)
     End If
-    Return jm_getStringForFeature_1__hO(this_, l_graphicsFeature)
+    Return jm_getStringForFeature_1__hO__xGraphicsFeature(this_, l_graphicsFeature)
     Return 0
 End Function
-Function GameGraphicsResourceUtil__m_getStringForFeature_1__pO(ByVal this_ As LongInt, ByVal p_graphicsFeature As LongInt) As LongInt
+Function GameGraphicsResourceUtil__m_getStringForFeature_1__pO__xGraphicsFeature(ByVal this_ As LongInt, ByVal p_graphicsFeature As LongInt) As LongInt
     Dim l_graphicsFeature As LongInt = p_graphicsFeature
     Dim l_stringBuffer As LongInt = StringMaker__new_0()
     If (jexc <> 0) Then

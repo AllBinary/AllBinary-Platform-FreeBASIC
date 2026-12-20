@@ -38,11 +38,11 @@ Function OrderHistoryTag__init_0(ByVal this_ As LongInt) As LongInt
         Return 0
     End If
     OrderHistoryTag__initFields(this_)
-    jm_setTagHelperFactory_1__hO(this_, OrderHistoryHelperFactory__new_0())
+    jm_setTagHelperFactory_1__hO__xOrderHistoryHelperFactory(this_, OrderHistoryHelperFactory__new_0())
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setTagRequestHelperFactory_1__hO(this_, OrderHistoryRequestHelperFactory__new_0())
+    jm_setTagRequestHelperFactory_1__hO__xOrderHistoryRequestHelperFactory(this_, OrderHistoryRequestHelperFactory__new_0())
     If (jexc <> 0) Then
         Return 0
     End If
@@ -95,12 +95,12 @@ Function OrderHistoryTag__m_setOrderStatus_0(ByVal this_ As LongInt) As LongInt
             If (jexc <> 0) Then
                 Exit Do
             End If
-            Dim l_method As LongInt = jm_getMethod_2__hSA(l_helperClass, jr_str(!"setOrderStatus"), l_methodParams)
+            Dim l_method As LongInt = jm_getMethod_2__hSA__xString_ClassA(l_helperClass, jr_str(!"setOrderStatus"), l_methodParams)
             If (jexc <> 0) Then
                 Exit Do
             End If
             Dim l_methodArgs As LongInt = jr_arrayOfN(1, CLngInt(OrderHistoryTag__uget_status(this_)))
-            Dim l_result As LongInt = jm_invoke_2__hOA(l_method, l_anyType, l_methodArgs)
+            Dim l_result As LongInt = jm_invoke_2__hOA__xAny_AnyA(l_method, l_anyType, l_methodArgs)
             If (jexc <> 0) Then
                 Exit Do
             End If

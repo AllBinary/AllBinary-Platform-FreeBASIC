@@ -108,7 +108,7 @@ Function PersistentInputMapping__m_getDefault_0(ByVal this_ As LongInt) As LongI
     Return InputToGameKeyMapping__s_getNullInstance_0()
     Return 0
 End Function
-Function PersistentInputMapping__m_setDefault_1__pO(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt) As LongInt
+Function PersistentInputMapping__m_setDefault_1__pO__xAbeClientInformationInterface(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt) As LongInt
     Dim l_abeClientInformation As LongInt = p_abeClientInformation
     jm_removeAll_0(jm_getInputMapping_0(this_))
     If (jexc <> 0) Then
@@ -118,25 +118,25 @@ Function PersistentInputMapping__m_setDefault_1__pO(ByVal this_ As LongInt, ByVa
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_save_1__hO(this_, l_abeClientInformation)
+    jm_save_1__hO__xAbeClientInformationInterface(this_, l_abeClientInformation)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function PersistentInputMapping__m_update_1__pO(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt) As LongInt
+Function PersistentInputMapping__m_update_1__pO__xAbeClientInformationInterface(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt) As LongInt
     Dim l_abeClientInformation As LongInt = p_abeClientInformation
-    jm_deleteAll_1__hO(PersistentInputMapping__uget_inputPersistance(this_), l_abeClientInformation)
+    jm_deleteAll_1__hO__xAbeClientInformationInterface(PersistentInputMapping__uget_inputPersistance(this_), l_abeClientInformation)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_save_1__hO(this_, l_abeClientInformation)
+    jm_save_1__hO__xAbeClientInformationInterface(this_, l_abeClientInformation)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function PersistentInputMapping__m_save_1__pO(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt) As LongInt
+Function PersistentInputMapping__m_save_1__pO__xAbeClientInformationInterface(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt) As LongInt
     Dim l_abeClientInformation As LongInt = p_abeClientInformation
     jm_save_2__hOU(PersistentInputMapping__uget_inputPersistance(this_), l_abeClientInformation, jm_getHashtable_0(jm_getInputMapping_0(this_)))
     If (jexc <> 0) Then
@@ -154,14 +154,14 @@ Function PersistentInputMapping__m_save_1__pO(ByVal this_ As LongInt, ByVal p_ab
     End If
     Return 0
 End Function
-Function PersistentInputMapping__m_init_1__pO(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt) As LongInt
+Function PersistentInputMapping__m_init_1__pO__xAbeClientInformationInterface(ByVal this_ As LongInt, ByVal p_abeClientInformation As LongInt) As LongInt
     Dim l_abeClientInformation As LongInt = p_abeClientInformation
     jm_putF_3__hSOS(PersistentInputMapping__uget_logUtil(this_), jgetf_START(PersistentInputMapping__uget_commonStrings(this_)), this_, jgetf_INIT(PersistentInputMapping__uget_commonStrings(this_)))
     If (jexc <> 0) Then
         Return 0
     End If
     Do
-        jm_loadAll_1__hO(PersistentInputMapping__uget_inputPersistance(this_), l_abeClientInformation)
+        jm_loadAll_1__hO__xAbeClientInformationInterface(PersistentInputMapping__uget_inputPersistance(this_), l_abeClientInformation)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -174,15 +174,15 @@ Function PersistentInputMapping__m_init_1__pO(ByVal this_ As LongInt, ByVal p_ab
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_deleteRecoreStore_1__hO(PersistentInputMapping__uget_inputPersistance(this_), l_abeClientInformation)
+        jm_deleteRecoreStore_1__hO__xAbeClientInformationInterface(PersistentInputMapping__uget_inputPersistance(this_), l_abeClientInformation)
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_setDefault_1__hO(this_, l_abeClientInformation)
+        jm_setDefault_1__hO__xAbeClientInformationInterface(this_, l_abeClientInformation)
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_loadAll_1__hO(PersistentInputMapping__uget_inputPersistance(this_), l_abeClientInformation)
+        jm_loadAll_1__hO__xAbeClientInformationInterface(PersistentInputMapping__uget_inputPersistance(this_), l_abeClientInformation)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -205,12 +205,12 @@ Function PersistentInputMapping__m_init_1__pO(ByVal this_ As LongInt, ByVal p_ab
     Dim l_gameActionInput As LongInt = 0
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N72051 As Boolean = True
+        Dim jfirst_N72094 As Boolean = True
         Do
-            If (Not jfirst_N72051) Then
+            If (Not jfirst_N72094) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N72051 = False
+            jfirst_N72094 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -222,17 +222,17 @@ Function PersistentInputMapping__m_init_1__pO(ByVal this_ As LongInt, ByVal p_ab
             If (jexc <> 0) Then
                 Exit Do
             End If
-            Do While jt(jm_hasMoreElements_1__hO(PersistentInputMapping__uget_enumerationUtil(this_), l_enumeration))
-                l_mappedToInput = jm_nextElement_1__hO(PersistentInputMapping__uget_enumerationUtil(this_), l_enumeration)
+            Do While jt(jm_hasMoreElements_1__hO__xEnumeration(PersistentInputMapping__uget_enumerationUtil(this_), l_enumeration))
+                l_mappedToInput = jm_nextElement_1__hO__xEnumeration(PersistentInputMapping__uget_enumerationUtil(this_), l_enumeration)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                l_gameActionInput = jm_get_1__hO(l_hashtable, l_mappedToInput)
+                l_gameActionInput = jm_get_1__hO__xInput(l_hashtable, l_mappedToInput)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
                 l_totalMappedTo = ji((l_totalMappedTo + 1))
-                jm_add_2__hOO(jm_getInputMapping_0(this_), l_gameActionInput, l_mappedToInput)
+                jm_add_2__hOO__xInput_Input(jm_getInputMapping_0(this_), l_gameActionInput, l_mappedToInput)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -271,7 +271,7 @@ Function PersistentInputMapping__m_init_1__pO(ByVal this_ As LongInt, ByVal p_ab
     End If
     Return 0
 End Function
-Function PersistentInputMapping__m_setInputMappingEventListenerInterface_1__pO(ByVal this_ As LongInt, ByVal p_inputMappingEventListenerInterface As LongInt) As LongInt
+Function PersistentInputMapping__m_setInputMappingEventListenerInterface_1__pO__xInputMappingEventListenerInterface(ByVal this_ As LongInt, ByVal p_inputMappingEventListenerInterface As LongInt) As LongInt
     Dim l_inputMappingEventListenerInterface As LongInt = p_inputMappingEventListenerInterface
     PersistentInputMapping__uset_inputMappingEventListenerInterface(this_, l_inputMappingEventListenerInterface)
     Return 0
@@ -284,7 +284,7 @@ Function PersistentInputMapping__m_getInputMapping_0(ByVal this_ As LongInt) As 
     Return PersistentInputMapping__uget_inputMapping(this_)
     Return 0
 End Function
-Function PersistentInputMapping__m_isDelete_1__pO(ByVal this_ As LongInt, ByVal p_input As LongInt) As LongInt
+Function PersistentInputMapping__m_isDelete_1__pO__xInput(ByVal this_ As LongInt, ByVal p_input As LongInt) As LongInt
     Dim l_input As LongInt = p_input
     jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(PersistentInputMapping__uget_commonStrings(this_))))
     If (jexc <> 0) Then
@@ -292,7 +292,7 @@ Function PersistentInputMapping__m_isDelete_1__pO(ByVal this_ As LongInt, ByVal 
     End If
     Return 0
 End Function
-Function PersistentInputMapping__m_isSystemInput_1__pO(ByVal this_ As LongInt, ByVal p_input As LongInt) As LongInt
+Function PersistentInputMapping__m_isSystemInput_1__pO__xInput(ByVal this_ As LongInt, ByVal p_input As LongInt) As LongInt
     Dim l_input As LongInt = p_input
     jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(PersistentInputMapping__uget_commonStrings(this_))))
     If (jexc <> 0) Then

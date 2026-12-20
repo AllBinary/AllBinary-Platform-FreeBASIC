@@ -166,7 +166,7 @@ Function UnitWaypointBehavior2__m_isRunning_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function UnitWaypointBehavior2__m_processTick_1__pO(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt) As LongInt
+Function UnitWaypointBehavior2__m_processTick_1__pO__xAllBinaryLayerManager(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt) As LongInt
     Dim l_allBinaryLayerManager As LongInt = p_allBinaryLayerManager
     If jt(jm_isRunning_0(UnitWaypointBehavior2__uget_waypointPathRunnable(this_))) Then
         If jt(jb((UnitWaypointBehavior2__uget_waypointPathsListP(this_) <> UnitWaypointBehavior2__sget_runningWaypointPathList()))) Then
@@ -180,7 +180,7 @@ Function UnitWaypointBehavior2__m_processTick_1__pO(ByVal this_ As LongInt, ByVa
                     Return 0
                 End If
             ElseIf jt(UnitWaypointBehavior2__uget_waitingOnWaypointPath(this_)) Then
-                jm_setWaypointPath_1__hO(this_, jm_getTargetLayer_0(UnitWaypointBehavior2__uget_waypointPathRunnable(this_)))
+                jm_setWaypointPath_1__hO__xAdvancedRTSGameLayer(this_, jm_getTargetLayer_0(UnitWaypointBehavior2__uget_waypointPathRunnable(this_)))
                 If (jexc <> 0) Then
                     Return 0
                 End If
@@ -224,7 +224,7 @@ Function UnitWaypointBehavior2__m_processTick_1__pO(ByVal this_ As LongInt, ByVa
     End If
     Return 0
 End Function
-Function UnitWaypointBehavior2__m_onEnemyMovement_1__pO(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt) As LongInt
+Function UnitWaypointBehavior2__m_onEnemyMovement_1__pO__xAdvancedRTSGameLayer(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt) As LongInt
     Dim l_layerInterface As LongInt = p_layerInterface
     Dim l_anotherTargetDistance As LongInt = jm_getDistance_2__hUO(UnitWaypointBehavior2__uget_layerDistanceUtil(this_), UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(this_), l_layerInterface)
     If (jexc <> 0) Then
@@ -236,14 +236,14 @@ Function UnitWaypointBehavior2__m_onEnemyMovement_1__pO(ByVal this_ As LongInt, 
             Return 0
         End If
     Else
-        jm_processPossibleTarget_2__hOI(this_, l_layerInterface, l_anotherTargetDistance)
+        jm_processPossibleTarget_2__hOI__xAdvancedRTSGameLayer_int(this_, l_layerInterface, l_anotherTargetDistance)
         If (jexc <> 0) Then
             Return 0
         End If
     End If
     Return 0
 End Function
-Function UnitWaypointBehavior2__m_processPossibleTarget_2__pOI(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt, ByVal p_anotherTargetDistance As LongInt) As LongInt
+Function UnitWaypointBehavior2__m_processPossibleTarget_2__pOI__xAdvancedRTSGameLayer_int(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt, ByVal p_anotherTargetDistance As LongInt) As LongInt
     Dim l_layerInterface As LongInt = p_layerInterface
     Dim l_anotherTargetDistance As LongInt = p_anotherTargetDistance
     Dim l_isShorterThanCurrentTargetDistance As LongInt = jb((jm_getCurrentTargetDistance_0(this_) > l_anotherTargetDistance))
@@ -258,21 +258,21 @@ Function UnitWaypointBehavior2__m_processPossibleTarget_2__pOI(ByVal this_ As Lo
     If (jexc <> 0) Then
         Return 0
     End If
-    If jt(jb((jt(jb((jt(jm_isWaypointListEmptyOrOnlyTargets_0(this_)) AndAlso jt(jm_isInSensorRange_2__hOI(this_, l_layerInterface, l_anotherTargetDistance))))) AndAlso jt((jb((jt(l_isShorterThanCurrentTargetDistance) OrElse jt(l_isCurrentTargetDestroyed)))))))) Then
+    If jt(jb((jt(jb((jt(jm_isWaypointListEmptyOrOnlyTargets_0(this_)) AndAlso jt(jm_isInSensorRange_2__hOI__xAdvancedRTSGameLayer_int(this_, l_layerInterface, l_anotherTargetDistance))))) AndAlso jt((jb((jt(l_isShorterThanCurrentTargetDistance) OrElse jt(l_isCurrentTargetDestroyed)))))))) Then
         jm_processSetTarget_4__hUOOI(jgetf_waypoint2LogHelperP(UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(this_)), UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(this_), this_, l_layerInterface, l_anotherTargetDistance)
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_setTarget_2__hOI(this_, l_layerInterface, l_anotherTargetDistance)
+        jm_setTarget_2__hOI__xAdvancedRTSGameLayer_int(this_, l_layerInterface, l_anotherTargetDistance)
         If (jexc <> 0) Then
             Return 0
         End If
-    ElseIf jt(jb((jt(jm_isCloseRange_2__hOI(this_, l_layerInterface, l_anotherTargetDistance)) AndAlso jt((jb((jt(l_isShorterThanCurrentTargetDistance) OrElse jt(l_isCurrentTargetDestroyed)))))))) Then
+    ElseIf jt(jb((jt(jm_isCloseRange_2__hOI__xAdvancedRTSGameLayer_int(this_, l_layerInterface, l_anotherTargetDistance)) AndAlso jt((jb((jt(l_isShorterThanCurrentTargetDistance) OrElse jt(l_isCurrentTargetDestroyed)))))))) Then
         jm_processPossibleTargetCloser_4__hUOOI(jgetf_waypoint2LogHelperP(UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(this_)), UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(this_), this_, l_layerInterface, l_anotherTargetDistance)
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_setTarget_2__hOI(this_, l_layerInterface, l_anotherTargetDistance)
+        jm_setTarget_2__hOI__xAdvancedRTSGameLayer_int(this_, l_layerInterface, l_anotherTargetDistance)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -292,7 +292,7 @@ Function UnitWaypointBehavior2__m_teleportIfNoProgress_0(ByVal this_ As LongInt)
             If (jexc <> 0) Then
                 Return 0
             End If
-            jm_teleportTo_1__hO(UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(this_), l_geographicMapCellPosition)
+            jm_teleportTo_1__hO__xGeographicMapCellPosition(UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(this_), l_geographicMapCellPosition)
             If (jexc <> 0) Then
                 Return 0
             End If
@@ -300,7 +300,7 @@ Function UnitWaypointBehavior2__m_teleportIfNoProgress_0(ByVal this_ As LongInt)
     End If
     Return 0
 End Function
-Function UnitWaypointBehavior2__m_setTarget_2__pOI(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt, ByVal p_anotherTargetDistance As LongInt) As LongInt
+Function UnitWaypointBehavior2__m_setTarget_2__pOI__xAdvancedRTSGameLayer_int(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt, ByVal p_anotherTargetDistance As LongInt) As LongInt
     Dim l_layerInterface As LongInt = p_layerInterface
     Dim l_anotherTargetDistance As LongInt = p_anotherTargetDistance
     jm_setTarget_4__hUOOI(jgetf_waypoint2LogHelperP(UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(this_)), UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(this_), this_, l_layerInterface, l_anotherTargetDistance)
@@ -319,7 +319,7 @@ Function UnitWaypointBehavior2__m_setTarget_2__pOI(ByVal this_ As LongInt, ByVal
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setCurrentTargetLayerInterface_1__hO(this_, l_layerInterface)
+    jm_setCurrentTargetLayerInterface_1__hO__xAdvancedRTSGameLayer(this_, l_layerInterface)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -331,7 +331,7 @@ Function UnitWaypointBehavior2__m_setTarget_2__pOI(ByVal this_ As LongInt, ByVal
     If (jexc <> 0) Then
         Return 0
     End If
-    If jt(jb((jt(jnot(jm_isCloseRange_2__hOI(this_, l_layerInterface, l_anotherTargetDistance))) AndAlso jt(jm_canInsertWaypoint_2__hIU(this_, 0, UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP(this_)))))) Then
+    If jt(jb((jt(jnot(jm_isCloseRange_2__hOI__xAdvancedRTSGameLayer_int(this_, l_layerInterface, l_anotherTargetDistance))) AndAlso jt(jm_canInsertWaypoint_2__hIU(this_, 0, UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP(this_)))))) Then
         Dim l_geographicMapCellPosition As LongInt = jm_getCurrentGeographicMapCellPosition_0(UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(this_))
         If (jexc <> 0) Then
             Return 0
@@ -341,11 +341,11 @@ Function UnitWaypointBehavior2__m_setTarget_2__pOI(ByVal this_ As LongInt, ByVal
         If (jexc <> 0) Then
             Return 0
         End If
-        Dim l_list As LongInt = jm_getPathsListFromCacheOnly_1__hO(l_waypoint, l_geographicMapCellPosition)
+        Dim l_list As LongInt = jm_getPathsListFromCacheOnly_1__hO__xGeographicMapCellPosition(l_waypoint, l_geographicMapCellPosition)
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_setWaypointPathsList_1__hO(this_, l_list)
+        jm_setWaypointPathsList_1__hO__xBasicArrayList(this_, l_list)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -394,14 +394,14 @@ Function UnitWaypointBehavior2__m_setTargetPath_0(ByVal this_ As LongInt) As Lon
     End If
     Return 0
 End Function
-Function UnitWaypointBehavior2__m_setGeographicMapCellHistoryPath_1__pO(ByVal this_ As LongInt, ByVal p_geographicMapCellPositionBasicArrayList As LongInt) As LongInt
+Function UnitWaypointBehavior2__m_setGeographicMapCellHistoryPath_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_geographicMapCellPositionBasicArrayList As LongInt) As LongInt
     Dim l_geographicMapCellPositionBasicArrayList As LongInt = p_geographicMapCellPositionBasicArrayList
     jm_setCurrentPathGeographicMapCellPosition_1__hU(this_, SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION())
     If (jexc <> 0) Then
         Return 0
     End If
     UnitWaypointBehavior2__uset_nextUnvisitedPathGeographicMapCellPosition(this_, SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION())
-    UnitWaypointBehavior__m_setGeographicMapCellHistoryPath_1__hO(this_, l_geographicMapCellPositionBasicArrayList)
+    UnitWaypointBehavior__m_setGeographicMapCellHistoryPath_1__hO__xBasicArrayList(this_, l_geographicMapCellPositionBasicArrayList)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -426,7 +426,7 @@ Function UnitWaypointBehavior2__m_processWaypoint_0(ByVal this_ As LongInt) As L
             If (jexc <> 0) Then
                 Return 0
             End If
-            jm_removeWaypoint_2__hOS(this_, l_targetLayer, jgetf_WAYPOINT_DESTROYED(UnitWaypointBehavior2__uget_unitWaypointStrings(this_)))
+            jm_removeWaypoint_2__hOS__xAdvancedRTSGameLayer_String(this_, l_targetLayer, jgetf_WAYPOINT_DESTROYED(UnitWaypointBehavior2__uget_unitWaypointStrings(this_)))
             If (jexc <> 0) Then
                 Return 0
             End If
@@ -440,7 +440,7 @@ Function UnitWaypointBehavior2__m_processWaypoint_0(ByVal this_ As LongInt) As L
                 If (jexc <> 0) Then
                     Return 0
                 End If
-                If jt(jm_visitIfAtMidPoint_1__hO(this_, l_geographicMapCellPosition)) Then
+                If jt(jm_visitIfAtMidPoint_1__hO__xGeographicMapCellPosition(this_, l_geographicMapCellPosition)) Then
                     jm_processWaypointTrackedVisit_2__hUO(jgetf_waypoint2LogHelperP(UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(this_)), UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(this_), l_geographicMapCellPosition)
                     If (jexc <> 0) Then
                         Return 0
@@ -456,17 +456,17 @@ Function UnitWaypointBehavior2__m_processWaypoint_0(ByVal this_ As LongInt) As L
                     If (jexc <> 0) Then
                         Return 0
                     End If
-                    jm_removeWaypoint_2__hOS(this_, UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP(this_), jgetf_ALL_VISITED(UnitWaypointBehavior2__uget_unitWaypointStrings(this_)))
+                    jm_removeWaypoint_2__hOS__xAdvancedRTSGameLayer_String(this_, UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP(this_), jgetf_ALL_VISITED(UnitWaypointBehavior2__uget_unitWaypointStrings(this_)))
                     If (jexc <> 0) Then
                         Return 0
                     End If
                 End If
             ElseIf jt(jb((jt(jb((UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP(this_) = 0))) OrElse jt(UnitWaypointBehavior2__uget_waypointOverridesAttacking(this_))))) Then
-                Dim l_list As LongInt = jm_getPathsListFromCacheOnly_1__hO(jm_getWaypoint_0(jm_getWaypointBehavior_0(l_targetLayer)), l_geographicMapCellPosition)
+                Dim l_list As LongInt = jm_getPathsListFromCacheOnly_1__hO__xGeographicMapCellPosition(jm_getWaypoint_0(jm_getWaypointBehavior_0(l_targetLayer)), l_geographicMapCellPosition)
                 If (jexc <> 0) Then
                     Return 0
                 End If
-                jm_setWaypointPathsList_1__hO(this_, l_list)
+                jm_setWaypointPathsList_1__hO__xBasicArrayList(this_, l_list)
                 If (jexc <> 0) Then
                     Return 0
                 End If
@@ -476,13 +476,13 @@ Function UnitWaypointBehavior2__m_processWaypoint_0(ByVal this_ As LongInt) As L
                     If (jexc <> 0) Then
                         Return 0
                     End If
-                    jm_runWaypointPathTask_1__hO(this_, l_targetLayer)
+                    jm_runWaypointPathTask_1__hO__xAdvancedRTSGameLayer(this_, l_targetLayer)
                     If (jexc <> 0) Then
                         Return 0
                     End If
                     Return 0
                 End If
-                jm_setWaypointPath_1__hO(this_, l_targetLayer)
+                jm_setWaypointPath_1__hO__xAdvancedRTSGameLayer(this_, l_targetLayer)
                 If (jexc <> 0) Then
                     Return 0
                 End If
@@ -528,7 +528,7 @@ Function UnitWaypointBehavior2__m_wander_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function UnitWaypointBehavior2__m_visitIfAtMidPoint_1__pO(ByVal this_ As LongInt, ByVal p_geographicMapCellPosition As LongInt) As LongInt
+Function UnitWaypointBehavior2__m_visitIfAtMidPoint_1__pO__xGeographicMapCellPosition(ByVal this_ As LongInt, ByVal p_geographicMapCellPosition As LongInt) As LongInt
     Dim l_geographicMapCellPosition As LongInt = p_geographicMapCellPosition
     Dim l_unitLayer As LongInt = UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(this_)
     If jt(jb((jt(jb((l_geographicMapCellPosition <> SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()))) AndAlso jt(jb((UnitWaypointBehavior2__uget_nextUnvisitedPathGeographicMapCellPosition(this_) = l_geographicMapCellPosition)))))) Then
@@ -562,7 +562,7 @@ Function UnitWaypointBehavior2__m_visitIfAtMidPoint_1__pO(ByVal this_ As LongInt
             End If
         End If
         If jt(l_beyondMidPoint) Then
-            Return jm_visit_1__hO(UnitWaypointBehavior2__uget_currentGeographicMapCellHistoryP(this_), l_geographicMapCellPosition)
+            Return jm_visit_1__hO__xGeographicMapCellPosition(UnitWaypointBehavior2__uget_currentGeographicMapCellHistoryP(this_), l_geographicMapCellPosition)
         End If
     End If
     Return 0
@@ -575,12 +575,12 @@ Function UnitWaypointBehavior2__m_processTargetList_0(ByVal this_ As LongInt) As
     End If
     Scope
         Dim l_index As LongInt = ji((jm_size_0(jm_getPossibleTargetList_0(this_)) - 1))
-        Dim jfirst_N88514 As Boolean = True
+        Dim jfirst_N88529 As Boolean = True
         Do
-            If (Not jfirst_N88514) Then
+            If (Not jfirst_N88529) Then
                 l_index = ji((l_index - 1))
             End If
-            jfirst_N88514 = False
+            jfirst_N88529 = False
             If (Not jt(jb((l_index >= 0)))) Then
                 Exit Do
             End If
@@ -589,12 +589,12 @@ Function UnitWaypointBehavior2__m_processTargetList_0(ByVal this_ As LongInt) As
                 Exit Do
             End If
             If jt(jm_isDestroyed_0(l_layerInterface)) Then
-                jm_remove_1__hO(jm_getPossibleTargetList_0(this_), l_layerInterface)
+                jm_remove_1__hO__xAdvancedRTSGameLayer(jm_getPossibleTargetList_0(this_), l_layerInterface)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
             Else
-                jm_onEnemyMovement_1__hO(this_, l_layerInterface)
+                jm_onEnemyMovement_1__hO__xAdvancedRTSGameLayer(this_, l_layerInterface)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -610,7 +610,7 @@ Function UnitWaypointBehavior2__m_processTargetList_0(ByVal this_ As LongInt) As
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_runWaypointPathTask_1__hO(this_, UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP(this_))
+        jm_runWaypointPathTask_1__hO__xAdvancedRTSGameLayer(this_, UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP(this_))
         If (jexc <> 0) Then
             Return 0
         End If
@@ -725,10 +725,10 @@ Function UnitWaypointBehavior2__m_updateCurrentPathGeographicMapCellPosition_0(B
     End If
     Return 0
 End Function
-Function UnitWaypointBehavior2__m_setWaypointPath_1__pO(ByVal this_ As LongInt, ByVal p_waypointLayer As LongInt) As LongInt
+Function UnitWaypointBehavior2__m_setWaypointPath_1__pO__xAdvancedRTSGameLayer(ByVal this_ As LongInt, ByVal p_waypointLayer As LongInt) As LongInt
     Dim l_waypointLayer As LongInt = p_waypointLayer
     If jt(jb((jm_size_0(UnitWaypointBehavior2__uget_waypointPathsListP(this_)) <> 0))) Then
-        jm_setCurrentTargetLayerInterface_1__hO(this_, l_waypointLayer)
+        jm_setCurrentTargetLayerInterface_1__hO__xAdvancedRTSGameLayer(this_, l_waypointLayer)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -750,14 +750,14 @@ Function UnitWaypointBehavior2__m_setWaypointPath_1__pO(ByVal this_ As LongInt, 
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_removeWaypoint_2__hOS(this_, l_waypointLayer, jgetf_ALREADY_THERE(UnitWaypointBehavior2__uget_unitWaypointStrings(this_)))
+        jm_removeWaypoint_2__hOS__xAdvancedRTSGameLayer_String(this_, l_waypointLayer, jgetf_ALREADY_THERE(UnitWaypointBehavior2__uget_unitWaypointStrings(this_)))
         If (jexc <> 0) Then
             Return 0
         End If
     End If
     Return 0
 End Function
-Function UnitWaypointBehavior2__m_runWaypointPathTask_1__pO(ByVal this_ As LongInt, ByVal p_waypointLayer As LongInt) As LongInt
+Function UnitWaypointBehavior2__m_runWaypointPathTask_1__pO__xAdvancedRTSGameLayer(ByVal this_ As LongInt, ByVal p_waypointLayer As LongInt) As LongInt
     Dim l_waypointLayer As LongInt = p_waypointLayer
     jm_setWaypointPathsList_1__hO(this_, UnitWaypointBehavior2__sget_runningWaypointPathList())
     If (jexc <> 0) Then
@@ -777,7 +777,7 @@ Function UnitWaypointBehavior2__m_runWaypointPathTask_1__pO(ByVal this_ As LongI
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setTargetLayer_1__hO(UnitWaypointBehavior2__uget_waypointPathRunnable(this_), l_waypointLayer)
+    jm_setTargetLayer_1__hO__xAdvancedRTSGameLayer(UnitWaypointBehavior2__uget_waypointPathRunnable(this_), l_waypointLayer)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -787,14 +787,14 @@ Function UnitWaypointBehavior2__m_runWaypointPathTask_1__pO(ByVal this_ As LongI
     End If
     Return 0
 End Function
-Function UnitWaypointBehavior2__m_removeWaypoint_2__pOS(ByVal this_ As LongInt, ByVal p_waypointLayer As LongInt, ByVal p_reason As LongInt) As LongInt
+Function UnitWaypointBehavior2__m_removeWaypoint_2__pOS__xRTSLayer_String(ByVal this_ As LongInt, ByVal p_waypointLayer As LongInt, ByVal p_reason As LongInt) As LongInt
     Dim l_waypointLayer As LongInt = p_waypointLayer
     Dim l_reason As LongInt = p_reason
     jm_removeWaypoint_4__hUOOS(jgetf_waypoint2LogHelperP(UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(this_)), UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(this_), this_, l_waypointLayer, l_reason)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_remove_1__hO(UnitWaypointBehavior2__uget_targetList(this_), l_waypointLayer)
+    jm_remove_1__hO__xRTSLayer(UnitWaypointBehavior2__uget_targetList(this_), l_waypointLayer)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -845,12 +845,12 @@ Function UnitWaypointBehavior2__m_isWaypointListEmptyOrOnlyTargets_0(ByVal this_
     End If
     Scope
         Dim l_index As LongInt = ji((jm_size_0(l_list) - 1))
-        Dim jfirst_N91934 As Boolean = True
+        Dim jfirst_N91949 As Boolean = True
         Do
-            If (Not jfirst_N91934) Then
+            If (Not jfirst_N91949) Then
                 l_index = ji((l_index - 1))
             End If
-            jfirst_N91934 = False
+            jfirst_N91949 = False
             If (Not jt(jb((l_index >= 0)))) Then
                 Exit Do
             End If
@@ -869,13 +869,13 @@ Function UnitWaypointBehavior2__m_isWaypointListEmptyOrOnlyTargets_0(ByVal this_
     Return 1
     Return 0
 End Function
-Function UnitWaypointBehavior2__m_isCloseRange_2__pOI(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt, ByVal p_targetDistance As LongInt) As LongInt
+Function UnitWaypointBehavior2__m_isCloseRange_2__pOI__xAdvancedRTSGameLayer_int(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt, ByVal p_targetDistance As LongInt) As LongInt
     Dim l_layerInterface As LongInt = p_layerInterface
     Dim l_targetDistance As LongInt = p_targetDistance
     Return jb((l_targetDistance < ji((UnitWaypointBehavior2__uget_closeRange(this_) + jm_getHalfHeight_0(l_layerInterface)))))
     Return 0
 End Function
-Function UnitWaypointBehavior2__m_isInSensorRange_2__pOI(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt, ByVal p_targetDistance As LongInt) As LongInt
+Function UnitWaypointBehavior2__m_isInSensorRange_2__pOI__xCollidableDestroyableDamageableLayer_int(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt, ByVal p_targetDistance As LongInt) As LongInt
     Dim l_layerInterface As LongInt = p_layerInterface
     Dim l_targetDistance As LongInt = p_targetDistance
     Return jb((l_targetDistance < ji((UnitWaypointBehavior2__uget_sensorRange(this_) + jm_getHalfHeight_0(l_layerInterface)))))
@@ -919,7 +919,7 @@ Function UnitWaypointBehavior2__m_getCurrentTargetingStateString_0(ByVal this_ A
     Return jm_toString_0(l_stringBuffer)
     Return 0
 End Function
-Function UnitWaypointBehavior2__m_addWaypointFromUser_1__pO(ByVal this_ As LongInt, ByVal p_advancedRTSGameLayer As LongInt) As LongInt
+Function UnitWaypointBehavior2__m_addWaypointFromUser_1__pO__xAdvancedRTSGameLayer(ByVal this_ As LongInt, ByVal p_advancedRTSGameLayer As LongInt) As LongInt
     Dim l_advancedRTSGameLayer As LongInt = p_advancedRTSGameLayer
     If jt(jm_isDestroyed_0(l_advancedRTSGameLayer)) Then
         jthrow(Exception__new_1(jr_concat(jr_str(!"Trying to add a dead: "), jr_strOf(l_advancedRTSGameLayer))))
@@ -935,7 +935,7 @@ Function UnitWaypointBehavior2__m_addWaypointFromUser_1__pO(ByVal this_ As LongI
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_add_1__hO(UnitWaypointBehavior2__uget_targetList(this_), l_advancedRTSGameLayer)
+    jm_add_1__hO__xAdvancedRTSGameLayer(UnitWaypointBehavior2__uget_targetList(this_), l_advancedRTSGameLayer)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -945,15 +945,15 @@ Function UnitWaypointBehavior2__m_addWaypointFromUser_1__pO(ByVal this_ As LongI
     End If
     Return 0
 End Function
-Function UnitWaypointBehavior2__m_addBuildingChase_2__pOO(ByVal this_ As LongInt, ByVal p_allbinaryLayer As LongInt, ByVal p_cellPosition As LongInt) As LongInt
+Function UnitWaypointBehavior2__m_addBuildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellPosition(ByVal this_ As LongInt, ByVal p_allbinaryLayer As LongInt, ByVal p_cellPosition As LongInt) As LongInt
     Dim l_allbinaryLayer As LongInt = p_allbinaryLayer
     Dim l_cellPosition As LongInt = p_cellPosition
-    If jt(jnot(jm_contains_1__hO(jm_getList_0(UnitWaypointBehavior2__uget_buildingSteeringVisitor(this_)), l_allbinaryLayer))) Then
-        jm_add_1__hO(jm_getList_0(UnitWaypointBehavior2__uget_buildingSteeringVisitor(this_)), l_allbinaryLayer)
+    If jt(jnot(jm_contains_1__hO__xAllBinaryLayer(jm_getList_0(UnitWaypointBehavior2__uget_buildingSteeringVisitor(this_)), l_allbinaryLayer))) Then
+        jm_add_1__hO__xAllBinaryLayer(jm_getList_0(UnitWaypointBehavior2__uget_buildingSteeringVisitor(this_)), l_allbinaryLayer)
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_add_1__hO(jm_getPositionList_0(UnitWaypointBehavior2__uget_buildingSteeringVisitor(this_)), l_cellPosition)
+        jm_add_1__hO__xGeographicMapCellPosition(jm_getPositionList_0(UnitWaypointBehavior2__uget_buildingSteeringVisitor(this_)), l_cellPosition)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -966,13 +966,13 @@ Function UnitWaypointBehavior2__m_addBuildingChase_2__pOO(ByVal this_ As LongInt
     End If
     Return 0
 End Function
-Function UnitWaypointBehavior2__m_buildingChase_2__pOO(ByVal this_ As LongInt, ByVal p_allbinaryLayer As LongInt, ByVal p_cellPosition As LongInt) As LongInt
+Function UnitWaypointBehavior2__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellPosition(ByVal this_ As LongInt, ByVal p_allbinaryLayer As LongInt, ByVal p_cellPosition As LongInt) As LongInt
     Dim l_allbinaryLayer As LongInt = p_allbinaryLayer
     Dim l_cellPosition As LongInt = p_cellPosition
-    Return jm_buildingChase_2__hOO(UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(this_), l_allbinaryLayer, l_cellPosition)
+    Return jm_buildingChase_2__hOO__xAllBinaryLayer_GeographicMapCellPosition(UnitWaypointBehavior2__uget_associatedAdvancedRTSGameLayer(this_), l_allbinaryLayer, l_cellPosition)
     Return 0
 End Function
-' jclass BuildingSteeringVisitor extends UnitWaypointBehavior
+' jclass BuildingSteeringVisitor extends SteeringVisitor
 ' jfield BuildingSteeringVisitor jouter positionList
 ' jouter BuildingSteeringVisitor UnitWaypointBehavior2
 Dim Shared BuildingSteeringVisitor__sinit As LongInt = 0
@@ -981,7 +981,7 @@ Function BuildingSteeringVisitor__clinit() As LongInt
         Return 0
     End If
     BuildingSteeringVisitor__sinit = 1
-    UnitWaypointBehavior__clinit()
+    SteeringVisitor__clinit()
     Return 0
 End Function
 Function BuildingSteeringVisitor__initFields(ByVal this_ As LongInt) As LongInt
@@ -993,7 +993,7 @@ Function BuildingSteeringVisitor__initFields(ByVal this_ As LongInt) As LongInt
 End Function
 Function BuildingSteeringVisitor__init_1(ByVal this_ As LongInt, ByVal p_jouter As LongInt) As LongInt
     BuildingSteeringVisitor__uset_jouter(this_, p_jouter)
-    UnitWaypointBehavior__init_0(this_)
+    SteeringVisitor__init_0(this_)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -1008,7 +1008,7 @@ Function BuildingSteeringVisitor__new_1(ByVal p_jouter As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function UnitWaypointBehavior2__m_visit_1__pO(ByVal this_ As LongInt, ByVal p_anyType As LongInt) As LongInt
+Function BuildingSteeringVisitor__m_visit_1__pO__xAny(ByVal this_ As LongInt, ByVal p_anyType As LongInt) As LongInt
     Dim l_anyType As LongInt = p_anyType
     Dim l_logUtil As LongInt = LogUtil__s_getInstance_0()
     If (jexc <> 0) Then
@@ -1024,7 +1024,7 @@ Function UnitWaypointBehavior2__m_visit_1__pO(ByVal this_ As LongInt, ByVal p_an
             If (jexc <> 0) Then
                 Exit Do
             End If
-            Dim l_clear As LongInt = jm_buildingChase_2__hOO(this_, l_allbinaryLayer, l_cellPosition)
+            Dim l_clear As LongInt = jm_buildingChase_2__hOO__xAllBinaryLayer_GeographicMapCellPosition(BuildingSteeringVisitor__uget_jouter(this_), l_allbinaryLayer, l_cellPosition)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -1033,7 +1033,7 @@ Function UnitWaypointBehavior2__m_visit_1__pO(ByVal this_ As LongInt, ByVal p_an
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                jm_clear_0(UnitWaypointBehavior2__uget_positionList(this_))
+                jm_clear_0(BuildingSteeringVisitor__uget_positionList(this_))
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -1062,8 +1062,8 @@ Function UnitWaypointBehavior2__m_visit_1__pO(ByVal this_ As LongInt, ByVal p_an
     End If
     Return 0
 End Function
-Function UnitWaypointBehavior2__m_getPositionList_0(ByVal this_ As LongInt) As LongInt
-    Return UnitWaypointBehavior2__uget_positionList(this_)
+Function BuildingSteeringVisitor__m_getPositionList_0(ByVal this_ As LongInt) As LongInt
+    Return BuildingSteeringVisitor__uget_positionList(this_)
     Return 0
 End Function
 

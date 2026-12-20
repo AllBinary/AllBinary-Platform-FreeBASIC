@@ -47,7 +47,7 @@ Function HttpFilePermissions__init_1(ByVal this_ As LongInt, ByVal p_fullPath As
         Return 0
     End If
     HttpFilePermissions__initFields(this_)
-    HttpFilePermissions__uset_file(this_, AbFile__s_createAbFileFromAbPath_1__hO(AbPath__new_2(jm_toFileSystemString_0(l_fullPath), jgetf_FILE(FileUploadData__s_getInstance_0()))))
+    HttpFilePermissions__uset_file(this_, AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(AbPath__new_2(jm_toFileSystemString_0(l_fullPath), jgetf_FILE(FileUploadData__s_getInstance_0()))))
     If (jexc <> 0) Then
         Return 0
     End If

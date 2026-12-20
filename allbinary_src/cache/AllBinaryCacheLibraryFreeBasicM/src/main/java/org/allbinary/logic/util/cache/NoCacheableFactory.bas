@@ -44,7 +44,7 @@ Function NoCacheableFactory__new_0() As LongInt
     End If
     Return this_
 End Function
-Function NoCacheableFactory__m_getInstance_1__pO(ByVal this_ As LongInt, ByVal p_key As LongInt) As LongInt
+Function NoCacheableFactory__m_getInstance_1__pO__xAny(ByVal this_ As LongInt, ByVal p_key As LongInt) As LongInt
     Dim l_key As LongInt = p_key
     jthrow(Exception__new_1(jr_str(!"This Factory Does Not")))
     If (jexc <> 0) Then

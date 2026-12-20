@@ -43,7 +43,7 @@ Function OpenGLESGL11VBOImageFactory__new_0() As LongInt
     End If
     Return this_
 End Function
-Function OpenGLESGL11VBOImageFactory__m_getInstance_3__pOOO(ByVal this_ As LongInt, ByVal p_image As LongInt, ByVal p_bitmapFactory As LongInt, ByVal p_textureFactory As LongInt) As LongInt
+Function OpenGLESGL11VBOImageFactory__m_getInstance_3__pOOO__xImage_PlatformBitmapBaseFactory_PlatformTextureBaseFactory(ByVal this_ As LongInt, ByVal p_image As LongInt, ByVal p_bitmapFactory As LongInt, ByVal p_textureFactory As LongInt) As LongInt
     Dim l_image As LongInt = p_image
     Dim l_bitmapFactory As LongInt = p_bitmapFactory
     Dim l_textureFactory As LongInt = p_textureFactory

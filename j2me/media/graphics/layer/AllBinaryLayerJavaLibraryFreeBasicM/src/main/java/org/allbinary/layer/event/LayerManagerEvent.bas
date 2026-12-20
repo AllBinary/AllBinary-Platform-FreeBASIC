@@ -56,7 +56,7 @@ Function LayerManagerEvent__m_getLayerInterface_0(ByVal this_ As LongInt) As Lon
     Return LayerManagerEvent__uget_layerInterface(this_)
     Return 0
 End Function
-Function LayerManagerEvent__m_setLayerInterface_1__pO(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt) As LongInt
+Function LayerManagerEvent__m_setLayerInterface_1__pO__xAllBinaryLayer(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt) As LongInt
     Dim l_layerInterface As LongInt = p_layerInterface
     LayerManagerEvent__uset_layerInterface(this_, l_layerInterface)
     Return 0

@@ -64,14 +64,14 @@ Function InitInfo2__s_getInstance_0() As LongInt
     Return InitInfo2__sget_instance()
     Return 0
 End Function
-Function InitInfo2__m_isTestHtmlPathValid_1__pO(ByVal this_ As LongInt, ByVal p_value As LongInt) As LongInt
+Function InitInfo2__m_isTestHtmlPathValid_1__pO__xAbPath(ByVal this_ As LongInt, ByVal p_value As LongInt) As LongInt
     Dim l_value As LongInt = p_value
-    Return jm_create_1__hO(InitInfo2__uget_directory(this_), l_value)
+    Return jm_create_1__hO__xAbPath(InitInfo2__uget_directory(this_), l_value)
     Return 0
 End Function
-Function InitInfo2__m_isMainPathValid_1__pO(ByVal this_ As LongInt, ByVal p_value As LongInt) As LongInt
+Function InitInfo2__m_isMainPathValid_1__pO__xAbPath(ByVal this_ As LongInt, ByVal p_value As LongInt) As LongInt
     Dim l_value As LongInt = p_value
-    Return jm_create_1__hO(InitInfo2__uget_directory(this_), l_value)
+    Return jm_create_1__hO__xAbPath(InitInfo2__uget_directory(this_), l_value)
     Return 0
 End Function
 

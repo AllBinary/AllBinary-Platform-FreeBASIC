@@ -48,49 +48,49 @@ Function PathFinderGraphHackVisitor__new_4(ByVal p_geographicMapInterface As Lon
     End If
     Return this_
 End Function
-Function PathFinderGraphHackVisitor__m_visit_3__pOOO(ByVal this_ As LongInt, ByVal p_graph As LongInt, ByVal p_startPathFindingNodeList As LongInt, ByVal p_endPathFindingNodeList As LongInt) As LongInt
+Function PathFinderGraphHackVisitor__m_visit_3__pOOO__xAny_BasicArrayList_BasicArrayList(ByVal this_ As LongInt, ByVal p_graph As LongInt, ByVal p_startPathFindingNodeList As LongInt, ByVal p_endPathFindingNodeList As LongInt) As LongInt
     Dim l_graph As LongInt = p_graph
     Dim l_startPathFindingNodeList As LongInt = p_startPathFindingNodeList
     Dim l_endPathFindingNodeList As LongInt = p_endPathFindingNodeList
-    jm_fixStart_2__hOO(this_, l_graph, l_startPathFindingNodeList)
+    jm_fixStart_2__hOO__xAny_BasicArrayList(this_, l_graph, l_startPathFindingNodeList)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_fixEnd_2__hOO(this_, l_graph, l_endPathFindingNodeList)
+    jm_fixEnd_2__hOO__xAny_BasicArrayList(this_, l_graph, l_endPathFindingNodeList)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_fixOverPassEdges_1__hO(this_, l_graph)
+    jm_fixOverPassEdges_1__hO__xAny(this_, l_graph)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function PathFinderGraphHackVisitor__m_fixStart_2__pOO(ByVal this_ As LongInt, ByVal p_graph As LongInt, ByVal p_startPathFindingNodeList As LongInt) As LongInt
+Function PathFinderGraphHackVisitor__m_fixStart_2__pOO__xAny_BasicArrayList(ByVal this_ As LongInt, ByVal p_graph As LongInt, ByVal p_startPathFindingNodeList As LongInt) As LongInt
     Dim l_graph As LongInt = p_graph
     Dim l_startPathFindingNodeList As LongInt = p_startPathFindingNodeList
     Return 0
 End Function
-Function PathFinderGraphHackVisitor__m_fixEnd_2__pOO(ByVal this_ As LongInt, ByVal p_graph As LongInt, ByVal p_endPathFindingNodeList As LongInt) As LongInt
+Function PathFinderGraphHackVisitor__m_fixEnd_2__pOO__xAny_BasicArrayList(ByVal this_ As LongInt, ByVal p_graph As LongInt, ByVal p_endPathFindingNodeList As LongInt) As LongInt
     Dim l_graph As LongInt = p_graph
     Dim l_endPathFindingNodeList As LongInt = p_endPathFindingNodeList
     Return 0
 End Function
-Function PathFinderGraphHackVisitor__m_fixOverPassEdges_1__pO(ByVal this_ As LongInt, ByVal p_graph As LongInt) As LongInt
+Function PathFinderGraphHackVisitor__m_fixOverPassEdges_1__pO__xAny(ByVal this_ As LongInt, ByVal p_graph As LongInt) As LongInt
     Dim l_graph As LongInt = p_graph
     Return 0
 End Function
-Function PathFinderGraphHackVisitor__m_fixPath_3__pOOO(ByVal this_ As LongInt, ByVal p_startPathFindingNodeList As LongInt, ByVal p_endPathFindingNodeList As LongInt, ByVal p_pathList As LongInt) As LongInt
+Function PathFinderGraphHackVisitor__m_fixPath_3__pOOO__xBasicArrayList_BasicArrayList_BasicArrayList(ByVal this_ As LongInt, ByVal p_startPathFindingNodeList As LongInt, ByVal p_endPathFindingNodeList As LongInt, ByVal p_pathList As LongInt) As LongInt
     Dim l_startPathFindingNodeList As LongInt = p_startPathFindingNodeList
     Dim l_endPathFindingNodeList As LongInt = p_endPathFindingNodeList
     Dim l_pathList As LongInt = p_pathList
     Return 0
 End Function
-Function PathFinderGraphHackVisitor__m_removeOverPassEdges_1__pO(ByVal this_ As LongInt, ByVal p_pathList As LongInt) As LongInt
+Function PathFinderGraphHackVisitor__m_removeOverPassEdges_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_pathList As LongInt) As LongInt
     Dim l_pathList As LongInt = p_pathList
     Return 0
 End Function
-Function PathFinderGraphHackVisitor__m_isValid_1__pO(ByVal this_ As LongInt, ByVal p_graphPath As LongInt) As LongInt
+Function PathFinderGraphHackVisitor__m_isValid_1__pO__xAny(ByVal this_ As LongInt, ByVal p_graphPath As LongInt) As LongInt
     Dim l_graphPath As LongInt = p_graphPath
     Return 0
     Return 0

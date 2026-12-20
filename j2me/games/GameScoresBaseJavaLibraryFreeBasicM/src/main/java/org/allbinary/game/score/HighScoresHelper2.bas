@@ -52,7 +52,7 @@ Function HighScoresHelper2__new_0() As LongInt
     End If
     Return this_
 End Function
-Function HighScoresHelper2__m_setSelectedHighScores_1__pO(ByVal this_ As LongInt, ByVal p_selectedHighScores As LongInt) As LongInt
+Function HighScoresHelper2__m_setSelectedHighScores_1__pO__xHighScores(ByVal this_ As LongInt, ByVal p_selectedHighScores As LongInt) As LongInt
     Dim l_selectedHighScores As LongInt = p_selectedHighScores
     HighScoresHelper2__uset_selectedHighScores(this_, l_selectedHighScores)
     Return 0
@@ -61,9 +61,9 @@ Function HighScoresHelper2__m_getSelectedHighScores_0(ByVal this_ As LongInt) As
     Return HighScoresHelper2__uget_selectedHighScores(this_)
     Return 0
 End Function
-Function HighScoresHelper2__m_setHighScoresArray_1__pA(ByVal this_ As LongInt, ByVal p_highScoresArrayP As LongInt) As LongInt
+Function HighScoresHelper2__m_setHighScoresArray_1__pA__xHighScoresA(ByVal this_ As LongInt, ByVal p_highScoresArrayP As LongInt) As LongInt
     Dim l_highScoresArrayP As LongInt = p_highScoresArrayP
-    HighScoresHelperBase__m_setHighScoresArray_1__hA(this_, l_highScoresArrayP)
+    HighScoresHelperBase__m_setHighScoresArray_1__hA__xHighScoresA(this_, l_highScoresArrayP)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -104,7 +104,7 @@ Function HighScoresHelper2__m_selectHighScores_0(ByVal this_ As LongInt) As Long
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setSelectedHighScores_1__hO(this_, l_highScores)
+    jm_setSelectedHighScores_1__hO__xHighScores(this_, l_highScores)
     If (jexc <> 0) Then
         Return 0
     End If

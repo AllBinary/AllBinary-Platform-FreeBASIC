@@ -51,7 +51,7 @@ Function BasicGraphicsPipeline__new_1(ByVal p_points As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function BasicGraphicsPipeline__m_setInitMatrix_1__pO(ByVal this_ As LongInt, ByVal p_points As LongInt) As LongInt
+Function BasicGraphicsPipeline__m_setInitMatrix_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_points As LongInt) As LongInt
     Dim l_points As LongInt = p_points
     BasicGraphicsPipeline__uset_pointBasicArrayList(this_, l_points)
     Return 0
@@ -96,7 +96,7 @@ Function BasicGraphicsPipeline__m_translate_2__pII(ByVal this_ As LongInt, ByVal
                     Exit Do
                 End If
             Else
-                jm_add_1__hO(l_newBasicArrayList, l_secondPoint)
+                jm_add_1__hO__xGPoint(l_newBasicArrayList, l_secondPoint)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -109,7 +109,7 @@ Function BasicGraphicsPipeline__m_translate_2__pII(ByVal this_ As LongInt, ByVal
     BasicGraphicsPipeline__uset_pointBasicArrayList(this_, l_newBasicArrayList)
     Return 0
 End Function
-Function BasicGraphicsPipeline__m_rotateToAngle_1__pO(ByVal this_ As LongInt, ByVal p_angle As LongInt) As LongInt
+Function BasicGraphicsPipeline__m_rotateToAngle_1__pO__xAngle(ByVal this_ As LongInt, ByVal p_angle As LongInt) As LongInt
     Dim l_angle As LongInt = p_angle
     jm_rotate_1__hI(this_, jm_getValue_0(l_angle))
     If (jexc <> 0) Then
@@ -178,12 +178,12 @@ Function BasicGraphicsPipeline__m_rotate_1__pI(ByVal this_ As LongInt, ByVal p_a
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                jm_add_1__hO(l_newBasicArrayList, l_point)
+                jm_add_1__hO__xGPoint(l_newBasicArrayList, l_point)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
             Else
-                jm_add_1__hO(l_newBasicArrayList, l_secondPoint)
+                jm_add_1__hO__xGPoint(l_newBasicArrayList, l_secondPoint)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
@@ -246,12 +246,12 @@ Function BasicGraphicsPipeline__m_mirror_1__pI(ByVal this_ As LongInt, ByVal p_w
                 If (jexc <> 0) Then
                     Exit Do
                 End If
-                jm_add_1__hO(l_newBasicArrayList, l_point)
+                jm_add_1__hO__xGPoint(l_newBasicArrayList, l_point)
                 If (jexc <> 0) Then
                     Exit Do
                 End If
             Else
-                jm_add_1__hO(l_newBasicArrayList, l_secondPoint)
+                jm_add_1__hO__xGPoint(l_newBasicArrayList, l_secondPoint)
                 If (jexc <> 0) Then
                     Exit Do
                 End If

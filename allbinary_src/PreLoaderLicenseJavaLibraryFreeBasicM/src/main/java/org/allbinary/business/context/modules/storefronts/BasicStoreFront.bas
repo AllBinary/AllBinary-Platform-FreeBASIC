@@ -309,7 +309,7 @@ Function BasicStoreFront__m_getSubStores_0(ByVal this_ As LongInt) As LongInt
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_subStoreVector As LongInt = jm_getTokensFromString_2__hSO(l_tokenizer, BasicStoreFront__uget_subStores(this_), BasicArrayListD__new_0())
+        Dim l_subStoreVector As LongInt = jm_getTokensFromString_2__hSO__xString_BasicArrayListD(l_tokenizer, BasicStoreFront__uget_subStores(this_), BasicArrayListD__new_0())
         If (jexc <> 0) Then
             Exit Do
         End If

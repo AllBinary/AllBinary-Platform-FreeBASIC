@@ -113,7 +113,7 @@ Function CreateIconImagesJPanel__m_getImageProcessorInput_0(ByVal this_ As LongI
     Return CreateIconImagesJPanel__uget_imageProcessorInput(this_)
     Return 0
 End Function
-Function CreateIconImagesJPanel__m_setImageProcessorInput_1__pO(ByVal this_ As LongInt, ByVal p_imageProcessorInput As LongInt) As LongInt
+Function CreateIconImagesJPanel__m_setImageProcessorInput_1__pO__xImageProcessorInput(ByVal this_ As LongInt, ByVal p_imageProcessorInput As LongInt) As LongInt
     Dim l_imageProcessorInput As LongInt = p_imageProcessorInput
     CreateIconImagesJPanel__uset_imageProcessorInput(this_, l_imageProcessorInput)
     Return 0
@@ -127,7 +127,7 @@ Function CreateIconImagesJPanel__m_initComponents_0(ByVal this_ As LongInt) As L
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_addActionListener_1__hO(CreateIconImagesJPanel__uget_aboveJButton(this_), CreateIconImagesJPanel_2__new_1(this_))
+    jm_addActionListener_1__hO__xActionListener(CreateIconImagesJPanel__uget_aboveJButton(this_), CreateIconImagesJPanel_2__new_1(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -135,21 +135,21 @@ Function CreateIconImagesJPanel__m_initComponents_0(ByVal this_ As LongInt) As L
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setLayout_1__hO(this_, l_layout)
+    jm_setLayout_1__hO__xGroupLayout(this_, l_layout)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setHorizontalGroup_1__hU(l_layout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addGap_3__hIII(jm_addComponent_1__hO(jm_createSequentialGroup_0(l_layout), CreateIconImagesJPanel__uget_aboveJButton(this_)), 0, 335, Short__sget_MAX_VALUE())))
+    jm_setHorizontalGroup_1__hU(l_layout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addGap_3__hIII(jm_addComponent_1__hO__xJButton(jm_createSequentialGroup_0(l_layout), CreateIconImagesJPanel__uget_aboveJButton(this_)), 0, 335, Short__sget_MAX_VALUE())))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setVerticalGroup_1__hU(l_layout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addContainerGap_2__hII(jm_addComponent_1__hO(jm_addContainerGap_0(jm_createSequentialGroup_0(l_layout)), CreateIconImagesJPanel__uget_aboveJButton(this_)), 286, Short__sget_MAX_VALUE())))
+    jm_setVerticalGroup_1__hU(l_layout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addContainerGap_2__hII(jm_addComponent_1__hO__xJButton(jm_addContainerGap_0(jm_createSequentialGroup_0(l_layout)), CreateIconImagesJPanel__uget_aboveJButton(this_)), 286, Short__sget_MAX_VALUE())))
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function CreateIconImagesJPanel__m_aboveJButtonActionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function CreateIconImagesJPanel__m_aboveJButtonActionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
     jm_process_0(this_)
     If (jexc <> 0) Then
@@ -358,9 +358,9 @@ Function CreateIconImagesJPanel_2__new_1(ByVal p_jouter As LongInt) As LongInt
     End If
     Return this_
 End Function
-Function CreateIconImagesJPanel_2__m_actionPerformed_1__pO(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
+Function CreateIconImagesJPanel_2__m_actionPerformed_1__pO__xActionEvent(ByVal this_ As LongInt, ByVal p_evt As LongInt) As LongInt
     Dim l_evt As LongInt = p_evt
-    CreateIconImagesJPanel_2__u_aboveJButtonActionPerformed_1__hU(this_, l_evt)
+    CreateIconImagesJPanel_2__u_aboveJButtonActionPerformed_1__hU__xActionEvent(this_, l_evt)
     If (jexc <> 0) Then
         Return 0
     End If

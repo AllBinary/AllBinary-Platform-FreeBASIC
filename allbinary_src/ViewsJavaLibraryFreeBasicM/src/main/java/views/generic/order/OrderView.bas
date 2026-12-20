@@ -79,10 +79,10 @@ Function OrderView__m_getFormData_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-Function OrderView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function OrderView__m_toXmlNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Do
-        Dim l_orderHistoryNode As LongInt = jm_toXmlNode_1__hO(OrderView__uget_orderHistory(this_), l_document)
+        Dim l_orderHistoryNode As LongInt = jm_toXmlNode_1__hO__xDocument(OrderView__uget_orderHistory(this_), l_document)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -90,11 +90,11 @@ Function OrderView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document A
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_appendChild_1__hU(l_orderHistoryNode, jm_toXmlNode_1__hO(OrderView__uget_basketReview(this_), l_document))
+        jm_appendChild_1__hU(l_orderHistoryNode, jm_toXmlNode_1__hO__xDocument(OrderView__uget_basketReview(this_), l_document))
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_appendChild_1__hO(l_node, l_orderHistoryNode)
+        jm_appendChild_1__hO__xNode(l_node, l_orderHistoryNode)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -118,7 +118,7 @@ Function OrderView__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document A
     Return 0
 End Function
 Function OrderView__m_addDomNodeInterfaces_0(ByVal this_ As LongInt) As LongInt
-    jm_addDomNodeInterface_1__hO(this_, this_)
+    jm_addDomNodeInterface_1__hO__xDomNodeInterface(this_, this_)
     If (jexc <> 0) Then
         Return 0
     End If

@@ -58,12 +58,12 @@ Function AdvertisementAreaConstraints__new_1(ByVal p_document As LongInt) As Lon
     End If
     Return this_
 End Function
-Function AdvertisementAreaConstraints__m_setDisplayInBrowserContraints_1__pO(ByVal this_ As LongInt, ByVal p_displayInBrowserContraintsInterface As LongInt) As LongInt
+Function AdvertisementAreaConstraints__m_setDisplayInBrowserContraints_1__pO__xDisplayInBrowserContraintsInterface(ByVal this_ As LongInt, ByVal p_displayInBrowserContraintsInterface As LongInt) As LongInt
     Dim l_displayInBrowserContraintsInterface As LongInt = p_displayInBrowserContraintsInterface
     AdvertisementAreaConstraints__uset_displayInBrowserContraintsInterface(this_, l_displayInBrowserContraintsInterface)
     Return 0
 End Function
-Function AdvertisementAreaConstraints__m_getTwoDimensionContraints_1__pO(ByVal this_ As LongInt, ByVal p_twoDimensionConstraintsInterface As LongInt) As LongInt
+Function AdvertisementAreaConstraints__m_getTwoDimensionContraints_1__pO__xTwoDimensionalConstraintInterface(ByVal this_ As LongInt, ByVal p_twoDimensionConstraintsInterface As LongInt) As LongInt
     Dim l_twoDimensionConstraintsInterface As LongInt = p_twoDimensionConstraintsInterface
     AdvertisementAreaConstraints__uset_twoDimensionConstraintsInterface(this_, l_twoDimensionConstraintsInterface)
     Return 0

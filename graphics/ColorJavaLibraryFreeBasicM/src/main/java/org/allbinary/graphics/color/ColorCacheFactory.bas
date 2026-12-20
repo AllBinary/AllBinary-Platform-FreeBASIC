@@ -33,6 +33,7 @@ Function ColorCacheFactory__clinit() As LongInt
     ColorCacheFactory__sinit = 1
     Object__clinit()
     ColorCacheFactory__sv_cacheInterface = 0
+    Scope
     Dim l_logUtil As LongInt = LogUtil__s_getInstance_0()
     If (jexc <> 0) Then
         Return 0
@@ -43,7 +44,7 @@ Function ColorCacheFactory__clinit() As LongInt
     End If
     Dim l_STATIC_BLOCK As LongInt = jr_str(!"Static Block")
     Do
-        jm_putF_3__hSUS(l_logUtil, jgetf_START(l_commonStrings), jr_str(!"ColorCacheFactory"), l_STATIC_BLOCK)
+        jm_putF_3__hSUS__xString_Class_String(l_logUtil, jgetf_START(l_commonStrings), jr_str(!"ColorCacheFactory"), l_STATIC_BLOCK)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -51,7 +52,7 @@ Function ColorCacheFactory__clinit() As LongInt
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_putF_3__hSUS(l_logUtil, jgetf_END(l_commonStrings), jr_str(!"ColorCacheFactory"), l_STATIC_BLOCK)
+        jm_putF_3__hSUS__xString_Class_String(l_logUtil, jgetf_END(l_commonStrings), jr_str(!"ColorCacheFactory"), l_STATIC_BLOCK)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -68,6 +69,7 @@ Function ColorCacheFactory__clinit() As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
+    End Scope
     Return 0
 End Function
 Function ColorCacheFactory__initFields(ByVal this_ As LongInt) As LongInt

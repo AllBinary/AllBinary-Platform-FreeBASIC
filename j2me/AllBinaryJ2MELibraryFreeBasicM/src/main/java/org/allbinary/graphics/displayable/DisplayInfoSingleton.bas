@@ -425,7 +425,7 @@ Function DisplayInfoSingleton__m_add_1__pS(ByVal this_ As LongInt, ByVal p_reaso
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_putF_3__hOOS(DisplayInfoSingleton__uget_logUtil(this_), jm_toStringAppend_1__hO(this_, l_stringMaker), this_, DisplayInfoSingleton__uget_FIRE_METHOD_NAME(this_))
+    jm_putF_3__hOOS(DisplayInfoSingleton__uget_logUtil(this_), jm_toStringAppend_1__hO__xStringMaker(this_, l_stringMaker), this_, DisplayInfoSingleton__uget_FIRE_METHOD_NAME(this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -499,7 +499,7 @@ Function DisplayInfoSingleton__m_processForced_0(ByVal this_ As LongInt) As Long
     End If
     Return 0
 End Function
-Function DisplayInfoSingleton__m_update_2__pOS(ByVal this_ As LongInt, ByVal p_displayable As LongInt, ByVal p_reason As LongInt) As LongInt
+Function DisplayInfoSingleton__m_update_2__pOS__xDisplayable_String(ByVal this_ As LongInt, ByVal p_displayable As LongInt, ByVal p_reason As LongInt) As LongInt
     Dim l_displayable As LongInt = p_displayable
     Dim l_reason As LongInt = p_reason
     Dim l_aLastWidth As LongInt = jm_getWidth_0(l_displayable)
@@ -664,10 +664,10 @@ Function DisplayInfoSingleton__m_toString_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    Return jm_toStringAppend_1__hO(this_, l_stringBuffer)
+    Return jm_toStringAppend_1__hO__xStringMaker(this_, l_stringBuffer)
     Return 0
 End Function
-Function DisplayInfoSingleton__m_toStringAppend_1__pO(ByVal this_ As LongInt, ByVal p_stringBuffer As LongInt) As LongInt
+Function DisplayInfoSingleton__m_toStringAppend_1__pO__xStringMaker(ByVal this_ As LongInt, ByVal p_stringBuffer As LongInt) As LongInt
     Dim l_stringBuffer As LongInt = p_stringBuffer
     jm_append_1__hS(l_stringBuffer, DisplayInfoSingleton__uget_DISPLAY_INFO(this_))
     If (jexc <> 0) Then
@@ -837,7 +837,7 @@ Function DisplayInfoSingleton__m_setCustom_2__pII(ByVal this_ As LongInt, ByVal 
     End If
     Return 0
 End Function
-Function DisplayInfoSingleton__m_setScalableListener_1__pO(ByVal this_ As LongInt, ByVal p_scalableListener As LongInt) As LongInt
+Function DisplayInfoSingleton__m_setScalableListener_1__pO__xBaseScalable(ByVal this_ As LongInt, ByVal p_scalableListener As LongInt) As LongInt
     Dim l_scalableListener As LongInt = p_scalableListener
     DisplayInfoSingleton__uset_scalableListener(this_, l_scalableListener)
     Return 0

@@ -54,7 +54,7 @@ Function NullKeyInputViewComposite__new_0() As LongInt
     End If
     Return this_
 End Function
-Function NullKeyInputViewComposite__m_setKeyInputView_1__pO(ByVal this_ As LongInt, ByVal p_keyInputView As LongInt) As LongInt
+Function NullKeyInputViewComposite__m_setKeyInputView_1__pO__xView(ByVal this_ As LongInt, ByVal p_keyInputView As LongInt) As LongInt
     Dim l_keyInputView As LongInt = p_keyInputView
     Return 0
 End Function
@@ -72,7 +72,7 @@ Function NullKeyInputViewComposite__m_getView_0(ByVal this_ As LongInt) As LongI
     End If
     Return 0
 End Function
-Function NullKeyInputViewComposite__m_runOnUiThread_1__pO(ByVal this_ As LongInt, ByVal p_action As LongInt) As LongInt
+Function NullKeyInputViewComposite__m_runOnUiThread_1__pO__xRunnable(ByVal this_ As LongInt, ByVal p_action As LongInt) As LongInt
     Dim l_action As LongInt = p_action
     Return 0
 End Function

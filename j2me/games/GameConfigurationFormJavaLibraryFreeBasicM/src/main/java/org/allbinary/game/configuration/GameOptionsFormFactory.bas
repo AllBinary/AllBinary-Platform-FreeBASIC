@@ -65,7 +65,7 @@ Function GameOptionsFormFactory__s_getInstance_0() As LongInt
     Return GameOptionsFormFactory__sget_instance()
     Return 0
 End Function
-Function GameOptionsFormFactory__m_init_4__pOSOO(ByVal this_ As LongInt, ByVal p_commandListener As LongInt, ByVal p_title As LongInt, ByVal p_backgrounBasicColor As LongInt, ByVal p_foregroundBasicColor As LongInt) As LongInt
+Function GameOptionsFormFactory__m_init_4__pOSOO__xCommandListener_String_BasicColor_BasicColor(ByVal this_ As LongInt, ByVal p_commandListener As LongInt, ByVal p_title As LongInt, ByVal p_backgrounBasicColor As LongInt, ByVal p_foregroundBasicColor As LongInt) As LongInt
     Dim l_commandListener As LongInt = p_commandListener
     Dim l_title As LongInt = p_title
     Dim l_backgrounBasicColor As LongInt = p_backgrounBasicColor

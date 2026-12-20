@@ -59,7 +59,7 @@ Function BasicWeaponPartCircularPool__new_0() As LongInt
     End If
     Return this_
 End Function
-Function BasicWeaponPartCircularPool__m_init_1__pO(ByVal this_ As LongInt, ByVal p_basicWeaponPartFactoryInterface As LongInt) As LongInt
+Function BasicWeaponPartCircularPool__m_init_1__pO__xBasicWeaponPartFactoryInterface(ByVal this_ As LongInt, ByVal p_basicWeaponPartFactoryInterface As LongInt) As LongInt
     Dim l_basicWeaponPartFactoryInterface As LongInt = p_basicWeaponPartFactoryInterface
     BasicWeaponPartCircularPool__uset_basicWeaponPart(this_, jm_getInstance_0(l_basicWeaponPartFactoryInterface))
     If (jexc <> 0) Then
@@ -67,12 +67,12 @@ Function BasicWeaponPartCircularPool__m_init_1__pO(ByVal this_ As LongInt, ByVal
     End If
     Return 0
 End Function
-Function BasicWeaponPartCircularPool__m_getInstance_4__pOOOO(ByVal this_ As LongInt, ByVal p_sourceLayerInterface As LongInt, ByVal p_weaponProperties As LongInt, ByVal p_scoreableInterface As LongInt, ByVal p_relativeRelationship As LongInt) As LongInt
+Function BasicWeaponPartCircularPool__m_getInstance_4__pOOOO__xAllBinaryLayer_WeaponProperties_ScoreableInterface_RelativeRelationship(ByVal this_ As LongInt, ByVal p_sourceLayerInterface As LongInt, ByVal p_weaponProperties As LongInt, ByVal p_scoreableInterface As LongInt, ByVal p_relativeRelationship As LongInt) As LongInt
     Dim l_sourceLayerInterface As LongInt = p_sourceLayerInterface
     Dim l_weaponProperties As LongInt = p_weaponProperties
     Dim l_scoreableInterface As LongInt = p_scoreableInterface
     Dim l_relativeRelationship As LongInt = p_relativeRelationship
-    jm_init_4__hOOOO(BasicWeaponPartCircularPool__uget_basicWeaponPart(this_), l_sourceLayerInterface, l_weaponProperties, l_scoreableInterface, l_relativeRelationship)
+    jm_init_4__hOOOO__xAllBinaryLayer_WeaponProperties_ScoreableInterface_RelativeRelationship(BasicWeaponPartCircularPool__uget_basicWeaponPart(this_), l_sourceLayerInterface, l_weaponProperties, l_scoreableInterface, l_relativeRelationship)
     If (jexc <> 0) Then
         Return 0
     End If

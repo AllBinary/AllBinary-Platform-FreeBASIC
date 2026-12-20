@@ -66,7 +66,7 @@ End Function
 Function OnDemandResources__m_init_0(ByVal this_ As LongInt) As LongInt
     Return 0
 End Function
-Function OnDemandResources__m_initAt_5__pOOISI(ByVal this_ As LongInt, ByVal p_imageCache As LongInt, ByVal p_resourceAnimationInterfaceFactoryInterfaceFactory As LongInt, ByVal p_portion As LongInt, ByVal p_loadingString As LongInt, ByVal p_index As LongInt) As LongInt
+Function OnDemandResources__m_initAt_5__pOOISI__xImageCache_BaseResourceAnimationInterfaceFactoryInterfaceFactory_int_String_int(ByVal this_ As LongInt, ByVal p_imageCache As LongInt, ByVal p_resourceAnimationInterfaceFactoryInterfaceFactory As LongInt, ByVal p_portion As LongInt, ByVal p_loadingString As LongInt, ByVal p_index As LongInt) As LongInt
     Dim l_imageCache As LongInt = p_imageCache
     Dim l_resourceAnimationInterfaceFactoryInterfaceFactory As LongInt = p_resourceAnimationInterfaceFactoryInterfaceFactory
     Dim l_portion As LongInt = p_portion

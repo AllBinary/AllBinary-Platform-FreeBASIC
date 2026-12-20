@@ -43,7 +43,7 @@ Function MultipartRequestParams__init_1(ByVal this_ As LongInt, ByVal p_request 
         Return 0
     End If
     MultipartRequestParams__initFields(this_)
-    jm_processMultipartRequest_1__hO(this_, l_request)
+    jm_processMultipartRequest_1__hO__xHttpServletRequest(this_, l_request)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -65,7 +65,7 @@ Function MultipartRequestParams__init_b_1(ByVal this_ As LongInt, ByVal p_pageCo
         Return 0
     End If
     MultipartRequestParams__initFields(this_)
-    jm_processMultipartRequest_1__hO(this_, jm_getRequest_0(l_pageContext))
+    jm_processMultipartRequest_1__hO__xHttpServletRequest(this_, jm_getRequest_0(l_pageContext))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -84,14 +84,14 @@ Function MultipartRequestParams__m_setSpecial_0(ByVal this_ As LongInt) As LongI
     MultipartRequestParams__uset_special(this_, 1)
     Return 0
 End Function
-Function MultipartRequestParams__m_processMultipartRequest_1__pO(ByVal this_ As LongInt, ByVal p_request As LongInt) As LongInt
+Function MultipartRequestParams__m_processMultipartRequest_1__pO__xHttpServletRequest(ByVal this_ As LongInt, ByVal p_request As LongInt) As LongInt
     Dim l_request As LongInt = p_request
     Do
         Dim l_specialRequest As LongInt = jm_createHashMap_0(StdUtil__s_getInstance_0())
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_multipartRequestList As LongInt = jm_getFileItemStreamList_1__hO(AbFileUploadFactory__s_getInstance_0(), l_request)
+        Dim l_multipartRequestList As LongInt = jm_getFileItemStreamList_1__hO__xHttpServletRequest(AbFileUploadFactory__s_getInstance_0(), l_request)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -109,12 +109,12 @@ Function MultipartRequestParams__m_processMultipartRequest_1__pO(ByVal this_ As 
             Dim l_size As LongInt = jr_alen(l_fileItemArray)
             Scope
                 Dim l_index As LongInt = 0
-                Dim jfirst_N79135 As Boolean = True
+                Dim jfirst_N79245 As Boolean = True
                 Do
-                    If (Not jfirst_N79135) Then
+                    If (Not jfirst_N79245) Then
                         l_index = ji((l_index + 1))
                     End If
-                    jfirst_N79135 = False
+                    jfirst_N79245 = False
                     If (Not jt(jb((l_index < l_size)))) Then
                         Exit Do
                     End If
@@ -152,7 +152,7 @@ Function MultipartRequestParams__m_processMultipartRequest_1__pO(ByVal this_ As 
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_setMap_1__hO(this_, l_specialRequest)
+            jm_setMap_1__hO__xHashMap(this_, l_specialRequest)
             If (jexc <> 0) Then
                 Exit Do
             End If

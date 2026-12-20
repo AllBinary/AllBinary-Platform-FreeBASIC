@@ -84,7 +84,7 @@ Function VectorToImageArrayRotationAnimationFactory__m_getAngleIncrement_0(ByVal
     Return VectorToImageArrayRotationAnimationFactory__uget_angleIncrement(this_)
     Return 0
 End Function
-Function VectorToImageArrayRotationAnimationFactory__m_setInitialScale_1__pO(ByVal this_ As LongInt, ByVal p_scaleProperties As LongInt) As LongInt
+Function VectorToImageArrayRotationAnimationFactory__m_setInitialScale_1__pO__xScaleProperties(ByVal this_ As LongInt, ByVal p_scaleProperties As LongInt) As LongInt
     Dim l_scaleProperties As LongInt = p_scaleProperties
     Return 0
 End Function

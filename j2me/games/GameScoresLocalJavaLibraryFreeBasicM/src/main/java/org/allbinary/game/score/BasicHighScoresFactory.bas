@@ -58,20 +58,20 @@ Function BasicHighScoresFactory__new_2(ByVal p_abeClientInformation As LongInt, 
     End If
     Return this_
 End Function
-Function BasicHighScoresFactory__m_fetchHighScores_2__pOO(ByVal this_ As LongInt, ByVal p_gameInfo As LongInt, ByVal p_highScoresResultsListener As LongInt) As LongInt
+Function BasicHighScoresFactory__m_fetchHighScores_2__pOO__xGameInfo_HighScoresResultsListener(ByVal this_ As LongInt, ByVal p_gameInfo As LongInt, ByVal p_highScoresResultsListener As LongInt) As LongInt
     Dim l_gameInfo As LongInt = p_gameInfo
     Dim l_highScoresResultsListener As LongInt = p_highScoresResultsListener
     jm_putF_3__hSOS(BasicHighScoresFactory__uget_logUtil(this_), jr_str(!"Getting Local HighScores"), this_, BasicHighScoresFactory__uget_FETCH(this_))
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_fetchHighScoresPreload_3__hOOZ(this_, l_gameInfo, l_highScoresResultsListener, 1)
+    jm_fetchHighScoresPreload_3__hOOZ__xGameInfo_HighScoresResultsListener_boolean(this_, l_gameInfo, l_highScoresResultsListener, 1)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function BasicHighScoresFactory__m_fetchHighScoresPreload_3__pOOZ(ByVal this_ As LongInt, ByVal p_gameInfo As LongInt, ByVal p_highScoresResultsListener As LongInt, ByVal p_preload As LongInt) As LongInt
+Function BasicHighScoresFactory__m_fetchHighScoresPreload_3__pOOZ__xGameInfo_HighScoresResultsListener_boolean(ByVal this_ As LongInt, ByVal p_gameInfo As LongInt, ByVal p_highScoresResultsListener As LongInt, ByVal p_preload As LongInt) As LongInt
     Dim l_gameInfo As LongInt = p_gameInfo
     Dim l_highScoresResultsListener As LongInt = p_highScoresResultsListener
     Dim l_preload As LongInt = p_preload

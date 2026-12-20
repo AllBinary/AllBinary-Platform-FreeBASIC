@@ -72,7 +72,7 @@ Function WebCommandProcessor__s_getInstance_0() As LongInt
     Return WebCommandProcessor__sget_instance()
     Return 0
 End Function
-Function WebCommandProcessor__m_process_3__pOOO(ByVal this_ As LongInt, ByVal p_midletCommandListener As LongInt, ByVal p_command As LongInt, ByVal p_canvas As LongInt) As LongInt
+Function WebCommandProcessor__m_process_3__pOOO__xCommandListener_Command_Canvas(ByVal this_ As LongInt, ByVal p_midletCommandListener As LongInt, ByVal p_command As LongInt, ByVal p_canvas As LongInt) As LongInt
     Dim l_midletCommandListener As LongInt = p_midletCommandListener
     Dim l_command As LongInt = p_command
     Dim l_canvas As LongInt = p_canvas

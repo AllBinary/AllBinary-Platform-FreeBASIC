@@ -54,12 +54,12 @@ Function TwoDimensionalConstraint__m_getWidth_0(ByVal this_ As LongInt) As LongI
     Return TwoDimensionalConstraint__uget_widthSizeConstraintInterface(this_)
     Return 0
 End Function
-Function TwoDimensionalConstraint__m_setHeight_1__pO(ByVal this_ As LongInt, ByVal p_heightSizeConstraintInterface As LongInt) As LongInt
+Function TwoDimensionalConstraint__m_setHeight_1__pO__xSizeConstraintInterface(ByVal this_ As LongInt, ByVal p_heightSizeConstraintInterface As LongInt) As LongInt
     Dim l_heightSizeConstraintInterface As LongInt = p_heightSizeConstraintInterface
     TwoDimensionalConstraint__uset_heightSizeConstraintInterface(this_, l_heightSizeConstraintInterface)
     Return 0
 End Function
-Function TwoDimensionalConstraint__m_setWidth_1__pO(ByVal this_ As LongInt, ByVal p_widthSizeConstraintInterface As LongInt) As LongInt
+Function TwoDimensionalConstraint__m_setWidth_1__pO__xSizeConstraintInterface(ByVal this_ As LongInt, ByVal p_widthSizeConstraintInterface As LongInt) As LongInt
     Dim l_widthSizeConstraintInterface As LongInt = p_widthSizeConstraintInterface
     TwoDimensionalConstraint__uset_widthSizeConstraintInterface(this_, l_widthSizeConstraintInterface)
     Return 0

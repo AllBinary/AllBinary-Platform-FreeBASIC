@@ -87,7 +87,7 @@ Function BasicAI__new_2(ByVal p_ownerLayerInterface As LongInt, ByVal p_gameInpu
     End If
     Return this_
 End Function
-Function BasicAI__m_processAI_1__pO(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt) As LongInt
+Function BasicAI__m_processAI_1__pO__xAllBinaryLayerManager(ByVal this_ As LongInt, ByVal p_allBinaryLayerManager As LongInt) As LongInt
     Dim l_allBinaryLayerManager As LongInt = p_allBinaryLayerManager
     jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(BasicAI__uget_commonStrings(this_))))
     If (jexc <> 0) Then

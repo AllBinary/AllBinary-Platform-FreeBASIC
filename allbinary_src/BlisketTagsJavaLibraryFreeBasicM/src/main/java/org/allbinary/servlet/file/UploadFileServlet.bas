@@ -52,13 +52,13 @@ Function UploadFileServlet__new_0() As LongInt
     End If
     Return this_
 End Function
-Function UploadFileServlet__m_processRequest_2__pOO(ByVal this_ As LongInt, ByVal p_request As LongInt, ByVal p_response As LongInt) As LongInt
+Function UploadFileServlet__m_processRequest_2__pOO__xHttpServletRequest_HttpServletResponse(ByVal this_ As LongInt, ByVal p_request As LongInt, ByVal p_response As LongInt) As LongInt
     Dim l_request As LongInt = p_request
     Dim l_response As LongInt = p_response
     Dim l_isError As LongInt = 0
     Dim l_inputStream As LongInt = 0
     Do
-        jm_init_1__hO(BlisketServletUtil__s_getInstance_0(), l_request)
+        jm_init_1__hO__xHttpServletRequest(BlisketServletUtil__s_getInstance_0(), l_request)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -82,12 +82,12 @@ Function UploadFileServlet__m_processRequest_2__pOO(ByVal this_ As LongInt, ByVa
         If (jexc <> 0) Then
             Exit Do
         End If
-        Dim l_authenticationHelper As LongInt = jm_getInstance_2__hOO(AuthenticationHelperFactory__new_0(), l_hashMap, l_request)
+        Dim l_authenticationHelper As LongInt = jm_getInstance_2__hOO__xHashMap_HttpServletRequest(AuthenticationHelperFactory__new_0(), l_hashMap, l_request)
         If (jexc <> 0) Then
             Exit Do
         End If
         If jt(jm_isAuthenticated_0(l_authenticationHelper)) Then
-            If jt(jm_isAuthorized_2__hOS(AuthenticationHelperUtil__s_getInstance_0(), l_authenticationHelper, l_filePath)) Then
+            If jt(jm_isAuthorized_2__hOS__xAuthenticationHelper_String(AuthenticationHelperUtil__s_getInstance_0(), l_authenticationHelper, l_filePath)) Then
                 jm_saveFile_1__hS(this_, l_filePath)
                 If (jexc <> 0) Then
                     Exit Do
@@ -132,7 +132,7 @@ Function UploadFileServlet__m_processRequest_2__pOO(ByVal this_ As LongInt, ByVa
         End If
     End If
     Scope
-        Dim jsave_N73397 As LongInt = jexc
+        Dim jsave_N73499 As LongInt = jexc
         jexc = 0
         If jt(jnot(l_isError)) Then
             jm_close_1__hU(StreamUtil__s_getInstance_0(), jm_getOutputStream_0(l_response))
@@ -140,10 +140,10 @@ Function UploadFileServlet__m_processRequest_2__pOO(ByVal this_ As LongInt, ByVa
                 Return 0
             End If
         End If
-        If jt(jnot(jm_close_1__hO(StreamUtil__s_getInstance_0(), l_inputStream))) Then
+        If jt(jnot(jm_close_1__hO__xInputStream(StreamUtil__s_getInstance_0(), l_inputStream))) Then
         End If
         If (jexc = 0) Then
-            jexc = jsave_N73397
+            jexc = jsave_N73499
         End If
     End Scope
     If (jexc <> 0) Then
@@ -197,7 +197,7 @@ Function UploadFileServlet__m_saveFile_1__pS(ByVal this_ As LongInt, ByVal p_fil
                     Exit Do
                 End If
             End If
-            HttpFileUploadUtil__s_log_1__hO(l_fileItem)
+            HttpFileUploadUtil__s_log_1__hO__xFileItem(l_fileItem)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -215,11 +215,11 @@ Function UploadFileServlet__m_saveFile_1__pS(ByVal this_ As LongInt, ByVal p_fil
                     Exit Do
                 End If
             End If
-            l_fileOutputStream = AbFileOutputStream__s_createFromAbFile_1__hO(l_file)
+            l_fileOutputStream = AbFileOutputStream__s_createFromAbFile_1__hO__xAbFile(l_file)
             If (jexc <> 0) Then
                 Exit Do
             End If
-            jm_write_1__hA(l_fileOutputStream, l_byteArray)
+            jm_write_1__hA__xbyteA(l_fileOutputStream, l_byteArray)
             If (jexc <> 0) Then
                 Exit Do
             End If
@@ -227,7 +227,7 @@ Function UploadFileServlet__m_saveFile_1__pS(ByVal this_ As LongInt, ByVal p_fil
         Exit Do
     Loop
     Scope
-        Dim jsave_N74590 As LongInt = jexc
+        Dim jsave_N74692 As LongInt = jexc
         jexc = 0
         If jt(jb((l_fileOutputStream <> 0))) Then
             jm_close_0(l_fileOutputStream)
@@ -236,7 +236,7 @@ Function UploadFileServlet__m_saveFile_1__pS(ByVal this_ As LongInt, ByVal p_fil
             End If
         End If
         If (jexc = 0) Then
-            jexc = jsave_N74590
+            jexc = jsave_N74692
         End If
     End Scope
     If (jexc <> 0) Then
@@ -244,19 +244,19 @@ Function UploadFileServlet__m_saveFile_1__pS(ByVal this_ As LongInt, ByVal p_fil
     End If
     Return 0
 End Function
-Function UploadFileServlet__m_doGet_2__pOO(ByVal this_ As LongInt, ByVal p_request As LongInt, ByVal p_response As LongInt) As LongInt
+Function UploadFileServlet__m_doGet_2__pOO__xHttpServletRequest_HttpServletResponse(ByVal this_ As LongInt, ByVal p_request As LongInt, ByVal p_response As LongInt) As LongInt
     Dim l_request As LongInt = p_request
     Dim l_response As LongInt = p_response
-    jm_processRequest_2__hOO(this_, l_request, l_response)
+    jm_processRequest_2__hOO__xHttpServletRequest_HttpServletResponse(this_, l_request, l_response)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function UploadFileServlet__m_doPost_2__pOO(ByVal this_ As LongInt, ByVal p_request As LongInt, ByVal p_response As LongInt) As LongInt
+Function UploadFileServlet__m_doPost_2__pOO__xHttpServletRequest_HttpServletResponse(ByVal this_ As LongInt, ByVal p_request As LongInt, ByVal p_response As LongInt) As LongInt
     Dim l_request As LongInt = p_request
     Dim l_response As LongInt = p_response
-    jm_processRequest_2__hOO(this_, l_request, l_response)
+    jm_processRequest_2__hOO__xHttpServletRequest_HttpServletResponse(this_, l_request, l_response)
     If (jexc <> 0) Then
         Return 0
     End If

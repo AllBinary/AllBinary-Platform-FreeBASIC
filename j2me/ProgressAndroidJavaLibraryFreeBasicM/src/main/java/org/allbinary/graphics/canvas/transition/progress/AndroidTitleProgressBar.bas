@@ -26,19 +26,19 @@ Function AndroidTitleProgressBar__clinit() As LongInt
     Return 0
 End Function
 Function AndroidTitleProgressBar__initFields(ByVal this_ As LongInt) As LongInt
-    AndroidTitleProgressBar__uset_showTitleProgressBarRunnable(this_, ShowTitleProgressBarRunnable__new_2(this_, this_))
+    AndroidTitleProgressBar__uset_showTitleProgressBarRunnable(this_, AndroidTitleProgressBar_ShowTitleProgressBarRunnable__new_2(this_, this_))
     If (jexc <> 0) Then
         Return 0
     End If
-    AndroidTitleProgressBar__uset_dismissTitleProgressBarRunnable(this_, DismissTitleProgressBarRunnable__new_2(this_, this_))
+    AndroidTitleProgressBar__uset_dismissTitleProgressBarRunnable(this_, AndroidTitleProgressBar_DismissTitleProgressBarRunnable__new_2(this_, this_))
     If (jexc <> 0) Then
         Return 0
     End If
-    AndroidTitleProgressBar__uset_progressDialogPortionSetProgressRunnable(this_, TitleProgressBarPortionSetProgressRunnable__new_2(this_, this_))
+    AndroidTitleProgressBar__uset_progressDialogPortionSetProgressRunnable(this_, AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__new_2(this_, this_))
     If (jexc <> 0) Then
         Return 0
     End If
-    AndroidTitleProgressBar__uset_progressDialogSetProgressRunnable(this_, TitleProgressBarSetProgressRunnable__new_2(this_, this_))
+    AndroidTitleProgressBar__uset_progressDialogSetProgressRunnable(this_, AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__new_2(this_, this_))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -72,7 +72,7 @@ Function AndroidTitleProgressBar__new_3(ByVal p_title As LongInt, ByVal p_backgr
     End If
     Return this_
 End Function
-Function AndroidTitleProgressBar__m_init_1__pO(ByVal this_ As LongInt, ByVal p_activity As LongInt) As LongInt
+Function AndroidTitleProgressBar__m_init_1__pO__xProgressActivityInterface(ByVal this_ As LongInt, ByVal p_activity As LongInt) As LongInt
     Dim l_activity As LongInt = p_activity
     AndroidTitleProgressBar__uset_progressActivity(this_, l_activity)
     Return 0
@@ -229,45 +229,46 @@ End Function
 Function AndroidTitleProgressBar__m_waitUntilDisplayed_0(ByVal this_ As LongInt) As LongInt
     Return 0
 End Function
-Function AndroidTitleProgressBar__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function AndroidTitleProgressBar__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Return 0
 End Function
-' jclass TitleProgressBarSetProgressRunnable extends ProgressCanvas implements Runnable
-' jfield TitleProgressBarSetProgressRunnable jouter androidTitleProgressBar
-' jouter TitleProgressBarSetProgressRunnable AndroidTitleProgressBar
-Dim Shared TitleProgressBarSetProgressRunnable__sinit As LongInt = 0
-Function TitleProgressBarSetProgressRunnable__clinit() As LongInt
-    If (TitleProgressBarSetProgressRunnable__sinit <> 0) Then
+' jclass AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable extends Object implements Runnable
+' jfield AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable jouter androidTitleProgressBar
+' jouter AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable AndroidTitleProgressBar
+Dim Shared AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__sinit As LongInt = 0
+Function AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__clinit() As LongInt
+    If (AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__sinit <> 0) Then
         Return 0
     End If
-    TitleProgressBarSetProgressRunnable__sinit = 1
-    ProgressCanvas__clinit()
+    AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__sinit = 1
+    Object__clinit()
     Return 0
 End Function
-Function TitleProgressBarSetProgressRunnable__initFields(ByVal this_ As LongInt) As LongInt
+Function AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__initFields(ByVal this_ As LongInt) As LongInt
     Return 0
 End Function
-Function AndroidTitleProgressBar__init_1(ByVal this_ As LongInt, ByVal p_androidTitleProgressBar As LongInt) As LongInt
+Function AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__init_2(ByVal this_ As LongInt, ByVal p_jouter As LongInt, ByVal p_androidTitleProgressBar As LongInt) As LongInt
+    AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__uset_jouter(this_, p_jouter)
     Dim l_androidTitleProgressBar As LongInt = p_androidTitleProgressBar
-    ProgressCanvas__init_0(this_)
+    Object__init_0(this_)
     If (jexc <> 0) Then
         Return 0
     End If
-    AndroidTitleProgressBar__initFields(this_)
-    AndroidTitleProgressBar__uset_androidTitleProgressBar(this_, l_androidTitleProgressBar)
+    AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__initFields(this_)
+    AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__uset_androidTitleProgressBar(this_, l_androidTitleProgressBar)
     Return 0
 End Function
-Function AndroidTitleProgressBar__new_1(ByVal p_androidTitleProgressBar As LongInt) As LongInt
-    AndroidTitleProgressBar__clinit()
-    Dim this_ As LongInt = jnew(jcid_AndroidTitleProgressBar, jsize_AndroidTitleProgressBar)
-    AndroidTitleProgressBar__init_1(this_, p_androidTitleProgressBar)
+Function AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__new_2(ByVal p_jouter As LongInt, ByVal p_androidTitleProgressBar As LongInt) As LongInt
+    AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__clinit()
+    Dim this_ As LongInt = jnew(jcid_AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable, jsize_AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable)
+    AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__init_2(this_, p_jouter, p_androidTitleProgressBar)
     If (jexc <> 0) Then
         Return 0
     End If
     Return this_
 End Function
-Function AndroidTitleProgressBar__m_run_0(ByVal this_ As LongInt) As LongInt
+Function AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__m_run_0(ByVal this_ As LongInt) As LongInt
     Dim l_logUtil As LongInt = LogUtil__s_getInstance_0()
     If (jexc <> 0) Then
         Return 0
@@ -277,11 +278,11 @@ Function AndroidTitleProgressBar__m_run_0(ByVal this_ As LongInt) As LongInt
         Return 0
     End If
     Do
-        Dim l_value As LongInt = jr_d2i(jm_getValue_0(AndroidTitleProgressBar__uget_androidTitleProgressBar(this_)))
+        Dim l_value As LongInt = jr_d2i(jm_getValue_0(AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__uget_androidTitleProgressBar(this_)))
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_onTitleProgressBarSetProgress_1__hI(jgetf_progressActivity(AndroidTitleProgressBar__uget_androidTitleProgressBar(this_)), l_value)
+        jm_onTitleProgressBarSetProgress_1__hI(jgetf_progressActivity(AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__uget_androidTitleProgressBar(this_)), l_value)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -300,41 +301,42 @@ Function AndroidTitleProgressBar__m_run_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-' jclass TitleProgressBarPortionSetProgressRunnable extends ProgressCanvas implements Runnable
-' jfield TitleProgressBarPortionSetProgressRunnable jouter androidTitleProgressBar
-' jouter TitleProgressBarPortionSetProgressRunnable AndroidTitleProgressBar
-Dim Shared TitleProgressBarPortionSetProgressRunnable__sinit As LongInt = 0
-Function TitleProgressBarPortionSetProgressRunnable__clinit() As LongInt
-    If (TitleProgressBarPortionSetProgressRunnable__sinit <> 0) Then
+' jclass AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable extends Object implements Runnable
+' jfield AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable jouter androidTitleProgressBar
+' jouter AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable AndroidTitleProgressBar
+Dim Shared AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__sinit As LongInt = 0
+Function AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__clinit() As LongInt
+    If (AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__sinit <> 0) Then
         Return 0
     End If
-    TitleProgressBarPortionSetProgressRunnable__sinit = 1
-    ProgressCanvas__clinit()
+    AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__sinit = 1
+    Object__clinit()
     Return 0
 End Function
-Function TitleProgressBarPortionSetProgressRunnable__initFields(ByVal this_ As LongInt) As LongInt
+Function AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__initFields(ByVal this_ As LongInt) As LongInt
     Return 0
 End Function
-Function AndroidTitleProgressBar__init_1(ByVal this_ As LongInt, ByVal p_androidTitleProgressBar As LongInt) As LongInt
+Function AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__init_2(ByVal this_ As LongInt, ByVal p_jouter As LongInt, ByVal p_androidTitleProgressBar As LongInt) As LongInt
+    AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__uset_jouter(this_, p_jouter)
     Dim l_androidTitleProgressBar As LongInt = p_androidTitleProgressBar
-    ProgressCanvas__init_0(this_)
+    Object__init_0(this_)
     If (jexc <> 0) Then
         Return 0
     End If
-    AndroidTitleProgressBar__initFields(this_)
-    AndroidTitleProgressBar__uset_androidTitleProgressBar(this_, l_androidTitleProgressBar)
+    AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__initFields(this_)
+    AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__uset_androidTitleProgressBar(this_, l_androidTitleProgressBar)
     Return 0
 End Function
-Function AndroidTitleProgressBar__new_1(ByVal p_androidTitleProgressBar As LongInt) As LongInt
-    AndroidTitleProgressBar__clinit()
-    Dim this_ As LongInt = jnew(jcid_AndroidTitleProgressBar, jsize_AndroidTitleProgressBar)
-    AndroidTitleProgressBar__init_1(this_, p_androidTitleProgressBar)
+Function AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__new_2(ByVal p_jouter As LongInt, ByVal p_androidTitleProgressBar As LongInt) As LongInt
+    AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__clinit()
+    Dim this_ As LongInt = jnew(jcid_AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable, jsize_AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable)
+    AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__init_2(this_, p_jouter, p_androidTitleProgressBar)
     If (jexc <> 0) Then
         Return 0
     End If
     Return this_
 End Function
-Function AndroidTitleProgressBar__m_run_0(ByVal this_ As LongInt) As LongInt
+Function AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__m_run_0(ByVal this_ As LongInt) As LongInt
     Dim l_logUtil As LongInt = LogUtil__s_getInstance_0()
     If (jexc <> 0) Then
         Return 0
@@ -344,11 +346,11 @@ Function AndroidTitleProgressBar__m_run_0(ByVal this_ As LongInt) As LongInt
         Return 0
     End If
     Do
-        Dim l_value As LongInt = ji((jd2f(jd((jf(jm_getValue_0(AndroidTitleProgressBar__uget_androidTitleProgressBar(this_))) + jf(jd2f(jd((jf(jm_getMaxValue_0(AndroidTitleProgressBar__uget_androidTitleProgressBar(this_))) / jf(jgetf_portion(AndroidTitleProgressBar__uget_androidTitleProgressBar(this_))))))))))))
+        Dim l_value As LongInt = ji((jd2f(jd((jf(jm_getValue_0(AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__uget_androidTitleProgressBar(this_))) + jf(jd2f(jd((jf(jm_getMaxValue_0(AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__uget_androidTitleProgressBar(this_))) / jf(jgetf_portion(AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__uget_androidTitleProgressBar(this_))))))))))))
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_onTitleProgressBarSetProgress_1__hI(jgetf_progressActivity(AndroidTitleProgressBar__uget_androidTitleProgressBar(this_)), l_value)
+        jm_onTitleProgressBarSetProgress_1__hI(jgetf_progressActivity(AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__uget_androidTitleProgressBar(this_)), l_value)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -367,41 +369,42 @@ Function AndroidTitleProgressBar__m_run_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-' jclass ShowTitleProgressBarRunnable extends ProgressCanvas implements Runnable
-' jfield ShowTitleProgressBarRunnable jouter androidTitleProgressBar
-' jouter ShowTitleProgressBarRunnable AndroidTitleProgressBar
-Dim Shared ShowTitleProgressBarRunnable__sinit As LongInt = 0
-Function ShowTitleProgressBarRunnable__clinit() As LongInt
-    If (ShowTitleProgressBarRunnable__sinit <> 0) Then
+' jclass AndroidTitleProgressBar_ShowTitleProgressBarRunnable extends Object implements Runnable
+' jfield AndroidTitleProgressBar_ShowTitleProgressBarRunnable jouter androidTitleProgressBar
+' jouter AndroidTitleProgressBar_ShowTitleProgressBarRunnable AndroidTitleProgressBar
+Dim Shared AndroidTitleProgressBar_ShowTitleProgressBarRunnable__sinit As LongInt = 0
+Function AndroidTitleProgressBar_ShowTitleProgressBarRunnable__clinit() As LongInt
+    If (AndroidTitleProgressBar_ShowTitleProgressBarRunnable__sinit <> 0) Then
         Return 0
     End If
-    ShowTitleProgressBarRunnable__sinit = 1
-    ProgressCanvas__clinit()
+    AndroidTitleProgressBar_ShowTitleProgressBarRunnable__sinit = 1
+    Object__clinit()
     Return 0
 End Function
-Function ShowTitleProgressBarRunnable__initFields(ByVal this_ As LongInt) As LongInt
+Function AndroidTitleProgressBar_ShowTitleProgressBarRunnable__initFields(ByVal this_ As LongInt) As LongInt
     Return 0
 End Function
-Function AndroidTitleProgressBar__init_1(ByVal this_ As LongInt, ByVal p_androidTitleProgressBar As LongInt) As LongInt
+Function AndroidTitleProgressBar_ShowTitleProgressBarRunnable__init_2(ByVal this_ As LongInt, ByVal p_jouter As LongInt, ByVal p_androidTitleProgressBar As LongInt) As LongInt
+    AndroidTitleProgressBar_ShowTitleProgressBarRunnable__uset_jouter(this_, p_jouter)
     Dim l_androidTitleProgressBar As LongInt = p_androidTitleProgressBar
-    ProgressCanvas__init_0(this_)
+    Object__init_0(this_)
     If (jexc <> 0) Then
         Return 0
     End If
-    AndroidTitleProgressBar__initFields(this_)
-    AndroidTitleProgressBar__uset_androidTitleProgressBar(this_, l_androidTitleProgressBar)
+    AndroidTitleProgressBar_ShowTitleProgressBarRunnable__initFields(this_)
+    AndroidTitleProgressBar_ShowTitleProgressBarRunnable__uset_androidTitleProgressBar(this_, l_androidTitleProgressBar)
     Return 0
 End Function
-Function AndroidTitleProgressBar__new_1(ByVal p_androidTitleProgressBar As LongInt) As LongInt
-    AndroidTitleProgressBar__clinit()
-    Dim this_ As LongInt = jnew(jcid_AndroidTitleProgressBar, jsize_AndroidTitleProgressBar)
-    AndroidTitleProgressBar__init_1(this_, p_androidTitleProgressBar)
+Function AndroidTitleProgressBar_ShowTitleProgressBarRunnable__new_2(ByVal p_jouter As LongInt, ByVal p_androidTitleProgressBar As LongInt) As LongInt
+    AndroidTitleProgressBar_ShowTitleProgressBarRunnable__clinit()
+    Dim this_ As LongInt = jnew(jcid_AndroidTitleProgressBar_ShowTitleProgressBarRunnable, jsize_AndroidTitleProgressBar_ShowTitleProgressBarRunnable)
+    AndroidTitleProgressBar_ShowTitleProgressBarRunnable__init_2(this_, p_jouter, p_androidTitleProgressBar)
     If (jexc <> 0) Then
         Return 0
     End If
     Return this_
 End Function
-Function AndroidTitleProgressBar__m_run_0(ByVal this_ As LongInt) As LongInt
+Function AndroidTitleProgressBar_ShowTitleProgressBarRunnable__m_run_0(ByVal this_ As LongInt) As LongInt
     Dim l_logUtil As LongInt = LogUtil__s_getInstance_0()
     If (jexc <> 0) Then
         Return 0
@@ -411,11 +414,11 @@ Function AndroidTitleProgressBar__m_run_0(ByVal this_ As LongInt) As LongInt
         Return 0
     End If
     Do
-        Dim l_maxValue As LongInt = jr_d2i(jm_getMaxValue_0(AndroidTitleProgressBar__uget_androidTitleProgressBar(this_)))
+        Dim l_maxValue As LongInt = jr_d2i(jm_getMaxValue_0(AndroidTitleProgressBar_ShowTitleProgressBarRunnable__uget_androidTitleProgressBar(this_)))
         If (jexc <> 0) Then
             Exit Do
         End If
-        jm_onShowTitleProgressBar_2__hIZ(jgetf_progressActivity(AndroidTitleProgressBar__uget_androidTitleProgressBar(this_)), l_maxValue, 0)
+        jm_onShowTitleProgressBar_2__hIZ(jgetf_progressActivity(AndroidTitleProgressBar_ShowTitleProgressBarRunnable__uget_androidTitleProgressBar(this_)), l_maxValue, 0)
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -434,41 +437,42 @@ Function AndroidTitleProgressBar__m_run_0(ByVal this_ As LongInt) As LongInt
     End If
     Return 0
 End Function
-' jclass DismissTitleProgressBarRunnable extends ProgressCanvas implements Runnable
-' jfield DismissTitleProgressBarRunnable jouter androidTitleProgressBar
-' jouter DismissTitleProgressBarRunnable AndroidTitleProgressBar
-Dim Shared DismissTitleProgressBarRunnable__sinit As LongInt = 0
-Function DismissTitleProgressBarRunnable__clinit() As LongInt
-    If (DismissTitleProgressBarRunnable__sinit <> 0) Then
+' jclass AndroidTitleProgressBar_DismissTitleProgressBarRunnable extends Object implements Runnable
+' jfield AndroidTitleProgressBar_DismissTitleProgressBarRunnable jouter androidTitleProgressBar
+' jouter AndroidTitleProgressBar_DismissTitleProgressBarRunnable AndroidTitleProgressBar
+Dim Shared AndroidTitleProgressBar_DismissTitleProgressBarRunnable__sinit As LongInt = 0
+Function AndroidTitleProgressBar_DismissTitleProgressBarRunnable__clinit() As LongInt
+    If (AndroidTitleProgressBar_DismissTitleProgressBarRunnable__sinit <> 0) Then
         Return 0
     End If
-    DismissTitleProgressBarRunnable__sinit = 1
-    ProgressCanvas__clinit()
+    AndroidTitleProgressBar_DismissTitleProgressBarRunnable__sinit = 1
+    Object__clinit()
     Return 0
 End Function
-Function DismissTitleProgressBarRunnable__initFields(ByVal this_ As LongInt) As LongInt
+Function AndroidTitleProgressBar_DismissTitleProgressBarRunnable__initFields(ByVal this_ As LongInt) As LongInt
     Return 0
 End Function
-Function AndroidTitleProgressBar__init_1(ByVal this_ As LongInt, ByVal p_androidTitleProgressBar As LongInt) As LongInt
+Function AndroidTitleProgressBar_DismissTitleProgressBarRunnable__init_2(ByVal this_ As LongInt, ByVal p_jouter As LongInt, ByVal p_androidTitleProgressBar As LongInt) As LongInt
+    AndroidTitleProgressBar_DismissTitleProgressBarRunnable__uset_jouter(this_, p_jouter)
     Dim l_androidTitleProgressBar As LongInt = p_androidTitleProgressBar
-    ProgressCanvas__init_0(this_)
+    Object__init_0(this_)
     If (jexc <> 0) Then
         Return 0
     End If
-    AndroidTitleProgressBar__initFields(this_)
-    AndroidTitleProgressBar__uset_androidTitleProgressBar(this_, l_androidTitleProgressBar)
+    AndroidTitleProgressBar_DismissTitleProgressBarRunnable__initFields(this_)
+    AndroidTitleProgressBar_DismissTitleProgressBarRunnable__uset_androidTitleProgressBar(this_, l_androidTitleProgressBar)
     Return 0
 End Function
-Function AndroidTitleProgressBar__new_1(ByVal p_androidTitleProgressBar As LongInt) As LongInt
-    AndroidTitleProgressBar__clinit()
-    Dim this_ As LongInt = jnew(jcid_AndroidTitleProgressBar, jsize_AndroidTitleProgressBar)
-    AndroidTitleProgressBar__init_1(this_, p_androidTitleProgressBar)
+Function AndroidTitleProgressBar_DismissTitleProgressBarRunnable__new_2(ByVal p_jouter As LongInt, ByVal p_androidTitleProgressBar As LongInt) As LongInt
+    AndroidTitleProgressBar_DismissTitleProgressBarRunnable__clinit()
+    Dim this_ As LongInt = jnew(jcid_AndroidTitleProgressBar_DismissTitleProgressBarRunnable, jsize_AndroidTitleProgressBar_DismissTitleProgressBarRunnable)
+    AndroidTitleProgressBar_DismissTitleProgressBarRunnable__init_2(this_, p_jouter, p_androidTitleProgressBar)
     If (jexc <> 0) Then
         Return 0
     End If
     Return this_
 End Function
-Function AndroidTitleProgressBar__m_run_0(ByVal this_ As LongInt) As LongInt
+Function AndroidTitleProgressBar_DismissTitleProgressBarRunnable__m_run_0(ByVal this_ As LongInt) As LongInt
     Dim l_logUtil As LongInt = LogUtil__s_getInstance_0()
     If (jexc <> 0) Then
         Return 0
@@ -478,7 +482,7 @@ Function AndroidTitleProgressBar__m_run_0(ByVal this_ As LongInt) As LongInt
         Return 0
     End If
     Do
-        jm_onDismissTitleProgressBar_0(jgetf_progressActivity(AndroidTitleProgressBar__uget_androidTitleProgressBar(this_)))
+        jm_onDismissTitleProgressBar_0(jgetf_progressActivity(AndroidTitleProgressBar_DismissTitleProgressBarRunnable__uget_androidTitleProgressBar(this_)))
         If (jexc <> 0) Then
             Exit Do
         End If

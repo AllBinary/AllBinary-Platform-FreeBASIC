@@ -75,12 +75,12 @@ Function CollidableBaseBehavior__m_setCollidable_1__pZ(ByVal this_ As LongInt, B
     CollidableBaseBehavior__uset_collidable(this_, l_collidable)
     Return 0
 End Function
-Function CollidableBaseBehavior__m_isCollidable_1__pO(ByVal this_ As LongInt, ByVal p_ownerLayer As LongInt) As LongInt
+Function CollidableBaseBehavior__m_isCollidable_1__pO__xCollidableCompositeLayer(ByVal this_ As LongInt, ByVal p_ownerLayer As LongInt) As LongInt
     Dim l_ownerLayer As LongInt = p_ownerLayer
     Return CollidableBaseBehavior__uget_collidable(this_)
     Return 0
 End Function
-Function CollidableBaseBehavior__m_collide_2__pOO(ByVal this_ As LongInt, ByVal p_ownerLayer As LongInt, ByVal p_allbinaryCollidableLayer As LongInt) As LongInt
+Function CollidableBaseBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(ByVal this_ As LongInt, ByVal p_ownerLayer As LongInt, ByVal p_allbinaryCollidableLayer As LongInt) As LongInt
     Dim l_ownerLayer As LongInt = p_ownerLayer
     Dim l_allbinaryCollidableLayer As LongInt = p_allbinaryCollidableLayer
     jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_NOT_IMPLEMENTED(CollidableBaseBehavior__uget_commonStrings(this_))), jgetf_COLON_SEP(CommonLabels__s_getInstance_0())), jr_classNameOf(this_)))))
@@ -89,19 +89,19 @@ Function CollidableBaseBehavior__m_collide_2__pOO(ByVal this_ As LongInt, ByVal 
     End If
     Return 0
 End Function
-Function CollidableBaseBehavior__m_isCollision_2__pOO(ByVal this_ As LongInt, ByVal p_ownerLayer As LongInt, ByVal p_collisionLayer As LongInt) As LongInt
+Function CollidableBaseBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(ByVal this_ As LongInt, ByVal p_ownerLayer As LongInt, ByVal p_collisionLayer As LongInt) As LongInt
     Dim l_ownerLayer As LongInt = p_ownerLayer
     Dim l_collisionLayer As LongInt = p_collisionLayer
-    Return jm_isCollision_2__hOO(CollidableBaseBehavior__uget_layerCollisionUtil(this_), l_ownerLayer, l_collisionLayer)
+    Return jm_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(CollidableBaseBehavior__uget_layerCollisionUtil(this_), l_ownerLayer, l_collisionLayer)
     Return 0
 End Function
-Function CollidableBaseBehavior__m_isCollisionInterface_2__pOO(ByVal this_ As LongInt, ByVal p_ownerLayer As LongInt, ByVal p_collidableInterfaceCompositeInterface As LongInt) As LongInt
+Function CollidableBaseBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(ByVal this_ As LongInt, ByVal p_ownerLayer As LongInt, ByVal p_collidableInterfaceCompositeInterface As LongInt) As LongInt
     Dim l_ownerLayer As LongInt = p_ownerLayer
     Dim l_collidableInterfaceCompositeInterface As LongInt = p_collidableInterfaceCompositeInterface
-    Return jm_isCollision_2__hOO(CollidableBaseBehavior__uget_layerCollisionUtil(this_), l_ownerLayer, l_collidableInterfaceCompositeInterface)
+    Return jm_isCollision_2__hOO__xCollidableCompositeLayer_AllBinaryLayer(CollidableBaseBehavior__uget_layerCollisionUtil(this_), l_ownerLayer, l_collidableInterfaceCompositeInterface)
     Return 0
 End Function
-Function CollidableBaseBehavior__m_collideInterface_2__pOO(ByVal this_ As LongInt, ByVal p_ownerLayer As LongInt, ByVal p_collidableInterfaceCompositeInterface As LongInt) As LongInt
+Function CollidableBaseBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(ByVal this_ As LongInt, ByVal p_ownerLayer As LongInt, ByVal p_collidableInterfaceCompositeInterface As LongInt) As LongInt
     Dim l_ownerLayer As LongInt = p_ownerLayer
     Dim l_collidableInterfaceCompositeInterface As LongInt = p_collidableInterfaceCompositeInterface
     jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(CollidableBaseBehavior__uget_commonStrings(this_))))
@@ -110,12 +110,12 @@ Function CollidableBaseBehavior__m_collideInterface_2__pOO(ByVal this_ As LongIn
     End If
     Return 0
 End Function
-Function CollidableBaseBehavior__m_paint_2__pOO(ByVal this_ As LongInt, ByVal p_ownerLayer As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function CollidableBaseBehavior__m_paint_2__pOO__xCollidableCompositeLayer_Graphics(ByVal this_ As LongInt, ByVal p_ownerLayer As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_ownerLayer As LongInt = p_ownerLayer
     Dim l_graphics As LongInt = p_graphics
     Return 0
 End Function
-Function CollidableBaseBehavior__m_getCollisionTypeWith_1__pO(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt) As LongInt
+Function CollidableBaseBehavior__m_getCollisionTypeWith_1__pO__xAllBinaryLayer(ByVal this_ As LongInt, ByVal p_layerInterface As LongInt) As LongInt
     Dim l_layerInterface As LongInt = p_layerInterface
     Return jgetf_NONE(CollisionTypeFactory__s_getInstance_0())
     Return 0

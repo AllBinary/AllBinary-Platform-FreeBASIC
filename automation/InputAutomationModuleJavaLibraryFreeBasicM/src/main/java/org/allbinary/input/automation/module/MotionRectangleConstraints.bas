@@ -53,7 +53,7 @@ Function MotionRectangleConstraints__m_getMaxDimension_0(ByVal this_ As LongInt)
     Return MotionRectangleConstraints__uget_maxDimension(this_)
     Return 0
 End Function
-Function MotionRectangleConstraints__m_isTooSmall_1__pO(ByVal this_ As LongInt, ByVal p_rectangle As LongInt) As LongInt
+Function MotionRectangleConstraints__m_isTooSmall_1__pO__xRectangle(ByVal this_ As LongInt, ByVal p_rectangle As LongInt) As LongInt
     Dim l_rectangle As LongInt = p_rectangle
     If jt(jb((jt(jb((jgetf_width(l_rectangle) < jgetf_width(jm_getMinDimension_0(this_))))) OrElse jt(jb((jgetf_height(l_rectangle) < jgetf_height(jm_getMinDimension_0(this_)))))))) Then
         Return 1
@@ -62,7 +62,7 @@ Function MotionRectangleConstraints__m_isTooSmall_1__pO(ByVal this_ As LongInt, 
     End If
     Return 0
 End Function
-Function MotionRectangleConstraints__m_isAreaTooSmall_1__pO(ByVal this_ As LongInt, ByVal p_rectangle As LongInt) As LongInt
+Function MotionRectangleConstraints__m_isAreaTooSmall_1__pO__xRectangle(ByVal this_ As LongInt, ByVal p_rectangle As LongInt) As LongInt
     Dim l_rectangle As LongInt = p_rectangle
     If jt(jb((ji((jgetf_width(l_rectangle) * jgetf_height(l_rectangle))) < jm_getMinArea_0(this_)))) Then
         Return 1
@@ -71,7 +71,7 @@ Function MotionRectangleConstraints__m_isAreaTooSmall_1__pO(ByVal this_ As LongI
     End If
     Return 0
 End Function
-Function MotionRectangleConstraints__m_isTooBig_1__pO(ByVal this_ As LongInt, ByVal p_rectangle As LongInt) As LongInt
+Function MotionRectangleConstraints__m_isTooBig_1__pO__xRectangle(ByVal this_ As LongInt, ByVal p_rectangle As LongInt) As LongInt
     Dim l_rectangle As LongInt = p_rectangle
     If jt(jb((jt(jb((jgetf_width(l_rectangle) > jgetf_width(jm_getMaxDimension_0(this_))))) OrElse jt(jb((jgetf_height(l_rectangle) > jgetf_height(jm_getMaxDimension_0(this_)))))))) Then
         Return 1
@@ -80,7 +80,7 @@ Function MotionRectangleConstraints__m_isTooBig_1__pO(ByVal this_ As LongInt, By
     End If
     Return 0
 End Function
-Function MotionRectangleConstraints__m_isValid_3__pOOO(ByVal this_ As LongInt, ByVal p_frame As LongInt, ByVal p_bufferedImage As LongInt, ByVal p_rectangle As LongInt) As LongInt
+Function MotionRectangleConstraints__m_isValid_3__pOOO__xLong_BufferedImage_Rectangle(ByVal this_ As LongInt, ByVal p_frame As LongInt, ByVal p_bufferedImage As LongInt, ByVal p_rectangle As LongInt) As LongInt
     Dim l_frame As LongInt = p_frame
     Dim l_bufferedImage As LongInt = p_bufferedImage
     Dim l_rectangle As LongInt = p_rectangle
@@ -90,12 +90,12 @@ Function MotionRectangleConstraints__m_isValid_3__pOOO(ByVal this_ As LongInt, B
     End If
     Return 0
 End Function
-Function MotionRectangleConstraints__m_setMinDimension_1__pO(ByVal this_ As LongInt, ByVal p_minDimension As LongInt) As LongInt
+Function MotionRectangleConstraints__m_setMinDimension_1__pO__xDimension(ByVal this_ As LongInt, ByVal p_minDimension As LongInt) As LongInt
     Dim l_minDimension As LongInt = p_minDimension
     MotionRectangleConstraints__uset_minDimension(this_, l_minDimension)
     Return 0
 End Function
-Function MotionRectangleConstraints__m_setMaxDimension_1__pO(ByVal this_ As LongInt, ByVal p_maxDimension As LongInt) As LongInt
+Function MotionRectangleConstraints__m_setMaxDimension_1__pO__xDimension(ByVal this_ As LongInt, ByVal p_maxDimension As LongInt) As LongInt
     Dim l_maxDimension As LongInt = p_maxDimension
     MotionRectangleConstraints__uset_maxDimension(this_, l_maxDimension)
     Return 0

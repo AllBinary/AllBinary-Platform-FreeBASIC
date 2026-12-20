@@ -48,14 +48,14 @@ Function NoImageComparatorConstraints__new_0() As LongInt
     End If
     Return this_
 End Function
-Function NoImageComparatorConstraints__m_isColorAllowed_3__pIOO(ByVal this_ As LongInt, ByVal p_frame As LongInt, ByVal p_point As LongInt, ByVal p_color As LongInt) As LongInt
+Function NoImageComparatorConstraints__m_isColorAllowed_3__pIOO__xint_GPoint_Color(ByVal this_ As LongInt, ByVal p_frame As LongInt, ByVal p_point As LongInt, ByVal p_color As LongInt) As LongInt
     Dim l_frame As LongInt = p_frame
     Dim l_point As LongInt = p_point
     Dim l_color As LongInt = p_color
     Return 1
     Return 0
 End Function
-Function NoImageComparatorConstraints__m_isImageValid_1__pO(ByVal this_ As LongInt, ByVal p_bufferedImage As LongInt) As LongInt
+Function NoImageComparatorConstraints__m_isImageValid_1__pO__xBufferedImage(ByVal this_ As LongInt, ByVal p_bufferedImage As LongInt) As LongInt
     Dim l_bufferedImage As LongInt = p_bufferedImage
     Return 1
     Return 0

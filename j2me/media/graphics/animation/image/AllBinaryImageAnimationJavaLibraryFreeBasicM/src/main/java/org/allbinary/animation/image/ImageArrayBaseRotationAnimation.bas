@@ -50,7 +50,7 @@ Function ImageArrayBaseRotationAnimation__init_3(ByVal this_ As LongInt, ByVal p
     End If
     ImageArrayBaseRotationAnimation__initFields(this_)
     ImageArrayBaseRotationAnimation__uset_originalImageArray(this_, l_originalImageArray)
-    jm_setImageArray_1__hU(this_, jm_getImageArray_1__hA(ImageArrayBaseRotationAnimation__uget_imageModifierUtil(this_), l_originalImageArray))
+    jm_setImageArray_1__hU(this_, jm_getImageArray_1__hA__xImageA(ImageArrayBaseRotationAnimation__uget_imageModifierUtil(this_), l_originalImageArray))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -153,7 +153,7 @@ Function ImageArrayBaseRotationAnimation__m_setFrame_1__pI(ByVal this_ As LongIn
     End If
     Return 0
 End Function
-Function ImageArrayBaseRotationAnimation__m_setSequence_1__pA(ByVal this_ As LongInt, ByVal p_sequence As LongInt) As LongInt
+Function ImageArrayBaseRotationAnimation__m_setSequence_1__pA__xintA(ByVal this_ As LongInt, ByVal p_sequence As LongInt) As LongInt
     Dim l_sequence As LongInt = p_sequence
     Return 0
 End Function
@@ -161,7 +161,7 @@ Function ImageArrayBaseRotationAnimation__m_getSequence_0(ByVal this_ As LongInt
     Return PrimitiveIntUtil__s_getArrayInstance_0()
     Return 0
 End Function
-Function ImageArrayBaseRotationAnimation__m_setImageArray_1__pA(ByVal this_ As LongInt, ByVal p_imageArray As LongInt) As LongInt
+Function ImageArrayBaseRotationAnimation__m_setImageArray_1__pA__xImageA(ByVal this_ As LongInt, ByVal p_imageArray As LongInt) As LongInt
     Dim l_imageArray As LongInt = p_imageArray
     ImageArrayBaseRotationAnimation__uset_imageArray(this_, l_imageArray)
     ImageArrayBaseRotationAnimation__uset_totalFrames(this_, jr_alen(l_imageArray))
@@ -171,7 +171,7 @@ Function ImageArrayBaseRotationAnimation__m_setImageArray_1__pA(ByVal this_ As L
     End If
     Return 0
 End Function
-Function ImageArrayBaseRotationAnimation__m_paintXY_3__pOII(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
+Function ImageArrayBaseRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_x As LongInt = p_x
     Dim l_y As LongInt = p_y
@@ -189,12 +189,12 @@ Function ImageArrayBaseRotationAnimation__m_close_0(ByVal this_ As LongInt) As L
     Dim l_size2 As LongInt = jr_alen(ImageArrayBaseRotationAnimation__uget_imageArray(this_))
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N75155 As Boolean = True
+        Dim jfirst_N75182 As Boolean = True
         Do
-            If (Not jfirst_N75155) Then
+            If (Not jfirst_N75182) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N75155 = False
+            jfirst_N75182 = False
             If (Not jt(jb((l_index < l_size2)))) Then
                 Exit Do
             End If
@@ -210,12 +210,12 @@ Function ImageArrayBaseRotationAnimation__m_close_0(ByVal this_ As LongInt) As L
     Dim l_size As LongInt = jr_alen(ImageArrayBaseRotationAnimation__uget_originalImageArray(this_))
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N75324 As Boolean = True
+        Dim jfirst_N75351 As Boolean = True
         Do
-            If (Not jfirst_N75324) Then
+            If (Not jfirst_N75351) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N75324 = False
+            jfirst_N75351 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -242,12 +242,12 @@ Function ImageArrayBaseRotationAnimation__m_finalize_0(ByVal this_ As LongInt) A
     Dim l_size2 As LongInt = jr_alen(ImageArrayBaseRotationAnimation__uget_imageArray(this_))
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N75613 As Boolean = True
+        Dim jfirst_N75640 As Boolean = True
         Do
-            If (Not jfirst_N75613) Then
+            If (Not jfirst_N75640) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N75613 = False
+            jfirst_N75640 = False
             If (Not jt(jb((l_index < l_size2)))) Then
                 Exit Do
             End If
@@ -263,12 +263,12 @@ Function ImageArrayBaseRotationAnimation__m_finalize_0(ByVal this_ As LongInt) A
     Dim l_size As LongInt = jr_alen(ImageArrayBaseRotationAnimation__uget_originalImageArray(this_))
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N75782 As Boolean = True
+        Dim jfirst_N75809 As Boolean = True
         Do
-            If (Not jfirst_N75782) Then
+            If (Not jfirst_N75809) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N75782 = False
+            jfirst_N75809 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If

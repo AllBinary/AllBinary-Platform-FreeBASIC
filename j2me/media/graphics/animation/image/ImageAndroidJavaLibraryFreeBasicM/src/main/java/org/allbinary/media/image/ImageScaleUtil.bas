@@ -89,7 +89,7 @@ Function ImageScaleUtil__new_0() As LongInt
     End If
     Return this_
 End Function
-Function ImageScaleUtil__m_createImage2_7__pOODDDDZ(ByVal this_ As LongInt, ByVal p_imageCache As LongInt, ByVal p_originalImage As LongInt, ByVal p_scaleNominatorX As LongInt, ByVal p_scaleDenominatorX As LongInt, ByVal p_scaleNominatorY As LongInt, ByVal p_scaleDenominatorY As LongInt, ByVal p_cached As LongInt) As LongInt
+Function ImageScaleUtil__m_createImage2_7__pOODDDDZ__xImageCache_Image_float_float_float_float_boolean(ByVal this_ As LongInt, ByVal p_imageCache As LongInt, ByVal p_originalImage As LongInt, ByVal p_scaleNominatorX As LongInt, ByVal p_scaleDenominatorX As LongInt, ByVal p_scaleNominatorY As LongInt, ByVal p_scaleDenominatorY As LongInt, ByVal p_cached As LongInt) As LongInt
     Dim l_imageCache As LongInt = p_imageCache
     Dim l_originalImage As LongInt = p_originalImage
     Dim l_scaleNominatorX As LongInt = p_scaleNominatorX
@@ -97,10 +97,10 @@ Function ImageScaleUtil__m_createImage2_7__pOODDDDZ(ByVal this_ As LongInt, ByVa
     Dim l_scaleNominatorY As LongInt = p_scaleNominatorY
     Dim l_scaleDenominatorY As LongInt = p_scaleDenominatorY
     Dim l_cached As LongInt = p_cached
-    Return jm_createImage3_8__hOODDDDZZ(this_, l_imageCache, l_originalImage, l_scaleNominatorX, l_scaleDenominatorX, l_scaleNominatorY, l_scaleDenominatorY, l_cached, 1)
+    Return jm_createImage3_8__hOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean(this_, l_imageCache, l_originalImage, l_scaleNominatorX, l_scaleDenominatorX, l_scaleNominatorY, l_scaleDenominatorY, l_cached, 1)
     Return 0
 End Function
-Function ImageScaleUtil__m_createImage3_8__pOODDDDZZ(ByVal this_ As LongInt, ByVal p_imageCache As LongInt, ByVal p_originalImage As LongInt, ByVal p_scaleNominatorX As LongInt, ByVal p_scaleDenominatorX As LongInt, ByVal p_scaleNominatorY As LongInt, ByVal p_scaleDenominatorY As LongInt, ByVal p_cached As LongInt, ByVal p_mutable As LongInt) As LongInt
+Function ImageScaleUtil__m_createImage3_8__pOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean(ByVal this_ As LongInt, ByVal p_imageCache As LongInt, ByVal p_originalImage As LongInt, ByVal p_scaleNominatorX As LongInt, ByVal p_scaleDenominatorX As LongInt, ByVal p_scaleNominatorY As LongInt, ByVal p_scaleDenominatorY As LongInt, ByVal p_cached As LongInt, ByVal p_mutable As LongInt) As LongInt
     Dim l_imageCache As LongInt = p_imageCache
     Dim l_originalImage As LongInt = p_originalImage
     Dim l_scaleNominatorX As LongInt = p_scaleNominatorX
@@ -111,10 +111,10 @@ Function ImageScaleUtil__m_createImage3_8__pOODDDDZZ(ByVal this_ As LongInt, ByV
     Dim l_mutable As LongInt = p_mutable
     Dim l_scaleX As LongInt = jd2f(jd((jf(l_scaleNominatorX) / jf(l_scaleDenominatorX))))
     Dim l_scaleY As LongInt = jd2f(jd((jf(l_scaleNominatorY) / jf(l_scaleDenominatorY))))
-    Return jm_createImage_5__hOODDZ(this_, l_imageCache, l_originalImage, l_scaleX, l_scaleY, l_cached)
+    Return jm_createImage_5__hOODDZ__xImageCache_Image_float_float_boolean(this_, l_imageCache, l_originalImage, l_scaleX, l_scaleY, l_cached)
     Return 0
 End Function
-Function ImageScaleUtil__m_createImage_5__pOODDZ(ByVal this_ As LongInt, ByVal p_imageCache As LongInt, ByVal p_originalImage As LongInt, ByVal p_scaleX As LongInt, ByVal p_scaleY As LongInt, ByVal p_cached As LongInt) As LongInt
+Function ImageScaleUtil__m_createImage_5__pOODDZ__xImageCache_Image_float_float_boolean(ByVal this_ As LongInt, ByVal p_imageCache As LongInt, ByVal p_originalImage As LongInt, ByVal p_scaleX As LongInt, ByVal p_scaleY As LongInt, ByVal p_cached As LongInt) As LongInt
     Dim l_imageCache As LongInt = p_imageCache
     Dim l_originalImage As LongInt = p_originalImage
     Dim l_scaleX As LongInt = p_scaleX
@@ -133,7 +133,7 @@ Function ImageScaleUtil__m_createImage_5__pOODDZ(ByVal this_ As LongInt, ByVal p
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_index As LongInt = jm_indexOf_1__hO(ImageScaleUtil__uget_imageBasicArrayList(this_), l_originalImage)
+    Dim l_index As LongInt = jm_indexOf_1__hO__xImage(ImageScaleUtil__uget_imageBasicArrayList(this_), l_originalImage)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -162,15 +162,15 @@ Function ImageScaleUtil__m_createImage_5__pOODDZ(ByVal this_ As LongInt, ByVal p
     If jt(l_alreadyAvailable) Then
         Return jm_get_1__hI(ImageScaleUtil__uget_scaledImageBasicArrayList(this_), l_index)
     Else
-        Dim l_scaledImage As LongInt = jm_getScaledImage_7__hOODDIIZ(this_, l_imageCache, l_originalImage, l_scaleX, l_scaleY, l_width, l_height, l_cached)
+        Dim l_scaledImage As LongInt = jm_getScaledImage_7__hOODDIIZ__xImageCache_Image_float_float_int_int_boolean(this_, l_imageCache, l_originalImage, l_scaleX, l_scaleY, l_width, l_height, l_cached)
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_add_1__hO(ImageScaleUtil__uget_imageBasicArrayList(this_), l_originalImage)
+        jm_add_1__hO__xImage(ImageScaleUtil__uget_imageBasicArrayList(this_), l_originalImage)
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_add_1__hO(ImageScaleUtil__uget_scaledImageBasicArrayList(this_), l_scaledImage)
+        jm_add_1__hO__xImage(ImageScaleUtil__uget_scaledImageBasicArrayList(this_), l_scaledImage)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -186,7 +186,7 @@ Function ImageScaleUtil__m_createImage_5__pOODDZ(ByVal this_ As LongInt, ByVal p
     End If
     Return 0
 End Function
-Function ImageScaleUtil__m_getScaledImage_7__pOODDIIZ(ByVal this_ As LongInt, ByVal p_imageCache As LongInt, ByVal p_originalImage As LongInt, ByVal p_scaleX As LongInt, ByVal p_scaleY As LongInt, ByVal p_width As LongInt, ByVal p_height As LongInt, ByVal p_cached As LongInt) As LongInt
+Function ImageScaleUtil__m_getScaledImage_7__pOODDIIZ__xImageCache_Image_float_float_int_int_boolean(ByVal this_ As LongInt, ByVal p_imageCache As LongInt, ByVal p_originalImage As LongInt, ByVal p_scaleX As LongInt, ByVal p_scaleY As LongInt, ByVal p_width As LongInt, ByVal p_height As LongInt, ByVal p_cached As LongInt) As LongInt
     Dim l_imageCache As LongInt = p_imageCache
     Dim l_originalImage As LongInt = p_originalImage
     Dim l_scaleX As LongInt = p_scaleX
@@ -211,11 +211,11 @@ Function ImageScaleUtil__m_getScaledImage_7__pOODDIIZ(ByVal this_ As LongInt, By
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_scale_4__hOODD(this_, l_image, l_matrix, l_scaleX, l_scaleY)
+        jm_scale_4__hOODD__xImage_Matrix_float_float(this_, l_image, l_matrix, l_scaleX, l_scaleY)
         If (jexc <> 0) Then
             Return 0
         End If
-        jm_drawImage_4__hOIII(jm_getGraphics_0(l_image), l_originalImage, 0, 0, ImageScaleUtil__uget_anchor(this_))
+        jm_drawImage_4__hOIII__xImage_int_int_int(jm_getGraphics_0(l_image), l_originalImage, 0, 0, ImageScaleUtil__uget_anchor(this_))
         If (jexc <> 0) Then
             Return 0
         End If
@@ -228,7 +228,7 @@ Function ImageScaleUtil__m_getScaledImage_7__pOODDIIZ(ByVal this_ As LongInt, By
     End If
     Return 0
 End Function
-Function ImageScaleUtil__m_scale_4__pOODD(ByVal this_ As LongInt, ByVal p_image As LongInt, ByVal p_matrix As LongInt, ByVal p_scaleX As LongInt, ByVal p_scaleY As LongInt) As LongInt
+Function ImageScaleUtil__m_scale_4__pOODD__xImage_Matrix_float_float(ByVal this_ As LongInt, ByVal p_image As LongInt, ByVal p_matrix As LongInt, ByVal p_scaleX As LongInt, ByVal p_scaleY As LongInt) As LongInt
     Dim l_image As LongInt = p_image
     Dim l_matrix As LongInt = p_matrix
     Dim l_scaleX As LongInt = p_scaleX
@@ -241,7 +241,7 @@ Function ImageScaleUtil__m_scale_4__pOODD(ByVal this_ As LongInt, ByVal p_image 
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_concat_1__hO(l_canvas, l_matrix)
+    jm_concat_1__hO__xMatrix(l_canvas, l_matrix)
     If (jexc <> 0) Then
         Return 0
     End If

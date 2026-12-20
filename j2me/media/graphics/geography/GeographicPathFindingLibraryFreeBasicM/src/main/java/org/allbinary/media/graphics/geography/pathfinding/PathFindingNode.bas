@@ -45,7 +45,7 @@ Function PathFindingNode__init_2(ByVal this_ As LongInt, ByVal p_parent As LongI
     End If
     PathFindingNode__initFields(this_)
     PathFindingNode__uset_parent(this_, l_parent)
-    jm_setGeographicMapCellPositionP_1__hO(this_, l_geographicMapCellPosition)
+    jm_setGeographicMapCellPositionP_1__hO__xGeographicMapCellPosition(this_, l_geographicMapCellPosition)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -70,7 +70,7 @@ Function PathFindingNode__m_getParentP_0(ByVal this_ As LongInt) As LongInt
     Return PathFindingNode__uget_parent(this_)
     Return 0
 End Function
-Function PathFindingNode__m_setGeographicMapCellPositionP_1__pO(ByVal this_ As LongInt, ByVal p_geographicMapCellPosition As LongInt) As LongInt
+Function PathFindingNode__m_setGeographicMapCellPositionP_1__pO__xGeographicMapCellPosition(ByVal this_ As LongInt, ByVal p_geographicMapCellPosition As LongInt) As LongInt
     Dim l_geographicMapCellPosition As LongInt = p_geographicMapCellPosition
     PathFindingNode__uset_geographicMapCellPosition(this_, l_geographicMapCellPosition)
     Return 0

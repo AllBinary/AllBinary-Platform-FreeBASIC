@@ -68,7 +68,7 @@ Function WaypointRunnableSelectedLogHelper__s_getInstance_0() As LongInt
     Return WaypointRunnableSelectedLogHelper__sget_instanceC()
     Return 0
 End Function
-Function WaypointRunnableSelectedLogHelper__m_start_1__pO(ByVal this_ As LongInt, ByVal p_pathFindingLayerInterface As LongInt) As LongInt
+Function WaypointRunnableSelectedLogHelper__m_start_1__pO__xPathFindingLayerInterface(ByVal this_ As LongInt, ByVal p_pathFindingLayerInterface As LongInt) As LongInt
     Dim l_pathFindingLayerInterface As LongInt = p_pathFindingLayerInterface
     jm_putF_3__hSOS(WaypointRunnableSelectedLogHelper__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_pathFindingLayerInterface)), jgetf_START_RUNNABLE(WaypointRunnableSelectedLogHelper__uget_commonStrings(this_)))), this_, jgetf_RUN(WaypointRunnableSelectedLogHelper__uget_commonStrings(this_)))
     If (jexc <> 0) Then
@@ -76,7 +76,7 @@ Function WaypointRunnableSelectedLogHelper__m_start_1__pO(ByVal this_ As LongInt
     End If
     Return 0
 End Function
-Function WaypointRunnableSelectedLogHelper__m_end_1__pO(ByVal this_ As LongInt, ByVal p_pathFindingLayerInterface As LongInt) As LongInt
+Function WaypointRunnableSelectedLogHelper__m_end_1__pO__xPathFindingLayerInterface(ByVal this_ As LongInt, ByVal p_pathFindingLayerInterface As LongInt) As LongInt
     Dim l_pathFindingLayerInterface As LongInt = p_pathFindingLayerInterface
     jm_putF_3__hSOS(WaypointRunnableSelectedLogHelper__uget_logUtil(this_), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_pathFindingLayerInterface)), jgetf_END_RUNNABLE(WaypointRunnableSelectedLogHelper__uget_commonStrings(this_)))), this_, jgetf_RUN(WaypointRunnableSelectedLogHelper__uget_commonStrings(this_)))
     If (jexc <> 0) Then

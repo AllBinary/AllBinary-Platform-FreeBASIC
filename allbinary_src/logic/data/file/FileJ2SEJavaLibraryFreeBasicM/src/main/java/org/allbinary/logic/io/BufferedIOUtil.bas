@@ -51,11 +51,11 @@ Function BufferedIOUtil__s_copy_2__pOO(ByVal p_backupFile As LongInt, ByVal p_ba
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_tmpOut As LongInt = BufferedWriter__new_1(FileWriter__new_1(AbFileNativeUtil__s_get_1__hO(l_backupFileBak)))
+    Dim l_tmpOut As LongInt = BufferedWriter__new_1(FileWriter__new_1(AbFileNativeUtil__s_get_1__hO__xAbFile(l_backupFileBak)))
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_tmpIn As LongInt = BufferedReader__new_1(FileReader__new_1(AbFileNativeUtil__s_get_1__hO(l_backupFile)))
+    Dim l_tmpIn As LongInt = BufferedReader__new_1(FileReader__new_1(AbFileNativeUtil__s_get_1__hO__xAbFile(l_backupFile)))
     If (jexc <> 0) Then
         Return 0
     End If

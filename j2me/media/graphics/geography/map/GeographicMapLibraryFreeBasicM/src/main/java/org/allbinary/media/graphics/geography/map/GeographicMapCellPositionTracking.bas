@@ -61,11 +61,11 @@ Function GeographicMapCellPositionTracking__new_0() As LongInt
     End If
     Return this_
 End Function
-Function GeographicMapCellPositionTracking__m_getCurrentOverCellType_1__pO(ByVal this_ As LongInt, ByVal p_geographicMap As LongInt) As LongInt
+Function GeographicMapCellPositionTracking__m_getCurrentOverCellType_1__pO__xBasicGeographicMap(ByVal this_ As LongInt, ByVal p_geographicMap As LongInt) As LongInt
     Dim l_geographicMap As LongInt = p_geographicMap
     Dim l_geographicMapCellPosition As LongInt = GeographicMapCellPositionTracking__uget_currentGeographicMapCellPosition(this_)
     If jt(jb((l_geographicMapCellPosition <> GeographicMapCellPositionTracking__uget_previousGeographicMapCellPosition(this_)))) Then
-        GeographicMapCellPositionTracking__uset_currentCellType(this_, jm_getCellTypeAt_1__hO(l_geographicMap, l_geographicMapCellPosition))
+        GeographicMapCellPositionTracking__uset_currentCellType(this_, jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(l_geographicMap, l_geographicMapCellPosition))
         If (jexc <> 0) Then
             Return 0
         End If
@@ -73,7 +73,7 @@ Function GeographicMapCellPositionTracking__m_getCurrentOverCellType_1__pO(ByVal
     Return GeographicMapCellPositionTracking__uget_currentCellType(this_)
     Return 0
 End Function
-Function GeographicMapCellPositionTracking__m_updateStart_2__pOO(ByVal this_ As LongInt, ByVal p_gameCanvasInterface As LongInt, ByVal p_layer As LongInt) As LongInt
+Function GeographicMapCellPositionTracking__m_updateStart_2__pOO__xAllBinaryGameCanvasInterface_AllBinaryLayer(ByVal this_ As LongInt, ByVal p_gameCanvasInterface As LongInt, ByVal p_layer As LongInt) As LongInt
     Dim l_gameCanvasInterface As LongInt = p_gameCanvasInterface
     Dim l_layer As LongInt = p_layer
     If jt(jb((l_gameCanvasInterface <> SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()))) Then

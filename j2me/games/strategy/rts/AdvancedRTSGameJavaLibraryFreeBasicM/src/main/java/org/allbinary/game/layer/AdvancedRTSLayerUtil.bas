@@ -58,9 +58,9 @@ Function AdvancedRTSLayerUtil__s_getInstance_0() As LongInt
     Return AdvancedRTSLayerUtil__sget_instance()
     Return 0
 End Function
-Function AdvancedRTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO(ByVal this_ As LongInt, ByVal p_baseRaceTrackGeographicMap As LongInt) As LongInt
+Function AdvancedRTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO__xBaseRaceTrackGeographicMap(ByVal this_ As LongInt, ByVal p_baseRaceTrackGeographicMap As LongInt) As LongInt
     Dim l_baseRaceTrackGeographicMap As LongInt = p_baseRaceTrackGeographicMap
-    Dim l_hashtable As LongInt = jm_createFakeRTSLayerHashtable_1__hO(RTSLayerUtil__s_getInstance_0(), l_baseRaceTrackGeographicMap)
+    Dim l_hashtable As LongInt = jm_createFakeRTSLayerHashtable_1__hO__xBaseRaceTrackGeographicMap(RTSLayerUtil__s_getInstance_0(), l_baseRaceTrackGeographicMap)
     If (jexc <> 0) Then
         Return 0
     End If

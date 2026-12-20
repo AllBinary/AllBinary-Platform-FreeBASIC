@@ -48,7 +48,7 @@ Function BasicProfileActionScriptInput__init_2(ByVal this_ As LongInt, ByVal p_l
     If (jexc <> 0) Then
         Return 0
     End If
-    Dim l_inputTypeString As LongInt = DomNodeHelper__s_getTextNodeValue_1__hO(l_actionNode)
+    Dim l_inputTypeString As LongInt = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_actionNode)
     If (jexc <> 0) Then
         Return 0
     End If
@@ -57,7 +57,7 @@ Function BasicProfileActionScriptInput__init_2(ByVal this_ As LongInt, ByVal p_l
         Return 0
     End If
     If jt(jb((l_timeNode <> 0))) Then
-        Dim l_delayString As LongInt = DomNodeHelper__s_getTextNodeValue_1__hO(l_timeNode)
+        Dim l_delayString As LongInt = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_timeNode)
         If (jexc <> 0) Then
             Return 0
         End If
@@ -113,7 +113,7 @@ Function BasicProfileActionScriptInput__init_1(ByVal this_ As LongInt, ByVal p_l
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setInputRobotInterface_1__hU(this_, jm_get_1__hO(l_inputRobotFactory, jm_next_0(l_iterator)))
+    jm_setInputRobotInterface_1__hU(this_, jm_get_1__hO__xString(l_inputRobotFactory, jm_next_0(l_iterator)))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -161,7 +161,7 @@ Function BasicProfileActionScriptInput__m_BasicProfileActionScriptInput_toHashMa
     Return l_hashMap
     Return 0
 End Function
-Function BasicProfileActionScriptInput__m_toXmlNode_1__pO(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
+Function BasicProfileActionScriptInput__m_toXmlNode_1__pO__xDocument(ByVal this_ As LongInt, ByVal p_document As LongInt) As LongInt
     Dim l_document As LongInt = p_document
     Dim l_node As LongInt = ModDomHelper__s_createNodeWithValueNodes_3__hOSO(l_document, GenericProfileActionScriptInputData__sget_NAME(), jm_BasicProfileActionScriptInput_toHashMap_0(this_))
     If (jexc <> 0) Then
@@ -170,7 +170,7 @@ Function BasicProfileActionScriptInput__m_toXmlNode_1__pO(ByVal this_ As LongInt
     Return l_node
     Return 0
 End Function
-Function BasicProfileActionScriptInput__m_setInputRobotInterface_1__pO(ByVal this_ As LongInt, ByVal p_inputRobotInterface As LongInt) As LongInt
+Function BasicProfileActionScriptInput__m_setInputRobotInterface_1__pO__xInputRobotInterface(ByVal this_ As LongInt, ByVal p_inputRobotInterface As LongInt) As LongInt
     Dim l_inputRobotInterface As LongInt = p_inputRobotInterface
     BasicProfileActionScriptInput__uset_inputRobotInterface(this_, l_inputRobotInterface)
     Return 0

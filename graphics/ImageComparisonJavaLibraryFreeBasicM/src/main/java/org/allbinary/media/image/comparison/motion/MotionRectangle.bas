@@ -35,11 +35,11 @@ Function MotionRectangle__init_1(ByVal this_ As LongInt, ByVal p_rectangle As Lo
         Return 0
     End If
     MotionRectangle__initFields(this_)
-    jm_setRectangle_1__hO(this_, l_rectangle)
+    jm_setRectangle_1__hO__xRectangle(this_, l_rectangle)
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setPixelDeltaVector_1__hO(this_, BasicArrayListD__new_0())
+    jm_setPixelDeltaVector_1__hO__xBasicArrayListD(this_, BasicArrayListD__new_0())
     If (jexc <> 0) Then
         Return 0
     End If
@@ -58,7 +58,7 @@ Function MotionRectangle__m_getRectangle_0(ByVal this_ As LongInt) As LongInt
     Return MotionRectangle__uget_rectangle(this_)
     Return 0
 End Function
-Function MotionRectangle__m_setRectangle_1__pO(ByVal this_ As LongInt, ByVal p_rectangle As LongInt) As LongInt
+Function MotionRectangle__m_setRectangle_1__pO__xRectangle(ByVal this_ As LongInt, ByVal p_rectangle As LongInt) As LongInt
     Dim l_rectangle As LongInt = p_rectangle
     MotionRectangle__uset_rectangle(this_, l_rectangle)
     Return 0
@@ -67,7 +67,7 @@ Function MotionRectangle__m_getPixelDeltaVector_0(ByVal this_ As LongInt) As Lon
     Return MotionRectangle__uget_pixelDeltaVector(this_)
     Return 0
 End Function
-Function MotionRectangle__m_setPixelDeltaVector_1__pO(ByVal this_ As LongInt, ByVal p_pixelDeltaVector As LongInt) As LongInt
+Function MotionRectangle__m_setPixelDeltaVector_1__pO__xBasicArrayList(ByVal this_ As LongInt, ByVal p_pixelDeltaVector As LongInt) As LongInt
     Dim l_pixelDeltaVector As LongInt = p_pixelDeltaVector
     MotionRectangle__uset_pixelDeltaVector(this_, l_pixelDeltaVector)
     Return 0
@@ -77,7 +77,7 @@ Function MotionRectangle__m_clone_0(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_setPixelDeltaVector_1__hO(l_motionRectangle, jm_clone_0(jm_getPixelDeltaVector_0(this_)))
+    jm_setPixelDeltaVector_1__hO__xBasicArrayList(l_motionRectangle, jm_clone_0(jm_getPixelDeltaVector_0(this_)))
     If (jexc <> 0) Then
         Return 0
     End If

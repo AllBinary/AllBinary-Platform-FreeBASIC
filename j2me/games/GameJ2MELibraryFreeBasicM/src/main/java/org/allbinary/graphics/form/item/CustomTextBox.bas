@@ -119,7 +119,7 @@ Function CustomTextBox__m_keyPressedByDevice_2__pII(ByVal this_ As LongInt, ByVa
     Dim l_keyCode As LongInt = p_keyCode
     Dim l_deviceId As LongInt = p_deviceId
     Do
-        jm_putF_3__hSOU(CustomTextBox__uget_logUtil(this_), jm_toString_0(jm_appendint_1__hI(jm_append_1__hU(StringMaker__new_0(), jgetf_SPACE(CommonSeps__s_getInstance_0())), l_keyCode)), this_, jgetf_KEY_PRESSED(CustomTextBox__uget_gameInputStrings(this_)))
+        jm_putF_3__hSOU(CustomTextBox__uget_logUtil(this_), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_SPACE(CommonSeps__s_getInstance_0())), l_keyCode)), this_, jgetf_KEY_PRESSED(CustomTextBox__uget_gameInputStrings(this_)))
         If (jexc <> 0) Then
             Exit Do
         End If
@@ -131,7 +131,7 @@ Function CustomTextBox__m_keyPressedByDevice_2__pII(ByVal this_ As LongInt, ByVa
         If (jexc <> 0) Then
             Exit Do
         End If
-        If jt(jm_isSubmission_1__hO(l_platformKeyFactory, l_input)) Then
+        If jt(jm_isSubmission_1__hO__xInput(l_platformKeyFactory, l_input)) Then
             jm_submit_0(this_)
             If (jexc <> 0) Then
                 Exit Do
@@ -162,7 +162,7 @@ Function CustomTextBox__m_keyReleasedByDevice_2__pII(ByVal this_ As LongInt, ByV
     Dim l_deviceId As LongInt = p_deviceId
     Return 0
 End Function
-Function CustomTextBox__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function CustomTextBox__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     jm_setColor_1__hU(l_graphics, CustomTextBox__uget_backgroundColor(this_))
     If (jexc <> 0) Then
@@ -182,21 +182,21 @@ Function CustomTextBox__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics A
             Return 0
         End If
     End If
-    jm_paintXY_3__hOII(this_, l_graphics, 8, ji((jm_getHeight_0(jm_getFont_0(l_graphics)) + 2)))
+    jm_paintXY_3__hOII__xGraphics_int_int(this_, l_graphics, 8, ji((jm_getHeight_0(jm_getFont_0(l_graphics)) + 2)))
     If (jexc <> 0) Then
         Return 0
     End If
-    GameCommandCanvas__m_paint_1__hO(this_, l_graphics)
+    GameCommandCanvas__m_paint_1__hO__xGraphics(this_, l_graphics)
     If (jexc <> 0) Then
         Return 0
     End If
     Return 0
 End Function
-Function CustomTextBox__m_paintXY_3__pOII(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
+Function CustomTextBox__m_paintXY_3__pOII__xGraphics_int_int(ByVal this_ As LongInt, ByVal p_graphics As LongInt, ByVal p_x As LongInt, ByVal p_y As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     Dim l_x As LongInt = p_x
     Dim l_y As LongInt = p_y
-    jm_paintXY_3__hOII(CustomTextBox__uget_textFieldItem(this_), l_graphics, l_x, l_y)
+    jm_paintXY_3__hOII__xGraphics_int_int(CustomTextBox__uget_textFieldItem(this_), l_graphics, l_x, l_y)
     If (jexc <> 0) Then
         Return 0
     End If

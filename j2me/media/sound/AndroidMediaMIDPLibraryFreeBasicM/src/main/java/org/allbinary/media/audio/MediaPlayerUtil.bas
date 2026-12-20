@@ -64,7 +64,7 @@ Function MediaPlayerUtil__s_getInstance_0() As LongInt
     Return MediaPlayerUtil__sget_instance()
     Return 0
 End Function
-Function MediaPlayerUtil__m_waitForMediaPlayer_1__pO(ByVal this_ As LongInt, ByVal p_mediaPlayer As LongInt) As LongInt
+Function MediaPlayerUtil__m_waitForMediaPlayer_1__pO__xMediaPlayer(ByVal this_ As LongInt, ByVal p_mediaPlayer As LongInt) As LongInt
     Dim l_mediaPlayer As LongInt = p_mediaPlayer
     Dim l_MESSAGE As LongInt = jr_str(!"Not Stopped Waiting")
     Dim l_METHOD_NAME As LongInt = jr_str(!"wait")

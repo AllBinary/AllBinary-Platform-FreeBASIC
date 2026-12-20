@@ -43,7 +43,7 @@ Function VectorAnimationFactory__new_0() As LongInt
     End If
     Return this_
 End Function
-Function VectorAnimationFactory__m_getInstance_2__pAO(ByVal this_ As LongInt, ByVal p_points As LongInt, ByVal p_basicColor As LongInt) As LongInt
+Function VectorAnimationFactory__m_getInstance_2__pAO__xintAAA_BasicColor(ByVal this_ As LongInt, ByVal p_points As LongInt, ByVal p_basicColor As LongInt) As LongInt
     Dim l_points As LongInt = p_points
     Dim l_basicColor As LongInt = p_basicColor
     Return VectorAnimation__new_3(l_points, l_basicColor, AnimationBehavior__s_getInstance_0())

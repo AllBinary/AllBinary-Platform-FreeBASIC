@@ -60,7 +60,7 @@ Function CategoryAbstractFactory__m_getRootInstance_0(ByVal this_ As LongInt) As
     End If
     Return 0
 End Function
-Function CategoryAbstractFactory__m_getRootInstance_1__pO(ByVal this_ As LongInt, ByVal p_categoryAbPath As LongInt) As LongInt
+Function CategoryAbstractFactory__m_getRootInstance_1__pO__xAbPath(ByVal this_ As LongInt, ByVal p_categoryAbPath As LongInt) As LongInt
     Dim l_categoryAbPath As LongInt = p_categoryAbPath
     jthrow(RuntimeException__new_0())
     If (jexc <> 0) Then
@@ -68,7 +68,7 @@ Function CategoryAbstractFactory__m_getRootInstance_1__pO(ByVal this_ As LongInt
     End If
     Return 0
 End Function
-Function CategoryAbstractFactory__m_getRootInstanceFromNode_1__pO(ByVal this_ As LongInt, ByVal p_node As LongInt) As LongInt
+Function CategoryAbstractFactory__m_getRootInstanceFromNode_1__pO__xNode(ByVal this_ As LongInt, ByVal p_node As LongInt) As LongInt
     Dim l_node As LongInt = p_node
     jthrow(RuntimeException__new_0())
     If (jexc <> 0) Then
@@ -108,7 +108,7 @@ Function CategoryAbstractFactory__m_getInstance_1__pS(ByVal this_ As LongInt, By
     End If
     Return 0
 End Function
-Function CategoryAbstractFactory__m_getInstance_3__pOOS(ByVal this_ As LongInt, ByVal p_rootCategoryInterface As LongInt, ByVal p_parentCategoryInterface As LongInt, ByVal p_categoryName As LongInt) As LongInt
+Function CategoryAbstractFactory__m_getInstance_3__pOOS__xCategoryInterface_CategoryInterface_String(ByVal this_ As LongInt, ByVal p_rootCategoryInterface As LongInt, ByVal p_parentCategoryInterface As LongInt, ByVal p_categoryName As LongInt) As LongInt
     Dim l_rootCategoryInterface As LongInt = p_rootCategoryInterface
     Dim l_parentCategoryInterface As LongInt = p_parentCategoryInterface
     Dim l_categoryName As LongInt = p_categoryName
@@ -142,7 +142,7 @@ Function CategoryAbstractFactory__m_getInstance_3__pOOS(ByVal this_ As LongInt, 
     End If
     Return 0
 End Function
-Function CategoryAbstractFactory__m_getInstance_1__pO(ByVal this_ As LongInt, ByVal p_node As LongInt) As LongInt
+Function CategoryAbstractFactory__m_getInstance_1__pO__xNode(ByVal this_ As LongInt, ByVal p_node As LongInt) As LongInt
     Dim l_node As LongInt = p_node
     Do
         If jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0()))) Then
@@ -174,7 +174,7 @@ Function CategoryAbstractFactory__m_getInstance_1__pO(ByVal this_ As LongInt, By
     End If
     Return 0
 End Function
-Function CategoryAbstractFactory__m_getInstance_3__pOOO(ByVal this_ As LongInt, ByVal p_rootCategoryInterface As LongInt, ByVal p_parentCategoryInterface As LongInt, ByVal p_node As LongInt) As LongInt
+Function CategoryAbstractFactory__m_getInstance_3__pOOO__xCategoryInterface_CategoryInterface_Node(ByVal this_ As LongInt, ByVal p_rootCategoryInterface As LongInt, ByVal p_parentCategoryInterface As LongInt, ByVal p_node As LongInt) As LongInt
     Dim l_rootCategoryInterface As LongInt = p_rootCategoryInterface
     Dim l_parentCategoryInterface As LongInt = p_parentCategoryInterface
     Dim l_node As LongInt = p_node
@@ -208,7 +208,7 @@ Function CategoryAbstractFactory__m_getInstance_3__pOOO(ByVal this_ As LongInt, 
     End If
     Return 0
 End Function
-Function CategoryAbstractFactory__m_getInstance_3__pOOO(ByVal this_ As LongInt, ByVal p_rootCategoryInterface As LongInt, ByVal p_parentCategoryInterface As LongInt, ByVal p_categoryPropertiesHashMap As LongInt) As LongInt
+Function CategoryAbstractFactory__m_getInstance_3__pOOO__xCategoryInterface_CategoryInterface_HashMap(ByVal this_ As LongInt, ByVal p_rootCategoryInterface As LongInt, ByVal p_parentCategoryInterface As LongInt, ByVal p_categoryPropertiesHashMap As LongInt) As LongInt
     Dim l_rootCategoryInterface As LongInt = p_rootCategoryInterface
     Dim l_parentCategoryInterface As LongInt = p_parentCategoryInterface
     Dim l_categoryPropertiesHashMap As LongInt = p_categoryPropertiesHashMap

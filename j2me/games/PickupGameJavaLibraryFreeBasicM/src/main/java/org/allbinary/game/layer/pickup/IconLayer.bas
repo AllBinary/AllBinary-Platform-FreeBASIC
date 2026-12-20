@@ -60,7 +60,7 @@ Function IconLayer__new_3(ByVal p_animationInterface As LongInt, ByVal p_width A
     End If
     Return this_
 End Function
-Function IconLayer__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function IconLayer__m_paint_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     jm_paintXY_3__hOUU(IconLayer__uget_animationInterface(this_), l_graphics, IconLayer__uget_x(this_), IconLayer__uget_y(this_))
     If (jexc <> 0) Then
@@ -68,7 +68,7 @@ Function IconLayer__m_paint_1__pO(ByVal this_ As LongInt, ByVal p_graphics As Lo
     End If
     Return 0
 End Function
-Function IconLayer__m_paintThreed_1__pO(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
+Function IconLayer__m_paintThreed_1__pO__xGraphics(ByVal this_ As LongInt, ByVal p_graphics As LongInt) As LongInt
     Dim l_graphics As LongInt = p_graphics
     jm_paintThreedXYZ_4__hOUUU(IconLayer__uget_animationInterface(this_), l_graphics, IconLayer__uget_x(this_), IconLayer__uget_y(this_), IconLayer__uget_z(this_))
     If (jexc <> 0) Then

@@ -70,7 +70,7 @@ Function DisplayPointScalar__m_processY_1__pI(ByVal this_ As LongInt, ByVal p_va
     Return l_value
     Return 0
 End Function
-Function DisplayPointScalar__m_process_1__pO(ByVal this_ As LongInt, ByVal p_point As LongInt) As LongInt
+Function DisplayPointScalar__m_process_1__pO__xGPoint(ByVal this_ As LongInt, ByVal p_point As LongInt) As LongInt
     Dim l_point As LongInt = p_point
     Return l_point
     Return 0
