@@ -37,7 +37,7 @@ Function FullScreenPaintableFactory__clinit() As LongInt
     Return 0
 End Function
 Function FullScreenPaintableFactory__initFields(ByVal this_ As LongInt) As LongInt
-    FullScreenPaintableFactory__uset_paintable(this_, NullPaintable__s_getInstance_0())
+    FullScreenPaintableFactory__uset_paintable(this_, FullScreenPaintable__s_getInstance_0())
     If (jexc <> 0) Then
         Return 0
     End If

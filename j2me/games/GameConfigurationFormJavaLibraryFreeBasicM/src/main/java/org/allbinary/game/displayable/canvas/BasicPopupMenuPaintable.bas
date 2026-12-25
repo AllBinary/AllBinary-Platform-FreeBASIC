@@ -150,6 +150,16 @@ Function BasicPopupMenuPaintable__m_updateMeasurement_1__pO__xGraphics(ByVal thi
     If (jexc <> 0) Then
         Return 0
     End If
+    If jt(jnot(TextAnimation__s_isFontTextureOffset_0())) Then
+        BasicPopupMenuPaintable__uset_BORDER(this_, jishr(jm_getWidth_0(BasicPopupMenuPaintable__uget_rectangle(this_)), 1))
+        If (jexc <> 0) Then
+            Return 0
+        End If
+        BasicPopupMenuPaintable__uset_offset(this_, jishr((ji((jm_getHeight_0(BasicPopupMenuPaintable__uget_rectangle(this_)) - (ji((jm_getHeight_0(l_font) * jm_length_0(BasicPopupMenuPaintable__uget_label(this_)))))))), 1))
+        If (jexc <> 0) Then
+            Return 0
+        End If
+    End If
     BasicPopupMenuPaintable__uset_myFontProcessor(this_, MyFontProcessor__s_getInstance_0())
     If (jexc <> 0) Then
         Return 0

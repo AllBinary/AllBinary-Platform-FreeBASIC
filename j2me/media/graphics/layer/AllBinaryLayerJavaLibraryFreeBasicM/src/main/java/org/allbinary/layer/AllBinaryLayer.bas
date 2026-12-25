@@ -68,7 +68,7 @@ Function AllBinaryLayer__init_3(ByVal this_ As LongInt, ByVal p_name As LongInt,
     End If
     AllBinaryLayer__initFields(this_)
     Dim l_localName As LongInt = 0
-    l_localName = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_name), jgetf_COLON(CommonSeps__s_getInstance_0())), Integer__s_toHexString_1__hI(jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this_))))
+    l_localName = jm_toString_0(jm_append_1__hU(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_name), jgetf_COLON(CommonSeps__s_getInstance_0())), Integer__s_toHexString_1__hI(jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this_))))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -173,6 +173,9 @@ Function AllBinaryLayer__m_paintThreed_1__pO__xGraphics(ByVal this_ As LongInt, 
     Dim l_graphics As LongInt = p_graphics
     Return 0
 End Function
+Function AllBinaryLayer__m_release_0(ByVal this_ As LongInt) As LongInt
+    Return 0
+End Function
 Function AllBinaryLayer__m_getX2_0(ByVal this_ As LongInt) As LongInt
     Return ji((jm_getXP_0(this_) + jm_getWidth_0(this_)))
     Return 0
@@ -274,7 +277,7 @@ Function AllBinaryLayer__m_toStringAppend_1__pO__xStringMaker(ByVal this_ As Lon
     If (jexc <> 0) Then
         Return 0
     End If
-    jm_append_1(l_stringBuffer, jr_strOf(AllBinaryLayer__sget_TYPE()))
+    jm_append_1__hO(l_stringBuffer, AllBinaryLayer__sget_TYPE())
     If (jexc <> 0) Then
         Return 0
     End If

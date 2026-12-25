@@ -88,7 +88,12 @@ Function DrawVerticalStringUtil__m_updateMeasurement_2__pOS__xGraphics_String(By
         Return 0
     End If
     DrawVerticalStringUtil__uset_offsetY(this_, 0)
-    If jt(J2MEUtil__s_isHTML_0()) Then
+    Dim l_isExact As LongInt = jnot(TextAnimation__s_isFontTextureOffset_0())
+    If (jexc <> 0) Then
+        Return 0
+    End If
+    If jt(l_isExact) Then
+    ElseIf jt(J2MEUtil__s_isHTML_0()) Then
         DrawVerticalStringUtil__uset_charHeight(this_, ji((DrawVerticalStringUtil__uget_charHeight(this_) + 1)))
     ElseIf jt(jm_isAnyThreed_0(l_openGLFeatureUtil)) Then
         DrawVerticalStringUtil__uset_charHeight(this_, ji((DrawVerticalStringUtil__uget_charHeight(this_) + 2)))
@@ -108,12 +113,12 @@ Function DrawVerticalStringUtil__m_updateMeasurement_2__pOS__xGraphics_String(By
     End If
     Scope
         Dim l_index As LongInt = ji((l_size - 1))
-        Dim jfirst_N69181 As Boolean = True
+        Dim jfirst_N69523 As Boolean = True
         Do
-            If (Not jfirst_N69181) Then
+            If (Not jfirst_N69523) Then
                 l_index = ji((l_index - 1))
             End If
-            jfirst_N69181 = False
+            jfirst_N69523 = False
             If (Not jt(jb((l_index >= 0)))) Then
                 Exit Do
             End If
@@ -121,7 +126,12 @@ Function DrawVerticalStringUtil__m_updateMeasurement_2__pOS__xGraphics_String(By
             If (jexc <> 0) Then
                 Exit Do
             End If
-            If jt(jm_isAnyThreed_0(l_openGLFeatureUtil)) Then
+            If jt(l_isExact) Then
+                jr_aset(l_offsetXArray, l_index, ji((0 - (jishr(jm_charWidth_1__hC(l_font, l_aChar), 1)))))
+                If (jexc <> 0) Then
+                    Exit Do
+                End If
+            ElseIf jt(jm_isAnyThreed_0(l_openGLFeatureUtil)) Then
                 jr_aset(l_offsetXArray, l_index, jidiv(jm_charWidth_1__hC(l_font, l_aChar), 2))
                 If (jexc <> 0) Then
                     Exit Do
@@ -148,12 +158,12 @@ Function DrawVerticalStringUtil__m_paintVerticle_5__pOSIII__xGraphics_String_int
     Dim l_aChar As LongInt = 0
     Scope
         Dim l_index As LongInt = ji((l_size - 1))
-        Dim jfirst_N69573 As Boolean = True
+        Dim jfirst_N70012 As Boolean = True
         Do
-            If (Not jfirst_N69573) Then
+            If (Not jfirst_N70012) Then
                 l_index = ji((l_index - 1))
             End If
-            jfirst_N69573 = False
+            jfirst_N70012 = False
             If (Not jt(jb((l_index >= 0)))) Then
                 Exit Do
             End If
@@ -212,12 +222,12 @@ Function DrawVerticalStringUtil__m_drawCenterStrings_5__pOAIII__xGraphics_String
     Dim l_extraLines As LongInt = 0
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N70517 As Boolean = True
+        Dim jfirst_N70956 As Boolean = True
         Do
-            If (Not jfirst_N70517) Then
+            If (Not jfirst_N70956) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N70517 = False
+            jfirst_N70956 = False
             If (Not jt(jb((l_index < jr_alen(l_stringArray))))) Then
                 Exit Do
             End If

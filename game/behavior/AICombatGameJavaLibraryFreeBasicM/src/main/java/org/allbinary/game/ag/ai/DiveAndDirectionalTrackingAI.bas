@@ -457,6 +457,10 @@ Function DiveAndDirectionalTrackingAI__m_onDestroyed_1__pO__xDestroyedEvent(ByVa
         If (jexc <> 0) Then
             Return 0
         End If
+        jm_clear_0(DiveAndDirectionalTrackingAI__uget_list(this_))
+        If (jexc <> 0) Then
+            Return 0
+        End If
     End If
     Return 0
 End Function

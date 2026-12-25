@@ -90,12 +90,12 @@ Function DestroyedLayerProcessor__m_process_1__pO__xAllBinaryLayerManager(ByVal 
     Dim l_layerInterface As LongInt = 0
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N74061 As Boolean = True
+        Dim jfirst_N75536 As Boolean = True
         Do
-            If (Not jfirst_N74061) Then
+            If (Not jfirst_N75536) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N74061 = False
+            jfirst_N75536 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -114,6 +114,10 @@ Function DestroyedLayerProcessor__m_process_1__pO__xAllBinaryLayerManager(ByVal 
                     Exit Do
                 End If
                 jm_fireEvent_1__hO__xDestroyedEvent(l_destroyedEventHandler, l_destroyedEvent)
+                If (jexc <> 0) Then
+                    Exit Do
+                End If
+                jm_release_0(l_layerInterface)
                 If (jexc <> 0) Then
                     Exit Do
                 End If

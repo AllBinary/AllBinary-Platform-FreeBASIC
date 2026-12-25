@@ -17,12 +17,23 @@
 ' jclass TextAnimation extends IndexedAnimation implements UpdateMyFontInterface
 ' jfield TextAnimation updateMyFontProcessor myFontProcessor textArrayP anchor fontHeight offsetY textChangeListener
 Dim Shared TextAnimation__sinit As LongInt = 0
+Dim Shared TextAnimation__sv_fontTextureOffset As LongInt = 0
+Function TextAnimation__sget_fontTextureOffset() As LongInt
+    TextAnimation__clinit()
+    Return TextAnimation__sv_fontTextureOffset
+End Function
+Function TextAnimation__sset_fontTextureOffset(ByVal v As LongInt) As LongInt
+    TextAnimation__clinit()
+    TextAnimation__sv_fontTextureOffset = v
+    Return v
+End Function
 Function TextAnimation__clinit() As LongInt
     If (TextAnimation__sinit <> 0) Then
         Return 0
     End If
     TextAnimation__sinit = 1
     IndexedAnimation__clinit()
+    TextAnimation__sv_fontTextureOffset = 1
     Return 0
 End Function
 Function TextAnimation__initFields(ByVal this_ As LongInt) As LongInt
@@ -54,6 +65,17 @@ Function TextAnimation__initFields(ByVal this_ As LongInt) As LongInt
     If (jexc <> 0) Then
         Return 0
     End If
+    Return 0
+End Function
+Function TextAnimation__s_isFontTextureOffset_0() As LongInt
+    TextAnimation__clinit()
+    Return TextAnimation__sget_fontTextureOffset()
+    Return 0
+End Function
+Function TextAnimation__s_setFontTextureOffset_1__pZ(ByVal p_fontTextureOffset As LongInt) As LongInt
+    TextAnimation__clinit()
+    Dim l_fontTextureOffset As LongInt = p_fontTextureOffset
+    TextAnimation__sset_fontTextureOffset(l_fontTextureOffset)
     Return 0
 End Function
 Function TextAnimation__init_2(ByVal this_ As LongInt, ByVal p_text As LongInt, ByVal p_animationBehavior As LongInt) As LongInt
@@ -90,7 +112,7 @@ Function TextAnimation__m_updateMeasurement_1__pO__xGraphics(ByVal this_ As Long
         Return 0
     End If
     Dim l_adjustedFontHeight As LongInt = jr_d2i(jd((0.0 - jf((jd((jf(jl2d(TextAnimation__uget_fontHeight(this_))) * jf(jd(2.00)))))))))
-    TextAnimation__uset_offsetY(this_, IIf(jt(jm_isJOGL_0(SWTJOGLProcessor__s_getInstance_0())), l_adjustedFontHeight, 0))
+    TextAnimation__uset_offsetY(this_, IIf(jt(jb((jt(TextAnimation__sget_fontTextureOffset()) AndAlso jt(jm_isJOGL_0(SWTJOGLProcessor__s_getInstance_0()))))), l_adjustedFontHeight, 0))
     If (jexc <> 0) Then
         Return 0
     End If
@@ -136,12 +158,12 @@ Function TextAnimation__m_paintXYNoUpdate_3__pOII__xGraphics_int_int(ByVal this_
     Dim l_size As LongInt = jr_alen(TextAnimation__uget_textArrayP(this_))
     Scope
         Dim l_index As LongInt = 0
-        Dim jfirst_N77363 As Boolean = True
+        Dim jfirst_N70257 As Boolean = True
         Do
-            If (Not jfirst_N77363) Then
+            If (Not jfirst_N70257) Then
                 l_index = ji((l_index + 1))
             End If
-            jfirst_N77363 = False
+            jfirst_N70257 = False
             If (Not jt(jb((l_index < l_size)))) Then
                 Exit Do
             End If
@@ -213,12 +235,12 @@ Function TextAnimation__m_setText_1__pS(ByVal this_ As LongInt, ByVal p_text As 
         End If
         Scope
             Dim l_index As LongInt = 0
-            Dim jfirst_N78436 As Boolean = True
+            Dim jfirst_N71330 As Boolean = True
             Do
-                If (Not jfirst_N78436) Then
+                If (Not jfirst_N71330) Then
                     l_index = ji((l_index + 1))
                 End If
-                jfirst_N78436 = False
+                jfirst_N71330 = False
                 If (Not jt(jb((l_index < l_size)))) Then
                     Exit Do
                 End If
